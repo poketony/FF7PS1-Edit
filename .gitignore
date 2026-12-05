@@ -4,3 +4,16 @@
 /Pipeline/.build-cache.sqlite3*
 *.pyc
 /Pipeline/tools/font/__pycache__
+
+# 게임 원본과 대조용 추출물
+/Pipeline/원본자료/일판/
+/Pipeline/원본자료/기존한글판/
+/Pipeline/원본자료/리메이크-리버스/*.csv
+/Pipeline/편집할 파일/MOVIE/**/일판.mp4
+/Pipeline/편집할 파일/MOVIE/**/한글패치판.mp4
+
+# 로컬 빌드·검수 임시자료
+/Pipeline/tools/build/*.pickle
+/Pipeline/검수·보관/**/duckstation-*.log
+/Pipeline/검수·보관/번역-선반영-*-기준.zip
+/Pipeline/검수·보관/*-되돌리기.zip

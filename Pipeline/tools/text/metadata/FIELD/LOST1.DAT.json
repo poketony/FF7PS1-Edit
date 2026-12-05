@@ -4,7 +4,7 @@
   "rows": {
     "076": {
       "japanese": "{CLOUD}\n「{AERITH}の声の聞こえた方向……\n あっちか?」",
-      "baseline": "{CLOUD}\n「{AERITH}의 소리가 들린 곳……\n 저쪽인가?」",
+      "baseline": "{CLOUD}\n「{AERITH}의 목소리가 들린 방향……\n 저쪽인가?」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 76,
@@ -14,7 +14,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD ED 7B FC CB 7B FC 86 53 6F 5F FA 7D FD 33 D2 D2 E7 3F 6B 9D 61 4B AF DE",
-        "patched_hex": "EA E7 DD ED 7B E4 73 88 13 E4 4B 0C E4 FA 1D D2 D2 E7 3F 94 FC 12 8F 13 AF DE"
+        "patched_hex": "EA E7 DD ED 7B E4 73 88 13 E4 4B 0C E4 FA 1D D2 D2 E7 3F 94 FC 12 8F 13 AF DE",
+        "rewrite_runs": [
+          "「",
+          "의 목소리가 들린 방향……",
+          " 저쪽인가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1182,
+            "id": 0,
+            "before": [
+              50,
+              18,
+              237,
+              57
+            ],
+            "after": [
+              247,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1182,
+            "id": 0,
+            "before": [
+              50,
+              18,
+              237,
+              57
+            ],
+            "after": [
+              247,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1182,
+            "id": 0,
+            "before": [
+              50,
+              18,
+              237,
+              57
+            ],
+            "after": [
+              247,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -26,12 +84,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "077": {
       "japanese": "{CLOUD}\n「{AERITH}をさがさなくては」",
-      "baseline": "{CLOUD}\n「{AERITH}를 찾아야된다」",
+      "baseline": "{CLOUD}\n「{AERITH}를 찾아야겠어」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 77,
@@ -41,7 +99,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD ED 9B 55 0B 55 73 4F 65 41 DE",
-        "patched_hex": "EA E7 DD ED 0D E4 FC 1B 7A 7F FB 8B 79 DE"
+        "patched_hex": "EA E7 DD ED 0D E4 FC 1B 7A 7F FB 8B 79 DE",
+        "rewrite_runs": [
+          "「",
+          "를 찾아야겠어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -51,12 +113,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "078": {
       "japanese": "{BARRET}\n「お、おい。\n ちょっと待ってくれ」",
-      "baseline": "{BARRET}\n「어,어이.\n 잠깐 기다려봐」",
+      "baseline": "{BARRET}\n「어, 어이.\n 잠깐만 기다려 봐」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 78,
@@ -66,7 +128,64 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 3D 71 6D 3E E7 3F 61 A3 9D 67 FC AD 9D 65 4F 8D DE",
-        "patched_hex": "EB E7 DD 09 3D 09 6C 3E E7 3F FB CA FA 33 E4 71 79 70 03 DE"
+        "patched_hex": "EB E7 DD 09 3D 09 6C 3E E7 3F FB CA FA 33 E4 71 79 70 03 DE",
+        "rewrite_runs": [
+          "「어, 어이.",
+          " 잠깐만 기다려 봐」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1364,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              123,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1364,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              123,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1364,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              123,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -76,12 +195,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "079": {
       "japanese": "{BARRET}\n「情けねぇが、つかれちまった。\n どっかひとねむりできる場所をさがそうぜ」",
-      "baseline": "{BARRET}\n「볼품없지만,지쳐버렸어.\n 어딘가에서 좀 쉴 수 있는 곳을 찾자고」",
+      "baseline": "{BARRET}\n「꼴사납지만, 지쳐 버렸군.\n 어디 한숨 잘 만한 곳을 찾아보자고」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 79,
@@ -91,7 +210,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD FD 1F 51 79 AB 0B 3D 63 4B 8D 61 7D 9D 5F 3E E7 3F 27 9D 4B 43 67 79 81 89 25 4D 8B FB 1A FB 1B 9B 55 0B 5D 69 1B DE",
-        "patched_hex": "EB E7 DD FB 32 FC 85 30 9B 5C 3D 9B FC 27 40 FA A7 09 3E E7 3F 09 FA 82 13 6E 54 E4 FB DE E4 FD 70 E4 BB E4 91 31 E4 FA 1D 8B E4 FC 1B 92 1E DE"
+        "patched_hex": "EB E7 DD FB 32 FC 85 30 9B 5C 3D 9B FC 27 40 FA A7 09 3E E7 3F 09 FA 82 13 6E 54 E4 FB DE E4 FD 70 E4 BB E4 91 31 E4 FA 1D 8B E4 FC 1B 92 1E DE",
+        "rewrite_runs": [
+          "「꼴사납지만, 지쳐 버렸군.",
+          " 어디 한숨 잘 만한 곳을 찾아보자고」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -101,12 +224,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "080": {
       "japanese": "{TIFA}\n「ち、ちょっと{CLOUD}」",
-      "baseline": "{TIFA}\n「자,잠깐만 {CLOUD}」",
+      "baseline": "{TIFA}\n「자, 잠깐만 {CLOUD}」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 80,
@@ -116,7 +239,64 @@
           3
         ],
         "japanese_hex": "EC E7 DD 61 3D 61 A3 9D 67 EA DE",
-        "patched_hex": "EC E7 DD 92 3D FB CA FA 33 5C E4 EA DE"
+        "patched_hex": "EC E7 DD 92 3D FB CA FA 33 5C E4 EA DE",
+        "rewrite_runs": [
+          "「자, 잠깐만 ",
+          "」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1472,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              171,
+              41
+            ],
+            "after": [
+              176,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1472,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              171,
+              41
+            ],
+            "after": [
+              176,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1472,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              171,
+              41
+            ],
+            "after": [
+              176,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -126,12 +306,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "081": {
       "japanese": "{TIFA}\n「わ、わたし、つかれちゃった。\n どこか、休める場所を探さない?」",
-      "baseline": "{TIFA}\n「나,나 있잖아,지쳐버렸어.\n 어딘가,쉴 곳을 찾지 않을래?」",
+      "baseline": "{TIFA}\n「나, 나, 지쳐 버렸어.\n 어디, 쉴 만한 곳을 찾아보지 않을래?」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 81,
@@ -141,7 +321,64 @@
           3
         ],
         "japanese_hex": "EC E7 DD 97 3D 97 5F 57 3D 63 4B 8D 61 9F 9D 5F 3E E7 3F 27 53 4B 3D FC B9 83 8B FB 1A FB 1B 9B FD 03 55 73 6D AF DE",
-        "patched_hex": "EC E7 DD 28 3D 28 E4 91 FB C8 7A 3D 9B FC 27 40 FA A7 09 3E E7 3F 09 FA 82 13 3D FD 70 E4 FA 1D 8B E4 FC 1B 9B E4 7C 8B 4F AF DE"
+        "patched_hex": "EC E7 DD 28 3D 28 E4 91 FB C8 7A 3D 9B FC 27 40 FA A7 09 3E E7 3F 09 FA 82 13 3D FD 70 E4 FA 1D 8B E4 FC 1B 9B E4 7C 8B 4F AF DE",
+        "rewrite_runs": [
+          "「나, 나, 지쳐 버렸어.",
+          " 어디, 쉴 만한 곳을 찾아보지 않을래?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1503,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              204,
+              57
+            ],
+            "after": [
+              246,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1503,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              204,
+              57
+            ],
+            "after": [
+              246,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1503,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              204,
+              57
+            ],
+            "after": [
+              246,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -151,12 +388,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "082": {
       "japanese": "{RED XIII}\n「ま、待ってよ」",
-      "baseline": "{RED XIII}\n「기,기다려」",
+      "baseline": "{RED XIII}\n「기, 기다려 줘」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 82,
@@ -166,7 +403,63 @@
           3
         ],
         "japanese_hex": "EE E7 DD 7D 3D FC AD 9D 65 95 DE",
-        "patched_hex": "EE E7 DD 71 3D 71 79 70 DE"
+        "patched_hex": "EE E7 DD 71 3D 71 79 70 DE",
+        "rewrite_runs": [
+          "「기, 기다려 줘」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1580,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              101,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1580,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              101,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1580,
+            "id": 1,
+            "before": [
+              8,
+              158,
+              101,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -174,12 +467,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "083": {
       "japanese": "{RED XIII}\n「おいら、もうヘトヘトだよ。\n どっかで、ひとやすみさせてよ」",
-      "baseline": "{RED XIII}\n「나,더는 헤롱헤롱이야.\n 어딘가에서,조금 쉬게 해줘」",
+      "baseline": "{RED XIII}\n「나, 이제 녹초가 됐어.\n 어디서, 잠깐만 쉬게 해 줘」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 83,
@@ -189,7 +482,11 @@
           3
         ],
         "japanese_hex": "EE E7 DD 71 6D 87 3D 85 69 46 66 46 66 1F 95 3E E7 3F 27 9D 4B 25 3D 43 67 91 59 7F 55 5B 65 95 DE",
-        "patched_hex": "EE E7 DD 28 3D 55 31 E4 46 64 46 64 6C 7F 3E E7 3F 09 FA 82 13 6E 54 3D C4 25 E4 FB 69 1B E4 01 FC 02 DE"
+        "patched_hex": "EE E7 DD 28 3D 55 31 E4 46 64 46 64 6C 7F 3E E7 3F 09 FA 82 13 6E 54 3D C4 25 E4 FB 69 1B E4 01 FC 02 DE",
+        "rewrite_runs": [
+          "「나, 이제 녹초가 됐어.",
+          " 어디서, 잠깐만 쉬게 해 줘」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -199,12 +496,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "084": {
       "japanese": "{CID}\n「お……おい、{CLOUD}」",
-      "baseline": "{CID}\n「어……어이,{CLOUD}」",
+      "baseline": "{CID}\n「어……어이, {CLOUD}」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 84,
@@ -214,7 +511,11 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 71 D2 D2 71 6D 3D EA DE",
-        "patched_hex": "F2 E7 DD 09 D2 D2 09 6C 3D EA DE"
+        "patched_hex": "F2 E7 DD 09 D2 D2 09 6C 3D EA DE",
+        "rewrite_runs": [
+          "「어……어이, ",
+          "」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -224,12 +525,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "085": {
       "japanese": "{CID}\n「はずかしながら、つかれちまったぜ。\n どっかで、ちょいと眠らせてくれや」",
-      "baseline": "{CID}\n「좀 창피한 이야기지만,지쳐버렸다고.\n 어딘가,좀 쉬고 갔음 하는데」",
+      "baseline": "{CID}\n「쪽팔린 얘기지만, 지쳐 버렸다고.\n 어디서, 잠깐 눈 좀 붙이게 해 줘」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 85,
@@ -239,7 +540,11 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 41 19 4B 57 73 0B 87 3D 63 4B 8D 61 7D 9D 5F 1B 3E E7 3F 27 9D 4B 25 3D 61 A3 6D 67 FB 37 87 5B 65 4F 8D 91 DE",
-        "patched_hex": "F2 E7 DD FB DE E4 FC 1A 76 A6 E4 6C 7F 71 9B 5C 3D 9B FC 27 40 FA A7 79 1E 3E E7 3F 09 FA 82 13 3D FB DE E4 FB 69 1E E4 FA 05 8C E4 A5 31 44 DE"
+        "patched_hex": "F2 E7 DD FB DE E4 FC 1A 76 A6 E4 6C 7F 71 9B 5C 3D 9B FC 27 40 FA A7 79 1E 3E E7 3F 09 FA 82 13 3D FB DE E4 FB 69 1E E4 FA 05 8C E4 A5 31 44 DE",
+        "rewrite_runs": [
+          "「쪽팔린 얘기지만, 지쳐 버렸다고.",
+          " 어디서, 잠깐 눈 좀 붙이게 해 줘」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -249,12 +554,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "086": {
       "japanese": "{YUFFIE}\n「あ〜、もーっ嫌っ!!」",
-      "baseline": "{YUFFIE}\n「아〜,더는 싫엇ー!!」",
+      "baseline": "{YUFFIE}\n「아~, 이젠 싫어!!」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 86,
@@ -264,7 +569,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6B D1 3D 85 D0 9D FE 8B 9D AE AE DE",
-        "patched_hex": "EF E7 DD 7A D1 3D 55 31 E4 FB 72 FD 81 D0 AE AE DE"
+        "patched_hex": "EF E7 DD 7A D1 3D 55 31 E4 FB 72 FD 81 D0 AE AE DE",
+        "rewrite_runs": [
+          "「아~, 이젠 싫어!!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -272,12 +580,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "087-D1": {
       "japanese": "{YUFFIE}\n「アタイ、つかれちゃったよ〜!\n あたたかいベッドで眠らせてくんないと\n もう、一歩も動かないからね!」",
-      "baseline": "{YUFFIE}\n「나,지쳐버렸다구〜!\n 포근한 침대에서 한숨 안 자면\n 더이상,한 발자국도 움직이지 못하니까!」",
+      "baseline": "{YUFFIE}\n「나, 지쳤다고~!\n 따뜻한 침대에서 재워 주지 않으면\n 이제, 한 발짝도 안 움직일 거야!」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 87,
@@ -285,7 +593,12 @@
           1
         ],
         "japanese_hex": "EF E7 DD 6A 5E 6C 3D 63 4B 8D 61 9F 9D 5F 95 D1 AE E7 3F 6B 5F 5F 4B 6D 06 9C 26 25 FB 37 87 5B 65 4F 99 73 6D 67 E7 3F 85 69 3D FA 5D FB 7B 85 FA 44 4B 73 6D 4B 87 79 AE DE",
-        "patched_hex": "EF E7 DD 28 3D 9B FC 27 40 FA A7 79 22 D1 AE E7 3F 48 FA 2C A6 E4 C9 42 6E 54 E4 A6 FB 62 E4 8D E4 92 59 E7 3F 55 6C 0A 3D A6 E4 63 92 FA 25 45 E4 FB B4 9C 6C 9B E4 FB 0D A5 32 27 AE DE"
+        "patched_hex": "EF E7 DD 28 3D 9B FC 27 40 FA A7 79 22 D1 AE E7 3F 48 FA 2C A6 E4 C9 42 6E 54 E4 A6 FB 62 E4 8D E4 92 59 E7 3F 55 6C 0A 3D A6 E4 63 92 FA 25 45 E4 FB B4 9C 6C 9B E4 FB 0D A5 32 27 AE DE",
+        "rewrite_runs": [
+          "「나, 지쳤다고~!",
+          " 따뜻한 침대에서 재워 주지 않으면",
+          " 이제, 한 발짝도 안 움직일 거야!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -297,12 +610,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "088": {
       "japanese": "{CAIT SITH}\n「ち、ちょっと待ってぇ〜な」",
-      "baseline": "{CAIT SITH}\n「자,잠시만 기다려주세요〜」",
+      "baseline": "{CAIT SITH}\n「자, 잠깐만 기다려 줘~요」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 88,
@@ -312,7 +625,10 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 61 3D 61 A3 9D 67 FC AD 9D 65 AB D1 73 DE",
-        "patched_hex": "F0 E7 DD 92 3D FB CA B0 5C E4 71 79 70 9A 72 85 D1 DE"
+        "patched_hex": "F0 E7 DD 92 3D FB CA B0 5C E4 71 79 70 9A 72 85 D1 DE",
+        "rewrite_runs": [
+          "「자, 잠깐만 기다려 줘~요」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -320,12 +636,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "089": {
       "japanese": "{CAIT SITH}\n「わて、つかれてしまいましたわ。\n すまんけど、どっかで休ませておくれな」",
-      "baseline": "{CAIT SITH}\n「저,지쳐버렸어요.\n 죄송하지만,어딘가에서 쉬면 안될까요?」",
+      "baseline": "{CAIT SITH}\n「저, 지쳐 버렸네요.\n 미안하지만, 어디서 좀 쉬게 해 주세요」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 89,
@@ -335,7 +651,11 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 97 65 3D 63 4B 8D 65 57 7D 6D 7D 57 5F 97 3E E7 3F 59 7D 99 51 27 3D 27 9D 4B 25 FC B9 7D 5B 65 71 4F 8D 73 DE",
-        "patched_hex": "F0 E7 DD 94 3D 9B FC 27 40 FA A7 09 85 3E E7 3F FB E2 FB 5C A5 9B 5C 3D 09 FA 82 13 6E 54 E4 FB 69 59 E4 8D FA 77 27 85 AF DE"
+        "patched_hex": "F0 E7 DD 94 3D 9B FC 27 40 FA A7 09 85 3E E7 3F FB E2 FB 5C A5 9B 5C 3D 09 FA 82 13 6E 54 E4 FB 69 59 E4 8D FA 77 27 85 AF DE",
+        "rewrite_runs": [
+          "「저, 지쳐 버렸네요.",
+          " 미안하지만, 어디서 좀 쉬게 해 주세요」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -345,12 +665,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "090": {
       "japanese": "{VINCENT}\n「待て、{CLOUD}」",
-      "baseline": "{VINCENT}\n「기다려,{CLOUD}」",
+      "baseline": "{VINCENT}\n「기다려라, {CLOUD}」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 90,
@@ -360,7 +680,64 @@
           3
         ],
         "japanese_hex": "F1 E7 DD FC AD 65 3D EA DE",
-        "patched_hex": "F1 E7 DD 71 79 70 3D EA DE"
+        "patched_hex": "F1 E7 DD 71 79 70 3D EA DE",
+        "rewrite_runs": [
+          "「기다려라, ",
+          "」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2014,
+            "id": 1,
+            "before": [
+              8,
+              174,
+              169,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2014,
+            "id": 1,
+            "before": [
+              8,
+              174,
+              169,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2014,
+            "id": 1,
+            "before": [
+              8,
+              174,
+              169,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{VINCENT}\n",
@@ -370,7 +747,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "091": {
@@ -385,7 +762,11 @@
           3
         ],
         "japanese_hex": "F1 E7 DD D2 D2 FE DC 63 4B 8D 5F DE",
-        "patched_hex": "F1 E7 DD D2 D2 FE DC 76 FA 19 A5 79 DE"
+        "patched_hex": "F1 E7 DD D2 D2 FE DC 76 FA 19 A5 79 DE",
+        "rewrite_runs": [
+          "「……",
+          "피곤하다」"
+        ]
       },
       "parts": [
         "{VINCENT}\n",
@@ -395,12 +776,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "087-D2-3": {
       "japanese": "{YUFFIE}\n「アタイ、つかれちゃったよ〜!\n あたたかいベッドで眠らせてくんないと\n もう、一歩も動かないからね!」",
-      "baseline": "{YUFFIE}\n「나,지쳐버렸다구〜!\n 포근한 침대에서 한숨 안 자면은\n 더이상,한 발자국도 움직이지 못하니까!」",
+      "baseline": "{YUFFIE}\n「나, 지쳤다고~!\n 따뜻한 침대에서 재워 주지 않으면\n 이제, 한 발짝도 안 움직일 거야!」",
       "seed": {
         "field": "LOST1.DAT",
         "string_id": 87,
@@ -409,7 +790,12 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6A 5E 6C 3D 63 4B 8D 61 9F 9D 5F 95 D1 AE E7 3F 6B 5F 5F 4B 6D 06 9C 26 25 FB 37 87 5B 65 4F 99 73 6D 67 E7 3F 85 69 3D FA 5D FB 7B 85 FA 44 4B 73 6D 4B 87 79 AE DE",
-        "patched_hex": "EF E7 DD 28 3D 9B FC 27 40 FA A7 79 22 D1 AE E7 3F 48 FA 2C A6 E4 C9 42 6E 54 E4 A6 FB 62 E4 8D E4 92 59 8A E7 3F 55 6C 0A 3D A6 E4 63 92 FA 25 45 E4 FB B4 9C 6C 9B E4 FB 0D A5 32 27 AE DE"
+        "patched_hex": "EF E7 DD 28 3D 9B FC 27 40 FA A7 79 22 D1 AE E7 3F 48 FA 2C A6 E4 C9 42 6E 54 E4 A6 FB 62 E4 8D E4 92 59 8A E7 3F 55 6C 0A 3D A6 E4 63 92 FA 25 45 E4 FB B4 9C 6C 9B E4 FB 0D A5 32 27 AE DE",
+        "rewrite_runs": [
+          "「나, 지쳤다고~!",
+          " 따뜻한 침대에서 재워 주지 않으면",
+          " 이제, 한 발짝도 안 움직일 거야!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -421,8 +807,86 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D1": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "LOST1.DAT",
+        "string_id": 0,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D2": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "LOST1.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "LOST1.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

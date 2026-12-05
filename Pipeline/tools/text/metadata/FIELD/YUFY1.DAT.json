@@ -13,7 +13,10 @@
           2
         ],
         "japanese_hex": "EF 7B FC 18",
-        "patched_hex": "EF 7B E4 FC 0D"
+        "patched_hex": "EF 7B E4 FC 0D",
+        "rewrite_runs": [
+          "의 집"
+        ]
       },
       "parts": [
         "{YUFFIE}",
@@ -21,12 +24,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{YUFFIE}\n「わかってるよ、マテリアだろ?\n ちゃんとしまってあるよ。\n ……こっちきて」",
-      "baseline": "{YUFFIE}\n「알고 있어,마테리아겠지?\n 잘 보관해 두었다구.\n ……이쪽으로 와」",
+      "baseline": "{YUFFIE}\n「알고 있어, 마테리아 말이지?\n 잘 보관해 놨어.\n ……이쪽으로 와」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 1,
@@ -36,7 +39,65 @@
           3
         ],
         "japanese_hex": "EF E7 DD 97 4B 9D 65 8B 95 3D 7C 64 88 6A 1F 8F AF E7 3F 61 9F 99 67 57 7D 9D 65 6B 8B 95 3E E7 3F D2 D2 53 9D 61 4D 65 DE",
-        "patched_hex": "EF E7 DD E1 1E E4 91 09 3D 5A A3 88 7A 1D 9B AF E7 3F FB C9 E4 67 21 01 E4 49 81 79 22 3E E7 3F D2 D2 6C FC 12 0B 8E E4 84 DE"
+        "patched_hex": "EF E7 DD E1 1E E4 91 09 3D 5A A3 88 7A 1D 9B AF E7 3F FB C9 E4 67 21 01 E4 49 81 79 22 3E E7 3F D2 D2 6C FC 12 0B 8E E4 84 DE",
+        "rewrite_runs": [
+          "「알고 있어, 마테리아 말이지?",
+          " 잘 보관해 놨어.",
+          " ……이쪽으로 와」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2178,
+            "id": 1,
+            "before": [
+              120,
+              16,
+              172,
+              73
+            ],
+            "after": [
+              186,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2178,
+            "id": 1,
+            "before": [
+              120,
+              16,
+              172,
+              73
+            ],
+            "after": [
+              186,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2178,
+            "id": 1,
+            "before": [
+              120,
+              16,
+              172,
+              73
+            ],
+            "after": [
+              186,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -48,12 +109,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{YUFFIE}\n「フー、これでバッチリ。\n マテリアはもとどおり!」",
-      "baseline": "{YUFFIE}\n「후ー,이걸로 완벽해.\n 마테리아는 원래대로!」",
+      "baseline": "{YUFFIE}\n「후ー, 이걸로 완벽해.\n 마테리아는 원래대로!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 2,
@@ -63,7 +124,64 @@
           3
         ],
         "japanese_hex": "EF E7 DD 44 D0 3D 53 8D 25 00 9C 60 88 3E E7 3F 7C 64 88 6A 41 85 67 27 71 89 AE DE",
-        "patched_hex": "EF E7 DD FC A9 D0 3D 6C 1A 8E E4 FB A9 FB 2D 01 3E E7 3F 5A A3 88 7A 31 E4 87 4F 42 8E AE DE"
+        "patched_hex": "EF E7 DD FC A9 D0 3D 6C 1A 8E E4 FB A9 FB 2D 01 3E E7 3F 5A A3 88 7A 31 E4 87 4F 42 8E AE DE",
+        "rewrite_runs": [
+          "「후ー, 이걸로 완벽해.",
+          " 마테리아는 원래대로!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2518,
+            "id": 1,
+            "before": [
+              16,
+              135,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2518,
+            "id": 1,
+            "before": [
+              16,
+              135,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2518,
+            "id": 1,
+            "before": [
+              16,
+              135,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -73,12 +191,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{CLOUD}\n「おい……マテリアの\n つけかたがメチャクチャだ」",
-      "baseline": "{CLOUD}\n「어이……마테리아\n 조합이 엉망이다」",
+      "baseline": "{CLOUD}\n「야……마테리아를\n 엉망으로 달아 놨잖아」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 3,
@@ -88,7 +206,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 71 6D D2 D2 7C 64 88 6A 7B E7 3F 63 51 4B 5F 0B 82 60 9E 4E 60 9E 1F DE",
-        "patched_hex": "EA E7 DD 09 6C D2 D2 5A A3 88 7A E7 3F C4 FC 8E 6C E4 FD 82 FA C6 6C 79 DE"
+        "patched_hex": "EA E7 DD 09 6C D2 D2 5A A3 88 7A E7 3F C4 FC 8E 6C E4 FD 82 FA C6 6C 79 DE",
+        "rewrite_runs": [
+          "「야……마테리아를",
+          " 엉망으로 달아 놨잖아」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -98,12 +220,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{TIFA}\n「ちょっと、なにコレ……\n マテリアのつけかた\n メチャクチャじゃない!」",
-      "baseline": "{TIFA}\n「잠깐,뭐야 이거……\n 마테리아 조합이\n 엉망진창이잖아!」",
+      "baseline": "{TIFA}\n「잠깐, 이게 뭐야……\n 마테리아를\n 엉망으로 달아 놨잖아!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 4,
@@ -113,7 +235,65 @@
           3
         ],
         "japanese_hex": "EC E7 DD 61 A3 9D 67 3D 73 75 52 8C D2 D2 E7 3F 7C 64 88 6A 7B 63 51 4B 5F E7 3F 82 60 9E 4E 60 9E 17 9F 73 6D AE DE",
-        "patched_hex": "EC E7 DD FB CA FA 33 3D 61 7F E4 6C 18 D2 D2 E7 3F 5A A3 88 7A E4 C4 FC 8E 6C E7 3F FD 82 FA C6 9D FC 1A 6C FB C8 7A AE DE"
+        "patched_hex": "EC E7 DD FB CA FA 33 3D 61 7F E4 6C 18 D2 D2 E7 3F 5A A3 88 7A E4 C4 FC 8E 6C E7 3F FD 82 FA C6 9D FC 1A 6C FB C8 7A AE DE",
+        "rewrite_runs": [
+          "「잠깐, 이게 뭐야……",
+          " 마테리아를",
+          " 엉망으로 달아 놨잖아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1682,
+            "id": 0,
+            "before": [
+              16,
+              16,
+              146,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1682,
+            "id": 0,
+            "before": [
+              16,
+              16,
+              146,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1682,
+            "id": 0,
+            "before": [
+              16,
+              16,
+              146,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -125,12 +305,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{CID}\n「なんだコリャ!?\n おい、マテリアのつけかた\n メチャクチャじゃねえよ!」",
-      "baseline": "{CID}\n「이게 뭐야!\n 어이,마테리아 조합이\n 엉망진창이잖아!」",
+      "baseline": "{CID}\n「이게 뭐야!?\n 야, 마테리아를\n 엉망으로 달아 놨잖아!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 5,
@@ -140,7 +320,65 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 73 99 1F 52 88 9E AE AF E7 3F 71 6D 3D 7C 64 88 6A 7B 63 51 4B 5F E7 3F 82 60 9E 4E 60 9E 17 9F 79 6F 95 AE DE",
-        "patched_hex": "F2 E7 DD 6C 1B E4 61 7F AE E7 3F 09 6C 3D 5A A3 88 7A E4 C4 FC 8E 6C E7 3F FD 82 FA C6 9D FC 1A 6C FB C8 7A AE DE"
+        "patched_hex": "F2 E7 DD 6C 1B E4 61 7F AE E7 3F 09 6C 3D 5A A3 88 7A E4 C4 FC 8E 6C E7 3F FD 82 FA C6 9D FC 1A 6C FB C8 7A AE DE",
+        "rewrite_runs": [
+          "「이게 뭐야!?",
+          " 야, 마테리아를",
+          " 엉망으로 달아 놨잖아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2036,
+            "id": 0,
+            "before": [
+              16,
+              16,
+              156,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2036,
+            "id": 0,
+            "before": [
+              16,
+              16,
+              156,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2036,
+            "id": 0,
+            "before": [
+              16,
+              16,
+              156,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -152,12 +390,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{YUFFIE}\n「あん?\n ああ、いいのいいの」{NEW}\n「こまかいこと\n いちいち気にしない!」",
-      "baseline": "{YUFFIE}\n「응?\n 아,괜찮아 괜찮아」{NEW}\n「사소한 건 일일히\n 신경쓰지 않는 거야!」",
+      "baseline": "{YUFFIE}\n「응?\n 아, 괜찮아 괜찮아」{NEW}\n「사소한 걸\n 일일이 신경 쓰지 마!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 6,
@@ -167,7 +405,13 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6B 99 AF E7 3F 6B 6B 3D 6D 6D 7B 6D 6D 7B DE E8 DD 53 7D 4B 6D 53 67 E7 3F 6D 61 6D 61 FA 3A 75 57 73 6D AE DE",
-        "patched_hex": "EF E7 DD FB BE AF E7 3F 7A 3D FA 21 FD 0E 7A E4 FA 21 FD 0E 7A DE E8 DD 6D 73 A6 E4 19 E4 90 90 AD E7 3F 77 FA 15 FB 7B 9B E4 7C 31 E4 18 7F AE DE"
+        "patched_hex": "EF E7 DD FB BE AF E7 3F 7A 3D FA 21 FD 0E 7A E4 FA 21 FD 0E 7A DE E8 DD 6D 73 A6 E4 19 E4 90 90 AD E7 3F 77 FA 15 FB 7B 9B E4 7C 31 E4 18 7F AE DE",
+        "rewrite_runs": [
+          "「응?",
+          " 아, 괜찮아 괜찮아」",
+          "「사소한 걸",
+          " 일일이 신경 쓰지 마!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -181,12 +425,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「ううん、いつものアタシなら\n あんなやつら、バシバシバシッ!!\n とかたづけちゃうんだけどさ」",
-      "baseline": "「으응,평소의 나라면\n 저런 녀석들,파바바밧!!\n 하고 정리해버렸겠지만 말야」",
+      "baseline": "「아니, 평소의 나라면\n 저런 녀석들은, 팍팍팍!!\n 하고 해치웠을 텐데 말이야」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 8,
@@ -196,7 +440,12 @@
           3
         ],
         "japanese_hex": "DD 69 69 99 3D 6D 63 85 7B 6A 5E 56 73 87 E7 3F 6B 99 73 91 63 87 3D 00 56 00 56 00 56 9C AE AE E7 3F 67 4B 5F 23 51 61 9F 69 99 1F 51 27 55 DE",
-        "patched_hex": "DD 0B FB BE 3D FC 7C 73 7B E4 28 A8 59 E7 3F 94 51 E4 2F 5B 4B 3D 08 A7 A7 FE 89 AE AE E7 3F A5 1E E4 96 88 01 40 FA A7 1D 9B 5C E4 26 7F DE"
+        "patched_hex": "DD 0B FB BE 3D FC 7C 73 7B E4 28 A8 59 E7 3F 94 51 E4 2F 5B 4B 3D 08 A7 A7 FE 89 AE AE E7 3F A5 1E E4 96 88 01 40 FA A7 1D 9B 5C E4 26 7F DE",
+        "rewrite_runs": [
+          "「아니, 평소의 나라면",
+          " 저런 녀석들은, 팍팍팍!!",
+          " 하고 해치웠을 텐데 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -208,12 +457,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D1-2": {
       "japanese": "「ホント、あのコルネオっての\n とんでもないやつだね」",
-      "baseline": "「진짜,그 콜네오라는 거\n 터무니 없는 녀석이였네」",
+      "baseline": "「진짜, 그 코르네오란 놈은\n 아주 못돼 먹었어」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 9,
@@ -222,7 +471,11 @@
           2
         ],
         "japanese_hex": "DD 48 98 66 3D 6B 7B 52 8A 78 70 9D 65 7B E7 3F 67 99 25 85 73 6D 91 63 1F 79 DE",
-        "patched_hex": "DD 9D FD 8E 3D 24 E4 FC 4D AA 83 A8 31 E4 18 E7 3F D9 80 32 E4 30 31 E4 2F 5B 6C FB 9F AA DE"
+        "patched_hex": "DD 9D FD 8E 3D 24 E4 FC 4D AA 83 A8 31 E4 18 E7 3F D9 80 32 E4 30 31 E4 2F 5B 6C FB 9F AA DE",
+        "rewrite_runs": [
+          "「진짜, 그 코르네오란 놈은",
+          " 아주 못돼 먹었어」"
+        ]
       },
       "parts": [
         "",
@@ -232,12 +485,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "「あれならアタシの親父のほうが\n ずっとマシだよ」",
-      "baseline": "「저거라면 우리 아빠 쪽이\n 훨씬 낫다고」",
+      "baseline": "「저런 인간보다는 우리 아빠가\n 훨씬 낫지」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 10,
@@ -247,7 +500,11 @@
           3
         ],
         "japanese_hex": "DD 6B 8D 73 87 6A 5E 56 7B FB C6 FB 48 7B 49 69 0B E7 3F 19 9D 67 7C 56 1F 95 DE",
-        "patched_hex": "DD 94 18 A8 59 E4 68 88 E4 7A FB 46 E4 FC 12 6C E7 3F FD C1 FD 7B E4 FB 6A 79 1E DE"
+        "patched_hex": "DD 94 18 A8 59 E4 68 88 E4 7A FB 46 E4 FC 12 6C E7 3F FD C1 FD 7B E4 FB 6A 79 1E DE",
+        "rewrite_runs": [
+          "「저런 인간보다는 우리 아빠가",
+          " 훨씬 낫지」"
+        ]
       },
       "parts": [
         "",
@@ -257,12 +514,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「そうそう、そう言えば\n あのタークスの連中\n けっこうイイところあるよね」",
-      "baseline": "「그래그래,그러고 보면\n 그 턱스 녀석들\n 꽤 좋은 점이 있었네」",
+      "baseline": "「맞다맞다, 그러고 보니\n 그 턱스 녀석들도\n 꽤 괜찮은 구석이 있더라」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 11,
@@ -272,7 +529,65 @@
           3
         ],
         "japanese_hex": "DD 5D 69 5D 69 3D 5D 69 FC 58 6F 01 E7 3F 6B 7B 5E D0 4E 58 7B FA 8F FB 9F E7 3F 51 9D 53 69 6C 6C 67 53 8F 6B 8B 95 79 DE",
-        "patched_hex": "DD 24 4F 24 4F 3D 24 50 1E E4 67 59 E7 3F 24 E4 FB 79 58 E4 2F 5B 4B E7 3F FD 15 E4 98 8A E4 FB D3 6C E4 91 81 AA DE"
+        "patched_hex": "DD 24 4F 24 4F 3D 24 50 1E E4 67 59 E7 3F 24 E4 FB 79 58 E4 2F 5B 4B E7 3F FD 15 E4 98 8A E4 FB D3 6C E4 91 81 AA DE",
+        "rewrite_runs": [
+          "「맞다맞다, 그러고 보니",
+          " 그 턱스 녀석들도",
+          " 꽤 괜찮은 구석이 있더라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2861,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              168,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2861,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              168,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2861,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              168,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -284,12 +599,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "「……って、ちょっと!!\n ま、待ってよ!」",
-      "baseline": "「……자,잠깐!!\n 기,기다려!」",
+      "baseline": "「……아니, 잠깐만!!\n 기, 기다려!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 13,
@@ -299,7 +614,64 @@
           3
         ],
         "japanese_hex": "DD D2 D2 9D 65 3D 61 A3 9D 67 AE AE E7 3F 7D 3D FC AD 9D 65 95 AE DE",
-        "patched_hex": "DD D2 D2 92 3D FB CA FA 33 AE AE E7 3F 71 3D 71 79 70 AE DE"
+        "patched_hex": "DD D2 D2 92 3D FB CA FA 33 AE AE E7 3F 71 3D 71 79 70 AE DE",
+        "rewrite_runs": [
+          "「……아니, 잠깐만!!",
+          " 기, 기다려!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2903,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              129,
+              41
+            ],
+            "after": [
+              134,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2903,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              129,
+              41
+            ],
+            "after": [
+              134,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2903,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              129,
+              41
+            ],
+            "after": [
+              134,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -309,12 +681,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{YUFFIE}\n「わ、わかったよ、ホラ\n これもアンタたちにあげちゃう!」",
-      "baseline": "{YUFFIE}\n「아,알았어,자,\n 이것도 줄테니까!」",
+      "baseline": "{YUFFIE}\n「아, 알았어, 자\n 이것도 너희한테 줄게!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 14,
@@ -324,7 +696,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD 97 3D 97 4B 9D 5F 95 3D 48 86 E7 3F 53 8D 85 6A 98 5E 5F 61 75 6B 11 61 9F 69 AE DE",
-        "patched_hex": "EF E7 DD 7A 3D E1 7E 09 3D 92 3D E7 3F 6C 1F 45 E4 FB E5 A3 32 27 AE DE"
+        "patched_hex": "EF E7 DD 7A 3D E1 7E 09 3D 92 3D E7 3F 6C 1F 45 E4 FB E5 A3 32 27 AE DE",
+        "rewrite_runs": [
+          "「아, 알았어, 자",
+          " 이것도 너희한테 줄게!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -334,12 +710,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「……いや、やっぱりやめとこ。\n あいつら、いっぱいマテリア\n 持ってるしな」",
-      "baseline": "「……아니,역시 그만두자.\n 저 녀석들,마테리아 가득\n 가지고 있으니」",
+      "baseline": "「……아니, 역시 그만두자.\n 쟤들은, 마테리아도 많이\n 가지고 있잖아」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 15,
@@ -349,7 +725,12 @@
           3
         ],
         "japanese_hex": "DD D2 D2 6D 91 3D 91 9D 2A 89 91 83 67 53 3E E7 3F 6B 6D 63 87 3D 6D 9D 2A 6D 7C 64 88 6A E7 3F FA 70 9D 65 8B 57 73 DE",
-        "patched_hex": "DD D2 D2 7A 32 3D FB 9A B0 E4 24 5C 49 92 3E E7 3F 94 E4 2F 5B 4B 3D 5A A3 88 7A E4 13 FA 7E E7 3F 13 9B 1E E4 91 0B 32 DE"
+        "patched_hex": "DD D2 D2 7A 32 3D FB 9A B0 E4 24 5C 49 92 3E E7 3F 94 E4 2F 5B 4B 3D 5A A3 88 7A E4 13 FA 7E E7 3F 13 9B 1E E4 91 0B 32 DE",
+        "rewrite_runs": [
+          "「……아니, 역시 그만두자.",
+          " 쟤들은, 마테리아도 많이",
+          " 가지고 있잖아」"
+        ]
       },
       "parts": [
         "",
@@ -361,12 +742,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{YUFFIE}\n「ホラ、見て見て!」",
-      "baseline": "{YUFFIE}\n「자,봐봐!」",
+      "baseline": "{YUFFIE}\n「자, 봐봐!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 16,
@@ -376,7 +757,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 48 86 3D FB CF 65 FB CF 65 AE DE",
-        "patched_hex": "EF E7 DD 92 3D 03 03 AE DE"
+        "patched_hex": "EF E7 DD 92 3D 03 03 AE DE",
+        "rewrite_runs": [
+          "「자, 봐봐!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -384,12 +768,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "          ジャジャーン!!\n『MPきゅうしゅう』のマテリアを手にいれたー!",
-      "baseline": "          짜쟌ー!!\n『MP 흡수』마테리아를 손에 넣었다ー!",
+      "baseline": "          짜자잔ー!!\n『MP 흡수』 마테리아를 손에 넣었다ー!",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 17,
@@ -399,7 +783,67 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 16 9E 16 9E D0 98 AE AE E7 B0 C0 C3 4D A1 69 57 A1 69 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F D0 AE",
-        "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FD 8E FE 14 D0 AE AE E7 FD C8 1C C3 E4 FC B4 BB FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 D0 AE"
+        "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FD 8E FE 14 D0 AE AE E7 FD C8 1C C3 E4 FC B4 BB FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 D0 AE",
+        "rewrite_runs": [
+          "          짜자잔ー!!",
+          "『MP 흡수』 마테리아를 손에 넣었다ー!"
+        ],
+        "preserve_latin": [
+          "MP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3021,
+            "id": 0,
+            "before": [
+              25,
+              10,
+              253,
+              25
+            ],
+            "after": [
+              253,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3021,
+            "id": 0,
+            "before": [
+              25,
+              10,
+              253,
+              25
+            ],
+            "after": [
+              253,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3021,
+            "id": 0,
+            "before": [
+              25,
+              10,
+              253,
+              25
+            ],
+            "after": [
+              253,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -411,12 +855,12 @@
       "latin": [
         "MP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "{YUFFIE}\n「あ〜もう、待ってよ〜!」{NEW}\n「誰が何と言おうと\n アタシはアンタたちに\n ついてくからね〜!」",
-      "baseline": "{YUFFIE}\n「아〜진짜,기다려〜!」{NEW}\n「누가 뭐라 하든 간에\n 너희들에게 따라붙어\n 갈 테니까〜!」",
+      "baseline": "{YUFFIE}\n「아~진짜, 기다려~!」{NEW}\n「누가 뭐라고 하든\n 난 너희를\n 따라갈 거니까~!」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 19,
@@ -426,7 +870,13 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6B D1 85 69 3D FC AD 9D 65 95 D1 AE DE E8 DD FB 94 0B FB 27 67 FC 58 71 69 67 E7 3F 6A 5E 56 41 6A 98 5E 5F 61 75 E7 3F 63 6D 65 4F 4B 87 79 D1 AE DE",
-        "patched_hex": "EF E7 DD 7A D1 9D FD 8E 3D 71 79 70 D1 AE DE E8 DD FA 58 13 E4 61 A8 E4 A5 4A E4 15 6E E7 3F 2D FC B6 4B 6E 1B E4 FA 85 A8 FB 3D 09 E7 3F 16 E4 A3 32 27 D1 AE DE"
+        "patched_hex": "EF E7 DD 7A D1 9D FD 8E 3D 71 79 70 D1 AE DE E8 DD FA 58 13 E4 61 A8 E4 A5 4A E4 15 6E E7 3F 2D FC B6 4B 6E 1B E4 FA 85 A8 FB 3D 09 E7 3F 16 E4 A3 32 27 D1 AE DE",
+        "rewrite_runs": [
+          "「아~진짜, 기다려~!」",
+          "「누가 뭐라고 하든",
+          " 난 너희를",
+          " 따라갈 거니까~!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -440,12 +890,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{YUFFIE}\n「……そんでもって\n つぎこそかならず……」",
-      "baseline": "{YUFFIE}\n「……그리고 나서\n 다음번에야말로……」",
+      "baseline": "{YUFFIE}\n「……그리고\n 다음번에야말로 반드시……」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 20,
@@ -455,7 +905,64 @@
           3
         ],
         "japanese_hex": "EF E7 DD D2 D2 5D 99 25 85 9D 65 E7 3F 63 0D 53 5D 4B 73 87 19 D2 D2 DE",
-        "patched_hex": "EF E7 DD D2 D2 24 88 1E E4 28 54 E7 3F 79 8C B1 6E 7F 26 8E D2 D2 DE"
+        "patched_hex": "EF E7 DD D2 D2 24 88 1E E4 28 54 E7 3F 79 8C B1 6E 7F 26 8E D2 D2 DE",
+        "rewrite_runs": [
+          "「……그리고",
+          " 다음번에야말로 반드시……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3584,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              149,
+              57
+            ],
+            "after": [
+              187,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3584,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              149,
+              57
+            ],
+            "after": [
+              187,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3584,
+            "id": 1,
+            "before": [
+              16,
+              150,
+              149,
+              57
+            ],
+            "after": [
+              187,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -465,12 +972,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "『MPきゅうしゅう』のマテリアを手にいれた!",
-      "baseline": "『MP 흡수』마테리아를 손에 넣었다!",
+      "baseline": "『MP 흡수』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 22,
@@ -480,7 +987,13 @@
           3
         ],
         "japanese_hex": "B0 C0 C3 4D A1 69 57 A1 69 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 1C C3 E4 FC B4 BB FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 1C C3 E4 FC B4 BB FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『MP 흡수』 마테리아를 손에 넣었다!"
+        ],
+        "preserve_latin": [
+          "MP"
+        ]
       },
       "parts": [
         "",
@@ -490,12 +1003,12 @@
       "latin": [
         "MP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D3": {
       "japanese": "{YUFFIE}の家",
-      "baseline": "{YUFFIE}의 집 ",
+      "baseline": "{YUFFIE}의 집",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 0,
@@ -503,7 +1016,10 @@
           3
         ],
         "japanese_hex": "EF 7B FC 18",
-        "patched_hex": "EF 7B E4 FC 0D E4"
+        "patched_hex": "EF 7B E4 FC 0D E4",
+        "rewrite_runs": [
+          "의 집"
+        ]
       },
       "parts": [
         "{YUFFIE}",
@@ -511,12 +1027,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D3": {
       "japanese": "「ホント、あのコルネオっての\n とんでもないやつだね」",
-      "baseline": "「진짜,그 콜네오라는 거\n 터무니 없는 녀석이었네」",
+      "baseline": "「진짜, 그 코르네오란 놈은\n 아주 못돼 먹었어」",
       "seed": {
         "field": "YUFY1.DAT",
         "string_id": 9,
@@ -524,7 +1040,11 @@
           3
         ],
         "japanese_hex": "DD 48 98 66 3D 6B 7B 52 8A 78 70 9D 65 7B E7 3F 67 99 25 85 73 6D 91 63 1F 79 DE",
-        "patched_hex": "DD 9D FD 8E 3D 24 E4 FC 4D AA 83 A8 31 E4 18 E7 3F D9 80 32 E4 30 31 E4 2F 5B 6C 81 AA DE"
+        "patched_hex": "DD 9D FD 8E 3D 24 E4 FC 4D AA 83 A8 31 E4 18 E7 3F D9 80 32 E4 30 31 E4 2F 5B 6C 81 AA DE",
+        "rewrite_runs": [
+          "「진짜, 그 코르네오란 놈은",
+          " 아주 못돼 먹었어」"
+        ]
       },
       "parts": [
         "",
@@ -534,8 +1054,353 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "007-D1": {
+      "japanese": "{YUFFIE}\n「いや〜、それにしても\n アブないところだったよね〜」",
+      "baseline": "{YUFFIE}\n「이야~, 그나저나\n 큰일 날 뻔했지~」",
+      "parts": [
+        "{YUFFIE}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 7,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EF E7 DD 6D 91 D1 3D 5D 8D 75 57 65 85 E7 3F 6A 04 73 6D 67 53 8F 1F 9D 5F 95 79 D1 DE",
+        "patched_hex": "EF E7 DD 6C 7F D1 3D 24 53 79 E4 FC 27 45 E7 3F 6A FC 96 0E 79 1E D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이야~, 그나저나",
+          " 큰일 날 뻔했지~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D2": {
+      "japanese": "{YUFFIE}\n「いや〜、それにしても\n アブないところだったよね〜」",
+      "baseline": "{YUFFIE}\n「이야~, 그나저나\n 큰일 날 뻔했지~」",
+      "parts": [
+        "{YUFFIE}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 7,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EF E7 DD 6D 91 D1 3D 5D 8D 75 57 65 85 E7 3F 6A 04 73 6D 67 53 8F 1F 9D 5F 95 79 D1 DE",
+        "patched_hex": "EF E7 DD 6C 7F D1 3D 24 53 79 E4 FC 27 45 E7 3F 6A FC 96 0E 79 1E D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이야~, 그나저나",
+          " 큰일 날 뻔했지~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D3": {
+      "japanese": "{YUFFIE}\n「いや〜、それにしても\n アブないところだったよね〜」",
+      "baseline": "{YUFFIE}\n「이야~, 그나저나\n 큰일 날 뻔했지~」",
+      "parts": [
+        "{YUFFIE}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 7,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EF E7 DD 6D 91 D1 3D 5D 8D 75 57 65 85 E7 3F 6A 04 73 6D 67 53 8F 1F 9D 5F 95 79 D1 DE",
+        "patched_hex": "EF E7 DD 6C 7F D1 3D 24 53 79 E4 FC 27 45 E7 3F 6A FC 96 0E 79 1E D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이야~, 그나저나",
+          " 큰일 날 뻔했지~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "012-D1": {
+      "japanese": "「ま、なにはともあれ\n マテリアはぶじに\n 戻ってきたし」{NEW}\n「さ、はりきってみんなで\n 旅をつづけ……」",
+      "baseline": "「뭐, 어쨌든\n 마테리아는 무사히\n 돌아왔으니까」{NEW}\n「자, 다 같이 힘내서\n 여행을 계속하……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 12,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 7D 3D 73 75 41 67 85 6B 8D E7 3F 7C 64 88 6A 41 05 17 75 E7 3F FC 53 9D 65 4D 5F 57 DE E8 DD 55 3D 41 89 4D 9D 65 7F 99 73 25 E7 3F FC D1 9B 63 23 51 D2 D2 DE",
+        "patched_hex": "DD 61 3D 6C FD 4D 75 E4 94 FD 4D 4A E7 3F 5A A3 88 7A 31 E4 80 6D AD E7 3F E5 7A FB AB 1E DE E8 DD 92 3D FC BB 8B E4 6F 09 E4 5E 49 E7 3F 82 2E 8B E4 FA 17 74 A5 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뭐, 어쨌든",
+          " 마테리아는 무사히",
+          " 돌아왔으니까」",
+          "「자, 다 같이 힘내서",
+          " 여행을 계속하……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "012-D2": {
+      "japanese": "「ま、なにはともあれ\n マテリアはぶじに\n 戻ってきたし」{NEW}\n「さ、はりきってみんなで\n 旅をつづけ……」",
+      "baseline": "「뭐, 어쨌든\n 마테리아는 무사히\n 돌아왔으니까」{NEW}\n「자, 다 같이 힘내서\n 여행을 계속하……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 12,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 7D 3D 73 75 41 67 85 6B 8D E7 3F 7C 64 88 6A 41 05 17 75 E7 3F FC 53 9D 65 4D 5F 57 DE E8 DD 55 3D 41 89 4D 9D 65 7F 99 73 25 E7 3F FC D1 9B 63 23 51 D2 D2 DE",
+        "patched_hex": "DD 61 3D 6C FD 4D 75 E4 94 FD 4D 4A E7 3F 5A A3 88 7A 31 E4 80 6D AD E7 3F E5 7A FB AB 1E DE E8 DD 92 3D FC BB 8B E4 6F 09 E4 5E 49 E7 3F 82 2E 8B E4 FA 17 74 A5 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뭐, 어쨌든",
+          " 마테리아는 무사히",
+          " 돌아왔으니까」",
+          "「자, 다 같이 힘내서",
+          " 여행을 계속하……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "012-D3": {
+      "japanese": "「ま、なにはともあれ\n マテリアはぶじに\n 戻ってきたし」{NEW}\n「さ、はりきってみんなで\n 旅をつづけ……」",
+      "baseline": "「뭐, 어쨌든\n 마테리아는 무사히\n 돌아왔으니까」{NEW}\n「자, 다 같이 힘내서\n 여행을 계속하……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 12,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 7D 3D 73 75 41 67 85 6B 8D E7 3F 7C 64 88 6A 41 05 17 75 E7 3F FC 53 9D 65 4D 5F 57 DE E8 DD 55 3D 41 89 4D 9D 65 7F 99 73 25 E7 3F FC D1 9B 63 23 51 D2 D2 DE",
+        "patched_hex": "DD 61 3D 6C FD 4D 75 E4 94 FD 4D 4A E7 3F 5A A3 88 7A 31 E4 80 6D AD E7 3F E5 7A FB AB 1E DE E8 DD 92 3D FC BB 8B E4 6F 09 E4 5E 49 E7 3F 82 2E 8B E4 FA 17 74 A5 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뭐, 어쨌든",
+          " 마테리아는 무사히",
+          " 돌아왔으니까」",
+          "「자, 다 같이 힘내서",
+          " 여행을 계속하……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3796,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D2": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 21,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3796,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D3": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "YUFY1.DAT",
+        "string_id": 21,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3796,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "おばあさんの家",
-      "baseline": "할머니의 집 ",
+      "baseline": "할머니의 집",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "71 01 6B 55 99 7B FC 18",
-        "patched_hex": "04 FA CE 32 7B E4 FC 0D E4"
+        "patched_hex": "04 FA CE 32 7B E4 FC 0D E4",
+        "rewrite_runs": [
+          "할머니의 집"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{CLOUD}\n「そうだな……」\n   やっぱりあとにしよう\n   ひと休みしよう",
-      "baseline": "{CLOUD}\n「그렇군……」\n   다음에\n   쉰다",
+      "baseline": "{CLOUD}\n「글쎄……」\n   나중에 쉬는 게 낫겠어\n   잠깐 쉬자",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 1,
@@ -35,7 +38,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 69 1F 73 D2 D2 DE E7 3F 3F 3F 91 9D 2A 89 6B 67 75 57 95 69 E7 3F 3F 3F 43 67 FC B9 7F 57 95 69",
-        "patched_hex": "EA E7 DD 24 53 23 D2 D2 DE E7 3F 3F 3F 79 8C 6E E7 3F 3F 3F FD 6F 79"
+        "patched_hex": "EA E7 DD 24 53 23 D2 D2 DE E7 3F 3F 3F 79 8C 6E E7 3F 3F 3F FD 6F 79",
+        "rewrite_runs": [
+          "「글쎄……」",
+          "   나중에 쉬는 게 낫겠어",
+          "   잠깐 쉬자"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1906,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              143,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1906,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              143,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1906,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              143,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -47,12 +108,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{CLOUD}\n「{TIFA}……」{NEW}\n「俺とセフィロスが\n ニブルヘイムに行ったとき\n {TIFA}はどこにいた?」",
-      "baseline": "{CLOUD}\n「{TIFA}……」{NEW}\n「나와 세피로스가\n 니블헤임에 왔을 때\n {TIFA}는 어디에 있었지?」",
+      "baseline": "{CLOUD}\n「{TIFA}……」{NEW}\n「나랑 세피로스가\n 니블헤임에 갔을 때\n {TIFA}는 어디에 있었지?」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 2,
@@ -62,7 +123,119 @@
           3
         ],
         "japanese_hex": "EA E7 DD EC D2 D2 DE E8 DD FC B1 67 5A 44 A6 8E 58 0B E7 3F 74 04 8A 46 6C 80 75 FA 7E 9D 5F 67 4D E7 3F EC 41 27 53 75 6D 5F AF DE",
-        "patched_hex": "EA E7 DD EC D2 D2 DE E8 DD 28 84 E4 72 76 8E 58 13 E7 3F 32 52 46 FB C1 6E E4 FB AB 8B E4 4D E7 3F EC 31 E4 09 FA 97 6E E4 91 81 9B AF DE"
+        "patched_hex": "EA E7 DD EC D2 D2 DE E8 DD 28 84 E4 72 76 8E 58 13 E7 3F 32 52 46 FB C1 6E E4 FB AB 8B E4 4D E7 3F EC 31 E4 09 FA 97 6E E4 91 81 9B AF DE",
+        "rewrite_runs": [
+          "「",
+          "……」",
+          "「나랑 세피로스가",
+          " 니블헤임에 갔을 때",
+          " ",
+          "는 어디에 있었지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2015,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2015,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2015,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2158,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2158,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2158,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -80,12 +253,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{CLOUD}\n「それ以外の時間だ」",
-      "baseline": "{CLOUD}\n「그 이외의 시간에 말이야」",
+      "baseline": "{CLOUD}\n「그때 말고 나머지 시간 말이야」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 3,
@@ -95,7 +268,114 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 8D FB 99 FB 9A 7B FA AB FB 1D 1F DE",
-        "patched_hex": "EA E7 DD 24 E4 6C FB AE 7B E4 B0 15 6E E4 26 6C 7F DE"
+        "patched_hex": "EA E7 DD 24 E4 6C FB AE 7B E4 B0 15 6E E4 26 6C 7F DE",
+        "rewrite_runs": [
+          "「그때 말고 나머지 시간 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2034,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              169,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2034,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              169,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2034,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              169,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2177,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              136,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2177,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              136,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2177,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              136,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -103,12 +383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「う〜ん……」\n   ひと休みしよう\n   休んでいられない",
-      "baseline": "「으〜음……」\n   한숨 쉰다\n   쉴수없어",
+      "baseline": "「으~음……」\n   잠깐 쉬자\n   쉬고 있을 수는 없어",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 4,
@@ -118,7 +398,116 @@
           3
         ],
         "japanese_hex": "DD 69 D1 99 D2 D2 DE E7 3F 3F 3F 43 67 FC B9 7F 57 95 69 E7 3F 3F 3F FC B9 99 25 6D 87 8D 73 6D",
-        "patched_hex": "DD 0B D1 8C D2 D2 DE E7 3F 3F 3F A6 FB 62 E4 FD 6F 79 E7 3F 3F 3F FD 70 BB 30 09"
+        "patched_hex": "DD 0B D1 8C D2 D2 DE E7 3F 3F 3F A6 FB 62 E4 FD 6F 79 E7 3F 3F 3F FD 70 BB 30 09",
+        "rewrite_runs": [
+          "「으~음……」",
+          "   잠깐 쉬자",
+          "   쉬고 있을 수는 없어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1412,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              57
+            ],
+            "after": [
+              145,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1412,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              57
+            ],
+            "after": [
+              145,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1412,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              57
+            ],
+            "after": [
+              145,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2060,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              57
+            ],
+            "after": [
+              145,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2060,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              57
+            ],
+            "after": [
+              145,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2060,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              57
+            ],
+            "after": [
+              145,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -130,12 +519,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{TIFA}\n「休んでく?」",
-      "baseline": "{TIFA}\n「쉬고 갈까?」",
+      "baseline": "{TIFA}\n「쉬고 갈래?」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 5,
@@ -145,7 +534,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FC B9 99 25 4F AF DE",
-        "patched_hex": "EC E7 DD FB 69 1E E4 16 27 AF DE"
+        "patched_hex": "EC E7 DD FB 69 1E E4 16 27 AF DE",
+        "rewrite_runs": [
+          "「쉬고 갈래?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -153,12 +545,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{TIFA}\n「{CLOUD}、ちょっと来て。\n みんなそろってるわ」",
-      "baseline": "{TIFA}\n「{CLOUD},이리로 와봐.\n 모두 모여있어」",
+      "baseline": "{TIFA}\n「{CLOUD}, 잠깐 와 봐.\n 다들 모여 있어」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 6,
@@ -168,7 +560,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA 3D 61 A3 9D 67 FC 87 65 3E E7 3F 7F 99 73 5D 8F 9D 65 8B 97 DE",
-        "patched_hex": "EC E7 DD EA 3D 6C 88 8E E4 84 03 3E E7 3F 5E 49 E4 5E 82 91 09 DE"
+        "patched_hex": "EC E7 DD EA 3D 6C 88 8E E4 84 03 3E E7 3F 5E 49 E4 5E 82 91 09 DE",
+        "rewrite_runs": [
+          "「",
+          ", 잠깐 와 봐.",
+          " 다들 모여 있어」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -180,7 +577,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
@@ -195,7 +592,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 FB 03 9D 5F 25 57 A3 AF DE",
-        "patched_hex": "EC E7 DD D2 D2 5C FA 45 FB C8 7A AF DE"
+        "patched_hex": "EC E7 DD D2 D2 5C FA 45 FB C8 7A AF DE",
+        "rewrite_runs": [
+          "「……만났잖아?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -203,12 +603,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{TIFA}\n「う〜ん……5年前なのよ。\n 覚えてないわ」{NEW}\n「ね、それより外の様子が変なの。\n 早く来て、{CLOUD}」",
-      "baseline": "{TIFA}\n「으응〜……5년 전이라구.\n 기억이 잘 안나는걸」{NEW}\n「저기,그것보다 바깥이 이상해.\n 얼른 와봐,{CLOUD}」",
+      "baseline": "{TIFA}\n「으~음……5년 전 일이잖아.\n 기억이 안 나」{NEW}\n「있잖아, 그보다 밖이 이상해.\n 얼른 와 봐, {CLOUD}」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 8,
@@ -218,7 +618,14 @@
           3
         ],
         "japanese_hex": "EC E7 DD 69 D1 99 D2 D2 38 FC AC FA 83 73 7B 95 3E E7 3F FA 86 6F 65 73 6D 97 DE E8 DD 79 3D 5D 8D 95 89 FB 9A 7B FB 22 FB 0D 0B FA 7A 73 7B 3E E7 3F FC 96 4F FC 87 65 3D EA DE",
-        "patched_hex": "EC E7 DD 0B FB BE D1 D2 D2 38 FA 50 E4 95 6C A8 22 3E E7 3F 71 FB 8F 6C E4 FB C9 E4 8D 28 31 1A DE E8 DD 94 71 3D 24 1F 67 79 E4 A7 FA 34 6C E4 6C 0A 01 3E E7 3F FB 92 FA B9 E4 84 03 3D EA DE"
+        "patched_hex": "EC E7 DD 0B FB BE D1 D2 D2 38 FA 50 E4 95 6C A8 22 3E E7 3F 71 FB 8F 6C E4 FB C9 E4 8D 28 31 1A DE E8 DD 94 71 3D 24 1F 67 79 E4 A7 FA 34 6C E4 6C 0A 01 3E E7 3F FB 92 FA B9 E4 84 03 3D EA DE",
+        "rewrite_runs": [
+          "「으~음……5년 전 일이잖아.",
+          " 기억이 안 나」",
+          "「있잖아, 그보다 밖이 이상해.",
+          " 얼른 와 봐, ",
+          "」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -234,12 +641,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "{AERITH}\n「休もっか?」",
-      "baseline": "{AERITH}\n「쉴까?」",
+      "baseline": "{AERITH}\n「좀 쉴까?」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 9,
@@ -249,7 +656,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD FC B9 85 9D 4B AF DE",
-        "patched_hex": "ED E7 DD FD 70 27 AF DE"
+        "patched_hex": "ED E7 DD FD 70 27 AF DE",
+        "rewrite_runs": [
+          "「좀 쉴까?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -257,12 +667,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{BARRET}\n「ちょっとばかり\n くつろがせてもらおうぜ!」",
-      "baseline": "{BARRET}\n「조금만\n 편하게 푹 쉬자고!」",
+      "baseline": "{BARRET}\n「잠깐\n 편히 쉬었다 가자고!」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 11,
@@ -272,7 +682,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 61 A3 9D 67 01 4B 89 E7 3F 4F 63 8F 0B 5B 65 85 87 71 69 1B AE DE",
-        "patched_hex": "EB E7 DD C4 25 5C E7 3F FC 7B A5 1B E4 FD B8 E4 FB 69 92 1E AE DE"
+        "patched_hex": "EB E7 DD C4 25 5C E7 3F FC 7B A5 1B E4 FD B8 E4 FB 69 92 1E AE DE",
+        "rewrite_runs": [
+          "「잠깐",
+          " 편히 쉬었다 가자고!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -282,7 +696,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
@@ -297,7 +711,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD FC B9 81 7B 4B AF DE",
-        "patched_hex": "EE E7 DD FD 70 E4 19 13 AF DE"
+        "patched_hex": "EE E7 DD FD 70 E4 19 13 AF DE",
+        "rewrite_runs": [
+          "「쉴 건가?」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -305,12 +722,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{YUFFIE}\n「お休みかい?」",
-      "baseline": "{YUFFIE}\n「쉴 거야?」",
+      "baseline": "{YUFFIE}\n「쉬는 거야?」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 13,
@@ -320,7 +737,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 71 FC B9 7F 4B 6D AF DE",
-        "patched_hex": "EF E7 DD FD 70 E4 18 7F AF DE"
+        "patched_hex": "EF E7 DD FD 70 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「쉬는 거야?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -328,12 +748,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "「話は聞いたよ。\n プリシラが世話になったね」",
-      "baseline": "「이야기는 다 들었네.\n 프리실라가 신세를 졌다지」",
+      "baseline": "「이야기는 들었네.\n 프리실라가 신세를 졌구먼」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 14,
@@ -343,7 +763,64 @@
           3
         ],
         "japanese_hex": "DD FC 9B 41 FC 86 6D 5F 95 3E E7 3F 2D 88 56 86 0B FA 58 FC 9B 75 73 9D 5F 79 DE",
-        "patched_hex": "DD 6C 7F 71 31 E4 79 E4 4B 81 AA 3E E7 3F A4 88 78 A8 13 E4 77 72 0D E4 FB DA 79 9B DE"
+        "patched_hex": "DD 6C 7F 71 31 E4 79 E4 4B 81 AA 3E E7 3F A4 88 78 A8 13 E4 77 72 0D E4 FB DA 79 9B DE",
+        "rewrite_runs": [
+          "「이야기는 들었네.",
+          " 프리실라가 신세를 졌구먼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2607,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              41
+            ],
+            "after": [
+              179,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2607,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              41
+            ],
+            "after": [
+              179,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2607,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              41
+            ],
+            "after": [
+              179,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -353,12 +830,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「あんたたちもつかれただろ?\n 休むんならここをつかっておくれ」",
-      "baseline": "「자네들도 지쳤을 테니,\n 쉬려면 여기서 편히 쉬시구려」",
+      "baseline": "「자네들도 지쳤겠지?\n 쉬려거든 여기를 쓰게나」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 15,
@@ -368,7 +845,11 @@
           3
         ],
         "japanese_hex": "DD 6B 99 5F 5F 61 85 63 4B 8D 5F 1F 8F AF E7 3F FC B9 81 99 73 87 53 53 9B 63 4B 9D 65 71 4F 8D DE",
-        "patched_hex": "DD 92 AA 4B 45 E4 9B FD A1 8B E4 A3 32 3D E7 3F FB 69 70 59 E4 82 71 54 E4 FC 7B AD E4 FB 69 B0 22 70 DE"
+        "patched_hex": "DD 92 AA 4B 45 E4 9B FD A1 8B E4 A3 32 3D E7 3F FB 69 70 59 E4 82 71 54 E4 FC 7B AD E4 FB 69 B0 22 70 DE",
+        "rewrite_runs": [
+          "「자네들도 지쳤겠지?",
+          " 쉬려거든 여기를 쓰게나」"
+        ]
       },
       "parts": [
         "",
@@ -378,12 +859,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "「ゆっくりしていっておくれ」",
-      "baseline": "「푹 쉬어두시구려」",
+      "baseline": "「푹 쉬었다 가게나」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 16,
@@ -393,7 +874,10 @@
           3
         ],
         "japanese_hex": "DD 93 9D 4F 89 57 65 6D 9D 65 71 4F 8D DE",
-        "patched_hex": "DD FD B8 E4 FB 69 09 49 B0 22 70 DE"
+        "patched_hex": "DD FD B8 E4 FB 69 09 49 B0 22 70 DE",
+        "rewrite_runs": [
+          "「푹 쉬었다 가게나」"
+        ]
       },
       "parts": [
         "",
@@ -401,12 +885,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「また、あんたか?」",
-      "baseline": "「또,너인가」",
+      "baseline": "「또, 너야?」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 18,
@@ -416,7 +900,10 @@
           3
         ],
         "japanese_hex": "DD 7D 5F 3D 6B 99 5F 4B AF DE",
-        "patched_hex": "DD FA 8E 3D 2D 8F 13 DE"
+        "patched_hex": "DD FA 8E 3D 2D 8F 13 DE",
+        "rewrite_runs": [
+          "「또, 너야?」"
+        ]
       },
       "parts": [
         "",
@@ -424,12 +911,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "「……あんた誰だ?」",
-      "baseline": "「……넌 대체 누구지?」",
+      "baseline": "「……넌 누구지?」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 19,
@@ -439,7 +926,10 @@
           3
         ],
         "japanese_hex": "DD D2 D2 6B 99 5F FB 94 1F AF DE",
-        "patched_hex": "DD D2 D2 FA 4D E4 42 BD E4 FA 58 22 9B AF DE"
+        "patched_hex": "DD D2 D2 FA 4D E4 42 BD E4 FA 58 22 9B AF DE",
+        "rewrite_runs": [
+          "「……넌 누구지?」"
+        ]
       },
       "parts": [
         "",
@@ -447,7 +937,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
@@ -462,7 +952,10 @@
           3
         ],
         "japanese_hex": "DD 38 FC AC FA 83 D2 D2 74 04 8A 46 6C 80 AF DE",
-        "patched_hex": "DD 38 FA 50 E4 95 D2 D2 32 52 46 FB C1 AF DE"
+        "patched_hex": "DD 38 FA 50 E4 95 D2 D2 32 52 46 FB C1 AF DE",
+        "rewrite_runs": [
+          "「5년 전……니블헤임?」"
+        ]
       },
       "parts": [
         "",
@@ -470,7 +963,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
@@ -485,7 +978,10 @@
           3
         ],
         "japanese_hex": "DD 6B 6B D2 D2 71 27 8F 6D 5F 73 DE",
-        "patched_hex": "DD 24 4F D2 D2 FA 54 FD 4B 81 09 DE"
+        "patched_hex": "DD 24 4F D2 D2 FA 54 FD 4B 81 09 DE",
+        "rewrite_runs": [
+          "「그래……놀랐었어」"
+        ]
       },
       "parts": [
         "",
@@ -493,7 +989,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
@@ -508,7 +1004,10 @@
           3
         ],
         "japanese_hex": "DD D2 D2 55 6B 73 DE",
-        "patched_hex": "DD D2 D2 FA 2D FD 75 DE"
+        "patched_hex": "DD D2 D2 FA 2D FD 75 DE",
+        "rewrite_runs": [
+          "「……글쎄」"
+        ]
       },
       "parts": [
         "",
@@ -516,12 +1015,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "「……そうだな」",
-      "baseline": "「……그렇군」",
+      "baseline": "「……그랬지」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 27,
@@ -531,7 +1030,10 @@
           3
         ],
         "japanese_hex": "DD D2 D2 5D 69 1F 73 DE",
-        "patched_hex": "DD D2 D2 24 53 23 DE"
+        "patched_hex": "DD D2 D2 24 53 23 DE",
+        "rewrite_runs": [
+          "「……그랬지」"
+        ]
       },
       "parts": [
         "",
@@ -539,12 +1041,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "「……わからない。\n はっきり覚えてないから……」",
-      "baseline": "「……모르겠어.\n 확실히 기억나지 않아……」",
+      "baseline": "「……모르겠어.\n 또렷하게 기억이 나지 않아서……」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 29,
@@ -554,7 +1056,64 @@
           3
         ],
         "japanese_hex": "DD D2 D2 97 4B 87 73 6D 3E E7 3F 41 9D 4D 89 FA 86 6F 65 73 6D 4B 87 D2 D2 DE",
-        "patched_hex": "DD D2 D2 5E 97 1D 09 3E E7 3F FC A2 78 AD E4 71 FB 8F 28 9B E4 7C 7A D2 D2 DE"
+        "patched_hex": "DD D2 D2 5E 97 1D 09 3E E7 3F FC A2 78 AD E4 71 FB 8F 28 9B E4 7C 7A D2 D2 DE",
+        "rewrite_runs": [
+          "「……모르겠어.",
+          " 또렷하게 기억이 나지 않아서……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1745,
+            "id": 2,
+            "before": [
+              80,
+              100,
+              177,
+              41
+            ],
+            "after": [
+              220,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1745,
+            "id": 2,
+            "before": [
+              80,
+              100,
+              177,
+              41
+            ],
+            "after": [
+              220,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1745,
+            "id": 2,
+            "before": [
+              80,
+              100,
+              177,
+              41
+            ],
+            "after": [
+              220,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -564,7 +1123,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
@@ -579,7 +1138,10 @@
           3
         ],
         "japanese_hex": "DD D2 D2 6B 6B DE",
-        "patched_hex": "DD D2 D2 24 4F DE"
+        "patched_hex": "DD D2 D2 24 4F DE",
+        "rewrite_runs": [
+          "「……그래」"
+        ]
       },
       "parts": [
         "",
@@ -587,12 +1149,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "「ねえ、起きて。\n 起きてったら、{CLOUD}!」",
-      "baseline": "「저기,일어나.\n 일어나라니깐,{CLOUD}!」",
+      "baseline": "「자, 일어나.\n 일어나라니까, {CLOUD}!」",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 33,
@@ -602,7 +1164,65 @@
           3
         ],
         "japanese_hex": "DD 79 6F 3D FC 2E 4D 65 3E E7 3F FC 2E 4D 65 9D 5F 87 3D EA AE DE",
-        "patched_hex": "DD 94 71 3D 90 09 28 3E E7 3F 90 09 28 A8 32 FA 33 3D EA AE DE"
+        "patched_hex": "DD 94 71 3D 90 09 28 3E E7 3F 90 09 28 A8 32 FA 33 3D EA AE DE",
+        "rewrite_runs": [
+          "「자, 일어나.",
+          " 일어나라니까, ",
+          "!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1817,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              192,
+              41
+            ],
+            "after": [
+              208,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1817,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              192,
+              41
+            ],
+            "after": [
+              208,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1817,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              192,
+              41
+            ],
+            "after": [
+              208,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -614,12 +1234,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "おばあさんの家",
-      "baseline": "할머니의 집    ",
+      "baseline": "할머니의 집",
       "seed": {
         "field": "JUMIN.DAT",
         "string_id": 0,
@@ -628,7 +1248,10 @@
           3
         ],
         "japanese_hex": "71 01 6B 55 99 7B FC 18",
-        "patched_hex": "04 FA CE 32 7B E4 FC 0D E4 E4 E4 E4"
+        "patched_hex": "04 FA CE 32 7B E4 FC 0D E4 E4 E4 E4",
+        "rewrite_runs": [
+          "할머니의 집"
+        ]
       },
       "parts": [
         "",
@@ -636,8 +1259,893 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "017-D1": {
+      "japanese": "{GRAY}『……そういえば』{GRAY}",
+      "baseline": "{GRAY}『……그러고 보니』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 17,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE D2 B0 D2 D2 5D 69 6D 6F 01 B1 FE D2",
+        "patched_hex": "FE D2 DD D2 D2 24 50 1E E4 67 59 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『……그러고 보니』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1574,
+            "id": 1,
+            "before": [
+              91,
+              100,
+              122,
+              25
+            ],
+            "after": [
+              124,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D2": {
+      "japanese": "{GRAY}『……そういえば』{GRAY}",
+      "baseline": "{GRAY}『……그러고 보니』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 17,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE D2 B0 D2 D2 5D 69 6D 6F 01 B1 FE D2",
+        "patched_hex": "FE D2 DD D2 D2 24 50 1E E4 67 59 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『……그러고 보니』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1574,
+            "id": 1,
+            "before": [
+              91,
+              100,
+              122,
+              25
+            ],
+            "after": [
+              124,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D3": {
+      "japanese": "{GRAY}『……そういえば』{GRAY}",
+      "baseline": "{GRAY}『……그러고 보니』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 17,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE D2 B0 D2 D2 5D 69 6D 6F 01 B1 FE D2",
+        "patched_hex": "FE D2 DD D2 D2 24 50 1E E4 67 59 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『……그러고 보니』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1574,
+            "id": 1,
+            "before": [
+              91,
+              100,
+              122,
+              25
+            ],
+            "after": [
+              124,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D1": {
+      "japanese": "{GRAY}『……そのうちわかるさ。\n ……それより5年前』{GRAY}",
+      "baseline": "{GRAY}『……차차 알게 될 거야.\n ……그보다 5년 전』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 20,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE D2 B0 D2 D2 5D 7B 69 61 97 4B 8B 55 3E E7 3F D2 D2 5D 8D 95 89 38 FC AC FA 83 B1 FE D2",
+        "patched_hex": "FE D2 DD D2 D2 FD 13 E4 E1 1B E4 FA 77 E4 18 7F 3E E7 3F D2 D2 24 67 79 E4 38 FA 50 E4 95 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『……차차 알게 될 거야.",
+          " ……그보다 5년 전』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1616,
+            "id": 1,
+            "before": [
+              86,
+              90,
+              150,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D2": {
+      "japanese": "{GRAY}『……そのうちわかるさ。\n ……それより5年前』{GRAY}",
+      "baseline": "{GRAY}『……차차 알게 될 거야.\n ……그보다 5년 전』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 20,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE D2 B0 D2 D2 5D 7B 69 61 97 4B 8B 55 3E E7 3F D2 D2 5D 8D 95 89 38 FC AC FA 83 B1 FE D2",
+        "patched_hex": "FE D2 DD D2 D2 FD 13 E4 E1 1B E4 FA 77 E4 18 7F 3E E7 3F D2 D2 24 67 79 E4 38 FA 50 E4 95 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『……차차 알게 될 거야.",
+          " ……그보다 5년 전』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1616,
+            "id": 1,
+            "before": [
+              86,
+              90,
+              150,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D3": {
+      "japanese": "{GRAY}『……そのうちわかるさ。\n ……それより5年前』{GRAY}",
+      "baseline": "{GRAY}『……차차 알게 될 거야.\n ……그보다 5년 전』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 20,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE D2 B0 D2 D2 5D 7B 69 61 97 4B 8B 55 3E E7 3F D2 D2 5D 8D 95 89 38 FC AC FA 83 B1 FE D2",
+        "patched_hex": "FE D2 DD D2 D2 FD 13 E4 E1 1B E4 FA 77 E4 18 7F 3E E7 3F D2 D2 24 67 79 E4 38 FA 50 E4 95 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『……차차 알게 될 거야.",
+          " ……그보다 5년 전』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1616,
+            "id": 1,
+            "before": [
+              86,
+              90,
+              150,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D1": {
+      "japanese": "{GRAY}『あのとき……ニブル山へ行ったとき\n {TIFA}がガイドだったよな』{GRAY}",
+      "baseline": "{GRAY}『그때……니블산에 갔을 때\n {TIFA}가 가이드였지』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{TIFA}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 22,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE D2 B0 6B 7B 67 4D D2 D2 74 04 8A FA 56 47 FA 7E 9D 5F 67 4D E7 3F EC 0B 0A 6C 26 1F 9D 5F 95 73 B1 FE D2",
+        "patched_hex": "FE D2 DD 24 4D 6E D2 D2 32 52 FB 48 6E E4 FA 05 8B E4 4D 6E E7 3F EC 13 E4 13 6C 02 FB 9F 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『그때……니블산에 갔을 때",
+          " ",
+          "가 가이드였지』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D2": {
+      "japanese": "{GRAY}『あのとき……ニブル山へ行ったとき\n {TIFA}がガイドだったよな』{GRAY}",
+      "baseline": "{GRAY}『그때……니블산에 갔을 때\n {TIFA}가 가이드였지』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{TIFA}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 22,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE D2 B0 6B 7B 67 4D D2 D2 74 04 8A FA 56 47 FA 7E 9D 5F 67 4D E7 3F EC 0B 0A 6C 26 1F 9D 5F 95 73 B1 FE D2",
+        "patched_hex": "FE D2 DD 24 4D 6E D2 D2 32 52 FB 48 6E E4 FA 05 8B E4 4D 6E E7 3F EC 13 E4 13 6C 02 FB 9F 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『그때……니블산에 갔을 때",
+          " ",
+          "가 가이드였지』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D3": {
+      "japanese": "{GRAY}『あのとき……ニブル山へ行ったとき\n {TIFA}がガイドだったよな』{GRAY}",
+      "baseline": "{GRAY}『그때……니블산에 갔을 때\n {TIFA}가 가이드였지』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{TIFA}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 22,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE D2 B0 6B 7B 67 4D D2 D2 74 04 8A FA 56 47 FA 7E 9D 5F 67 4D E7 3F EC 0B 0A 6C 26 1F 9D 5F 95 73 B1 FE D2",
+        "patched_hex": "FE D2 DD 24 4D 6E D2 D2 32 52 FB 48 6E E4 FA 05 8B E4 4D 6E E7 3F EC 13 E4 13 6C 02 FB 9F 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『그때……니블산에 갔을 때",
+          " ",
+          "가 가이드였지』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D1": {
+      "japanese": " {GRAY}『でも、それ以外、{TIFA}は\n  どこにいたんだろう?』{GRAY}",
+      "baseline": " {GRAY}『하지만, 그때 말고, {TIFA}는\n  어디에 있었을까?』{GRAY}",
+      "parts": [
+        "",
+        null,
+        "{GRAY}",
+        null,
+        "{TIFA}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 24,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F FE D2 B0 25 85 3D 5D 8D FB 99 FB 9A 3D EC 41 E7 3F 3F 27 53 75 6D 5F 99 1F 8F 69 AF B1 FE D2",
+        "patched_hex": "3F FE D2 DD A5 9B 5C 3D 24 E4 FB AE 6E 3D EC 31 E7 3F 3F 09 FA 97 6E E4 91 81 8B 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " ",
+          "『하지만, 그때 말고, ",
+          "는",
+          "  어디에 있었을까?』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1674,
+            "id": 1,
+            "before": [
+              65,
+              100,
+              213,
+              41
+            ],
+            "after": [
+              240,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D2": {
+      "japanese": " {GRAY}『でも、それ以外、{TIFA}は\n  どこにいたんだろう?』{GRAY}",
+      "baseline": " {GRAY}『하지만, 그때 말고, {TIFA}는\n  어디에 있었을까?』{GRAY}",
+      "parts": [
+        "",
+        null,
+        "{GRAY}",
+        null,
+        "{TIFA}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 24,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "3F FE D2 B0 25 85 3D 5D 8D FB 99 FB 9A 3D EC 41 E7 3F 3F 27 53 75 6D 5F 99 1F 8F 69 AF B1 FE D2",
+        "patched_hex": "3F FE D2 DD A5 9B 5C 3D 24 E4 6C FB AE 6E 3D EC 31 E7 3F 3F 09 FA 97 6E E4 91 81 8B 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " ",
+          "『하지만, 그때 말고, ",
+          "는",
+          "  어디에 있었을까?』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1674,
+            "id": 1,
+            "before": [
+              65,
+              100,
+              213,
+              41
+            ],
+            "after": [
+              240,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D3": {
+      "japanese": " {GRAY}『でも、それ以外、{TIFA}は\n  どこにいたんだろう?』{GRAY}",
+      "baseline": " {GRAY}『하지만, 그때 말고, {TIFA}는\n  어디에 있었을까?』{GRAY}",
+      "parts": [
+        "",
+        null,
+        "{GRAY}",
+        null,
+        "{TIFA}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 24,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "3F FE D2 B0 25 85 3D 5D 8D FB 99 FB 9A 3D EC 41 E7 3F 3F 27 53 75 6D 5F 99 1F 8F 69 AF B1 FE D2",
+        "patched_hex": "3F FE D2 DD A5 9B 5C 3D 24 E4 6C FB AE 6E 3D EC 31 E7 3F 3F 09 FA 97 6E E4 91 81 8B 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " ",
+          "『하지만, 그때 말고, ",
+          "는",
+          "  어디에 있었을까?』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1674,
+            "id": 1,
+            "before": [
+              65,
+              100,
+              213,
+              41
+            ],
+            "after": [
+              240,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D1": {
+      "japanese": "{GRAY}『せっかく久しぶりに\n 会えるチャンスだったのに』{GRAY}",
+      "baseline": "{GRAY}『오랜만에 만날\n 좋은 기회였는데』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 26,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE D2 B0 5B 9D 4B 4F FC 22 57 05 89 75 E7 3F FB 03 6F 8B 60 9E 98 58 1F 9D 5F 7B 75 B1 FE D2",
+        "patched_hex": "FE D2 DD FA 0F 68 E4 83 FA 71 5C 6E E4 5C FA 42 E4 BB E7 3F 91 81 75 E4 71 FC A6 FB 9F 31 44 E4 26 6C 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『오랜만에 만날",
+          " 좋은 기회였는데』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D2": {
+      "japanese": "{GRAY}『せっかく久しぶりに\n 会えるチャンスだったのに』{GRAY}",
+      "baseline": "{GRAY}『오랜만에 만날\n 좋은 기회였는데』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 26,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE D2 B0 5B 9D 4B 4F FC 22 57 05 89 75 E7 3F FB 03 6F 8B 60 9E 98 58 1F 9D 5F 7B 75 B1 FE D2",
+        "patched_hex": "FE D2 DD FA 0F 68 E4 83 FA 71 5C 6E E4 5C FA 42 E4 BB E7 3F 91 81 75 E4 FC 15 58 FB 9F 31 44 E4 26 6C 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『오랜만에 만날",
+          " 좋은 기회였는데』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D3": {
+      "japanese": "{GRAY}『せっかく久しぶりに\n 会えるチャンスだったのに』{GRAY}",
+      "baseline": "{GRAY}『오랜만에 만날\n 좋은 기회였는데』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 26,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE D2 B0 5B 9D 4B 4F FC 22 57 05 89 75 E7 3F FB 03 6F 8B 60 9E 98 58 1F 9D 5F 7B 75 B1 FE D2",
+        "patched_hex": "FE D2 DD FA 0F 68 E4 83 FA 71 5C 6E E4 5C FA 42 E4 BB E7 3F 91 81 75 E4 FC 15 58 FB 9F 31 44 E4 26 6C 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『오랜만에 만날",
+          " 좋은 기회였는데』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D1": {
+      "japanese": "{GRAY}『どうして二人きりで\n 会えなかったんだろう?』{GRAY}",
+      "baseline": "{GRAY}『왜 단둘이\n 만나지 못했던 걸까?』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 28,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE D2 B0 27 69 57 65 FD CD FB 91 4D 89 25 E7 3F FB 03 6F 73 4B 9D 5F 99 1F 8F 69 AF B1 FE D2",
+        "patched_hex": "FE D2 DD FB AD E4 FA 65 FA 79 6C 54 5C E7 3F 5C 28 9B E4 7C 7E 8B 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『왜 단둘이",
+          " 만나지 못했던 걸까?』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D2": {
+      "japanese": "{GRAY}『どうして二人きりで\n 会えなかったんだろう?』{GRAY}",
+      "baseline": "{GRAY}『왜 단둘이\n 만나지 못했던 걸까?』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 28,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE D2 B0 27 69 57 65 FD CD FB 91 4D 89 25 E7 3F FB 03 6F 73 4B 9D 5F 99 1F 8F 69 AF B1 FE D2",
+        "patched_hex": "FE D2 DD 09 FC 11 54 E4 FA 79 6C 54 5C E7 3F 5C 28 9B E4 7C 7E 8B 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『왜 단둘이",
+          " 만나지 못했던 걸까?』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D3": {
+      "japanese": "{GRAY}『どうして二人きりで\n 会えなかったんだろう?』{GRAY}",
+      "baseline": "{GRAY}『왜 단둘이\n 만나지 못했던 걸까?』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "\n",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 28,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE D2 B0 27 69 57 65 FD CD FB 91 4D 89 25 E7 3F FB 03 6F 73 4B 9D 5F 99 1F 8F 69 AF B1 FE D2",
+        "patched_hex": "FE D2 DD 09 FC 11 54 E4 FA 79 6C 54 5C E7 3F 5C 28 9B E4 7C 7E 8B 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『왜 단둘이",
+          " 만나지 못했던 걸까?』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D1": {
+      "japanese": " {GRAY}『なあ、{TIFA}に聞いてみろよ』{GRAY}",
+      "baseline": " {GRAY}『이봐, {TIFA}한테 물어봐』{GRAY}",
+      "parts": [
+        "",
+        null,
+        "{GRAY}",
+        null,
+        "{TIFA}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 30,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F FE D2 B0 73 6B 3D EC 75 FC 86 6D 65 7F 8F 95 B1 FE D2",
+        "patched_hex": "3F FE D2 DD 6C 03 3D EC 6E 1B E4 FB 10 09 67 92 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " ",
+          "『이봐, ",
+          "한테 물어봐』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D2": {
+      "japanese": " {GRAY}『なあ、{TIFA}に聞いてみろよ』{GRAY}",
+      "baseline": " {GRAY}『이봐, {TIFA}한테 물어봐』{GRAY}",
+      "parts": [
+        "",
+        null,
+        "{GRAY}",
+        null,
+        "{TIFA}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 30,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "3F FE D2 B0 73 6B 3D EC 75 FC 86 6D 65 7F 8F 95 B1 FE D2",
+        "patched_hex": "3F FE D2 DD 6C 03 3D EC 6E 1B E4 FB 10 09 67 92 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " ",
+          "『이봐, ",
+          "한테 물어봐』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D3": {
+      "japanese": " {GRAY}『なあ、{TIFA}に聞いてみろよ』{GRAY}",
+      "baseline": " {GRAY}『이봐, {TIFA}한테 물어봐』{GRAY}",
+      "parts": [
+        "",
+        null,
+        "{GRAY}",
+        null,
+        "{TIFA}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 30,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "3F FE D2 B0 73 6B 3D EC 75 FC 86 6D 65 7F 8F 95 B1 FE D2",
+        "patched_hex": "3F FE D2 DD 6C 03 3D EC 6E 1B E4 FB 10 09 67 92 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " ",
+          "『이봐, ",
+          "한테 물어봐』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D1": {
+      "japanese": "{GRAY}『さあ、起きろ!』{GRAY}",
+      "baseline": "{GRAY}『자, 일어나!』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 32,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE D2 B0 55 6B 3D FC 2E 4D 8F AE B1 FE D2",
+        "patched_hex": "FE D2 DD 92 3D 90 09 28 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『자, 일어나!』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D2": {
+      "japanese": "{GRAY}『さあ、起きろ!』{GRAY}",
+      "baseline": "{GRAY}『자, 일어나!』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 32,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE D2 B0 55 6B 3D FC 2E 4D 8F AE B1 FE D2",
+        "patched_hex": "FE D2 DD 92 3D 90 09 28 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『자, 일어나!』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D3": {
+      "japanese": "{GRAY}『さあ、起きろ!』{GRAY}",
+      "baseline": "{GRAY}『자, 일어나!』{GRAY}",
+      "parts": [
+        "{GRAY}",
+        null,
+        "{GRAY}"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUMIN.DAT",
+        "string_id": 32,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE D2 B0 55 6B 3D FC 2E 4D 8F AE B1 FE D2",
+        "patched_hex": "FE D2 DD 92 3D 90 09 28 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『자, 일어나!』"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

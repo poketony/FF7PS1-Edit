@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "路線図",
-      "baseline": "짐틸벌  ",
+      "baseline": "노선도",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "FC 0C FC 70 FB 26",
-        "patched_hex": "FC 0C FC 70 FB 26 E4 E4"
+        "patched_hex": "FC 0C FC 70 FB 26 E4 E4",
+        "rewrite_runs": [
+          "노선도"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D1": {
       "japanese": "ジェシー\n「さ、{CLOUD}!\n こっちむいて」",
-      "baseline": "제시\n「자,{CLOUD}!\n 여길 봐줘」",
+      "baseline": "제시\n「자, {CLOUD}!\n 이쪽 봐」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 1,
@@ -33,7 +36,13 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 55 3D EA AE E7 3F 53 9D 61 81 6D 65 DE",
-        "patched_hex": "56 B0 E7 DD 92 3D EA AE E7 3F 82 FA 31 E4 03 FC 02 DE"
+        "patched_hex": "56 B0 E7 DD 92 3D EA AE E7 3F 82 FA 31 E4 03 FC 02 DE",
+        "rewrite_runs": [
+          "제시",
+          "「자, ",
+          "!",
+          " 이쪽 봐」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +56,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "ジェシー\n「さ、はじめるわよ」",
-      "baseline": "제시\n「자,시작할게」",
+      "baseline": "제시\n「자, 시작할게」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 2,
@@ -60,7 +69,11 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 55 3D 41 17 83 8B 97 95 DE",
-        "patched_hex": "56 B0 E7 DD 92 3D B0 FB C6 04 1B DE"
+        "patched_hex": "56 B0 E7 DD 92 3D B0 FB C6 04 1B DE",
+        "rewrite_runs": [
+          "제시",
+          "「자, 시작할게」"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +83,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "ジェシー\n「これが魔晄都市ミッドガルの\n 全景フレームモデルね」{NEW}\n「スケールはだいたい1/10000って\n とこかな」{NEW}\n「上のプレートは、地上から\n 約50M離れているの」",
-      "baseline": "제시\n「이게 마황도시 미드갈의\n 전경프레임 모델이야」{NEW}\n「비율은 대충 1/10000 정도\n 이려나」{NEW}\n「플레이트는 지상으로부터\n 약 50미터 떨어져있어」",
+      "baseline": "제시\n「이게 마황 도시 미드가르의\n 전체 윤곽을 보여 주는 모형이야」{NEW}\n「축척은 한 1/10000 정도\n 되려나」{NEW}\n「위에 있는 플레이트는 지상에서\n 약 50M 떨어져 있어」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 3,
@@ -83,7 +96,38 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 53 8D 0B FA 69 FA 2B FC 09 FC A3 7E 9C 26 0A 8A 7B E7 3F FA 92 FB 12 44 8C D0 80 84 24 8A 79 DE E8 DD 58 50 D0 8A 41 1F 6D 5F 6D 34 D4 34 33 33 33 33 9D 65 E7 3F 67 53 4B 73 DE E8 DD FB 2B 7B 2D 8C D0 66 41 3D FA 03 FB 2B 4B 87 E7 3F FC A6 38 33 C0 FB 19 8D 65 6D 8B 7B DE",
-        "patched_hex": "56 B0 E7 DD 6C 1B E4 5A FC A5 45 B0 E4 62 02 16 7B E7 3F 95 FA 15 A4 DC FB C1 E4 5E FA 70 6C 7F DE E8 DD 43 FB BB 8A E4 42 FC 32 E4 34 D4 34 33 33 33 33 E4 96 45 E7 3F 6C 70 28 DE E8 DD 7D DC 6C 66 31 E4 9B 0A 0B 8E 69 D9 E7 3F FA 76 E4 38 33 62 D9 E4 FA 8B 09 FB D8 91 09 DE"
+        "patched_hex": "56 B0 E7 DD 6C 1B E4 5A FC A5 45 B0 E4 62 02 16 7B E7 3F 95 FA 15 A4 DC FB C1 E4 5E FA 70 6C 7F DE E8 DD 43 FB BB 8A E4 42 FC 32 E4 34 D4 34 33 33 33 33 E4 96 45 E7 3F 6C 70 28 DE E8 DD 7D DC 6C 66 31 E4 9B 0A 0B 8E 69 D9 E7 3F FA 76 E4 38 33 62 D9 E4 FA 8B 09 FB D8 91 09 DE",
+        "rewrite_runs": [
+          "제시",
+          "「이게 마황 도시 미드가르의",
+          " 전체 윤곽을 보여 주는 모형이야」",
+          "「축척은 한 1/10000 정도",
+          " 되려나」",
+          "「위에 있는 플레이트는 지상에서",
+          " 약 50M 떨어져 있어」"
+        ],
+        "preserve_latin": [
+          "M"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3112,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              206,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -105,12 +149,12 @@
       "latin": [
         "M"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
       "japanese": "「プレートを支えてるのは中心の大きな支柱と\n 各区画に建てられた柱……。\n 柱は、機械塔とも呼ばれてるわ」",
-      "baseline": "「플레이트를 지지하는 건 중심의\n 커다란 주탑과 각 구역에 있는 기둥….\n 기둥은,기계탑이라고 불려」",
+      "baseline": "「플레이트는 가운데 큰 기둥과\n 각 구역에 세운 기둥들이 떠받쳐.\n 이 기둥들을 기계탑이라고도 불러」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 4,
@@ -118,7 +162,12 @@
           1
         ],
         "japanese_hex": "DD 2D 8C D0 66 9B FC 20 6F 65 8B 7B 41 FB 9F FC 11 7B FA 09 4D 73 FC 20 FC CD 67 E7 3F FC 97 FE 23 FA 2D 75 FD 25 65 87 8D 5F FC CD D2 D2 3E E7 3F FC CD 41 3D FB A4 FB A5 FB C8 67 85 FA 6E 01 8D 65 8B 97 DE",
-        "patched_hex": "DD 7D DC 6C 66 0D E4 9B 9B A5 31 E4 19 E4 FA C4 FB 73 7B E7 3F FC 45 79 C2 E4 9A FC 59 20 E4 14 E4 22 FB 9A 6E E4 91 31 E4 71 FA 7A D2 3E E7 3F 71 FA 7A 8A 3D 71 FA 17 FC 59 6C A8 1E E4 2C 70 DE"
+        "patched_hex": "DD 7D DC 6C 66 0D E4 9B 9B A5 31 E4 19 E4 FA C4 FB 73 7B E7 3F FC 45 79 C2 E4 9A FC 59 20 E4 14 E4 22 FB 9A 6E E4 91 31 E4 71 FA 7A D2 3E E7 3F 71 FA 7A 8A 3D 71 FA 17 FC 59 6C A8 1E E4 2C 70 DE",
+        "rewrite_runs": [
+          "「플레이트는 가운데 큰 기둥과",
+          " 각 구역에 세운 기둥들이 떠받쳐.",
+          " 이 기둥들을 기계탑이라고도 불러」"
+        ]
       },
       "parts": [
         "",
@@ -130,12 +179,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D1": {
       "japanese": "「それぞれの街には、名前もあったんだけど\n ミッドガルに住む人は誰も覚えちゃいないわ」{NEW}\n「名前なんかより、番号で呼ぶの。\n そういうところなのよ、ここは」",
-      "baseline": "「각각의 거리에는,이름이 있었지만\n 미드갈에 사는 사람 어느 누구도 몰라」{NEW}\n「이름보다도,번호로 불리어져.\n 그런 곳이야,여긴…」",
+      "baseline": "「구역마다 원래 이름이 있었는데\n 미드가르 사람들은 아무도 기억 못 해」{NEW}\n「이름 대신 번호로 부르거든.\n 여긴 그런 곳이야」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 6,
@@ -143,7 +192,13 @@
           1
         ],
         "japanese_hex": "DD 5D 8D 1D 8D 7B FC 06 75 41 3D FB DD FA 83 85 6B 9D 5F 99 1F 51 27 E7 3F 7E 9C 26 0A 8A 75 FB 35 81 FB 91 41 FB 94 85 FA 86 6F 61 9F 6D 73 6D 97 DE E8 DD FB DD FA 83 73 99 4B 95 89 3D FC 05 FD 5E 25 FA 6E 05 7B 3E E7 3F 5D 69 6D 69 67 53 8F 73 7B 95 3D 53 53 41 DE",
-        "patched_hex": "DD 14 14 7B E4 18 88 6E 31 3D 6C FA BA 6C E4 91 81 9B 5C E7 3F 62 02 16 6E E4 6D 31 E4 6D A1 E4 09 FA 5D E4 FA 58 22 45 E4 FB 0B A8 DE E8 DD 6C FA BA 67 79 45 3D B1 AB 8E E4 2C 88 09 FB D8 3E E7 3F 24 51 E4 FA 1D 6C 7F 3D 82 FA 30 D2 DE"
+        "patched_hex": "DD 14 14 7B E4 18 88 6E 31 3D 6C FA BA 6C E4 91 81 9B 5C E7 3F 62 02 16 6E E4 6D 31 E4 6D A1 E4 09 FA 5D E4 FA 58 22 45 E4 FB 0B A8 DE E8 DD 6C FA BA 67 79 45 3D B1 AB 8E E4 2C 88 09 FB D8 3E E7 3F 24 51 E4 FA 1D 6C 7F 3D 82 FA 30 D2 DE",
+        "rewrite_runs": [
+          "「구역마다 원래 이름이 있었는데",
+          " 미드가르 사람들은 아무도 기억 못 해」",
+          "「이름 대신 번호로 부르거든.",
+          " 여긴 그런 곳이야」"
+        ]
       },
       "parts": [
         "",
@@ -157,12 +212,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{CLOUD}\n「なるほど……」{NEW}\n「ずいぶん\n くわしいんだな」",
-      "baseline": "{CLOUD}\n「과연……」{NEW}\n「꽤나\n 자세한걸?」",
+      "baseline": "{CLOUD}\n「알겠어……」{NEW}\n「꽤 잘\n 아는군」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 8,
@@ -172,7 +227,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD 73 8B 49 27 D2 D2 DE E8 DD 19 6D 05 99 E7 3F 4F 97 57 6D 99 1F 73 DE",
-        "patched_hex": "EA E7 DD 20 CB D2 D2 DE E8 DD FD 15 28 E7 3F 92 72 A6 1A AF DE"
+        "patched_hex": "EA E7 DD 20 CB D2 D2 DE E8 DD FD 15 28 E7 3F 92 72 A6 1A AF DE",
+        "rewrite_runs": [
+          "「알겠어……」",
+          "「꽤 잘",
+          " 아는군」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -184,12 +244,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D1": {
       "japanese": "{CLOUD}\n「聞いてなかった…」{NEW}\n「もういちど\n 聞かせてくれ」",
-      "baseline": "{CLOUD}\n「못 들어본거군…」{NEW}\n「다기 한번\n 들려줘」",
+      "baseline": "{CLOUD}\n「못 들었어……」{NEW}\n「다시 한번\n 말해 줘」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 9,
@@ -197,7 +257,12 @@
           1
         ],
         "japanese_hex": "EA E7 DD FC 86 6D 65 73 4B 9D 5F D2 DE E8 DD 85 69 6D 61 27 E7 3F FC 86 4B 5B 65 4F 8D DE",
-        "patched_hex": "EA E7 DD FB 0D E4 4B 09 FB 31 18 23 D2 DE E8 DD 79 71 E4 A6 B1 E7 3F 4B 70 FC 02 DE"
+        "patched_hex": "EA E7 DD FB 0D E4 4B 09 FB 31 18 23 D2 DE E8 DD 79 71 E4 A6 B1 E7 3F 4B 70 FC 02 DE",
+        "rewrite_runs": [
+          "「못 들었어……」",
+          "「다시 한번",
+          " 말해 줘」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -209,12 +274,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022-D1": {
       "japanese": "ジェシー\n「ふぅ…、次はこれ!\n ほら、見て」",
-      "baseline": "제시\n「후우…,다음은\n 이거! 자,봐봐」",
+      "baseline": "제시\n「후, 다음은 이거!\n 자, 봐」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 22,
@@ -222,7 +287,12 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 45 A9 D2 3D FD 38 41 53 8D AE E7 3F 49 87 3D FB CF 65 DE",
-        "patched_hex": "56 B0 E7 DD FC A9 68 D2 3D 79 8C 8A E7 3F 6C 18 AE E4 92 3D 03 03 DE"
+        "patched_hex": "56 B0 E7 DD FC A9 68 D2 3D 79 8C 8A E7 3F 6C 18 AE E4 92 3D 03 03 DE",
+        "rewrite_runs": [
+          "제시",
+          "「후, 다음은 이거!",
+          " 자, 봐」"
+        ]
       },
       "parts": [
         "",
@@ -234,12 +304,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D1": {
       "japanese": "ジェシー\n「私たちがいま乗ってる列車のルートが\n これよ」{NEW}\n「プレートを支えている大きな柱に\n 螺旋状にレールが通っているの。\n いまは柱のちょうど真ん中あたりね」{NEW}\n「各通過ポイントにはID検知エリアが\n 設置されてるの」{NEW}\n「乗客すべての身分やなにから全部!\n 神羅ビルのホストコンピュータと連動して\n チェックされちゃうわけよ」",
-      "baseline": "제시\n「우리들이 지금 타고 있는\n 열차의 경로가 이거야」{NEW}\n「플레이트를 지지하고 있는 주탑에\n 나선형의 레일이 설치되어 있어.\n 마침 지금 주탑 한 가운데쯤에 있네」{NEW}\n「각 포인트마다 ID감지공간이\n 설치되어 있어」{NEW}\n「승객 모두의 신분이나 기타등등 전부!\n 신라 빌딩의 중앙 컴퓨터와 연동해서\n 체크 당하고 있는 거지」",
+      "baseline": "제시\n「우리가 지금 타고 있는 열차의\n 노선이 여기야」{NEW}\n「플레이트를 받치는 큰 기둥에\n 레일이 나선형으로 나 있어.\n 지금은 딱 기둥 중간쯤이야」{NEW}\n「통과 지점마다 ID 스캐닝 구역이\n 설치돼 있거든」{NEW}\n「승객들 신분부터 뭐든 전부!\n 신라 빌딩의 중앙 컴퓨터와 연동해서\n 검사하는 거지」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 23,
@@ -247,7 +317,42 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD FC B5 5F 61 0B 6D 7D FC 19 9D 65 8B FA 87 FB 52 7B 8A D0 66 0B E7 3F 53 8D 95 DE E8 DD 2D 8C D0 66 9B FC 20 6F 65 6D 8B FA 09 4D 73 FC CD 75 E7 3F FB 5A FB A0 FB 6D 75 8C D0 8A 0B FB 46 9D 65 6D 8B 7B 3E E7 3F 6D 7D 41 FC CD 7B 61 A3 69 27 FA 84 99 FB 9F 6B 5F 89 79 DE E8 DD FC 97 FB 46 FC 0A 31 6C 98 66 75 41 BC B7 FD B2 FC 85 6E 88 6A 0B E7 3F FD A0 FA 8A 55 8D 65 8B 7B DE E8 DD FC 19 FD 17 59 07 65 7B FB 9E FA 81 91 73 75 4B 87 FA 92 FB 18 AE E7 3F FA 35 FA 62 02 8A 7B 48 58 66 52 98 2B A0 D0 5E 67 FA 8F FA 44 57 65 E7 3F 60 AA 9C 4E 55 8D 61 9F 69 97 51 95 DE",
-        "patched_hex": "56 B0 E7 DD 68 88 4B 6C E4 9B 25 E4 A2 1E E4 91 31 E7 3F FB 9C FC 13 7B E4 FA 15 8E 13 E4 6C 18 7F DE E8 DD 7D DC 6C 66 0D E4 9B 9B A5 1E E4 91 31 E4 9A FC 59 6E E7 3F 28 FB 50 FC 9D 7B E4 DC 90 6C E4 FB 51 9E 47 09 E4 91 09 3E E7 3F 5A C9 E4 9B 25 E4 9A FC 59 E4 A6 E4 13 FC AE 44 FD 9C 6E E4 91 AA DE E8 DD 14 E4 48 8F 66 5A 79 E4 FB 2E B7 FA 01 9B FA 1E 15 6C E7 3F FB 51 9E 47 09 E4 91 09 DE E8 DD FB 70 FA 09 E4 5E 49 7B E4 77 89 6C 28 E4 71 A2 FA 81 FA 81 E4 95 69 AE E7 3F 77 A8 E4 FB 41 FA 84 7B E4 FA C4 FB 85 E4 FC 47 FC 87 D9 84 E4 CB FA 74 01 54 E7 3F BD 4E E4 00 A5 1E E4 91 31 E4 18 9B DE"
+        "patched_hex": "56 B0 E7 DD 68 88 4B 6C E4 9B 25 E4 A2 1E E4 91 31 E7 3F FB 9C FC 13 7B E4 FA 15 8E 13 E4 6C 18 7F DE E8 DD 7D DC 6C 66 0D E4 9B 9B A5 1E E4 91 31 E4 9A FC 59 6E E7 3F 28 FB 50 FC 9D 7B E4 DC 90 6C E4 FB 51 9E 47 09 E4 91 09 3E E7 3F 5A C9 E4 9B 25 E4 9A FC 59 E4 A6 E4 13 FC AE 44 FD 9C 6E E4 91 AA DE E8 DD 14 E4 48 8F 66 5A 79 E4 FB 2E B7 FA 01 9B FA 1E 15 6C E7 3F FB 51 9E 47 09 E4 91 09 DE E8 DD FB 70 FA 09 E4 5E 49 7B E4 77 89 6C 28 E4 71 A2 FA 81 FA 81 E4 95 69 AE E7 3F 77 A8 E4 FB 41 FA 84 7B E4 FA C4 FB 85 E4 FC 47 FC 87 D9 84 E4 CB FA 74 01 54 E7 3F BD 4E E4 00 A5 1E E4 91 31 E4 18 9B DE",
+        "rewrite_runs": [
+          "제시",
+          "「우리가 지금 타고 있는 열차의",
+          " 노선이 여기야」",
+          "「플레이트를 받치는 큰 기둥에",
+          " 레일이 나선형으로 나 있어.",
+          " 지금은 딱 기둥 중간쯤이야」",
+          "「통과 지점마다 ID 스캐닝 구역이",
+          " 설치돼 있거든」",
+          "「승객들 신분부터 뭐든 전부!",
+          " 신라 빌딩의 중앙 컴퓨터와 연동해서",
+          " 검사하는 거지」"
+        ],
+        "preserve_latin": [
+          "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3222,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              236,
+              57
+            ],
+            "after": [
+              262,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -277,12 +382,12 @@
       "latin": [
         "ID"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D1": {
       "japanese": "「ひそひそ……\n (私たちはどう見たって不審人物だから\n ニセのIDで通過してるの)」",
-      "baseline": "「소근소근……\n (우리는 어차피 불청객이니까\n  가짜 ID로 통과하는 거야)」",
+      "baseline": "「소곤소곤……\n (우린 딱 봐도 수상하잖아.\n 위조 ID로 통과하는 거야)」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 24,
@@ -290,7 +395,34 @@
           1
         ],
         "japanese_hex": "DD 43 5D 43 5D D2 D2 E7 3F DF FC B5 5F 61 41 27 69 FB CF 5F 9D 65 FB 0C FA 12 FB 91 FA 73 1F 4B 87 E7 3F 74 5A 7B BC B7 25 FB 46 FC 0A 57 65 8B 7B E0 DE",
-        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF 68 88 31 E4 09 FC 13 76 E4 2C FC 25 FA 09 6C 32 27 E7 3F 3F 13 FD 8E E4 FB 2E B7 8E E4 FC 69 20 A5 31 E4 18 7F FC 05 DE"
+        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF 68 88 31 E4 09 FC 13 76 E4 2C FC 25 FA 09 6C 32 27 E7 3F 3F 13 FD 8E E4 FB 2E B7 8E E4 FC 69 20 A5 31 E4 18 7F FC 05 DE",
+        "rewrite_runs": [
+          "「소곤소곤……",
+          " (우린 딱 봐도 수상하잖아.",
+          " 위조 ID로 통과하는 거야)」"
+        ],
+        "preserve_latin": [
+          "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3240,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              231,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -304,12 +436,12 @@
       "latin": [
         "ID"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "路線図",
-      "baseline": "짐틸벌",
+      "baseline": "노선도",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 0,
@@ -318,7 +450,10 @@
           3
         ],
         "japanese_hex": "FC 0C FC 70 FB 26",
-        "patched_hex": "FC 0C FC 70 FB 26"
+        "patched_hex": "FC 0C FC 70 FB 26",
+        "rewrite_runs": [
+          "노선도"
+        ]
       },
       "parts": [
         "",
@@ -326,12 +461,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "ジェシー\n「さ、{CLOUD}!\n こっちむいて」",
-      "baseline": "르시\n「자,{CLOUD}!\n 여길 봐줘」",
+      "baseline": "제시\n「자, {CLOUD}!\n 이쪽 봐」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 1,
@@ -340,7 +475,13 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 55 3D EA AE E7 3F 53 9D 61 81 6D 65 DE",
-        "patched_hex": "97 B0 E7 DD 92 3D EA AE E7 3F 82 FA 31 E4 03 FC 02 DE"
+        "patched_hex": "97 B0 E7 DD 92 3D EA AE E7 3F 82 FA 31 E4 03 FC 02 DE",
+        "rewrite_runs": [
+          "제시",
+          "「자, ",
+          "!",
+          " 이쪽 봐」"
+        ]
       },
       "parts": [
         "",
@@ -354,12 +495,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "ジェシー\n「さ、はじめるわよ」",
-      "baseline": "르시\n「자,시작할게」",
+      "baseline": "제시\n「자, 시작할게」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 2,
@@ -368,7 +509,11 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 55 3D 41 17 83 8B 97 95 DE",
-        "patched_hex": "97 B0 E7 DD 92 3D B0 FB C6 04 1B DE"
+        "patched_hex": "97 B0 E7 DD 92 3D B0 FB C6 04 1B DE",
+        "rewrite_runs": [
+          "제시",
+          "「자, 시작할게」"
+        ]
       },
       "parts": [
         "",
@@ -378,12 +523,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "ジェシー\n「これが魔晄都市ミッドガルの\n 全景フレームモデルね」{NEW}\n「スケールはだいたい1/10000って\n とこかな」{NEW}\n「上のプレートは、地上から\n 約50M離れているの」",
-      "baseline": "르시\n「로게 마황도시 미드갈의\n 전경프레임 모델로야」{NEW}\n「이율은 대충 1/10000 정도\n 로서나」{NEW}\n「알레로트는 지상으더부터\n 약 50미터 떨어져있어」",
+      "baseline": "제시\n「이게 마황 도시 미드가르의\n 전체 윤곽을 보여 주는 모형이야」{NEW}\n「축척은 한 1/10000 정도\n 되려나」{NEW}\n「위에 있는 플레이트는 지상에서\n 약 50M 떨어져 있어」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 3,
@@ -392,7 +537,55 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 53 8D 0B FA 69 FA 2B FC 09 FC A3 7E 9C 26 0A 8A 7B E7 3F FA 92 FB 12 44 8C D0 80 84 24 8A 79 DE E8 DD 58 50 D0 8A 41 1F 6D 5F 6D 34 D4 34 33 33 33 33 9D 65 E7 3F 67 53 4B 73 DE E8 DD FB 2B 7B 2D 8C D0 66 41 3D FA 03 FB 2B 4B 87 E7 3F FC A6 38 33 C0 FB 19 8D 65 6D 8B 7B DE",
-        "patched_hex": "97 B0 E7 DD 8E 1B E4 5A FC A5 45 B0 E4 62 02 16 7B E7 3F 95 FA 15 A4 DC FB C1 E4 5E FA 70 8E 7F DE E8 DD 6C FB BB 8A E4 42 FC 32 E4 34 D4 34 33 33 33 33 E4 96 45 E7 3F 8E 54 28 DE E8 DD E1 DC 8E 66 31 E4 9B 0A 0B 55 69 D9 E7 3F FA 76 E4 38 33 62 D9 E4 FA 8B 09 FB D8 91 09 DE"
+        "patched_hex": "97 B0 E7 DD 8E 1B E4 5A FC A5 45 B0 E4 62 02 16 7B E7 3F 95 FA 15 A4 DC FB C1 E4 5E FA 70 8E 7F DE E8 DD 6C FB BB 8A E4 42 FC 32 E4 34 D4 34 33 33 33 33 E4 96 45 E7 3F 8E 54 28 DE E8 DD E1 DC 8E 66 31 E4 9B 0A 0B 55 69 D9 E7 3F FA 76 E4 38 33 62 D9 E4 FA 8B 09 FB D8 91 09 DE",
+        "rewrite_runs": [
+          "제시",
+          "「이게 마황 도시 미드가르의",
+          " 전체 윤곽을 보여 주는 모형이야」",
+          "「축척은 한 1/10000 정도",
+          " 되려나」",
+          "「위에 있는 플레이트는 지상에서",
+          " 약 50M 떨어져 있어」"
+        ],
+        "preserve_latin": [
+          "M"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3112,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              206,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3112,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              206,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -414,12 +607,12 @@
       "latin": [
         "M"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "「プレートを支えてるのは中心の大きな支柱と\n 各区画に建てられた柱……。\n 柱は、機械塔とも呼ばれてるわ」",
-      "baseline": "「알레로트를 지지하는 건 중심의\n 커다O 주탑과 각 구역에 있는 기둥….\n 기둥은,기계탑로라고 냐서」",
+      "baseline": "「플레이트는 가운데 큰 기둥과\n 각 구역에 세운 기둥들이 떠받쳐.\n 이 기둥들을 기계탑이라고도 불러」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 4,
@@ -428,7 +621,12 @@
           3
         ],
         "japanese_hex": "DD 2D 8C D0 66 9B FC 20 6F 65 8B 7B 41 FB 9F FC 11 7B FA 09 4D 73 FC 20 FC CD 67 E7 3F FC 97 FE 23 FA 2D 75 FD 25 65 87 8D 5F FC CD D2 D2 3E E7 3F FC CD 41 3D FB A4 FB A5 FB C8 67 85 FA 6E 01 8D 65 8B 97 DE",
-        "patched_hex": "DD E1 DC 8E 66 0D E4 9B 9B A5 31 E4 19 E4 FA C4 FB 73 7B E7 3F FC 45 79 FA 92 E4 9A FC 59 20 E4 14 E4 22 FB 9A 6E E4 91 31 E4 71 FA 7A D2 3E E7 3F 71 FA 7A 8A 3D 71 FA 17 FC 59 8E A8 1E E4 FB 3A 54 DE"
+        "patched_hex": "DD E1 DC 8E 66 0D E4 9B 9B A5 31 E4 19 E4 FA C4 FB 73 7B E7 3F FC 45 79 FA 92 E4 9A FC 59 20 E4 14 E4 22 FB 9A 6E E4 91 31 E4 71 FA 7A D2 3E E7 3F 71 FA 7A 8A 3D 71 FA 17 FC 59 8E A8 1E E4 FB 3A 54 DE",
+        "rewrite_runs": [
+          "「플레이트는 가운데 큰 기둥과",
+          " 각 구역에 세운 기둥들이 떠받쳐.",
+          " 이 기둥들을 기계탑이라고도 불러」"
+        ]
       },
       "parts": [
         "",
@@ -440,12 +638,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "「それぞれの街には、名前もあったんだけど\n ミッドガルに住む人は誰も覚えちゃいないわ」{NEW}\n「名前なんかより、番号で呼ぶの。\n そういうところなのよ、ここは」",
-      "baseline": "「각각의 거리에는,로름로 있었지면\n 미드갈의 사는 사크 어느 누구도 몰라」{NEW}\n「로름보다도,적호더 냐리어져.\n 그런 곳로야,여긴…」",
+      "baseline": "「구역마다 원래 이름이 있었는데\n 미드가르 사람들은 아무도 기억 못 해」{NEW}\n「이름 대신 번호로 부르거든.\n 여긴 그런 곳이야」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 6,
@@ -454,7 +652,13 @@
           3
         ],
         "japanese_hex": "DD 5D 8D 1D 8D 7B FC 06 75 41 3D FB DD FA 83 85 6B 9D 5F 99 1F 51 27 E7 3F 7E 9C 26 0A 8A 75 FB 35 81 FB 91 41 FB 94 85 FA 86 6F 61 9F 6D 73 6D 97 DE E8 DD FB DD FA 83 73 99 4B 95 89 3D FC 05 FD 5E 25 FA 6E 05 7B 3E E7 3F 5D 69 6D 69 67 53 8F 73 7B 95 3D 53 53 41 DE",
-        "patched_hex": "DD 14 14 7B E4 18 88 6E 31 3D 8E FA BA 8E E4 91 81 9B 59 E7 3F 62 02 16 7B E4 6D 31 E4 6D 4E E4 09 FA 5D E4 FA 58 22 45 E4 FB 0B A8 DE E8 DD 8E FA BA 67 79 45 3D 65 AB 55 E4 FB 3A 88 09 FB D8 3E E7 3F 24 51 E4 FA 1D 8E 7F 3D 82 FA 30 D2 DE"
+        "patched_hex": "DD 14 14 7B E4 18 88 6E 31 3D 8E FA BA 8E E4 91 81 9B 59 E7 3F 62 02 16 7B E4 6D 31 E4 6D 4E E4 09 FA 5D E4 FA 58 22 45 E4 FB 0B A8 DE E8 DD 8E FA BA 67 79 45 3D 65 AB 55 E4 FB 3A 88 09 FB D8 3E E7 3F 24 51 E4 FA 1D 8E 7F 3D 82 FA 30 D2 DE",
+        "rewrite_runs": [
+          "「구역마다 원래 이름이 있었는데",
+          " 미드가르 사람들은 아무도 기억 못 해」",
+          "「이름 대신 번호로 부르거든.",
+          " 여긴 그런 곳이야」"
+        ]
       },
       "parts": [
         "",
@@ -468,12 +672,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D2-3": {
       "japanese": "{CLOUD}\n「聞いてなかった…」{NEW}\n「もういちど\n 聞かせてくれ」",
-      "baseline": "{CLOUD}\n「못 들어본거군…」{NEW}\n「다기 한적\n 들서줘」",
+      "baseline": "{CLOUD}\n「못 들었어……」{NEW}\n「다시 한번\n 말해 줘」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 9,
@@ -482,7 +686,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 86 6D 65 73 4B 9D 5F D2 DE E8 DD 85 69 6D 61 27 E7 3F FC 86 4B 5B 65 4F 8D DE",
-        "patched_hex": "EA E7 DD FB 0D E4 4B 09 FB 31 18 23 D2 DE E8 DD 79 71 E4 A6 65 E7 3F 4B 54 FC 02 DE"
+        "patched_hex": "EA E7 DD FB 0D E4 4B 09 FB 31 18 23 D2 DE E8 DD 79 71 E4 A6 65 E7 3F 4B 54 FC 02 DE",
+        "rewrite_runs": [
+          "「못 들었어……」",
+          "「다시 한번",
+          " 말해 줘」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -494,12 +703,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022-D2-3": {
       "japanese": "ジェシー\n「ふぅ…、次はこれ!\n ほら、見て」",
-      "baseline": "르시\n「후우…,다음은\n 로거! 자,봐봐」",
+      "baseline": "제시\n「후, 다음은 이거!\n 자, 봐」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 22,
@@ -508,7 +717,12 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 45 A9 D2 3D FD 38 41 53 8D AE E7 3F 49 87 3D FB CF 65 DE",
-        "patched_hex": "97 B0 E7 DD FC A9 68 D2 3D 79 8C 8A E7 3F 8E 18 AE E4 92 3D 03 03 DE"
+        "patched_hex": "97 B0 E7 DD FC A9 68 D2 3D 79 8C 8A E7 3F 8E 18 AE E4 92 3D 03 03 DE",
+        "rewrite_runs": [
+          "제시",
+          "「후, 다음은 이거!",
+          " 자, 봐」"
+        ]
       },
       "parts": [
         "",
@@ -520,12 +734,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D2-3": {
       "japanese": "ジェシー\n「私たちがいま乗ってる列車のルートが\n これよ」{NEW}\n「プレートを支えている大きな柱に\n 螺旋状にレールが通っているの。\n いまは柱のちょうど真ん中あたりね」{NEW}\n「各通過ポイントにはID検知エリアが\n 設置されてるの」{NEW}\n「乗客すべての身分やなにから全部!\n 神羅ビルのホストコンピュータと連動して\n チェックされちゃうわけよ」",
-      "baseline": "르시\n「우리들로 지금 타고 있는\n 열차의 경더가 로거야」{NEW}\n「알레로트를 지지하고 있는 주탑에\n 나선형의 레일로 설치되어 있어.\n 마V 지금 주탑 한 가운데 정도에 있행」{NEW}\n「각 포인트마다 ID감지공간로\n 설치되어 있어」{NEW}\n「승객 모두의 신위로나 기타등등 전부!\n 신라 빌딩의 중앙 컴퓨터와 연동해려\n 체람 당하고 있는 거지」",
+      "baseline": "제시\n「우리가 지금 타고 있는 열차의\n 노선이 여기야」{NEW}\n「플레이트를 받치는 큰 기둥에\n 레일이 나선형으로 나 있어.\n 지금은 딱 기둥 중간쯤이야」{NEW}\n「통과 지점마다 ID 스캐닝 구역이\n 설치돼 있거든」{NEW}\n「승객들 신분부터 뭐든 전부!\n 신라 빌딩의 중앙 컴퓨터와 연동해서\n 검사하는 거지」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 23,
@@ -534,7 +748,59 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD FC B5 5F 61 0B 6D 7D FC 19 9D 65 8B FA 87 FB 52 7B 8A D0 66 0B E7 3F 53 8D 95 DE E8 DD 2D 8C D0 66 9B FC 20 6F 65 6D 8B FA 09 4D 73 FC CD 75 E7 3F FB 5A FB A0 FB 6D 75 8C D0 8A 0B FB 46 9D 65 6D 8B 7B 3E E7 3F 6D 7D 41 FC CD 7B 61 A3 69 27 FA 84 99 FB 9F 6B 5F 89 79 DE E8 DD FC 97 FB 46 FC 0A 31 6C 98 66 75 41 BC B7 FD B2 FC 85 6E 88 6A 0B E7 3F FD A0 FA 8A 55 8D 65 8B 7B DE E8 DD FC 19 FD 17 59 07 65 7B FB 9E FA 81 91 73 75 4B 87 FA 92 FB 18 AE E7 3F FA 35 FA 62 02 8A 7B 48 58 66 52 98 2B A0 D0 5E 67 FA 8F FA 44 57 65 E7 3F 60 AA 9C 4E 55 8D 61 9F 69 97 51 95 DE",
-        "patched_hex": "97 B0 E7 DD 68 88 4B 8E E4 9B 25 E4 A2 1E E4 91 31 E7 3F FB 9C FC 13 7B E4 FA 15 55 13 E4 8E 18 7F DE E8 DD E1 DC 8E 66 0D E4 9B 9B A5 1E E4 91 31 E4 9A FC 59 6E E7 3F 28 FB 50 FC 9D 7B E4 DC 90 8E E4 FB 51 9E 47 09 E4 91 09 3E E7 3F 5A FC 3B E4 9B 25 E4 9A FC 59 E4 A6 E4 13 FC AE 44 E4 96 45 6E E4 91 2E DE E8 DD 14 E4 48 8F 66 5A 79 E4 FB 2E B7 FA 01 9B FA 1E 15 8E E7 3F FB 51 9E 47 09 E4 91 09 DE E8 DD FB 70 FA 09 E4 5E 49 7B E4 77 6A 8E 28 E4 71 A2 FA 81 FA 81 E4 95 69 AE E7 3F 77 A8 E4 FB 41 FA 84 7B E4 FA C4 FB 85 E4 FC 47 FC 87 D9 84 E4 CB FA 74 01 70 E7 3F BD A1 E4 00 A5 1E E4 91 31 E4 18 9B DE"
+        "patched_hex": "97 B0 E7 DD 68 88 4B 8E E4 9B 25 E4 A2 1E E4 91 31 E7 3F FB 9C FC 13 7B E4 FA 15 55 13 E4 8E 18 7F DE E8 DD E1 DC 8E 66 0D E4 9B 9B A5 1E E4 91 31 E4 9A FC 59 6E E7 3F 28 FB 50 FC 9D 7B E4 DC 90 8E E4 FB 51 9E 47 09 E4 91 09 3E E7 3F 5A FC 3B E4 9B 25 E4 9A FC 59 E4 A6 E4 13 FC AE 44 E4 96 45 6E E4 91 2E DE E8 DD 14 E4 48 8F 66 5A 79 E4 FB 2E B7 FA 01 9B FA 1E 15 8E E7 3F FB 51 9E 47 09 E4 91 09 DE E8 DD FB 70 FA 09 E4 5E 49 7B E4 77 6A 8E 28 E4 71 A2 FA 81 FA 81 E4 95 69 AE E7 3F 77 A8 E4 FB 41 FA 84 7B E4 FA C4 FB 85 E4 FC 47 FC 87 D9 84 E4 CB FA 74 01 70 E7 3F BD A1 E4 00 A5 1E E4 91 31 E4 18 9B DE",
+        "rewrite_runs": [
+          "제시",
+          "「우리가 지금 타고 있는 열차의",
+          " 노선이 여기야」",
+          "「플레이트를 받치는 큰 기둥에",
+          " 레일이 나선형으로 나 있어.",
+          " 지금은 딱 기둥 중간쯤이야」",
+          "「통과 지점마다 ID 스캐닝 구역이",
+          " 설치돼 있거든」",
+          "「승객들 신분부터 뭐든 전부!",
+          " 신라 빌딩의 중앙 컴퓨터와 연동해서",
+          " 검사하는 거지」"
+        ],
+        "preserve_latin": [
+          "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3222,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              236,
+              57
+            ],
+            "after": [
+              262,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3222,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              236,
+              57
+            ],
+            "after": [
+              262,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -564,12 +830,12 @@
       "latin": [
         "ID"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D2-3": {
       "japanese": "「ひそひそ……\n (私たちはどう見たって不審人物だから\n ニセのIDで通過してるの)」",
-      "baseline": "「소근소근……\n (우리는 어차피 냐청객로니까\n  가짜 ID더 통과하는 거야)」",
+      "baseline": "「소곤소곤……\n (우린 딱 봐도 수상하잖아.\n 위조 ID로 통과하는 거야)」",
       "seed": {
         "field": "ROOTMAP.DAT",
         "string_id": 24,
@@ -578,7 +844,51 @@
           3
         ],
         "japanese_hex": "DD 43 5D 43 5D D2 D2 E7 3F DF FC B5 5F 61 41 27 69 FB CF 5F 9D 65 FB 0C FA 12 FB 91 FA 73 1F 4B 87 E7 3F 74 5A 7B BC B7 25 FB 46 FC 0A 57 65 8B 7B E0 DE",
-        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF 68 88 31 E4 09 FC 13 76 E4 FB 3A FC 25 FA 09 8E 32 27 E7 3F 3F 13 FD 8E E4 FB 2E B7 55 E4 FC 69 20 A5 31 E4 18 7F FC 05 DE"
+        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF 68 88 31 E4 09 FC 13 76 E4 FB 3A FC 25 FA 09 8E 32 27 E7 3F 3F 13 FD 8E E4 FB 2E B7 55 E4 FC 69 20 A5 31 E4 18 7F FC 05 DE",
+        "rewrite_runs": [
+          "「소곤소곤……",
+          " (우린 딱 봐도 수상하잖아.",
+          " 위조 ID로 통과하는 거야)」"
+        ],
+        "preserve_latin": [
+          "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3240,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              231,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3240,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              231,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -592,8 +902,209 @@
       "latin": [
         "ID"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "005-D1": {
+      "japanese": "「ヒソヒソ……\n (爆破した壱番魔晄炉が北のはずれにあるの)」{NEW}\n「そこから順番に2、3……8番魔晄炉まで\n 8つの魔晄炉がミッドガルの電力供給を\n 支えているのよ」",
+      "baseline": "「소곤소곤……\n (폭파한 1번 마황로는 북쪽 끝에 있어)」{NEW}\n「거기서부터 2, 3…… 8번 마황로까지\n 여덟 마황로가 미드가르에\n 전력을 공급해」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ROOTMAP.DAT",
+        "string_id": 5,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 42 5C 42 5C D2 D2 E7 3F DF FA 20 FA 2A 57 5F FE 5B FC 05 FA 69 FA 2B FB A7 0B FC 83 7B 41 19 8D 75 6B 8B 7B E0 DE E8 DD 5D 53 4B 87 FD AD FC 05 75 35 3D 36 D2 D2 3B FC 05 FA 69 FA 2B FB A7 7D 25 E7 3F 3B 63 7B FA 69 FA 2B FB A7 0B 7E 9C 26 0A 8A 7B FA B7 FA C5 FB 0E FE 03 9B E7 3F FC 20 6F 65 6D 8B 7B 95 DE",
+        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF FC 7F 08 B0 FC 54 E4 34 B1 E4 5A FC A5 8E 31 E4 FB 39 FC 12 7B E7 3F 3F FA 3F 6E E4 91 75 E4 18 7F FC 05 DE E8 DD 18 71 54 69 D9 E4 FB 60 54 42 8E E4 35 3D 36 D2 3B B1 E4 5A FC A5 8E 27 9B E7 3F 3B FC C0 7B E4 5A FC A5 8E 13 E4 62 02 16 7B E4 95 FA A3 FA 1E FA 2F 8B E7 3F 01 9A 1E E4 91 31 E4 18 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「소곤소곤……",
+          " (폭파한 1번 마황로는 북쪽 끝에 있어)」",
+          "「거기서부터 2, 3…… 8번 마황로까지",
+          " 여덟 마황로가 미드가르에",
+          " 전력을 공급해」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "「ヒソヒソ……\n (爆破した壱番魔晄炉が北のはずれにあるの)」{NEW}\n「そこから順番に2、3……8番魔晄炉まで\n 8つの魔晄炉がミッドガルの電力供給を\n 支えているのよ」",
+      "baseline": "「소곤소곤……\n (폭파한 1번 마황로는 북쪽 끝에 있어)」{NEW}\n「거기서부터 2, 3…… 8번 마황로까지\n 여덟 마황로가 미드가르에\n 전력을 공급해」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ROOTMAP.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 42 5C 42 5C D2 D2 E7 3F DF FA 20 FA 2A 57 5F FE 5B FC 05 FA 69 FA 2B FB A7 0B FC 83 7B 41 19 8D 75 6B 8B 7B E0 DE E8 DD 5D 53 4B 87 FD AD FC 05 75 35 3D 36 D2 D2 3B FC 05 FA 69 FA 2B FB A7 7D 25 E7 3F 3B 63 7B FA 69 FA 2B FB A7 0B 7E 9C 26 0A 8A 7B FA B7 FA C5 FB 0E FE 03 9B E7 3F FC 20 6F 65 6D 8B 7B 95 DE",
+        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF FC 7F 08 B0 FC 54 E4 34 65 E4 5A FC A5 55 31 E4 FB 39 FC 12 7B E7 3F 3F FA 3F 6E E4 91 75 E4 18 7F FC 05 DE E8 DD 18 71 70 69 D9 E4 FB 60 70 42 55 E4 35 3D 36 D2 3B 65 E4 5A FC A5 55 27 9B E7 3F 3B FC C0 7B E4 5A FC A5 55 13 E4 62 02 16 7B E4 95 FA A3 FA 1E FA 2F 8B E7 3F 01 9A 1E E4 91 31 E4 18 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「소곤소곤……",
+          " (폭파한 1번 마황로는 북쪽 끝에 있어)」",
+          "「거기서부터 2, 3…… 8번 마황로까지",
+          " 여덟 마황로가 미드가르에",
+          " 전력을 공급해」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "「ヒソヒソ……\n (爆破した壱番魔晄炉が北のはずれにあるの)」{NEW}\n「そこから順番に2、3……8番魔晄炉まで\n 8つの魔晄炉がミッドガルの電力供給を\n 支えているのよ」",
+      "baseline": "「소곤소곤……\n (폭파한 1번 마황로는 북쪽 끝에 있어)」{NEW}\n「거기서부터 2, 3…… 8번 마황로까지\n 여덟 마황로가 미드가르에\n 전력을 공급해」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ROOTMAP.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 42 5C 42 5C D2 D2 E7 3F DF FA 20 FA 2A 57 5F FE 5B FC 05 FA 69 FA 2B FB A7 0B FC 83 7B 41 19 8D 75 6B 8B 7B E0 DE E8 DD 5D 53 4B 87 FD AD FC 05 75 35 3D 36 D2 D2 3B FC 05 FA 69 FA 2B FB A7 7D 25 E7 3F 3B 63 7B FA 69 FA 2B FB A7 0B 7E 9C 26 0A 8A 7B FA B7 FA C5 FB 0E FE 03 9B E7 3F FC 20 6F 65 6D 8B 7B 95 DE",
+        "patched_hex": "DD 73 FA 2C 73 FA 2C D2 D2 E7 3F DF FC 7F 08 B0 FC 54 E4 34 65 E4 5A FC A5 55 31 E4 FB 39 FC 12 7B E7 3F 3F FA 3F 6E E4 91 75 E4 18 7F FC 05 DE E8 DD 18 71 70 69 D9 E4 FB 60 70 42 55 E4 35 3D 36 D2 3B 65 E4 5A FC A5 55 27 9B E7 3F 3B FC C0 7B E4 5A FC A5 55 13 E4 62 02 16 7B E4 95 FA A3 FA 1E FA 2F 8B E7 3F 01 9A 1E E4 91 31 E4 18 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「소곤소곤……",
+          " (폭파한 1번 마황로는 북쪽 끝에 있어)」",
+          "「거기서부터 2, 3…… 8번 마황로까지",
+          " 여덟 마황로가 미드가르에",
+          " 전력을 공급해」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D1": {
+      "japanese": "{CLOUD}\n「昔のことなんか覚えちゃいない。\n 俺は本社勤務じゃなかったしな」",
+      "baseline": "{CLOUD}\n「옛날 일은 기억 안 나.\n 본사에서 근무한 것도 아니고」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ROOTMAP.DAT",
+        "string_id": 17,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD FE 2C 7B 53 67 73 99 4B FA 86 6F 61 9F 6D 73 6D 3E E7 3F FC B1 41 FB AA FC 21 FE 77 FD 18 17 9F 73 4B 9D 5F 57 73 DE",
+        "patched_hex": "EA E7 DD FD 84 FA 42 E4 90 FA 85 FC D1 E4 5B FB 8F A5 1E E4 91 9B 7C 7A 3E 28 31 E4 FB 31 6D 7B E4 FB C1 80 5A E4 0E 81 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「옛날 일은 기억 안 나.",
+          " 본사에서 근무한 것도 아니고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D2": {
+      "japanese": "{CLOUD}\n「昔のことなんか覚えちゃいない。\n 俺は本社勤務じゃなかったしな」",
+      "baseline": "{CLOUD}\n「옛날 일은 기억 안 나.\n 본사에서 근무한 것도 아니고」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ROOTMAP.DAT",
+        "string_id": 17,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD FE 2C 7B 53 67 73 99 4B FA 86 6F 61 9F 6D 73 6D 3E E7 3F FC B1 41 FB AA FC 21 FE 77 FD 18 17 9F 73 4B 9D 5F 57 73 DE",
+        "patched_hex": "EA E7 DD FD 84 FA 42 E4 90 FA 85 FC D1 E4 26 FB 8F A5 1E E4 91 9B 7C 7A 3E 28 31 E4 FB 31 6D 7B E4 FB C1 5F 5A E4 0E 81 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「옛날 일은 기억 안 나.",
+          " 본사에서 근무한 것도 아니고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D3": {
+      "japanese": "{CLOUD}\n「昔のことなんか覚えちゃいない。\n 俺は本社勤務じゃなかったしな」",
+      "baseline": "{CLOUD}\n「옛날 일은 기억 안 나.\n 본사에서 근무한 것도 아니고」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ROOTMAP.DAT",
+        "string_id": 17,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD FE 2C 7B 53 67 73 99 4B FA 86 6F 61 9F 6D 73 6D 3E E7 3F FC B1 41 FB AA FC 21 FE 77 FD 18 17 9F 73 4B 9D 5F 57 73 DE",
+        "patched_hex": "EA E7 DD FD 84 FA 42 E4 90 FA 85 FC D1 E4 26 FB 8F A5 1E E4 91 9B 7C 7A 3E 28 31 E4 FB 31 6D 7B E4 FB C1 5F 5A E4 0E 81 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「옛날 일은 기억 안 나.",
+          " 본사에서 근무한 것도 아니고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

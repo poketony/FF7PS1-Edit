@@ -4,7 +4,7 @@
   "rows": {
     "006-D1": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "ANCNT1.DAT",
         "string_id": 6,
@@ -12,7 +12,33 @@
           1
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
+          "를 선택하면",
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3300,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -28,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세로브 포인트】\n메뉴를 열어려{PURPLE}「세로브」{WHITE}를 선택\n하만 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "ANCNT1.DAT",
         "string_id": 6,
@@ -42,7 +68,50 @@
           3
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 8E 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 70 FE D5 DD 72 8E 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 5C E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 8E 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 70 FE D5 DD 72 8E 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 5C E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
+          "를 선택하면",
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3300,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3300,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -58,8 +127,86 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "005-D1": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ANCNT1.DAT",
+        "string_id": 5,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ANCNT1.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ANCNT1.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

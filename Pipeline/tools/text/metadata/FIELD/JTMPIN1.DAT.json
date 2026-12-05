@@ -78,7 +78,7 @@
     },
     "002": {
       "japanese": "{CLOUD}\n「タークスのツォンか!?」",
-      "baseline": "{CLOUD}\n「턱스의 청이야!?」",
+      "baseline": "{CLOUD}\n「턱스의 청인가!?」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -90,7 +90,7 @@
         "japanese_hex": "EA E7 DD 5E D0 4E 58 7B 62 AC 98 4B AE AF DE",
         "patched_hex": "EA E7 DD FB 79 58 7B E4 FC 25 8F 13 AE DE",
         "rewrite_runs": [
-          "「턱스의 청이야!?」"
+          "「턱스의 청인가!?」"
         ],
         "references": [
           {
@@ -162,7 +162,7 @@
     },
     "004-D1": {
       "japanese": "ツォン\n「セフィロスが……捜しているのは\n ……約束の地じゃない……」",
-      "baseline": "청\n「세피로스가…… 찾는 건\n ……약속의 땅이 아니야……」",
+      "baseline": "청\n「세피로스가…… 찾고 있는 건\n ……약속의 땅이 아니다……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -173,8 +173,8 @@
         "patched_hex": "FC 25 E7 DD 72 76 8E 58 13 D2 D2 FC 1B 1E E4 91 31 E4 19 E7 3F D2 D2 FA 76 74 7B E4 FA 86 6C E4 7A 32 7F D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「세피로스가…… 찾는 건",
-          " ……약속의 땅이 아니야……」"
+          "「세피로스가…… 찾고 있는 건",
+          " ……약속의 땅이 아니다……」"
         ],
         "references": [
           {
@@ -185,6 +185,25 @@
             ],
             "term": "청",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2556,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -203,7 +222,7 @@
     },
     "005-D1": {
       "japanese": "{CLOUD}\n「セフィロス?\n 中にいるのか!?」",
-      "baseline": "{CLOUD}\n「세피로스?\n 안에 있는 거야!?」",
+      "baseline": "{CLOUD}\n「세피로스?\n 안에 있는 건가!?」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -214,7 +233,26 @@
         "patched_hex": "EA E7 DD 72 76 8E 58 AF E7 3F 8D 6E E4 91 31 E4 19 13 AE DE",
         "rewrite_runs": [
           "「세피로스?",
-          " 안에 있는 거야!?」"
+          " 안에 있는 건가!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1758,
+            "id": 3,
+            "before": [
+              180,
+              8,
+              133,
+              57
+            ],
+            "after": [
+              136,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -230,7 +268,7 @@
     },
     "006-D1": {
       "japanese": "ツォン\n「自分で……\n たしかめるんだな……」",
-      "baseline": "청\n「직접……\n 확인해 보라고……」",
+      "baseline": "청\n「직접……\n 확인해 봐라……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -242,7 +280,7 @@
         "rewrite_runs": [
           "청",
           "「직접……",
-          " 확인해 보라고……」"
+          " 확인해 봐라……」"
         ],
         "references": [
           {
@@ -271,7 +309,7 @@
     },
     "007-D1": {
       "japanese": "ツォン\n「くそっ……」{NEW}\n「{AERITH}を…手放したのが\n ケチ…の……つきはじめ…だ…」{NEW}\n「社長は……判断を\n あや……まった……」",
-      "baseline": "청\n「젠장……」{NEW}\n「{AERITH}를 놓아준 게……\n 불운의 시작이었어……」{NEW}\n「사장님이…… 판단을\n 잘못하셨군……」",
+      "baseline": "청\n「젠장……」{NEW}\n「{AERITH}를… 놓아준 게\n 불운…의…… 시작…이었지…」{NEW}\n「사장님은…… 판단을\n 그르……치셨다……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -284,10 +322,10 @@
           "청",
           "「젠장……」",
           "「",
-          "를 놓아준 게……",
-          " 불운의 시작이었어……」",
-          "「사장님이…… 판단을",
-          " 잘못하셨군……」"
+          "를… 놓아준 게",
+          " 불운…의…… 시작…이었지…」",
+          "「사장님은…… 판단을",
+          " 그르……치셨다……」"
         ],
         "references": [
           {
@@ -324,7 +362,7 @@
     },
     "008-D1": {
       "japanese": "{AERITH}\n「あなたたち、かんちがいしてる」{NEW}\n「約束の地、あなたたちが考えてるのと\n ちがうもの」",
-      "baseline": "{AERITH}\n「당신들이 잘못 생각하고 있어」{NEW}\n「약속의 땅은 당신들이\n 생각하는 것과 달라」",
+      "baseline": "{AERITH}\n「당신들, 잘못 알고 있어」{NEW}\n「약속의 땅, 당신들이 생각하는 것과는\n 달라」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -334,9 +372,28 @@
         "japanese_hex": "ED E7 DD 6B 73 5F 5F 61 3D 4B 99 61 0B 6D 57 65 8B DE E8 DD FC A6 FC A9 7B FA 03 3D 6B 73 5F 5F 61 0B FC 91 6F 65 8B 7B 67 E7 3F 61 0B 69 85 7B DE",
         "patched_hex": "ED E7 DD 00 77 4B 3D FC 14 14 A5 1E E4 91 09 DE E8 DD FA 76 74 7B E4 FA 86 3D 00 77 4B 6C E4 2B 14 A5 31 E4 1F 21 E7 3F 79 FA B9 E4 18 7F DE",
         "rewrite_runs": [
-          "「당신들이 잘못 생각하고 있어」",
-          "「약속의 땅은 당신들이",
-          " 생각하는 것과 달라」"
+          "「당신들, 잘못 알고 있어」",
+          "「약속의 땅, 당신들이 생각하는 것과는",
+          " 달라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2076,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              220,
+              41
+            ],
+            "after": [
+              229,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -354,7 +411,7 @@
     },
     "009-D1": {
       "japanese": "{AERITH}\n「それに、わたし、協力なんてしないから」{NEW}\n「どっちにしても、神羅には\n 勝ち目はなかったのよ」",
-      "baseline": "{AERITH}\n「그리고 난 협력할 생각도 없어」{NEW}\n「어차피 신라가\n 이길 가능성은 없었던 거야」",
+      "baseline": "{AERITH}\n「그리고, 난, 협력 같은 건 안 할 거니까」{NEW}\n「어느 쪽이든, 신라에는\n 승산이 없었던 거야」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -364,9 +421,28 @@
         "japanese_hex": "ED E7 DD 5D 8D 75 3D 97 5F 57 3D FD 9D FA C5 73 99 65 57 73 6D 4B 87 DE E8 DD 27 9D 61 75 57 65 85 3D FA 35 FA 62 75 41 E7 3F FC 31 61 FA C2 41 73 4B 9D 5F 7B 95 DE",
         "patched_hex": "ED E7 DD 24 88 1E 3D 28 3D FC 9C FA A3 A5 9B E4 7C 0B 32 27 DE E8 DD 09 FA 5D E4 FC 12 6C 4A 3D 77 A8 6E FC BF E7 3F FB 70 FB 48 8A E4 30 81 75 1A DE",
         "rewrite_runs": [
-          "「그리고 난 협력할 생각도 없어」",
-          "「어차피 신라가",
-          " 이길 가능성은 없었던 거야」"
+          "「그리고, 난, 협력 같은 건 안 할 거니까」",
+          "「어느 쪽이든, 신라에는",
+          " 승산이 없었던 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2107,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              230,
+              41
+            ],
+            "after": [
+              248,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -384,7 +460,7 @@
     },
     "010-D1": {
       "japanese": "ツォン\n「ハハ……きびしいな。\n {AERITH}……らしい……言葉だ」",
-      "baseline": "청\n「하하…… 매정하군.\n {AERITH}……다운 말이야」",
+      "baseline": "청\n「하하…… 매섭군.\n {AERITH}……다운…… 말이다」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -395,9 +471,9 @@
         "patched_hex": "FC 25 E7 DD A5 A5 D2 D2 13 FC 13 30 23 3E E7 3F ED D2 D2 FA 69 79 D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「하하…… 매정하군.",
+          "「하하…… 매섭군.",
           " ",
-          "……다운 말이야」"
+          "……다운…… 말이다」"
         ],
         "references": [
           {
@@ -428,7 +504,7 @@
     },
     "011-D1": {
       "japanese": "ツォン\n「キーストーン……\n 祭壇に……置いて……み……ろ」",
-      "baseline": "청\n「키스톤을……\n 제단에…… 놓아 봐……」",
+      "baseline": "청\n「키스톤……\n 제단에…… 놓아…… 봐……라」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -439,8 +515,8 @@
         "patched_hex": "FC 25 E7 DD FC 53 E4 58 FC 67 8B D2 D2 E7 3F 56 FA 65 6E D2 D2 FD 2F 7A D2 D2 03 A8 D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「키스톤을……",
-          " 제단에…… 놓아 봐……」"
+          "「키스톤……",
+          " 제단에…… 놓아…… 봐……라」"
         ],
         "references": [
           {
@@ -460,6 +536,25 @@
             ],
             "term": "키스톤",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2693,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              202,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -539,7 +634,7 @@
     },
     "014-D1": {
       "japanese": "{AERITH}\n「……ツォンはタークスで敵だけど\n 子供のころから知ってる」{NEW}\n「わたし、そういう人、少ないから。\n 世界中、ほんの少ししかいない\n わたしのこと、知ってる人……」",
-      "baseline": "{AERITH}\n「……청은 턱스니까 적이지만\n 어릴 때부터 알고 지냈어」{NEW}\n「난 그런 사람이 별로 없거든.\n 날 아는 사람이……\n 세상에 몇 안 되니까」",
+      "baseline": "{AERITH}\n「……청은 턱스고 적이지만\n 어릴 때부터 알고 지냈어」{NEW}\n「난, 그런 사람이, 별로 없거든.\n 온 세상에, 정말 몇 안 돼\n 나를, 아는 사람이……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -549,11 +644,11 @@
         "japanese_hex": "ED E7 DD D2 D2 62 AC 98 41 5E D0 4E 58 25 FA 91 1F 51 27 E7 3F FB 0D FB 0E 7B 53 8F 4B 87 FC 85 9D 65 8B DE E8 DD 97 5F 57 3D 5D 69 6D 69 FB 91 3D FC B2 73 6D 4B 87 3E E7 3F FA 58 FC 7A FB 9F 3D 49 99 7B FC B2 57 57 4B 6D 73 6D E7 3F 97 5F 57 7B 53 67 3D FC 85 9D 65 8B FB 91 D2 D2 DE",
         "patched_hex": "ED E7 DD D2 D2 FC 25 8A E4 FB 79 58 A8 54 E4 65 6C 9B 5C E7 3F 09 FA A7 8B E4 65 69 D9 E4 E1 1E E4 91 81 09 DE E8 DD 28 3D 24 51 E4 6D A1 3D 65 0B 32 27 3E E7 3F 72 0A 6E 3D 7A 9A E4 C4 25 E4 FB 1A 6E E4 30 09 E7 3F 28 6E E4 42 01 3D E1 1E E4 91 31 E4 6D A1 D2 D2 DE",
         "rewrite_runs": [
-          "「……청은 턱스니까 적이지만",
+          "「……청은 턱스고 적이지만",
           " 어릴 때부터 알고 지냈어」",
-          "「난 그런 사람이 별로 없거든.",
-          " 날 아는 사람이……",
-          " 세상에 몇 안 되니까」"
+          "「난, 그런 사람이, 별로 없거든.",
+          " 온 세상에, 정말 몇 안 돼",
+          " 나를, 아는 사람이……」"
         ],
         "references": [
           {
@@ -595,7 +690,7 @@
     },
     "015": {
       "japanese": "ツォン\n「私は……まだ、生きている……」",
-      "baseline": "청\n「난…… 아직 살아 있어……」",
+      "baseline": "청\n「나는…… 아직, 살아 있다……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -608,7 +703,7 @@
         "patched_hex": "FC 25 E7 DD 28 31 D2 D2 7A 9C 3D FB 49 7A E4 91 79 D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「난…… 아직 살아 있어……」"
+          "「나는…… 아직, 살아 있다……」"
         ],
         "references": [
           {
@@ -712,7 +807,7 @@
     },
     "004-D2-3": {
       "japanese": "ツォン\n「セフィロスが……捜しているのは\n ……約束の地じゃない……」",
-      "baseline": "청\n「세피로스가…… 찾는 건\n ……약속의 땅이 아니야……」",
+      "baseline": "청\n「세피로스가…… 찾고 있는 건\n ……약속의 땅이 아니다……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -724,8 +819,8 @@
         "patched_hex": "FC 25 E7 DD 72 76 55 58 13 D2 D2 FC 1B 1E E4 91 31 E4 19 E7 3F D2 D2 FA 76 74 7B E4 FA 86 8E E4 7A 32 7F D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「세피로스가…… 찾는 건",
-          " ……약속의 땅이 아니야……」"
+          "「세피로스가…… 찾고 있는 건",
+          " ……약속의 땅이 아니다……」"
         ],
         "references": [
           {
@@ -736,6 +831,42 @@
             ],
             "term": "청",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2556,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2556,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -754,7 +885,7 @@
     },
     "005-D2-3": {
       "japanese": "{CLOUD}\n「セフィロス?\n 中にいるのか!?」",
-      "baseline": "{CLOUD}\n「세피로스?\n 안에 있는 거야!?」",
+      "baseline": "{CLOUD}\n「세피로스?\n 안에 있는 건가!?」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -766,7 +897,43 @@
         "patched_hex": "EA E7 DD 72 76 55 58 AF E7 3F 8D 6E E4 91 31 E4 19 13 AE DE",
         "rewrite_runs": [
           "「세피로스?",
-          " 안에 있는 거야!?」"
+          " 안에 있는 건가!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1758,
+            "id": 3,
+            "before": [
+              180,
+              8,
+              133,
+              57
+            ],
+            "after": [
+              136,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1758,
+            "id": 3,
+            "before": [
+              180,
+              8,
+              133,
+              57
+            ],
+            "after": [
+              136,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -782,7 +949,7 @@
     },
     "006-D2-3": {
       "japanese": "ツォン\n「自分で……\n たしかめるんだな……」",
-      "baseline": "청\n「직접……\n 확인해 보라고……」",
+      "baseline": "청\n「직접……\n 확인해 봐라……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -795,7 +962,7 @@
         "rewrite_runs": [
           "청",
           "「직접……",
-          " 확인해 보라고……」"
+          " 확인해 봐라……」"
         ],
         "references": [
           {
@@ -824,7 +991,7 @@
     },
     "007-D2-3": {
       "japanese": "ツォン\n「くそっ……」{NEW}\n「{AERITH}を…手放したのが\n ケチ…の……つきはじめ…だ…」{NEW}\n「社長は……判断を\n あや……まった……」",
-      "baseline": "청\n「젠장……」{NEW}\n「{AERITH}를 놓아준 게……\n 불운의 시작이었어……」{NEW}\n「사장님이…… 판단을\n 잘못하셨군……」",
+      "baseline": "청\n「젠장……」{NEW}\n「{AERITH}를… 놓아준 게\n 불운…의…… 시작…이었지…」{NEW}\n「사장님은…… 판단을\n 그르……치셨다……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -838,10 +1005,10 @@
           "청",
           "「젠장……」",
           "「",
-          "를 놓아준 게……",
-          " 불운의 시작이었어……」",
-          "「사장님이…… 판단을",
-          " 잘못하셨군……」"
+          "를… 놓아준 게",
+          " 불운…의…… 시작…이었지…」",
+          "「사장님은…… 판단을",
+          " 그르……치셨다……」"
         ],
         "references": [
           {
@@ -878,7 +1045,7 @@
     },
     "008-D2-3": {
       "japanese": "{AERITH}\n「あなたたち、かんちがいしてる」{NEW}\n「約束の地、あなたたちが考えてるのと\n ちがうもの」",
-      "baseline": "{AERITH}\n「당신들이 잘못 생각하고 있어」{NEW}\n「약속의 땅은 당신들이\n 생각하는 것과 달라」",
+      "baseline": "{AERITH}\n「당신들, 잘못 알고 있어」{NEW}\n「약속의 땅, 당신들이 생각하는 것과는\n 달라」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -889,9 +1056,45 @@
         "japanese_hex": "ED E7 DD 6B 73 5F 5F 61 3D 4B 99 61 0B 6D 57 65 8B DE E8 DD FC A6 FC A9 7B FA 03 3D 6B 73 5F 5F 61 0B FC 91 6F 65 8B 7B 67 E7 3F 61 0B 69 85 7B DE",
         "patched_hex": "ED E7 DD 00 77 4B 3D FC 14 14 A5 1E E4 91 09 DE E8 DD FA 76 74 7B E4 FA 86 3D 00 77 4B 8E E4 2B 14 A5 31 E4 1F 21 E7 3F 79 FA B9 E4 18 7F DE",
         "rewrite_runs": [
-          "「당신들이 잘못 생각하고 있어」",
-          "「약속의 땅은 당신들이",
-          " 생각하는 것과 달라」"
+          "「당신들, 잘못 알고 있어」",
+          "「약속의 땅, 당신들이 생각하는 것과는",
+          " 달라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2076,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              220,
+              41
+            ],
+            "after": [
+              229,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2076,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              220,
+              41
+            ],
+            "after": [
+              229,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -909,7 +1112,7 @@
     },
     "009-D2-3": {
       "japanese": "{AERITH}\n「それに、わたし、協力なんてしないから」{NEW}\n「どっちにしても、神羅には\n 勝ち目はなかったのよ」",
-      "baseline": "{AERITH}\n「그리고 난 협력할 생각도 없어」{NEW}\n「어차피 신라가\n 이길 가능성은 없었던 거야」",
+      "baseline": "{AERITH}\n「그리고, 난, 협력 같은 건 안 할 거니까」{NEW}\n「어느 쪽이든, 신라에는\n 승산이 없었던 거야」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -920,9 +1123,45 @@
         "japanese_hex": "ED E7 DD 5D 8D 75 3D 97 5F 57 3D FD 9D FA C5 73 99 65 57 73 6D 4B 87 DE E8 DD 27 9D 61 75 57 65 85 3D FA 35 FA 62 75 41 E7 3F FC 31 61 FA C2 41 73 4B 9D 5F 7B 95 DE",
         "patched_hex": "ED E7 DD 24 88 1E 3D 28 3D FC 9C FA A3 A5 9B E4 7C 0B 32 27 DE E8 DD 09 FA 5D E4 FC 12 8E 4A 3D 77 A8 6E 1C E7 3F FB 70 FB 48 8A E4 80 81 75 E4 1F DE",
         "rewrite_runs": [
-          "「그리고 난 협력할 생각도 없어」",
-          "「어차피 신라가",
-          " 이길 가능성은 없었던 거야」"
+          "「그리고, 난, 협력 같은 건 안 할 거니까」",
+          "「어느 쪽이든, 신라에는",
+          " 승산이 없었던 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2107,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              230,
+              41
+            ],
+            "after": [
+              248,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2107,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              230,
+              41
+            ],
+            "after": [
+              248,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -940,7 +1179,7 @@
     },
     "010-D2-3": {
       "japanese": "ツォン\n「ハハ……きびしいな。\n {AERITH}……らしい……言葉だ」",
-      "baseline": "청\n「하하…… 매정하군.\n {AERITH}……다운 말이야」",
+      "baseline": "청\n「하하…… 매섭군.\n {AERITH}……다운…… 말이다」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -952,9 +1191,9 @@
         "patched_hex": "FC 25 E7 DD A5 A5 D2 D2 13 FC 13 80 23 3E E7 3F ED D2 D2 FA 69 79 D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「하하…… 매정하군.",
+          "「하하…… 매섭군.",
           " ",
-          "……다운 말이야」"
+          "……다운…… 말이다」"
         ],
         "references": [
           {
@@ -985,7 +1224,7 @@
     },
     "011-D2-3": {
       "japanese": "ツォン\n「キーストーン……\n 祭壇に……置いて……み……ろ」",
-      "baseline": "청\n「키스톤을……\n 제단에…… 놓아 봐……」",
+      "baseline": "청\n「키스톤……\n 제단에…… 놓아…… 봐……라」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -997,8 +1236,8 @@
         "patched_hex": "FC 25 E7 DD FC 53 E4 58 FC 67 8B D2 D2 E7 3F 97 FA 65 6E D2 D2 FD 2F 7A D2 D2 03 A8 D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「키스톤을……",
-          " 제단에…… 놓아 봐……」"
+          "「키스톤……",
+          " 제단에…… 놓아…… 봐……라」"
         ],
         "references": [
           {
@@ -1018,6 +1257,42 @@
             ],
             "term": "키스톤",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2693,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              202,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2693,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              202,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -1072,7 +1347,7 @@
     },
     "014-D2-3": {
       "japanese": "{AERITH}\n「……ツォンはタークスで敵だけど\n 子供のころから知ってる」{NEW}\n「わたし、そういう人、少ないから。\n 世界中、ほんの少ししかいない\n わたしのこと、知ってる人……」",
-      "baseline": "{AERITH}\n「……청은 턱스니까 적이지만\n 어릴 때부터 알고 지냈어」{NEW}\n「난 그런 사람이 별로 없거든.\n 날 아는 사람이……\n 세상에 몇 안 되니까」",
+      "baseline": "{AERITH}\n「……청은 턱스고 적이지만\n 어릴 때부터 알고 지냈어」{NEW}\n「난, 그런 사람이, 별로 없거든.\n 온 세상에, 정말 몇 안 돼\n 나를, 아는 사람이……」",
       "seed": {
         "field": "JTMPIN1.DAT",
         "discs": [
@@ -1083,11 +1358,11 @@
         "japanese_hex": "ED E7 DD D2 D2 62 AC 98 41 5E D0 4E 58 25 FA 91 1F 51 27 E7 3F FB 0D FB 0E 7B 53 8F 4B 87 FC 85 9D 65 8B DE E8 DD 97 5F 57 3D 5D 69 6D 69 FB 91 3D FC B2 73 6D 4B 87 3E E7 3F FA 58 FC 7A FB 9F 3D 49 99 7B FC B2 57 57 4B 6D 73 6D E7 3F 97 5F 57 7B 53 67 3D FC 85 9D 65 8B FB 91 D2 D2 DE",
         "patched_hex": "ED E7 DD D2 D2 FC 25 8A E4 FB 79 58 55 E4 B1 8E 9B 59 E7 3F 09 FA A7 8B E4 B1 69 D9 E4 7D 1E E4 91 81 09 DE E8 DD 28 3D 24 51 E4 6D 4E 3D B1 0B 32 27 3E E7 3F 72 0A 6E 3D 7A 9A E4 C4 25 E4 FB 1A 6E E4 80 09 E7 3F 28 6E E4 42 01 3D 7D 1E E4 91 31 E4 6D 4E D2 D2 DE",
         "rewrite_runs": [
-          "「……청은 턱스니까 적이지만",
+          "「……청은 턱스고 적이지만",
           " 어릴 때부터 알고 지냈어」",
-          "「난 그런 사람이 별로 없거든.",
-          " 날 아는 사람이……",
-          " 세상에 몇 안 되니까」"
+          "「난, 그런 사람이, 별로 없거든.",
+          " 온 세상에, 정말 몇 안 돼",
+          " 나를, 아는 사람이……」"
         ],
         "references": [
           {

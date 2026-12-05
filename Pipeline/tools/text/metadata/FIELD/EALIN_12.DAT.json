@@ -4,7 +4,7 @@
   "rows": {
     "001": {
       "japanese": "{AERITH}\n「この人、{CLOUD}。\n わたしのボディーガードよ」",
-      "baseline": "{AERITH}\n「이쪽은 {CLOUD},\n 보디가드야」",
+      "baseline": "{AERITH}\n「이쪽은 {CLOUD}.\n 내 보디가드야」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -17,8 +17,8 @@
         "patched_hex": "ED E7 DD 6C FC 12 8A E4 EA 3E E7 3F 6F E4 67 FA 97 13 02 7F DE",
         "rewrite_runs": [
           "「이쪽은 ",
-          ",",
-          " 보디가드야」"
+          ".",
+          " 내 보디가드야」"
         ],
         "references": [
           {
@@ -46,7 +46,7 @@
     },
     "002": {
       "japanese": "エルミナ\n「ボディーガードって……\n おまえ、また狙われたのかい!?」",
-      "baseline": "엘미나\n「보디가드라니……\n 너, 또 쫓긴 거니!?」",
+      "baseline": "엘미나\n「보디가드라니……\n 너를 또 노린 거니!?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -60,7 +60,7 @@
         "rewrite_runs": [
           "엘미나",
           "「보디가드라니……",
-          " 너, 또 쫓긴 거니!?」"
+          " 너를 또 노린 거니!?」"
         ]
       },
       "parts": [
@@ -78,7 +78,7 @@
     },
     "003": {
       "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
-      "baseline": "엘미나\n「어디 다친 데는 없니!?」",
+      "baseline": "엘미나\n「몸은 괜찮니!? 다친 데는 없어!?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -91,7 +91,60 @@
         "patched_hex": "FB 99 62 28 E7 DD FB 0C 8A AE AF E4 79 FC 39 E4 44 31 E4 30 32 AE AF DE",
         "rewrite_runs": [
           "엘미나",
-          "「어디 다친 데는 없니!?」"
+          "「몸은 괜찮니!? 다친 데는 없어!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1327,
+            "id": 0,
+            "before": [
+              100,
+              30,
+              197,
+              41
+            ],
+            "after": [
+              216,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1327,
+            "id": 0,
+            "before": [
+              100,
+              30,
+              197,
+              41
+            ],
+            "after": [
+              216,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1327,
+            "id": 0,
+            "before": [
+              100,
+              30,
+              197,
+              41
+            ],
+            "after": [
+              216,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -107,7 +160,7 @@
     },
     "004": {
       "japanese": "{AERITH}\n「だいじょうぶ。\n 今日は{CLOUD}もいてくれたし」",
-      "baseline": "{AERITH}\n「괜찮아.\n 오늘은 {CLOUD}가 함께 있었으니까」",
+      "baseline": "{AERITH}\n「괜찮아.\n 오늘은 {CLOUD}가 곁에 있어 줘서」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -121,11 +174,60 @@
         "rewrite_runs": [
           "「괜찮아.",
           " 오늘은 ",
-          "가 함께 있었으니까」"
+          "가 곁에 있어 줘서」"
         ],
-        "window_width": [
-          220,
-          235
+        "window_sizes": [
+          {
+            "offset": 1343,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              220,
+              57
+            ],
+            "after": [
+              253,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1343,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              220,
+              57
+            ],
+            "after": [
+              253,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1343,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              220,
+              57
+            ],
+            "after": [
+              253,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -175,7 +277,13 @@
     },
     "006": {
       "japanese": "{AERITH}\n「ねぇ、これからどうするの?」",
-      "baseline": "{AERITH}\n「저기, 이제 어떻게\n 할 거야?」",
+      "baseline": "{AERITH}\n「저기, 이제 어쩔 거야?」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -187,20 +295,13 @@
         "japanese_hex": "ED E7 DD 79 AB 3D 53 8D 4B 87 27 69 59 8B 7B AF DE",
         "patched_hex": "ED E7 DD 94 71 3D 79 8C E4 FB A2 96 6C A8 45 E7 3F 91 09 AF DE",
         "rewrite_runs": [
-          "「저기, 이제 어떻게",
-          " 할 거야?」"
-        ]
+          "「저기, 이제 어쩔 거야?」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{AERITH}\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "007": {
       "japanese": "{CLOUD}\n「……7番街は遠いのか?\n {TIFA}の店に行きたいんだ」",
@@ -219,6 +320,59 @@
           "「……7번가는 멀어?",
           " ",
           "네 가게에 가고 싶어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1416,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              218,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1416,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              218,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1416,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              218,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -236,7 +390,7 @@
     },
     "008": {
       "japanese": "{AERITH}\n「{TIFA}って……女の人?」",
-      "baseline": "{AERITH}\n「{TIFA}…… 여자야?」",
+      "baseline": "{AERITH}\n「{TIFA}라면…… 여자야?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -249,7 +403,60 @@
         "patched_hex": "ED E7 DD EC A8 31 E4 6D A1 D2 D2 E4 82 92 7F AF DE",
         "rewrite_runs": [
           "「",
-          "…… 여자야?」"
+          "라면…… 여자야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1435,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              207,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1435,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              207,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1435,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              207,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -317,7 +524,7 @@
     },
     "011": {
       "japanese": "{CLOUD}\n「彼女?\n     そんなんじゃない!\n     そんなところだ",
-      "baseline": "{CLOUD}\n「애인?」\n    그런 거 아냐!\n    그런 셈이지",
+      "baseline": "{CLOUD}\n「애인이냐고?\n     그런 사이 아니야!\n     비슷한 사이야",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -329,9 +536,9 @@
         "japanese_hex": "EA E7 DD FD 51 FA 9C AF E7 3F 3F 3F 3F 3F 5D 99 73 99 17 9F 73 6D AE E7 3F 3F 3F 3F 3F 5D 99 73 67 53 8F 1F",
         "patched_hex": "EA E7 DD FB 87 8F AF E7 3F 3F 3F 3F 24 51 E4 1B E4 7A FB 3A AE E7 3F 3F 3F 3F 24 53 23",
         "rewrite_runs": [
-          "「애인?」",
-          "    그런 거 아냐!",
-          "    그런 셈이지"
+          "「애인이냐고?",
+          "     그런 사이 아니야!",
+          "     비슷한 사이야"
         ]
       },
       "parts": [
@@ -375,7 +582,7 @@
     },
     "013": {
       "japanese": "{AERITH}\n「そ〜んなにムキにならなくても\n いいと思うけど」",
-      "baseline": "{AERITH}\n「그렇게 발끈할 필요는\n 없잖아」",
+      "baseline": "{AERITH}\n「그렇게까지 발끈할\n 필요는 없잖아」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -387,8 +594,8 @@
         "japanese_hex": "ED E7 DD 5D D1 99 73 75 80 4C 75 73 87 73 4F 65 85 E7 3F 6D 6D 67 FC 8D 69 51 27 DE",
         "patched_hex": "ED E7 DD 24 D1 53 1B E4 96 FB 4C A5 9B E4 7C 7A 45 E7 3F FA 21 FD 0E 8A 44 DE",
         "rewrite_runs": [
-          "「그렇게 발끈할 필요는",
-          " 없잖아」"
+          "「그렇게까지 발끈할",
+          " 필요는 없잖아」"
         ]
       },
       "parts": [
@@ -404,7 +611,7 @@
     },
     "014": {
       "japanese": "{AERITH}\n「ふ〜ん、いいねえ」",
-      "baseline": "{AERITH}\n「흐음, 좋네」",
+      "baseline": "{AERITH}\n「흐음, 좋은데」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -416,7 +623,7 @@
         "japanese_hex": "ED E7 DD 45 D1 99 3D 6D 6D 79 6F DE",
         "patched_hex": "ED E7 DD FC AF D1 FB BE 3D 24 4F AF DE",
         "rewrite_runs": [
-          "「흐음, 좋네」"
+          "「흐음, 좋은데」"
         ]
       },
       "parts": [
@@ -430,7 +637,7 @@
     },
     "015": {
       "japanese": "{AERITH}\n「でも、まあ、いいわ」",
-      "baseline": "{AERITH}\n「뭐, 나야 괜찮지만」",
+      "baseline": "{AERITH}\n「뭐, 그건 됐고」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -442,7 +649,7 @@
         "japanese_hex": "ED E7 DD 25 85 3D 7D 6B 3D 6D 6D 97 DE",
         "patched_hex": "ED E7 DD 24 4F 45 3D 61 3D 98 7A DE",
         "rewrite_runs": [
-          "「뭐, 나야 괜찮지만」"
+          "「뭐, 그건 됐고」"
         ]
       },
       "parts": [
@@ -456,7 +663,7 @@
     },
     "016": {
       "japanese": "{AERITH}\n「7番街だったわね。\n 私が案内してあげる」",
-      "baseline": "{AERITH}\n「7번가랬지?\n 내가 길을 알려 줄게」",
+      "baseline": "{AERITH}\n「7번가라고 했지?\n 내가 길을 안내해 줄게」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -468,8 +675,61 @@
         "japanese_hex": "ED E7 DD 3A FC 05 FC 06 1F 9D 5F 97 79 3E E7 3F FC B5 0B FC 7B FB AD 57 65 6B 11 8B DE",
         "patched_hex": "ED E7 DD 3A B1 13 A8 1E E4 0E 9B AF E7 3F 6F 13 E4 8D 6F 01 FB E5 1B DE",
         "rewrite_runs": [
-          "「7번가랬지?",
-          " 내가 길을 알려 줄게」"
+          "「7번가라고 했지?",
+          " 내가 길을 안내해 줄게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1662,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              142,
+              57
+            ],
+            "after": [
+              159,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1662,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              142,
+              57
+            ],
+            "after": [
+              159,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1662,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              142,
+              57
+            ],
+            "after": [
+              159,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -485,7 +745,7 @@
     },
     "017": {
       "japanese": "{CLOUD}\n「冗談じゃない。\n また危ない目にあったら\n どうするんだ?」",
-      "baseline": "{CLOUD}\n「말도 안 돼.\n 또 위험한 일을 당하면\n 어쩌려고?」",
+      "baseline": "{CLOUD}\n「그건 안 돼.\n 또 위험한 일을 당하면\n 어쩌려고?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -497,9 +757,62 @@
         "japanese_hex": "EA E7 DD FE 3E FE 19 17 9F 73 6D 3E E7 3F 7D 5F FC 52 73 6D FA C2 75 6B 9D 5F 87 E7 3F 27 69 59 8B 99 1F AF DE",
         "patched_hex": "EA E7 DD FA 56 FA 68 A5 9B E4 5A A8 3E E7 3F FA 8E E4 6A FC 96 A6 E4 0A FC A5 6E E7 3F FC 20 04 E4 BB 45 E4 91 09 DE",
         "rewrite_runs": [
-          "「말도 안 돼.",
+          "「그건 안 돼.",
           " 또 위험한 일을 당하면",
           " 어쩌려고?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1685,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              147,
+              73
+            ],
+            "after": [
+              152,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1685,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              147,
+              73
+            ],
+            "after": [
+              152,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1685,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              147,
+              73
+            ],
+            "after": [
+              152,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -583,7 +896,7 @@
     },
     "020": {
       "japanese": "{CLOUD}\n「……まあ、そうだとしても\n 女の力をかりるなんて…」",
-      "baseline": "{CLOUD}\n「……그래도 그렇지,\n 여자한테 도움을 받다니……」",
+      "baseline": "{CLOUD}\n「……그래도 그렇지,\n 여자한테 도움을 받자니……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -596,11 +909,60 @@
         "patched_hex": "EA E7 DD D2 D2 61 3D 24 53 79 E4 A5 55 A8 45 E7 3F 82 92 7B E4 FC BB 8B E4 FB 41 88 31 E4 19 D2 DE",
         "rewrite_runs": [
           "「……그래도 그렇지,",
-          " 여자한테 도움을 받다니……」"
+          " 여자한테 도움을 받자니……」"
         ],
-        "window_width": [
-          171,
-          195
+        "window_sizes": [
+          {
+            "offset": 1754,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              171,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1754,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              171,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1754,
+            "id": 2,
+            "before": [
+              50,
+              35,
+              171,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -616,7 +978,7 @@
     },
     "021": {
       "japanese": "{AERITH}\n「女!! 女の力なんて!?」",
-      "baseline": "{AERITH}\n「여자!! 여자의 힘이라니!?」",
+      "baseline": "{AERITH}\n「여자!? 여자한테 도움을!?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -628,7 +990,7 @@
         "japanese_hex": "ED E7 DD FA 9C AE AE 3F FA 9C 7B FA C5 73 99 65 AE AF DE",
         "patched_hex": "ED E7 DD 82 92 AE AE E4 82 92 7B E4 FC BB 6C A8 22 AE AF DE",
         "rewrite_runs": [
-          "「여자!! 여자의 힘이라니!?」"
+          "「여자!? 여자한테 도움을!?」"
         ],
         "window_width": [
           187,
@@ -646,7 +1008,7 @@
     },
     "022": {
       "japanese": "{AERITH}\n「そういう言い方されて\n だまってるわけにはいかないわね」",
-      "baseline": "{AERITH}\n「그런 소리를 듣고\n 가만있을 순 없지」",
+      "baseline": "{AERITH}\n「그런 소리를 듣고서\n 어떻게 가만있겠어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -658,8 +1020,8 @@
         "japanese_hex": "ED E7 DD 5D 69 6D 69 FC 58 6D FA 7D 55 8D 65 E7 3F 1F 7D 9D 65 8B 97 51 75 41 6D 4B 73 6D 97 79 DE",
         "patched_hex": "ED E7 DD 24 53 1B E4 26 A5 32 E7 3F 13 5C AD E4 91 8B E4 BB E4 30 31 1A DE",
         "rewrite_runs": [
-          "「그런 소리를 듣고",
-          " 가만있을 순 없지」"
+          "「그런 소리를 듣고서",
+          " 어떻게 가만있겠어」"
         ]
       },
       "parts": [
@@ -702,6 +1064,59 @@
             ],
             "matching_phrase": "나, 7번가까지\n클라우드를 데려다주고 올게"
           }
+        ],
+        "window_sizes": [
+          {
+            "offset": 1828,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              204,
+              73
+            ],
+            "after": [
+              221,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1828,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              204,
+              73
+            ],
+            "after": [
+              221,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1828,
+            "id": 1,
+            "before": [
+              160,
+              30,
+              204,
+              73
+            ],
+            "after": [
+              221,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -721,7 +1136,7 @@
     },
     "024": {
       "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
-      "baseline": "엘미나\n「아이고.\n 한다면 말을 안 듣는다니까」",
+      "baseline": "엘미나\n「아이고.\n 한번 하겠다고 하면 누구 말도 안 듣지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -735,7 +1150,60 @@
         "rewrite_runs": [
           "엘미나",
           "「아이고.",
-          " 한다면 말을 안 듣는다니까」"
+          " 한번 하겠다고 하면 누구 말도 안 듣지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1844,
+            "id": 0,
+            "before": [
+              100,
+              20,
+              184,
+              57
+            ],
+            "after": [
+              246,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1844,
+            "id": 0,
+            "before": [
+              100,
+              20,
+              184,
+              57
+            ],
+            "after": [
+              246,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1844,
+            "id": 0,
+            "before": [
+              100,
+              20,
+              184,
+              57
+            ],
+            "after": [
+              246,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -753,7 +1221,17 @@
     },
     "025": {
       "japanese": "エルミナ\n「でも、明日にしたらどうだい?\n 今日はもう遅くなってきたし」",
-      "baseline": "엘미나\n「그럼 내일 가지\n 그러니?\n 오늘은 벌써 늦었잖니」",
+      "baseline": "엘미나\n「그럼 내일 가지 그러니?\n 오늘은 벌써 늦었잖니」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -766,8 +1244,7 @@
         "patched_hex": "FB 99 62 28 E7 DD A5 9B 5C E4 6F 90 E4 13 31 E4 1B E7 3F 09 FA 8C 1D 32 AF E7 3F 83 FA 5E 8A E4 2D 80 E4 FD 34 81 0B 32 27 D2 DE",
         "rewrite_runs": [
           "엘미나",
-          "「그럼 내일 가지",
-          " 그러니?",
+          "「그럼 내일 가지 그러니?",
           " 오늘은 벌써 늦었잖니」"
         ],
         "references": [
@@ -779,22 +1256,12 @@
             ],
             "matching_phrase": "그럼 내일 가지 그러니?"
           }
-        ]
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "026": {
       "japanese": "{AERITH}\n「うん、わかった、お母さん」",
@@ -824,7 +1291,7 @@
     },
     "027": {
       "japanese": "エルミナ\n「{AERITH}、ベッドの準備をしておくれ」",
-      "baseline": "엘미나\n「{AERITH}, 잠자리 좀 봐주렴」",
+      "baseline": "엘미나\n「{AERITH}, 손님 잠자리 좀 봐주렴」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -838,7 +1305,7 @@
         "rewrite_runs": [
           "엘미나",
           "「",
-          ", 잠자리 좀 봐주렴」"
+          ", 손님 잠자리 좀 봐주렴」"
         ]
       },
       "parts": [
@@ -856,7 +1323,7 @@
     },
     "028": {
       "japanese": "エルミナ\n「あんたのその目の輝きは……\n ソルジャーなんだろ?」",
-      "baseline": "엘미나\n「그 눈빛은……\n 솔저였구나?」",
+      "baseline": "엘미나\n「그 눈빛을 보니……\n 솔저 맞지?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -869,8 +1336,8 @@
         "patched_hex": "",
         "rewrite_runs": [
           "엘미나",
-          "「그 눈빛은……",
-          " 솔저였구나?」"
+          "「그 눈빛을 보니……",
+          " 솔저 맞지?」"
         ]
       },
       "parts": [
@@ -888,7 +1355,7 @@
     },
     "029": {
       "japanese": "{CLOUD}\n「ああ。\n だが、むかしの話だ…」",
-      "baseline": "{CLOUD}\n「그래.\n 옛날 얘기지만……」",
+      "baseline": "{CLOUD}\n「그래.\n 하지만 예전 일이야……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -901,7 +1368,7 @@
         "patched_hex": "",
         "rewrite_runs": [
           "「그래.",
-          " 옛날 얘기지만……」"
+          " 하지만 예전 일이야……」"
         ]
       },
       "parts": [
@@ -917,7 +1384,7 @@
     },
     "030": {
       "japanese": "エルミナ\n「………。\n 言いにくいんだけど……」{NEW}\n「今夜のうちに\n 出ていってくれないかい?\n {AERITH}にはないしょでさ」",
-      "baseline": "엘미나\n「…………\n 말하기 조심스럽지만……」{NEW}\n「부탁인데\n 밤중에 나가주지 않겠어?\n {AERITH}에겐 비밀로 하고」",
+      "baseline": "엘미나\n「……….\n 이런 말은 하기 어렵지만……」{NEW}\n「오늘 밤 안에\n 나가 주지 않겠어?\n {AERITH}한텐 비밀로 하고」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -930,12 +1397,12 @@
         "patched_hex": "",
         "rewrite_runs": [
           "엘미나",
-          "「…………",
-          " 말하기 조심스럽지만……」",
-          "「부탁인데",
-          " 밤중에 나가주지 않겠어?",
+          "「……….",
+          " 이런 말은 하기 어렵지만……」",
+          "「오늘 밤 안에",
+          " 나가 주지 않겠어?",
           " ",
-          "에겐 비밀로 하고」"
+          "한텐 비밀로 하고」"
         ],
         "references": [
           {
@@ -971,7 +1438,7 @@
     },
     "031": {
       "japanese": "エルミナ\n「ソルジャーなんて……\n また{AERITH}が悲しい思いを\n することになる……」",
-      "baseline": "엘미나\n「솔저라니……\n 또 {AERITH}가 슬픈 일을\n 겪게 될 거야……」",
+      "baseline": "엘미나\n「솔저라니……\n 우리 {AERITH}는 또\n 마음 아픈 일을 겪겠지……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -985,9 +1452,9 @@
         "rewrite_runs": [
           "엘미나",
           "「솔저라니……",
-          " 또 ",
-          "가 슬픈 일을",
-          " 겪게 될 거야……」"
+          " 우리 ",
+          "는 또",
+          " 마음 아픈 일을 겪겠지……」"
         ]
       },
       "parts": [
@@ -1024,6 +1491,59 @@
           "엘미나",
           "「",
           "……라고 했지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2132,
+            "id": 1,
+            "before": [
+              200,
+              55,
+              185,
+              41
+            ],
+            "after": [
+              189,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2132,
+            "id": 1,
+            "before": [
+              200,
+              55,
+              185,
+              41
+            ],
+            "after": [
+              189,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2132,
+            "id": 1,
+            "before": [
+              200,
+              55,
+              185,
+              41
+            ],
+            "after": [
+              189,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1070,7 +1590,7 @@
     },
     "035": {
       "japanese": "エルミナ\n「{AERITH}のこと、だろ?」",
-      "baseline": "엘미나\n「{AERITH} 때문에 왔지?」",
+      "baseline": "엘미나\n「{AERITH} 얘기지?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1084,7 +1604,7 @@
         "rewrite_runs": [
           "엘미나",
           "「",
-          " 때문에 왔지?」"
+          " 얘기지?」"
         ]
       },
       "parts": [
@@ -1102,7 +1622,7 @@
     },
     "036": {
       "japanese": "{CLOUD}\n「……すまない。\n 神羅にさらわれた」",
-      "baseline": "{CLOUD}\n「……미안하다.\n 신라가 납치해 갔어」",
+      "baseline": "{CLOUD}\n「……미안해.\n 신라가 납치해 갔어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1114,7 +1634,7 @@
         "japanese_hex": "EA E7 DD D2 D2 59 7D 73 6D 3E E7 3F FA 35 FA 62 75 55 87 97 8D 5F DE",
         "patched_hex": "EA E7 DD D2 D2 62 8D A5 23 3E E7 3F 77 A8 6E 54 E4 FA 43 9E 01 E4 FA 05 79 DE",
         "rewrite_runs": [
-          "「……미안하다.",
+          "「……미안해.",
           " 신라가 납치해 갔어」"
         ],
         "references": [
@@ -1141,7 +1661,7 @@
     },
     "037": {
       "japanese": "エルミナ\n「知ってるよ。\n ここから連れていかれたからね」",
-      "baseline": "엘미나\n「알고 있어.\n 여기서 데려갔으니까」",
+      "baseline": "엘미나\n「알고 있단다.\n 바로 이 집에서 데려갔거든」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1154,8 +1674,8 @@
         "patched_hex": "FB 99 62 28 E7 DD E1 1E E4 91 09 85 3E E7 3F 82 71 54 E4 44 88 1E E4 FA 05 0B 32 27 85 DE",
         "rewrite_runs": [
           "엘미나",
-          "「알고 있어.",
-          " 여기서 데려갔으니까」"
+          "「알고 있단다.",
+          " 바로 이 집에서 데려갔거든」"
         ]
       },
       "parts": [
@@ -1173,7 +1693,7 @@
     },
     "038": {
       "japanese": "{CLOUD}\n「ここで?」",
-      "baseline": "{CLOUD}\n「여기서?」",
+      "baseline": "{CLOUD}\n「이 집에서?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1185,7 +1705,7 @@
         "japanese_hex": "EA E7 DD 53 53 25 AF DE",
         "patched_hex": "EA E7 DD 82 71 54 AF DE",
         "rewrite_runs": [
-          "「여기서?」"
+          "「이 집에서?」"
         ]
       },
       "parts": [
@@ -1199,7 +1719,7 @@
     },
     "039": {
       "japanese": "エルミナ\n「{AERITH}が望んだことだよ……」",
-      "baseline": "엘미나\n「{AERITH}가 원한 일이야……」",
+      "baseline": "엘미나\n「{AERITH}가 그러겠다고 한 일이야……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1213,7 +1733,60 @@
         "rewrite_runs": [
           "엘미나",
           "「",
-          "가 원한 일이야……」"
+          "가 그러겠다고 한 일이야……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2248,
+            "id": 1,
+            "before": [
+              160,
+              50,
+              230,
+              41
+            ],
+            "after": [
+              269,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2248,
+            "id": 1,
+            "before": [
+              160,
+              50,
+              230,
+              41
+            ],
+            "after": [
+              269,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2248,
+            "id": 1,
+            "before": [
+              160,
+              50,
+              230,
+              41
+            ],
+            "after": [
+              269,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1231,7 +1804,7 @@
     },
     "040": {
       "japanese": "{CLOUD}\n「どうして{AERITH}は\n 神羅に狙われるんだ?」",
-      "baseline": "{CLOUD}\n「왜 {AERITH}는\n 신라의 표적이 된 거야?」",
+      "baseline": "{CLOUD}\n「{AERITH}가 왜\n 신라에 쫓기는 거야?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1243,9 +1816,9 @@
         "japanese_hex": "EA E7 DD 27 69 57 65 ED 41 E7 3F FA 35 FA 62 75 FD 9C 97 8D 8B 99 1F AF DE",
         "patched_hex": "EA E7 DD FB AD E4 ED 13 E4 77 A8 6E 1B E7 3F 5F 70 9B 1E E4 91 31 E4 18 9B AF DE",
         "rewrite_runs": [
-          "「왜 ",
-          "는",
-          " 신라의 표적이 된 거야?」"
+          "「",
+          "가 왜",
+          " 신라에 쫓기는 거야?」"
         ],
         "window_width": [
           159,
@@ -1293,6 +1866,59 @@
             ],
             "matching_phrase": "고대종의 생존자라더군"
           }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2298,
+            "id": 1,
+            "before": [
+              130,
+              40,
+              186,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2298,
+            "id": 1,
+            "before": [
+              130,
+              40,
+              186,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2298,
+            "id": 1,
+            "before": [
+              130,
+              40,
+              186,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1312,7 +1938,7 @@
     },
     "042": {
       "japanese": "{BARRET}\n「……なんだとさ、だって?\n あんた母親だろ?」",
-      "baseline": "{BARRET}\n「……생존자라더군?\n 당신은 엄마잖아?」",
+      "baseline": "{BARRET}\n「……‘생존자라더군’이라니?\n 당신이 그 애 어머니잖아」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1324,8 +1950,61 @@
         "japanese_hex": "EB E7 DD D2 D2 73 99 1F 67 55 3D 1F 9D 65 AF E7 3F 6B 99 5F FC AA FB C6 1F 8F AF DE",
         "patched_hex": "EB E7 DD D2 D2 A8 1E 01 85 3D A8 32 AF E7 3F 00 77 E4 09 FA CE 32 FB C8 7A AF DE",
         "rewrite_runs": [
-          "「……생존자라더군?",
-          " 당신은 엄마잖아?」"
+          "「……‘생존자라더군’이라니?",
+          " 당신이 그 애 어머니잖아」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2325,
+            "id": 1,
+            "before": [
+              80,
+              40,
+              156,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2325,
+            "id": 1,
+            "before": [
+              80,
+              40,
+              156,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2325,
+            "id": 1,
+            "before": [
+              80,
+              40,
+              156,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1341,7 +2020,7 @@
     },
     "043": {
       "japanese": "エルミナ\n「……本当の母親じゃないんだよ。\n あれは……そう、15年前…」",
-      "baseline": "엘미나\n「그 아이, 내 친딸이 아니거든.\n ……15년 전의 일이지」",
+      "baseline": "엘미나\n「……내가 낳은 아이는 아니거든.\n 그때가…… 그래, 15년 전이야…」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1354,8 +2033,8 @@
         "patched_hex": "FB 99 62 28 E7 DD D2 D2 6D 78 3D FC 39 FC 8D 5A 13 E4 7A 32 6E 85 3E E7 3F 24 19 D2 D2 24 4F 85 3D 34 38 FA 50 E4 95 6E D2 DE",
         "rewrite_runs": [
           "엘미나",
-          "「그 아이, 내 친딸이 아니거든.",
-          " ……15년 전의 일이지」"
+          "「……내가 낳은 아이는 아니거든.",
+          " 그때가…… 그래, 15년 전이야…」"
         ],
         "references": [
           {
@@ -1365,6 +2044,59 @@
               "$ev_slu5b_4090_0090_elm_0"
             ],
             "matching_phrase": "15년 전의 일이지"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2348,
+            "id": 1,
+            "before": [
+              160,
+              35,
+              199,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2348,
+            "id": 1,
+            "before": [
+              160,
+              35,
+              199,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2348,
+            "id": 1,
+            "before": [
+              160,
+              35,
+              199,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -1383,7 +2115,7 @@
     },
     "044": {
       "japanese": "エルミナ\n「……戦争中でね。\n わたしの夫は戦地に行ってた。\n ウータイという遠い国さ」",
-      "baseline": "엘미나\n「……전쟁 중이었어.\n 남편은 전쟁터에 나가 있었지.\n 우타이라는 먼 나라였어」",
+      "baseline": "엘미나\n「……전쟁 중이었지.\n 남편은 전쟁터에 나가 있었어.\n 우타이라는 먼 나라였단다」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1396,13 +2128,62 @@
         "patched_hex": "FB 99 62 28 E7 DD D2 D2 95 FB D0 FA C4 6E E4 26 6C 99 3E E7 3F 56 E4 2A FC 7B 8A E4 95 93 6E E4 28 FA 05 09 85 3E E7 3F 68 A2 6C A8 31 E4 FA D0 E4 28 A8 FB 9F 99 DE",
         "rewrite_runs": [
           "엘미나",
-          "「……전쟁 중이었어.",
-          " 남편은 전쟁터에 나가 있었지.",
-          " 우타이라는 먼 나라였어」"
+          "「……전쟁 중이었지.",
+          " 남편은 전쟁터에 나가 있었어.",
+          " 우타이라는 먼 나라였단다」"
         ],
-        "window_width": [
-          183,
-          194
+        "window_sizes": [
+          {
+            "offset": 2371,
+            "id": 1,
+            "before": [
+              160,
+              20,
+              183,
+              73
+            ],
+            "after": [
+              195,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2371,
+            "id": 1,
+            "before": [
+              160,
+              20,
+              183,
+              73
+            ],
+            "after": [
+              195,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2371,
+            "id": 1,
+            "before": [
+              160,
+              20,
+              183,
+              73
+            ],
+            "after": [
+              195,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1422,7 +2203,7 @@
     },
     "045": {
       "japanese": "「ある日、休暇で帰ってくるって\n てがみをもらったから\n わたしは駅までむかえにいったのさ」",
-      "baseline": "「휴가를 얻어 돌아온다는\n 편지를 받고,\n 약속한 날짜에 역으로 마중을 나갔지」",
+      "baseline": "「어느 날 휴가로 돌아온다고\n 편지가 왔기에\n 역까지 마중을 나갔지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1434,9 +2215,9 @@
         "japanese_hex": "DD 6B 8B FC 30 3D FC B9 FD 69 25 FC 9C 9D 65 4F 8B 9D 65 E7 3F 65 0B 7F 9B 85 87 9D 5F 4B 87 E7 3F 97 5F 57 41 FD 70 7D 25 81 4B 6F 75 6D 9D 5F 7B 55 DE",
         "patched_hex": "DD 09 FA 5D E4 FA 42 3D FC AD 13 0D E4 FB 91 09 E4 E5 7A FB A4 79 31 E7 3F FC 7B 9B 13 E4 84 54 D2 D2 E7 3F 94 31 E4 FB 9A 27 9B E4 5A FA C4 8B E4 28 FA 05 81 99 DE",
         "rewrite_runs": [
-          "「휴가를 얻어 돌아온다는",
-          " 편지를 받고,",
-          " 약속한 날짜에 역으로 마중을 나갔지」"
+          "「어느 날 휴가로 돌아온다고",
+          " 편지가 왔기에",
+          " 역까지 마중을 나갔지」"
         ],
         "window_width": [
           213,
@@ -1468,7 +2249,7 @@
     },
     "046": {
       "japanese": "「{AERITH}はすぐに\n わたしになついてくれた。\n よくしゃべる子でねえ。\n いろいろ話してくれたよ」",
-      "baseline": "「{AERITH}는 금세 날 따랐어.\n 말이 많은 아이였지.\n 이런저런 얘기를\n 들려줬어」",
+      "baseline": "「{AERITH}는 금세\n 나를 따르더구나.\n 곧잘 떠드는 아이라\n 이런저런 이야기를 들려줬어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1481,14 +2262,63 @@
         "patched_hex": "DD ED 84 31 E4 25 FB 20 E7 3F FC 39 01 9B 1B E4 FA 75 09 85 3E E7 3F FB 3D FB C1 FA 11 6C E4 98 8A E4 7A 6C A8 E7 3F 82 50 E4 FD 54 71 0D E4 28 FD 31 9B 85 DE",
         "rewrite_runs": [
           "「",
-          "는 금세 날 따랐어.",
-          " 말이 많은 아이였지.",
-          " 이런저런 얘기를",
-          " 들려줬어」"
+          "는 금세",
+          " 나를 따르더구나.",
+          " 곧잘 떠드는 아이라",
+          " 이런저런 이야기를 들려줬어」"
         ],
-        "window_width": [
-          154,
-          188
+        "window_sizes": [
+          {
+            "offset": 2482,
+            "id": 2,
+            "before": [
+              75,
+              80,
+              154,
+              73
+            ],
+            "after": [
+              191,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2482,
+            "id": 2,
+            "before": [
+              75,
+              80,
+              154,
+              73
+            ],
+            "after": [
+              191,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2482,
+            "id": 2,
+            "before": [
+              75,
+              80,
+              154,
+              73
+            ],
+            "after": [
+              191,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1510,7 +2340,7 @@
     },
     "047": {
       "japanese": "「どこかの研究所みたいな\n ところから母親と逃げ出したこと。\n お母さんは星に帰っただけだから\n さびしくなんかない……いろいろね」",
-      "baseline": "「연구소 같은 데서\n 엄마와 도망쳐 나왔다는 일.\n 엄마는 별로 돌아갔을 뿐이라\n 외롭지 않다고도 했어」",
+      "baseline": "「어디 연구소 같은 데서\n 엄마와 도망쳐 나왔다고.\n 엄마는 별로 돌아간 것뿐이니까\n 외롭지 않다고…… 이런저런 이야기를 했지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1522,14 +2352,63 @@
         "japanese_hex": "DD 27 53 4B 7B FD 66 FA 33 FB 1B 7F 5F 6D 73 E7 3F 67 53 8F 4B 87 FC AA FB C6 67 FB 84 11 FA 6F 57 5F 53 67 3E E7 3F 71 FC AA 55 99 41 FA 3F 75 FC 9C 9D 5F 1F 51 1F 4B 87 E7 3F 55 03 57 4F 73 99 4B 73 6D D2 D2 6D 8F 6D 8F 79 DE",
         "patched_hex": "DD 09 FA 82 13 7B E4 CB 22 73 E4 17 8A E7 3F FA 1D 6E 54 E4 09 FA CE 32 84 E4 45 FA C6 FD A1 79 31 E4 1F 3E E7 3F 09 FA CE 32 31 E4 06 8E E4 E5 7A FA 05 8B E4 FD 66 6C 32 E7 3F FB 7D FB 7D A5 9B E4 7C 7A D2 D2 A8 75 9B 85 DE",
         "rewrite_runs": [
-          "「연구소 같은 데서",
-          " 엄마와 도망쳐 나왔다는 일.",
-          " 엄마는 별로 돌아갔을 뿐이라",
-          " 외롭지 않다고도 했어」"
+          "「어디 연구소 같은 데서",
+          " 엄마와 도망쳐 나왔다고.",
+          " 엄마는 별로 돌아간 것뿐이니까",
+          " 외롭지 않다고…… 이런저런 이야기를 했지」"
         ],
-        "window_width": [
-          214,
-          245
+        "window_sizes": [
+          {
+            "offset": 6899,
+            "id": 2,
+            "before": [
+              45,
+              0,
+              214,
+              73
+            ],
+            "after": [
+              272,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6899,
+            "id": 2,
+            "before": [
+              45,
+              0,
+              214,
+              73
+            ],
+            "after": [
+              272,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6899,
+            "id": 2,
+            "before": [
+              45,
+              0,
+              214,
+              73
+            ],
+            "after": [
+              272,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1575,7 +2454,7 @@
     },
     "049": {
       "japanese": "エルミナ\n「わたしには意味がわからなかったよ。\n 夜空の星かって聞いたら\n ちがう、この星だっていわれて……」{NEW}\n「まあ、いろんな意味で不思議な\n 子供だったね」",
-      "baseline": "엘미나\n「무슨 뜻인지 몰랐지.\n 밤하늘의 별이냐고 물었더니\n 아니, 이 별이라고 하더구나……」{NEW}\n「참 여러모로\n 신기한 아이였어」",
+      "baseline": "엘미나\n「나는 무슨 뜻인지 몰랐지.\n 밤하늘의 별이냐고 물었더니\n 아니, 이 별이라고 하는 거야……」{NEW}\n「참, 여러모로 신기한\n 아이였어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1588,11 +2467,64 @@
         "patched_hex": "FB 99 62 28 E7 DD 94 45 E4 7B 62 0D E4 FB C9 E4 E1 E4 BB E4 30 81 09 85 3E E7 3F FB 1E A5 FA 5E 7B E4 06 6C FB 3A 1E E4 FB 10 81 55 32 E7 3F 7A FB 3A 3D 6C E4 06 6C 7F 3D A8 1E D2 D2 DE E8 DD 96 26 3D 82 50 E4 13 9B 8E E4 FC B6 A6 A6 E7 3F 7A 6C FB 9F 99 DE",
         "rewrite_runs": [
           "엘미나",
-          "「무슨 뜻인지 몰랐지.",
+          "「나는 무슨 뜻인지 몰랐지.",
           " 밤하늘의 별이냐고 물었더니",
-          " 아니, 이 별이라고 하더구나……」",
-          "「참 여러모로",
-          " 신기한 아이였어」"
+          " 아니, 이 별이라고 하는 거야……」",
+          "「참, 여러모로 신기한",
+          " 아이였어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2612,
+            "id": 1,
+            "before": [
+              160,
+              20,
+              217,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2612,
+            "id": 1,
+            "before": [
+              160,
+              20,
+              217,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2612,
+            "id": 1,
+            "before": [
+              160,
+              20,
+              217,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1668,7 +2600,7 @@
     },
     "052": {
       "japanese": "「{AERITH}が突然言い出した。\n 何があったのかって聞いたら……」",
-      "baseline": "「{AERITH}가 갑자기 그런 말을 했어.\n 무슨 일인지 물었더니……」",
+      "baseline": "「{AERITH}가 갑자기 그런 말을 꺼냈어.\n 무슨 일이냐고 물었더니……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1681,8 +2613,61 @@
         "patched_hex": "DD ED 13 E4 FA 02 92 71 E4 24 51 E4 26 8B E4 0E 81 99 3E E7 3F FB AD E4 24 50 FB 3A 1E E4 FB 10 09 FD 53 55 32 D2 D2 DE",
         "rewrite_runs": [
           "「",
-          "가 갑자기 그런 말을 했어.",
-          " 무슨 일인지 물었더니……」"
+          "가 갑자기 그런 말을 꺼냈어.",
+          " 무슨 일이냐고 물었더니……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2730,
+            "id": 2,
+            "before": [
+              180,
+              40,
+              233,
+              41
+            ],
+            "after": [
+              260,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2730,
+            "id": 2,
+            "before": [
+              180,
+              40,
+              233,
+              41
+            ],
+            "after": [
+              260,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2730,
+            "id": 2,
+            "before": [
+              180,
+              40,
+              233,
+              41
+            ],
+            "after": [
+              260,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1700,7 +2685,7 @@
     },
     "053": {
       "japanese": "{AERITH}\n「お母さんの大切な人が\n 死んじゃったよ」{NEW}\n「心だけになってお母さんに\n 会いにきたけど\n でも、星に帰ってしまったの」",
-      "baseline": "{AERITH}\n「엄마가 아끼는 사람이\n 죽었어」{NEW}\n「마음만 남아서 엄마를\n 만나러 왔는데\n 별로 돌아가 버렸어」",
+      "baseline": "{AERITH}\n「엄마의 소중한 사람이\n 죽었어」{NEW}\n「마음만 남아서 엄마를\n 만나러 왔는데\n 그래도 별로 돌아가 버렸어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1712,11 +2697,64 @@
         "japanese_hex": "ED E7 DD 71 FC AA 55 99 7B FA 09 FB E4 73 FB 91 0B E7 3F FA 26 99 17 9F 9D 5F 95 DE E8 DD FC 11 1F 51 75 73 9D 65 71 FC AA 55 99 75 E7 3F FB 03 6D 75 4D 5F 51 27 E7 3F 25 85 3D FA 3F 75 FC 9C 9D 65 57 7D 9D 5F 7B DE",
         "patched_hex": "ED E7 DD FC 8D 5A 7B E4 73 FA C4 A6 E4 6D A1 6C E7 3F FB E3 81 09 DE E8 DD 5A 8C 5C E4 2A 7A 54 E4 FC 8D 5A 0D E7 3F 5C 28 50 E4 FB AB 9B 5C E7 3F 06 8E E4 E5 7A 13 1E E4 26 7E 09 DE",
         "rewrite_runs": [
-          "「엄마가 아끼는 사람이",
+          "「엄마의 소중한 사람이",
           " 죽었어」",
           "「마음만 남아서 엄마를",
           " 만나러 왔는데",
-          " 별로 돌아가 버렸어」"
+          " 그래도 별로 돌아가 버렸어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2750,
+            "id": 1,
+            "before": [
+              75,
+              25,
+              173,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2750,
+            "id": 1,
+            "before": [
+              75,
+              25,
+              173,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2750,
+            "id": 1,
+            "before": [
+              75,
+              25,
+              173,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1738,7 +2776,7 @@
     },
     "054": {
       "japanese": "「わたしは信じなかった」",
-      "baseline": "「나는 믿지 않았어」",
+      "baseline": "「난 믿지 않았어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1750,7 +2788,7 @@
         "japanese_hex": "DD 97 5F 57 41 FC 8B 17 73 4B 9D 5F DE",
         "patched_hex": "DD 94 31 E4 FB 16 9B E4 7C 7E 99 DE",
         "rewrite_runs": [
-          "「나는 믿지 않았어」"
+          "「난 믿지 않았어」"
         ]
       },
       "parts": [
@@ -1778,9 +2816,58 @@
         "rewrite_runs": [
           "「그런데……」"
         ],
-        "window_width": [
-          84,
-          106
+        "window_sizes": [
+          {
+            "offset": 2809,
+            "id": 2,
+            "before": [
+              115,
+              100,
+              84,
+              25
+            ],
+            "after": [
+              106,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2809,
+            "id": 2,
+            "before": [
+              115,
+              100,
+              84,
+              25
+            ],
+            "after": [
+              106,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2809,
+            "id": 2,
+            "before": [
+              115,
+              100,
+              84,
+              25
+            ],
+            "after": [
+              106,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1794,7 +2881,7 @@
     },
     "056": {
       "japanese": "「それから何日かして…\n 夫が戦死したという知らせが…\n 届いたんだ…」",
-      "baseline": "「며칠이 지난 뒤에……\n 남편이 전사했다는\n 소식이 왔어……」",
+      "baseline": "「그리고 며칠 뒤에……\n 남편이 전사했다는 소식이……\n 도착했단다…」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1806,9 +2893,62 @@
         "japanese_hex": "DD 5D 8D 4B 87 FB 27 FC 30 4B 57 65 D2 E7 3F FD 21 0B FA AE FA 26 57 5F 67 6D 69 FC 85 87 5B 0B D2 E7 3F FD 30 6D 5F 99 1F D2 DE",
         "patched_hex": "DD 24 E4 FC A9 E4 FB 06 FC 3A E4 FA 7C D2 E7 3F 2A FC 7B 6C E4 95 6D 0E 79 31 E4 FC 69 9B 13 D2 E7 3F FB AB 09 85 DE",
         "rewrite_runs": [
-          "「며칠이 지난 뒤에……",
-          " 남편이 전사했다는",
-          " 소식이 왔어……」"
+          "「그리고 며칠 뒤에……",
+          " 남편이 전사했다는 소식이……",
+          " 도착했단다…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2864,
+            "id": 2,
+            "before": [
+              59,
+              100,
+              186,
+              57
+            ],
+            "after": [
+              194,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2864,
+            "id": 2,
+            "before": [
+              59,
+              100,
+              186,
+              57
+            ],
+            "after": [
+              194,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2864,
+            "id": 2,
+            "before": [
+              59,
+              100,
+              186,
+              57
+            ],
+            "after": [
+              194,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1826,7 +2966,7 @@
     },
     "057": {
       "japanese": "「……とまあ、こんな具合でね」{NEW}\n「いろいろあったけど\n わたしたちは幸せだった。\n ところがある日……」",
-      "baseline": "「……그런 일이 있었지」{NEW}\n「이런저런 일이 있었지만\n 우린 행복했어.\n 그런데 어느 날……」",
+      "baseline": "「……뭐, 대충 이런 식으로」{NEW}\n「이런저런 일을 겪었지만\n 우리는 행복했지.\n 그러던 어느 날……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1838,10 +2978,10 @@
         "japanese_hex": "DD D2 D2 67 7D 6B 3D 53 99 73 FB 61 FA 4E 25 79 DE E8 DD 6D 8F 6D 8F 6B 9D 5F 51 27 E7 3F 97 5F 57 5F 61 41 FD 1C 5B 1F 9D 5F 3E E7 3F 67 53 8F 0B 6B 8B FC 30 D2 D2 DE",
         "patched_hex": "DD D2 D2 42 69 89 E4 6C 51 E4 FB 71 6C 81 99 DE E8 DD FA C3 8A E4 90 4B 6C E4 91 81 9B 5C E7 3F 24 4F 45 E4 68 88 4B 8A E4 2E FB 30 0E 09 85 3E E7 3F 24 50 75 E4 09 FA 5D E4 FA 42 D2 D2 DE",
         "rewrite_runs": [
-          "「……그런 일이 있었지」",
-          "「이런저런 일이 있었지만",
-          " 우린 행복했어.",
-          " 그런데 어느 날……」"
+          "「……뭐, 대충 이런 식으로」",
+          "「이런저런 일을 겪었지만",
+          " 우리는 행복했지.",
+          " 그러던 어느 날……」"
         ]
       },
       "parts": [
@@ -1861,7 +3001,7 @@
     },
     "058": {
       "japanese": "ツォン\n「{AERITH}を返してほしいのです。\n ずいぶん探しました」",
-      "baseline": "청\n「{AERITH}를 돌려주셨으면 합니다.\n 한참이나 찾아다녔습니다」",
+      "baseline": "청\n「{AERITH}를 돌려주시겠습니까?\n 오래 찾아다녔습니다」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1875,8 +3015,8 @@
         "rewrite_runs": [
           "청",
           "「",
-          "를 돌려주셨으면 합니다.",
-          " 한참이나 찾아다녔습니다」"
+          "를 돌려주시겠습니까?",
+          " 오래 찾아다녔습니다」"
         ]
       },
       "parts": [
@@ -1910,6 +3050,59 @@
         "rewrite_runs": [
           "「싫어!",
           " 절대 안 가!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2961,
+            "id": 1,
+            "before": [
+              140,
+              50,
+              101,
+              57
+            ],
+            "after": [
+              102,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2961,
+            "id": 1,
+            "before": [
+              140,
+              50,
+              101,
+              57
+            ],
+            "after": [
+              102,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2961,
+            "id": 1,
+            "before": [
+              140,
+              50,
+              101,
+              57
+            ],
+            "after": [
+              102,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1925,7 +3118,7 @@
     },
     "060": {
       "japanese": "ツォン\n「{AERITH}、君は大切な子供なんだ。\n 君は特別な血をひいている」{NEW}\n「君の本当のお母さんの血。\n 『古代種』の血だ」",
-      "baseline": "청\n「{AERITH}, 넌 소중한 아이야.\n 특별한 피를 이어받았지」{NEW}\n「네 친엄마의 피.\n 『고대종』의 피 말이야」",
+      "baseline": "청\n「{AERITH}, 넌 소중한 아이다.\n 특별한 피를 이어받았어」{NEW}\n「너를 낳은 어머니의 피.\n 『고대종』의 피지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1939,10 +3132,10 @@
         "rewrite_runs": [
           "청",
           "「",
-          ", 넌 소중한 아이야.",
-          " 특별한 피를 이어받았지」",
-          "「네 친엄마의 피.",
-          " 『고대종』의 피 말이야」"
+          ", 넌 소중한 아이다.",
+          " 특별한 피를 이어받았어」",
+          "「너를 낳은 어머니의 피.",
+          " 『고대종』의 피지」"
         ]
       },
       "parts": [
@@ -1966,7 +3159,7 @@
     },
     "061": {
       "japanese": "「もちろん聞いたよ。\n 『古代種』って何だってね」",
-      "baseline": "「당연히 물었지.\n 『고대종』이 대체 뭐냐고」",
+      "baseline": "「물론 물어봤지.\n 『고대종』이 무엇이냐고 말이야」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -1978,8 +3171,61 @@
         "japanese_hex": "DD 85 61 8F 99 FC 86 6D 5F 95 3E E7 3F B0 FB 2E FB 2F FB 30 B1 9D 65 FB 27 1F 9D 65 79 DE",
         "patched_hex": "DD FB 10 FA AB E4 FB 10 81 81 99 3E E7 3F FD C8 1E 42 CC FD C9 6C E4 80 FD 81 8F 9B E4 26 6C 99 DE",
         "rewrite_runs": [
-          "「당연히 물었지.",
-          " 『고대종』이 대체 뭐냐고」"
+          "「물론 물어봤지.",
+          " 『고대종』이 무엇이냐고 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3004,
+            "id": 2,
+            "before": [
+              160,
+              65,
+              195,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3004,
+            "id": 2,
+            "before": [
+              160,
+              65,
+              195,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3004,
+            "id": 2,
+            "before": [
+              160,
+              65,
+              195,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1995,7 +3241,7 @@
     },
     "062": {
       "japanese": "ツォン\n「古代種は至上の幸福が約束された土地へ\n 我々を導いてくれるのです」{NEW}\n「{AERITH}はこのまずしいスラムの人々に\n 幸福を与えることができるのです」{NEW}\n「ですから我々神羅カンパニーは\n ぜひとも{AERITH}の協力を……」",
-      "baseline": "청\n「고대종은 더없는 행복이\n 약속된 땅으로 우릴 인도합니다」{NEW}\n「{AERITH}는 이 가난한 슬럼 사람들에게\n 행복을 가져다줄 수 있습니다」{NEW}\n「그러니 저희 신라 컴퍼니는\n 꼭 {AERITH}의 협력을……」",
+      "baseline": "청\n「고대종은 지고의 행복이 약속된 땅으로\n 우리를 이끌어 줄 존재입니다」{NEW}\n「{AERITH}는 이 가난한 슬럼 사람들에게\n 행복을 가져다줄 수 있지요」{NEW}\n「그래서 저희 신라 컴퍼니는\n 꼭 {AERITH}의 협력이 필요합니다만……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2008,14 +3254,67 @@
         "patched_hex": "FC 25 E7 DD 1E 42 CC 8A E4 2E FB 30 6C E4 FA 76 74 47 09 9D E4 FA 86 6E E7 3F 68 88 4B 8B E4 8F 45 01 FB E5 E4 1F E4 FB C2 32 79 DE E8 DD ED 31 E4 6C E4 BF FB 3F 13 E4 6D A1 4B 6E 1B E7 3F 2E FB 30 8B E4 13 FB D8 79 FB E5 E4 BB E4 91 31 E4 18 9B 85 DE E8 DD 24 53 71 6E E4 68 88 E4 77 A8 E4 FC 47 FC 77 32 31 E7 3F 69 FA 97 E4 ED 7B E4 FC 9C FA A3 8B D2 D2 DE",
         "rewrite_runs": [
           "청",
-          "「고대종은 더없는 행복이",
-          " 약속된 땅으로 우릴 인도합니다」",
+          "「고대종은 지고의 행복이 약속된 땅으로",
+          " 우리를 이끌어 줄 존재입니다」",
           "「",
           "는 이 가난한 슬럼 사람들에게",
-          " 행복을 가져다줄 수 있습니다」",
-          "「그러니 저희 신라 컴퍼니는",
+          " 행복을 가져다줄 수 있지요」",
+          "「그래서 저희 신라 컴퍼니는",
           " 꼭 ",
-          "의 협력을……」"
+          "의 협력이 필요합니다만……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3027,
+            "id": 1,
+            "before": [
+              30,
+              40,
+              257,
+              57
+            ],
+            "after": [
+              287,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3027,
+            "id": 1,
+            "before": [
+              30,
+              40,
+              257,
+              57
+            ],
+            "after": [
+              287,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3027,
+            "id": 1,
+            "before": [
+              30,
+              40,
+              257,
+              57
+            ],
+            "after": [
+              287,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2045,7 +3344,7 @@
     },
     "063": {
       "japanese": "{AERITH}\n「ちがうもん!\n {AERITH}、古代種なんかじゃ\n ないもん!」",
-      "baseline": "{AERITH}\n「아니야!\n {AERITH}는 고대종 같은 거\n 아니야!」",
+      "baseline": "{AERITH}\n「아니야!\n {AERITH}는 고대종 같은 게\n 아니란 말이야!」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2059,8 +3358,8 @@
         "rewrite_runs": [
           "「아니야!",
           " ",
-          "는 고대종 같은 거",
-          " 아니야!」"
+          "는 고대종 같은 게",
+          " 아니란 말이야!」"
         ]
       },
       "parts": [
@@ -2080,7 +3379,7 @@
     },
     "064": {
       "japanese": "ツォン\n「でも{AERITH}、君はときどき\n 誰もいないのに声が\n 聞こえることがあるだろ?」",
-      "baseline": "청\n「하지만 {AERITH}, 넌 가끔\n 아무도 없는데\n 목소리가 들릴 때가 있지?」",
+      "baseline": "청\n「하지만 {AERITH}, 가끔\n 아무도 없는데도\n 목소리가 들릴 때가 있지?」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2094,8 +3393,8 @@
         "rewrite_runs": [
           "청",
           "「하지만 ",
-          ", 넌 가끔",
-          " 아무도 없는데",
+          ", 가끔",
+          " 아무도 없는데도",
           " 목소리가 들릴 때가 있지?」"
         ]
       },
@@ -2118,7 +3417,7 @@
     },
     "065": {
       "japanese": "{AERITH}\n「そんなことないもん!」",
-      "baseline": "{AERITH}\n「그런 일 없어!」",
+      "baseline": "{AERITH}\n「그런 적 없단 말이야!」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2130,7 +3429,60 @@
         "japanese_hex": "ED E7 DD 5D 99 73 53 67 73 6D 85 99 AE DE",
         "patched_hex": "ED E7 DD 24 51 E4 65 E4 30 31 1A AE DE",
         "rewrite_runs": [
-          "「그런 일 없어!」"
+          "「그런 적 없단 말이야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3099,
+            "id": 1,
+            "before": [
+              100,
+              50,
+              142,
+              41
+            ],
+            "after": [
+              149,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3099,
+            "id": 1,
+            "before": [
+              100,
+              50,
+              142,
+              41
+            ],
+            "after": [
+              149,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3099,
+            "id": 1,
+            "before": [
+              100,
+              50,
+              142,
+              41
+            ],
+            "after": [
+              149,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2144,7 +3496,7 @@
     },
     "066": {
       "japanese": "「でも、わたしにはわかっていた。\n あの子の不思議な能力……」{NEW}\n「一生けんめい、かくそうとしていたから\n わたしは気がつかないふりを\n していたけどね」",
-      "baseline": "「하지만 나는 알고 있었어.\n 그 아이의 신기한 능력을……」{NEW}\n「어떻게든 숨기려고 애쓰기에\n 모르는 척\n 해 줬지만 말이야」",
+      "baseline": "「그래도 나는 알고 있었단다.\n 그 아이에게 신기한 능력이 있다는 걸……」{NEW}\n「어떻게든 숨기려고 애쓰길래\n 나는 눈치채지 못한 척\n 하고 있었지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2156,11 +3508,64 @@
         "japanese_hex": "DD 25 85 3D 97 5F 57 75 41 97 4B 9D 65 6D 5F 3E E7 3F 6B 7B FB 0D 7B FB 0C FC 8D FC C6 73 FA A2 FA C5 D2 D2 DE E8 DD FA 5D FA 15 51 99 83 6D 3D 4B 4F 5D 69 67 57 65 6D 5F 4B 87 E7 3F 97 5F 57 41 FA 3A 0B 63 4B 73 6D 45 89 9B E7 3F 57 65 6D 5F 51 27 79 DE",
         "patched_hex": "DD A5 9B 5C 3D 95 E4 E1 1E E4 91 81 99 E7 3F 24 E4 7A 6C 7B E4 77 43 A6 E4 FC BB 8B D2 D2 DE E8 DD 24 E4 7A 6C 13 E4 FB 9C FB 73 AD E4 FB 62 71 70 E7 3F 0E 71 E4 4D 60 6E E4 95 E4 5E 97 31 E4 FC 21 E7 3F 0E 8B E4 FD 66 6C 81 99 DE",
         "rewrite_runs": [
-          "「하지만 나는 알고 있었어.",
-          " 그 아이의 신기한 능력을……」",
-          "「어떻게든 숨기려고 애쓰기에",
-          " 모르는 척",
-          " 해 줬지만 말이야」"
+          "「그래도 나는 알고 있었단다.",
+          " 그 아이에게 신기한 능력이 있다는 걸……」",
+          "「어떻게든 숨기려고 애쓰길래",
+          " 나는 눈치채지 못한 척",
+          " 하고 있었지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3128,
+            "id": 2,
+            "before": [
+              42,
+              100,
+              219,
+              57
+            ],
+            "after": [
+              264,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3128,
+            "id": 2,
+            "before": [
+              42,
+              100,
+              219,
+              57
+            ],
+            "after": [
+              264,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3128,
+            "id": 2,
+            "before": [
+              42,
+              100,
+              219,
+              57
+            ],
+            "after": [
+              264,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2182,7 +3587,7 @@
     },
     "067": {
       "japanese": "{CLOUD}\n「よく何年も神羅から\n 逃げつづけることができたな」",
-      "baseline": "{CLOUD}\n「용케도 그렇게 오랫동안\n 신라에게서 도망쳤군」",
+      "baseline": "{CLOUD}\n「용케 몇 년 동안이나\n 신라에게 잡히지 않았군」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2194,8 +3599,8 @@
         "japanese_hex": "EA E7 DD 95 4F FB 27 FC AC 85 FA 35 FA 62 4B 87 E7 3F FB 84 11 63 23 51 8B 53 67 0B 25 4D 5F 73 DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「용케도 그렇게 오랫동안",
-          " 신라에게서 도망쳤군」"
+          "「용케 몇 년 동안이나",
+          " 신라에게 잡히지 않았군」"
         ]
       },
       "parts": [
@@ -2211,7 +3616,7 @@
     },
     "068": {
       "japanese": "エルミナ\n「神羅は{AERITH}の協力が必要だったから\n 手荒なマネはできなかったんだろうね」",
-      "baseline": "엘미나\n「신라도 {AERITH}의 협력이 필요했으니\n 함부로 손대진 못했겠지」",
+      "baseline": "엘미나\n「신라도 {AERITH}의 협력이 필요했으니\n 거칠게 나올 수는 없었겠지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2226,7 +3631,7 @@
           "엘미나",
           "「신라도 ",
           "의 협력이 필요했으니",
-          " 함부로 손대진 못했겠지」"
+          " 거칠게 나올 수는 없었겠지」"
         ]
       },
       "parts": [
@@ -2272,7 +3677,7 @@
     },
     "070": {
       "japanese": "エルミナ\n「小さな女の子を連れて\n ここに帰って来たんだ」{NEW}\n「その途中でツォンのやつに\n みつかってしまったらしくてね。\n 逃げ切れなかったんだろ、きっと」{NEW}\n「女の子の無事と引き替えに\n 自分が神羅に行くことに\n なったんだ」",
-      "baseline": "엘미나\n「작은 여자아이를 데리고\n 집으로 돌아왔어」{NEW}\n「오다가 청한테\n 들킨 모양이더구나.\n 따돌릴 수 없었나 봐」{NEW}\n「여자아이를 무사히 보내 주는 대신\n 자기가 신라로 가기로\n 한 거야」",
+      "baseline": "엘미나\n「작은 여자아이를 데리고\n 이 집으로 돌아왔어」{NEW}\n「그 길에 청 녀석한테\n 들킨 모양이더구나.\n 아마 따돌리지 못했겠지」{NEW}\n「그 아이만 무사히 보내 준다면\n 자기는 신라에 가겠다고\n 한 거란다」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2286,13 +3691,13 @@
         "rewrite_runs": [
           "엘미나",
           "「작은 여자아이를 데리고",
-          " 집으로 돌아왔어」",
-          "「오다가 청한테",
+          " 이 집으로 돌아왔어」",
+          "「그 길에 청 녀석한테",
           " 들킨 모양이더구나.",
-          " 따돌릴 수 없었나 봐」",
-          "「여자아이를 무사히 보내 주는 대신",
-          " 자기가 신라로 가기로",
-          " 한 거야」"
+          " 아마 따돌리지 못했겠지」",
+          "「그 아이만 무사히 보내 준다면",
+          " 자기는 신라에 가겠다고",
+          " 한 거란다」"
         ]
       },
       "parts": [
@@ -2348,7 +3753,7 @@
     },
     "072": {
       "japanese": "{BARRET}\n「マリン!!\n マリンのために{AERITH}は\n つかまったのか!」",
-      "baseline": "{BARRET}\n「마린!!\n 마린을 구하려다가 {AERITH}가\n 잡힌 거야?」",
+      "baseline": "{BARRET}\n「마린!!\n 마린을 지키려고 {AERITH}가\n 붙잡힌 거였냐!」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2361,9 +3766,9 @@
         "patched_hex": "",
         "rewrite_runs": [
           "「마린!!",
-          " 마린을 구하려다가 ",
+          " 마린을 지키려고 ",
           "가",
-          " 잡힌 거야?」"
+          " 붙잡힌 거였냐!」"
         ]
       },
       "parts": [
@@ -2383,7 +3788,7 @@
     },
     "073": {
       "japanese": "{BARRET}\n「すまねえ。\n マリンはオレの娘だ。\n すまねえ……本当に……」",
-      "baseline": "{BARRET}\n「미안해.\n 마린은 내 딸이야.\n 미안하다…… 정말……」",
+      "baseline": "{BARRET}\n「미안해.\n 마린은 내 딸이야.\n 정말 미안하다…… 정말로……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2397,7 +3802,7 @@
         "rewrite_runs": [
           "「미안해.",
           " 마린은 내 딸이야.",
-          " 미안하다…… 정말……」"
+          " 정말 미안하다…… 정말로……」"
         ]
       },
       "parts": [
@@ -2415,7 +3820,7 @@
     },
     "074": {
       "japanese": "エルミナ\n「あんたが父親かい!?\n あんた、娘をほったらかして\n 何をやってるんだい!?』",
-      "baseline": "엘미나\n「네가 그 애 아빠야!?\n 딸을 내버려 두고\n 대체 뭘 한 거야!?」",
+      "baseline": "엘미나\n「당신이 그 애 아버지라고!?\n 딸을 내버려 두고\n 대체 뭘 한 거야!?』",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2428,9 +3833,9 @@
         "patched_hex": "",
         "rewrite_runs": [
           "엘미나",
-          "「네가 그 애 아빠야!?",
+          "「당신이 그 애 아버지라고!?",
           " 딸을 내버려 두고",
-          " 대체 뭘 한 거야!?」"
+          " 대체 뭘 한 거야!?』"
         ]
       },
       "parts": [
@@ -2450,7 +3855,7 @@
     },
     "075": {
       "japanese": "{BARRET}\n「……その話はやめてくれ。\n オレだって何度も考えたさ。\n オレが死んじまったらマリンは…ってな」",
-      "baseline": "{BARRET}\n「……그 얘긴 그만해.\n 나도 수없이 생각했어.\n 내가 죽으면 마린은 어쩌나……」",
+      "baseline": "{BARRET}\n「……그 얘기는 그만해 줘.\n 나도 수없이 생각해 봤어.\n 내가 죽으면 마린은 어쩌냐고……」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2462,9 +3867,9 @@
         "japanese_hex": "EB E7 DD D2 D2 5D 7B FC 9B 41 91 83 65 4F 8D 3E E7 3F 70 8C 1F 9D 65 FB 27 FE 8A 85 FC 91 6F 5F 55 3E E7 3F 70 8C 0B FA 26 99 17 7D 9D 5F 87 7C 88 98 41 D2 9D 65 73 DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「……그 얘긴 그만해.",
-          " 나도 수없이 생각했어.",
-          " 내가 죽으면 마린은 어쩌나……」"
+          "「……그 얘기는 그만해 줘.",
+          " 나도 수없이 생각해 봤어.",
+          " 내가 죽으면 마린은 어쩌냐고……」"
         ]
       },
       "parts": [
@@ -2482,7 +3887,7 @@
     },
     "076": {
       "japanese": "{BARRET}\n「でもよ、答えはでねえんだ。\n マリンといつもいっしょにいたい。\n でも、それじゃあ戦えない」",
-      "baseline": "{BARRET}\n「아무리 생각해도 답이 안 나와.\n 마린 곁에 늘 있고 싶지.\n 그러면 싸울 수가 없어」",
+      "baseline": "{BARRET}\n「그런데도 답이 안 나오는 거야.\n 마린과는 늘 함께 있고 싶지.\n 그러면 싸울 수가 없잖아」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2494,9 +3899,9 @@
         "japanese_hex": "EB E7 DD 25 85 95 3D FD 13 6F 41 25 79 6F 99 1F 3E E7 3F 7C 88 98 67 6D 63 85 6D 9D 57 A3 75 6D 5F 6D 3E E7 3F 25 85 3D 5D 8D 17 9F 6B FA AE 6F 73 6D DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「아무리 생각해도 답이 안 나와.",
-          " 마린 곁에 늘 있고 싶지.",
-          " 그러면 싸울 수가 없어」"
+          "「그런데도 답이 안 나오는 거야.",
+          " 마린과는 늘 함께 있고 싶지.",
+          " 그러면 싸울 수가 없잖아」"
         ]
       },
       "parts": [
@@ -2540,7 +3945,7 @@
     },
     "078": {
       "japanese": "{BARRET}\n「おう! オレは戦うぜ!」",
-      "baseline": "{BARRET}\n「그래! 그래서 난 싸울 거야!」",
+      "baseline": "{BARRET}\n「그래! 그러니까 나는 싸운다!」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2552,7 +3957,7 @@
         "japanese_hex": "EB E7 DD 71 69 AE 3F 70 8C 41 FA AE 69 1B AE DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「그래! 그래서 난 싸울 거야!」"
+          "「그래! 그러니까 나는 싸운다!」"
         ]
       },
       "parts": [
@@ -2566,7 +3971,7 @@
     },
     "079": {
       "japanese": "{BARRET}\n「でも、マリンが心配だ。\n いつでもそばにいてやりたい」",
-      "baseline": "{BARRET}\n「하지만 마린이 걱정돼.\n 늘 곁에 있어 주고 싶어」",
+      "baseline": "{BARRET}\n「그래도 마린이 마음에 걸려.\n 언제나 곁에 있어 주고 싶거든」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2578,8 +3983,8 @@
         "japanese_hex": "EB E7 DD 25 85 3D 7C 88 98 0B FC 11 FC 99 1F 3E E7 3F 6D 63 25 85 5D 01 75 6D 65 91 89 5F 6D DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「하지만 마린이 걱정돼.",
-          " 늘 곁에 있어 주고 싶어」"
+          "「그래도 마린이 마음에 걸려.",
+          " 언제나 곁에 있어 주고 싶거든」"
         ]
       },
       "parts": [
@@ -2595,7 +4000,7 @@
     },
     "080": {
       "japanese": "{BARRET}\n「な? グルグルまわっちまうんだ」",
-      "baseline": "{BARRET}\n「봐, 생각이 빙빙 돌잖아」",
+      "baseline": "{BARRET}\n「봐, 또 같은 자리를 맴돌잖아」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2607,7 +4012,7 @@
         "japanese_hex": "EB E7 DD 73 AF 3F 0E 8A 0E 8A 7D 97 9D 61 7D 69 99 1F DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「봐, 생각이 빙빙 돌잖아」"
+          "「봐, 또 같은 자리를 맴돌잖아」"
         ]
       },
       "parts": [
@@ -2621,7 +4026,7 @@
     },
     "081": {
       "japanese": "エルミナ\n「……わからないでもないけどね。\n ま、とにかく2階で眠ってるから\n 会っておやりよ」",
-      "baseline": "엘미나\n「……그 마음은 이해하지만.\n 어쨌든 2층에서 자고 있어.\n 얼굴이라도 보고 가렴」",
+      "baseline": "엘미나\n「……무슨 마음인지는 알겠어.\n 아무튼 2층에서 자고 있으니\n 얼굴을 보고 오렴」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2634,9 +4039,9 @@
         "patched_hex": "6E 8A 7E 72 E7 DD D2 D2 97 4B 87 73 6D 25 85 73 6D 51 27 79 3E E7 3F 7D 3D 67 75 4B 4F 35 FB 15 25 FB 37 9D 65 8B 4B 87 E7 3F FB 03 9D 65 71 91 89 95 DE",
         "rewrite_runs": [
           "엘미나",
-          "「……그 마음은 이해하지만.",
-          " 어쨌든 2층에서 자고 있어.",
-          " 얼굴이라도 보고 가렴」"
+          "「……무슨 마음인지는 알겠어.",
+          " 아무튼 2층에서 자고 있으니",
+          " 얼굴을 보고 오렴」"
         ],
         "references": [
           {
@@ -2666,7 +4071,7 @@
     },
     "082": {
       "japanese": "{TIFA}\n「私のせい……。\n 私が{AERITH}を巻きこんだから」",
-      "baseline": "{TIFA}\n「내 탓이야…….\n 내가 {AERITH}를 끌어들였으니까」",
+      "baseline": "{TIFA}\n「나 때문이야…….\n 내가 {AERITH}를 끌어들였으니까」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2678,7 +4083,7 @@
         "japanese_hex": "EC E7 DD FC B5 7B 5B 6D D2 D2 3E E7 3F FC B5 0B ED 9B FC 1B 4D 53 99 1F 4B 87 DE",
         "patched_hex": "EC E7 DD FC B5 7B 5B 6D D2 D2 3E E7 3F FC B5 0B ED 9B FC 1B 4D 53 99 1F 4B 87 DE",
         "rewrite_runs": [
-          "「내 탓이야…….",
+          "「나 때문이야…….",
           " 내가 ",
           "를 끌어들였으니까」"
         ]
@@ -2698,7 +4103,7 @@
     },
     "083": {
       "japanese": "エルミナ\n「あんた、気にするんじゃないよ。\n {AERITH}だってそんなふうに\n 思っちゃいないよ」",
-      "baseline": "엘미나\n「너무 마음 쓰지 마.\n {AERITH}도 그렇게까지\n 생각하진 않을 거야」",
+      "baseline": "엘미나\n「네 탓이라고 여기지 마.\n {AERITH}도 그렇게\n 생각하진 않을 거야」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2711,9 +4116,9 @@
         "patched_hex": "6E 8A 7E 72 E7 DD 6B 99 5F 3D FA 3A 75 59 8B 99 17 9F 73 6D 95 3E E7 3F ED 1F 9D 65 5D 99 73 45 69 75 E7 3F FC 8D 9D 61 9F 6D 73 6D 95 DE",
         "rewrite_runs": [
           "엘미나",
-          "「너무 마음 쓰지 마.",
+          "「네 탓이라고 여기지 마.",
           " ",
-          "도 그렇게까지",
+          "도 그렇게",
           " 생각하진 않을 거야」"
         ]
       },
@@ -2736,7 +4141,7 @@
     },
     "084": {
       "japanese": "{TIFA}\n「なんか落ちこんじゃう」",
-      "baseline": "{TIFA}\n「마음이 자꾸 가라앉아」",
+      "baseline": "{TIFA}\n「마음이 자꾸 가라앉네」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2748,7 +4153,7 @@
         "japanese_hex": "EC E7 DD 73 99 4B FC 28 61 53 99 17 9F 69 DE",
         "patched_hex": "EC E7 DD 73 99 4B FC 28 61 53 99 17 9F 69 DE",
         "rewrite_runs": [
-          "「마음이 자꾸 가라앉아」"
+          "「마음이 자꾸 가라앉네」"
         ]
       },
       "parts": [
@@ -2820,7 +4225,7 @@
     },
     "087": {
       "japanese": "{TIFA}\n「私も行くから」",
-      "baseline": "{TIFA}\n「나도 같이 갈게」",
+      "baseline": "{TIFA}\n「나도 함께 갈래」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2832,7 +4237,7 @@
         "japanese_hex": "EC E7 DD FC B5 85 FA 7E 4F 4B 87 DE",
         "patched_hex": "EC E7 DD FC B5 85 FA 7E 4F DE",
         "rewrite_runs": [
-          "「나도 같이 갈게」"
+          "「나도 함께 갈래」"
         ]
       },
       "parts": [
@@ -2846,7 +4251,7 @@
     },
     "088": {
       "japanese": "{CLOUD}\n「神羅の本社にのりこむ。\n ……カクゴが必要だぞ」",
-      "baseline": "{CLOUD}\n「신라 본사로 쳐들어간다.\n ……각오해야 할 거야」",
+      "baseline": "{CLOUD}\n「신라 본사로 쳐들어간다.\n ……각오가 필요해」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2859,7 +4264,7 @@
         "patched_hex": "EA E7 DD FA 35 FA 62 7B FB AA FC 21 75 7B 89 53 81 3E E7 3F D2 D2 4A 4E 12 0B FA 00 FC BE 1F 1D DE",
         "rewrite_runs": [
           "「신라 본사로 쳐들어간다.",
-          " ……각오해야 할 거야」"
+          " ……각오가 필요해」"
         ]
       },
       "parts": [
@@ -2901,7 +4306,7 @@
     },
     "090": {
       "japanese": "{TIFA}\n「それに今は思いきり身体を\n 動かしたい気分なの」",
-      "baseline": "{TIFA}\n「그리고 지금은 마음껏\n 몸을 움직이고 싶어」",
+      "baseline": "{TIFA}\n「그리고 지금은 몸을\n 실컷 움직이고 싶거든」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2913,8 +4318,8 @@
         "japanese_hex": "EC E7 DD 5D 8D 75 FB 92 41 FC 8D 6D 4D 89 FB 9E FA 4F 9B E7 3F FA 44 4B 57 5F 6D FA 3A FA 81 73 7B DE",
         "patched_hex": "EC E7 DD 5D 8D 75 FB 92 41 FC 8D 6D 4D 89 FB 9E FA 4F 9B E7 3F FA 44 4B 57 5F 6D FA 3A FA 81 73 7B DE",
         "rewrite_runs": [
-          "「그리고 지금은 마음껏",
-          " 몸을 움직이고 싶어」"
+          "「그리고 지금은 몸을",
+          " 실컷 움직이고 싶거든」"
         ]
       },
       "parts": [
@@ -2930,7 +4335,7 @@
     },
     "091": {
       "japanese": "{TIFA}\n「じっとしてると……なんか、ダメ」",
-      "baseline": "{TIFA}\n「가만히 있으면…… 안 될 것 같아」",
+      "baseline": "{TIFA}\n「가만히 있으면…… 못 견디겠어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2942,7 +4347,7 @@
         "japanese_hex": "EC E7 DD 17 9D 67 57 65 8B 67 D2 D2 73 99 4B 3D 1E 82 DE",
         "patched_hex": "EC E7 DD 17 9D 67 57 65 8B 67 D2 D2 73 99 4B 3D 1E 82 DE",
         "rewrite_runs": [
-          "「가만히 있으면…… 안 될 것 같아」"
+          "「가만히 있으면…… 못 견디겠어」"
         ]
       },
       "parts": [
@@ -2985,7 +4390,7 @@
     },
     "093": {
       "japanese": "エルミナ\n「ああ、かまわないよ」",
-      "baseline": "엘미나\n「그래, 괜찮아」",
+      "baseline": "엘미나\n「그래, 내가 맡으마」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -2998,7 +4403,7 @@
         "patched_hex": "6E 8A 7E 72 E7 DD 6B 6B 3D 4B 7D 97 73 6D 95 DE",
         "rewrite_runs": [
           "엘미나",
-          "「그래, 괜찮아」"
+          "「그래, 내가 맡으마」"
         ]
       },
       "parts": [
@@ -3014,7 +4419,7 @@
     },
     "094": {
       "japanese": "{BARRET}\n「それから、ここは危険だ。\n どこかへ移ったほうがいい」",
-      "baseline": "{BARRET}\n「그리고 여긴 위험해.\n 다른 곳으로 옮기는 게 좋겠어」",
+      "baseline": "{BARRET}\n「그리고 여긴 위험해.\n 둘 다 다른 곳으로 옮기는 게 좋겠어」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -3027,7 +4432,7 @@
         "patched_hex": "EB E7 DD 5D 8D 4B 87 3D 53 53 41 FC 52 FC B6 1F 3E E7 3F 27 53 4B 47 FC 51 9D 5F 49 69 0B 6D 6D DE",
         "rewrite_runs": [
           "「그리고 여긴 위험해.",
-          " 다른 곳으로 옮기는 게 좋겠어」"
+          " 둘 다 다른 곳으로 옮기는 게 좋겠어」"
         ]
       },
       "parts": [
@@ -3078,7 +4483,7 @@
     },
     "096": {
       "japanese": "{CLOUD}\n「ひとりでなんとかなるだろう」",
-      "baseline": "{CLOUD}\n「혼자서도 되겠지」",
+      "baseline": "{CLOUD}\n「혼자서도 어떻게든 되겠지」",
       "seed": {
         "field": "EALIN_12.DAT",
         "discs": [
@@ -3090,7 +4495,60 @@
         "japanese_hex": "EA E7 DD 43 67 89 25 73 99 67 4B 73 8B 1F 8F 69 DE",
         "patched_hex": "EA E7 DD 43 67 89 25 73 99 67 4B 73 8B 1F 8F 69 DE",
         "rewrite_runs": [
-          "「혼자서도 되겠지」"
+          "「혼자서도 어떻게든 되겠지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6995,
+            "id": 0,
+            "before": [
+              8,
+              16,
+              160,
+              41
+            ],
+            "after": [
+              174,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6995,
+            "id": 0,
+            "before": [
+              8,
+              16,
+              160,
+              41
+            ],
+            "after": [
+              174,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6995,
+            "id": 0,
+            "before": [
+              8,
+              16,
+              160,
+              41
+            ],
+            "after": [
+              174,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [

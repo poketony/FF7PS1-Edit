@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "イルカの入りえ",
-      "baseline": "돌고래의 후미",
+      "baseline": "돌고래의 작은 만",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "6C 8A 4A 7B FB 0A 89 6F",
-        "patched_hex": "E5 1E 4F 7B E4 FC A9 62"
+        "patched_hex": "E5 1E 4F 7B E4 FC A9 62",
+        "rewrite_runs": [
+          "돌고래의 작은 만"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{CLOUD}\n「……というわけなんだ」",
-      "baseline": "{CLOUD}\n「……라는 거다」",
+      "baseline": "{CLOUD}\n「……그렇게 된 거야」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 1,
@@ -35,7 +38,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 67 6D 69 97 51 73 99 1F DE",
-        "patched_hex": "EA E7 DD D2 D2 A8 31 E4 18 79 DE"
+        "patched_hex": "EA E7 DD D2 D2 A8 31 E4 18 79 DE",
+        "rewrite_runs": [
+          "「……그렇게 된 거야」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -43,7 +49,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -58,7 +64,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 7D 6D 9D 5F 73 D2 D2 DE",
-        "patched_hex": "EA E7 DD FA 19 C2 A5 23 D2 D2 DE"
+        "patched_hex": "EA E7 DD FA 19 C2 A5 23 D2 D2 DE",
+        "rewrite_runs": [
+          "「곤란하군……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -66,12 +75,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{CLOUD}\n「おい、助けるぞ!」",
-      "baseline": "{CLOUD}\n「어이,도와주겠어!」",
+      "baseline": "{CLOUD}\n「이봐, 구하러 간다!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 3,
@@ -79,7 +88,29 @@
           1
         ],
         "japanese_hex": "EA E7 DD 71 6D 3D FC BD 51 8B 1D AE DE",
-        "patched_hex": "EA E7 DD 09 6C 3D 45 84 9A 1D 09 AE DE"
+        "patched_hex": "EA E7 DD 09 6C 3D 45 84 9A 1D 09 AE DE",
+        "rewrite_runs": [
+          "「이봐, 구하러 간다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2066,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              41
+            ],
+            "after": [
+              142,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -87,12 +118,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{CLOUD}\n「プ、プレゼントって……\n どうしろっていうんだ!?」",
-      "baseline": "{CLOUD}\n「서,선물이라니……\n 뭘 하라는 거지!?」",
+      "baseline": "{CLOUD}\n「서, 선물이라니……\n 뭘 어쩌라는 거야!?」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 4,
@@ -102,7 +133,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 2D 3D 2D 8C 1A 98 66 9D 65 D2 D2 E7 3F 27 69 57 8F 9D 65 6D 69 99 1F AE AF DE",
-        "patched_hex": "EA E7 DD 54 3D FB 50 FB 10 6C A8 32 D2 D2 E7 3F FB 12 E4 A5 A8 31 E4 18 9B AE AF DE"
+        "patched_hex": "EA E7 DD 54 3D FB 50 FB 10 6C A8 32 D2 D2 E7 3F FB 12 E4 A5 A8 31 E4 18 9B AE AF DE",
+        "rewrite_runs": [
+          "「서, 선물이라니……",
+          " 뭘 어쩌라는 거야!?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -112,12 +147,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{CLOUD}\n「柱の上までジャンプだって!?」",
-      "baseline": "{CLOUD}\n「기둥 위까지 점프라고!?」",
+      "baseline": "{CLOUD}\n「기둥 위까지 점프하라고!?」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 5,
@@ -127,7 +162,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC CD 7B FB 2B 7D 25 16 9E 98 2D 1F 9D 65 AE AF DE",
-        "patched_hex": "EA E7 DD 71 FA 7A E4 6A 27 9B E4 FB D3 A4 A8 1E AE AF DE"
+        "patched_hex": "EA E7 DD 71 FA 7A E4 6A 27 9B E4 FB D3 A4 A8 1E AE AF DE",
+        "rewrite_runs": [
+          "「기둥 위까지 점프하라고!?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -135,12 +173,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{BARRET}\n「ちがうぜ!\n オレたちは、神羅と戦ってるんだ」",
-      "baseline": "{BARRET}\n「아냐! 우리들은,\n 신라와 싸우고 있다고」",
+      "baseline": "{BARRET}\n「아니야!\n 우리는, 신라와 싸우고 있다고」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 6,
@@ -150,7 +188,64 @@
           3
         ],
         "japanese_hex": "EB E7 DD 61 0B 69 1B AE E7 3F 70 8C 5F 61 41 3D FA 35 FA 62 67 FA AE 9D 65 8B 99 1F DE",
-        "patched_hex": "EB E7 DD 7A FB 3A AE E4 68 88 4B 8A 3D E7 3F 77 A8 84 E4 FB 76 68 1E E4 91 79 1E DE"
+        "patched_hex": "EB E7 DD 7A FB 3A AE E4 68 88 4B 8A 3D E7 3F 77 A8 84 E4 FB 76 68 1E E4 91 79 1E DE",
+        "rewrite_runs": [
+          "「아니야!",
+          " 우리는, 신라와 싸우고 있다고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2414,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              196,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2414,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              196,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2414,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              196,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -160,12 +255,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{BARRET}\n「おい! あれを見ろ!」",
-      "baseline": "{BARRET}\n「어이! 저걸 봐라!」",
+      "baseline": "{BARRET}\n「이봐! 저걸 봐!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 7,
@@ -175,7 +270,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 6D AE 3F 6B 8D 9B FB CF 8F AE DE",
-        "patched_hex": "EB E7 DD 09 6C AE E4 94 1A E4 03 A8 AE DE"
+        "patched_hex": "EB E7 DD 09 6C AE E4 94 1A E4 03 A8 AE DE",
+        "rewrite_runs": [
+          "「이봐! 저걸 봐!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -183,12 +281,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{BARRET}\n「見せてもらったぜ、イルカのジャンプ\n すごいもんじゃねぇか!」",
-      "baseline": "{BARRET}\n「구경 한번 잘했군,돌고래의 점프라\n 엄청나잖아!」",
+      "baseline": "{BARRET}\n「돌고래의 점프, 구경 잘했다\n 정말 대단하잖아!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 8,
@@ -198,7 +296,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD FB CF 5B 65 85 87 9D 5F 1B 3D 6C 8A 4A 7B 16 9E 98 2D E7 3F 59 13 6D 85 99 17 9F 79 AB 4B AE DE",
-        "patched_hex": "EB E7 DD 22 FA 15 E4 A6 B1 E4 FB C9 0E 23 3D E5 1E 4F 7B E4 FB D3 A4 A8 E7 3F FC 8D FC 25 28 FB C8 7A AE DE"
+        "patched_hex": "EB E7 DD 22 FA 15 E4 A6 B1 E4 FB C9 0E 23 3D E5 1E 4F 7B E4 FB D3 A4 A8 E7 3F FC 8D FC 25 28 FB C8 7A AE DE",
+        "rewrite_runs": [
+          "「돌고래의 점프, 구경 잘했다",
+          " 정말 대단하잖아!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -208,12 +310,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "{TIFA}\n「ちがうわ、安心して」",
-      "baseline": "{TIFA}\n「아니야,안심하렴」",
+      "baseline": "{TIFA}\n「아니야, 안심해」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 10,
@@ -223,7 +325,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 61 0B 69 97 3D FB 00 FC 11 57 65 DE",
-        "patched_hex": "EC E7 DD 7A 32 7F 3D 8D FB 73 A5 FA A5 DE"
+        "patched_hex": "EC E7 DD 7A 32 7F 3D 8D FB 73 A5 FA A5 DE",
+        "rewrite_runs": [
+          "「아니야, 안심해」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -231,12 +336,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D1": {
       "japanese": "{TIFA}\n「あれを見て!」",
-      "baseline": "{TIFA}\n「저길 봐!」",
+      "baseline": "{TIFA}\n「저걸 봐!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 11,
@@ -244,7 +349,10 @@
           1
         ],
         "japanese_hex": "EC E7 DD 6B 8D 9B FB CF 65 AE DE",
-        "patched_hex": "EC E7 DD 94 FA 31 E4 03 AE DE"
+        "patched_hex": "EC E7 DD 94 FA 31 E4 03 AE DE",
+        "rewrite_runs": [
+          "「저걸 봐!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -252,12 +360,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「ちがうの!\n わたしたち、神羅と無関係なのよ」",
-      "baseline": "{AERITH}\n「아닌걸!\n 우리들은,신라완 관계없어요」",
+      "baseline": "{AERITH}\n「아니야!\n 우리는, 신라랑 아무 상관 없어」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 12,
@@ -267,7 +375,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD 61 0B 69 7B AE E7 3F 97 5F 57 5F 61 3D FA 35 FA 62 67 FB 1E FC B7 FC C0 73 7B 95 DE",
-        "patched_hex": "ED E7 DD 7A FA 61 1A AE E7 3F 68 88 4B 8A 3D 77 A8 FB A9 E4 21 FA 17 30 09 85 DE"
+        "patched_hex": "ED E7 DD 7A FA 61 1A AE E7 3F 68 88 4B 8A 3D 77 A8 FB A9 E4 21 FA 17 30 09 85 DE",
+        "rewrite_runs": [
+          "「아니야!",
+          " 우리는, 신라랑 아무 상관 없어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2325,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              206,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2325,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              206,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2325,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              206,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -277,12 +442,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013-D1": {
       "japanese": "{AERITH}\n「あれはなにっ!?」",
-      "baseline": "{AERITH}\n「저기 뭐야!?」",
+      "baseline": "{AERITH}\n「저건 뭐야!?」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 13,
@@ -290,7 +455,10 @@
           1
         ],
         "japanese_hex": "ED E7 DD 6B 8D 41 73 75 9D AE AF DE",
-        "patched_hex": "ED E7 DD 94 71 E4 61 7F AE AF DE"
+        "patched_hex": "ED E7 DD 94 71 E4 61 7F AE AF DE",
+        "rewrite_runs": [
+          "「저건 뭐야!?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -298,12 +466,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{RED XIII}\n「……神羅とは相性が悪いな」",
-      "baseline": "{RED XIII}\n「……신라와는 궁합이 나쁘다」",
+      "baseline": "{RED XIII}\n「……신라와는 궁합이 안 맞는군」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 14,
@@ -313,7 +481,63 @@
           3
         ],
         "japanese_hex": "EE E7 DD D2 D2 FA 35 FA 62 67 41 FA 71 FB 65 0B FC 8F 6D 73 DE",
-        "patched_hex": "EE E7 DD D2 D2 77 A8 84 31 E4 FA 27 FC 8E 6C E4 28 FD 67 79 DE"
+        "patched_hex": "EE E7 DD D2 D2 77 A8 84 31 E4 FA 27 FC 8E 6C E4 28 FD 67 79 DE",
+        "rewrite_runs": [
+          "「……신라와는 궁합이 안 맞는군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2604,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              184,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2604,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              184,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2604,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              184,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -321,12 +545,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{RED XIII}\n「おい、モンスターだ」",
-      "baseline": "{RED XIII}\n「어이,몬스터다」",
+      "baseline": "{RED XIII}\n「이봐, 몬스터다」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 15,
@@ -336,7 +560,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD 71 6D 3D 84 98 58 5E D0 1F DE",
-        "patched_hex": "EE E7 DD 09 6C 3D FB 0A 58 D9 79 DE"
+        "patched_hex": "EE E7 DD 09 6C 3D FB 0A 58 D9 79 DE",
+        "rewrite_runs": [
+          "「이봐, 몬스터다」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -344,12 +571,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{YUFFIE}\n「しつれいなこと言うんじゃないよ!\n 神羅なんかだいっきらいさ」",
-      "baseline": "{YUFFIE}\n「실례되는 말을 하는게 아냐!\n 신라따위 엄청 싫어하니까」",
+      "baseline": "{YUFFIE}\n「기분 나쁜 소리 하지 마!\n 신라 같은 건 정말 싫거든」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 16,
@@ -359,7 +586,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD 57 63 8D 6D 73 53 67 FC 58 69 99 17 9F 73 6D 95 AE E7 3F FA 35 FA 62 73 99 4B 1F 6D 9D 4D 87 6D 55 DE",
-        "patched_hex": "EF E7 DD 78 FA A9 47 31 E4 26 8B E4 A5 31 1B E4 7A FB 3A AE E7 3F 77 A8 FA 85 6A E4 FC 8D FC 25 E4 FB 72 09 A5 32 27 DE"
+        "patched_hex": "EF E7 DD 78 FA A9 47 31 E4 26 8B E4 A5 31 1B E4 7A FB 3A AE E7 3F 77 A8 FA 85 6A E4 FC 8D FC 25 E4 FB 72 09 A5 32 27 DE",
+        "rewrite_runs": [
+          "「기분 나쁜 소리 하지 마!",
+          " 신라 같은 건 정말 싫거든」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -369,12 +600,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{YUFFIE}\n「おわっ、大変だ!」",
-      "baseline": "{YUFFIE}\n「우왓,큰일이야!」",
+      "baseline": "{YUFFIE}\n「우왓, 큰일이야!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 17,
@@ -384,7 +615,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 71 97 9D 3D FA 09 FA 7A 1F AE DE",
-        "patched_hex": "EF E7 DD 68 FB AA 3D FC 52 90 6C 7F AE DE"
+        "patched_hex": "EF E7 DD 68 FB AA 3D FC 52 90 6C 7F AE DE",
+        "rewrite_runs": [
+          "「우왓, 큰일이야!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -392,12 +626,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「ねぇ〜!\n イルカさ〜ん!!」",
-      "baseline": "「이봐요〜!\n 돌고래씨〜!!」",
+      "baseline": "「얘~!\n 돌고래야~!!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 18,
@@ -407,7 +641,11 @@
           3
         ],
         "japanese_hex": "DD 79 AB D1 AE E7 3F 6C 8A 4A 55 D1 99 AE AE DE",
-        "patched_hex": "DD 6C 03 85 D1 AE E7 3F E5 1E 4F FB 7E D1 AE AE DE"
+        "patched_hex": "DD 6C 03 85 D1 AE E7 3F E5 1E 4F FB 7E D1 AE AE DE",
+        "rewrite_runs": [
+          "「얘~!",
+          " 돌고래야~!!」"
+        ]
       },
       "parts": [
         "",
@@ -417,12 +655,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D1": {
       "japanese": "プリシラ\n「あなたたち誰なの?\n もしかして神羅の人間!?」",
-      "baseline": "프리실라\n「당신들은 누구야?\n 혹시 신라 사람!?」",
+      "baseline": "프리실라\n「누구야?\n 혹시 신라 사람들!?」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 19,
@@ -430,7 +668,12 @@
           1
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 6B 73 5F 5F 61 FB 94 73 7B AF E7 3F 85 57 4B 57 65 FA 35 FA 62 7B FB 91 FB 1D AE AF DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 00 77 4B 8A E4 FA 58 22 7F AF E7 3F FC 9F B0 E4 77 A8 E4 6D A1 AE AF DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 00 77 4B 8A E4 FA 58 22 7F AF E7 3F FC 9F B0 E4 77 A8 E4 6D A1 AE AF DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「누구야?",
+          " 혹시 신라 사람들!?」"
+        ]
       },
       "parts": [
         "",
@@ -442,12 +685,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "プリシラ\n「信用できないわ!\n ここから出ていって」",
-      "baseline": "프리실라\n「믿을 수 없어!\n 여기서 나가줘」",
+      "baseline": "프리실라\n「못 믿겠어!\n 여기서 나가 줘」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 20,
@@ -457,7 +700,12 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD FC 8B FC 8C 25 4D 73 6D 97 AE E7 3F 53 53 4B 87 FA 6F 65 6D 9D 65 DE",
-        "patched_hex": "A4 88 78 A8 E7 DD FB 16 8B E4 BB E4 30 09 AE E7 3F 82 71 54 E4 28 13 FC 02 DE"
+        "patched_hex": "A4 88 78 A8 E7 DD FB 16 8B E4 BB E4 30 09 AE E7 3F 82 71 54 E4 28 13 FC 02 DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「못 믿겠어!",
+          " 여기서 나가 줘」"
+        ]
       },
       "parts": [
         "",
@@ -469,12 +717,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "プリシラ\n「おにいちゃん\n ちょっと見ていて」",
-      "baseline": "프리실라\n「오빠\n 조금 보고 있어봐」",
+      "baseline": "프리실라\n「오빠\n 잠깐 보고 있어」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 22,
@@ -484,7 +732,12 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 71 75 6D 61 9F 99 E7 3F 61 A3 9D 67 FB CF 65 6D 65 DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 83 FB 46 E7 3F C4 25 E4 67 1E E4 91 09 03 DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 83 FB 46 E7 3F C4 25 E4 67 1E E4 91 09 03 DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「오빠",
+          " 잠깐 보고 있어」"
+        ]
       },
       "parts": [
         "",
@@ -496,12 +749,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "「すごいでしょ!\n このホイッスルを吹くと\n イルカさんがジャンプしてくれるの」{NEW}\n「ハイ! ホイッスルを\n おにいちゃんにプレゼント」",
-      "baseline": "「대단하지!\n 이 호각을 불면\n 돌고래씨가 점프하는 거야」{NEW}\n「자! 이 호각을\n 오빠한테 선물해줄게」",
+      "baseline": "「대단하지!\n 이 호루라기를 불면\n 돌고래가 점프해 주는 거야」{NEW}\n「자! 호루라기를\n 오빠한테 선물할게」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 23,
@@ -511,7 +764,14 @@
           3
         ],
         "japanese_hex": "DD 59 13 6D 25 57 A3 AE E7 3F 53 7B 48 6C 9C 58 8A 9B FA 3D 4F 67 E7 3F 6C 8A 4A 55 99 0B 16 9E 98 2D 57 65 4F 8D 8B 7B DE E8 DD 40 6C AE 3F 48 6C 9C 58 8A 9B E7 3F 71 75 6D 61 9F 99 75 2D 8C 1A 98 66 DE",
-        "patched_hex": "DD 42 FA 65 A5 9B AE E7 3F 6C E4 AB 14 8B E4 2C 59 E7 3F E5 1E 4F FB 7E 13 E4 FB D3 A4 A5 31 E4 18 7F DE E8 DD 92 AE E4 6C E4 AB 14 8B E7 3F 83 FB 46 A6 A3 E4 FB 50 FB 10 01 FB E5 1B DE"
+        "patched_hex": "DD 42 FA 65 A5 9B AE E7 3F 6C E4 AB 14 8B E4 2C 59 E7 3F E5 1E 4F FB 7E 13 E4 FB D3 A4 A5 31 E4 18 7F DE E8 DD 92 AE E4 6C E4 AB 14 8B E7 3F 83 FB 46 A6 A3 E4 FB 50 FB 10 01 FB E5 1B DE",
+        "rewrite_runs": [
+          "「대단하지!",
+          " 이 호루라기를 불면",
+          " 돌고래가 점프해 주는 거야」",
+          "「자! 호루라기를",
+          " 오빠한테 선물할게」"
+        ]
       },
       "parts": [
         "",
@@ -527,12 +787,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D1": {
       "japanese": "「海に入ってホイッスルを吹くと\n イルカさんが柱の上まで\n ジャンプさせてくれるわ!」",
-      "baseline": "「바다에 들어가서 호각을 불면\n 돌고래씨가 기둥 위까지\n 점프해줄 거야!」",
+      "baseline": "「바다에 들어가서 호루라기를 불면\n 돌고래가 기둥 위까지\n 뛰어오르게 해 줄 거야!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 24,
@@ -540,7 +800,48 @@
           1
         ],
         "japanese_hex": "DD FA 0F 75 FB 0A 9D 65 48 6C 9C 58 8A 9B FA 3D 4F 67 E7 3F 6C 8A 4A 55 99 0B FC CD 7B FB 2B 7D 25 E7 3F 16 9E 98 2D 55 5B 65 4F 8D 8B 97 AE DE",
-        "patched_hex": "DD A7 79 6E E4 4B 09 13 54 E4 AB 14 8B E4 2C 59 E7 3F E5 1E 4F FB 7E 13 E4 71 FA 7A E4 6A 27 9B E7 3F FB D3 A4 01 FB E5 E4 18 7F AE DE"
+        "patched_hex": "DD A7 79 6E E4 4B 09 13 54 E4 AB 14 8B E4 2C 59 E7 3F E5 1E 4F FB 7E 13 E4 71 FA 7A E4 6A 27 9B E7 3F FB D3 A4 01 FB E5 E4 18 7F AE DE",
+        "rewrite_runs": [
+          "「바다에 들어가서 호루라기를 불면",
+          " 돌고래가 기둥 위까지",
+          " 뛰어오르게 해 줄 거야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1898,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              186,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2892,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              187,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -552,12 +853,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "「イルカさんとジャンプしてみる?」\n   もう1回説明してくれ\n   やってみる\n   やめておく",
-      "baseline": "「돌고래씨와 점프해볼래?」\n   한번더 설명해줘\n   해본다\n   그만둔다",
+      "baseline": "「돌고래와 함께 점프해 볼래?」\n   한 번 더 설명해 줘\n   해 볼게\n   그만둘래",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 26,
@@ -567,7 +868,13 @@
           3
         ],
         "japanese_hex": "DD 6C 8A 4A 55 99 67 16 9E 98 2D 57 65 7F 8B AF DE E7 3F 3F 3F 85 69 34 FA 8E FC CA FA 52 57 65 4F 8D E7 3F 3F 3F 91 9D 65 7F 8B E7 3F 3F 3F 91 83 65 71 4F",
-        "patched_hex": "DD E5 1E 4F FB 7E 84 E4 FB D3 A4 01 FB 32 4F AF DE E7 3F 3F 3F A6 B1 55 E4 FB 51 FB 08 01 FC 02 E7 3F 3F 3F 01 FB 31 79 E7 3F 3F 3F 24 5C FA 78 79"
+        "patched_hex": "DD E5 1E 4F FB 7E 84 E4 FB D3 A4 01 FB 32 4F AF DE E7 3F 3F 3F A6 B1 55 E4 FB 51 FB 08 01 FC 02 E7 3F 3F 3F 01 FB 31 79 E7 3F 3F 3F 24 5C FA 78 79",
+        "rewrite_runs": [
+          "「돌고래와 함께 점프해 볼래?」",
+          "   한 번 더 설명해 줘",
+          "   해 볼게",
+          "   그만둘래"
+        ]
       },
       "parts": [
         "",
@@ -581,12 +888,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "「イルカさんに会いたくなったら\n また、来てね」",
-      "baseline": "「돌고래씨와 만나고 싶어지면\n 또 와줘」",
+      "baseline": "「돌고래가 보고 싶어지면\n 또, 놀러 와」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 27,
@@ -596,7 +903,11 @@
           3
         ],
         "japanese_hex": "DD 6C 8A 4A 55 99 75 FB 03 6D 5F 4F 73 9D 5F 87 E7 3F 7D 5F 3D FC 87 65 79 DE",
-        "patched_hex": "DD E5 1E 4F FB 7E 84 E4 5C 28 1E E4 FA AF 09 9B 59 E7 3F FA 8E E4 84 FC 02 DE"
+        "patched_hex": "DD E5 1E 4F FB 7E 84 E4 5C 28 1E E4 FA AF 09 9B 59 E7 3F FA 8E E4 84 FC 02 DE",
+        "rewrite_runs": [
+          "「돌고래가 보고 싶어지면",
+          " 또, 놀러 와」"
+        ]
       },
       "parts": [
         "",
@@ -606,12 +917,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "「柱には高圧電流が流れているの\n 近よっちゃダメよ」",
-      "baseline": "「기둥에는 고압전류가 흐르고 있어.\n 가까이 가면 안돼」",
+      "baseline": "「기둥에는 고압 전류가 흐르고 있어\n 가까이 가면 안 돼」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 28,
@@ -621,7 +932,11 @@
           3
         ],
         "japanese_hex": "DD FC CD 75 41 FB 6B FD B4 FA B7 FC A5 0B FC A5 8D 65 6D 8B 7B E7 3F FD 22 95 9D 61 9F 1E 82 95 DE",
-        "patched_hex": "DD 71 FA 7A 6E 31 E4 1E FB 83 95 FA B8 13 E4 FC AF 97 1E E4 91 09 3E E7 3F 13 27 6C E4 13 59 E4 8D FC 7E DE"
+        "patched_hex": "DD 71 FA 7A 6E 31 E4 1E FB 83 95 FA B8 13 E4 FC AF 97 1E E4 91 09 3E E7 3F 13 27 6C E4 13 59 E4 8D FC 7E DE",
+        "rewrite_runs": [
+          "「기둥에는 고압 전류가 흐르고 있어",
+          " 가까이 가면 안 돼」"
+        ]
       },
       "parts": [
         "",
@@ -631,12 +946,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "「わたしの名前はね\n プ〜リ〜シ〜ラ!\n ハイ、言ってみて」",
-      "baseline": "「나의 이름은 말야\n 프〜리〜실〜라!\n 자,말해봐요」",
+      "baseline": "「내 이름은 말이야\n 프~리~실~라!\n 자, 말해 봐」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 29,
@@ -646,7 +961,12 @@
           3
         ],
         "japanese_hex": "DD 97 5F 57 7B FB DD FA 83 41 79 E7 3F 2D D1 88 D1 56 D1 86 AE E7 3F 40 6C 3D FC 58 9D 65 7F 65 DE",
-        "patched_hex": "DD 28 7B E4 6C FA BA 8A E4 26 7F E7 3F A4 D1 88 D1 78 D1 A8 AE E7 3F 92 3D 26 01 03 85 DE"
+        "patched_hex": "DD 28 7B E4 6C FA BA 8A E4 26 7F E7 3F A4 D1 88 D1 78 D1 A8 AE E7 3F 92 3D 26 01 03 85 DE",
+        "rewrite_runs": [
+          "「내 이름은 말이야",
+          " 프~리~실~라!",
+          " 자, 말해 봐」"
+        ]
       },
       "parts": [
         "",
@@ -658,12 +978,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "「おぼれちゃったのね?\n 遠くの方は深くなってるの」",
-      "baseline": "「빠져버렸어?\n 멀어질수록 깊어지니까」",
+      "baseline": "「물에 빠졌구나?\n 멀리 나가면 수심이 깊어져」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 30,
@@ -673,7 +993,64 @@
           3
         ],
         "japanese_hex": "DD 71 09 8D 61 9F 9D 5F 7B 79 AF E7 3F FC 54 4F 7B FA 7D 41 FD 5A 4F 73 9D 65 8B 7B DE",
-        "patched_hex": "DD FB 46 FB D8 40 FA A7 09 AF E7 3F FA D1 09 FC 0B BB FA AA E4 FD 09 09 9B 32 27 DE"
+        "patched_hex": "DD FB 46 FB D8 40 FA A7 09 AF E7 3F FA D1 09 FC 0B BB FA AA E4 FD 09 09 9B 32 27 DE",
+        "rewrite_runs": [
+          "「물에 빠졌구나?",
+          " 멀리 나가면 수심이 깊어져」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2189,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              166,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2189,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              166,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2189,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              166,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -683,12 +1060,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": " ☐ボタン ホイッスルを吹いてイルカを呼ぶ",
-      "baseline": " ☐버튼 호각을 불어서 돌고래를 부름",
+      "baseline": " ☐버튼 호루라기를 불어 돌고래를 부릅니다",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 31,
@@ -698,7 +1075,64 @@
           3
         ],
         "japanese_hex": "3F F8 08 5E 98 3F 48 6C 9C 58 8A 9B FA 3D 6D 65 6C 8A 4A 9B FA 6E 05",
-        "patched_hex": "3F F8 40 FC 6D 3F AB 14 8B E4 2C 09 54 E4 E5 1E 4F 0D E4 69 FA BA"
+        "patched_hex": "3F F8 40 FC 6D 3F AB 14 8B E4 2C 09 54 E4 E5 1E 4F 0D E4 69 FA BA",
+        "rewrite_runs": [
+          " ",
+          "버튼 호루라기를 불어 돌고래를 부릅니다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1564,
+            "id": 1,
+            "before": [
+              8,
+              160,
+              246,
+              25
+            ],
+            "after": [
+              265,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1564,
+            "id": 1,
+            "before": [
+              8,
+              160,
+              246,
+              25
+            ],
+            "after": [
+              265,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1564,
+            "id": 1,
+            "before": [
+              8,
+              160,
+              246,
+              25
+            ],
+            "after": [
+              265,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -708,12 +1142,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "「イルカに運搬船まで\n つれていってもらいますか?」\n    はい\n    いいえ",
-      "baseline": "「돌고래에게 운반선까지\n 데려다달라고 합니까?」\n    네\n    아니오",
+      "baseline": "「돌고래에게 운반선까지\n 데려다 달라고 할까요?」\n    네\n    아니오",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 32,
@@ -723,7 +1157,13 @@
           3
         ],
         "japanese_hex": "DD 6C 8A 4A 75 FC 0D FC 0E FC 0F 7D 25 E7 3F 63 8D 65 6D 9D 65 85 87 6D 7D 59 4B AF DE E7 3F 3F 3F 3F 41 6D E7 3F 3F 3F 3F 6D 6D 6F",
-        "patched_hex": "DD E5 1E 4F 6E 1B E4 FC AE FB 1B FB 50 27 9B E7 3F 44 70 79 FA 66 A8 1E E4 FC 8E 32 27 AF DE E7 3F 3F 3F 3F AA E7 3F 3F 3F 3F 7A 32 83"
+        "patched_hex": "DD E5 1E 4F 6E 1B E4 FC AE FB 1B FB 50 27 9B E7 3F 44 70 79 FA 66 A8 1E E4 FC 8E 32 27 AF DE E7 3F 3F 3F 3F AA E7 3F 3F 3F 3F 7A 32 83",
+        "rewrite_runs": [
+          "「돌고래에게 운반선까지",
+          " 데려다 달라고 할까요?」",
+          "    네",
+          "    아니오"
+        ]
       },
       "parts": [
         "",
@@ -737,12 +1177,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "イルカの入りえ",
-      "baseline": "돌고래의 후미 ",
+      "baseline": "돌고래의 작은 만",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 0,
@@ -751,7 +1191,10 @@
           3
         ],
         "japanese_hex": "6C 8A 4A 7B FB 0A 89 6F",
-        "patched_hex": "E5 1E 4F 7B E4 FC A9 62 E4"
+        "patched_hex": "E5 1E 4F 7B E4 FC A9 62 E4",
+        "rewrite_runs": [
+          "돌고래의 작은 만"
+        ]
       },
       "parts": [
         "",
@@ -759,12 +1202,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D2-3": {
       "japanese": "{TIFA}\n「あれを見て!」",
-      "baseline": "{TIFA}\n「저것 봐!」",
+      "baseline": "{TIFA}\n「저걸 봐!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 11,
@@ -773,7 +1216,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6B 8D 9B FB CF 65 AE DE",
-        "patched_hex": "EC E7 DD 94 1F E4 03 AE DE"
+        "patched_hex": "EC E7 DD 94 1F E4 03 AE DE",
+        "rewrite_runs": [
+          "「저걸 봐!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -781,12 +1227,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013-D2-3": {
       "japanese": "{AERITH}\n「あれはなにっ!?」",
-      "baseline": "{AERITH}\n「저거 뭐야!?」",
+      "baseline": "{AERITH}\n「저건 뭐야!?」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 13,
@@ -795,7 +1241,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 8D 41 73 75 9D AE AF DE",
-        "patched_hex": "ED E7 DD 94 18 E4 61 7F AE AF DE"
+        "patched_hex": "ED E7 DD 94 18 E4 61 7F AE AF DE",
+        "rewrite_runs": [
+          "「저건 뭐야!?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -803,12 +1252,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D2-3": {
       "japanese": "プリシラ\n「あなたたち誰なの?\n もしかして神羅の人間!?」",
-      "baseline": "프리실라\n「당신들은 누구야?\n 혹시 신라의 사람!?」",
+      "baseline": "프리실라\n「누구야?\n 혹시 신라 사람들!?」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 19,
@@ -817,7 +1266,12 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 6B 73 5F 5F 61 FB 94 73 7B AF E7 3F 85 57 4B 57 65 FA 35 FA 62 7B FB 91 FB 1D AE AF DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 00 77 4B 8A E4 FA 58 22 7F AF E7 3F FC 9F B0 E4 77 A8 7B E4 6D A1 AE AF DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 00 77 4B 8A E4 FA 58 22 7F AF E7 3F FC 9F B0 E4 77 A8 7B E4 6D A1 AE AF DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「누구야?",
+          " 혹시 신라 사람들!?」"
+        ]
       },
       "parts": [
         "",
@@ -829,12 +1283,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D2-3": {
       "japanese": "「海に入ってホイッスルを吹くと\n イルカさんが柱の上まで\n ジャンプさせてくれるわ!」",
-      "baseline": "「바다에 들어가서 호각을 불면\n 돌고래씨가 기둥의 위까지\n 점프해줄 거야!」",
+      "baseline": "「바다에 들어가서 호루라기를 불면\n 돌고래가 기둥 위까지\n 뛰어오르게 해 줄 거야!」",
       "seed": {
         "field": "UJUNON2.DAT",
         "string_id": 24,
@@ -843,7 +1297,82 @@
           3
         ],
         "japanese_hex": "DD FA 0F 75 FB 0A 9D 65 48 6C 9C 58 8A 9B FA 3D 4F 67 E7 3F 6C 8A 4A 55 99 0B FC CD 7B FB 2B 7D 25 E7 3F 16 9E 98 2D 55 5B 65 4F 8D 8B 97 AE DE",
-        "patched_hex": "DD A7 79 6E E4 4B 09 13 54 E4 AB 14 8B E4 2C 59 E7 3F E5 1E 4F FB 7E 13 E4 71 FA 7A 7B E4 6A 27 9B E7 3F FB D3 A4 01 FB E5 E4 18 7F AE DE"
+        "patched_hex": "DD A7 79 6E E4 4B 09 13 54 E4 AB 14 8B E4 2C 59 E7 3F E5 1E 4F FB 7E 13 E4 71 FA 7A 7B E4 6A 27 9B E7 3F FB D3 A4 01 FB E5 E4 18 7F AE DE",
+        "rewrite_runs": [
+          "「바다에 들어가서 호루라기를 불면",
+          " 돌고래가 기둥 위까지",
+          " 뛰어오르게 해 줄 거야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1898,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              175,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1898,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              175,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2892,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              187,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2892,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              187,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -855,8 +1384,644 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "003-D2": {
+      "japanese": "{CLOUD}\n「おい、助けるぞ!」",
+      "baseline": "{CLOUD}\n「이봐, 구하러 간다!」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 71 6D 3D FC BD 51 8B 1D AE DE",
+        "patched_hex": "E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐, 구하러 간다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2066,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              41
+            ],
+            "after": [
+              142,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "{CLOUD}\n「おい、助けるぞ!」",
+      "baseline": "{CLOUD}\n「이봐, 구하러 간다!」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 71 6D 3D FC BD 51 8B 1D AE DE",
+        "patched_hex": "E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐, 구하러 간다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2066,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              134,
+              41
+            ],
+            "after": [
+              142,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D1": {
+      "japanese": "{BARRET}\n「{CLOUD}、がんばれよ!\n おまえが上手くやったら\n オレたちも行くからよ!」{NEW}\n「おっと、それにPHSを\n あずかっておいたぜ。\n ぬれたら壊れちまうからな」",
+      "baseline": "{BARRET}\n「{CLOUD}, 힘내라!\n 네가 잘 해내면\n 우리도 따라갈 테니까!」{NEW}\n「아차, 그리고 PHS는\n 내가 맡아 두었어.\n 젖으면 고장 나니까 말이야」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "PHS"
+      ],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 9,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EB E7 DD EA 3D 0B 99 01 8D 95 AE E7 3F 71 7D 6F 0B FB 2B FA 72 4F 91 9D 5F 87 E7 3F 70 8C 5F 61 85 FA 7E 4F 4B 87 95 AE DE E8 DD 71 9D 67 3D 5D 8D 75 C3 BB C6 9B E7 3F 6B 19 4B 9D 65 71 6D 5F 1B 3E E7 3F 77 8D 5F 87 FA 1C 8D 61 7D 69 4B 87 73 DE",
+        "patched_hex": "EB E7 DD EA 3D FC BB 6F A8 1E AE E7 3F AA 13 E4 FB C9 E4 01 6F 59 E7 3F 68 88 4B 45 E4 FA 85 A8 16 E4 A3 32 27 AE DE E8 DD 09 6C 57 3D 24 88 1E E4 C3 DA FC 68 31 E7 3F 67 21 01 49 1D 09 3E E7 3F FD 8B 0B 59 E4 1E 93 FA 42 E4 A3 32 E4 26 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「",
+          ", 힘내라!",
+          " 네가 잘 해내면",
+          " 우리도 따라갈 테니까!」",
+          "「아차, 그리고 PHS는",
+          " 내가 맡아 두었어.",
+          " 젖으면 고장 나니까 말이야」"
+        ],
+        "preserve_latin": [
+          "PHS"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2385,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2514,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D2": {
+      "japanese": "{BARRET}\n「{CLOUD}、がんばれよ!\n おまえが上手くやったら\n オレたちも行くからよ!」{NEW}\n「おっと、それにPHSを\n あずかっておいたぜ。\n ぬれたら壊れちまうからな」",
+      "baseline": "{BARRET}\n「{CLOUD}, 힘내라!\n 네가 잘 해내면\n 우리도 따라갈 테니까!」{NEW}\n「아차, 그리고 PHS는\n 내가 맡아 두었어.\n 젖으면 고장 나니까 말이야」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "PHS"
+      ],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 9,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EB E7 DD EA 3D 0B 99 01 8D 95 AE E7 3F 71 7D 6F 0B FB 2B FA 72 4F 91 9D 5F 87 E7 3F 70 8C 5F 61 85 FA 7E 4F 4B 87 95 AE DE E8 DD 71 9D 67 3D 5D 8D 75 C3 BB C6 9B E7 3F 6B 19 4B 9D 65 71 6D 5F 1B 3E E7 3F 77 8D 5F 87 FA 1C 8D 61 7D 69 4B 87 73 DE",
+        "patched_hex": "EB E7 DD EA 3D FC BB 6F A8 1E AE E7 3F AA 13 E4 FB C9 E4 A5 59 8A E7 3F 68 88 4B 45 E4 FA 85 A8 16 E4 A3 32 27 AE DE E8 DD 09 6C 57 3D 24 88 1E E4 C3 DA FC 68 31 E7 3F 67 21 01 49 1D 09 3E E7 3F FD 8B 0B 59 E4 1E 93 FA 42 E4 A3 32 E4 26 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「",
+          ", 힘내라!",
+          " 네가 잘 해내면",
+          " 우리도 따라갈 테니까!」",
+          "「아차, 그리고 PHS는",
+          " 내가 맡아 두었어.",
+          " 젖으면 고장 나니까 말이야」"
+        ],
+        "preserve_latin": [
+          "PHS"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2385,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2514,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D3": {
+      "japanese": "{BARRET}\n「{CLOUD}、がんばれよ!\n おまえが上手くやったら\n オレたちも行くからよ!」{NEW}\n「おっと、それにPHSを\n あずかっておいたぜ。\n ぬれたら壊れちまうからな」",
+      "baseline": "{BARRET}\n「{CLOUD}, 힘내라!\n 네가 잘 해내면\n 우리도 따라갈 테니까!」{NEW}\n「아차, 그리고 PHS는\n 내가 맡아 두었어.\n 젖으면 고장 나니까 말이야」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "PHS"
+      ],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 9,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EB E7 DD EA 3D 0B 99 01 8D 95 AE E7 3F 71 7D 6F 0B FB 2B FA 72 4F 91 9D 5F 87 E7 3F 70 8C 5F 61 85 FA 7E 4F 4B 87 95 AE DE E8 DD 71 9D 67 3D 5D 8D 75 C3 BB C6 9B E7 3F 6B 19 4B 9D 65 71 6D 5F 1B 3E E7 3F 77 8D 5F 87 FA 1C 8D 61 7D 69 4B 87 73 DE",
+        "patched_hex": "EB E7 DD EA 3D FC BB 6F A8 1E AE E7 3F AA 13 E4 FB C9 E4 A5 59 8A E7 3F 68 88 4B 45 E4 FA 85 A8 16 E4 A3 32 27 AE DE E8 DD 09 6C 57 3D 24 88 1E E4 C3 DA FC 68 31 E7 3F 67 21 01 49 1D 09 3E E7 3F FD 8B 0B 59 E4 1E 93 FA 42 E4 A3 32 E4 26 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「",
+          ", 힘내라!",
+          " 네가 잘 해내면",
+          " 우리도 따라갈 테니까!」",
+          "「아차, 그리고 PHS는",
+          " 내가 맡아 두었어.",
+          " 젖으면 고장 나니까 말이야」"
+        ],
+        "preserve_latin": [
+          "PHS"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2385,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2514,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "プリシラ\n「イルカさんが、あぶない!」",
+      "baseline": "프리실라\n「돌고래가, 위험해!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "2D 88 56 86 E7 DD 6C 8A 4A 55 99 0B 3D 6B 05 73 6D AE DE",
+        "patched_hex": "A4 88 78 A8 E7 DD E5 1E 4F FB 7E 13 E4 6A FC 96 01 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "프리실라",
+          "「돌고래가, 위험해!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D2": {
+      "japanese": "プリシラ\n「イルカさんが、あぶない!」",
+      "baseline": "프리실라\n「돌고래가, 위험해!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 21,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "2D 88 56 86 E7 DD 6C 8A 4A 55 99 0B 3D 6B 05 73 6D AE DE",
+        "patched_hex": "A4 88 78 A8 E7 DD E5 1E 4F FB 7E 13 E4 6A FC 96 01 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "프리실라",
+          "「돌고래가, 위험해!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D3": {
+      "japanese": "プリシラ\n「イルカさんが、あぶない!」",
+      "baseline": "프리실라\n「돌고래가, 위험해!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 21,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "2D 88 56 86 E7 DD 6C 8A 4A 55 99 0B 3D 6B 05 73 6D AE DE",
+        "patched_hex": "A4 88 78 A8 E7 DD E5 1E 4F FB 7E 13 E4 6A FC 96 01 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "프리실라",
+          "「돌고래가, 위험해!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D1": {
+      "japanese": "「柱の上のほうに、ボウが突き出ているの。\n 位置を合わせてジャンプすれば\n ボウに乗って、上の街まで上れるはずよ」",
+      "baseline": "「기둥 위쪽에, 막대가 튀어나와 있어.\n 위치를 맞춰 점프하면\n 막대를 딛고, 위쪽 도시까지 올라갈 수 있을 거야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 25,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FC CD 7B FB 2B 7B 49 69 75 3D 08 68 0B FB 5C 4D FA 6F 65 6D 8B 7B 3E E7 3F FA 89 FA 8A 9B FA 4E 97 5B 65 16 9E 98 2D 59 8D 01 E7 3F 08 68 75 FC 19 9D 65 3D FB 2B 7B FC 06 7D 25 FB 2B 8D 8B 41 19 95 DE",
+        "patched_hex": "DD 71 FA 7A E4 6A FC 12 E4 69 89 6E 3D FC 23 FA 2C 6C E4 28 84 91 9B AF E7 3F 6A 9E 0D E4 FA C7 FC 33 E4 FB D3 A4 A5 59 E7 3F FC 23 FA 2C 6E E4 FB A5 A8 A2 54 E4 6A 7B E4 5A 8B 6E E7 3F 16 E4 BB E4 91 8B E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「기둥 위쪽에, 막대가 튀어나와 있어.",
+          " 위치를 맞춰 점프하면",
+          " 막대를 딛고, 위쪽 도시까지 올라갈 수 있을 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1911,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              239,
+              73
+            ],
+            "after": [
+              303,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2911,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              239,
+              73
+            ],
+            "after": [
+              303,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D2": {
+      "japanese": "「柱の上のほうに、ボウが突き出ているの。\n 位置を合わせてジャンプすれば\n ボウに乗って、上の街まで上れるはずよ」",
+      "baseline": "「기둥 위쪽에, 막대가 튀어나와 있어.\n 위치를 맞춰 점프하면\n 막대를 딛고, 위쪽 도시까지 올라갈 수 있을 거야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 25,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FC CD 7B FB 2B 7B 49 69 75 3D 08 68 0B FB 5C 4D FA 6F 65 6D 8B 7B 3E E7 3F FA 89 FA 8A 9B FA 4E 97 5B 65 16 9E 98 2D 59 8D 01 E7 3F 08 68 75 FC 19 9D 65 3D FB 2B 7B FC 06 7D 25 FB 2B 8D 8B 41 19 95 DE",
+        "patched_hex": "DD 71 FA 7A E4 6A FC 12 E4 69 89 6E 3D FC 23 FA 2C 6C E4 28 84 91 9B AF E7 3F 6A 9E 0D E4 FA C7 FC 2D 09 54 E4 FB D3 A4 A5 59 E7 3F FC 23 FA 2C 6E E4 FB A5 A8 A2 54 E4 6A 7B E4 5A 8B 6E E7 3F 16 E4 BB E4 91 8B E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「기둥 위쪽에, 막대가 튀어나와 있어.",
+          " 위치를 맞춰 점프하면",
+          " 막대를 딛고, 위쪽 도시까지 올라갈 수 있을 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1911,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              239,
+              73
+            ],
+            "after": [
+              303,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2911,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              239,
+              73
+            ],
+            "after": [
+              303,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D3": {
+      "japanese": "「柱の上のほうに、ボウが突き出ているの。\n 位置を合わせてジャンプすれば\n ボウに乗って、上の街まで上れるはずよ」",
+      "baseline": "「기둥 위쪽에, 막대가 튀어나와 있어.\n 위치를 맞춰 점프하면\n 막대를 딛고, 위쪽 도시까지 올라갈 수 있을 거야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UJUNON2.DAT",
+        "string_id": 25,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FC CD 7B FB 2B 7B 49 69 75 3D 08 68 0B FB 5C 4D FA 6F 65 6D 8B 7B 3E E7 3F FA 89 FA 8A 9B FA 4E 97 5B 65 16 9E 98 2D 59 8D 01 E7 3F 08 68 75 FC 19 9D 65 3D FB 2B 7B FC 06 7D 25 FB 2B 8D 8B 41 19 95 DE",
+        "patched_hex": "DD 71 FA 7A E4 6A FC 12 E4 69 89 6E 3D FC 23 FA 2C 6C E4 28 84 91 9B AF E7 3F 6A 9E 0D E4 FA C7 FC 2D 09 54 E4 FB D3 A4 A5 59 E7 3F FC 23 FA 2C 6E E4 FB A5 A8 A2 54 E4 6A 7B E4 5A 8B 6E E7 3F 16 E4 BB E4 91 8B E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「기둥 위쪽에, 막대가 튀어나와 있어.",
+          " 위치를 맞춰 점프하면",
+          " 막대를 딛고, 위쪽 도시까지 올라갈 수 있을 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1911,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              239,
+              73
+            ],
+            "after": [
+              303,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2911,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              239,
+              73
+            ],
+            "after": [
+              303,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

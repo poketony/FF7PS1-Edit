@@ -28,7 +28,7 @@
     },
     "058-D1": {
       "japanese": "「かまわないでください」",
-      "baseline": "「그냥 내버려 두세요」",
+      "baseline": "「저를 내버려 두세요」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -38,7 +38,7 @@
         "japanese_hex": "DD 4B 7D 97 73 6D 25 4F 1F 55 6D DE",
         "patched_hex": "DD 4B 7D 97 73 6D 25 4F 1F 55 6D DE",
         "rewrite_runs": [
-          "「그냥 내버려 두세요」"
+          "「저를 내버려 두세요」"
         ]
       },
       "parts": [
@@ -127,7 +127,7 @@
     },
     "062-D1": {
       "japanese": "「いいかげんにしてください」",
-      "baseline": "「이쯤에서 그만두세요」",
+      "baseline": "「이제 그만 좀 하세요」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -137,7 +137,7 @@
         "japanese_hex": "DD 6D 6D 4B 11 99 75 57 65 4F 1F 55 6D DE",
         "patched_hex": "DD 6D 6D 4B 11 99 75 57 65 4F 1F 55 6D DE",
         "rewrite_runs": [
-          "「이쯤에서 그만두세요」"
+          "「이제 그만 좀 하세요」"
         ]
       },
       "parts": [
@@ -151,7 +151,7 @@
     },
     "063-D1": {
       "japanese": "「ああ……\n よくもあの汚い温泉にさわった手で\n この私に触れたな」{NEW}\n「おまえたちは許さないぞ」",
-      "baseline": "「아아……\n 감히 그 더러운 온천에 댄 손으로\n 날 만져?」{NEW}\n「너희를 용서 못 해!」",
+      "baseline": "「아아……\n 감히 그 더러운 온천에 댄 손으로\n 나를 만지다니」{NEW}\n「너희를 용서하지 않겠어」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -163,8 +163,8 @@
         "rewrite_runs": [
           "「아아……",
           " 감히 그 더러운 온천에 댄 손으로",
-          " 날 만져?」",
-          "「너희를 용서 못 해!」"
+          " 나를 만지다니」",
+          "「너희를 용서하지 않겠어」"
         ]
       },
       "parts": [
@@ -184,7 +184,7 @@
     },
     "064-D1": {
       "japanese": "「ほほほ、身のほどを知りなさい」",
-      "baseline": "「호호호, 주제를 아세요」",
+      "baseline": "「호호호, 분수를 알도록 해」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -194,7 +194,7 @@
         "japanese_hex": "DD 49 49 49 3D FB 9E 7B 49 27 9B FC 85 89 73 55 6D DE",
         "patched_hex": "DD 49 49 49 3D FB 9E 7B 49 27 9B FC 85 89 73 55 6D DE",
         "rewrite_runs": [
-          "「호호호, 주제를 아세요」"
+          "「호호호, 분수를 알도록 해」"
         ]
       },
       "parts": [
@@ -208,7 +208,7 @@
     },
     "065-D1": {
       "japanese": "「あら、こりてないのかしら」",
-      "baseline": "「어머, 혼이 덜 났나?」",
+      "baseline": "「어머, 혼이 덜 났나 보네」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -218,7 +218,26 @@
         "japanese_hex": "DD 6B 87 3D 53 89 65 73 6D 7B 4B 57 87 DE",
         "patched_hex": "DD 6B 87 3D 53 89 65 73 6D 7B 4B 57 87 DE",
         "rewrite_runs": [
-          "「어머, 혼이 덜 났나?」"
+          "「어머, 혼이 덜 났나 보네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1528,
+            "id": 2,
+            "before": [
+              120,
+              40,
+              160,
+              25
+            ],
+            "after": [
+              166,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -291,7 +310,7 @@
     },
     "068-D1": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아가 가득 찼습니다.\n 하나를 버려 주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -301,8 +320,27 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "rewrite_runs": [
-          "마테리아가 가득 찼습니다.",
-          " 하나를 버려 주세요."
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2139,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -343,7 +381,7 @@
     },
     "058-D2-3": {
       "japanese": "「かまわないでください」",
-      "baseline": "「그냥 내버려 두세요」",
+      "baseline": "「저를 내버려 두세요」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -354,7 +392,7 @@
         "japanese_hex": "DD 4B 7D 97 73 6D 25 4F 1F 55 6D DE",
         "patched_hex": "DD 77 FA 15 FB 7B 9B E4 26 7A 9A 72 85 DE",
         "rewrite_runs": [
-          "「그냥 내버려 두세요」"
+          "「저를 내버려 두세요」"
         ]
       },
       "parts": [
@@ -446,7 +484,7 @@
     },
     "062-D2-3": {
       "japanese": "「いいかげんにしてください」",
-      "baseline": "「이쯤에서 그만두세요」",
+      "baseline": "「이제 그만 좀 하세요」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -457,7 +495,7 @@
         "japanese_hex": "DD 6D 6D 4B 11 99 75 57 65 4F 1F 55 6D DE",
         "patched_hex": "DD 65 00 AD E4 A5 72 85 DE",
         "rewrite_runs": [
-          "「이쯤에서 그만두세요」"
+          "「이제 그만 좀 하세요」"
         ]
       },
       "parts": [
@@ -471,7 +509,7 @@
     },
     "063-D2-3": {
       "japanese": "「ああ……\n よくもあの汚い温泉にさわった手で\n この私に触れたな」{NEW}\n「おまえたちは許さないぞ」",
-      "baseline": "「아아……\n 감히 그 더러운 온천에 댄 손으로\n 날 만져?」{NEW}\n「너희를 용서 못 해!」",
+      "baseline": "「아아……\n 감히 그 더러운 온천에 댄 손으로\n 나를 만지다니」{NEW}\n「너희를 용서하지 않겠어」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -484,8 +522,8 @@
         "rewrite_runs": [
           "「아아……",
           " 감히 그 더러운 온천에 댄 손으로",
-          " 날 만져?」",
-          "「너희를 용서 못 해!」"
+          " 나를 만지다니」",
+          "「너희를 용서하지 않겠어」"
         ]
       },
       "parts": [
@@ -505,7 +543,7 @@
     },
     "064-D2-3": {
       "japanese": "「ほほほ、身のほどを知りなさい」",
-      "baseline": "「호호호, 주제를 아세요」",
+      "baseline": "「호호호, 분수를 알도록 해」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -516,7 +554,7 @@
         "japanese_hex": "DD 49 49 49 3D FB 9E 7B 49 27 9B FC 85 89 73 55 6D DE",
         "patched_hex": "DD AB AB AB 3D 9A 56 0D E4 7A 72 85 DE",
         "rewrite_runs": [
-          "「호호호, 주제를 아세요」"
+          "「호호호, 분수를 알도록 해」"
         ]
       },
       "parts": [
@@ -530,7 +568,7 @@
     },
     "065-D2-3": {
       "japanese": "「あら、こりてないのかしら」",
-      "baseline": "「어머, 혼이 덜 났나?」",
+      "baseline": "「어머, 혼이 덜 났나 보네」",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -541,7 +579,7 @@
         "japanese_hex": "DD 6B 87 3D 53 89 65 73 6D 7B 4B 57 87 DE",
         "patched_hex": "DD 09 FA CE 3D FC 0B 88 9B 45 E4 7C 0B B0 28 DE",
         "rewrite_runs": [
-          "「어머, 혼이 덜 났나?」"
+          "「어머, 혼이 덜 났나 보네」"
         ]
       },
       "parts": [
@@ -616,7 +654,7 @@
     },
     "068-D2-3": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아가 가득 찼습니다.\n 하나를 버려 주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "HYOU13_2.DAT",
         "discs": [
@@ -627,8 +665,44 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
         "rewrite_runs": [
-          "마테리아가 가득 찼습니다.",
-          " 하나를 버려 주세요."
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2139,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2139,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -644,7 +718,7 @@
     },
     "025-D1": {
       "japanese": "ほら穴",
-      "baseline": "두원움",
+      "baseline": "동굴",
       "seed": {
         "field": "HYOU13_2.DAT",
         "string_id": 25,
@@ -652,7 +726,10 @@
           1
         ],
         "japanese_hex": "49 87 FB B4",
-        "patched_hex": "49 87 FB B4"
+        "patched_hex": "49 87 FB B4",
+        "rewrite_runs": [
+          "동굴"
+        ]
       },
       "parts": [
         "",
@@ -660,7 +737,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D2-3": {
@@ -674,7 +751,10 @@
           3
         ],
         "japanese_hex": "49 87 FB B4",
-        "patched_hex": "FA 74 FA 26"
+        "patched_hex": "FA 74 FA 26",
+        "rewrite_runs": [
+          "동굴"
+        ]
       },
       "parts": [
         "",
@@ -682,7 +762,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ビッグス\n「星の命……ちょっとはのびたかな」",
-      "baseline": "빅스\n「별의 수명…… 좀 늘었으려나」",
+      "baseline": "빅스\n「별의 수명…… 조금은 늘었으려나」",
       "seed": {
         "japanese_hex": "02 9C 0E 58 E7 DD FA 3F 7B FA 42 D2 D2 61 A3 9D 67 41 7B 03 5F 4B 73 DE",
         "patched_hex": "FB 40 58 E7 DD 06 7B E4 2B FB 08 D2 D2 C4 25 E4 FA 5E 81 0B 70 28 DE",
@@ -15,9 +15,28 @@
         "string_id": 0,
         "rewrite_runs": [
           "빅스",
-          "「별의 수명…… 좀 늘었으려나」"
+          "「별의 수명…… 조금은 늘었으려나」"
         ],
-        "japanese_layout": true
+        "japanese_layout": true,
+        "window_sizes": [
+          {
+            "offset": 624,
+            "id": 1,
+            "before": [
+              72,
+              60,
+              206,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -60,7 +79,7 @@
     },
     "003": {
       "japanese": "ジェシー\n「出来た!\n 下がって」",
-      "baseline": "제시\n「됐어!\n 물러나」",
+      "baseline": "제시\n「됐어!\n 뒤로 물러나」",
       "seed": {
         "japanese_hex": "16 AA 56 D0 E7 DD FA 6F FC 87 5F AE E7 3F FB 08 0B 9D 65 DE",
         "patched_hex": "56 B0 E7 DD FA 75 09 AE E7 3F FB 10 50 28 E4 FC 02 AE DE",
@@ -72,9 +91,28 @@
         "rewrite_runs": [
           "제시",
           "「됐어!",
-          " 물러나」"
+          " 뒤로 물러나」"
         ],
-        "japanese_layout": true
+        "japanese_layout": true,
+        "window_sizes": [
+          {
+            "offset": 884,
+            "id": 0,
+            "before": [
+              70,
+              70,
+              91,
+              57
+            ],
+            "after": [
+              103,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -91,7 +129,7 @@
     },
     "000-D2-3": {
       "japanese": "ビッグス\n「星の命……ちょっとはのびたかな」",
-      "baseline": "빅스\n「별의 생명……조금 늘었으서나」",
+      "baseline": "빅스\n「별의 수명…… 조금은 늘었으려나」",
       "seed": {
         "field": "MD8_4.DAT",
         "string_id": 0,
@@ -100,7 +138,47 @@
           3
         ],
         "japanese_hex": "02 9C 0E 58 E7 DD FA 3F 7B FA 42 D2 D2 61 A3 9D 67 41 7B 03 5F 4B 73 DE",
-        "patched_hex": "FB 40 58 E7 DD 06 7B E4 2B FB 08 D2 D2 C4 25 E4 FA 5E 81 0B 54 28 DE"
+        "patched_hex": "FB 40 58 E7 DD 06 7B E4 2B FB 08 D2 D2 C4 25 E4 FA 5E 81 0B 54 28 DE",
+        "rewrite_runs": [
+          "빅스",
+          "「별의 수명…… 조금은 늘었으려나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 624,
+            "id": 1,
+            "before": [
+              72,
+              60,
+              206,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 624,
+            "id": 1,
+            "before": [
+              72,
+              60,
+              206,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -110,12 +188,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "ウェッジ\n「そうっすね」",
-      "baseline": "웨지\n「그럴검다…」",
+      "baseline": "웨지\n「그렇겠죠」",
       "seed": {
         "field": "MD8_4.DAT",
         "string_id": 1,
@@ -124,7 +202,11 @@
           3
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD 5D 69 9D 59 79 DE",
-        "patched_hex": "FB B9 9B E7 DD 24 FA 9C FA 0B 79 D2 DE"
+        "patched_hex": "FB B9 9B E7 DD 24 FA 9C FA 0B 79 D2 DE",
+        "rewrite_runs": [
+          "웨지",
+          "「그렇겠죠」"
+        ]
       },
       "parts": [
         "",
@@ -134,12 +216,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "ジェシー\n「出来た!\n 下がって」",
-      "baseline": "르시\n「됐어!\n 물러나 줘!」",
+      "baseline": "제시\n「됐어!\n 뒤로 물러나」",
       "seed": {
         "field": "MD8_4.DAT",
         "string_id": 3,
@@ -148,7 +230,48 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD FA 6F FC 87 5F AE E7 3F FB 08 0B 9D 65 DE",
-        "patched_hex": "97 B0 E7 DD FA 75 09 AE E7 3F FB 10 50 28 E4 FC 02 AE DE"
+        "patched_hex": "97 B0 E7 DD FA 75 09 AE E7 3F FB 10 50 28 E4 FC 02 AE DE",
+        "rewrite_runs": [
+          "제시",
+          "「됐어!",
+          " 뒤로 물러나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 884,
+            "id": 0,
+            "before": [
+              70,
+              70,
+              91,
+              57
+            ],
+            "after": [
+              103,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 884,
+            "id": 0,
+            "before": [
+              70,
+              70,
+              91,
+              57
+            ],
+            "after": [
+              103,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -160,7 +283,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

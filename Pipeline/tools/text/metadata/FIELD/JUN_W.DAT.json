@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "武器屋",
-      "baseline": "무기점  ",
+      "baseline": "무기 상점",
       "seed": {
         "field": "JUN_W.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F",
-        "patched_hex": "80 71 FB D3 E4 E4"
+        "patched_hex": "80 71 FB D3 E4 E4",
+        "rewrite_runs": [
+          "무기 상점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「あんたに売るもんはないぜ!\n 出直してきな!」",
-      "baseline": "「당신에게 팔 건 없다고!\n 다음에 와라!」",
+      "baseline": "「너한테 팔 물건은 없어!\n 다시 찾아와!」",
       "seed": {
         "field": "JUN_W.DAT",
         "string_id": 1,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "DD 6B 99 5F 75 FC A1 8B 85 99 41 73 6D 1B AE E7 3F FA 6F FA 82 57 65 4D 73 AE DE",
-        "patched_hex": "DD 00 77 6E 1B E4 FC 74 E4 19 E4 30 79 1E AE E7 3F 79 8C 6E E4 84 A8 AE DE"
+        "patched_hex": "DD 00 77 6E 1B E4 FC 74 E4 19 E4 30 79 1E AE E7 3F 79 8C 6E E4 84 A8 AE DE",
+        "rewrite_runs": [
+          "「너한테 팔 물건은 없어!",
+          " 다시 찾아와!」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「ヘイ! ヨ!\n 武器がほしいのか?」",
-      "baseline": "「헤이! YO!\n 무기가 필요하나?」",
+      "baseline": "「헤이! 요!\n 무기가 갖고 싶냐?」",
       "seed": {
         "field": "JUN_W.DAT",
         "string_id": 2,
@@ -62,7 +69,64 @@
           3
         ],
         "japanese_hex": "DD 46 6C AE 3F 94 AE E7 3F FA 34 FA 67 0B 49 57 6D 7B 4B AF DE",
-        "patched_hex": "DD 46 6C AE E4 FB E0 FA 92 AE E7 3F 80 71 13 E4 FC 8A 85 A5 28 AF DE"
+        "patched_hex": "DD 46 6C AE E4 FB E0 FA 92 AE E7 3F 80 71 13 E4 FC 8A 85 A5 28 AF DE",
+        "rewrite_runs": [
+          "「헤이! 요!",
+          " 무기가 갖고 싶냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1519,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              140,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1519,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              140,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1519,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              140,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -72,12 +136,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「ヘイ! ヨ!\n うちの武器は上質だぜ!」",
-      "baseline": "「헤이! YO!\n 내 무기는 고급이라고!」",
+      "baseline": "「헤이! 요!\n 우리 가게 무기는 품질이 좋다고!」",
       "seed": {
         "field": "JUN_W.DAT",
         "string_id": 3,
@@ -87,7 +151,64 @@
           3
         ],
         "japanese_hex": "DD 46 6C AE 3F 94 AE E7 3F 69 61 7B FA 34 FA 67 41 FB 2B FA BC 1F 1B AE DE",
-        "patched_hex": "DD 46 6C AE E4 FB E0 FA 92 AE E7 3F 6F E4 80 71 31 E4 1E FA 2F 6C A8 1E AE DE"
+        "patched_hex": "DD 46 6C AE E4 FB E0 FA 92 AE E7 3F 6F E4 80 71 31 E4 1E FA 2F 6C A8 1E AE DE",
+        "rewrite_runs": [
+          "「헤이! 요!",
+          " 우리 가게 무기는 품질이 좋다고!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1488,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              164,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1488,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              164,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1488,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              164,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -97,12 +218,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「ヘイ! ヨ!\n お店ごと買ってくれない?」",
-      "baseline": "「헤이! YO!\n 좀 사가지 그래?」",
+      "baseline": "「헤이! 요!\n 가게를 통째로 사지 않을래?」",
       "seed": {
         "field": "JUN_W.DAT",
         "string_id": 4,
@@ -112,7 +233,64 @@
           3
         ],
         "japanese_hex": "DD 46 6C AE 3F 94 AE E7 3F 71 FD 61 13 67 FD 45 9D 65 4F 8D 73 6D AF DE",
-        "patched_hex": "DD 46 6C AE E4 FB E0 FA 92 AE E7 3F FB DE E4 6D 13 9B E4 24 4F AF DE"
+        "patched_hex": "DD 46 6C AE E4 FB E0 FA 92 AE E7 3F FB DE E4 6D 13 9B E4 24 4F AF DE",
+        "rewrite_runs": [
+          "「헤이! 요!",
+          " 가게를 통째로 사지 않을래?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1457,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              165,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1457,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              165,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1457,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              165,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -122,12 +300,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「ウェポンにやられてからヨ!\n 機械の調子が悪くてまいるヨ!」",
-      "baseline": "「웨폰에게 당해버려서,YO!\n 기계의 상태가 나쁘다고,YO!」",
+      "baseline": "「웨폰한테 당한 뒤로 말이야!\n 기계가 영 말을 안 들어서 골치야!」",
       "seed": {
         "field": "JUN_W.DAT",
         "string_id": 5,
@@ -137,7 +315,64 @@
           3
         ],
         "japanese_hex": "DD 68 AA 31 98 75 91 87 8D 65 4B 87 94 AE E7 3F FB A4 FB A5 7B FD 05 FB 0D 0B FC 8F 4F 65 7D 6D 8B 94 AE DE",
-        "patched_hex": "DD FB B9 FC 80 6E 1B E4 00 01 40 70 54 3D FB E0 FA 92 AE E7 3F 71 FA 17 7B E4 0A FC 5B 13 E4 28 FD 67 79 1E 3D FB E0 FA 92 AE DE"
+        "patched_hex": "DD FB B9 FC 80 6E 1B E4 00 01 40 70 54 3D FB E0 FA 92 AE E7 3F 71 FA 17 7B E4 0A FC 5B 13 E4 28 FD 67 79 1E 3D FB E0 FA 92 AE DE",
+        "rewrite_runs": [
+          "「웨폰한테 당한 뒤로 말이야!",
+          " 기계가 영 말을 안 들어서 골치야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1426,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              213,
+              41
+            ],
+            "after": [
+              222,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1426,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              213,
+              41
+            ],
+            "after": [
+              222,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1426,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              213,
+              41
+            ],
+            "after": [
+              222,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -147,7 +382,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

@@ -6,7 +6,7 @@ from hashlib import sha256
 from struct import pack_into, unpack_from
 from unicodedata import normalize
 
-from text.workspace import metadata_path, read_manifest
+from text.workspace import metadata_path, read_manifest, read_view
 
 from common.disc import Disc, data_allocation, image_path
 from common.field import FieldCapacityError, pack_field
@@ -115,7 +115,7 @@ def with_japanese_capitals(font, japanese_window):
     # Append only to the FIELD rendering view; the saved-name codebook stays fixed.
     from font.brackets import shifted
     characters = list(characters)
-    for character in "・ー．":
+    for character in "・ー．α":
         if character in characters:
             continue
         slot = normalCharsJP.index(character)
@@ -131,18 +131,31 @@ def with_japanese_capitals(font, japanese_window):
 
 
 def load_manifest(path):
-    grouped = defaultdict(lambda: defaultdict(dict))
     items = read_manifest(path)
+    if not items and isinstance(items, list):
+        meta = metadata_path(path)
+        if meta is None or not meta.is_file() or not isinstance(read_view(path), dict):
+            raise ValueError("the field edit manifest must contain a list of edits")
+    return group_manifest(items)
+
+
+def group_manifest(items):
     if not isinstance(items, list):
         raise ValueError("the field edit manifest must contain a list of edits")
+    grouped = defaultdict(lambda: defaultdict(dict))
     if not items:
-        meta = metadata_path(path)
-        if meta is not None and meta.is_file() and isinstance(json.loads(path.read_text(encoding="utf-8-sig")), dict):
-            return grouped
-        raise ValueError("the field edit manifest must contain a list of edits")
+        return grouped
     for entry in items:
         if not isinstance(entry, dict) or not isinstance(entry.get("field"), str):
             raise ValueError("each field edit must name a FIELD .DAT file")
+        if "tutorial_block" in entry:
+            from text import tutorial
+            name, key, prepared = tutorial.load_entry(entry)
+            for disc in prepared["discs"]:
+                if key in grouped[disc][name]:
+                    raise ValueError(f"repeated tutorial row: {name} {key}")
+                grouped[disc][name][key] = prepared
+            continue
         name = entry["field"].upper()
         number = entry["string_id"]
         discs = entry["discs"]
@@ -167,6 +180,12 @@ def load_manifest(path):
         allow_empty_runs = entry.get("allow_empty_runs", False)
         if type(allow_empty_runs) is not bool or (allow_empty_runs and not japanese_layout):
             raise ValueError(f"{label}: empty text gaps require the original Japanese layout")
+        flexible_layout = entry.get("flexible_layout", False)
+        if type(flexible_layout) is not bool or flexible_layout and not japanese_layout:
+            raise ValueError(f"{label}: flexible line/page breaks require the Japanese template")
+        line_reflow = entry.get("line_reflow", False)
+        if type(line_reflow) is not bool or line_reflow and (flexible_layout or "rewrite_runs" not in modes):
+            raise ValueError(f"{label}: editing line breaks requires a complete rewrite")
         duplicate_of = entry.get("duplicate_of")
         if duplicate_of is not None and (
             "rewrite_runs" not in modes or japanese_layout or not patched
@@ -186,10 +205,34 @@ def load_manifest(path):
                     or len(window_size) != 4 or any(type(value) is not int for value in window_size)):
                 raise ValueError(f"{label}: restore a window by providing both original and enlarged dimensions")
             old_width, old_height, new_width, new_height = window_size
-            if (not (0 < old_width <= new_width <= 304 and 0 < old_height <= new_height <= 216)
+            if (not (0 < old_width <= new_width <= 304 and 0 < old_height <= new_height <= 217)
                     or (old_width, old_height) == (new_width, new_height)):
                 raise ValueError(f"{label}: the restored window must fit inside the screen")
             window_width = [old_width, new_width, old_height, new_height]
+        sizes = entry.get("window_sizes")
+        if sizes is not None:
+            if window_width is not None or not isinstance(sizes, list) or not sizes:
+                raise ValueError(f"{label}: provide distinct guarded window definitions")
+            offsets = set()
+            for size in sizes:
+                if (not isinstance(size, dict) or size.keys() not in ({"offset", "id", "before", "after"}, {"offset", "id", "before", "after", "discs"})
+                        or type(size["offset"]) is not int or size["offset"] < 28
+                        or type(size["id"]) is not int or not 0 <= size["id"] <= 255
+                        or not isinstance(size["before"], list) or len(size["before"]) != 4
+                        or not isinstance(size["after"], list) or len(size["after"]) != 2
+                        or any(type(n) is not int for n in size["before"] + size["after"])):
+                    raise ValueError(f"{label}: invalid guarded window definition")
+                scope = size.get("discs", discs)
+                if (not isinstance(scope, list) or not scope or any(type(n) is not int or n not in discs for n in scope)
+                        or len(scope) != len(set(scope))
+                        or any((n, size["offset"]) in offsets for n in scope)):
+                    raise ValueError(f"{label}: overlapping or invalid per-disc window definitions")
+                w, h = size["before"][2:]
+                new_w, new_h = size["after"]
+                if not (0 < w <= new_w <= max(304, w) and 0 < h <= new_h <= max(217, h)):
+                    raise ValueError(f"{label}: enlarged windows must fit the native screen")
+                offsets.update((n, size["offset"]) for n in scope)
+            window_width = {"windows": sizes}
         substitutions, runs, rewrite = [], {}, None
         latin = entry.get("preserve_latin")
         if latin is not None and (
@@ -215,7 +258,9 @@ def load_manifest(path):
         elif "rewrite_runs" in entry:
             values = entry["rewrite_runs"]
             if (not isinstance(values, list) or not values or any(
-                    not isinstance(value, str) or "\r" in value or "\n" in value for value in values)
+                    not isinstance(value, str) or "\r" in value or not (flexible_layout or line_reflow) and "\n" in value
+                    or (flexible_layout or line_reflow)
+                    and review.CONTROL.search(value.replace("{NEW}", "") if flexible_layout else value) for value in values)
                     or not any(value.strip() for value in values)):
                 raise ValueError(f"{label}: provide one visible replacement for each glyph run")
             rewrite = [normalize("NFC", value) for value in values]
@@ -231,9 +276,12 @@ def load_manifest(path):
         for disc in discs:
             if number in grouped[disc][name]:
                 raise ValueError(f"Disc {disc} {name} #{number}: repeated field edit")
+            scoped_window = window_width
+            if isinstance(window_width, dict):
+                scoped_window = {"windows": [row for row in sizes if disc in row.get("discs", discs)]}
             grouped[disc][name][number] = (
-                japanese, patched, substitutions, runs, window_width, rewrite, latin, japanese_layout, duplicate_of,
-                japanese_parentheses, allow_empty_runs,
+                japanese, patched, substitutions, runs, scoped_window, rewrite, latin, japanese_layout, duplicate_of,
+                japanese_parentheses, allow_empty_runs, flexible_layout, line_reflow,
             )
     if not grouped:
         raise ValueError("the field edit manifest has no completed replacements")
@@ -258,7 +306,7 @@ def replace_glyphs(tokens, substitutions, codes, label, reading):
     return b"".join(raw for raw, _ in result)
 
 
-def replace_runs(tokens, changes, codes, label, reading, spans=None):
+def replace_runs(tokens, changes, codes, label, reading, spans=None, flexible_layout=False, *, line_reflow=False):
     spans = list(review.glyph_runs(tokens)) if spans is None else spans
     if max(changes) >= len(spans):
         raise ValueError(f"{label}: the edited dialogue run does not exist")
@@ -267,7 +315,14 @@ def replace_runs(tokens, changes, codes, label, reading, spans=None):
         span = spans[index]
         previous = result[span]
         text = changes[index]
-        encoded = [codes[char] for char in text]
+        if flexible_layout:
+            if reading:
+                raise ValueError("flexible text layout requires the Japanese template")
+            encoded = []
+            for part in re.split(r"(\{NEW\}|\n)", text.replace("{NEW}\n", "{NEW}")):
+                encoded.extend([b"\xe8"] if part == "{NEW}" else [b"\xe7"] if part == "\n" else [codes[c] for c in part])
+        else:
+            encoded = [b"\xe7" if line_reflow and char == "\n" else codes[char] for char in text]
         if reading:
             old = [reading.get(raw) for raw in previous]
             for before, after, count in SequenceMatcher(None, old, text, autojunk=False).get_matching_blocks():
@@ -280,8 +335,12 @@ def editable_with_japanese_parentheses(token):
     return review.editable_glyph(token) or token == (b"\xe0", True)
 
 
-def rewrite_template(source, target, reading, japanese_layout=False, japanese_parentheses=False, allow_empty_runs=False):
+def rewrite_template(source, target, reading, japanese_layout=False, japanese_parentheses=False, allow_empty_runs=False,
+                     flexible_layout=False, *, line_reflow=False):
     def glyph_spans(tokens, editable):
+        if line_reflow:
+            printable = editable
+            editable = lambda token: printable(token) or token == (b"\xe7", False)
         if not allow_empty_runs:
             return list(review.glyph_runs(tokens, editable))
         result, start = [], 0
@@ -330,7 +389,8 @@ def rewrite_template(source, target, reading, japanese_layout=False, japanese_pa
             if not (truncated_layout or missing_name or missing_pauses or original_presentation):
                 raise ValueError("Japanese line breaks cannot change other dialogue controls")
     if japanese_layout or all(glyph and raw in (b"\x3f", b"\xe4") for raw, glyph in target):
-        editable = editable_with_japanese_parentheses if japanese_parentheses else review.editable_glyph
+        original_editable = editable_with_japanese_parentheses if japanese_parentheses else review.editable_glyph
+        editable = lambda token: original_editable(token) or flexible_layout and token in ((b"\xe7", False), (b"\xe8", False))
         return source, glyph_spans(source, editable), {}
 
     def printable(token):
@@ -401,24 +461,79 @@ def shift_sections(layout, raw, growth):
         pack_into("<I", raw, 4 * index, pointer + growth)
 
 
-def compact_strings(layout, edits, name):
+def compact_strings(layout, edits, name, sort_by_text=False):
     start = layout.table + 2 + 2 * len(layout.spans)
     if any(span is None for span in layout.spans) or layout.spans[0].start != start:
         raise ValueError(f"{name}: cannot compact a field with an incomplete string table")
+    order = list(range(len(layout.spans)))
+    if sort_by_text:
+        order[1:] = sorted(order[1:], key=lambda i: edits.get(i, bytes(layout.raw[layout.spans[i]])))
     unused = bytearray(layout.raw[start:layout.end])
     for span in layout.spans:
         begin, end = span.start - start, span.stop + 1 - start
         unused[begin:end] = bytes(end - begin)
     if unused.strip(b"\0\xff"):
-        raise ValueError(f"{name}: cannot compact a field with non-padding data between strings")
+        # Keep unindexed retail/patch data at its exact address. Compact only
+        # the indexed strings around those barriers; never discard opaque bytes.
+        covered = bytearray(layout.end - start)
+        for span in layout.spans:
+            covered[span.start - start:span.stop + 1 - start] = bytes([1]) * (span.stop + 1 - span.start)
+        barriers, at = [], 0
+        while at < len(covered):
+            if covered[at]:
+                at += 1
+                continue
+            end = at + 1
+            while end < len(covered) and not covered[end]:
+                end += 1
+            if bytes(layout.raw[start + at:start + end]).strip(b"\0\xff"):
+                barriers.append((start + at - layout.table, start + end - layout.table))
+            at = end
+        table = bytearray(layout.raw[layout.table:layout.end])
+        for span in layout.spans:
+            begin, end = span.start - layout.table, span.stop + 1 - layout.table
+            table[begin:end] = bytes(end - begin)
+        cursor, offsets = start - layout.table, {}
+        for index in order:
+            span = layout.spans[index]
+            value = edits.get(index, bytes(layout.raw[span]))
+            if value not in offsets:
+                length = len(value) + 1
+                for begin, end in barriers:
+                    if cursor < end and cursor + length > begin:
+                        cursor = end
+                if index == 0 and cursor != start - layout.table:
+                    raise ValueError(f"{name}: the first string cannot cross opaque data")
+                if cursor + length > len(table):
+                    table.extend(bytes(cursor + length - len(table)))
+                offsets[value] = cursor
+                table[cursor:cursor + length] = value + b"\xff"
+                cursor += length
+            offset = offsets[value]
+            if offset > 0xFFFF:
+                raise ValueError(f"{name}: a compacted string exceeds the native 16-bit offset")
+            pack_into("<H", table, 2 + index * 2, offset)
+        for begin, end in barriers:
+            if table[begin:end] != layout.raw[layout.table + begin:layout.table + end]:
+                raise ValueError(f"{name}: compaction changed opaque data")
+        table.extend(bytes((layout.end - layout.table - len(table)) % 4))
+        raw = bytearray(layout.raw)
+        shift_sections(layout, raw, len(table) - (layout.end - layout.table))
+        return raw[:layout.table] + table + raw[layout.end:]
 
     table = bytearray(layout.raw[layout.table:start])
     offsets = {}
-    for index, span in enumerate(layout.spans):
+    for index in order:
+        span = layout.spans[index]
         value = edits.get(index, bytes(layout.raw[span]))
         if value not in offsets:
-            offsets[value] = len(table)
-            table.extend(value + b"\xff")
+            # A native string pointer may share a terminated suffix, including
+            # the empty string. Keep string 0 first: its offset encodes the count.
+            shared = next((offset + len(previous) - len(value)
+                           for previous, offset in offsets.items() if previous.endswith(value)), None)
+            offsets[value] = len(table) if shared is None else shared
+            if shared is None:
+                table.extend(value + b"\xff")
         offset = offsets[value]
         if offset > 0xFFFF:
             raise ValueError(f"{name}: a compacted string exceeds the native 16-bit offset")
@@ -430,16 +545,22 @@ def compact_strings(layout, edits, name):
     return raw[:layout.table] + table + raw[layout.end:]
 
 
-def add_field(number, name, jp, current, font, edits, natives=None):
+def add_field(number, name, jp, current, font, edits, natives=None, tutorials=None, *, advances=None, align_quotes=False):
     source, source_refs, source_error = review.field_data(jp)
     layout = review.read_field(current)
     target = layout.strings
     if source_error or layout.warning:
         raise ValueError(f"Disc {number} {name}: could not validate the field script")
     native, reading = natives or ({}, {})
+    tutorial_edits, tutorial_native, tutorial_widths = tutorials or ({}, {}, {})
     map_names = set()
     window_edits = {}
-    for i, (japanese, patched, _, runs, window_width, rewrite, latin, japanese_layout, duplicate_of, _, _) in edits.items():
+    fixed_windows = set()
+    line_edits = set()
+    for i, (japanese, patched, _, runs, window_width, rewrite, latin, japanese_layout, duplicate_of, parentheses,
+            empty_runs, flexible, line_reflow) in edits.items():
+        if line_reflow:
+            line_edits.add(i)
         label = f"Disc {number} {name} #{i}"
         if i >= min(len(source), len(target)) or source[i] is None or target[i] is None:
             raise ValueError(f"{label}: unavailable dialogue string")
@@ -462,8 +583,18 @@ def add_field(number, name, jp, current, font, edits, natives=None):
                 raise ValueError(f"{label}: a Latin-only source permits glyph restoration only")
         if review.LATIN.findall(literal) != (latin or []):
             raise ValueError(f"{label}: the protected Latin fragments differ from the original")
-        if rewrite is not None and review.LATIN.findall("\n".join(rewrite)) != (latin or []):
-            raise ValueError(f"{label}: the rewrite changed the protected Latin fragments")
+        if rewrite is not None:
+            template, spans, labels = rewrite_template(source[i], [] if duplicate_of is not None else target[i],
+                reading, japanese_layout, parentheses, empty_runs, flexible, line_reflow=line_reflow)
+            parts, at = [], 0
+            for span, text in zip(spans, rewrite, strict=True):
+                parts.extend((review.render(template[at:span.start], labels), text))
+                at = span.stop
+            parts.append(review.render(template[at:], labels))
+            rendered = normalize("NFKC", review.CONTROL.sub("", "".join(parts)))
+            remaining = iter(review.LATIN.findall(rendered))
+            if any(not any(word == candidate for candidate in remaining) for word in (latin or [])):
+                raise ValueError(f"{label}: the rewrite changed the protected Latin fragments")
         events = Counter((ref["opcode"], ref["window"]) for ref in source_refs.get(i, []))
         current_events = Counter((ref["opcode"], ref["window"]) for ref in layout.references.get(i, []))
         indirect = (name, i) in INDIRECT_STATUS_MESSAGES and not events and not current_events
@@ -476,54 +607,92 @@ def add_field(number, name, jp, current, font, edits, natives=None):
                 raise ValueError(f"{label}: differing message counts require identical actor/script calls")
         if events and all(opcode == "mpnam" for opcode, _ in events):
             map_names.add(i)
-        if window_width is not None:
+        if flexible and any(ref["opcode"] == "ask" for ref in layout.references.get(i, ())):
+            raise ValueError(f"{label}: choice rows cannot be reflowed")
+        if isinstance(window_width, dict):
+            for size in window_width["windows"]:
+                at = size["offset"]
+                if (at + 10 > layout.table or layout.raw[at] not in (0x2F, 0x50)
+                        or layout.raw[at + 1] != size["id"]
+                        or list(unpack_from("<4h", layout.raw, at + 2)) != size["before"]):
+                    raise ValueError(f"{label}: the guarded window definition changed")
+                window_edits[at + 6] = max(window_edits.get(at + 6, 0), size["after"][0])
+                window_edits[at + 8] = max(window_edits.get(at + 8, 0), size["after"][1])
+        elif window_width is not None:
             old_width, new_width, *heights = window_width
             for ref in layout.references[i]:
                 attached = review.adjacent_window(layout, ref)
                 if attached is None:
                     raise ValueError(f"{label}: the message has no matching adjacent window size opcode")
                 at, (left, _, width, height) = attached
+                fixed_windows.add(at)
                 # FieldDialogSetSize shifts wide windows left to keep their right edge at x=312.
                 if width != old_width or not 0 <= left < 320 or new_width > 304:
                     raise ValueError(f"{label}: the original window width differs or the enlargement leaves the screen")
-                window_edits[at + 6] = new_width
+                window_edits[at + 6] = max(window_edits.get(at + 6, 0), new_width)
                 if heights:
                     old_height, new_height = heights
                     if height != old_height:
                         raise ValueError(f"{label}: the original window height differs")
-                    window_edits[at + 8] = new_height
+                    window_edits[at + 8] = max(window_edits.get(at + 8, 0), new_height)
 
     map_codes = map_name_codes(native, reading)
     requested = []
-    for i, (_, _, substitutions, runs, _, rewrite, _, _, _, _, _) in edits.items():
+    for i, (_, _, substitutions, runs, _, rewrite, _, _, _, _, _, flexible, line_reflow) in edits.items():
         available = map_codes if i in map_names else native
         requested.extend(new for _, new in substitutions)
         requested.extend(char for text in (rewrite if rewrite is not None else runs.values())
-                         for char in text if char not in available)
-    codes, payload = runtime.glyph_records(layout.raw, font, "".join(requested)) if requested else ({}, b"")
+                         for char in (text.replace("{NEW}", "").replace("\n", "") if flexible else
+                                      text.replace("\n", "") if line_reflow else text) if char not in available)
+    requested.extend(char for entry in tutorial_edits.values() for char in entry["text"] if char not in tutorial_native)
+    codes, payload = {}, b""
+    if requested:
+        # The second DAT pointer starts the walkmesh after the event section.
+        event_end = layout.pointers[1] - runtime.MAP_HEADER_RAM
+        try:
+            codes, payload = runtime.glyph_records(layout.raw, font, "".join(requested), event_end=event_end)
+        except ValueError as exc:
+            raise ValueError(f"Disc {number} {name}: {exc}") from exc
     run_codes = codes | native
     map_run_codes = codes | map_codes
     texts = {}
-    for i, (_, _, substitutions, runs, _, rewrite, _, japanese_layout, duplicate_of, parentheses, empty_runs) in edits.items():
+    for i, (_, _, substitutions, runs, _, rewrite, _, japanese_layout, duplicate_of, parentheses,
+            empty_runs, flexible, line_reflow) in edits.items():
         label = f"Disc {number} {name} #{i}"
         selected_codes = map_run_codes if i in map_names else run_codes
         if rewrite is not None:
             # A verified overwrite has no usable Korean text controls at this index.
             existing = [] if duplicate_of is not None else target[i]
-            template, spans, matches = rewrite_template(source[i], existing, reading, japanese_layout, parentheses, empty_runs)
+            template, spans, matches = rewrite_template(source[i], existing, reading, japanese_layout, parentheses,
+                                                       empty_runs, flexible, line_reflow=line_reflow)
             if len(rewrite) != len(spans):
                 raise ValueError(f"{label}: expected {len(spans)} replacement glyph runs")
-            result = replace_runs(template, dict(enumerate(rewrite)), selected_codes, label, matches, spans)
+            result = replace_runs(template, dict(enumerate(rewrite)), selected_codes, label, matches, spans, flexible,
+                                  line_reflow=line_reflow)
         elif runs:
             result = replace_runs(target[i], runs, selected_codes, label, reading)
         else:
             result = replace_glyphs(target[i], substitutions, codes, label, reading)
         if result != bytes(layout.raw[layout.spans[i]]):
             texts[i] = result
-    if not texts and not window_edits:
+    if line_edits and advances is None:
+        raise ValueError(f"Disc {number} {name}: editable line breaks require native FIELD metrics")
+    if advances is not None and (texts or line_edits):
+        from text.field_layout import resize_ordinary
+        font_widths = dict(zip(font[0], font[2], strict=True)) if codes and 13 in font[2] else {}
+        added = {code: char for char, code in codes.items()}
+        added_widths = {code: font_widths[char] for code, char in added.items()} if font_widths else {}
+        window_edits.update(resize_ordinary(
+            layout, texts, advances | added_widths, added, window_edits, fixed_windows,
+            f"Disc {number} {name}", align_quotes=align_quotes, line_edits=line_edits,
+        ))
+    if not texts and not window_edits and not tutorial_edits:
         return current, None
 
     def pack_map(combined):
+        if tutorial_edits:
+            from text import tutorial
+            combined = tutorial.replace_extras(jp, layout, combined, tutorial_edits, codes | tutorial_native, tutorial_widths)
         for address, new_width in window_edits.items():
             pack_into("<H", combined, address, new_width)
         trailer = None
@@ -538,7 +707,11 @@ def add_field(number, name, jp, current, font, edits, natives=None):
     try:
         result, combined, trailer = pack_map(replace_strings(layout, texts, name))
     except FieldCapacityError:
-        result, combined, trailer = pack_map(compact_strings(layout, texts, name))
+        try:
+            result, combined, trailer = pack_map(compact_strings(layout, texts, name))
+        except FieldCapacityError:
+            # Group related encoded strings to improve dictionary compression without editing text.
+            result, combined, trailer = pack_map(compact_strings(layout, texts, name, sort_by_text=True))
     checked = review.read_field(result)
     expected = [bytes(layout.raw[span]) if span is not None else None for span in layout.spans]
     for index, text in texts.items():
@@ -549,27 +722,53 @@ def add_field(number, name, jp, current, font, edits, natives=None):
     return result, trailer
 
 
-def apply(project, number, disc, fields, font, edits, fix_names=False):
+def apply(project, number, disc, fields, font, edits, fix_names=False, *, display_window=None, align_quotes=False,
+          cache=None):
+    from build.cache import key, remember
+    from text.menu_ui import advances as font_advances
+
     reference = image_path(project / "OriginalROM-JP", number)
     maps = {}
     window = disc.file("INIT", "WINDOW.BIN")[1]
+    advances = font_advances(display_window if display_window is not None else window)
     with reference.open("rb") as stream:
         original = Disc(stream)
         _, japanese_window = original.file("INIT", "WINDOW.BIN")
         natives = native_codes(window, japanese_window, font)
         dialogue_font = with_japanese_capitals(font, japanese_window)
+        font_key = key(dialogue_font, display_window, window, japanese_window, align_quotes) if cache else None
         for name, edits_for_map in edits.items():
             lba, stock = disc.file("FIELD", name)
             jp = original.file("FIELD", name)[1]
-            fields[name], trailer = add_field(
-                number, name, jp, restore_split_messages(name, fields.get(name, stock)),
-                dialogue_font, edits_for_map, natives,
+            extra_edits = {key: value for key, value in edits_for_map.items() if isinstance(key, tuple)}
+            ordinary = {key: value for key, value in edits_for_map.items() if isinstance(key, int)}
+            tutorial_context = None
+            if extra_edits:
+                from text.legacy_codebook import large_text_codes
+                from font.stage import native_fonts
+                extra_codes = large_text_codes(window, japanese_window, font)
+                metric = native_fonts(window)[0]
+                widths = dict(zip(dialogue_font[0], dialogue_font[2]))
+                bases = {0xFA: 231, 0xFB: 441, 0xFC: 672, 0xFD: 882, 0xFE: 1092}
+                for char, code in extra_codes.items():
+                    index = code[0] if len(code) == 1 else bases[code[0]] + code[1]
+                    widths[char] = (metric[index] & 31) + (metric[index] >> 5)
+                tutorial_context = extra_edits, extra_codes, widths
+            base = restore_split_messages(name, fields.get(name, stock))
+            version = key(font_key, jp, base, repr(edits_for_map)) if cache else None
+            fields[name], trailer = remember(
+                cache, "FIELD 대사", name, version, add_field, number, name, jp, base,
+                dialogue_font, ordinary, natives, tutorials=tutorial_context,
+                advances=advances, align_quotes=align_quotes,
             )
             if trailer is not None or len(fields[name]) != len(stock):
                 maps[lba, len(stock)] = trailer, len(fields[name])
     if maps or fix_names:
-        fields[runtime.FIELD_OVERLAY] = runtime.patch_overlay(
-            disc.file("FIELD", runtime.FIELD_OVERLAY)[1], maps, window, variable_widths=13 in font[2],
-            fix_names=fix_names,
+        stock_overlay = disc.file("FIELD", runtime.FIELD_OVERLAY)[1]
+        variable_widths = 13 in font[2]
+        version = key(stock_overlay, maps, window, variable_widths, fix_names) if cache else None
+        fields[runtime.FIELD_OVERLAY] = remember(
+            cache, "FIELD 로더", number, version, runtime.patch_overlay,
+            stock_overlay, maps, window, variable_widths=variable_widths, fix_names=fix_names,
         )
     return fields

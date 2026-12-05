@@ -4,7 +4,7 @@
   "rows": {
     "001": {
       "japanese": "{CLOUD}\n「どうしたんだ?」",
-      "baseline": "{CLOUD}\n「무슨 일이지?」",
+      "baseline": "{CLOUD}\n「왜 그래?」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 1,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 27 69 57 5F 99 1F AF DE",
-        "patched_hex": "EA E7 DD 80 FB 6D E4 90 6C 9B AF DE"
+        "patched_hex": "EA E7 DD 80 FB 6D E4 90 6C 9B AF DE",
+        "rewrite_runs": [
+          "「왜 그래?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{TIFA}\n「セリフ、考えてきたんだけど\n なんだかてれちゃうな……」",
-      "baseline": "{TIFA}\n「할 말,생각해서 왔는데\n 왠지 부끄럽네……」",
+      "baseline": "{TIFA}\n「할 말은, 생각해 왔는데\n 왠지 쑥스럽네……」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 3,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 5A 88 44 3D FC 91 6F 65 4D 5F 99 1F 51 27 E7 3F 73 99 1F 4B 65 8D 61 9F 69 73 D2 D2 DE",
-        "patched_hex": "EC E7 DD 04 E4 26 3D 2B 14 01 54 E4 FB AB 31 44 E7 3F FD 85 9B E4 69 FA 3E FA 9D AA D2 D2 DE"
+        "patched_hex": "EC E7 DD 04 E4 26 3D 2B 14 01 54 E4 FB AB 31 44 E7 3F FD 85 9B E4 69 FA 3E FA 9D AA D2 D2 DE",
+        "rewrite_runs": [
+          "「할 말은, 생각해 왔는데",
+          " 왠지 쑥스럽네……」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{TIFA}\n「ね、{CLOUD}!\n ふたりでこっそり遊びにいかない?」",
-      "baseline": "{TIFA}\n「저기,{CLOUD}!\n 둘이서 몰래 놀러가지 않을래?」",
+      "baseline": "{TIFA}\n「저기, {CLOUD}!\n 둘이서 몰래 놀러 가지 않을래?」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 4,
@@ -62,7 +69,65 @@
           3
         ],
         "japanese_hex": "EC E7 DD 79 3D EA AE E7 3F 45 5F 89 25 53 9D 5D 89 FD 35 03 75 6D 4B 73 6D AF DE",
-        "patched_hex": "EC E7 DD 94 71 3D EA AE E7 3F FA 79 6C 54 E4 FB 0B 4F E4 FA 54 50 13 9B E4 7C 8B 4F AF DE"
+        "patched_hex": "EC E7 DD 94 71 3D EA AE E7 3F FA 79 6C 54 E4 FB 0B 4F E4 FA 54 50 13 9B E4 7C 8B 4F AF DE",
+        "rewrite_runs": [
+          "「저기, ",
+          "!",
+          " 둘이서 몰래 놀러 가지 않을래?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2263,
+            "id": 1,
+            "before": [
+              48,
+              0,
+              208,
+              57
+            ],
+            "after": [
+              209,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2263,
+            "id": 1,
+            "before": [
+              48,
+              0,
+              208,
+              57
+            ],
+            "after": [
+              209,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2263,
+            "id": 1,
+            "before": [
+              48,
+              0,
+              208,
+              57
+            ],
+            "after": [
+              209,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -74,12 +139,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{TIFA}\n「ね、行きましょ!」",
-      "baseline": "{TIFA}\n「응?,가자!」",
+      "baseline": "{TIFA}\n「자, 가자!」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 5,
@@ -89,7 +154,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 79 3D FA 7E 4D 7D 57 A3 AE DE",
-        "patched_hex": "EC E7 DD FB BE AF 3D 13 92 AE DE"
+        "patched_hex": "EC E7 DD FB BE AF 3D 13 92 AE DE",
+        "rewrite_runs": [
+          "「자, 가자!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -97,12 +165,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{CLOUD}\n「お、おい」",
-      "baseline": "{CLOUD}\n「어,어이」",
+      "baseline": "{CLOUD}\n「어, 어이」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 6,
@@ -112,7 +180,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 71 3D 71 6D DE",
-        "patched_hex": "EA E7 DD 09 3D 09 6C DE"
+        "patched_hex": "EA E7 DD 09 3D 09 6C DE",
+        "rewrite_runs": [
+          "「어, 어이」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -120,12 +191,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{AERITH}\n「デート、しない?」",
-      "baseline": "{AERITH}\n「데이트,안할래?」",
+      "baseline": "{AERITH}\n「데이트, 안 할래?」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 8,
@@ -135,7 +206,63 @@
           3
         ],
         "japanese_hex": "ED E7 DD 24 D0 66 3D 57 73 6D AF DE",
-        "patched_hex": "ED E7 DD 44 6C 66 3D 8D 04 4F AF DE"
+        "patched_hex": "ED E7 DD 44 6C 66 3D 8D 04 4F AF DE",
+        "rewrite_runs": [
+          "「데이트, 안 할래?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1816,
+            "id": 1,
+            "before": [
+              93,
+              0,
+              127,
+              57
+            ],
+            "after": [
+              133,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1816,
+            "id": 1,
+            "before": [
+              93,
+              0,
+              127,
+              57
+            ],
+            "after": [
+              133,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1816,
+            "id": 1,
+            "before": [
+              93,
+              0,
+              127,
+              57
+            ],
+            "after": [
+              133,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -143,7 +270,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
@@ -158,7 +285,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 41 A5 AF DE",
-        "patched_hex": "EA E7 DD A5 7A AF DE"
+        "patched_hex": "EA E7 DD A5 7A AF DE",
+        "rewrite_runs": [
+          "「하아?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -166,12 +296,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "{AERITH}\n「デ・ー・ト!\n したことないの?」{NEW}\n    バカにするな\n    正式には、ない",
-      "baseline": "{AERITH}\n「데ㆍ이ㆍ트!\n 해본 적 없는 거야?」{NEW}\n    바보취급 마\n    정식으로는…",
+      "baseline": "{AERITH}\n「데·이·트!\n 해 본 적 없어?」{NEW}\n    바보 취급하지 마\n    정식으로는, 없어",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 10,
@@ -181,7 +311,13 @@
           3
         ],
         "japanese_hex": "ED E7 DD 24 CE D0 CE 66 AE E7 3F 57 5F 53 67 73 6D 7B AF DE E8 3F 3F 3F 3F 00 4A 75 59 8B 73 E7 3F 3F 3F 3F FB 5F FA 1E 75 41 3D 73 6D",
-        "patched_hex": "ED E7 DD 44 CE 6C CE 66 AE E7 3F 01 FB 31 E4 65 E4 30 31 E4 18 7F AF DE E8 3F 3F 3F 3F A7 67 FC 34 FA 2F E4 5A E7 3F 3F 3F 3F 96 FB 71 0B 8E 31 D2"
+        "patched_hex": "ED E7 DD 44 CE 6C CE 66 AE E7 3F 01 FB 31 E4 65 E4 30 31 E4 18 7F AF DE E8 3F 3F 3F 3F A7 67 FC 34 FA 2F E4 5A E7 3F 3F 3F 3F 96 FB 71 0B 8E 31 D2",
+        "rewrite_runs": [
+          "「데·이·트!",
+          " 해 본 적 없어?」",
+          "    바보 취급하지 마",
+          "    정식으로는, 없어"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -195,12 +331,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{AERITH}\n「あ、ムキになるの、あやしい」",
-      "baseline": "{AERITH}\n「아,화나버렸다,수상한데?」",
+      "baseline": "{AERITH}\n「아, 발끈하는 거, 수상한걸」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 11,
@@ -210,7 +346,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 3D 80 4C 75 73 8B 7B 3D 6B 91 57 6D DE",
-        "patched_hex": "ED E7 DD 7A 3D AC 28 40 FA A7 79 3D BB 0A A6 44 AF DE"
+        "patched_hex": "ED E7 DD 7A 3D AC 28 40 FA A7 79 3D BB 0A A6 44 AF DE",
+        "rewrite_runs": [
+          "「아, 발끈하는 거, 수상한걸」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -218,12 +357,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「う〜ん、不幸な青年、ね」",
-      "baseline": "{AERITH}\n「으〜응,불행한 청년,일세」",
+      "baseline": "{AERITH}\n「으~음, 불행한 청년이네」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 12,
@@ -233,7 +372,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 69 D1 99 3D FB 0C FD 1C 73 FB 4B FC AC 3D 79 DE",
-        "patched_hex": "ED E7 DD 0B D1 FB BE 3D 2C 2E A6 E4 FC 25 FA 50 3D 90 72 DE"
+        "patched_hex": "ED E7 DD 0B D1 FB BE 3D 2C 2E A6 E4 FC 25 FA 50 3D 90 72 DE",
+        "rewrite_runs": [
+          "「으~음, 불행한 청년이네」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -241,12 +383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{AERITH}\n「まぁ、いいわ。\n さ、いきましょ」",
-      "baseline": "{AERITH}\n「뭐,좋아.\n 자,가자!」",
+      "baseline": "{AERITH}\n「뭐, 됐어.\n 자, 가자」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 13,
@@ -256,7 +398,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 7D A5 3D 6D 6D 97 3E E7 3F 55 3D 6D 4D 7D 57 A3 DE",
-        "patched_hex": "ED E7 DD 61 3D 98 7A 3E E7 3F 92 3D 13 92 AE DE"
+        "patched_hex": "ED E7 DD 61 3D 98 7A 3E E7 3F 92 3D 13 92 AE DE",
+        "rewrite_runs": [
+          "「뭐, 됐어.",
+          " 자, 가자」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -266,12 +412,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{BARRET}\n「よう、{CLOUD}。\n 起きてるな?」",
-      "baseline": "{BARRET}\n「여어,{CLOUD}.\n 일어나 있나?」",
+      "baseline": "{BARRET}\n「어이, {CLOUD}.\n 깨어 있지?」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 14,
@@ -281,7 +427,65 @@
           3
         ],
         "japanese_hex": "EB E7 DD 95 69 3D EA 3E E7 3F FC 2E 4D 65 8B 73 AF DE",
-        "patched_hex": "EB E7 DD 82 09 3D EA 3E E7 3F 90 09 28 E4 91 28 AF DE"
+        "patched_hex": "EB E7 DD 82 09 3D EA 3E E7 3F 90 09 28 E4 91 28 AF DE",
+        "rewrite_runs": [
+          "「어이, ",
+          ".",
+          " 깨어 있지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1472,
+            "id": 2,
+            "before": [
+              79,
+              0,
+              146,
+              57
+            ],
+            "after": [
+              148,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1472,
+            "id": 2,
+            "before": [
+              79,
+              0,
+              146,
+              57
+            ],
+            "after": [
+              148,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1472,
+            "id": 2,
+            "before": [
+              79,
+              0,
+              146,
+              57
+            ],
+            "after": [
+              148,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -293,12 +497,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{BARRET}\n「いや、散歩でもしねえかと思ってよ」",
-      "baseline": "{BARRET}\n「아니,산책이나 할까 해서」",
+      "baseline": "{BARRET}\n「아니, 산책이나 할까 해서」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 15,
@@ -308,7 +512,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 6D 91 3D FB 97 FB 7B 25 85 57 79 6F 4B 67 FC 8D 9D 65 95 DE",
-        "patched_hex": "EB E7 DD 7A 32 3D FB 48 FC 1D 6C 28 E4 04 27 E4 01 54 DE"
+        "patched_hex": "EB E7 DD 7A 32 3D FB 48 FC 1D 6C 28 E4 04 27 E4 01 54 DE",
+        "rewrite_runs": [
+          "「아니, 산책이나 할까 해서」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -316,7 +523,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
@@ -331,7 +538,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 35 FB 91 25 4B AF DE",
-        "patched_hex": "EA E7 DD FA 79 6C 54 AF DE"
+        "patched_hex": "EA E7 DD FA 79 6C 54 AF DE",
+        "rewrite_runs": [
+          "「둘이서?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -339,12 +549,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{BARRET}\n「いいじゃねえかよ!\n さ、グダグダ言ってねえで行くぞ!」",
-      "baseline": "{BARRET}\n「괜찮잖아!\n 자,궁시렁대지말고!」",
+      "baseline": "{BARRET}\n「괜찮잖아!\n 자, 구시렁대지 말고 가자고!」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 17,
@@ -354,7 +564,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 6D 6D 17 9F 79 6F 4B 95 AE E7 3F 55 3D 0E 1E 0E 1E FC 58 9D 65 79 6F 25 FA 7E 4F 1D AE DE",
-        "patched_hex": "EB E7 DD FA 21 FD 0E FB C8 7A AE E7 3F 92 3D FA 27 B0 FA 9F 42 9B 26 1E AE DE"
+        "patched_hex": "EB E7 DD FA 21 FD 0E FB C8 7A AE E7 3F 92 3D FA 27 B0 FA 9F 42 9B 26 1E AE DE",
+        "rewrite_runs": [
+          "「괜찮잖아!",
+          " 자, 구시렁대지 말고 가자고!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -364,12 +578,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "{YUFFIE}\n「{CLOUD} 起きてる?」",
-      "baseline": "{YUFFIE}\n「{CLOUD} 일어나 있어?」",
+      "baseline": "{YUFFIE}\n「{CLOUD} 깨어 있어?」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 18,
@@ -379,7 +593,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD EA 3F FC 2E 4D 65 8B AF DE",
-        "patched_hex": "EF E7 DD EA E4 90 09 28 E4 91 09 AF DE"
+        "patched_hex": "EF E7 DD EA E4 90 09 28 E4 91 09 AF DE",
+        "rewrite_runs": [
+          "「",
+          " 깨어 있어?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -389,12 +607,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "{YUFFIE}\n「ちょ、ちょっと\n アタシに付き合ってくれよ」",
-      "baseline": "{YUFFIE}\n「조,조금\n 나랑 어울려 줘」",
+      "baseline": "{YUFFIE}\n「자, 잠깐\n 나랑 같이 가 주라」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 19,
@@ -404,7 +622,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD 61 A3 3D 61 A3 9D 67 E7 3F 6A 5E 56 75 FA 78 4D FA 4E 9D 65 4F 8D 95 DE",
-        "patched_hex": "EF E7 DD C4 3D C4 25 E7 3F 28 FA 96 E4 09 FB B3 70 E4 FC 02 DE"
+        "patched_hex": "EF E7 DD C4 3D C4 25 E7 3F 28 FA 96 E4 09 FB B3 70 E4 FC 02 DE",
+        "rewrite_runs": [
+          "「자, 잠깐",
+          " 나랑 같이 가 주라」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -414,12 +636,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{CLOUD}\n「?\n 付き合うってどこへ?」",
-      "baseline": "{CLOUD}\n「?\n 어울려 달라니 어디로?」",
+      "baseline": "{CLOUD}\n「?\n 같이 가 달라니 어디로?」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 20,
@@ -429,7 +651,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD AF E7 3F FA 78 4D FA 4E 69 9D 65 27 53 47 AF DE",
-        "patched_hex": "EA E7 DD AF E7 3F 09 FB B3 70 E4 FA 66 A8 32 E4 09 FA 97 8E AF DE"
+        "patched_hex": "EA E7 DD AF E7 3F 09 FB B3 70 E4 FA 66 A8 32 E4 09 FA 97 8E AF DE",
+        "rewrite_runs": [
+          "「?",
+          " 같이 가 달라니 어디로?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1665,
+            "id": 1,
+            "before": [
+              80,
+              0,
+              164,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1665,
+            "id": 1,
+            "before": [
+              80,
+              0,
+              164,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1665,
+            "id": 1,
+            "before": [
+              80,
+              0,
+              164,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -439,12 +718,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "{YUFFIE}\n「いいから」",
-      "baseline": "{YUFFIE}\n「됐으니까!」",
+      "baseline": "{YUFFIE}\n「됐으니까」",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 21,
@@ -454,7 +733,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6D 6D 4B 87 DE",
-        "patched_hex": "EF E7 DD FA 75 0B 32 27 AE DE"
+        "patched_hex": "EF E7 DD FA 75 0B 32 27 AE DE",
+        "rewrite_runs": [
+          "「됐으니까」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -462,7 +744,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -477,7 +759,10 @@
           3
         ],
         "japanese_hex": "FD 17 FD 8E",
-        "patched_hex": "FA 09 78"
+        "patched_hex": "FA 09 78",
+        "rewrite_runs": [
+          "객실"
+        ]
       },
       "parts": [
         "",
@@ -485,12 +770,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "『エリクサー』を手にいれた!",
-      "baseline": "「엘릭서」를 입수",
+      "baseline": "『엘릭서』를 손에 넣었다!",
       "seed": {
         "field": "GHOTIN_2.DAT",
         "string_id": 23,
@@ -500,7 +785,10 @@
           3
         ],
         "japanese_hex": "B0 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FB 99 FB 8E 54 DE 0D E4 FB C2 BB"
+        "patched_hex": "DD FB 99 FB 8E 54 DE 0D E4 FB C2 BB",
+        "rewrite_runs": [
+          "『엘릭서』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -508,8 +796,86 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "007-D1": {
+      "japanese": "{AERITH}\n「エヘヘ!」",
+      "baseline": "{AERITH}\n「에헤헷!」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GHOTIN_2.DAT",
+        "string_id": 7,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "ED E7 DD 6E 46 46 AE DE",
+        "patched_hex": "ED E7 DD 6E 46 FE 0A AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「에헤헷!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D2": {
+      "japanese": "{AERITH}\n「エヘヘ!」",
+      "baseline": "{AERITH}\n「에헤헷!」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GHOTIN_2.DAT",
+        "string_id": 7,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "ED E7 DD 6E 46 46 AE DE",
+        "patched_hex": "ED E7 DD 6E 46 FE 0A AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「에헤헷!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D3": {
+      "japanese": "{AERITH}\n「エヘヘ!」",
+      "baseline": "{AERITH}\n「에헤헷!」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GHOTIN_2.DAT",
+        "string_id": 7,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "ED E7 DD 6E 46 46 AE DE",
+        "patched_hex": "ED E7 DD 6E 46 FE 0A AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「에헤헷!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

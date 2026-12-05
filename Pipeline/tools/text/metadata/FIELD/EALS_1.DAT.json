@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "『かばう』のマテリアを手にいれた!",
-      "baseline": "『감싸다』마테리아를 손에 넣었다!",
+      "baseline": "『감싸기』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 1,
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "B0 4B 01 69 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 FA 01 FB 76 79 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 FA 01 FB 76 79 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『감싸기』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "{TIFA}\n「神羅ビルにはどうやって?」",
-      "baseline": "{TIFA}\n「신라빌딩으로 어떻게 가지?」",
+      "baseline": "{TIFA}\n「신라 빌딩엔 어떻게 올라가지?」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 2,
@@ -58,7 +64,29 @@
           1
         ],
         "japanese_hex": "EC E7 DD FA 35 FA 62 02 8A 75 41 27 69 91 9D 65 AF DE",
-        "patched_hex": "EC E7 DD 77 A8 FB 41 FA 84 0B 8E E4 09 FA 8C 1B E4 13 9B AF DE"
+        "patched_hex": "EC E7 DD 77 A8 FB 41 FA 84 0B 8E E4 09 FA 8C 1B E4 13 9B AF DE",
+        "rewrite_runs": [
+          "「신라 빌딩엔 어떻게 올라가지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1429,
+            "id": 1,
+            "before": [
+              45,
+              100,
+              189,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -66,12 +94,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{BARRET}\n「もう、上に行く列車は使えねぇ…」",
-      "baseline": "{BARRET}\n「더이상 열차는 쓸 수 없어…」",
+      "baseline": "{BARRET}\n「위로 가는 열차는 끊겼어……」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 3,
@@ -79,7 +107,10 @@
           1
         ],
         "japanese_hex": "EB E7 DD 85 69 3D FB 2B 75 FA 7E 4F FA 87 FB 52 41 FA 21 6F 79 AB D2 DE",
-        "patched_hex": "EB E7 DD 55 6C 0A E4 FB 9C FC 13 31 E4 FB 7D E4 BB E4 30 09 D2 DE"
+        "patched_hex": "EB E7 DD 55 6C 0A E4 FB 9C FC 13 31 E4 FB 7D E4 BB E4 30 09 D2 DE",
+        "rewrite_runs": [
+          "「위로 가는 열차는 끊겼어……」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -87,12 +118,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "{TIFA}\n「とりあえず、{CYAN}【ウォールマーケット】{WHITE}に\n 行きましょう。 あそこなら何か\n いい手が見つかるかもしれないわ」",
-      "baseline": "{TIFA}\n「일단은,{CYAN}【월 마켓】{WHITE}에\n 가 보자. 거기라면 뭔가\n 좋은 방법이 있을지도 몰라」",
+      "baseline": "{TIFA}\n「일단 {CYAN}【월 마켓】{WHITE}에\n 가 보자. 거기라면 뭔가\n 좋은 방법을 찾을 수 있을지도 몰라」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 5,
@@ -100,7 +131,33 @@
           1
         ],
         "japanese_hex": "EC E7 DD 67 89 6B 6F 19 3D FE D7 D7 68 AC D0 8A 7C D0 50 9C 66 D8 FE D9 75 E7 3F FA 7E 4D 7D 57 A3 69 3E 3F 6B 5D 53 73 87 FB 27 4B E7 3F 6D 6D FA 72 0B FB CF 63 4B 8B 4B 85 57 8D 73 6D 97 DE",
-        "patched_hex": "EC E7 DD 90 FA 65 8A 3D FE D7 FD CB FB B8 E4 5A FC 49 FD CC FE D9 6E E7 3F 13 E4 67 92 3E E4 18 71 A8 59 E4 FB 11 13 E7 3F 98 8A E4 FB 20 FB 28 6C E4 91 8B 9B 45 E4 FB 0B A8 DE"
+        "patched_hex": "EC E7 DD 90 FA 65 8A 3D FE D7 FD CB FB B8 E4 5A FC 49 FD CC FE D9 6E E7 3F 13 E4 67 92 3E E4 18 71 A8 59 E4 FB 11 13 E7 3F 98 8A E4 FB 20 FB 28 6C E4 91 8B 9B 45 E4 FB 0B A8 DE",
+        "rewrite_runs": [
+          "「일단 ",
+          "【월 마켓】",
+          "에",
+          " 가 보자. 거기라면 뭔가",
+          " 좋은 방법을 찾을 수 있을지도 몰라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1473,
+            "id": 1,
+            "before": [
+              45,
+              70,
+              208,
+              73
+            ],
+            "after": [
+              227,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -116,12 +173,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{CLOUD}\n「6番街をこえて7番街へ、か。\n 一人でなんとかなりそうだな」",
-      "baseline": "{CLOUD}\n「6번가를 넘어서 7번가로,\n 인가. 혼자서도 충분하겠지」",
+      "baseline": "{CLOUD}\n「6번가를 지나 7번가라……\n 혼자서도 갈 수 있겠어」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 6,
@@ -129,7 +186,11 @@
           1
         ],
         "japanese_hex": "EA E7 DD 39 FC 05 FC 06 9B 53 6F 65 3A FC 05 FC 06 47 3D 4B 3E E7 3F FA 5D FB 91 25 73 99 67 4B 73 89 5D 69 1F 73 DE",
-        "patched_hex": "EA E7 DD 39 B1 13 0D E4 FA 4F 09 54 E4 3A B1 13 8E 3D E7 3F 8F 13 3E E4 C1 92 54 45 E4 FC 32 89 A5 1D 9B DE"
+        "patched_hex": "EA E7 DD 39 B1 13 0D E4 FA 4F 09 54 E4 3A B1 13 8E 3D E7 3F 8F 13 3E E4 C1 92 54 45 E4 FC 32 89 A5 1D 9B DE",
+        "rewrite_runs": [
+          "「6번가를 지나 7번가라……",
+          " 혼자서도 갈 수 있겠어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -139,7 +200,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
@@ -154,7 +215,10 @@
           3
         ],
         "japanese_hex": "ED 7B FC 18",
-        "patched_hex": "ED 7B E4 FC 0D"
+        "patched_hex": "ED 7B E4 FC 0D",
+        "rewrite_runs": [
+          "의 집"
+        ]
       },
       "parts": [
         "{AERITH}",
@@ -162,12 +226,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D1": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】 \n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 8,
@@ -175,7 +239,14 @@
           1
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E4 E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E4 E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고 ",
+          "「저장」",
+          "를 선택하면",
+          "게임 상태를 저장할 수 있습니다."
+        ]
       },
       "parts": [
         "",
@@ -191,12 +262,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "{TIFA}\n「神羅ビルにはどうやって?」",
-      "baseline": "{TIFA}\n「신라빌딩으더 어떻게 가지?」",
+      "baseline": "{TIFA}\n「신라 빌딩엔 어떻게 올라가지?」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 2,
@@ -205,7 +276,46 @@
           3
         ],
         "japanese_hex": "EC E7 DD FA 35 FA 62 02 8A 75 41 27 69 91 9D 65 AF DE",
-        "patched_hex": "EC E7 DD 77 A8 FB 41 FA 84 0B 55 E4 09 FA 8C 1B E4 13 9B AF DE"
+        "patched_hex": "EC E7 DD 77 A8 FB 41 FA 84 0B 55 E4 09 FA 8C 1B E4 13 9B AF DE",
+        "rewrite_runs": [
+          "「신라 빌딩엔 어떻게 올라가지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1429,
+            "id": 1,
+            "before": [
+              45,
+              100,
+              189,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1429,
+            "id": 1,
+            "before": [
+              45,
+              100,
+              189,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -213,12 +323,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{BARRET}\n「もう、上に行く列車は使えねぇ…」",
-      "baseline": "{BARRET}\n「비로상 열차는 쓸 H 무어…」",
+      "baseline": "{BARRET}\n「위로 가는 열차는 끊겼어……」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 3,
@@ -227,7 +337,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 85 69 3D FB 2B 75 FA 7E 4F FA 87 FB 52 41 FA 21 6F 79 AB D2 DE",
-        "patched_hex": "EB E7 DD 43 8E 0A E4 FB 9C FC 13 31 E4 FB 7D E4 DA E4 80 09 D2 DE"
+        "patched_hex": "EB E7 DD 43 8E 0A E4 FB 9C FC 13 31 E4 FB 7D E4 DA E4 80 09 D2 DE",
+        "rewrite_runs": [
+          "「위로 가는 열차는 끊겼어……」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -235,12 +348,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "{TIFA}\n「とりあえず、{CYAN}【ウォールマーケット】{WHITE}に\n 行きましょう。 あそこなら何か\n いい手が見つかるかもしれないわ」",
-      "baseline": "{TIFA}\n「일단은,{CYAN}【월 마켓】{WHITE}에\n 가 보자. 거기라만은 뭔가\n 좋은 방법로 있을지도 몰라」",
+      "baseline": "{TIFA}\n「일단 {CYAN}【월 마켓】{WHITE}에\n 가 보자. 거기라면 뭔가\n 좋은 방법을 찾을 수 있을지도 몰라」",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 5,
@@ -249,7 +362,50 @@
           3
         ],
         "japanese_hex": "EC E7 DD 67 89 6B 6F 19 3D FE D7 D7 68 AC D0 8A 7C D0 50 9C 66 D8 FE D9 75 E7 3F FA 7E 4D 7D 57 A3 69 3E 3F 6B 5D 53 73 87 FB 27 4B E7 3F 6D 6D FA 72 0B FB CF 63 4B 8B 4B 85 57 8D 73 6D 97 DE",
-        "patched_hex": "EC E7 DD 90 FA 65 8A 3D FE D7 FD CB FB B8 E4 5A FC 49 FD CC FE D9 6E E7 3F 13 E4 67 92 3E E4 18 71 A8 5C 8A E4 FB 11 13 E7 3F 98 8A E4 FB 20 FB 28 8E E4 91 8B 9B 45 E4 FB 0B A8 DE"
+        "patched_hex": "EC E7 DD 90 FA 65 8A 3D FE D7 FD CB FB B8 E4 5A FC 49 FD CC FE D9 6E E7 3F 13 E4 67 92 3E E4 18 71 A8 5C 8A E4 FB 11 13 E7 3F 98 8A E4 FB 20 FB 28 8E E4 91 8B 9B 45 E4 FB 0B A8 DE",
+        "rewrite_runs": [
+          "「일단 ",
+          "【월 마켓】",
+          "에",
+          " 가 보자. 거기라면 뭔가",
+          " 좋은 방법을 찾을 수 있을지도 몰라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1473,
+            "id": 1,
+            "before": [
+              45,
+              70,
+              208,
+              73
+            ],
+            "after": [
+              227,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1473,
+            "id": 1,
+            "before": [
+              45,
+              70,
+              208,
+              73
+            ],
+            "after": [
+              227,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -265,12 +421,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세로브 포인트】\n메뉴를 열어려{PURPLE}「세로브」{WHITE}를 선택\n하만 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 8,
@@ -279,7 +435,14 @@
           3
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 8E 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 70 FE D5 DD 72 8E 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 5C E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 8E 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 70 FE D5 DD 72 8E 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 5C E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고 ",
+          "「저장」",
+          "를 선택하면",
+          "게임 상태를 저장할 수 있습니다."
+        ]
       },
       "parts": [
         "",
@@ -295,12 +458,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "비로상 마테리아를 가질 H 무음.\n마테리아를 하나 로상 롱서주세요. ",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "EALS_1.DAT",
         "string_id": 9,
@@ -309,7 +472,47 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E E4"
+        "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E E4",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1672,
+            "id": 1,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1672,
+            "id": 1,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -319,8 +522,114 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "006-D2": {
+      "japanese": "{CLOUD}\n「6番街をこえて7番街へ、か。\n 一人でなんとかなりそうだな」",
+      "baseline": "{CLOUD}\n「6번가를 지나 7번가라……\n 혼자서도 갈 수 있겠어」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "EALS_1.DAT",
+        "string_id": 6,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 39 FC 05 FC 06 9B 53 6F 65 3A FC 05 FC 06 47 3D 4B 3E E7 3F FA 5D FB 91 25 73 99 67 4B 73 89 5D 69 1F 73 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「6번가를 지나 7번가라……",
+          " 혼자서도 갈 수 있겠어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D3": {
+      "japanese": "{CLOUD}\n「6番街をこえて7番街へ、か。\n 一人でなんとかなりそうだな」",
+      "baseline": "{CLOUD}\n「6번가를 지나 7번가라……\n 혼자서도 갈 수 있겠어」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "EALS_1.DAT",
+        "string_id": 6,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 39 FC 05 FC 06 9B 53 6F 65 3A FC 05 FC 06 47 3D 4B 3E E7 3F FA 5D FB 91 25 73 99 67 4B 73 89 5D 69 1F 73 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「6번가를 지나 7번가라……",
+          " 혼자서도 갈 수 있겠어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D1": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "EALS_1.DAT",
+        "string_id": 9,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1672,
+            "id": 1,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -4,7 +4,7 @@
   "rows": {
     "005": {
       "japanese": "神羅屋敷地下",
-      "baseline": "신라저택 지하",
+      "baseline": "신라 저택 지하",
       "seed": {
         "field": "SININB52.DAT",
         "string_id": 5,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FB 0F FD 78 FA 03 FB 08",
-        "patched_hex": "77 A8 94 FC 5C E4 9B A5"
+        "patched_hex": "77 A8 94 FC 5C E4 9B A5",
+        "rewrite_runs": [
+          "신라 저택 지하"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "068": {
       "japanese": "『逃亡者に関する報告書 1\n \n X月X日\n 当施設から逃亡した2名を\n ミッドガル近辺で発見しました』",
-      "baseline": "『도망자 관련 보고서 1\n \n X월 X일\n 본 시설로부터 도망친 2명을\n 미드갈 부근에서 발견했습니다』",
+      "baseline": "『도주자에 관한 보고서 1\n \n X월 X일\n 본 시설에서 도주한 2명을\n 미드가르 부근에서 발견했습니다』",
       "seed": {
         "field": "SININB52.DAT",
         "string_id": 68,
@@ -37,7 +40,71 @@
           3
         ],
         "japanese_hex": "B0 FB 84 FB B7 FA 5F 75 FC B7 59 8B FB D0 FA 28 FD 68 3F 34 E7 3F E7 3F CB FA BF CB FC 30 E7 3F FB 95 FE 87 FD A0 4B 87 FB 84 FB B7 57 5F 35 FB DD 9B E7 3F 7E 9C 26 0A 8A FD 22 FD C5 25 FA 8D FB CF 57 7D 57 5F B1",
-        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 34 E7 3F E7 3F FB 9B FB B8 E4 FB 9B 90 E7 3F FB 31 E4 B0 FB 51 8E 69 D9 E4 45 FA C6 FC 39 E4 35 FB 08 8B E7 3F 62 02 16 E4 69 FA 2C 6E 54 E4 63 FA 12 0E FC 66 32 79 FD C9"
+        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 34 E7 3F E7 3F FB 9B FB B8 E4 FB 9B 90 E7 3F FB 31 E4 B0 FB 51 8E 69 D9 E4 45 FA C6 FC 39 E4 35 FB 08 8B E7 3F 62 02 16 E4 69 FA 2C 6E 54 E4 63 FA 12 0E FC 66 32 79 FD C9",
+        "rewrite_runs": [
+          "『도주자에 관한 보고서 1",
+          " ",
+          " X월 X일",
+          " 본 시설에서 도주한 2명을",
+          " 미드가르 부근에서 발견했습니다』"
+        ],
+        "preserve_latin": [
+          "X",
+          "X"
+        ],
+        "window_sizes": [
+          {
+            "offset": 707,
+            "id": 3,
+            "before": [
+              54,
+              10,
+              204,
+              89
+            ],
+            "after": [
+              218,
+              89
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 707,
+            "id": 3,
+            "before": [
+              54,
+              10,
+              204,
+              89
+            ],
+            "after": [
+              218,
+              89
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 707,
+            "id": 3,
+            "before": [
+              54,
+              10,
+              204,
+              89
+            ],
+            "after": [
+              218,
+              89
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -56,12 +123,12 @@
         "X",
         "X"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "069": {
       "japanese": "『逃亡者に関する報告書 2\n \n :発見時の状態\n \n A 元ソルジャー/ナンバー【無】\n  魔晄照射およびジェノバの影響は\n  見受けられませんでした。\n \n B 一般/ナンバー【無】\n  ジェノバへの反応過多が見受けられました』",
-      "baseline": "『도망자 관련 보고서 2\n \n :발견 시 상태\n \n A 전직(元)솔져/넘버 【없음】\n  마황노출 및 제노바의 영향은\n  보여지지 않았습니다.\n \n B 일반/넘버 【없음】\n  제노바에 대해 과다반응이 보여졌습니다』",
+      "baseline": "『도주자에 관한 보고서 2\n \n :발견 당시의 상태\n \n A 전직 솔저/번호【없음】\n  마황을 쐰 영향과 제노바의 영향은\n  관찰되지 않았습니다.\n \n B 일반/번호【없음】\n  제노바에 대한 과도한 반응이 관찰되었습니다』",
       "seed": {
         "field": "SININB52.DAT",
         "string_id": 69,
@@ -71,7 +138,76 @@
           3
         ],
         "japanese_hex": "B0 FB 84 FB B7 FA 5F 75 FC B7 59 8B FB D0 FA 28 FD 68 3F 35 E7 3F E7 3F D5 FA 8D FB CF FA AB 7B FB 6D FB 6E E7 3F E7 3F B4 3F FB D6 5C 8A 16 9E D0 D4 72 98 00 D0 D7 FB 1E D8 E7 3F 3F FA 69 FA 2B FE 3D FA 23 71 95 03 16 AA 7A 00 7B FD CB FC 4F 41 E7 3F 3F FB CF FC 29 51 87 8D 7D 5B 99 25 57 5F 3E E7 3F E7 3F B5 3F FA 5D FB CE D4 72 98 00 D0 D7 FB 1E D8 E7 3F 3F 16 AA 7A 00 47 7B FA C0 FE 12 FC 0A FC 27 0B FB CF FC 29 51 87 8D 7D 57 5F B1",
-        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 35 E7 3F E7 3F D5 63 FA 12 E4 B0 E4 0A FC 5B E7 3F E7 3F B4 3F 95 9C DF FD C5 FC 05 FB 5B FB D8 D4 FA 4F 40 E4 FD CB 30 8C FD CC E7 3F 3F 5A FC A5 5F FC 30 E4 FE 4B E4 56 5F A7 7B E4 FB A0 FC 92 8A E7 3F 3F 67 82 9B 9B E4 7C 7E FC 66 32 79 3E E7 3F E7 3F B5 3F 90 FB 1B D4 FA 4F 40 E4 FD CB 30 8C FD CC E7 3F 3F 56 5F A7 6E E4 42 01 E4 20 79 FB 1B FB BE 6C E4 67 82 FB DA FC 66 32 79 FD C9"
+        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 35 E7 3F E7 3F D5 63 FA 12 E4 B0 E4 0A FC 5B E7 3F E7 3F B4 3F 95 9C DF FD C5 FC 05 FB 5B FB D8 D4 FA 4F 40 E4 FD CB 30 8C FD CC E7 3F 3F 5A FC A5 5F FC 30 E4 FE 4B E4 56 5F A7 7B E4 FB A0 FC 92 8A E7 3F 3F 67 82 9B 9B E4 7C 7E FC 66 32 79 3E E7 3F E7 3F B5 3F 90 FB 1B D4 FA 4F 40 E4 FD CB 30 8C FD CC E7 3F 3F 56 5F A7 6E E4 42 01 E4 20 79 FB 1B FB BE 6C E4 67 82 FB DA FC 66 32 79 FD C9",
+        "rewrite_runs": [
+          "『도주자에 관한 보고서 2",
+          " ",
+          " :발견 당시의 상태",
+          " ",
+          " A 전직 솔저/번호【없음】",
+          "  마황을 쐰 영향과 제노바의 영향은",
+          "  관찰되지 않았습니다.",
+          " ",
+          " B 일반/번호【없음】",
+          "  제노바에 대한 과도한 반응이 관찰되었습니다』"
+        ],
+        "preserve_latin": [
+          "A",
+          "B"
+        ],
+        "window_sizes": [
+          {
+            "offset": 755,
+            "id": 3,
+            "before": [
+              17,
+              10,
+              267,
+              169
+            ],
+            "after": [
+              291,
+              169
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 755,
+            "id": 3,
+            "before": [
+              17,
+              10,
+              267,
+              169
+            ],
+            "after": [
+              291,
+              169
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 755,
+            "id": 3,
+            "before": [
+              17,
+              10,
+              267,
+              169
+            ],
+            "after": [
+              291,
+              169
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -100,12 +236,12 @@
         "A",
         "B"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "070": {
       "japanese": "『逃亡者に関する報告書 3\n \n :処分に関して\n \n A 抵抗したため、射殺。\n B Aが抵抗する間に逃亡』",
-      "baseline": "『도망자 관련 보고서 3\n \n :처분에 관하여\n \n A 저항했기 때문에,사살.\n B A가 저항하는 동안에 도주』",
+      "baseline": "『도주자에 관한 보고서 3\n \n :처분에 관하여\n \n A 저항했으므로, 사살.\n B A가 저항하는 동안 도주』",
       "seed": {
         "field": "SININB52.DAT",
         "string_id": 70,
@@ -115,7 +251,19 @@
           3
         ],
         "japanese_hex": "B0 FB 84 FB B7 FA 5F 75 FC B7 59 8B FB D0 FA 28 FD 68 3F 36 E7 3F E7 3F D5 FE B4 FA 81 75 FC B7 57 65 E7 3F E7 3F B4 3F FE AD FE 04 57 5F 5F 83 3D FA 23 FA 01 3E E7 3F B5 3F B4 0B FE AD FE 04 59 8B FB 1D 75 FB 84 FB B7 B1",
-        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 36 E7 3F E7 3F D5 FC 20 89 6E E4 21 A5 82 E7 3F E7 3F B4 3F 94 FC 90 0E 71 E4 4D 60 6E 3D 6D FB 49 3E E7 3F B5 3F B4 13 E4 94 FC 90 A5 31 E4 FA 74 8D 6E E4 45 9A FD C9"
+        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 36 E7 3F E7 3F D5 FC 20 89 6E E4 21 A5 82 E7 3F E7 3F B4 3F 94 FC 90 0E 71 E4 4D 60 6E 3D 6D FB 49 3E E7 3F B5 3F B4 13 E4 94 FC 90 A5 31 E4 FA 74 8D 6E E4 45 9A FD C9",
+        "rewrite_runs": [
+          "『도주자에 관한 보고서 3",
+          " ",
+          " :처분에 관하여",
+          " ",
+          " A 저항했으므로, 사살.",
+          " B A가 저항하는 동안 도주』"
+        ],
+        "preserve_latin": [
+          "A",
+          "B A"
+        ]
       },
       "parts": [
         "",
@@ -136,8 +284,245 @@
         "A",
         "B A"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "071-D1": {
+      "japanese": "『逃亡者に関する報告書 4\n \n :その他\n \n 現在、Bの行方は不明です。\n しかし、Bは意識の乱れが\n かなり進行している様子でしたので\n このまま放置しておいても\n 問題は無いというのが我々の見解です。\n 今後に関する指示をおねがいします』",
+      "baseline": "『도주자에 관한 보고서 4\n \n :기타\n \n 현재, B의 행방은 알 수 없습니다.\n 그러나, B는 의식의 혼란이\n 상당히 진행된 것으로 보였으므로\n 이대로 방치해 두어도\n 문제가 없다는 것이 저희의 견해입니다.\n 앞으로의 지시를 부탁드립니다』",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "B",
+        "B"
+      ],
+      "seed": {
+        "field": "SININB52.DAT",
+        "string_id": 71,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 FB 84 FB B7 FA 5F 75 FC B7 59 8B FB D0 FA 28 FD 68 3F 37 E7 3F E7 3F D5 5D 7B FD 1A E7 3F E7 3F FC 34 FD 72 3D B5 7B FA 7E FA 7D 41 FB 0C FA 52 25 59 3E E7 3F 57 4B 57 3D B5 41 FC 81 FD 0C 7B FA 4C 8D 0B E7 3F 4B 73 89 FB 2C FA 7E 57 65 6D 8B FB 22 FB 0D 25 57 5F 7B 25 E7 3F 53 7B 7D 7D FA 22 FA 8A 57 65 71 6D 65 85 E7 3F FC BF FD 3B 41 FB 1E 6D 67 6D 69 7B 0B FC BA FB 74 7B FB CF FC 35 25 59 3E E7 3F FB 92 FA 88 75 FC B7 59 8B FB 76 FD 86 9B 71 79 0B 6D 57 7D 59 B1",
+        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 37 E7 3F E7 3F D5 24 E4 FB AE E7 3F E7 3F FC 9B FB CE 3D B5 7B E4 2E FB 20 8A E4 2C 89 FB 08 FC 8E 32 79 3E E7 3F 24 50 28 3D B5 31 E4 7B FB 71 7B E4 C1 C2 6C E7 3F FD 15 E4 9D 2E 47 1E E4 91 31 E4 5E FC 66 6C 81 0B FB 13 8E E7 3F 6C 42 8E E4 FB 20 9E 01 FA 7B 45 E7 3F 60 56 31 E4 30 79 31 E4 1B E4 94 FC B6 7B E4 FA 12 01 FB C2 32 79 3E E7 3F FC 92 FC A9 6E E4 21 A6 E4 9B B0 0D E4 A7 FA 94 32 79 FD C9",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『도주자에 관한 보고서 4",
+          " ",
+          " :기타",
+          " ",
+          " 현재, B의 행방은 알 수 없습니다.",
+          " 그러나, B는 의식의 혼란이",
+          " 상당히 진행된 것으로 보였으므로",
+          " 이대로 방치해 두어도",
+          " 문제가 없다는 것이 저희의 견해입니다.",
+          " 앞으로의 지시를 부탁드립니다』"
+        ],
+        "preserve_latin": [
+          "B",
+          "B"
+        ],
+        "window_sizes": [
+          {
+            "offset": 851,
+            "id": 3,
+            "before": [
+              34,
+              10,
+              244,
+              169
+            ],
+            "after": [
+              247,
+              169
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "071-D2": {
+      "japanese": "『逃亡者に関する報告書 4\n \n :その他\n \n 現在、Bの行方は不明です。\n しかし、Bは意識の乱れが\n かなり進行している様子でしたので\n このまま放置しておいても\n 問題は無いというのが我々の見解です。\n 今後に関する指示をおねがいします』",
+      "baseline": "『도주자에 관한 보고서 4\n \n :기타\n \n 현재, B의 행방은 알 수 없습니다.\n 그러나, B는 의식의 혼란이\n 상당히 진행된 것으로 보였으므로\n 이대로 방치해 두어도\n 문제가 없다는 것이 저희의 견해입니다.\n 앞으로의 지시를 부탁드립니다』",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "B",
+        "B"
+      ],
+      "seed": {
+        "field": "SININB52.DAT",
+        "string_id": 71,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 FB 84 FB B7 FA 5F 75 FC B7 59 8B FB D0 FA 28 FD 68 3F 37 E7 3F E7 3F D5 5D 7B FD 1A E7 3F E7 3F FC 34 FD 72 3D B5 7B FA 7E FA 7D 41 FB 0C FA 52 25 59 3E E7 3F 57 4B 57 3D B5 41 FC 81 FD 0C 7B FA 4C 8D 0B E7 3F 4B 73 89 FB 2C FA 7E 57 65 6D 8B FB 22 FB 0D 25 57 5F 7B 25 E7 3F 53 7B 7D 7D FA 22 FA 8A 57 65 71 6D 65 85 E7 3F FC BF FD 3B 41 FB 1E 6D 67 6D 69 7B 0B FC BA FB 74 7B FB CF FC 35 25 59 3E E7 3F FB 92 FA 88 75 FC B7 59 8B FB 76 FD 86 9B 71 79 0B 6D 57 7D 59 B1",
+        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 37 E7 3F E7 3F D5 24 E4 FB AE E7 3F E7 3F FC 9B FB CE 3D B5 7B E4 2E FB 20 8A E4 2C 89 FB 08 FC 8E 32 79 3E E7 3F 24 50 28 3D B5 31 E4 7B FB 71 7B E4 C1 C2 6C E7 3F FD 15 E4 9D 2E 47 1E E4 91 31 E4 5E FC 66 6C 81 0B FB 13 8E E7 3F 6C 42 8E E4 FB 20 9E 01 FA 7B 45 E7 3F 60 56 31 E4 30 79 31 E4 1B E4 94 FC B6 7B E4 FA 12 01 FB C2 32 79 3E E7 3F FC 92 FC A9 6E E4 21 A6 E4 9B B0 0D E4 A7 FA 94 32 79 FD C9",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『도주자에 관한 보고서 4",
+          " ",
+          " :기타",
+          " ",
+          " 현재, B의 행방은 알 수 없습니다.",
+          " 그러나, B는 의식의 혼란이",
+          " 상당히 진행된 것으로 보였으므로",
+          " 이대로 방치해 두어도",
+          " 문제가 없다는 것이 저희의 견해입니다.",
+          " 앞으로의 지시를 부탁드립니다』"
+        ],
+        "preserve_latin": [
+          "B",
+          "B"
+        ],
+        "window_sizes": [
+          {
+            "offset": 851,
+            "id": 3,
+            "before": [
+              34,
+              10,
+              244,
+              169
+            ],
+            "after": [
+              247,
+              169
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "071-D3": {
+      "japanese": "『逃亡者に関する報告書 4\n \n :その他\n \n 現在、Bの行方は不明です。\n しかし、Bは意識の乱れが\n かなり進行している様子でしたので\n このまま放置しておいても\n 問題は無いというのが我々の見解です。\n 今後に関する指示をおねがいします』",
+      "baseline": "『도주자에 관한 보고서 4\n \n :기타\n \n 현재, B의 행방은 알 수 없습니다.\n 그러나, B는 의식의 혼란이\n 상당히 진행된 것으로 보였으므로\n 이대로 방치해 두어도\n 문제가 없다는 것이 저희의 견해입니다.\n 앞으로의 지시를 부탁드립니다』",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "B",
+        "B"
+      ],
+      "seed": {
+        "field": "SININB52.DAT",
+        "string_id": 71,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 FB 84 FB B7 FA 5F 75 FC B7 59 8B FB D0 FA 28 FD 68 3F 37 E7 3F E7 3F D5 5D 7B FD 1A E7 3F E7 3F FC 34 FD 72 3D B5 7B FA 7E FA 7D 41 FB 0C FA 52 25 59 3E E7 3F 57 4B 57 3D B5 41 FC 81 FD 0C 7B FA 4C 8D 0B E7 3F 4B 73 89 FB 2C FA 7E 57 65 6D 8B FB 22 FB 0D 25 57 5F 7B 25 E7 3F 53 7B 7D 7D FA 22 FA 8A 57 65 71 6D 65 85 E7 3F FC BF FD 3B 41 FB 1E 6D 67 6D 69 7B 0B FC BA FB 74 7B FB CF FC 35 25 59 3E E7 3F FB 92 FA 88 75 FC B7 59 8B FB 76 FD 86 9B 71 79 0B 6D 57 7D 59 B1",
+        "patched_hex": "FD C8 45 FA C6 92 E4 21 FA A4 E4 67 1E 54 3F 37 E7 3F E7 3F D5 24 E4 FB AE E7 3F E7 3F FC 9B FB CE 3D B5 7B E4 2E FB 20 8A E4 2C 89 FB 08 FC 8E 32 79 3E E7 3F 24 50 28 3D B5 31 E4 7B FB 71 7B E4 C1 C2 6C E7 3F FD 15 E4 9D 2E 47 1E E4 91 31 E4 5E FC 66 6C 81 0B FB 13 8E E7 3F 6C 42 8E E4 FB 20 9E 01 FA 7B 45 E7 3F 60 56 31 E4 30 79 31 E4 1B E4 94 FC B6 7B E4 FA 12 01 FB C2 32 79 3E E7 3F FC 92 FC A9 6E E4 21 A6 E4 9B B0 0D E4 A7 FA 94 32 79 FD C9",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『도주자에 관한 보고서 4",
+          " ",
+          " :기타",
+          " ",
+          " 현재, B의 행방은 알 수 없습니다.",
+          " 그러나, B는 의식의 혼란이",
+          " 상당히 진행된 것으로 보였으므로",
+          " 이대로 방치해 두어도",
+          " 문제가 없다는 것이 저희의 견해입니다.",
+          " 앞으로의 지시를 부탁드립니다』"
+        ],
+        "preserve_latin": [
+          "B",
+          "B"
+        ],
+        "window_sizes": [
+          {
+            "offset": 851,
+            "id": 3,
+            "before": [
+              34,
+              10,
+              244,
+              169
+            ],
+            "after": [
+              247,
+              169
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -30,7 +30,7 @@
     },
     "002": {
       "japanese": "{AERITH}\n「待って……\n ちょっと待ってってば!」",
-      "baseline": "{AERITH}\n「기다려……\n 좀 기다리라니까!」",
+      "baseline": "{AERITH}\n「기다려……\n 잠깐만 기다려 달라니까!」",
       "seed": {
         "field": "MDS5_4.DAT",
         "discs": [
@@ -43,7 +43,60 @@
         "patched_hex": "ED E7 DD 71 79 70 D2 D2 E7 3F FB DE E4 71 79 88 A8 32 27 AE DE",
         "rewrite_runs": [
           "「기다려……",
-          " 좀 기다리라니까!」"
+          " 잠깐만 기다려 달라니까!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1714,
+            "id": 0,
+            "before": [
+              145,
+              10,
+              150,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1714,
+            "id": 0,
+            "before": [
+              145,
+              10,
+              150,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1714,
+            "id": 0,
+            "before": [
+              145,
+              10,
+              150,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -59,7 +112,7 @@
     },
     "003": {
       "japanese": "{AERITH}\n「ハア……\n ハア……」{NEW}\n「ひとりで……さきに……\n 行っちゃうんだもん……」",
-      "baseline": "{AERITH}\n「하아……\n 하아……」{NEW}\n「혼자…… 먼저……\n 가 버리다니……」",
+      "baseline": "{AERITH}\n「하아……\n 하아……」{NEW}\n「너만…… 먼저……\n 가 버리잖아……」",
       "seed": {
         "field": "MDS5_4.DAT",
         "discs": [
@@ -73,8 +126,8 @@
         "rewrite_runs": [
           "「하아……",
           " 하아……」",
-          "「혼자…… 먼저……",
-          " 가 버리다니……」"
+          "「너만…… 먼저……",
+          " 가 버리잖아……」"
         ]
       },
       "parts": [
@@ -152,7 +205,19 @@
     },
     "006": {
       "japanese": "{AERITH}\n「ねえ……{CLOUD}。\n あなた、もしかして……\n ソルジャー?」",
-      "baseline": "{AERITH}\n「저기…… {CLOUD},\n 너 혹시…… 솔저야?」",
+      "baseline": "{AERITH}\n「저기…… {CLOUD}.\n 너, 혹시……\n 솔저야?」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "MDS5_4.DAT",
         "discs": [
@@ -165,22 +230,15 @@
         "patched_hex": "ED E7 DD 94 71 D2 D2 EA 3E E7 3F FC 9F B0 D2 D2 FB 5B FB D8 AF DE",
         "rewrite_runs": [
           "「저기…… ",
-          ",",
-          " 너 혹시…… 솔저야?」"
-        ]
+          ".",
+          " 너, 혹시……",
+          " 솔저야?」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{AERITH}\n",
-        null,
-        "{CLOUD}",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "007": {
       "japanese": "{CLOUD}\n「……元ソルジャーだ。\n どうしてわかった?」",
@@ -220,7 +278,15 @@
     },
     "008": {
       "japanese": "{AERITH}\n「……あなたの目。\n その不思議な輝き……」",
-      "baseline": "{AERITH}\n「……{CLOUD} 눈.\n 그 신비한 빛……」",
+      "baseline": "{AERITH}\n「……네 눈.\n 그 묘한 빛 때문에」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "MDS5_4.DAT",
         "discs": [
@@ -232,27 +298,28 @@
         "japanese_hex": "ED E7 DD D2 D2 6B 73 5F 7B FA C2 3E E7 3F 5D 7B FB 0C FC 8D FC C6 73 FD 44 4D D2 D2 DE",
         "patched_hex": "ED E7 DD D2 D2 EA 7B E4 FA 59 3E E7 3F 24 E4 77 71 A6 E4 FB 45 DE",
         "rewrite_runs": [
-          "「……",
-          " 눈.",
-          " 그 신비한 빛……」"
-        ]
+          "「……네 눈.",
+          " 그 묘한 빛 때문에」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
+      "editable": true,
+      "emit": true
+    },
+    "009": {
+      "japanese": "{CLOUD}\n「そう、これは魔晄を浴びた者……\n ソルジャーのあかし」{NEW}\n「だが、どうして、あんたがそれを?」",
+      "baseline": "{CLOUD}\n「그래, 마황을 쐰 사람……\n 솔저의 증표지」{NEW}\n「그런데 네가 그걸 어떻게 알아?」",
       "parts": [
-        "{AERITH}\n",
-        null,
-        "{CLOUD}",
+        "{CLOUD}\n",
         null,
         "\n",
+        null,
+        "{NEW}\n",
         null,
         ""
       ],
       "latin": [],
-      "emit": true,
-      "editable": true
-    },
-    "009": {
-      "japanese": "{CLOUD}\n「そう、これは魔晄を浴びた者……\n ソルジャーのあかし」{NEW}\n「だが、どうして、あんたがそれを?」",
-      "baseline": "{CLOUD}\n「그래, 마황을 쬔 사람……\n 솔저라는 증거지」{NEW}\n「그런데 네가 그걸\n 어떻게 알아?」",
       "seed": {
         "field": "MDS5_4.DAT",
         "discs": [
@@ -264,30 +331,19 @@
         "japanese_hex": "EA E7 DD 5D 69 3D 53 8D 41 FA 69 FA 2B 9B FD 47 03 5F FA 5F D2 D2 E7 3F 5C 8A 16 9E D0 7B 6B 4B 57 DE E8 DD 1F 0B 3D 27 69 57 65 3D 6B 99 5F 0B 5D 8D 9B AF DE",
         "patched_hex": "EA E7 DD 24 4F 3D 6C 19 E4 5A FC A5 8B E4 FB C2 8A E4 92 3E E7 3F FB 5B FB D8 7B E4 FC 0A 18 DE E8 DD A5 9B 5C E4 09 FA 8C 1B E4 AA 13 E7 3F 24 1A E4 E1 1E E4 91 9B AF DE",
         "rewrite_runs": [
-          "「그래, 마황을 쬔 사람……",
-          " 솔저라는 증거지」",
-          "「그런데 네가 그걸",
-          " 어떻게 알아?」"
-        ]
+          "「그래, 마황을 쐰 사람……",
+          " 솔저의 증표지」",
+          "「그런데 네가 그걸 어떻게 알아?」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{CLOUD}\n",
-        null,
-        "\n",
-        null,
-        "{NEW}\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "010": {
       "japanese": "{AERITH}\n「……ちょっと、ね」",
-      "baseline": "{AERITH}\n「……그냥, 조금 알아」",
+      "baseline": "{AERITH}\n「……조금, 알거든」",
       "seed": {
         "field": "MDS5_4.DAT",
         "discs": [
@@ -299,7 +355,7 @@
         "japanese_hex": "ED E7 DD D2 D2 61 A3 9D 67 3D 79 DE",
         "patched_hex": "ED E7 DD D2 D2 24 FA 4C D2 D2 C4 25 DE",
         "rewrite_runs": [
-          "「……그냥, 조금 알아」"
+          "「……조금, 알거든」"
         ]
       },
       "parts": [
@@ -352,7 +408,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 61 A3 9D 67 D2 D2 AF DE",
-        "patched_hex": "EA E7 DD C4 25 D2 D2 AF DE"
+        "patched_hex": "EA E7 DD C4 25 D2 D2 AF DE",
+        "rewrite_runs": [
+          "「조금……?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -360,12 +419,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「そ、ちょっと!」",
-      "baseline": "{AERITH}\n「그래,조금!」",
+      "baseline": "{AERITH}\n「응, 조금!」",
       "seed": {
         "field": "MDS5_4.DAT",
         "string_id": 12,
@@ -375,7 +434,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 3D 61 A3 9D 67 AE DE",
-        "patched_hex": "ED E7 DD 24 4F 3D C4 25 AE DE"
+        "patched_hex": "ED E7 DD 24 4F 3D C4 25 AE DE",
+        "rewrite_runs": [
+          "「응, 조금!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -383,7 +445,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

@@ -4,7 +4,7 @@
   "rows": {
     "004": {
       "japanese": "神羅ビル・67階",
-      "baseline": "신라빌딩ㆍ67층",
+      "baseline": "신라 빌딩 · 67층",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 4,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 39 3A FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3A FC 37"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3A FC 37",
+        "rewrite_runs": [
+          "신라 빌딩 · 67층"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "107": {
       "japanese": "「今日の実験サンプルは\n そいつですか?」",
-      "baseline": "「오늘의 샘플은\n 이겁니까?」",
+      "baseline": "「오늘 실험에 쓸 샘플은\n 저 녀석인가요?」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 107,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "DD FB 92 FC 30 7B FA CB FB D8 54 98 2D 8A 41 E7 3F 5D 6D 63 25 59 4B AF DE",
-        "patched_hex": "DD 83 FA 5E 7B E4 FB 4E 7D 8A E7 3F 6C FA 0C 32 27 AF DE"
+        "patched_hex": "DD 83 FA 5E 7B E4 FB 4E 7D 8A E7 3F 6C FA 0C 32 27 AF DE",
+        "rewrite_runs": [
+          "「오늘 실험에 쓸 샘플은",
+          " 저 녀석인가요?」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "108": {
       "japanese": "宝条\n「そうだ。\n すぐ実験にとりかかる。\n 上の階にあげてくれ」",
-      "baseline": "호조\n「그래.\n 바로 시작하지.\n 위층으로 올려 보내주게」",
+      "baseline": "호조\n「그래.\n 곧 실험을 시작하지.\n 위층으로 올려 보내게」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 108,
@@ -62,7 +69,13 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 5D 69 1F 3E E7 3F 59 0F FA CB FB D8 75 67 89 4B 4B 8B 3E E7 3F FB 2B 7B FB 15 75 6B 11 65 4F 8D DE",
-        "patched_hex": "AB C4 E7 DD 24 4F 3E E7 3F A7 8E E4 B0 FB C6 A5 9B 3E E7 3F 6A FC 37 0B 8E E4 FB A5 70 E4 67 6F 9A 1B DE"
+        "patched_hex": "AB C4 E7 DD 24 4F 3E E7 3F A7 8E E4 B0 FB C6 A5 9B 3E E7 3F 6A FC 37 0B 8E E4 FB A5 70 E4 67 6F 9A 1B DE",
+        "rewrite_runs": [
+          "호조",
+          "「그래.",
+          " 곧 실험을 시작하지.",
+          " 위층으로 올려 보내게」"
+        ]
       },
       "parts": [
         "",
@@ -76,12 +89,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "109": {
       "japanese": "宝条\n「かわいいサンプルよ……」",
-      "baseline": "호조\n「내 귀여운 샘플……」",
+      "baseline": "호조\n「귀여운 샘플이구나……」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 109,
@@ -91,7 +104,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 4B 97 6D 6D 54 98 2D 8A 95 D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD 6F E4 FA 29 82 FC AE E4 FB 4E 7D D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD 6F E4 FA 29 82 FC AE E4 FB 4E 7D D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「귀여운 샘플이구나……」"
+        ]
       },
       "parts": [
         "",
@@ -101,12 +118,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "110": {
       "japanese": "{TIFA}\n「かわいいサンプルよ…か」",
-      "baseline": "{TIFA}\n「내 귀여운 샘플…인가」",
+      "baseline": "{TIFA}\n「귀여운 샘플이라니……」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 110,
@@ -116,7 +133,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 4B 97 6D 6D 54 98 2D 8A 95 D2 4B DE",
-        "patched_hex": "EC E7 DD 6F E4 FA 29 82 FC AE E4 FB 4E 7D D2 8F 13 DE"
+        "patched_hex": "EC E7 DD 6F E4 FA 29 82 FC AE E4 FB 4E 7D D2 8F 13 DE",
+        "rewrite_runs": [
+          "「귀여운 샘플이라니……」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -124,7 +144,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "114": {
@@ -139,7 +159,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 16 AA 7A 00 D2 D2 DE",
-        "patched_hex": "EA E7 DD 56 5F A7 D2 D2 DE"
+        "patched_hex": "EA E7 DD 56 5F A7 D2 D2 DE",
+        "rewrite_runs": [
+          "「제노바……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -147,12 +170,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "115": {
       "japanese": "{CLOUD}\n「ジェノバ……\n セフィロスの……\n そうか……ここに運んだのか」",
-      "baseline": "{CLOUD}\n「제노바……\n 세피로스의……그렇군……\n 여기에 옮겨진 건가」",
+      "baseline": "{CLOUD}\n「제노바……\n 세피로스의……\n 그렇군…… 여기로 옮겼구나」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 115,
@@ -162,7 +185,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD 16 AA 7A 00 D2 D2 E7 3F 5A 44 A6 8E 58 7B D2 D2 E7 3F 5D 69 4B D2 D2 53 53 75 FC 0D 99 1F 7B 4B DE",
-        "patched_hex": "EA E7 DD 56 5F A7 D2 D2 E7 3F 72 76 8E 58 7B D2 D2 24 53 23 D2 D2 E7 3F 82 71 6E E4 FD 38 FA 0F 9D E4 19 13 DE"
+        "patched_hex": "EA E7 DD 56 5F A7 D2 D2 E7 3F 72 76 8E 58 7B D2 D2 24 53 23 D2 D2 E7 3F 82 71 6E E4 FD 38 FA 0F 9D E4 19 13 DE",
+        "rewrite_runs": [
+          "「제노바……",
+          " 세피로스의……",
+          " 그렇군…… 여기로 옮겼구나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1190,
+            "id": 0,
+            "before": [
+              130,
+              10,
+              181,
+              73
+            ],
+            "after": [
+              191,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1190,
+            "id": 0,
+            "before": [
+              130,
+              10,
+              181,
+              73
+            ],
+            "after": [
+              191,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1190,
+            "id": 0,
+            "before": [
+              130,
+              10,
+              181,
+              73
+            ],
+            "after": [
+              191,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -174,12 +255,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "116": {
       "japanese": "{TIFA}\n「{CLOUD}、しっかりして!」",
-      "baseline": "{TIFA}\n「{CLOUD},정신 차려!」",
+      "baseline": "{TIFA}\n「{CLOUD}, 정신 차려!」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 116,
@@ -189,7 +270,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA 3D 57 9D 4B 89 57 65 AE DE",
-        "patched_hex": "EC E7 DD EA 3D 96 77 E4 FC 13 70 AE DE"
+        "patched_hex": "EC E7 DD EA 3D 96 77 E4 FC 13 70 AE DE",
+        "rewrite_runs": [
+          "「",
+          ", 정신 차려!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -199,12 +284,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "117": {
       "japanese": "{CLOUD}\n「見たか?」",
-      "baseline": "{CLOUD}\n「봤나?」",
+      "baseline": "{CLOUD}\n「봤어?」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 117,
@@ -214,7 +299,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB CF 5F 4B AF DE",
-        "patched_hex": "EA E7 DD FD 53 28 AF DE"
+        "patched_hex": "EA E7 DD FD 53 28 AF DE",
+        "rewrite_runs": [
+          "「봤어?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -222,7 +310,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "118": {
@@ -237,7 +325,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD FB 27 9B AF DE",
-        "patched_hex": "EB E7 DD FB 12 AF DE"
+        "patched_hex": "EB E7 DD FB 12 AF DE",
+        "rewrite_runs": [
+          "「뭘?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -245,12 +336,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "119": {
       "japanese": "{CLOUD}\n「動いてる……生きてる?」",
-      "baseline": "{CLOUD}\n「움직였다……살아있나?」",
+      "baseline": "{CLOUD}\n「움직여…… 살아 있나?」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 119,
@@ -260,7 +351,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 44 6D 65 8B D2 D2 FA 15 4D 65 8B AF DE",
-        "patched_hex": "EA E7 DD FB B4 9C FB 9F 79 D2 D2 FB 49 7A 91 28 AF DE"
+        "patched_hex": "EA E7 DD FB B4 9C FB 9F 79 D2 D2 FB 49 7A 91 28 AF DE",
+        "rewrite_runs": [
+          "「움직여…… 살아 있나?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -268,12 +362,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "120": {
       "japanese": "{BARRET}\n「何だい、この首なしは?\n けっ、バカバカしい。\n さっさと行こうぜ」",
-      "baseline": "{BARRET}\n「뭐야 이 목없는 건?\n 여긴 죄다 미쳤어.\n 얼른 가자고」",
+      "baseline": "{BARRET}\n「뭐야, 이 목 없는 건?\n 쳇, 말도 안 돼.\n 얼른 가자고」",
       "seed": {
         "field": "BLIN67_3.DAT",
         "string_id": 120,
@@ -283,7 +377,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD FB 27 1F 6D 3D 53 7B FB C3 73 57 41 AF E7 3F 51 9D 3D 00 4A 00 4A 57 6D 3E E7 3F 55 9D 55 67 FA 7E 53 69 1B DE",
-        "patched_hex": "EB E7 DD 61 7F E4 6C E4 FB 09 30 31 E4 19 AF E7 3F 82 FA 30 E4 FB E2 79 E4 62 FD A1 09 3E E7 3F FB 92 FA B9 E4 13 92 1E DE"
+        "patched_hex": "EB E7 DD 61 7F E4 6C E4 FB 09 30 31 E4 19 AF E7 3F 82 FA 30 E4 FB E2 79 E4 62 FD A1 09 3E E7 3F FB 92 FA B9 E4 13 92 1E DE",
+        "rewrite_runs": [
+          "「뭐야, 이 목 없는 건?",
+          " 쳇, 말도 안 돼.",
+          " 얼른 가자고」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -295,8 +394,95 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "111-D1": {
+      "japanese": "{TIFA}\n「生物実験に\n 使われるのかな?」",
+      "baseline": "{TIFA}\n「생체 실험에\n 쓰려는 걸까?」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN67_3.DAT",
+        "string_id": 111,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EC E7 DD FA 15 FA 73 FA CB FB D8 75 E7 3F FA 21 97 8D 8B 7B 4B 73 AF DE",
+        "patched_hex": "EC E7 DD 2B BD E4 78 FC 96 6E E7 3F 6D FB B1 47 31 E4 18 70 28 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「생체 실험에",
+          " 쓰려는 걸까?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "111-D2": {
+      "japanese": "{TIFA}\n「生物実験に\n 使われるのかな?」",
+      "baseline": "{TIFA}\n「생체 실험에\n 쓰려는 걸까?」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN67_3.DAT",
+        "string_id": 111,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EC E7 DD FA 15 FA 73 FA CB FB D8 75 E7 3F FA 21 97 8D 8B 7B 4B 73 AF DE",
+        "patched_hex": "EC E7 DD 2B BD E4 78 FC 96 6E E7 3F 6D FB B1 47 31 E4 18 70 28 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「생체 실험에",
+          " 쓰려는 걸까?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "111-D3": {
+      "japanese": "{TIFA}\n「生物実験に\n 使われるのかな?」",
+      "baseline": "{TIFA}\n「생체 실험에\n 쓰려는 걸까?」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN67_3.DAT",
+        "string_id": 111,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EC E7 DD FA 15 FA 73 FA CB FB D8 75 E7 3F FA 21 97 8D 8B 7B 4B 73 AF DE",
+        "patched_hex": "EC E7 DD 2B BD E4 78 FC 96 6E E7 3F 6D FB B1 47 31 E4 18 70 28 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「생체 실험에",
+          " 쓰려는 걸까?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

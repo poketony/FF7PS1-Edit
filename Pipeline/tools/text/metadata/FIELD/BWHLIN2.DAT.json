@@ -4,7 +4,7 @@
   "rows": {
     "001": {
       "japanese": "{TIFA}\n「あっ、あれ」",
-      "baseline": "{TIFA}\n「앗,저거」",
+      "baseline": "{TIFA}\n「앗, 저거」",
       "seed": {
         "field": "BWHLIN2.DAT",
         "string_id": 1,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6B 9D 3D 6B 8D DE",
-        "patched_hex": "EC E7 DD FB 84 3D 94 18 DE"
+        "patched_hex": "EC E7 DD FB 84 3D 94 18 DE",
+        "rewrite_runs": [
+          "「앗, 저거」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{TIFA}\n「見て、見て」",
-      "baseline": "{TIFA}\n「봐봐,봐봐」",
+      "baseline": "{TIFA}\n「봐, 봐」",
       "seed": {
         "field": "BWHLIN2.DAT",
         "string_id": 2,
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FB CF 65 3D FB CF 65 DE",
-        "patched_hex": "EC E7 DD 03 03 3D 03 03 DE"
+        "patched_hex": "EC E7 DD 03 03 3D 03 03 DE",
+        "rewrite_runs": [
+          "「봐, 봐」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{AERITH}\n「すっご〜い」",
-      "baseline": "{AERITH}\n「대〜단해」",
+      "baseline": "{AERITH}\n「굉장하다~」",
       "seed": {
         "field": "BWHLIN2.DAT",
         "string_id": 3,
@@ -60,7 +66,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 59 9D 13 D1 6D DE",
-        "patched_hex": "ED E7 DD 42 D1 FA 65 01 DE"
+        "patched_hex": "ED E7 DD 42 D1 FA 65 01 DE",
+        "rewrite_runs": [
+          "「굉장하다~」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -68,12 +77,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{AERITH}\n「{CLOUD}、ほら!」",
-      "baseline": "{AERITH}\n「{CLOUD},봐봐!」",
+      "baseline": "{AERITH}\n「{CLOUD}, 봐 봐!」",
       "seed": {
         "field": "BWHLIN2.DAT",
         "string_id": 4,
@@ -83,7 +92,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA 3D 49 87 AE DE",
-        "patched_hex": "ED E7 DD EA 3D 03 03 AE DE"
+        "patched_hex": "ED E7 DD EA 3D 03 03 AE DE",
+        "rewrite_runs": [
+          "「",
+          ", 봐 봐!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1606,
+            "id": 1,
+            "before": [
+              45,
+              30,
+              153,
+              41
+            ],
+            "after": [
+              159,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1606,
+            "id": 1,
+            "before": [
+              45,
+              30,
+              153,
+              41
+            ],
+            "after": [
+              159,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1606,
+            "id": 1,
+            "before": [
+              45,
+              30,
+              153,
+              41
+            ],
+            "after": [
+              159,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -93,7 +159,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
@@ -108,7 +174,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 59 9D 11 AB DE",
-        "patched_hex": "EF E7 DD FC 8D FC 25 29 44 DE"
+        "patched_hex": "EF E7 DD FC 8D FC 25 29 44 DE",
+        "rewrite_runs": [
+          "「엄청난데」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -116,12 +185,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{YUFFIE}\n「ひょ〜!」",
-      "baseline": "{YUFFIE}\n「휴〜!」",
+      "baseline": "{YUFFIE}\n「히야~!」",
       "seed": {
         "field": "BWHLIN2.DAT",
         "string_id": 6,
@@ -131,7 +200,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 43 A3 D1 AE DE",
-        "patched_hex": "EF E7 DD FC AD D1 AE DE"
+        "patched_hex": "EF E7 DD FC AD D1 AE DE",
+        "rewrite_runs": [
+          "「히야~!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -139,8 +211,86 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D1": {
+      "japanese": "観らん車内部",
+      "baseline": "관람차 내부",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BWHLIN2.DAT",
+        "string_id": 0,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FE C3 87 99 FB 52 FB AD FB 18",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "관람차 내부"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D2": {
+      "japanese": "観らん車内部",
+      "baseline": "관람차 내부",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BWHLIN2.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FE C3 87 99 FB 52 FB AD FB 18",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "관람차 내부"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "観らん車内部",
+      "baseline": "관람차 내부",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BWHLIN2.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FE C3 87 99 FB 52 FB AD FB 18",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "관람차 내부"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

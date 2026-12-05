@@ -4,7 +4,7 @@
   "rows": {
     "002": {
       "japanese": "眠りの森",
-      "baseline": "잠의 숲   ",
+      "baseline": "잠의 숲",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 2,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FB 37 89 7B FA 61",
-        "patched_hex": "FB CA 7B E4 FB 66 E4 E4 E4"
+        "patched_hex": "FB CA 7B E4 FB 66 E4 E4 E4",
+        "rewrite_runs": [
+          "잠의 숲"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "151": {
       "japanese": "{AERITH}\n「{CLOUD}、わかる?」",
-      "baseline": "{AERITH}\n「{CLOUD},알아보겠어?」",
+      "baseline": "{AERITH}\n「{CLOUD}, 알아보겠어?」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 151,
@@ -37,7 +40,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA 3D 97 4B 8B AF DE",
-        "patched_hex": "ED E7 DD EA 3D E1 7A 67 1D 09 AF DE"
+        "patched_hex": "ED E7 DD EA 3D E1 7A 67 1D 09 AF DE",
+        "rewrite_runs": [
+          "「",
+          ", 알아보겠어?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 972,
+            "id": 0,
+            "before": [
+              110,
+              10,
+              190,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 972,
+            "id": 0,
+            "before": [
+              110,
+              10,
+              190,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 972,
+            "id": 0,
+            "before": [
+              110,
+              10,
+              190,
+              41
+            ],
+            "after": [
+              194,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -47,12 +107,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "153": {
       "japanese": "{AERITH}\n「気にしないほうがいいよ」",
-      "baseline": "{AERITH}\n「신경쓰지 않아도 좋아」",
+      "baseline": "{AERITH}\n「너무 신경 쓰지는 마」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 153,
@@ -62,7 +122,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD FA 3A 75 57 73 6D 49 69 0B 6D 6D 95 DE",
-        "patched_hex": "ED E7 DD 77 FA 15 FB 7B 9B E4 7C 7A 45 E4 98 7A DE"
+        "patched_hex": "ED E7 DD 77 FA 15 FB 7B 9B E4 7C 7A 45 E4 98 7A DE",
+        "rewrite_runs": [
+          "「너무 신경 쓰지는 마」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -70,12 +133,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "154": {
       "japanese": "{CLOUD}\n「……そんなのムリだ」",
-      "baseline": "{CLOUD}\n「……그런 건 무리야」",
+      "baseline": "{CLOUD}\n「……그럴 수는 없어」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 154,
@@ -85,7 +148,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 5D 99 73 7B 80 88 1F DE",
-        "patched_hex": "EA E7 DD D2 D2 24 51 E4 19 E4 80 88 7F DE"
+        "patched_hex": "EA E7 DD D2 D2 24 51 E4 19 E4 80 88 7F DE",
+        "rewrite_runs": [
+          "「……그럴 수는 없어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -93,12 +159,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "155": {
       "japanese": "{AERITH}\n「そっか……」",
-      "baseline": "{AERITH}\n「그래……」",
+      "baseline": "{AERITH}\n「그렇구나……」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 155,
@@ -108,7 +174,63 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 9D 4B D2 D2 DE",
-        "patched_hex": "ED E7 DD 24 4F D2 D2 DE"
+        "patched_hex": "ED E7 DD 24 4F D2 D2 DE",
+        "rewrite_runs": [
+          "「그렇구나……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 858,
+            "id": 0,
+            "before": [
+              202,
+              10,
+              98,
+              41
+            ],
+            "after": [
+              106,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 858,
+            "id": 0,
+            "before": [
+              202,
+              10,
+              98,
+              41
+            ],
+            "after": [
+              106,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 858,
+            "id": 0,
+            "before": [
+              202,
+              10,
+              98,
+              41
+            ],
+            "after": [
+              106,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -116,12 +238,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "156": {
       "japanese": "{AERITH}\n「じゃ、思いっきり気にしちゃえば?」",
-      "baseline": "{AERITH}\n「그럼,마음껏 신경써버리면 어때?」",
+      "baseline": "{AERITH}\n「그럼, 실컷 신경 써 버리면 어때?」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 156,
@@ -131,7 +253,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 17 9F 3D FC 8D 6D 9D 4D 89 FA 3A 75 57 61 9F 6F 01 AF DE",
-        "patched_hex": "ED E7 DD 24 FB 3F 3D 5A 8C FD 0F E4 77 FA 15 FB 78 40 88 59 E4 09 4D AF DE"
+        "patched_hex": "ED E7 DD 24 FB 3F 3D 5A 8C FD 0F E4 77 FA 15 FB 78 40 88 59 E4 09 4D AF DE",
+        "rewrite_runs": [
+          "「그럼, 실컷 신경 써 버리면 어때?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -139,12 +264,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "157": {
       "japanese": "{AERITH}\n「セフィロスのこと、わたしにまかせて」",
-      "baseline": "{AERITH}\n「세피로스는,내게 맡겨줘」",
+      "baseline": "{AERITH}\n「세피로스는, 나한테 맡겨」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 157,
@@ -154,7 +279,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5A 44 A6 8E 58 7B 53 67 3D 97 5F 57 75 7D 4B 5B 65 DE",
-        "patched_hex": "ED E7 DD 72 76 8E 58 31 3D 6F 1B E4 FA C8 FA 0F FC 02 DE"
+        "patched_hex": "ED E7 DD 72 76 8E 58 31 3D 6F 1B E4 FA C8 FA 0F FC 02 DE",
+        "rewrite_runs": [
+          "「세피로스는, 나한테 맡겨」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -162,12 +290,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "159": {
       "japanese": "{AERITH}\n「自分が壊れてしまわないように、ね?」",
-      "baseline": "{AERITH}\n「자신이 망가지지 않도록,응?」",
+      "baseline": "{AERITH}\n「네가 망가지지 않도록, 응?」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 159,
@@ -177,7 +305,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD FA 1F FA 81 0B FA 1C 8D 65 57 7D 97 73 6D 95 69 75 3D 79 AF DE",
-        "patched_hex": "ED E7 DD 92 77 6C E4 FA C6 13 9B 9B E4 7C 45 FA AA 3D FB BE AF DE"
+        "patched_hex": "ED E7 DD 92 77 6C E4 FA C6 13 9B 9B E4 7C 45 FA AA 3D FB BE AF DE",
+        "rewrite_runs": [
+          "「네가 망가지지 않도록, 응?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -185,12 +316,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "160": {
       "japanese": "{CLOUD}\n「ここは……どこだ?」",
-      "baseline": "{CLOUD}\n「여긴……어디지?」",
+      "baseline": "{CLOUD}\n「여긴…… 어디지?」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 160,
@@ -200,7 +331,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 53 53 41 D2 D2 27 53 1F AF DE",
-        "patched_hex": "EA E7 DD 82 FA 30 D2 D2 09 FA 97 9B AF DE"
+        "patched_hex": "EA E7 DD 82 FA 30 D2 D2 09 FA 97 9B AF DE",
+        "rewrite_runs": [
+          "「여긴…… 어디지?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -208,12 +342,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "161": {
       "japanese": "{AERITH}\n「この森は{CYAN}【古代種の都】{WHITE}へつづく……\n {CYAN}【眠りの森】{WHITE}と呼ばれている」",
-      "baseline": "{AERITH}\n「이 숲은 {CYAN}【고대종의 도시】{WHITE}로 이어지는……\n {CYAN}【잠의 숲】{WHITE}이라고 해」",
+      "baseline": "{AERITH}\n「이 숲은{CYAN}【고대종의 도시】{WHITE}로 이어지는……\n {CYAN}【잠의 숲】{WHITE}이라고 해」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 161,
@@ -223,7 +357,15 @@
           3
         ],
         "japanese_hex": "ED E7 DD 53 7B FA 61 41 FE D7 D7 FB 2E FB 2F FB 30 7B FC 09 D8 FE D9 47 63 23 4F D2 D2 E7 3F FE D7 D7 FB 37 89 7B FA 61 D8 FE D9 67 FA 6E 01 8D 65 6D 8B DE",
-        "patched_hex": "ED E7 DD 6C E4 FB 66 8A E4 FE D7 FD CB 1E 42 CC 7B E4 45 B0 FD CC FE D9 8E E4 6C 09 9B 31 D2 D2 E7 3F FE D7 FD CB FB CA 7B E4 FB 66 FD CC FE D9 6C A8 1E E4 01 DE"
+        "patched_hex": "ED E7 DD 6C E4 FB 66 8A E4 FE D7 FD CB 1E 42 CC 7B E4 45 B0 FD CC FE D9 8E E4 6C 09 9B 31 D2 D2 E7 3F FE D7 FD CB FB CA 7B E4 FB 66 FD CC FE D9 6C A8 1E E4 01 DE",
+        "rewrite_runs": [
+          "「이 숲은",
+          "【고대종의 도시】",
+          "로 이어지는……",
+          " ",
+          "【잠의 숲】",
+          "이라고 해」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -241,12 +383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "162": {
       "japanese": "{AERITH}\n「セフィロスがメテオを使うのは\n 時間の問題」{NEW}\n「だから、それを防ぐの。\n それはセトラの生き残りの\n わたしにしかできない」",
-      "baseline": "{AERITH}\n「세피로스가 메테오를 사용하는 건\n 시간문제」{NEW}\n「그러니까,그걸 막는 거야.\n 그건 세트라의 생존자인\n 나만이 가능해」",
+      "baseline": "{AERITH}\n「세피로스가 메테오를 쓰는 건\n 시간문제야」{NEW}\n「그러니까, 그걸 막을 거야.\n 그건 살아남은 세트라인\n 나만이 할 수 있어」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 162,
@@ -256,7 +398,14 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5A 44 A6 8E 58 0B 82 64 70 9B FA 21 69 7B 41 E7 3F FA AB FB 1D 7B FC BF FD 3B DE E8 DD 1F 4B 87 3D 5D 8D 9B FA 8B 0F 7B 3E E7 3F 5D 8D 41 5A 66 86 7B FA 15 4D FC B0 89 7B E7 3F 97 5F 57 75 57 4B 25 4D 73 6D DE",
-        "patched_hex": "ED E7 DD 72 76 8E 58 13 E4 5D A3 83 0D E4 6D FB B1 A5 31 E4 19 E7 3F B0 15 60 56 DE E8 DD 24 50 32 27 3D 24 1A E4 FA C2 31 E4 18 7F 3E E7 3F 24 19 E4 72 66 A8 7B E4 2B FB DD 92 8F E7 3F 28 5C 6C E4 13 FA 5F 01 DE"
+        "patched_hex": "ED E7 DD 72 76 8E 58 13 E4 5D A3 83 0D E4 6D FB B1 A5 31 E4 19 E7 3F B0 15 60 56 DE E8 DD 24 50 32 27 3D 24 1A E4 FA C2 31 E4 18 7F 3E E7 3F 24 19 E4 72 66 A8 7B E4 2B FB DD 92 8F E7 3F 28 5C 6C E4 13 FA 5F 01 DE",
+        "rewrite_runs": [
+          "「세피로스가 메테오를 쓰는 건",
+          " 시간문제야」",
+          "「그러니까, 그걸 막을 거야.",
+          " 그건 살아남은 세트라인",
+          " 나만이 할 수 있어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -272,12 +421,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "163": {
       "japanese": "{AERITH}\n「その秘密、この先にあるの」",
-      "baseline": "{AERITH}\n「그 비밀이,바로 이앞에 있어」",
+      "baseline": "{AERITH}\n「그 비밀은, 이 앞에 있어」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 163,
@@ -287,7 +436,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 7B FB 23 FD 3D 3D 53 7B FB 0B 75 6B 8B 7B DE",
-        "patched_hex": "ED E7 DD 24 E4 43 FB 17 6C 3D A7 8E E4 6C FB 86 6E E4 91 09 DE"
+        "patched_hex": "ED E7 DD 24 E4 43 FB 17 6C 3D A7 8E E4 6C FB 86 6E E4 91 09 DE",
+        "rewrite_runs": [
+          "「그 비밀은, 이 앞에 있어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -295,12 +447,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "164": {
       "japanese": "{AERITH}\n「ううん……あるはず。\n そう、感じるの。\n 何かに導かれている感じ、するの」",
-      "baseline": "{AERITH}\n「으응……있을 거야.\n 그렇게,느껴져.\n 무언가에 이끌리고 있는 것 같아」",
+      "baseline": "{AERITH}\n「아니…… 있을 거야.\n 그렇게, 느껴져.\n 무언가에 이끌리는 느낌이, 들어」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 164,
@@ -310,7 +462,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 69 69 99 D2 D2 6B 8B 41 19 3E E7 3F 5D 69 3D FC 9F 17 8B 7B 3E E7 3F FB 27 4B 75 FC C7 4B 8D 65 6D 8B FC 9F 17 3D 59 8B 7B DE",
-        "patched_hex": "ED E7 DD 0B FB BE D2 D2 91 8B E4 18 7F 3E E7 3F 24 53 1B 3D FA 5D FC 86 FB D8 3E E7 3F 80 FB 90 13 6E E4 6C FD 1C 88 1E E4 91 31 E4 1F E4 17 7A DE"
+        "patched_hex": "ED E7 DD 0B FB BE D2 D2 91 8B E4 18 7F 3E E7 3F 24 53 1B 3D FA 5D FC 86 FB D8 3E E7 3F 80 FB 90 13 6E E4 6C FD 1C 88 1E E4 91 31 E4 1F E4 17 7A DE",
+        "rewrite_runs": [
+          "「아니…… 있을 거야.",
+          " 그렇게, 느껴져.",
+          " 무언가에 이끌리는 느낌이, 들어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1564,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              202,
+              73
+            ],
+            "after": [
+              215,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1564,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              202,
+              73
+            ],
+            "after": [
+              215,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1564,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              202,
+              73
+            ],
+            "after": [
+              215,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -322,12 +532,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "165": {
       "japanese": "{AERITH}\n「じゃ、わたし、行くね。\n 全部終わったらまた、ね?」",
-      "baseline": "{AERITH}\n「그러면,나,갈게.\n 전부 끝나면 또 만나자,응?」",
+      "baseline": "{AERITH}\n「그럼, 나, 갈게.\n 다 끝나면 또 보자, 응?」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 165,
@@ -337,7 +547,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 17 9F 3D 97 5F 57 3D FA 7E 4F 79 3E E7 3F FA 92 FB 18 FB DA 97 9D 5F 87 7D 5F 3D 79 AF DE",
-        "patched_hex": "ED E7 DD 24 50 59 3D 28 3D 16 1B 3E E7 3F 95 69 E4 FA 3F 28 59 E4 FA 8E E4 5C 28 92 3D FB BE AF DE"
+        "patched_hex": "ED E7 DD 24 50 59 3D 28 3D 16 1B 3E E7 3F 95 69 E4 FA 3F 28 59 E4 FA 8E E4 5C 28 92 3D FB BE AF DE",
+        "rewrite_runs": [
+          "「그럼, 나, 갈게.",
+          " 다 끝나면 또 보자, 응?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -347,12 +561,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "167": {
       "japanese": "セフィロス\n「おやおや……\n 私たちの邪魔をする気のようだ。\n 困った娘だと思わないか?」",
-      "baseline": "세피로스\n「이런이런……\n 우리의 방해를 할 생각인 것 같군.\n 곤란한 아가씨라 생각되지 않나?」",
+      "baseline": "세피로스\n「이런 이런……\n 우리를 방해할 생각인 모양이군.\n 성가신 아가씨라고 생각하지 않나?」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 167,
@@ -362,7 +576,66 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 71 91 71 91 D2 D2 E7 3F FC B5 5F 61 7B FA 39 FA 69 9B 59 8B FA 3A 7B 95 69 1F 3E E7 3F FD 12 9D 5F FB 32 1F 67 FC 8D 97 73 6D 4B AF DE",
-        "patched_hex": "72 76 8E 58 E7 DD 6C 51 6C 51 D2 D2 E7 3F 68 88 7B E4 FB 20 01 0D E4 04 E4 2B 14 8F E4 1F E4 17 23 3E E7 3F FA 19 C2 A6 E4 7A 13 FB 7E A8 E4 2B 14 47 9B E4 7C 28 AF DE"
+        "patched_hex": "72 76 8E 58 E7 DD 6C 51 6C 51 D2 D2 E7 3F 68 88 7B E4 FB 20 01 0D E4 04 E4 2B 14 8F E4 1F E4 17 23 3E E7 3F FA 19 C2 A6 E4 7A 13 FB 7E A8 E4 2B 14 47 9B E4 7C 28 AF DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「이런 이런……",
+          " 우리를 방해할 생각인 모양이군.",
+          " 성가신 아가씨라고 생각하지 않나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 611,
+            "id": 3,
+            "before": [
+              54,
+              10,
+              216,
+              73
+            ],
+            "after": [
+              230,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 611,
+            "id": 3,
+            "before": [
+              54,
+              10,
+              216,
+              73
+            ],
+            "after": [
+              230,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 611,
+            "id": 3,
+            "before": [
+              54,
+              10,
+              216,
+              73
+            ],
+            "after": [
+              230,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -376,12 +649,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "168": {
       "japanese": "セフィロス\n「そろそろあの娘にも…」",
-      "baseline": "세피로스\n「슬슬 저 아가씨도…」",
+      "baseline": "세피로스\n「슬슬 저 아가씨에게도…」",
       "seed": {
         "field": "SLFRST_1.DAT",
         "string_id": 168,
@@ -391,7 +664,64 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 5D 8F 5D 8F 6B 7B FB 32 75 85 D2 DE",
-        "patched_hex": "72 76 8E 58 E7 DD BF BF E4 94 E4 7A 13 FB 7E 45 D2 DE"
+        "patched_hex": "72 76 8E 58 E7 DD BF BF E4 94 E4 7A 13 FB 7E 45 D2 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「슬슬 저 아가씨에게도…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1707,
+            "id": 3,
+            "before": [
+              78,
+              10,
+              148,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1707,
+            "id": 3,
+            "before": [
+              78,
+              10,
+              148,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1707,
+            "id": 3,
+            "before": [
+              78,
+              10,
+              148,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -401,8 +731,248 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "152-D1": {
+      "japanese": "{CLOUD}\n「ああ、わかるよ。\n さっきはすまなかったな」",
+      "baseline": "{CLOUD}\n「그래, 알아보겠어.\n 아까는 미안했어」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SLFRST_1.DAT",
+        "string_id": 152,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD 6B 6B 3D 97 4B 8B 95 3E E7 3F 55 9D 4D 41 59 7D 73 4B 9D 5F 73 DE",
+        "patched_hex": "EA E7 DD 7A 7A 3D ED 3E E7 3F 7A FA 33 E4 62 8D 0E 09 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그래, 알아보겠어.",
+          " 아까는 미안했어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "152-D2": {
+      "japanese": "{CLOUD}\n「ああ、わかるよ。\n さっきはすまなかったな」",
+      "baseline": "{CLOUD}\n「그래, 알아보겠어.\n 아까는 미안했어」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SLFRST_1.DAT",
+        "string_id": 152,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 6B 6B 3D 97 4B 8B 95 3E E7 3F 55 9D 4D 41 59 7D 73 4B 9D 5F 73 DE",
+        "patched_hex": "EA E7 DD 7A 7A 3D ED 3E E7 3F 7A FA 33 E4 62 8D 0E 09 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그래, 알아보겠어.",
+          " 아까는 미안했어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "152-D3": {
+      "japanese": "{CLOUD}\n「ああ、わかるよ。\n さっきはすまなかったな」",
+      "baseline": "{CLOUD}\n「그래, 알아보겠어.\n 아까는 미안했어」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SLFRST_1.DAT",
+        "string_id": 152,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 6B 6B 3D 97 4B 8B 95 3E E7 3F 55 9D 4D 41 59 7D 73 4B 9D 5F 73 DE",
+        "patched_hex": "EA E7 DD 7A 7A 3D ED 3E E7 3F 7A FA 33 E4 62 8D 0E 09 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그래, 알아보겠어.",
+          " 아까는 미안했어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "158-D1": {
+      "japanese": "{AERITH}\n「そして、{CLOUD}は\n 自分のこと考えて」",
+      "baseline": "{AERITH}\n「그리고, {CLOUD}는\n 자기 자신을 생각해」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SLFRST_1.DAT",
+        "string_id": 158,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "ED E7 DD 5D 57 65 3D EA 41 E7 3F FA 1F FA 81 7B 53 67 FC 91 6F 65 DE",
+        "patched_hex": "ED E7 DD 24 88 1E 3D EA 31 E7 3F 92 77 6E E4 42 01 54 5C E4 E7 3F 2B 14 A5 31 E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그리고, ",
+          "는",
+          " 자기 자신을 생각해」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1328,
+            "id": 0,
+            "before": [
+              144,
+              10,
+              156,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "158-D2": {
+      "japanese": "{AERITH}\n「そして、{CLOUD}は\n 自分のこと考えて」",
+      "baseline": "{AERITH}\n「그리고, {CLOUD}는\n 자기 자신을 생각해」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SLFRST_1.DAT",
+        "string_id": 158,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "ED E7 DD 5D 57 65 3D EA 41 E7 3F FA 1F FA 81 7B 53 67 FC 91 6F 65 DE",
+        "patched_hex": "ED E7 DD 24 88 1E 3D EA 31 E7 3F 92 77 6E E4 42 01 54 5C E4 E7 3F 2B 14 A5 31 E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그리고, ",
+          "는",
+          " 자기 자신을 생각해」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1328,
+            "id": 0,
+            "before": [
+              144,
+              10,
+              156,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "158-D3": {
+      "japanese": "{AERITH}\n「そして、{CLOUD}は\n 自分のこと考えて」",
+      "baseline": "{AERITH}\n「그리고, {CLOUD}는\n 자기 자신을 생각해」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SLFRST_1.DAT",
+        "string_id": 158,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "ED E7 DD 5D 57 65 3D EA 41 E7 3F FA 1F FA 81 7B 53 67 FC 91 6F 65 DE",
+        "patched_hex": "ED E7 DD 24 88 1E 3D EA 31 E7 3F 92 77 6E E4 42 01 54 5C E4 E7 3F 2B 14 A5 31 E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그리고, ",
+          "는",
+          " 자기 자신을 생각해」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1328,
+            "id": 0,
+            "before": [
+              144,
+              10,
+              156,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

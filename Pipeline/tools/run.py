@@ -44,7 +44,8 @@ def main():
     cli.add_argument("--project", type=Path, default=ROOT.parent)
     commands = cli.add_subparsers(dest="command", required=True)
     commands.add_parser("opening", help="compare the original and patched opening bytecode")
-    commands.add_parser("current", help="rebuild the single playable revision from the edit tree")
+    current = commands.add_parser("current", help="build the single playable revision from the edit tree")
+    current.add_argument("--full", action="store_true", help="rebuild all assets from the original discs")
     raw_asset = commands.add_parser("extract-original", help="extract an unmodified file at its disc path")
     raw_asset.add_argument("asset")
     raw_asset.add_argument("--disc", choices=(1, 2, 3), type=int, default=1)
@@ -143,7 +144,7 @@ def main():
         elif args.command == "current":
             from build.current import build
 
-            print(build(project))
+            print(build(project, full=args.full))
         elif args.command == "extract-original":
             from build.current import extract_original
 

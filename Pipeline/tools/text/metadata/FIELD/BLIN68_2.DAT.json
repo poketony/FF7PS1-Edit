@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 0,
@@ -14,7 +14,64 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3275,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3275,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3275,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -24,12 +81,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "神羅ビル・68階",
-      "baseline": "신라빌딩ㆍ68층",
+      "baseline": "신라 빌딩 · 68층",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 5,
@@ -39,7 +96,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 39 3B FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3B FC 37"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3B FC 37",
+        "rewrite_runs": [
+          "신라 빌딩 · 68층"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +107,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "『てきのわざ』のマテリアを手にいれた!",
-      "baseline": "『적의 기술』마테리아를 손에 넣었다!",
+      "baseline": "『적의 기술』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 15,
@@ -62,7 +122,63 @@
           3
         ],
         "japanese_hex": "B0 65 4D 7B 97 15 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 65 7B E4 71 FB 61 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 65 7B E4 71 FB 61 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『적의 기술』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3256,
+            "id": 0,
+            "before": [
+              41,
+              10,
+              221,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3256,
+            "id": 0,
+            "before": [
+              41,
+              10,
+              221,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3256,
+            "id": 0,
+            "before": [
+              41,
+              10,
+              221,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -70,12 +186,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "{CYAN}【メニューボタン】{WHITE}でメニューをひらく\n{CYAN}【キャンセルボタン】{WHITE}でパーティチェンジ\n{CYAN}【決定ボタン】{WHITE}で終了",
-      "baseline": "{CYAN}【메뉴버튼】{WHITE}으로 메뉴를 연다\n{CYAN}【취소버튼】{WHITE}으로 파티 체인지\n{CYAN}【확인버튼】{WHITE}으로 종료",
+      "baseline": "{CYAN}【메뉴 버튼】{WHITE}으로 메뉴 열기\n{CYAN}【취소 버튼】{WHITE}으로 파티 변경\n{CYAN}【확인 버튼】{WHITE}으로 종료",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 31,
@@ -85,7 +201,15 @@
           3
         ],
         "japanese_hex": "FE D7 D7 82 74 A0 D0 08 5E 98 D8 FE D9 25 82 74 A0 D0 9B 43 87 4F E7 FE D7 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 25 29 D0 64 A6 60 AA 98 16 E7 FE D7 D7 FA 7F FA 80 08 5E 98 D8 FE D9 25 FB DA FB D4",
-        "patched_hex": "FE D7 FD CB 5D FA 5C 40 FC 6D FD CC FE D9 0B 8E E4 5D FA 5C 0D E4 CB 79 E7 FE D7 FD CB FC 34 73 40 FC 6D FD CC FE D9 0B 8E E4 08 07 E4 BD 8F 9B E7 FE D7 FD CB FC A2 8F 40 FC 6D FD CC FE D9 0B 8E E4 CC FA B1"
+        "patched_hex": "FE D7 FD CB 5D FA 5C 40 FC 6D FD CC FE D9 0B 8E E4 5D FA 5C 0D E4 CB 79 E7 FE D7 FD CB FC 34 73 40 FC 6D FD CC FE D9 0B 8E E4 08 07 E4 BD 8F 9B E7 FE D7 FD CB FC A2 8F 40 FC 6D FD CC FE D9 0B 8E E4 CC FA B1",
+        "rewrite_runs": [
+          "【메뉴 버튼】",
+          "으로 메뉴 열기",
+          "【취소 버튼】",
+          "으로 파티 변경",
+          "【확인 버튼】",
+          "으로 종료"
+        ]
       },
       "parts": [
         "{CYAN}",
@@ -103,12 +227,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "133": {
       "japanese": "{CLOUD}\n「何をする気だ!」",
-      "baseline": "{CLOUD}\n「뭘 할 생각이냐!」",
+      "baseline": "{CLOUD}\n「뭘 하려는 거야!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 133,
@@ -118,7 +242,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB 27 9B 59 8B FA 3A 1F AE DE",
-        "patched_hex": "EA E7 DD FB 12 E4 04 E4 2B 14 6C FB 3A AE DE"
+        "patched_hex": "EA E7 DD FB 12 E4 04 E4 2B 14 6C FB 3A AE DE",
+        "rewrite_runs": [
+          "「뭘 하려는 거야!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -126,12 +253,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "134": {
       "japanese": "宝条\n「滅びゆく種族に愛の手を……\n どちらも絶滅まぢかだ」",
-      "baseline": "호조\n「사라져가는 종에게 도움의 손길을……\n 두 종 모두 멸종의 위기에 처해있다」",
+      "baseline": "호조\n「사라져 가는 종족에게 사랑의 손길을……\n 둘 다 멸종 직전이거든」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 134,
@@ -141,7 +268,65 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD FA 60 03 93 4F FB 30 FB B6 75 FE 6C 7B FA 72 9B D2 D2 E7 3F 27 61 87 85 FC 1E FA 60 7D 21 4B 1F DE",
-        "patched_hex": "AB C4 E7 DD 6D A8 FB D8 13 31 E4 CC 6E 1B E4 45 FB B4 7B E4 FB 5A FA 31 8B D2 D2 E7 3F 49 E4 CC E4 5E 49 E4 FB 07 CC 7B E4 6A 71 6E E4 FC 20 01 91 79 DE"
+        "patched_hex": "AB C4 E7 DD 6D A8 FB D8 13 31 E4 CC 6E 1B E4 45 FB B4 7B E4 FB 5A FA 31 8B D2 D2 E7 3F 49 E4 CC E4 5E 49 E4 FB 07 CC 7B E4 6A 71 6E E4 FC 20 01 91 79 DE",
+        "rewrite_runs": [
+          "호조",
+          "「사라져 가는 종족에게 사랑의 손길을……",
+          " 둘 다 멸종 직전이거든」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3002,
+            "id": 3,
+            "before": [
+              80,
+              155,
+              227,
+              57
+            ],
+            "after": [
+              244,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3002,
+            "id": 3,
+            "before": [
+              80,
+              155,
+              227,
+              57
+            ],
+            "after": [
+              244,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3002,
+            "id": 3,
+            "before": [
+              80,
+              155,
+              227,
+              57
+            ],
+            "after": [
+              244,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -153,12 +338,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "135": {
       "japanese": "宝条\n「私が手を貸さないと\n この種の生物は滅んでしまうからな」",
-      "baseline": "호조\n「내가 도와주지 않으면\n 이 생물들은 사라질 테니 말야」",
+      "baseline": "호조\n「내가 손을 써 주지 않으면\n 이런 생물은 사라지고 말 테니까」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 135,
@@ -168,7 +353,12 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD FC B5 0B FA 72 9B FD 28 55 73 6D 67 E7 3F 53 7B FB 30 7B FA 15 FA 73 41 FA 60 99 25 57 7D 69 4B 87 73 DE",
-        "patched_hex": "AB C4 E7 DD 6F 13 E4 45 84 9A 9B E4 7C 0B 59 E7 3F 6C E4 2B FB 10 4B 8A E4 6D A8 FC 0B E4 A3 32 E4 26 7F DE"
+        "patched_hex": "AB C4 E7 DD 6F 13 E4 45 84 9A 9B E4 7C 0B 59 E7 3F 6C E4 2B FB 10 4B 8A E4 6D A8 FC 0B E4 A3 32 E4 26 7F DE",
+        "rewrite_runs": [
+          "호조",
+          "「내가 손을 써 주지 않으면",
+          " 이런 생물은 사라지고 말 테니까」"
+        ]
       },
       "parts": [
         "",
@@ -180,12 +370,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "136": {
       "japanese": "{TIFA}\n「……生物? ひどいわ!\n {AERITH}は人間なのよ!」",
-      "baseline": "{TIFA}\n「……생물이라고? 너무해!\n {AERITH}는 사람이라고!」",
+      "baseline": "{TIFA}\n「……생물이라니? 너무하잖아!\n {AERITH}는 사람이야!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 136,
@@ -195,7 +385,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 FA 15 FA 73 AF 3F 43 27 6D 97 AE E7 3F ED 41 FB 91 FB 1D 73 7B 95 AE DE",
-        "patched_hex": "EC E7 DD D2 D2 2B FB 10 6C A8 1E AF E4 2D 80 01 AE E7 3F ED 31 E4 6D A1 6C A8 1E AE DE"
+        "patched_hex": "EC E7 DD D2 D2 2B FB 10 6C A8 1E AF E4 2D 80 01 AE E7 3F ED 31 E4 6D A1 6C A8 1E AE DE",
+        "rewrite_runs": [
+          "「……생물이라니? 너무하잖아!",
+          " ",
+          "는 사람이야!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -207,12 +402,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "137": {
       "japanese": "{BARRET}\n「許せねえ!」",
-      "baseline": "{BARRET}\n「용서할 수 없어!」",
+      "baseline": "{BARRET}\n「용서 못 해!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 137,
@@ -222,7 +417,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD FC BB 5B 79 6F AE DE",
-        "patched_hex": "EB E7 DD FB B1 54 04 E4 BB E4 30 09 AE DE"
+        "patched_hex": "EB E7 DD FB B1 54 04 E4 BB E4 30 09 AE DE",
+        "rewrite_runs": [
+          "「용서 못 해!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -230,12 +428,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "138-D1": {
       "japanese": "{AERITH}\n「{CLOUD}、助けて!」",
-      "baseline": "{AERITH}\n「{CLOUD},구해줘!」",
+      "baseline": "{AERITH}\n「{CLOUD}, 도와줘!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 138,
@@ -243,7 +441,11 @@
           1
         ],
         "japanese_hex": "ED E7 DD EA 3D FC BD 51 65 AE DE",
-        "patched_hex": "ED E7 DD EA 3D 22 01 FC 02 AE DE"
+        "patched_hex": "ED E7 DD EA 3D 22 01 FC 02 AE DE",
+        "rewrite_runs": [
+          "「",
+          ", 도와줘!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -253,12 +455,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "139": {
       "japanese": "{CLOUD}\n「{BARRET}!\n 何とかならないのか?」",
-      "baseline": "{CLOUD}\n「{BARRET}!\n 어떻게 안되겠나?」",
+      "baseline": "{CLOUD}\n「{BARRET}!\n 어떻게 좀 해 볼 수 없어?」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 139,
@@ -268,7 +470,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD EB AE E7 3F FB 27 67 4B 73 87 73 6D 7B 4B AF DE",
-        "patched_hex": "EA E7 DD EB AE E7 3F 09 FA 8C 1B E4 8D 47 1D 28 AF DE"
+        "patched_hex": "EA E7 DD EB AE E7 3F 09 FA 8C 1B E4 8D 47 1D 28 AF DE",
+        "rewrite_runs": [
+          "「",
+          "!",
+          " 어떻게 좀 해 볼 수 없어?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1325,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              149,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1325,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              149,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1325,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              149,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -280,12 +540,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "140": {
       "japanese": "{BARRET}\n「ええい!!\n さがってろ!」",
-      "baseline": "{BARRET}\n「에에이!!\n 물러나!」",
+      "baseline": "{BARRET}\n「에잇!!\n 물러서 있어!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 140,
@@ -295,7 +555,64 @@
           3
         ],
         "japanese_hex": "EB E7 DD 6F 6F 6D AE AE E7 3F 55 0B 9D 65 8F AE DE",
-        "patched_hex": "EB E7 DD 6E 6E 6C AE AE E7 3F FB 10 50 28 AE DE"
+        "patched_hex": "EB E7 DD 6E 6E 6C AE AE E7 3F FB 10 50 28 AE DE",
+        "rewrite_runs": [
+          "「에잇!!",
+          " 물러서 있어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1787,
+            "id": 2,
+            "before": [
+              80,
+              10,
+              98,
+              57
+            ],
+            "after": [
+              110,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1787,
+            "id": 2,
+            "before": [
+              80,
+              10,
+              98,
+              57
+            ],
+            "after": [
+              110,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1787,
+            "id": 2,
+            "before": [
+              80,
+              10,
+              98,
+              57
+            ],
+            "after": [
+              110,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -305,7 +622,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "141": {
@@ -320,7 +637,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 91 83 8F AE AE DE",
-        "patched_hex": "AB C4 E7 DD 24 5C FA 7B AE AE DE"
+        "patched_hex": "AB C4 E7 DD 24 5C FA 7B AE AE DE",
+        "rewrite_runs": [
+          "호조",
+          "「그만둬!!」"
+        ]
       },
       "parts": [
         "",
@@ -330,12 +651,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "142": {
       "japanese": "宝条\n「な、なんということだ。\n 大事なサンプルが……」",
-      "baseline": "호조\n「이,이 무슨……\n 소중한 샘플이……」",
+      "baseline": "호조\n「이, 이럴 수가.\n 귀한 샘플이……」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 142,
@@ -345,7 +666,12 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 73 3D 73 99 67 6D 69 53 67 1F 3E E7 3F FA 09 FB 2D 73 54 98 2D 8A 0B D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD 6C 3D 6C E4 80 FB 6D D2 D2 E7 3F 73 FA C4 A6 E4 FB 4E 7D 6C D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD 6C 3D 6C E4 80 FB 6D D2 D2 E7 3F 73 FA C4 A6 E4 FB 4E 7D 6C D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「이, 이럴 수가.",
+          " 귀한 샘플이……」"
+        ]
       },
       "parts": [
         "",
@@ -357,12 +683,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "144": {
       "japanese": "宝条\n「今度はこんなハンパな奴ではないぞ。\n もっと凶暴なサンプルだ!」",
-      "baseline": "호조\n「이번엔 이런 시시한게 아니야.\n 좀 더 흉폭한 샘플이지!」",
+      "baseline": "호조\n「이번 놈은 저런 어중간한 것과는 달라.\n 훨씬 사나운 샘플이지!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 144,
@@ -372,7 +698,65 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD FB 92 FE 8A 41 53 99 73 40 98 29 73 FE 46 25 41 73 6D 1D 3E E7 3F 85 9D 67 FA 29 FB 9B 73 54 98 2D 8A 1F AE DE",
-        "patched_hex": "AB C4 E7 DD 6C B1 FB 98 E4 6C 51 E4 B0 B0 A6 1B E4 7A 32 7F 3E E7 3F FB DE E4 55 E4 86 FC 7F A6 E4 FB 4E 7D 6C 9B AE DE"
+        "patched_hex": "AB C4 E7 DD 6C B1 FB 98 E4 6C 51 E4 B0 B0 A6 1B E4 7A 32 7F 3E E7 3F FB DE E4 55 E4 86 FC 7F A6 E4 FB 4E 7D 6C 9B AE DE",
+        "rewrite_runs": [
+          "호조",
+          "「이번 놈은 저런 어중간한 것과는 달라.",
+          " 훨씬 사나운 샘플이지!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3167,
+            "id": 3,
+            "before": [
+              10,
+              160,
+              227,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3167,
+            "id": 3,
+            "before": [
+              10,
+              160,
+              227,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3167,
+            "id": 3,
+            "before": [
+              10,
+              160,
+              227,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -384,12 +768,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "145": {
       "japanese": "{CLOUD}\n「今のうちに{AERITH}を!」",
-      "baseline": "{CLOUD}\n「이 틈에 {AERITH}를!」",
+      "baseline": "{CLOUD}\n「지금이야, {AERITH}를!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 145,
@@ -399,7 +783,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB 92 7B 69 61 75 ED 9B AE DE",
-        "patched_hex": "EA E7 DD 6C E4 FC 6F 6E E4 ED 0D AE DE"
+        "patched_hex": "EA E7 DD 6C E4 FC 6F 6E E4 ED 0D AE DE",
+        "rewrite_runs": [
+          "「지금이야, ",
+          "를!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1352,
+            "id": 0,
+            "before": [
+              10,
+              20,
+              189,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1352,
+            "id": 0,
+            "before": [
+              10,
+              20,
+              189,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1352,
+            "id": 0,
+            "before": [
+              10,
+              20,
+              189,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -409,12 +850,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "146": {
       "japanese": "{AERITH}\n「ありがと、{CLOUD}」",
-      "baseline": "{AERITH}\n「고마워,{CLOUD}」",
+      "baseline": "{AERITH}\n「고마워, {CLOUD}」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 146,
@@ -424,7 +865,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 89 0B 67 3D EA DE",
-        "patched_hex": "ED E7 DD 1E 5A FB B7 3D EA DE"
+        "patched_hex": "ED E7 DD 1E 5A FB B7 3D EA DE",
+        "rewrite_runs": [
+          "「고마워, ",
+          "」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -434,7 +879,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "147": {
@@ -449,7 +894,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 27 69 57 5F 7B AF 3F EA D2 D2 DE",
-        "patched_hex": "EC E7 DD FB AD E4 24 4F AF E4 EA D2 D2 DE"
+        "patched_hex": "EC E7 DD FB AD E4 24 4F AF E4 EA D2 D2 DE",
+        "rewrite_runs": [
+          "「왜 그래? ",
+          "……」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -459,12 +908,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "148": {
       "japanese": "{CLOUD}\n「……エレベーターが動いている」",
-      "baseline": "{CLOUD}\n「……엘리베이터가 움직이고 있다」",
+      "baseline": "{CLOUD}\n「……엘리베이터가 움직이고 있어」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 148,
@@ -474,7 +923,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 6E 8C 06 D0 5E D0 0B FA 44 6D 65 6D 8B DE",
-        "patched_hex": "EA E7 DD D2 D2 FB 99 88 D8 6C D9 13 E4 FB B4 9C 6C 1E E4 91 79 DE"
+        "patched_hex": "EA E7 DD D2 D2 FB 99 88 D8 6C D9 13 E4 FB B4 9C 6C 1E E4 91 79 DE",
+        "rewrite_runs": [
+          "「……엘리베이터가 움직이고 있어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1460,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              208,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1460,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              208,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1460,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              208,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -482,12 +987,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "151": {
       "japanese": "{TIFA}\n「しゃべった!?」",
-      "baseline": "{TIFA}\n「말했어!?」",
+      "baseline": "{TIFA}\n「말을 하잖아!?」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 151,
@@ -497,7 +1002,63 @@
           3
         ],
         "japanese_hex": "EC E7 DD 57 9F 07 9D 5F AE AF DE",
-        "patched_hex": "EC E7 DD 26 0E 09 AE AF DE"
+        "patched_hex": "EC E7 DD 26 0E 09 AE AF DE",
+        "rewrite_runs": [
+          "「말을 하잖아!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2173,
+            "id": 1,
+            "before": [
+              200,
+              10,
+              106,
+              41
+            ],
+            "after": [
+              116,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2173,
+            "id": 1,
+            "before": [
+              200,
+              10,
+              106,
+              41
+            ],
+            "after": [
+              116,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2173,
+            "id": 1,
+            "before": [
+              200,
+              10,
+              106,
+              41
+            ],
+            "after": [
+              116,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -505,12 +1066,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "152": {
       "japanese": "「あとでいくらでも\n しゃべってやるよ、おじょうさん」",
-      "baseline": "「나중에 얼마든지 말해주지,\n 아가씨」",
+      "baseline": "「나중에 얼마든지\n 얘기해 주겠네, 아가씨」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 152,
@@ -520,7 +1081,11 @@
           3
         ],
         "japanese_hex": "DD 6B 67 25 6D 4F 87 25 85 E7 3F 57 9F 07 9D 65 91 8B 95 3D 71 17 A3 69 55 99 DE",
-        "patched_hex": "DD 28 FA C4 6E E4 FB 92 5A 4A 9B E4 26 01 9A 9B 3D E7 3F 7A 13 FB 7E DE"
+        "patched_hex": "DD 28 FA C4 6E E4 FB 92 5A 4A 9B E4 26 01 9A 9B 3D E7 3F 7A 13 FB 7E DE",
+        "rewrite_runs": [
+          "「나중에 얼마든지",
+          " 얘기해 주겠네, 아가씨」"
+        ]
       },
       "parts": [
         "",
@@ -530,12 +1095,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "153": {
       "japanese": "{CLOUD}\n「あの化け物は俺たちがかたづける」{NEW}\n「誰か{AERITH}を安全な所へ……」\n    {TIFA}、頼んだぞ!\n    {BARRET}、頼む!",
-      "baseline": "{CLOUD}\n「저건 우리가 처리하지」{NEW}\n「누군가 {AERITH}를 안전한 곳으로……」\n    {TIFA},부탁해!\n    {BARRET},부탁한다!",
+      "baseline": "{CLOUD}\n「저 괴물은 우리가 처리한다」{NEW}\n「누가 {AERITH}를 안전한 곳으로……」\n    {TIFA}, 부탁할게!\n    {BARRET}, 맡아 줘!",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 153,
@@ -545,7 +1110,69 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 7B FA 7B 51 FA 73 41 FC B1 5F 61 0B 4B 5F 23 51 8B DE E8 DD FB 94 4B ED 9B FB 00 FA 92 73 FB 1B 47 D2 D2 DE E7 3F 3F 3F 3F EC 3D FD 09 99 1F 1D AE E7 3F 3F 3F 3F EB 3D FD 09 81 AE",
-        "patched_hex": "EA E7 DD 94 19 E4 68 88 13 E4 FC 20 88 A5 9B DE E8 DD FA 58 23 13 E4 ED 0D E4 8D 95 A6 E4 FA 1D 0B 8E D2 D2 DE E7 3F 3F 3F 3F EC 3D 69 FC 56 01 AE E7 3F 3F 3F 3F EB 3D 69 FC 56 A6 79 AE"
+        "patched_hex": "EA E7 DD 94 19 E4 68 88 13 E4 FC 20 88 A5 9B DE E8 DD FA 58 23 13 E4 ED 0D E4 8D 95 A6 E4 FA 1D 0B 8E D2 D2 DE E7 3F 3F 3F 3F EC 3D 69 FC 56 01 AE E7 3F 3F 3F 3F EB 3D 69 FC 56 A6 79 AE",
+        "rewrite_runs": [
+          "「저 괴물은 우리가 처리한다」",
+          "「누가 ",
+          "를 안전한 곳으로……」",
+          "    ",
+          ", 부탁할게!",
+          "    ",
+          ", 맡아 줘!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1502,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              240,
+              57
+            ],
+            "after": [
+              257,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1502,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              240,
+              57
+            ],
+            "after": [
+              257,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1502,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              240,
+              57
+            ],
+            "after": [
+              257,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -565,12 +1192,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "154": {
       "japanese": "{CLOUD}\n「おまえの名前は?」",
-      "baseline": "{CLOUD}\n「이름이 뭐지?」",
+      "baseline": "{CLOUD}\n「네 이름이 뭐지?」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 154,
@@ -580,7 +1207,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 71 7D 6F 7B FB DD FA 83 41 AF DE",
-        "patched_hex": "EA E7 DD 6C FA BA 6C E4 61 9B AF DE"
+        "patched_hex": "EA E7 DD 6C FA BA 6C E4 61 9B AF DE",
+        "rewrite_runs": [
+          "「네 이름이 뭐지?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -588,12 +1218,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "156": {
       "japanese": "{CLOUD}\n「さあ、かかってこい!」",
-      "baseline": "{CLOUD}\n「자,간다!」",
+      "baseline": "{CLOUD}\n「자, 덤벼 봐!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 156,
@@ -603,7 +1233,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 55 6B 3D 4B 4B 9D 65 53 6D AE DE",
-        "patched_hex": "EA E7 DD 92 3D 15 79 AE DE"
+        "patched_hex": "EA E7 DD 92 3D 15 79 AE DE",
+        "rewrite_runs": [
+          "「자, 덤벼 봐!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -611,12 +1244,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "160": {
       "japanese": "{CLOUD}\n「{AERITH}、だいじょうぶか?」",
-      "baseline": "{CLOUD}\n「{AERITH},괜찮나?」",
+      "baseline": "{CLOUD}\n「{AERITH}, 괜찮아?」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 160,
@@ -626,7 +1259,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD ED 3D 1F 6D 17 A3 69 05 4B AF DE",
-        "patched_hex": "EA E7 DD ED 3D FA 21 FD 0E 28 AF DE"
+        "patched_hex": "EA E7 DD ED 3D FA 21 FD 0E 28 AF DE",
+        "rewrite_runs": [
+          "「",
+          ", 괜찮아?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -636,12 +1273,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "161": {
       "japanese": "{TIFA}\n「だいじょうぶみたいよ。\n ……いろんな意味でね」",
-      "baseline": "{TIFA}\n「괜찮은 거 같아.\n ……여러 의미로 말이지」",
+      "baseline": "{TIFA}\n「괜찮은 것 같아.\n ……여러 가지로 말이야」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 161,
@@ -651,7 +1288,64 @@
           3
         ],
         "japanese_hex": "EC E7 DD 1F 6D 17 A3 69 05 7F 5F 6D 95 3E E7 3F D2 D2 6D 8F 99 73 FC 81 FB 88 25 79 DE",
-        "patched_hex": "EC E7 DD FA 21 FD 0E 8A E4 18 E4 17 7A 3E E7 3F D2 D2 82 50 E4 7B 62 8E E4 26 6C 9B DE"
+        "patched_hex": "EC E7 DD FA 21 FD 0E 8A E4 18 E4 17 7A 3E E7 3F D2 D2 82 50 E4 7B 62 8E E4 26 6C 9B DE",
+        "rewrite_runs": [
+          "「괜찮은 것 같아.",
+          " ……여러 가지로 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1698,
+            "id": 0,
+            "before": [
+              50,
+              155,
+              166,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1698,
+            "id": 0,
+            "before": [
+              50,
+              155,
+              166,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1698,
+            "id": 0,
+            "before": [
+              50,
+              155,
+              166,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -661,12 +1355,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "162": {
       "japanese": "{RED XIII}\n「……私にも選ぶ権利がある。\n 二本足は好みじゃない」",
-      "baseline": "{RED XIII}\n「……나에게도 선택할 권리가 있다.\n 다리 두개는 취향이 아냐」",
+      "baseline": "{RED XIII}\n「……나한테도 고를 권리는 있어.\n 두 발로 걷는 쪽은 취향이 아니거든」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 162,
@@ -676,7 +1370,64 @@
           3
         ],
         "japanese_hex": "EE E7 DD D2 D2 FC B5 75 85 FC 04 05 FD 67 FD 4A 0B 6B 8B 3E E7 3F FD CD FB AA FB BA 41 FC 94 7F 17 9F 73 6D DE",
-        "patched_hex": "EE E7 DD D2 D2 28 6E 1B 45 E4 FB 50 FC 5C 04 E4 FD 05 88 13 E4 91 79 3E E7 3F 79 88 E4 49 FC C0 31 E4 FC 34 FC 92 6C E4 7A FB 3A DE"
+        "patched_hex": "EE E7 DD D2 D2 28 6E 1B 45 E4 FB 50 FC 5C 04 E4 FD 05 88 13 E4 91 79 3E E7 3F 79 88 E4 49 FC C0 31 E4 FC 34 FC 92 6C E4 7A FB 3A DE",
+        "rewrite_runs": [
+          "「……나한테도 고를 권리는 있어.",
+          " 두 발로 걷는 쪽은 취향이 아니거든」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2800,
+            "id": 3,
+            "before": [
+              100,
+              132,
+              218,
+              57
+            ],
+            "after": [
+              228,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2800,
+            "id": 3,
+            "before": [
+              100,
+              132,
+              218,
+              57
+            ],
+            "after": [
+              228,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2800,
+            "id": 3,
+            "before": [
+              100,
+              132,
+              218,
+              57
+            ],
+            "after": [
+              228,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -686,12 +1437,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "163": {
       "japanese": "{BARRET}\n「おまえ、なんだ?」",
-      "baseline": "{BARRET}\n「넌 뭐야?」",
+      "baseline": "{BARRET}\n「넌 대체 뭐냐?」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 163,
@@ -701,7 +1452,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 7D 6F 3D 73 99 1F AF DE",
-        "patched_hex": "EB E7 DD FA 4D E4 61 7F AF DE"
+        "patched_hex": "EB E7 DD FA 4D E4 61 7F AF DE",
+        "rewrite_runs": [
+          "「넌 대체 뭐냐?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -709,12 +1463,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "164-D1": {
       "japanese": "{RED XIII}\n「興味深い問いだ。\n しかし、その問いは答え難いな。\n 私は見てのとおり、こういう存在だ」",
-      "baseline": "{RED XIII}\n「흥미로운 질문이군.\n 하지만,그 질문에 답하긴 어렵다.\n 보는 바와 같이,이런 존재지」",
+      "baseline": "{RED XIII}\n「흥미로운 질문이군.\n 하지만 뭐라고 답하기는 어렵네.\n 보다시피 난 이렇게 생겼어」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 164,
@@ -722,7 +1476,12 @@
           1
         ],
         "japanese_hex": "EE E7 DD FA 9D FB 88 FD 5A 6D FC BF 6D 1F 3E E7 3F 57 4B 57 3D 5D 7B FC BF 6D 41 FD 13 6F FD 2D 6D 73 3E E7 3F FC B5 41 FB CF 65 7B 67 71 89 3D 53 69 6D 69 FE 0D FD 72 1F DE",
-        "patched_hex": "EE E7 DD FC B5 62 8E FC AE E4 FC 0B 60 6C 23 3E E7 3F A5 9B 5C 3D 24 E4 FC 0B 60 6E E4 FA 69 A5 FA 30 E4 09 FA A6 79 3E E7 3F 67 31 E4 A7 84 E4 17 6C 3D 6C 51 E4 FB DD FB CE 9B DE"
+        "patched_hex": "EE E7 DD FC B5 62 8E FC AE E4 FC 0B 60 6C 23 3E E7 3F A5 9B 5C 3D 24 E4 FC 0B 60 6E E4 FA 69 A5 FA 30 E4 09 FA A6 79 3E E7 3F 67 31 E4 A7 84 E4 17 6C 3D 6C 51 E4 FB DD FB CE 9B DE",
+        "rewrite_runs": [
+          "「흥미로운 질문이군.",
+          " 하지만 뭐라고 답하기는 어렵네.",
+          " 보다시피 난 이렇게 생겼어」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -734,12 +1493,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "165": {
       "japanese": "{RED XIII}\n「……いろいろ質問もあるだろうが\n とりあえずここから出ようか。\n 道案内くらいなら付きあってやる」",
-      "baseline": "{RED XIII}\n「……그외에도 물어볼 건 많겠지만\n 일단은 여기서 나가지.\n 길안내 정도라면 어울려 주겠어」",
+      "baseline": "{RED XIII}\n「……궁금한 게 많겠지만\n 우선은 여기서 나갈까.\n 길 안내 정도는 해 주지」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 165,
@@ -749,7 +1508,12 @@
           3
         ],
         "japanese_hex": "EE E7 DD D2 D2 6D 8F 6D 8F FA BC FC BF 85 6B 8B 1F 8F 69 0B E7 3F 67 89 6B 6F 19 53 53 4B 87 FA 6F 95 69 4B 3E E7 3F FC 16 FC 7B FB AD 4F 87 6D 73 87 FA 78 4D 6B 9D 65 91 8B DE",
-        "patched_hex": "EE E7 DD D2 D2 24 FB AE 6E 45 E4 FB 10 09 FB 32 E4 19 E4 FA C3 1D 9B 5C E7 3F 90 FA 65 8A E4 82 71 54 E4 28 13 9B 3E E7 3F FA 31 8D 6F E4 96 45 A8 59 E4 09 FB B3 70 E4 9A 1D 09 DE"
+        "patched_hex": "EE E7 DD D2 D2 24 FB AE 6E 45 E4 FB 10 09 FB 32 E4 19 E4 FA C3 1D 9B 5C E7 3F 90 FA 65 8A E4 82 71 54 E4 28 13 9B 3E E7 3F FA 31 8D 6F E4 96 45 A8 59 E4 09 FB B3 70 E4 9A 1D 09 DE",
+        "rewrite_runs": [
+          "「……궁금한 게 많겠지만",
+          " 우선은 여기서 나갈까.",
+          " 길 안내 정도는 해 주지」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -761,12 +1525,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "166": {
       "japanese": "{AERITH}\n「{CLOUD}……\n やっぱり、来てくれたのね」",
-      "baseline": "{AERITH}\n「{CLOUD}……\n 역시,와줬구나」",
+      "baseline": "{AERITH}\n「{CLOUD}……\n 역시 와 줬구나」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 166,
@@ -776,7 +1540,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA D2 D2 E7 3F 91 9D 2A 89 3D FC 87 65 4F 8D 5F 7B 79 DE",
-        "patched_hex": "ED E7 DD EA D2 D2 E7 3F FB 9A B0 3D 84 FD 8C 22 28 DE"
+        "patched_hex": "ED E7 DD EA D2 D2 E7 3F FB 9A B0 3D 84 FD 8C 22 28 DE",
+        "rewrite_runs": [
+          "「",
+          "……",
+          " 역시 와 줬구나」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -788,12 +1557,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "168": {
       "japanese": "{RED XIII}\n「さっきは失礼したな。\n 宝条を油断させるために演技を\n したつもりだったが……」",
-      "baseline": "{RED XIII}\n「방금은 미안했군.\n 호조를 방심시키기 위해선 연기가\n 필요했었다……」",
+      "baseline": "{RED XIII}\n「아까는 실례했네.\n 호조를 방심하게 만들려고\n 연기를 한 건데……」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 168,
@@ -803,7 +1572,12 @@
           3
         ],
         "japanese_hex": "EE E7 DD 55 9D 4D 41 FC 60 FC A8 57 5F 73 3E E7 3F FB C9 FB CA 9B FE 0A FE 07 55 5B 8B 5F 83 75 FD 43 FA 02 9B E7 3F 57 5F 63 85 89 1F 9D 5F 0B D2 D2 DE",
-        "patched_hex": "EE E7 DD FB 20 25 8A E4 62 8D 0E 23 3E E7 3F AB C4 0D E4 FB 20 FB 73 B0 FC 53 71 E4 6A 01 FB 50 E4 CB 71 13 E7 3F FC 8A 85 0E 81 79 D2 D2 DE"
+        "patched_hex": "EE E7 DD FB 20 25 8A E4 62 8D 0E 23 3E E7 3F AB C4 0D E4 FB 20 FB 73 B0 FC 53 71 E4 6A 01 FB 50 E4 CB 71 13 E7 3F FC 8A 85 0E 81 79 D2 D2 DE",
+        "rewrite_runs": [
+          "「아까는 실례했네.",
+          " 호조를 방심하게 만들려고",
+          " 연기를 한 건데……」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -815,12 +1589,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "171": {
       "japanese": "{BARRET}\n「さあ、{AERITH}を助ければ\n もうこんなビルには用はない!\n さっさと出ちまおうぜ」",
-      "baseline": "{BARRET}\n「자,{AERITH}를 구했으니\n 더이상 이런 빌딩엔 볼일 없다고!\n 얼른 빠져나가지!」",
+      "baseline": "{BARRET}\n「자, {AERITH}도 구했겠다.\n 이제 이런 빌딩에 볼일은 없어!\n 얼른 빠져나가자고」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 171,
@@ -830,7 +1604,13 @@
           3
         ],
         "japanese_hex": "EB E7 DD 55 6B 3D ED 9B FC BD 51 8D 01 E7 3F 85 69 53 99 73 02 8A 75 41 FC 8C 41 73 6D AE E7 3F 55 9D 55 67 FA 6F 61 7D 71 69 1B DE",
-        "patched_hex": "EB E7 DD 92 3D ED 0D E4 22 0E 0B 32 E7 3F 55 6C 0A E4 6C 51 E4 FB 41 FA 84 FB 98 E4 FB 32 90 E4 30 79 1E AE E7 3F FB 92 FA B9 E4 FB 46 FB D8 28 13 9B AE DE"
+        "patched_hex": "EB E7 DD 92 3D ED 0D E4 22 0E 0B 32 E7 3F 55 6C 0A E4 6C 51 E4 FB 41 FA 84 FB 98 E4 FB 32 90 E4 30 79 1E AE E7 3F FB 92 FA B9 E4 FB 46 FB D8 28 13 9B AE DE",
+        "rewrite_runs": [
+          "「자, ",
+          "도 구했겠다.",
+          " 이제 이런 빌딩에 볼일은 없어!",
+          " 얼른 빠져나가자고」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -844,12 +1624,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "172": {
       "japanese": "{CLOUD}\n「5人で行動していたら目立つ。\n 二手に別れよう」",
-      "baseline": "{CLOUD}\n「모두 같이 몰려다니면 눈에 띈다.\n 2팀으로 나누지」",
+      "baseline": "{CLOUD}\n「다섯 명이 몰려다니면 눈에 띄어.\n 두 팀으로 나뉘자」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 172,
@@ -859,7 +1639,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD 38 FB 91 25 FA 7E FA 44 57 65 6D 5F 87 FA C2 FC AF 63 3E E7 3F FD CD FA 72 75 FC 89 8D 95 69 DE",
-        "patched_hex": "EA E7 DD 5E 49 E4 17 6C E4 FB 0B 70 79 32 59 E4 FA 59 6E E4 FE 4C 79 3E E7 3F 35 FC 71 0B 8E E4 28 FA 58 9B DE"
+        "patched_hex": "EA E7 DD 5E 49 E4 17 6C E4 FB 0B 70 79 32 59 E4 FA 59 6E E4 FE 4C 79 3E E7 3F 35 FC 71 0B 8E E4 28 FA 58 9B DE",
+        "rewrite_runs": [
+          "「다섯 명이 몰려다니면 눈에 띄어.",
+          " 두 팀으로 나뉘자」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1992,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              203,
+              57
+            ],
+            "after": [
+              206,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1992,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              203,
+              57
+            ],
+            "after": [
+              206,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1992,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              203,
+              57
+            ],
+            "after": [
+              206,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -869,12 +1706,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "174": {
       "japanese": "{TIFA}\n「先に行くわよ!\n 集合は{CYAN}【66階エレベーター】{WHITE}よ」",
-      "baseline": "{TIFA}\n「먼저 가 있을게!\n 집합은 {CYAN}【66층 엘레베이터】{WHITE}야」",
+      "baseline": "{TIFA}\n「먼저 갈게!\n {CYAN}【66층 엘리베이터】{WHITE}에서 보자」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 174,
@@ -884,7 +1721,66 @@
           3
         ],
         "japanese_hex": "EC E7 DD FB 0B 75 FA 7E 4F 97 95 AE E7 3F FC 8A FA 4E 41 FE D7 D7 39 39 FB 15 6E 8C 06 D0 5E D0 D8 FE D9 95 DE",
-        "patched_hex": "EC E7 DD FA D0 94 E4 13 E4 91 8B 1B AE E7 3F FC 0D FC 8E 8A E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 7F DE"
+        "patched_hex": "EC E7 DD FA D0 94 E4 13 E4 91 8B 1B AE E7 3F FC 0D FC 8E 8A E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 7F DE",
+        "rewrite_runs": [
+          "「먼저 갈게!",
+          " ",
+          "【66층 엘리베이터】",
+          "에서 보자」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2225,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2225,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2225,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -898,12 +1794,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "176": {
       "japanese": "{RED XIII}\n「遅れるなよ。\n {CYAN}【エレベーター】{WHITE}の場所はわかっているな?\n {CYAN}【66階】{WHITE}だぞ」",
-      "baseline": "{RED XIII}\n「늦지 마라.\n {CYAN}【엘레베이터】{WHITE}의 장소는 알고 있겠지?\n {CYAN}【66층】{WHITE}이다」",
+      "baseline": "{RED XIII}\n「늦지 말게.\n {CYAN}【엘리베이터】{WHITE}가 어디 있는지는 알지?\n {CYAN}【66층】{WHITE}일세」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 176,
@@ -913,7 +1809,16 @@
           3
         ],
         "japanese_hex": "EE E7 DD FB 83 8D 8B 73 95 3E E7 3F FE D7 D7 6E 8C 06 D0 5E D0 D8 FE D9 7B FB 1A FB 1B 41 97 4B 9D 65 6D 8B 73 AF E7 3F FE D7 D7 39 39 FB 15 D8 FE D9 1F 1D DE",
-        "patched_hex": "EE E7 DD FD 34 9B E4 5A A8 3E E7 3F FE D7 FD CB FB 99 DC D8 6C D9 FD CC FE D9 7B E4 93 73 31 E4 E1 1E E4 91 1D 9B AF E7 3F FE D7 FD CB 39 39 FC 37 FD CC FE D9 6C 79 DE"
+        "patched_hex": "EE E7 DD FD 34 9B E4 5A A8 3E E7 3F FE D7 FD CB FB 99 DC D8 6C D9 FD CC FE D9 7B E4 93 73 31 E4 E1 1E E4 91 1D 9B AF E7 3F FE D7 FD CB 39 39 FC 37 FD CC FE D9 6C 79 DE",
+        "rewrite_runs": [
+          "「늦지 말게.",
+          " ",
+          "【엘리베이터】",
+          "가 어디 있는지는 알지?",
+          " ",
+          "【66층】",
+          "일세」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -933,12 +1838,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "138-D2-3": {
       "japanese": "{AERITH}\n「{CLOUD}、助けて!」",
-      "baseline": "{AERITH}\n「{CLOUD},살려줘!」",
+      "baseline": "{AERITH}\n「{CLOUD}, 도와줘!」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 138,
@@ -947,7 +1852,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA 3D FC BD 51 65 AE DE",
-        "patched_hex": "ED E7 DD EA 3D FB 49 70 FC 02 AE DE"
+        "patched_hex": "ED E7 DD EA 3D FB 49 70 FC 02 AE DE",
+        "rewrite_runs": [
+          "「",
+          ", 도와줘!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -957,12 +1866,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "164-D2-3": {
       "japanese": "{RED XIII}\n「興味深い問いだ。\n しかし、その問いは答え難いな。\n 私は見てのとおり、こういう存在だ」",
-      "baseline": "{RED XIII}\n「흥미로운 질문이다.\n 하지만,그 질문에 답하긴 어렵다.\n 보는 바와 같이,이런 존재다」",
+      "baseline": "{RED XIII}\n「흥미로운 질문이군.\n 하지만 뭐라고 답하기는 어렵네.\n 보다시피 난 이렇게 생겼어」",
       "seed": {
         "field": "BLIN68_2.DAT",
         "string_id": 164,
@@ -971,7 +1880,12 @@
           3
         ],
         "japanese_hex": "EE E7 DD FA 9D FB 88 FD 5A 6D FC BF 6D 1F 3E E7 3F 57 4B 57 3D 5D 7B FC BF 6D 41 FD 13 6F FD 2D 6D 73 3E E7 3F FC B5 41 FB CF 65 7B 67 71 89 3D 53 69 6D 69 FE 0D FD 72 1F DE",
-        "patched_hex": "EE E7 DD FC B5 62 8E FC AE E4 FC 0B 60 6C 79 3E E7 3F A5 9B 5C 3D 24 E4 FC 0B 60 6E E4 FA 69 A5 FA 30 E4 09 FA A6 79 3E E7 3F 67 31 E4 A7 84 E4 17 6C 3D 6C 51 E4 FB DD FB CE 79 DE"
+        "patched_hex": "EE E7 DD FC B5 62 8E FC AE E4 FC 0B 60 6C 79 3E E7 3F A5 9B 5C 3D 24 E4 FC 0B 60 6E E4 FA 69 A5 FA 30 E4 09 FA A6 79 3E E7 3F 67 31 E4 A7 84 E4 17 6C 3D 6C 51 E4 FB DD FB CE 79 DE",
+        "rewrite_runs": [
+          "「흥미로운 질문이군.",
+          " 하지만 뭐라고 답하기는 어렵네.",
+          " 보다시피 난 이렇게 생겼어」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -983,8 +1897,659 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "149-D1": {
+      "japanese": "{BARRET}\n「やばいな……\n はさみうちだぜ」",
+      "baseline": "{BARRET}\n「큰일 났군……\n 양쪽에서 덮치겠어」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 149,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EB E7 DD 91 01 6D 73 D2 D2 E7 3F 41 55 7F 69 61 1F 1B DE",
+        "patched_hex": "EB E7 DD 6A FC 96 A6 44 D2 D2 E7 3F FC 9C FA 1E 6C A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「큰일 났군……",
+          " 양쪽에서 덮치겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1916,
+            "id": 2,
+            "before": [
+              210,
+              160,
+              116,
+              57
+            ],
+            "after": [
+              139,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "149-D2": {
+      "japanese": "{BARRET}\n「やばいな……\n はさみうちだぜ」",
+      "baseline": "{BARRET}\n「큰일 났군……\n 양쪽에서 덮치겠어」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 149,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EB E7 DD 91 01 6D 73 D2 D2 E7 3F 41 55 7F 69 61 1F 1B DE",
+        "patched_hex": "EB E7 DD 6A FC 96 A6 44 D2 D2 E7 3F FC 9C FA 1E 6C A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「큰일 났군……",
+          " 양쪽에서 덮치겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1916,
+            "id": 2,
+            "before": [
+              210,
+              160,
+              116,
+              57
+            ],
+            "after": [
+              139,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "149-D3": {
+      "japanese": "{BARRET}\n「やばいな……\n はさみうちだぜ」",
+      "baseline": "{BARRET}\n「큰일 났군……\n 양쪽에서 덮치겠어」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 149,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EB E7 DD 91 01 6D 73 D2 D2 E7 3F 41 55 7F 69 61 1F 1B DE",
+        "patched_hex": "EB E7 DD 6A FC 96 A6 44 D2 D2 E7 3F FC 9C FA 1E 6C A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「큰일 났군……",
+          " 양쪽에서 덮치겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1916,
+            "id": 2,
+            "before": [
+              210,
+              160,
+              116,
+              57
+            ],
+            "after": [
+              139,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "150-D1": {
+      "japanese": "「あいつは少々手強い。\n 私の力を貸してやる」",
+      "baseline": "「저 녀석은 만만치 않아.\n 내 힘을 빌려주지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 150,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 6B 6D 63 41 FC B2 FB 74 FA 72 FB B3 6D 3E E7 3F FC B5 7B FA C5 9B FD 28 57 65 91 8B DE",
+        "patched_hex": "DD 24 E4 2F 5B 8A E4 FD 15 E4 BA A5 79 3E E7 3F 6F 13 E4 FC BB 8B E4 FB 41 70 9A 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「저 녀석은 만만치 않아.",
+          " 내 힘을 빌려주지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2781,
+            "id": 3,
+            "before": [
+              25,
+              155,
+              144,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "150-D2": {
+      "japanese": "「あいつは少々手強い。\n 私の力を貸してやる」",
+      "baseline": "「저 녀석은 만만치 않아.\n 내 힘을 빌려주지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 150,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 6B 6D 63 41 FC B2 FB 74 FA 72 FB B3 6D 3E E7 3F FC B5 7B FA C5 9B FD 28 57 65 91 8B DE",
+        "patched_hex": "DD 24 E4 2F 5B 8A E4 FD 15 E4 BA A5 79 3E E7 3F 6F 13 E4 FC BB 8B E4 FB 41 70 9A 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「저 녀석은 만만치 않아.",
+          " 내 힘을 빌려주지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2781,
+            "id": 3,
+            "before": [
+              25,
+              155,
+              144,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "150-D3": {
+      "japanese": "「あいつは少々手強い。\n 私の力を貸してやる」",
+      "baseline": "「저 녀석은 만만치 않아.\n 내 힘을 빌려주지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 150,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 6B 6D 63 41 FC B2 FB 74 FA 72 FB B3 6D 3E E7 3F FC B5 7B FA C5 9B FD 28 57 65 91 8B DE",
+        "patched_hex": "DD 24 E4 2F 5B 8A E4 FD 15 E4 BA A5 79 3E E7 3F 6F 13 E4 FC BB 8B E4 FB 41 70 9A 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「저 녀석은 만만치 않아.",
+          " 내 힘을 빌려주지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2781,
+            "id": 3,
+            "before": [
+              25,
+              155,
+              144,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "155-D1": {
+      "japanese": "{RED XIII}\n「宝条は私を{RED XIII}と名づけた。\n 私にとっては無意味な名前だ。\n 好きなように呼んでくれ」",
+      "baseline": "{RED XIII}\n「호조가 붙인 이름은 {RED XIII}.\n 내겐 아무 뜻도 없는 이름이니\n 좋을 대로 부르게」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "{RED XIII}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 155,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EE E7 DD FB C9 FB CA 41 FC B5 9B EE 67 FB DD 23 51 5F 3E E7 3F FC B5 75 67 9D 65 41 FB 1E FC 81 FB 88 73 FB DD FA 83 1F 3E E7 3F FC 94 4D 73 95 69 75 FA 6E 99 25 4F 8D DE",
+        "patched_hex": "EE E7 DD AB C4 31 E4 28 0D E4 DC 02 E6 6C A8 1E E4 2C FD 4F 79 3E E7 3F 28 6E FC BF E4 80 7B 62 A6 E4 6C FA BA 6C 9B 3E E7 3F 98 8B 42 8E E4 2C 50 A8 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조가 붙인 이름은 ",
+          ".",
+          " 내겐 아무 뜻도 없는 이름이니",
+          " 좋을 대로 부르게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "155-D2": {
+      "japanese": "{RED XIII}\n「宝条は私を{RED XIII}と名づけた。\n 私にとっては無意味な名前だ。\n 好きなように呼んでくれ」",
+      "baseline": "{RED XIII}\n「호조가 붙인 이름은 {RED XIII}.\n 내겐 아무 뜻도 없는 이름이니\n 좋을 대로 부르게」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "{RED XIII}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 155,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EE E7 DD FB C9 FB CA 41 FC B5 9B EE 67 FB DD 23 51 5F 3E E7 3F FC B5 75 67 9D 65 41 FB 1E FC 81 FB 88 73 FB DD FA 83 1F 3E E7 3F FC 94 4D 73 95 69 75 FA 6E 99 25 4F 8D DE",
+        "patched_hex": "EE E7 DD AB C4 31 E4 28 0D E4 DC 02 E6 6C A8 1E E4 2C FD 4F 79 3E E7 3F 28 6E FC BF E4 80 7B 62 A6 E4 6C FA BA 6C 9B 3E E7 3F 98 8B 42 8E E4 2C 50 A8 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조가 붙인 이름은 ",
+          ".",
+          " 내겐 아무 뜻도 없는 이름이니",
+          " 좋을 대로 부르게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "155-D3": {
+      "japanese": "{RED XIII}\n「宝条は私を{RED XIII}と名づけた。\n 私にとっては無意味な名前だ。\n 好きなように呼んでくれ」",
+      "baseline": "{RED XIII}\n「호조가 붙인 이름은 {RED XIII}.\n 내겐 아무 뜻도 없는 이름이니\n 좋을 대로 부르게」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "{RED XIII}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 155,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EE E7 DD FB C9 FB CA 41 FC B5 9B EE 67 FB DD 23 51 5F 3E E7 3F FC B5 75 67 9D 65 41 FB 1E FC 81 FB 88 73 FB DD FA 83 1F 3E E7 3F FC 94 4D 73 95 69 75 FA 6E 99 25 4F 8D DE",
+        "patched_hex": "EE E7 DD AB C4 31 E4 28 0D E4 DC 02 E6 6C A8 1E E4 2C FD 4F 79 3E E7 3F 28 6E FC BF E4 80 7B 62 A6 E4 6C FA BA 6C 9B 3E E7 3F 98 8B 42 8E E4 2C 50 A8 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조가 붙인 이름은 ",
+          ".",
+          " 내겐 아무 뜻도 없는 이름이니",
+          " 좋을 대로 부르게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "173-D1": {
+      "japanese": "{AERITH}\n「あとでね!\n {CYAN}【66階のエレベーター】{WHITE}で待ってるから」",
+      "baseline": "{AERITH}\n「이따 봐!\n {CYAN}【66층 엘리베이터】{WHITE}에서 기다릴게」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 173,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "ED E7 DD 6B 67 25 79 AE E7 3F FE D7 D7 39 39 FB 15 7B 6E 8C 06 D0 5E D0 D8 FE D9 25 FC AD 9D 65 8B 4B 87 DE",
+        "patched_hex": "ED E7 DD C4 25 E4 6C FA 85 E4 03 AE E7 3F FE D7 FD CB 39 39 FC 37 7B E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 71 79 88 1E E4 91 8B E4 A3 32 27 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이따 봐!",
+          " ",
+          "【66층 엘리베이터】",
+          "에서 기다릴게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "173-D2": {
+      "japanese": "{AERITH}\n「あとでね!\n {CYAN}【66階のエレベーター】{WHITE}で待ってるから」",
+      "baseline": "{AERITH}\n「이따 봐!\n {CYAN}【66층 엘리베이터】{WHITE}에서 기다릴게」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 173,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "ED E7 DD 6B 67 25 79 AE E7 3F FE D7 D7 39 39 FB 15 7B 6E 8C 06 D0 5E D0 D8 FE D9 25 FC AD 9D 65 8B 4B 87 DE",
+        "patched_hex": "ED E7 DD C4 25 E4 6C FA 85 E4 03 AE E7 3F FE D7 FD CB 39 39 FC 37 7B E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 71 79 88 1E E4 91 8B A3 32 27 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이따 봐!",
+          " ",
+          "【66층 엘리베이터】",
+          "에서 기다릴게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "173-D3": {
+      "japanese": "{AERITH}\n「あとでね!\n {CYAN}【66階のエレベーター】{WHITE}で待ってるから」",
+      "baseline": "{AERITH}\n「이따 봐!\n {CYAN}【66층 엘리베이터】{WHITE}에서 기다릴게」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 173,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "ED E7 DD 6B 67 25 79 AE E7 3F FE D7 D7 39 39 FB 15 7B 6E 8C 06 D0 5E D0 D8 FE D9 25 FC AD 9D 65 8B 4B 87 DE",
+        "patched_hex": "ED E7 DD C4 25 E4 6C FA 85 E4 03 AE E7 3F FE D7 FD CB 39 39 FC 37 7B E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 71 79 88 1E E4 91 8B A3 32 27 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이따 봐!",
+          " ",
+          "【66층 엘리베이터】",
+          "에서 기다릴게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "175-D1": {
+      "japanese": "{BARRET}\n「あとでな! {CYAN}【66階エレベーター】{WHITE}で合流だ!」",
+      "baseline": "{BARRET}\n「이따 보자! {CYAN}【66층 엘리베이터】{WHITE}에서 만나!」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 175,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EB E7 DD 6B 67 25 73 AE 3F FE D7 D7 39 39 FB 15 6E 8C 06 D0 5E D0 D8 FE D9 25 FA 4E FC A5 1F AE DE",
+        "patched_hex": "EB E7 DD 28 FA C4 6E E4 67 92 1E AE E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F FC 8E FA B8 79 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이따 보자! ",
+          "【66층 엘리베이터】",
+          "에서 만나!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2009,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              257,
+              57
+            ],
+            "after": [
+              260,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "175-D2": {
+      "japanese": "{BARRET}\n「あとでな! {CYAN}【66階エレベーター】{WHITE}で合流だ!」",
+      "baseline": "{BARRET}\n「이따 보자! {CYAN}【66층 엘리베이터】{WHITE}에서 만나!」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 175,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EB E7 DD 6B 67 25 73 AE 3F FE D7 D7 39 39 FB 15 6E 8C 06 D0 5E D0 D8 FE D9 25 FA 4E FC A5 1F AE DE",
+        "patched_hex": "EB E7 DD 28 FA C4 6E E4 67 92 1E AE E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F FC 8E FA B8 79 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이따 보자! ",
+          "【66층 엘리베이터】",
+          "에서 만나!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2009,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              257,
+              57
+            ],
+            "after": [
+              260,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "175-D3": {
+      "japanese": "{BARRET}\n「あとでな! {CYAN}【66階エレベーター】{WHITE}で合流だ!」",
+      "baseline": "{BARRET}\n「이따 보자! {CYAN}【66층 엘리베이터】{WHITE}에서 만나!」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN68_2.DAT",
+        "string_id": 175,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EB E7 DD 6B 67 25 73 AE 3F FE D7 D7 39 39 FB 15 6E 8C 06 D0 5E D0 D8 FE D9 25 FA 4E FC A5 1F AE DE",
+        "patched_hex": "EB E7 DD 28 FA C4 6E E4 67 92 1E AE E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F FC 8E FA B8 79 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이따 보자! ",
+          "【66층 엘리베이터】",
+          "에서 만나!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2009,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              257,
+              57
+            ],
+            "after": [
+              260,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

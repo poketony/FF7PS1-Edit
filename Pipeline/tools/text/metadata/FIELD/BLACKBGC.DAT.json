@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "「われこそ古代種の血をひきし者。\n この星の正統なる後継者!」",
-      "baseline": "「우리야말로 고대종의 피를 이은 자.\n 이 별의 정당한 후계자다!」",
+      "baseline": "「우리야말로 고대종의 피를 이은 자.\n 이 별의 진정한 후계자!」",
       "seed": {
         "field": "BLACKBGC.DAT",
         "string_id": 0,
@@ -12,7 +12,11 @@
           1
         ],
         "japanese_hex": "DD 97 8D 53 5D FB 2E FB 2F FB 30 7B FA 59 9B 43 4D 57 FA 5F 3E E7 3F 53 7B FA 3F 7B FB 5F FD 82 73 8B FA 88 FE 01 FA 5F AE DE",
-        "patched_hex": "DD 68 88 7F 26 8E E4 1E 42 CC 7B E4 76 0D E4 6C 8A E4 92 3E E7 3F 6C E4 06 7B E4 96 00 A6 E4 FC A9 FA 17 92 79 AE DE"
+        "patched_hex": "DD 68 88 7F 26 8E E4 1E 42 CC 7B E4 76 0D E4 6C 8A E4 92 3E E7 3F 6C E4 06 7B E4 96 00 A6 E4 FC A9 FA 17 92 79 AE DE",
+        "rewrite_runs": [
+          "「우리야말로 고대종의 피를 이은 자.",
+          " 이 별의 진정한 후계자!」"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +26,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "彼女が、幸せなら私は…\nかまわない……",
-      "baseline": "그녀가,행복하다면 난…\n상관없어……",
+      "baseline": "그녀가, 행복하다면 나는…\n괜찮다……",
       "seed": {
         "field": "BLACKBGC.DAT",
         "string_id": 1,
@@ -36,7 +40,47 @@
           3
         ],
         "japanese_hex": "FD 51 FA 9C 0B 3D FD 1C 5B 73 87 FC B5 41 D2 E7 4B 7D 97 73 6D D2 D2",
-        "patched_hex": "24 2F 13 3D 2E FB 30 A5 79 59 E4 29 D2 E7 0A 21 30 09 D2 D2"
+        "patched_hex": "24 2F 13 3D 2E FB 30 A5 79 59 E4 29 D2 E7 0A 21 30 09 D2 D2",
+        "rewrite_runs": [
+          "그녀가, 행복하다면 나는…",
+          "괜찮다……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 292,
+            "id": 0,
+            "before": [
+              78,
+              90,
+              157,
+              41
+            ],
+            "after": [
+              166,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 292,
+            "id": 0,
+            "before": [
+              78,
+              90,
+              157,
+              41
+            ],
+            "after": [
+              166,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -46,12 +90,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "しばらくした後\nルクレッツィアに赤ん坊が\n生まれる…",
-      "baseline": "그 후,얼마되지 않아\n루크레치아에게 아이가\n생겼다…",
+      "baseline": "얼마 뒤\n루크레치아에게 아기가\n태어난다…",
       "seed": {
         "field": "BLACKBGC.DAT",
         "string_id": 2,
@@ -60,7 +104,12 @@
           3
         ],
         "japanese_hex": "57 01 87 4F 57 5F FA 88 E7 8A 4E 8C 9C 62 A6 6A 75 FC 7E 99 FE B8 0B E7 FA 15 7D 8D 8B D2",
-        "patched_hex": "24 E4 FC A9 3D FB 92 5A 47 9B E4 7C 7A E7 FA B3 4E DC 9E 7A 6E 1B E4 7A 6C 13 E7 2B FC C8 79 D2"
+        "patched_hex": "24 E4 FC A9 3D FB 92 5A 47 9B E4 7C 7A E7 FA B3 4E DC 9E 7A 6E 1B E4 7A 6C 13 E7 2B FC C8 79 D2",
+        "rewrite_runs": [
+          "얼마 뒤",
+          "루크레치아에게 아기가",
+          "태어난다…"
+        ]
       },
       "parts": [
         "",
@@ -72,12 +121,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "赤ん坊の名は…",
-      "baseline": "아이의 이름은…",
+      "baseline": "아기의 이름은…",
       "seed": {
         "field": "BLACKBGC.DAT",
         "string_id": 3,
@@ -86,7 +135,10 @@
           3
         ],
         "japanese_hex": "FC 7E 99 FE B8 7B FB DD 41 D2",
-        "patched_hex": "7A 6C 7B E4 6C FA BA 8A D2"
+        "patched_hex": "7A 6C 7B E4 6C FA BA 8A D2",
+        "rewrite_runs": [
+          "아기의 이름은…"
+        ]
       },
       "parts": [
         "",
@@ -94,7 +146,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
@@ -108,7 +160,10 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 D2 D2",
-        "patched_hex": "72 76 8E 58 D2 D2"
+        "patched_hex": "72 76 8E 58 D2 D2",
+        "rewrite_runs": [
+          "세피로스……"
+        ]
       },
       "parts": [
         "",
@@ -116,8 +171,236 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D2": {
+      "japanese": "「われこそ古代種の血をひきし者。\n この星の正統なる後継者!」",
+      "baseline": "「우리야말로 고대종의 피를 이은 자.\n 이 별의 진정한 후계자!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGC.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 97 8D 53 5D FB 2E FB 2F FB 30 7B FA 59 9B 43 4D 57 FA 5F 3E E7 3F 53 7B FA 3F 7B FB 5F FD 82 73 8B FA 88 FE 01 FA 5F AE DE",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리야말로 고대종의 피를 이은 자.",
+          " 이 별의 진정한 후계자!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 231,
+            "id": 0,
+            "before": [
+              53,
+              90,
+              198,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "「われこそ古代種の血をひきし者。\n この星の正統なる後継者!」",
+      "baseline": "「우리야말로 고대종의 피를 이은 자.\n 이 별의 진정한 후계자!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGC.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 97 8D 53 5D FB 2E FB 2F FB 30 7B FA 59 9B 43 4D 57 FA 5F 3E E7 3F 53 7B FA 3F 7B FB 5F FD 82 73 8B FA 88 FE 01 FA 5F AE DE",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리야말로 고대종의 피를 이은 자.",
+          " 이 별의 진정한 후계자!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 231,
+            "id": 0,
+            "before": [
+              53,
+              90,
+              198,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D1": {
+      "japanese": "彼女が、幸せなら私は…\nかまわない……",
+      "baseline": "그녀가, 행복하다면 나는…\n괜찮다……",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGC.DAT",
+        "string_id": 1,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FD 51 FA 9C 0B 3D FD 1C 5B 73 87 FC B5 41 D2 E7 4B 7D 97 73 6D D2 D2",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그녀가, 행복하다면 나는…",
+          "괜찮다……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 292,
+            "id": 0,
+            "before": [
+              78,
+              90,
+              147,
+              41
+            ],
+            "after": [
+              166,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D1": {
+      "japanese": "しばらくした後\nルクレッツィアに赤ん坊が\n生まれる…",
+      "baseline": "얼마 뒤\n루크레치아에게 아기가\n태어난다…",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGC.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "57 01 87 4F 57 5F FA 88 E7 8A 4E 8C 9C 62 A6 6A 75 FC 7E 99 FE B8 0B E7 FA 15 7D 8D 8B D2",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "얼마 뒤",
+          "루크레치아에게 아기가",
+          "태어난다…"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D1": {
+      "japanese": "赤ん坊の名は…",
+      "baseline": "아기의 이름은…",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGC.DAT",
+        "string_id": 3,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FC 7E 99 FE B8 7B FB DD 41 D2",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "아기의 이름은…"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "004-D1": {
+      "japanese": "セフィロス……",
+      "baseline": "세피로스……",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGC.DAT",
+        "string_id": 4,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "5A 44 A6 8E 58 D2 D2",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "세피로스……"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

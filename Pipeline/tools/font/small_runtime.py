@@ -211,9 +211,15 @@ def compact_kernel_text(data):
             pack_into("<H", plain, j * 2, at)
         candidate = bytes(plain)
         if 9 <= index <= 16:
-            dictionary = bytes(kernel.compact_dictionary_strings(values))
+            dictionary = min(
+                kernel.compact_dictionary_strings(values),
+                kernel.compact_dictionary_strings(values, reverse=True),
+                kernel.compact_dictionary_strings(values, order=kernel.nearby_dictionary_order(values)),
+                kernel.compact_dictionary_strings(values, order=kernel.nearby_dictionary_order(values, reverse=False)),
+                key=len,
+            )
             if len(dictionary) < len(candidate):
-                candidate = dictionary
+                candidate = bytes(dictionary)
         candidate = candidate.ljust((len(candidate) + 3) & ~3, b"\xFF")
         if len(candidate) >= len(raw[index]):
             continue

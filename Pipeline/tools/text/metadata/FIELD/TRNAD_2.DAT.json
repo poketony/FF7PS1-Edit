@@ -28,7 +28,7 @@
     },
     "001-D1": {
       "japanese": "{CLOUD}\n「あれは!!」",
-      "baseline": "{CLOUD}\n「저건……!」",
+      "baseline": "{CLOUD}\n「저건!!」",
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -38,7 +38,7 @@
         "japanese_hex": "EA E7 DD 6B 8D 41 AE AE DE",
         "patched_hex": "EA E7 DD 6B 8D 41 AE AE DE",
         "rewrite_runs": [
-          "「저건……!」"
+          "「저건!!」"
         ]
       },
       "parts": [
@@ -61,13 +61,28 @@
         "string_id": 2,
         "japanese_hex": "EA E7 DD 8A D0 44 A4 68 58 85 E7 3F 53 53 75 FC 87 8B 7B 4B AF DE",
         "patched_hex": "EA E7 DD 8A D0 44 A4 68 58 85 E7 3F 53 53 75 FC 87 8B 7B 4B AF DE",
-        "window_width": [
-          122,
-          144
-        ],
         "rewrite_runs": [
           "「루퍼스도",
           " 여기에 오는 건가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1916,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              122,
+              57
+            ],
+            "after": [
+              144,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -83,7 +98,7 @@
     },
     "003-D1": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -92,16 +107,31 @@
         "string_id": 3,
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
         "patched_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "window_width": [
-          200,
-          212
-        ],
         "rewrite_runs": [
-          "【세이브 포인트】",
-          "메뉴를 열고 ",
-          "「세이브」",
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
           "를 선택하면",
-          "게임 상태를 저장할 수 있습니다."
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2319,
+            "id": 0,
+            "before": [
+              52,
+              8,
+              200,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -123,7 +153,7 @@
     },
     "004-D1": {
       "japanese": "『バハムート改』のマテリアを手にいれた!",
-      "baseline": "『바하무트 개』 마테리아를 손에 넣었다!",
+      "baseline": "『바하무트ㆍ개』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -132,12 +162,27 @@
         "string_id": 4,
         "japanese_hex": "B0 00 40 80 D0 66 FA 16 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
         "patched_hex": "B0 00 40 80 D0 66 FA 16 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "window_width": [
-          231,
-          248
-        ],
         "rewrite_runs": [
-          "『바하무트 개』 마테리아를 손에 넣었다!"
+          "『바하무트ㆍ개』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2847,
+            "id": 0,
+            "before": [
+              36,
+              100,
+              231,
+              25
+            ],
+            "after": [
+              248,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -207,7 +252,7 @@
     },
     "001-D2-3": {
       "japanese": "{CLOUD}\n「あれは!!」",
-      "baseline": "{CLOUD}\n「저건……!」",
+      "baseline": "{CLOUD}\n「저건!!」",
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -218,7 +263,7 @@
         "japanese_hex": "EA E7 DD 6B 8D 41 AE AE DE",
         "patched_hex": "EA E7 DD 94 19 AE AE DE",
         "rewrite_runs": [
-          "「저건……!」"
+          "「저건!!」"
         ]
       },
       "parts": [
@@ -242,13 +287,45 @@
         "string_id": 2,
         "japanese_hex": "EA E7 DD 8A D0 44 A4 68 58 85 E7 3F 53 53 75 FC 87 8B 7B 4B AF DE",
         "patched_hex": "EA E7 DD FA B3 FC 77 58 45 E4 6C FA 1D 6E E7 3F FB A4 E4 19 13 AF DE",
-        "window_width": [
-          122,
-          144
-        ],
         "rewrite_runs": [
           "「루퍼스도",
           " 여기에 오는 건가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1916,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              122,
+              57
+            ],
+            "after": [
+              144,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1916,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              122,
+              57
+            ],
+            "after": [
+              144,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -264,7 +341,7 @@
     },
     "003-D2-3": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -274,16 +351,48 @@
         "string_id": 3,
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
         "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
-        "window_width": [
-          200,
-          212
-        ],
         "rewrite_runs": [
-          "【세이브 포인트】",
-          "메뉴를 열고 ",
-          "「세이브」",
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
           "를 선택하면",
-          "게임 상태를 저장할 수 있습니다."
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2319,
+            "id": 0,
+            "before": [
+              52,
+              8,
+              200,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2319,
+            "id": 0,
+            "before": [
+              52,
+              8,
+              200,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -305,7 +414,7 @@
     },
     "004-D2-3": {
       "japanese": "『バハムート改』のマテリアを手にいれた!",
-      "baseline": "『바하무트 개』 마테리아를 손에 넣었다!",
+      "baseline": "『바하무트ㆍ개』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -316,7 +425,7 @@
         "japanese_hex": "B0 00 40 80 D0 66 FA 16 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
         "patched_hex": "FD C8 A7 A5 80 66 E4 FC C0 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
         "rewrite_runs": [
-          "『바하무트 개』 마테리아를 손에 넣었다!"
+          "『바하무트ㆍ개』 마테리아를 손에 넣었다!"
         ]
       },
       "parts": [
@@ -330,7 +439,15 @@
     },
     "005-D2-3": {
       "japanese": "「これいじょうマテリアは持てません。\n なにかマテリアをすててください」",
-      "baseline": "마테리아를 하나 버려 주세요.",
+      "baseline": "「마테리아를 더 지닐 수 없습니다.\n 마테리아를 하나 버려 주세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "TRNAD_2.DAT",
         "discs": [
@@ -341,17 +458,50 @@
         "japanese_hex": "DD 53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 3F 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D DE",
         "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
         "rewrite_runs": [
-          "마테리아를 하나 버려 주세요."
+          "「마테리아를 더 지닐 수 없습니다.",
+          " 마테리아를 하나 버려 주세요」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 2880,
+            "id": 0,
+            "before": [
+              49,
+              100,
+              206,
+              25
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2880,
+            "id": 0,
+            "before": [
+              49,
+              100,
+              206,
+              25
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     }
   }
 }

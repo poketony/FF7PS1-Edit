@@ -4,7 +4,7 @@
   "rows": {
     "002-D1": {
       "japanese": " 『タル』がある。\n これを押してやれば……",
-      "baseline": " 나무통이 있다.\n 이걸 밀어 떨어뜨리면……",
+      "baseline": " 나무통이 있다.\n 이걸 밀어서 떨어뜨리면……",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -15,7 +15,7 @@
         "patched_hex": "3F DD FC 69 DE 6C E4 91 79 3E E7 3F 6C 1A E4 FA 8B 09 66 88 59 D2 D2",
         "rewrite_runs": [
           " 나무통이 있다.",
-          " 이걸 밀어 떨어뜨리면……"
+          " 이걸 밀어서 떨어뜨리면……"
         ]
       },
       "parts": [
@@ -31,7 +31,7 @@
     },
     "003-D1": {
       "japanese": " 『タル』がある。\n これを押してやれば……{NEW}\n 『タル』を押しますか?\n    はい\n    いいえ",
-      "baseline": " 나무통이 있다.\n 이걸 밀어 떨어뜨리면……{NEW}\n 나무통을 떨어뜨릴까?\n    예\n    아니요",
+      "baseline": " 나무통이 있다.\n 이걸 밀어서 떨어뜨리면……{NEW}\n 나무통을 밀겠습니까?\n    예\n    아니요",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -42,8 +42,8 @@
         "patched_hex": "3F DD FC 69 DE 6C E4 91 79 3E E7 3F 6C 1A E4 FA 8B 09 66 88 59 D2 D2 E8 3F DD FC 69 DE 8B E4 FA 8B 09 66 FA BF 32 27 AF E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83",
         "rewrite_runs": [
           " 나무통이 있다.",
-          " 이걸 밀어 떨어뜨리면……",
-          " 나무통을 떨어뜨릴까?",
+          " 이걸 밀어서 떨어뜨리면……",
+          " 나무통을 밀겠습니까?",
           "    예",
           "    아니요"
         ]
@@ -67,7 +67,7 @@
     },
     "004-D1": {
       "japanese": "レノ\n「いたぞ、あそこだ!」",
-      "baseline": "레노\n「저기 있다!」",
+      "baseline": "레노\n「저기 있네, 찾았다!」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -78,7 +78,26 @@
         "patched_hex": "DC 5F E7 DD 91 79 AE E4 94 FC 12 6C 79 AE DE",
         "rewrite_runs": [
           "레노",
-          "「저기 있다!」"
+          "「저기 있네, 찾았다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1314,
+            "id": 3,
+            "before": [
+              8,
+              170,
+              132,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -150,7 +169,7 @@
     },
     "008-D1": {
       "japanese": "{CLOUD}\n「つかまるわけにはいかないんだろ?\n それなら、答えはひとつさ」",
-      "baseline": "{CLOUD}\n「붙잡힐 순 없잖아?\n 그럼 방법은 하나야」",
+      "baseline": "{CLOUD}\n「붙잡힐 수는 없잖아?\n 그럼 방법은 하나야」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -160,7 +179,7 @@
         "japanese_hex": "EA E7 DD 63 4B 7D 8B 97 51 75 41 6D 4B 73 6D 99 1F 8F AF E7 3F 5D 8D 73 87 3D FD 13 6F 41 43 67 63 55 DE",
         "patched_hex": "EA E7 DD FB 3D FB CB FC BA E4 FB 60 E4 30 FB C8 7A AF E7 3F 24 53 79 59 3D FA 69 8A E4 A5 28 9B DE",
         "rewrite_runs": [
-          "「붙잡힐 순 없잖아?",
+          "「붙잡힐 수는 없잖아?",
           " 그럼 방법은 하나야」"
         ]
       },
@@ -236,7 +255,7 @@
     },
     "011-D1": {
       "japanese": "{AERITH}\n「わかったわ。\n しっかり受け止めてね」",
-      "baseline": "{AERITH}\n「알았어.\n 꼭 받아 줘」",
+      "baseline": "{AERITH}\n「알았어.\n 잘 받아 줘야 돼」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -247,7 +266,7 @@
         "patched_hex": "ED E7 DD E1 7E 09 3E E7 3F FB C9 E4 FB 1C 7A FC 02 7F E4 01 DE",
         "rewrite_runs": [
           "「알았어.",
-          " 꼭 받아 줘」"
+          " 잘 받아 줘야 돼」"
         ]
       },
       "parts": [
@@ -296,7 +315,17 @@
     },
     "013-D1": {
       "japanese": "レノ\n「やっちまったかな、と。\n 抵抗するからだぞ、と」",
-      "baseline": "레노\n「일을 낸 건가.\n 저항하니까 이렇게\n 된 거라고」",
+      "baseline": "레노\n「일을 냈나 보네.\n 그러게 왜 저항하냐고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -307,25 +336,33 @@
         "patched_hex": "DC 5F E7 DD 01 40 FA A7 79 1E 3E E7 3F 94 FC 90 A5 32 27 E4 6C 53 1B E7 3F FB 8B E4 18 A8 1E DE",
         "rewrite_runs": [
           "레노",
-          "「일을 낸 건가.",
-          " 저항하니까 이렇게",
-          " 된 거라고」"
+          "「일을 냈나 보네.",
+          " 그러게 왜 저항하냐고」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 3584,
+            "id": 3,
+            "before": [
+              8,
+              140,
+              147,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "016": {
       "japanese": "{AERITH}\n「{CLOUD}、助けて!」",
@@ -411,7 +448,21 @@
     },
     "023-D1": {
       "japanese": "{AERITH}\n「もう、{CLOUD}\n なにやってるのよ!」",
-      "baseline": "{AERITH}\n「정말, {CLOUD}\n 뭐 하는 거야!」",
+      "baseline": "{AERITH}\n「아, 정말, {CLOUD}!\n 지금 뭐 하는 거야!」",
+      "parts": [
+        "",
+        null,
+        "{AERITH}",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -421,20 +472,37 @@
         "japanese_hex": "ED E7 DD 85 69 3D EA E7 3F 73 75 91 9D 65 8B 7B 95 AE DE",
         "patched_hex": "ED E7 DD 96 26 3D EA E7 3F 61 A5 31 E4 18 7F AE DE",
         "rewrite_runs": [
-          "「정말, ",
-          " 뭐 하는 거야!」"
+          "",
+          "",
+          "「아, 정말, ",
+          "!",
+          " 지금 뭐 하는 거야!」"
+        ],
+        "allow_empty_runs": true,
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 2794,
+            "id": 1,
+            "before": [
+              130,
+              28,
+              136,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
-      "parts": [
-        "{AERITH}\n",
-        null,
-        "{CLOUD}\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "024": {
       "japanese": "「古代種!\n 捕まえたぞ!」",
@@ -491,7 +559,7 @@
     },
     "002-D2-3": {
       "japanese": " 『タル』がある。\n これを押してやれば……",
-      "baseline": " 나무통이 있다.\n 이걸 밀어 떨어뜨리면……",
+      "baseline": " 나무통이 있다.\n 이걸 밀어서 떨어뜨리면……",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -503,7 +571,7 @@
         "patched_hex": "3F DD FC 69 DE 8E E4 91 79 3E E7 3F 8E 1A E4 FA 8B 09 66 88 5C D2 D2",
         "rewrite_runs": [
           " 나무통이 있다.",
-          " 이걸 밀어 떨어뜨리면……"
+          " 이걸 밀어서 떨어뜨리면……"
         ]
       },
       "parts": [
@@ -519,7 +587,7 @@
     },
     "003-D2-3": {
       "japanese": " 『タル』がある。\n これを押してやれば……{NEW}\n 『タル』を押しますか?\n    はい\n    いいえ",
-      "baseline": " 나무통이 있다.\n 이걸 밀어 떨어뜨리면……{NEW}\n 나무통을 떨어뜨릴까?\n    예\n    아니요",
+      "baseline": " 나무통이 있다.\n 이걸 밀어서 떨어뜨리면……{NEW}\n 나무통을 밀겠습니까?\n    예\n    아니요",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -531,8 +599,8 @@
         "patched_hex": "3F DD FC 69 DE 8E E4 91 79 3E E7 3F 8E 1A E4 FA 8B 09 66 88 5C D2 D2 E8 3F DD FC 69 DE 8B E4 FA 8B 09 66 FA BF 32 27 AF E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83",
         "rewrite_runs": [
           " 나무통이 있다.",
-          " 이걸 밀어 떨어뜨리면……",
-          " 나무통을 떨어뜨릴까?",
+          " 이걸 밀어서 떨어뜨리면……",
+          " 나무통을 밀겠습니까?",
           "    예",
           "    아니요"
         ]
@@ -556,7 +624,7 @@
     },
     "004-D2-3": {
       "japanese": "レノ\n「いたぞ、あそこだ!」",
-      "baseline": "레노\n「저기 있다!」",
+      "baseline": "레노\n「저기 있네, 찾았다!」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -568,7 +636,43 @@
         "patched_hex": "DC 30 E7 DD 91 79 AE E4 94 FC 12 8E 79 AE DE",
         "rewrite_runs": [
           "레노",
-          "「저기 있다!」"
+          "「저기 있네, 찾았다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1314,
+            "id": 3,
+            "before": [
+              8,
+              170,
+              132,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1314,
+            "id": 3,
+            "before": [
+              8,
+              170,
+              132,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -612,7 +716,7 @@
     },
     "008-D2-3": {
       "japanese": "{CLOUD}\n「つかまるわけにはいかないんだろ?\n それなら、答えはひとつさ」",
-      "baseline": "{CLOUD}\n「붙잡힐 순 없잖아?\n 그럼 방법은 하나야」",
+      "baseline": "{CLOUD}\n「붙잡힐 수는 없잖아?\n 그럼 방법은 하나야」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -623,7 +727,7 @@
         "japanese_hex": "EA E7 DD 63 4B 7D 8B 97 51 75 41 6D 4B 73 6D 99 1F 8F AF E7 3F 5D 8D 73 87 3D FD 13 6F 41 43 67 63 55 DE",
         "patched_hex": "EA E7 DD FB 3D FB CB FC BA E4 FB 60 E4 80 FB C8 7A AF E7 3F 24 53 79 5C 3D FA 69 8A E4 A5 28 9B DE",
         "rewrite_runs": [
-          "「붙잡힐 순 없잖아?",
+          "「붙잡힐 수는 없잖아?",
           " 그럼 방법은 하나야」"
         ]
       },
@@ -671,7 +775,7 @@
     },
     "011-D2-3": {
       "japanese": "{AERITH}\n「わかったわ。\n しっかり受け止めてね」",
-      "baseline": "{AERITH}\n「알았어.\n 꼭 받아 줘」",
+      "baseline": "{AERITH}\n「알았어.\n 잘 받아 줘야 돼」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -683,7 +787,7 @@
         "patched_hex": "ED E7 DD 7D 7E 09 3E E7 3F FB C9 E4 FB 1C 7A FC 02 7F E4 01 DE",
         "rewrite_runs": [
           "「알았어.",
-          " 꼭 받아 줘」"
+          " 잘 받아 줘야 돼」"
         ]
       },
       "parts": [
@@ -733,7 +837,17 @@
     },
     "013-D2-3": {
       "japanese": "レノ\n「やっちまったかな、と。\n 抵抗するからだぞ、と」",
-      "baseline": "레노\n「일을 낸 건가.\n 저항하니까 이렇게\n 된 거라고」",
+      "baseline": "레노\n「일을 냈나 보네.\n 그러게 왜 저항하냐고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -745,25 +859,50 @@
         "patched_hex": "DC 30 E7 DD 01 64 FA A7 79 3D A8 1E 3E E7 3F 94 FC 90 A5 32 27 E4 8E 53 1B E7 3F FB 8B E4 18 79 3D A8 1E DE",
         "rewrite_runs": [
           "레노",
-          "「일을 낸 건가.",
-          " 저항하니까 이렇게",
-          " 된 거라고」"
+          "「일을 냈나 보네.",
+          " 그러게 왜 저항하냐고」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 3584,
+            "id": 3,
+            "before": [
+              8,
+              140,
+              147,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3584,
+            "id": 3,
+            "before": [
+              8,
+              140,
+              147,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "018-D2-3": {
       "japanese": "{AERITH}\n「わ、わかったわ」",
@@ -792,7 +931,21 @@
     },
     "023-D2-3": {
       "japanese": "{AERITH}\n「もう、{CLOUD}\n なにやってるのよ!」",
-      "baseline": "{AERITH}\n「정말, {CLOUD}\n 뭐 하는 거야!」",
+      "baseline": "{AERITH}\n「아, 정말, {CLOUD}!\n 지금 뭐 하는 거야!」",
+      "parts": [
+        "",
+        null,
+        "{AERITH}",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "CHRIN_2.DAT",
         "discs": [
@@ -803,20 +956,54 @@
         "japanese_hex": "ED E7 DD 85 69 3D EA E7 3F 73 75 91 9D 65 8B 7B 95 AE DE",
         "patched_hex": "ED E7 DD 96 5B 3D EA E7 3F 61 A5 31 E4 18 7F AE DE",
         "rewrite_runs": [
-          "「정말, ",
-          " 뭐 하는 거야!」"
+          "",
+          "",
+          "「아, 정말, ",
+          "!",
+          " 지금 뭐 하는 거야!」"
+        ],
+        "allow_empty_runs": true,
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 2794,
+            "id": 1,
+            "before": [
+              130,
+              28,
+              136,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2794,
+            "id": 1,
+            "before": [
+              130,
+              28,
+              136,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "{AERITH}\n",
-        null,
-        "{CLOUD}\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "025-D2-3": {
       "japanese": "{AERITH}\n「ふぅ、おどろいた」",
@@ -845,7 +1032,7 @@
     },
     "000": {
       "japanese": "教会奥",
-      "baseline": "교회 안",
+      "baseline": "교회 안쪽",
       "seed": {
         "field": "CHRIN_2.DAT",
         "string_id": 0,
@@ -855,7 +1042,10 @@
           3
         ],
         "japanese_hex": "FC 76 FB 03 FB 36",
-        "patched_hex": "FA 24 FC A6 E4 8D"
+        "patched_hex": "FA 24 FC A6 E4 8D",
+        "rewrite_runs": [
+          "교회 안쪽"
+        ]
       },
       "parts": [
         "",
@@ -863,7 +1053,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
@@ -878,7 +1068,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 27 69 57 95 69 AF DE",
-        "patched_hex": "ED E7 DD 09 FD 91 9B AF DE"
+        "patched_hex": "ED E7 DD 09 FD 91 9B AF DE",
+        "rewrite_runs": [
+          "「어쩌지?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -886,7 +1079,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
@@ -901,7 +1094,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 4D 9F 6B 9D AE DE",
-        "patched_hex": "ED E7 DD FC 16 FB 84 AE DE"
+        "patched_hex": "ED E7 DD FC 16 FB 84 AE DE",
+        "rewrite_runs": [
+          "「꺄앗!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -909,12 +1105,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D1": {
       "japanese": "{CLOUD}\n「{AERITH}!」\n    しばらく待っていろ!\n    戦え!\n    逃げるんだ!",
-      "baseline": "{CLOUD}\n「{AERITH}!」\n    조금 기다려!\n    싸워!\n    도망쳐!",
+      "baseline": "{CLOUD}\n「{AERITH}!」\n    잠깐만 기다려!\n    싸워!\n    도망쳐!",
       "seed": {
         "field": "CHRIN_2.DAT",
         "string_id": 17,
@@ -922,7 +1118,14 @@
           1
         ],
         "japanese_hex": "EA E7 DD ED AE DE E7 3F 3F 3F 3F 57 01 87 4F FC AD 9D 65 6D 8F AE E7 3F 3F 3F 3F FA AE 6F AE E7 3F 3F 3F 3F FB 84 11 8B 99 1F AE",
-        "patched_hex": "EA E7 DD ED AE DE E7 3F 3F 3F 3F C4 25 E4 71 79 70 AE E7 3F 3F 3F 3F FB 76 FB B7 AE E7 3F 3F 3F 3F 45 FA C6 FC 27 AE"
+        "patched_hex": "EA E7 DD ED AE DE E7 3F 3F 3F 3F C4 25 E4 71 79 70 AE E7 3F 3F 3F 3F FB 76 FB B7 AE E7 3F 3F 3F 3F 45 FA C6 FC 27 AE",
+        "rewrite_runs": [
+          "「",
+          "!」",
+          "    잠깐만 기다려!",
+          "    싸워!",
+          "    도망쳐!"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -938,12 +1141,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "「ぶべっ!」",
-      "baseline": "「으악!」",
+      "baseline": "「억!」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "string_id": 20,
@@ -953,7 +1156,10 @@
           3
         ],
         "japanese_hex": "DD 05 07 9D AE DE",
-        "patched_hex": "DD 0B FB 80 AE DE"
+        "patched_hex": "DD 0B FB 80 AE DE",
+        "rewrite_runs": [
+          "「억!」"
+        ]
       },
       "parts": [
         "",
@@ -961,12 +1167,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "「のわっ!」",
-      "baseline": "「으악!」",
+      "baseline": "「으헉!」",
       "seed": {
         "field": "CHRIN_2.DAT",
         "string_id": 21,
@@ -976,7 +1182,10 @@
           3
         ],
         "japanese_hex": "DD 7B 97 9D AE DE",
-        "patched_hex": "DD 0B FB 80 AE DE"
+        "patched_hex": "DD 0B FB 80 AE DE",
+        "rewrite_runs": [
+          "「으헉!」"
+        ]
       },
       "parts": [
         "",
@@ -984,7 +1193,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
@@ -999,7 +1208,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 4F 5D 9D AE DE",
-        "patched_hex": "EA E7 DD FB D6 93 AE DE"
+        "patched_hex": "EA E7 DD FB D6 93 AE DE",
+        "rewrite_runs": [
+          "「젠장!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1007,7 +1219,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
@@ -1022,7 +1234,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 8D 41 D2 D2 AF DE",
-        "patched_hex": "EA E7 DD 94 19 D2 D2 AF DE"
+        "patched_hex": "EA E7 DD 94 19 D2 D2 AF DE",
+        "rewrite_runs": [
+          "「저건……?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1030,12 +1245,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D2-3": {
       "japanese": "{CLOUD}\n「{AERITH}!」\n    しばらく待っていろ!\n    戦え!\n    逃げるんだ!",
-      "baseline": "{CLOUD}\n「{AERITH}!」\n    조금 기다서!\n    싸워!\n    도망쳐!",
+      "baseline": "{CLOUD}\n「{AERITH}!」\n    잠깐만 기다려!\n    싸워!\n    도망쳐!",
       "seed": {
         "field": "CHRIN_2.DAT",
         "string_id": 17,
@@ -1044,7 +1259,14 @@
           3
         ],
         "japanese_hex": "EA E7 DD ED AE DE E7 3F 3F 3F 3F 57 01 87 4F FC AD 9D 65 6D 8F AE E7 3F 3F 3F 3F FA AE 6F AE E7 3F 3F 3F 3F FB 84 11 8B 99 1F AE",
-        "patched_hex": "EA E7 DD ED AE DE E7 3F 3F 3F 3F C4 25 E4 71 79 54 AE E7 3F 3F 3F 3F FB 76 FB B7 AE E7 3F 3F 3F 3F 45 FA C6 FC 27 AE"
+        "patched_hex": "EA E7 DD ED AE DE E7 3F 3F 3F 3F C4 25 E4 71 79 54 AE E7 3F 3F 3F 3F FB 76 FB B7 AE E7 3F 3F 3F 3F 45 FA C6 FC 27 AE",
+        "rewrite_runs": [
+          "「",
+          "!」",
+          "    잠깐만 기다려!",
+          "    싸워!",
+          "    도망쳐!"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1060,8 +1282,86 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "019-D1": {
+      "japanese": "「ぐわっ!」",
+      "baseline": "「으악!」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CHRIN_2.DAT",
+        "string_id": 19,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 0F 97 9D AE DE",
+        "patched_hex": "DD 4E FC 94 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「으악!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "019-D2": {
+      "japanese": "「ぐわっ!」",
+      "baseline": "「으악!」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CHRIN_2.DAT",
+        "string_id": 19,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 0F 97 9D AE DE",
+        "patched_hex": "DD A1 FC 94 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「으악!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "019-D3": {
+      "japanese": "「ぐわっ!」",
+      "baseline": "「으악!」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CHRIN_2.DAT",
+        "string_id": 19,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 0F 97 9D AE DE",
+        "patched_hex": "DD A1 FC 94 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「으악!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

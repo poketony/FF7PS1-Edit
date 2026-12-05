@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "古代種の神殿",
-      "baseline": "고대종의 신전  ",
+      "baseline": "고대종의 신전",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FB 2E FB 2F FB 30 7B FA 35 FB 21",
-        "patched_hex": "1E 42 CC 7B E4 77 95 E4 E4"
+        "patched_hex": "1E 42 CC 7B E4 77 95 E4 E4",
+        "rewrite_runs": [
+          "고대종의 신전"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D1": {
@@ -35,7 +38,10 @@
           1
         ],
         "japanese_hex": "ED E7 DD 53 7B 45 99 6D 4D 41 D2 D2 DE",
-        "patched_hex": "ED E7 DD 6C E4 89 6A 71 31 D2 D2 DE"
+        "patched_hex": "ED E7 DD 6C E4 89 6A 71 31 D2 D2 DE",
+        "rewrite_runs": [
+          "「이 분위기는……」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -43,12 +49,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "{BARRET}\n「バトルだな!」",
-      "baseline": "{BARRET}\n「전투구만!」",
+      "baseline": "{BARRET}\n「한판 붙겠군!」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 2,
@@ -56,7 +62,29 @@
           1
         ],
         "japanese_hex": "EB E7 DD 00 66 8A 1F 73 AE DE",
-        "patched_hex": "EB E7 DD 95 FC 6A 22 5C AE DE"
+        "patched_hex": "EB E7 DD 95 FC 6A 22 5C AE DE",
+        "rewrite_runs": [
+          "「한판 붙겠군!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2861,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              101,
+              41
+            ],
+            "after": [
+              106,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -64,12 +92,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{TIFA}\n「くるわ!」",
-      "baseline": "{TIFA}\n「와!」",
+      "baseline": "{TIFA}\n「온다!」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 3,
@@ -79,7 +107,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 4F 8B 97 AE DE",
-        "patched_hex": "EC E7 DD 84 AE DE"
+        "patched_hex": "EC E7 DD 84 AE DE",
+        "rewrite_runs": [
+          "「온다!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -87,12 +118,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
       "japanese": "{CAIT SITH}\n「バトルやで!」",
-      "baseline": "{CAIT SITH}\n「전투네요!」",
+      "baseline": "{CAIT SITH}\n「한판 붙게 생겼네요!」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 4,
@@ -100,7 +131,29 @@
           1
         ],
         "japanese_hex": "F0 E7 DD 00 66 8A 91 25 AE DE",
-        "patched_hex": "F0 E7 DD 95 FC 6A AA 85 AE DE"
+        "patched_hex": "F0 E7 DD 95 FC 6A AA 85 AE DE",
+        "rewrite_runs": [
+          "「한판 붙게 생겼네요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2991,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              100,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -108,12 +161,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{VINCENT}\n「戦いか……」",
-      "baseline": "{VINCENT}\n「전투인가……」",
+      "baseline": "{VINCENT}\n「싸움인가……」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 5,
@@ -123,7 +176,10 @@
           3
         ],
         "japanese_hex": "F1 E7 DD FA AE 6D 4B D2 D2 DE",
-        "patched_hex": "F1 E7 DD 95 FC 6A 8F 13 D2 D2 DE"
+        "patched_hex": "F1 E7 DD 95 FC 6A 8F 13 D2 D2 DE",
+        "rewrite_runs": [
+          "「싸움인가……」"
+        ]
       },
       "parts": [
         "{VINCENT}\n",
@@ -131,12 +187,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{YUFFIE}\n「あ〜あ!\n くるんじゃなかったよ」",
-      "baseline": "{YUFFIE}\n「아〜아!\n 오는게 아니었어」",
+      "baseline": "{YUFFIE}\n「아~아!\n 오지 말걸 그랬어」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 6,
@@ -146,7 +202,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6B D1 6B AE E7 3F 4F 8B 99 17 9F 73 4B 9D 5F 95 DE",
-        "patched_hex": "EF E7 DD 7A D1 7A AE E7 3F 83 31 1B E4 7A 32 81 09 DE"
+        "patched_hex": "EF E7 DD 7A D1 7A AE E7 3F 83 31 1B E4 7A 32 81 09 DE",
+        "rewrite_runs": [
+          "「아~아!",
+          " 오지 말걸 그랬어」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -156,12 +216,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
       "japanese": "{RED XIII}\n「オイラ、ムシャぶるい」",
-      "baseline": "{RED XIII}\n「나,용기충만이야」",
+      "baseline": "{RED XIII}\n「나, 싸울 생각에 몸이 떨려」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 7,
@@ -169,7 +229,29 @@
           1
         ],
         "japanese_hex": "EE E7 DD 70 6C 86 3D 80 56 9E 05 8B 6D DE",
-        "patched_hex": "EE E7 DD 28 3D FB B1 71 FC 32 5C 6C 7F DE"
+        "patched_hex": "EE E7 DD 28 3D FB B1 71 FC 32 5C 6C 7F DE",
+        "rewrite_runs": [
+          "「나, 싸울 생각에 몸이 떨려」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2916,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              144,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -177,12 +259,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{CID}\n「やったるでい!」",
-      "baseline": "{CID}\n「해보실까!」",
+      "baseline": "{CID}\n「어디 한번 해보자고!」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 8,
@@ -192,7 +274,63 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 91 9D 5F 8B 25 6D AE DE",
-        "patched_hex": "F2 E7 DD 01 67 78 27 AE DE"
+        "patched_hex": "F2 E7 DD 01 67 78 27 AE DE",
+        "rewrite_runs": [
+          "「어디 한번 해보자고!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2941,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              110,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2941,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              110,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2941,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              110,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -200,12 +338,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "『釘バット』を手にいれた!",
-      "baseline": "『못 배트』를 손에 넣었다!",
+      "baseline": "『못 박힌 배트』를 손에 넣었다!",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 9,
@@ -215,7 +353,63 @@
           3
         ],
         "japanese_hex": "B0 FB 3D 00 9C 66 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 FB 0D E4 FB 21 66 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 FB 0D E4 FB 21 66 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『못 박힌 배트』를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3152,
+            "id": 0,
+            "before": [
+              73,
+              10,
+              177,
+              25
+            ],
+            "after": [
+              192,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3152,
+            "id": 0,
+            "before": [
+              73,
+              10,
+              177,
+              25
+            ],
+            "after": [
+              192,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3152,
+            "id": 0,
+            "before": [
+              73,
+              10,
+              177,
+              25
+            ],
+            "after": [
+              192,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -223,12 +417,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "{AERITH}\n「このふんいきは……」",
-      "baseline": "{AERITH}\n「로 위분기는……」",
+      "baseline": "{AERITH}\n「이 분위기는……」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 1,
@@ -237,7 +431,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 53 7B 45 99 6D 4D 41 D2 D2 DE",
-        "patched_hex": "ED E7 DD 8E E4 6A 89 71 31 D2 D2 DE"
+        "patched_hex": "ED E7 DD 8E E4 6A 89 71 31 D2 D2 DE",
+        "rewrite_runs": [
+          "「이 분위기는……」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -245,12 +442,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "{BARRET}\n「バトルだな!」",
-      "baseline": "{BARRET}\n「전투구면!」",
+      "baseline": "{BARRET}\n「한판 붙겠군!」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 2,
@@ -259,7 +456,46 @@
           3
         ],
         "japanese_hex": "EB E7 DD 00 66 8A 1F 73 AE DE",
-        "patched_hex": "EB E7 DD 95 FC 6A 22 59 AE DE"
+        "patched_hex": "EB E7 DD 95 FC 6A 22 59 AE DE",
+        "rewrite_runs": [
+          "「한판 붙겠군!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2861,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              101,
+              41
+            ],
+            "after": [
+              106,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2861,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              101,
+              41
+            ],
+            "after": [
+              106,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -267,12 +503,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "{CAIT SITH}\n「バトルやで!」",
-      "baseline": "{CAIT SITH}\n「전투행요!」",
+      "baseline": "{CAIT SITH}\n「한판 붙게 생겼네요!」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 4,
@@ -281,7 +517,46 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 00 66 8A 91 25 AE DE",
-        "patched_hex": "F0 E7 DD 95 FC 6A 2E 85 AE DE"
+        "patched_hex": "F0 E7 DD 95 FC 6A 2E 85 AE DE",
+        "rewrite_runs": [
+          "「한판 붙게 생겼네요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2991,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              100,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2991,
+            "id": 0,
+            "before": [
+              190,
+              100,
+              100,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -289,12 +564,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
       "japanese": "{RED XIII}\n「オイラ、ムシャぶるい」",
-      "baseline": "{RED XIII}\n「나,용기충면로야」",
+      "baseline": "{RED XIII}\n「나, 싸울 생각에 몸이 떨려」",
       "seed": {
         "field": "KURO_5.DAT",
         "string_id": 7,
@@ -303,7 +578,46 @@
           3
         ],
         "japanese_hex": "EE E7 DD 70 6C 86 3D 80 56 9E 05 8B 6D DE",
-        "patched_hex": "EE E7 DD 28 3D FB B1 71 FC 32 59 8E 7F DE"
+        "patched_hex": "EE E7 DD 28 3D FB B1 71 FC 32 59 8E 7F DE",
+        "rewrite_runs": [
+          "「나, 싸울 생각에 몸이 떨려」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2916,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              144,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2916,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              144,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -311,7 +625,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

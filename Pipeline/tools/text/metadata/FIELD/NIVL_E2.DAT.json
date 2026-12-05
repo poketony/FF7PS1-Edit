@@ -32,7 +32,7 @@
     },
     "001-D1": {
       "japanese": "{TIFA}\n「{CLOUD}、思い出して」",
-      "baseline": "{TIFA}\n「{CLOUD}…… 기억해 봐」",
+      "baseline": "{TIFA}\n「{CLOUD}, 기억해 봐」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -43,7 +43,7 @@
         "patched_hex": "EC E7 DD EA 3D FC 8D 6D FA 6F 57 65 DE",
         "rewrite_runs": [
           "「",
-          "…… 기억해 봐」"
+          ", 기억해 봐」"
         ]
       },
       "parts": [
@@ -59,7 +59,7 @@
     },
     "002-D1": {
       "japanese": "{TIFA}\n「そう、私、この服を着てた」",
-      "baseline": "{TIFA}\n「맞아, 나 이 옷 입고 있었어」",
+      "baseline": "{TIFA}\n「맞아, 나, 이 옷을 입고 있었어」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -69,11 +69,26 @@
         "japanese_hex": "EC E7 DD 5D 69 3D FC B5 3D 53 7B FD 75 9B FB 09 65 5F DE",
         "patched_hex": "EC E7 DD 5D 69 3D FC B5 3D 53 7B FD 75 9B FB 09 65 5F DE",
         "rewrite_runs": [
-          "「맞아, 나 이 옷 입고 있었어」"
+          "「맞아, 나, 이 옷을 입고 있었어」"
         ],
-        "window_width": [
-          166,
-          192
+        "window_sizes": [
+          {
+            "offset": 808,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              166,
+              41
+            ],
+            "after": [
+              202,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -87,7 +102,7 @@
     },
     "003-D1": {
       "japanese": "{TIFA}\n「あ……そうだったね。\n {CLOUD}、背、低かったんだね」",
-      "baseline": "{TIFA}\n「아…… 그랬지.\n {CLOUD}는 키가 작았었지」",
+      "baseline": "{TIFA}\n「아……그랬지.\n {CLOUD}, 키가, 작았구나」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -97,9 +112,9 @@
         "japanese_hex": "EC E7 DD 6B D2 D2 5D 69 1F 9D 5F 79 3E E7 3F EA 3D FB E3 3D FD C9 4B 9D 5F 99 1F 79 DE",
         "patched_hex": "EC E7 DD 6B D2 D2 5D 69 1F 9D 5F 79 3E E7 3F EA 3D FB E3 3D FD C9 4B 9D 5F 99 1F 79 DE",
         "rewrite_runs": [
-          "「아…… 그랬지.",
+          "「아……그랬지.",
           " ",
-          "는 키가 작았었지」"
+          ", 키가, 작았구나」"
         ]
       },
       "parts": [
@@ -165,7 +180,7 @@
     },
     "006-D1": {
       "japanese": "{TIFA}\n「{CLOUD}は私の話にあわせて\n この記憶をつくりだしたって言ってたけど……」",
-      "baseline": "{TIFA}\n「{CLOUD}가 내 얘기에 맞춰\n 이 기억을 지어냈다고 했지만……」",
+      "baseline": "{TIFA}\n「{CLOUD}가 내 얘기에 맞춰\n 이 기억을 만들어냈다고 했지만……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -177,7 +192,7 @@
         "rewrite_runs": [
           "「",
           "가 내 얘기에 맞춰",
-          " 이 기억을 지어냈다고 했지만……」"
+          " 이 기억을 만들어냈다고 했지만……」"
         ]
       },
       "parts": [
@@ -195,7 +210,7 @@
     },
     "007-D1": {
       "japanese": "{TIFA}\n「この星空は、{CLOUD}が自分で考えた……\n ううん、思い出したのよ」",
-      "baseline": "{TIFA}\n「이 밤하늘은 {CLOUD}가 지어낸……\n 아냐, 네가 떠올린 거야」",
+      "baseline": "{TIFA}\n「이 밤하늘은, {CLOUD}가 스스로 생각해\n 낸……\n 아니, 떠올린 거야」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -205,17 +220,40 @@
         "japanese_hex": "EC E7 DD 53 7B FA 3F FA C7 41 3D EA 0B FA 1F FA 81 25 FC 91 6F 5F D2 D2 E7 3F 69 69 99 3D FC 8D 6D FA 6F 57 5F 7B 95 DE",
         "patched_hex": "EC E7 DD 53 7B FA 3F FA C7 41 3D EA 0B FA 1F FA 81 25 FC 91 6F 5F D2 D2 E7 3F 69 69 99 3D FC 8D 6D FA 6F 57 5F 7B 95 DE",
         "rewrite_runs": [
-          "「이 밤하늘은 ",
-          "가 지어낸……",
-          " 아냐, 네가 떠올린 거야」"
+          "",
+          "\n「이 밤하늘은, ",
+          "가 스스로 생각해\n 낸……\n 아니, 떠올린 거야」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 922,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              279,
+              57
+            ],
+            "after": [
+              279,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
-        "{TIFA}\n",
+        "",
+        null,
+        "{TIFA}",
         null,
         "{CLOUD}",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -225,7 +263,7 @@
     },
     "008-D1": {
       "japanese": "{TIFA}\n「星がとってもきれいな夜、{CLOUD}と私。\n ふたり、給水塔でお話した……」",
-      "baseline": "{TIFA}\n「별이 유난히 예뻤던 밤, {CLOUD}와 나.\n 둘이서 급수탑에서 얘기했지……」",
+      "baseline": "{TIFA}\n「별이 정말 예뻤던 밤, {CLOUD}와 나.\n 둘이, 급수탑에서 얘기했지……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -235,9 +273,9 @@
         "japanese_hex": "EC E7 DD FA 3F 0B 67 9D 65 85 4D 8D 6D 73 FD 02 3D EA 67 FC B5 3E E7 3F 45 5F 89 3D FE 03 FA 49 FB C8 25 71 FC 9B 57 5F D2 D2 DE",
         "patched_hex": "EC E7 DD FA 3F 0B 67 9D 65 85 4D 8D 6D 73 FD 02 3D EA 67 FC B5 3E E7 3F 45 5F 89 3D FE 03 FA 49 FB C8 25 71 FC 9B 57 5F D2 D2 DE",
         "rewrite_runs": [
-          "「별이 유난히 예뻤던 밤, ",
+          "「별이 정말 예뻤던 밤, ",
           "와 나.",
-          " 둘이서 급수탑에서 얘기했지……」"
+          " 둘이, 급수탑에서 얘기했지……」"
         ]
       },
       "parts": [
@@ -255,7 +293,7 @@
     },
     "009-D1": {
       "japanese": "{TIFA}\n「約束だって覚えていた……」",
-      "baseline": "{TIFA}\n「약속도 기억했어……」",
+      "baseline": "{TIFA}\n「약속도 기억하고 있었어……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -265,7 +303,26 @@
         "japanese_hex": "EC E7 DD FC A6 FC A9 1F 9D 65 FA 86 6F 65 6D 5F D2 D2 DE",
         "patched_hex": "EC E7 DD FC A6 FC A9 1F 9D 65 FA 86 6F 65 6D 5F D2 D2 DE",
         "rewrite_runs": [
-          "「약속도 기억했어……」"
+          "「약속도 기억하고 있었어……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 965,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              176,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -279,7 +336,7 @@
     },
     "010-D1": {
       "japanese": "{TIFA}\n「だから私は、どんなときでも\n あなたは本当の{CLOUD}だって思っていたの」",
-      "baseline": "{TIFA}\n「그래서 난 언제나\n 네가 진짜 {CLOUD}라고 생각했어」",
+      "baseline": "{TIFA}\n「그래서 나는, 언제나\n 네가 진짜 {CLOUD}라고 생각했어」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -289,7 +346,7 @@
         "japanese_hex": "EC E7 DD 1F 4B 87 FC B5 41 3D 27 99 73 67 4D 25 85 E7 3F 6B 73 5F 41 FB AA FB 95 7B EA 1F 9D 65 FC 8D 9D 65 6D 5F 7B DE",
         "patched_hex": "EC E7 DD 1F 4B 87 FC B5 41 3D 27 99 73 67 4D 25 85 E7 3F 6B 73 5F 41 FB AA FB 95 7B EA 1F 9D 65 FC 8D 9D 65 6D 5F 7B DE",
         "rewrite_runs": [
-          "「그래서 난 언제나",
+          "「그래서 나는, 언제나",
           " 네가 진짜 ",
           "라고 생각했어」"
         ]
@@ -339,7 +396,7 @@
     },
     "012-D1": {
       "japanese": "{TIFA}\n「でも、あなた自身は信じていない……」",
-      "baseline": "{TIFA}\n「하지만 넌 스스로를 못 믿어……」",
+      "baseline": "{TIFA}\n「하지만, 너 자신은 믿지 못하고 있지……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -349,7 +406,26 @@
         "japanese_hex": "EC E7 DD 25 85 3D 6B 73 5F FA 1F FB 9E 41 FC 8B 17 65 6D 73 6D D2 D2 DE",
         "patched_hex": "EC E7 DD 25 85 3D 6B 73 5F FA 1F FB 9E 41 FC 8B 17 65 6D 73 6D D2 D2 DE",
         "rewrite_runs": [
-          "「하지만 넌 스스로를 못 믿어……」"
+          "「하지만, 너 자신은 믿지 못하고 있지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1034,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              229,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -363,7 +439,7 @@
     },
     "013-D1": {
       "japanese": "{TIFA}\n「この記憶だけじゃ足りないよね」",
-      "baseline": "{TIFA}\n「이 기억만으론 부족하겠지」",
+      "baseline": "{TIFA}\n「이 기억만으로는 부족하겠네」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -373,7 +449,7 @@
         "japanese_hex": "EC E7 DD 53 7B FC 02 FC 03 1F 51 17 9F FB BA 89 73 6D 95 79 DE",
         "patched_hex": "EC E7 DD 53 7B FC 02 FC 03 1F 51 17 9F FB BA 89 73 6D 95 79 DE",
         "rewrite_runs": [
-          "「이 기억만으론 부족하겠지」"
+          "「이 기억만으로는 부족하겠네」"
         ]
       },
       "parts": [
@@ -412,7 +488,7 @@
     },
     "001-D2-3": {
       "japanese": "{TIFA}\n「{CLOUD}、思い出して」",
-      "baseline": "{TIFA}\n「{CLOUD}…… 기억해 봐」",
+      "baseline": "{TIFA}\n「{CLOUD}, 기억해 봐」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -424,7 +500,7 @@
         "patched_hex": "EC E7 DD EA 3D 71 FB 8F 01 E4 03 DE",
         "rewrite_runs": [
           "「",
-          "…… 기억해 봐」"
+          ", 기억해 봐」"
         ]
       },
       "parts": [
@@ -440,7 +516,7 @@
     },
     "002-D2-3": {
       "japanese": "{TIFA}\n「そう、私、この服を着てた」",
-      "baseline": "{TIFA}\n「맞아, 나 이 옷 입고 있었어」",
+      "baseline": "{TIFA}\n「맞아, 나, 이 옷을 입고 있었어」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -451,7 +527,43 @@
         "japanese_hex": "EC E7 DD 5D 69 3D FC B5 3D 53 7B FD 75 9B FB 09 65 5F DE",
         "patched_hex": "EC E7 DD 24 4F 3D 28 3D 6C E4 FB A8 8B E4 FB C2 1E E4 91 81 09 DE",
         "rewrite_runs": [
-          "「맞아, 나 이 옷 입고 있었어」"
+          "「맞아, 나, 이 옷을 입고 있었어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 808,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              202,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 808,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              202,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -465,7 +577,7 @@
     },
     "003-D2-3": {
       "japanese": "{TIFA}\n「あ……そうだったね。\n {CLOUD}、背、低かったんだね」",
-      "baseline": "{TIFA}\n「아…… 그랬지.\n {CLOUD}는 키가 작았었지」",
+      "baseline": "{TIFA}\n「아……그랬지.\n {CLOUD}, 키가, 작았구나」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -476,9 +588,9 @@
         "japanese_hex": "EC E7 DD 6B D2 D2 5D 69 1F 9D 5F 79 3E E7 3F EA 3D FB E3 3D FD C9 4B 9D 5F 99 1F 79 DE",
         "patched_hex": "EC E7 DD 7A D2 D2 24 FD 4D 81 9B 3E E7 3F EA 3D FC 53 3D FB C6 7E 81 9B DE",
         "rewrite_runs": [
-          "「아…… 그랬지.",
+          "「아……그랬지.",
           " ",
-          "는 키가 작았었지」"
+          ", 키가, 작았구나」"
         ]
       },
       "parts": [
@@ -546,7 +658,7 @@
     },
     "006-D2-3": {
       "japanese": "{TIFA}\n「{CLOUD}は私の話にあわせて\n この記憶をつくりだしたって言ってたけど……」",
-      "baseline": "{TIFA}\n「{CLOUD}가 내 얘기에 맞춰\n 이 기억을 지어냈다고 했지만……」",
+      "baseline": "{TIFA}\n「{CLOUD}가 내 얘기에 맞춰\n 이 기억을 만들어냈다고 했지만……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -559,7 +671,7 @@
         "rewrite_runs": [
           "「",
           "가 내 얘기에 맞춰",
-          " 이 기억을 지어냈다고 했지만……」"
+          " 이 기억을 만들어냈다고 했지만……」"
         ]
       },
       "parts": [
@@ -577,7 +689,7 @@
     },
     "007-D2-3": {
       "japanese": "{TIFA}\n「この星空は、{CLOUD}が自分で考えた……\n ううん、思い出したのよ」",
-      "baseline": "{TIFA}\n「이 밤하늘은 {CLOUD}가 지어낸……\n 아냐, 네가 떠올린 거야」",
+      "baseline": "{TIFA}\n「이 밤하늘은, {CLOUD}가 스스로 생각해\n 낸……\n 아니, 떠올린 거야」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -588,17 +700,57 @@
         "japanese_hex": "EC E7 DD 53 7B FA 3F FA C7 41 3D EA 0B FA 1F FA 81 25 FC 91 6F 5F D2 D2 E7 3F 69 69 99 3D FC 8D 6D FA 6F 57 5F 7B 95 DE",
         "patched_hex": "EC E7 DD 6C E4 06 A5 FA 5E 8A 3D EA 13 E4 58 58 8E E4 2B 14 A6 D2 D2 E7 3F 0B FB BE 3D 2B 14 01 FA 47 E4 18 7F DE",
         "rewrite_runs": [
-          "「이 밤하늘은 ",
-          "가 지어낸……",
-          " 아냐, 네가 떠올린 거야」"
+          "",
+          "\n「이 밤하늘은, ",
+          "가 스스로 생각해\n 낸……\n 아니, 떠올린 거야」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 922,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              279,
+              57
+            ],
+            "after": [
+              279,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 922,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              279,
+              57
+            ],
+            "after": [
+              279,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
-        "{TIFA}\n",
+        "",
+        null,
+        "{TIFA}",
         null,
         "{CLOUD}",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -608,7 +760,7 @@
     },
     "008-D2-3": {
       "japanese": "{TIFA}\n「星がとってもきれいな夜、{CLOUD}と私。\n ふたり、給水塔でお話した……」",
-      "baseline": "{TIFA}\n「별이 유난히 예뻤던 밤, {CLOUD}와 나.\n 둘이서 급수탑에서 얘기했지……」",
+      "baseline": "{TIFA}\n「별이 정말 예뻤던 밤, {CLOUD}와 나.\n 둘이, 급수탑에서 얘기했지……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -619,9 +771,9 @@
         "japanese_hex": "EC E7 DD FA 3F 0B 67 9D 65 85 4D 8D 6D 73 FD 02 3D EA 67 FC B5 3E E7 3F 45 5F 89 3D FE 03 FA 49 FB C8 25 71 FC 9B 57 5F D2 D2 DE",
         "patched_hex": "EC E7 DD 06 6C E4 FA 23 93 AD E4 7A FA BA 79 FD 86 75 E4 FB 1E 3D EA 84 E4 28 3E E7 3F FA 79 6C 54 3D FA 2F BB FC 59 6E 54 E4 6C 7F 71 0E 75 D2 D2 DE",
         "rewrite_runs": [
-          "「별이 유난히 예뻤던 밤, ",
+          "「별이 정말 예뻤던 밤, ",
           "와 나.",
-          " 둘이서 급수탑에서 얘기했지……」"
+          " 둘이, 급수탑에서 얘기했지……」"
         ]
       },
       "parts": [
@@ -639,7 +791,7 @@
     },
     "009-D2-3": {
       "japanese": "{TIFA}\n「約束だって覚えていた……」",
-      "baseline": "{TIFA}\n「약속도 기억했어……」",
+      "baseline": "{TIFA}\n「약속도 기억하고 있었어……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -650,7 +802,7 @@
         "japanese_hex": "EC E7 DD FC A6 FC A9 1F 9D 65 FA 86 6F 65 6D 5F D2 D2 DE",
         "patched_hex": "EC E7 DD FA 76 74 45 E4 71 FB 8F A5 1E E4 91 81 09 D2 D2 DE",
         "rewrite_runs": [
-          "「약속도 기억했어……」"
+          "「약속도 기억하고 있었어……」"
         ]
       },
       "parts": [
@@ -664,7 +816,7 @@
     },
     "010-D2-3": {
       "japanese": "{TIFA}\n「だから私は、どんなときでも\n あなたは本当の{CLOUD}だって思っていたの」",
-      "baseline": "{TIFA}\n「그래서 난 언제나\n 네가 진짜 {CLOUD}라고 생각했어」",
+      "baseline": "{TIFA}\n「그래서 나는, 언제나\n 네가 진짜 {CLOUD}라고 생각했어」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -675,7 +827,7 @@
         "japanese_hex": "EC E7 DD 1F 4B 87 FC B5 41 3D 27 99 73 67 4D 25 85 E7 3F 6B 73 5F 41 FB AA FB 95 7B EA 1F 9D 65 FC 8D 9D 65 6D 5F 7B DE",
         "patched_hex": "EC E7 DD 24 4F 54 E4 28 31 3D 09 FA 8A E4 4D A8 45 E7 3F FA 4E E4 9D FD 8E E4 EA A8 1E E4 2B 14 A5 1E E4 91 81 09 DE",
         "rewrite_runs": [
-          "「그래서 난 언제나",
+          "「그래서 나는, 언제나",
           " 네가 진짜 ",
           "라고 생각했어」"
         ]
@@ -726,7 +878,7 @@
     },
     "012-D2-3": {
       "japanese": "{TIFA}\n「でも、あなた自身は信じていない……」",
-      "baseline": "{TIFA}\n「하지만 넌 스스로를 못 믿어……」",
+      "baseline": "{TIFA}\n「하지만, 너 자신은 믿지 못하고 있지……」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -737,7 +889,43 @@
         "japanese_hex": "EC E7 DD 25 85 3D 6B 73 5F FA 1F FB 9E 41 FC 8B 17 65 6D 73 6D D2 D2 DE",
         "patched_hex": "EC E7 DD A5 9B 5C 3D AA E4 92 77 8A E4 FB 16 1E E4 91 9B E4 7C 7A D2 D2 DE",
         "rewrite_runs": [
-          "「하지만 넌 스스로를 못 믿어……」"
+          "「하지만, 너 자신은 믿지 못하고 있지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1034,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              244,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1034,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              244,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -751,7 +939,7 @@
     },
     "013-D2-3": {
       "japanese": "{TIFA}\n「この記憶だけじゃ足りないよね」",
-      "baseline": "{TIFA}\n「이 기억만으론 부족하겠지」",
+      "baseline": "{TIFA}\n「이 기억만으로는 부족하겠네」",
       "seed": {
         "field": "NIVL_E2.DAT",
         "discs": [
@@ -762,7 +950,7 @@
         "japanese_hex": "EC E7 DD 53 7B FC 02 FC 03 1F 51 17 9F FB BA 89 73 6D 95 79 DE",
         "patched_hex": "EC E7 DD 6C E4 71 FB 8F 5C 0B FA AB E4 69 FB DC A5 1D AA DE",
         "rewrite_runs": [
-          "「이 기억만으론 부족하겠지」"
+          "「이 기억만으로는 부족하겠네」"
         ]
       },
       "parts": [

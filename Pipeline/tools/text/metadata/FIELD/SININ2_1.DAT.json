@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "더이상 마테리아를 가질 수 없음.  \n마테리아를 하나 이상 버려주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 0,
@@ -14,7 +14,64 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E4 E4 E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E4 E4 E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2968,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2968,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2968,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -24,12 +81,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "神羅屋敷2階",
-      "baseline": "신라저택 2층",
+      "baseline": "신라 저택 2층",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 5,
@@ -39,7 +96,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FB 0F FD 78 35 FB 15",
-        "patched_hex": "77 A8 94 FC 5C E4 35 FC 37"
+        "patched_hex": "77 A8 94 FC 5C E4 35 FC 37",
+        "rewrite_runs": [
+          "신라 저택 2층"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +107,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "『エネミーランチャ』を手にいれた!",
-      "baseline": "『에너미 런쳐』를 손에 넣었다!",
+      "baseline": "『에너미 런처』를 손에 넣었다!",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 11,
@@ -62,7 +122,10 @@
           3
         ],
         "japanese_hex": "B0 6E 78 7E D0 86 98 60 9E B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E 2D 62 E4 51 FC 27 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E 2D 62 E4 51 FC 27 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에너미 런처』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +133,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "『オーディーン』のマテリアを手にいれた!",
-      "baseline": "『오ー딘』마테리아를 손에 넣었다!",
+      "baseline": "『오딘』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 19,
@@ -85,7 +148,10 @@
           3
         ],
         "japanese_hex": "B0 70 D0 24 A6 D0 98 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 83 D0 FA 82 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 83 D0 FA 82 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『오딘』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -93,12 +159,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "「いやな予感が……」\n    それでも金庫をあける\n    やめる",
-      "baseline": "「나쁜 예감이……」\n    그래도 금고를 연다\n    관둔다",
+      "baseline": "「불길한 예감이……」\n    그래도 금고를 연다\n    그만둔다",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 22,
@@ -108,7 +174,12 @@
           3
         ],
         "japanese_hex": "DD 6D 91 73 FC 26 FC 9F 0B D2 D2 DE E7 3F 3F 3F 3F 5D 8D 25 85 FA 99 FE 3B 9B 6B 51 8B E7 3F 3F 3F 3F 91 83 8B",
-        "patched_hex": "DD 28 FA 00 E4 FB A2 FA 01 6C D2 D2 DE E7 3F 3F 3F 3F 24 4F 45 E4 25 1E 0D E4 CB 79 E7 3F 3F 3F 3F 21 FA 78 79"
+        "patched_hex": "DD 28 FA 00 E4 FB A2 FA 01 6C D2 D2 DE E7 3F 3F 3F 3F 24 4F 45 E4 25 1E 0D E4 CB 79 E7 3F 3F 3F 3F 21 FA 78 79",
+        "rewrite_runs": [
+          "「불길한 예감이……」",
+          "    그래도 금고를 연다",
+          "    그만둔다"
+        ]
       },
       "parts": [
         "",
@@ -120,12 +191,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "\n        メモリ",
-      "baseline": "\n        다이얼",
+      "baseline": "\n        눈금",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 23,
@@ -135,7 +206,10 @@
           3
         ],
         "japanese_hex": "E7 3F 3F 3F 3F 3F 3F 3F 3F 82 84 88",
-        "patched_hex": "E7 3F 3F 3F 3F 3F 3F 3F 3F 79 6C FB 92"
+        "patched_hex": "E7 3F 3F 3F 3F 3F 3F 3F 3F 79 6C FB 92",
+        "rewrite_runs": [
+          "        눈금"
+        ]
       },
       "parts": [
         "\n",
@@ -143,12 +217,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "せいこう",
-      "baseline": "  성공",
+      "baseline": "성공",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 25,
@@ -158,7 +232,10 @@
           3
         ],
         "japanese_hex": "5B 6D 53 69",
-        "patched_hex": "3F E4 FA 11 FA 1E"
+        "patched_hex": "3F E4 FA 11 FA 1E",
+        "rewrite_runs": [
+          "성공"
+        ]
       },
       "parts": [
         "",
@@ -166,12 +243,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "失敗",
-      "baseline": " 실패",
+      "baseline": "실패",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 26,
@@ -181,7 +258,10 @@
           3
         ],
         "japanese_hex": "FC 60 FC 61",
-        "patched_hex": "E4 78 FC 75"
+        "patched_hex": "E4 78 FC 75",
+        "rewrite_runs": [
+          "실패"
+        ]
       },
       "parts": [
         "",
@@ -189,12 +269,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "キーアイテム『地下室のカギ』を手にいれた!",
-      "baseline": "키ー아이템『지하실의 열쇠』를 손에 넣었다!",
+      "baseline": "키 아이템 『지하실 열쇠』를 손에 넣었다!",
       "seed": {
         "field": "SININ2_1.DAT",
         "string_id": 27,
@@ -204,7 +284,10 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 FA 03 FB 08 FD 8E 7B 4A 0C B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 9B A5 78 7B E4 FB 9C FB 5D FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 9B A5 78 7B E4 FB 9C FB 5D FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "키 아이템 『지하실 열쇠』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -212,8 +295,104 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "178-D1": {
+      "japanese": "「ふたのウラに文字がきざまれている」\n        {GREEN}【1】 … 右 36",
+      "baseline": "「뚜껑 뒷면에 글자가 새겨져 있다」\n        {GREEN}【1】 … 오른쪽 36",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININ2_1.DAT",
+        "string_id": 178,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 45 5F 7B 68 86 75 FE 1D FB 50 0B 4D 15 7D 8D 65 6D 8B DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 D7 34 D8 3F D2 3F FA A8 3F 36 39",
+        "patched_hex": "DD FA 8F FE 00 7B E4 FD 3D 59 6E E4 60 92 13 E4 65 FC 9A 91 79 DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 FD CB 34 FD CC 3F D2 3F 68 3F 36 39",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뚜껑 뒷면에 글자가 새겨져 있다」",
+          "        ",
+          "【1】 … 오른쪽 36"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "178-D2": {
+      "japanese": "「ふたのウラに文字がきざまれている」\n        {GREEN}【1】 … 右 36",
+      "baseline": "「뚜껑 뒷면에 글자가 새겨져 있다」\n        {GREEN}【1】 … 오른쪽 36",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININ2_1.DAT",
+        "string_id": 178,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 45 5F 7B 68 86 75 FE 1D FB 50 0B 4D 15 7D 8D 65 6D 8B DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 D7 34 D8 3F D2 3F FA A8 3F 36 39",
+        "patched_hex": "DD FA 8F FE 00 7B E4 FD 3D 59 6E E4 60 92 13 E4 65 FC 9A 91 79 DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 FD CB 34 FD CC 3F D2 3F 68 3F 36 39",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뚜껑 뒷면에 글자가 새겨져 있다」",
+          "        ",
+          "【1】 … 오른쪽 36"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "178-D3": {
+      "japanese": "「ふたのウラに文字がきざまれている」\n        {GREEN}【1】 … 右 36",
+      "baseline": "「뚜껑 뒷면에 글자가 새겨져 있다」\n        {GREEN}【1】 … 오른쪽 36",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININ2_1.DAT",
+        "string_id": 178,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 45 5F 7B 68 86 75 FE 1D FB 50 0B 4D 15 7D 8D 65 6D 8B DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 D7 34 D8 3F D2 3F FA A8 3F 36 39",
+        "patched_hex": "DD FA 8F FE 00 7B E4 FD 3D 59 6E E4 60 92 13 E4 65 FC 9A 91 79 DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 FD CB 34 FD CC 3F D2 3F 68 3F 36 39",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뚜껑 뒷면에 글자가 새겨져 있다」",
+          "        ",
+          "【1】 … 오른쪽 36"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

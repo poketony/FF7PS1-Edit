@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "古代種の神殿",
-      "baseline": "고대종의 신전   ",
+      "baseline": "고대종의 신전",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "FB 2E FB 2F FB 30 7B FA 35 FB 21",
-        "patched_hex": "1E 42 CC 7B E4 77 95 E4 E4 E4"
+        "patched_hex": "1E 42 CC 7B E4 77 95 E4 E4 E4",
+        "rewrite_runs": [
+          "고대종의 신전"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{AERITH}\n「ふぅ〜〜\n やったね!」",
-      "baseline": "{AERITH}\n「후우〜〜\n 해냈어!」",
+      "baseline": "{AERITH}\n「후우~~\n 해냈네!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 1,
@@ -35,7 +38,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 45 A9 D1 D1 E7 3F 91 9D 5F 79 AE DE",
-        "patched_hex": "ED E7 DD FC A9 68 D1 D1 E7 3F 01 FD 26 09 AE DE"
+        "patched_hex": "ED E7 DD FC A9 68 D1 D1 E7 3F 01 FD 26 09 AE DE",
+        "rewrite_runs": [
+          "「후우~~",
+          " 해냈네!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -45,12 +52,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{AERITH}\n「あっ……{CLOUD}。\n たいへん!!」",
-      "baseline": "{AERITH}\n「앗……{CLOUD}.\n 큰일이야!」",
+      "baseline": "{AERITH}\n「앗……{CLOUD}.\n 큰일이야!!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 3,
@@ -58,7 +65,12 @@
           1
         ],
         "japanese_hex": "ED E7 DD 6B 9D D2 D2 EA 3E E7 3F 5F 6D 47 99 AE AE DE",
-        "patched_hex": "ED E7 DD FB 84 D2 D2 EA 3E E7 3F FC 52 90 6C 7F AE DE"
+        "patched_hex": "ED E7 DD FB 84 D2 D2 EA 3E E7 3F FC 52 90 6C 7F AE DE",
+        "rewrite_runs": [
+          "「앗……",
+          ".",
+          " 큰일이야!!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -70,12 +82,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{AERITH}\n「はやく、こっち!」",
-      "baseline": "{AERITH}\n「얼른,여기!」",
+      "baseline": "{AERITH}\n「어서, 이쪽으로!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 4,
@@ -85,7 +97,63 @@
           3
         ],
         "japanese_hex": "ED E7 DD 41 91 4F 3D 53 9D 61 AE DE",
-        "patched_hex": "ED E7 DD FB 92 FA B9 3D 82 71 AE DE"
+        "patched_hex": "ED E7 DD FB 92 FA B9 3D 82 71 AE DE",
+        "rewrite_runs": [
+          "「어서, 이쪽으로!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5677,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              112,
+              41
+            ],
+            "after": [
+              125,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5677,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              112,
+              41
+            ],
+            "after": [
+              125,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5677,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              112,
+              41
+            ],
+            "after": [
+              125,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -93,12 +161,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "{AERITH}\n「古代種の知識がいっぱい」{NEW}\n「ううん、知識なんかじゃない。\n そう……意識……生きてる心……」",
-      "baseline": "{AERITH}\n「고대종의 지식이 가득」{NEW}\n「으응,지식따위가 아냐.\n 그래……의식……살아있는 마음……」",
+      "baseline": "{AERITH}\n「고대종의 지식이 가득해」{NEW}\n「아니, 지식 같은 게 아니야.\n 그래……의식……살아 있는 마음……」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 5,
@@ -106,7 +174,31 @@
           1
         ],
         "japanese_hex": "ED E7 DD FB 2E FB 2F FB 30 7B FC 85 FD 0C 0B 6D 9D 2A 6D DE E8 DD 69 69 99 3D FC 85 FD 0C 73 99 4B 17 9F 73 6D 3E E7 3F 5D 69 D2 D2 FC 81 FD 0C D2 D2 FA 15 4D 65 8B FC 11 D2 D2 DE",
-        "patched_hex": "ED E7 DD 1E 42 CC 7B E4 9B FB 71 6C E4 13 FA 7E DE E8 DD 0B FB BE 3D 9B FB 71 FA 85 6A 13 E4 7A FB 3A 3E E7 3F 24 4F D2 D2 7B FB 71 D2 D2 FB 49 7A 91 31 E4 5A 8C D2 D2 DE"
+        "patched_hex": "ED E7 DD 1E 42 CC 7B E4 9B FB 71 6C E4 13 FA 7E DE E8 DD 0B FB BE 3D 9B FB 71 FA 85 6A 13 E4 7A FB 3A 3E E7 3F 24 4F D2 D2 7B FB 71 D2 D2 FB 49 7A 91 31 E4 5A 8C D2 D2 DE",
+        "rewrite_runs": [
+          "「고대종의 지식이 가득해」",
+          "「아니, 지식 같은 게 아니야.",
+          " 그래……의식……살아 있는 마음……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5723,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              232,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -118,12 +210,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D1": {
       "japanese": "{AERITH}\n「何か、言いたがってる」",
-      "baseline": "{AERITH}\n「무엇인가,말하고 싶어해」",
+      "baseline": "{AERITH}\n「뭔가, 말하고 싶어 해」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 6,
@@ -131,7 +223,10 @@
           1
         ],
         "japanese_hex": "ED E7 DD FB 27 4B 3D FC 58 6D 5F 0B 9D 65 8B DE",
-        "patched_hex": "ED E7 DD 80 FD 81 8F 13 3D 26 A5 1E E4 FA AF 09 01 DE"
+        "patched_hex": "ED E7 DD 80 FD 81 8F 13 3D 26 A5 1E E4 FA AF 09 01 DE",
+        "rewrite_runs": [
+          "「뭔가, 말하고 싶어 해」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -139,12 +234,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
       "japanese": "{AERITH}\n「ごめんね、わからないの」",
-      "baseline": "{AERITH}\n「미안해,모르겠어」",
+      "baseline": "{AERITH}\n「미안해, 무슨 말인지 모르겠어」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 7,
@@ -152,7 +247,29 @@
           1
         ],
         "japanese_hex": "ED E7 DD 13 83 99 79 3D 97 4B 87 73 6D 7B DE",
-        "patched_hex": "ED E7 DD 62 8D 01 3D 5E 97 1D 09 DE"
+        "patched_hex": "ED E7 DD 62 8D 01 3D 5E 97 1D 09 DE",
+        "rewrite_runs": [
+          "「미안해, 무슨 말인지 모르겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5761,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              160,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -160,12 +277,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{AERITH}\n「えっ?」",
-      "baseline": "{AERITH}\n「엣?」",
+      "baseline": "{AERITH}\n「응?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 8,
@@ -175,7 +292,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6F 9D AF DE",
-        "patched_hex": "ED E7 DD FC 9E AF DE"
+        "patched_hex": "ED E7 DD FC 9E AF DE",
+        "rewrite_runs": [
+          "「응?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -183,12 +303,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "{AERITH}\n「な〜に?」",
-      "baseline": "{AERITH}\n「뭐〜야?」",
+      "baseline": "{AERITH}\n「뭐~라고?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 9,
@@ -198,7 +318,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 73 D1 75 AF DE",
-        "patched_hex": "ED E7 DD 61 D1 7F AF DE"
+        "patched_hex": "ED E7 DD 61 D1 7F AF DE",
+        "rewrite_runs": [
+          "「뭐~라고?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -206,12 +329,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{AERITH}\n「えっ? 見せる?\n 見せてくれるの?」",
-      "baseline": "{AERITH}\n「엣? 보여줘?\n 보여주는 거야?」",
+      "baseline": "{AERITH}\n「응? 보여 준다고?\n 보여 줄 거야?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 11,
@@ -221,7 +344,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6F 9D AF 3F FB CF 5B 8B AF E7 3F FB CF 5B 65 4F 8D 8B 7B AF DE",
-        "patched_hex": "ED E7 DD FC 9E AF E4 67 82 FC 02 AF E7 3F 67 82 9A 31 E4 18 7F AF DE"
+        "patched_hex": "ED E7 DD FC 9E AF E4 67 82 FC 02 AF E7 3F 67 82 9A 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「응? 보여 준다고?",
+          " 보여 줄 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5830,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              122,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5830,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              122,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5830,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              122,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -231,12 +411,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「見えた?」",
-      "baseline": "{AERITH}\n「봤어?」",
+      "baseline": "{AERITH}\n「보였어?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 12,
@@ -246,7 +426,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD FB CF 6F 5F AF DE",
-        "patched_hex": "ED E7 DD FD 53 09 AF DE"
+        "patched_hex": "ED E7 DD FD 53 09 AF DE",
+        "rewrite_runs": [
+          "「보였어?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -254,12 +437,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{BARRET}\n「おう、しっかり見たぜ」",
-      "baseline": "{BARRET}\n「오우,확실히 봤다고」",
+      "baseline": "{BARRET}\n「그래, 똑똑히 봤지」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 13,
@@ -269,7 +452,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 69 3D 57 9D 4B 89 FB CF 5F 1B DE",
-        "patched_hex": "EB E7 DD 83 68 3D FC A2 78 AD E4 FD 53 79 1E DE"
+        "patched_hex": "EB E7 DD 83 68 3D FC A2 78 AD E4 FD 53 79 1E DE",
+        "rewrite_runs": [
+          "「그래, 똑똑히 봤지」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -277,12 +463,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{TIFA}\n「……見えたわ」",
-      "baseline": "{TIFA}\n「……봤어요」",
+      "baseline": "{TIFA}\n「……보였어」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 14,
@@ -292,7 +478,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 FB CF 6F 5F 97 DE",
-        "patched_hex": "EC E7 DD D2 D2 FD 53 09 85 DE"
+        "patched_hex": "EC E7 DD D2 D2 FD 53 09 85 DE",
+        "rewrite_runs": [
+          "「……보였어」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -300,12 +489,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{RED XIII}\n「見、見た」",
-      "baseline": "{RED XIII}\n「봐,봤어」",
+      "baseline": "{RED XIII}\n「봐, 봤어」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 15,
@@ -315,7 +504,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD FB CF 3D FB CF 5F DE",
-        "patched_hex": "EE E7 DD 03 3D FD 53 09 DE"
+        "patched_hex": "EE E7 DD 03 3D FD 53 09 DE",
+        "rewrite_runs": [
+          "「봐, 봤어」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -323,12 +515,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016-D1": {
       "japanese": "{CAIT SITH}\n「よう見えましたわ。\n ツォンも、災難やったなぁ」",
-      "baseline": "{CAIT SITH}\n「잘 보였어요.\n 청도,큰일이었군요」",
+      "baseline": "{CAIT SITH}\n「똑똑히 보였어요.\n 청도, 봉변을 당했군요」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 16,
@@ -336,7 +528,30 @@
           1
         ],
         "japanese_hex": "F0 E7 DD 95 69 FB CF 6F 7D 57 5F 97 3E E7 3F 62 AC 98 85 3D FD 8D FD 2D 91 9D 5F 73 A5 DE",
-        "patched_hex": "F0 E7 DD FB C9 E4 67 FB 9F 09 85 3E E7 3F FC 25 45 3D FC 52 90 6C 81 23 85 DE"
+        "patched_hex": "F0 E7 DD FB C9 E4 67 FB 9F 09 85 3E E7 3F FC 25 45 3D FC 52 90 6C 81 23 85 DE",
+        "rewrite_runs": [
+          "「똑똑히 보였어요.",
+          " 청도, 봉변을 당했군요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6651,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              162,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -346,12 +561,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D1": {
       "japanese": "{YUFFIE}\n「キモチワリィな〜!」",
-      "baseline": "{YUFFIE}\n「기분 나쁜걸〜!」",
+      "baseline": "{YUFFIE}\n「기분 나쁘네~!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 17,
@@ -359,7 +574,10 @@
           1
         ],
         "japanese_hex": "EF E7 DD 4C 84 60 96 88 A6 73 D1 AE DE",
-        "patched_hex": "EF E7 DD 71 89 E4 28 FA 00 1A D1 AE DE"
+        "patched_hex": "EF E7 DD 71 89 E4 28 FA 00 1A D1 AE DE",
+        "rewrite_runs": [
+          "「기분 나쁘네~!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -367,7 +585,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D1": {
@@ -380,7 +598,10 @@
           1
         ],
         "japanese_hex": "F1 E7 DD FB 2E FB 2F FB 30 0B FB CF 5B 5F FE 2A FD CB 4B D2 D2 DE",
-        "patched_hex": "F1 E7 DD 1E 42 CC 6C E4 67 82 FB E4 E4 FC A3 FB A0 8F 13 D2 D2 DE"
+        "patched_hex": "F1 E7 DD 1E 42 CC 6C E4 67 82 FB E4 E4 FC A3 FB A0 8F 13 D2 D2 DE",
+        "rewrite_runs": [
+          "「고대종이 보여준 환영인가……」"
+        ]
       },
       "parts": [
         "{VINCENT}\n",
@@ -388,12 +609,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D1": {
       "japanese": "{CID}\n「おいおい!\n どんなシカケになってんだぁ?」",
-      "baseline": "{CID}\n「어이어이!\n 무슨 속임수인 거냐?」",
+      "baseline": "{CID}\n「어이어이!\n 대체 무슨 장치를 해 놓은 거냐?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 19,
@@ -401,7 +622,30 @@
           1
         ],
         "japanese_hex": "F2 E7 DD 71 6D 71 6D AE E7 3F 27 99 73 56 4A 50 75 73 9D 65 99 1F A5 AF DE",
-        "patched_hex": "F2 E7 DD 09 6C 09 6C AE E7 3F 80 FB 6D E4 74 FB C1 BB 8F E4 18 FB 3A AF DE"
+        "patched_hex": "F2 E7 DD 09 6C 09 6C AE E7 3F 80 FB 6D E4 74 FB C1 BB 8F E4 18 FB 3A AF DE",
+        "rewrite_runs": [
+          "「어이어이!",
+          " 대체 무슨 장치를 해 놓은 거냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6399,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              186,
+              57
+            ],
+            "after": [
+              213,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -411,12 +655,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D1": {
       "japanese": "{CLOUD}\n「……壁画の部屋はどこだ?」",
-      "baseline": "{CLOUD}\n「……벽화의 방은 어디지?」",
+      "baseline": "{CLOUD}\n「……벽화가 있는 방은 어디지?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 20,
@@ -424,7 +668,29 @@
           1
         ],
         "japanese_hex": "EA E7 DD D2 D2 FC 1F FA 2D 7B FB 18 FB 0F 41 27 53 1F AF DE",
-        "patched_hex": "EA E7 DD D2 D2 FB 2D AC 7B E4 FB 20 8A E4 09 FA 97 9B AF DE"
+        "patched_hex": "EA E7 DD D2 D2 FB 2D AC 7B E4 FB 20 8A E4 09 FA 97 9B AF DE",
+        "rewrite_runs": [
+          "「……벽화가 있는 방은 어디지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5437,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              180,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -432,12 +698,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021-D1": {
       "japanese": "{AERITH}\n「もうすぐ、ね」",
-      "baseline": "{AERITH}\n「얼마 남지 않았어」",
+      "baseline": "{AERITH}\n「거의 다 왔어, 이제」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 21,
@@ -445,7 +711,10 @@
           1
         ],
         "japanese_hex": "ED E7 DD 85 69 59 0F 3D 79 DE",
-        "patched_hex": "ED E7 DD FB 92 5A E4 2A 9B E4 7C 7E 09 DE"
+        "patched_hex": "ED E7 DD FB 92 5A E4 2A 9B E4 7C 7E 09 DE",
+        "rewrite_runs": [
+          "「거의 다 왔어, 이제」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -453,12 +722,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022-D1": {
       "japanese": "{CLOUD}\n「セフィロスがいるんだな?」",
-      "baseline": "{CLOUD}\n「세피로스가 있는 거군」",
+      "baseline": "{CLOUD}\n「세피로스가 있는 거지?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 22,
@@ -466,7 +735,10 @@
           1
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 0B 6D 8B 99 1F 73 AF DE",
-        "patched_hex": "EA E7 DD 72 76 8E 58 13 E4 91 31 E4 18 23 DE"
+        "patched_hex": "EA E7 DD 72 76 8E 58 13 E4 91 31 E4 18 23 DE",
+        "rewrite_runs": [
+          "「세피로스가 있는 거지?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -474,12 +746,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D1": {
       "japanese": "{CLOUD}\n「あいつが何を考えようと\n ここで終わりだ」{NEW}\n「俺が倒す!」",
-      "baseline": "{CLOUD}\n「녀석이 뭘 꾸미고 있다해도\n 여기서 끝이다」{NEW}\n「내가 쓰러트리겠어!」",
+      "baseline": "{CLOUD}\n「녀석이 무슨 생각을 하든\n 여기서 끝이야」{NEW}\n「내가 쓰러뜨리겠어!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 23,
@@ -487,7 +759,12 @@
           1
         ],
         "japanese_hex": "EA E7 DD 6B 6D 63 0B FB 27 9B FC 91 6F 95 69 67 E7 3F 53 53 25 FB DA 97 89 1F DE E8 DD FC B1 0B FC B8 59 AE DE",
-        "patched_hex": "EA E7 DD 2F 5B 6C E4 FB 12 E4 FD 16 62 1E E4 91 79 01 45 E7 3F 82 71 54 E4 FA 3F 6C 79 DE E8 DD 6F 13 E4 FB 7B 50 66 88 1D 09 AE DE"
+        "patched_hex": "EA E7 DD 2F 5B 6C E4 FB 12 E4 FD 16 62 1E E4 91 79 01 45 E7 3F 82 71 54 E4 FA 3F 6C 79 DE E8 DD 6F 13 E4 FB 7B 50 66 88 1D 09 AE DE",
+        "rewrite_runs": [
+          "「녀석이 무슨 생각을 하든",
+          " 여기서 끝이야」",
+          "「내가 쓰러뜨리겠어!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -499,12 +776,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D1": {
       "japanese": "{BARRET}\n「オレたちが、だろ?」",
-      "baseline": "{BARRET}\n「우리들,이겠지?」",
+      "baseline": "{BARRET}\n「우리가, 쓰러뜨리는 거겠지?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 24,
@@ -512,7 +789,29 @@
           1
         ],
         "japanese_hex": "EB E7 DD 70 8C 5F 61 0B 3D 1F 8F AF DE",
-        "patched_hex": "EB E7 DD 68 88 4B 3D 6C 1D 9B AF DE"
+        "patched_hex": "EB E7 DD 68 88 4B 3D 6C 1D 9B AF DE",
+        "rewrite_runs": [
+          "「우리가, 쓰러뜨리는 거겠지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6040,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              132,
+              41
+            ],
+            "after": [
+              192,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -520,12 +819,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "{TIFA}\n「私たちだっているわ」",
-      "baseline": "{TIFA}\n「우리들도 있다구」",
+      "baseline": "{TIFA}\n「우리도 있잖아」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 25,
@@ -535,7 +834,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FC B5 5F 61 1F 9D 65 6D 8B 97 DE",
-        "patched_hex": "EC E7 DD 68 88 4B 45 E4 91 79 22 DE"
+        "patched_hex": "EC E7 DD 68 88 4B 45 E4 91 79 22 DE",
+        "rewrite_runs": [
+          "「우리도 있잖아」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -543,12 +845,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026-D1": {
       "japanese": "{RED XIII}\n「オイラを忘れるなよ!」",
-      "baseline": "{RED XIII}\n「나를 잊지 말라구!」",
+      "baseline": "{RED XIII}\n「나를 잊지 마!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 26,
@@ -556,7 +858,10 @@
           1
         ],
         "japanese_hex": "EE E7 DD 70 6C 86 9B FC 08 8D 8B 73 95 AE DE",
-        "patched_hex": "EE E7 DD 28 0D E4 FB C5 9B E4 26 A8 22 AE DE"
+        "patched_hex": "EE E7 DD 28 0D E4 FB C5 9B E4 26 A8 22 AE DE",
+        "rewrite_runs": [
+          "「나를 잊지 마!」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -564,12 +869,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027-D1": {
       "japanese": "{CAIT SITH}\n「簡単に倒せんのやろか……」",
-      "baseline": "{CAIT SITH}\n「손쉽게 상대할 수 있을는지……」",
+      "baseline": "{CAIT SITH}\n「쉽게 쓰러뜨릴 수 있을까요……」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 27,
@@ -577,7 +882,10 @@
           1
         ],
         "japanese_hex": "F0 E7 DD FE 25 FA CD 75 FC B8 5B 99 7B 91 8F 4B D2 D2 DE",
-        "patched_hex": "F0 E7 DD FB 5A FD 5D 1B E4 0A 42 04 E4 BB E4 91 8B 31 9B D2 D2 DE"
+        "patched_hex": "F0 E7 DD FB 5A FD 5D 1B E4 0A 42 04 E4 BB E4 91 8B 31 9B D2 D2 DE",
+        "rewrite_runs": [
+          "「쉽게 쓰러뜨릴 수 있을까요……」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -585,12 +893,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030-D1": {
       "japanese": "{CID}\n「おっ、いいねえ!\n 若いやつはそうじゃなきゃいけねえ」",
-      "baseline": "{CID}\n「오,좋구만!\n 젊은 녀석은 그래야지 암」",
+      "baseline": "{CID}\n「오, 좋구만!\n 젊은 녀석은 그래야지」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 30,
@@ -598,7 +906,11 @@
           1
         ],
         "japanese_hex": "F2 E7 DD 71 9D 3D 6D 6D 79 6F AE E7 3F FD 0A 6D 91 63 41 5D 69 17 9F 73 4D 9F 6D 51 79 6F DE",
-        "patched_hex": "F2 E7 DD 83 3D 98 22 5C AE E7 3F FD 8A 8A E4 2F 5B 8A E4 24 4F 7F 9B E4 C7 DE"
+        "patched_hex": "F2 E7 DD 83 3D 98 22 5C AE E7 3F FD 8A 8A E4 2F 5B 8A E4 24 4F 7F 9B E4 C7 DE",
+        "rewrite_runs": [
+          "「오, 좋구만!",
+          " 젊은 녀석은 그래야지」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -608,12 +920,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "『へんか』のマテリアを手にいれた!",
-      "baseline": "『변화』마테리아를 손에 넣었다!",
+      "baseline": "『변화』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 31,
@@ -623,7 +935,10 @@
           3
         ],
         "japanese_hex": "B0 47 99 4B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 BC AC FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 BC AC FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『변화』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -631,12 +946,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D1": {
       "japanese": "「ねむねむ……」\n    休む\n    記録\n    用はない",
-      "baseline": "「냠냠……」\n    쉰다\n    기록\n    볼일없어",
+      "baseline": "「졸려졸려……」\n    쉰다\n    기록\n    볼일은 없어",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 33,
@@ -644,7 +959,13 @@
           1
         ],
         "japanese_hex": "DD 79 81 79 81 D2 D2 DE E7 3F 3F 3F 3F FC B9 81 E7 3F 3F 3F 3F FC 02 FD 92 E7 3F 3F 3F 3F FC 8C 41 73 6D",
-        "patched_hex": "DD FD 27 FD 27 D2 D2 DE E7 3F 3F 3F 3F FD 6F 79 E7 3F 3F 3F 3F 71 FA AA E7 3F 3F 3F 3F FB 32 90 30 09"
+        "patched_hex": "DD FD 27 FD 27 D2 D2 DE E7 3F 3F 3F 3F FD 6F 79 E7 3F 3F 3F 3F 71 FA AA E7 3F 3F 3F 3F FB 32 90 30 09",
+        "rewrite_runs": [
+          "「졸려졸려……」",
+          "    쉰다",
+          "    기록",
+          "    볼일은 없어"
+        ]
       },
       "parts": [
         "",
@@ -658,7 +979,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034-D1": {
@@ -671,7 +992,13 @@
           1
         ],
         "japanese_hex": "BB C3 D4 C0 C3 0B FA 8E FB 7C 57 5F AE",
-        "patched_hex": "DA C3 D4 1C C3 13 E4 FC A6 FB 30 FA 75 79 AE"
+        "patched_hex": "DA C3 D4 1C C3 13 E4 FC A6 FB 30 FA 75 79 AE",
+        "rewrite_runs": [
+          "HP/MP가 회복됐다!"
+        ],
+        "preserve_latin": [
+          "HP/MP"
+        ]
       },
       "parts": [
         "",
@@ -681,7 +1008,7 @@
       "latin": [
         "HP/MP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
@@ -695,7 +1022,10 @@
           3
         ],
         "japanese_hex": "FB 2E FB 2F FB 30 7B FA 35 FB 21",
-        "patched_hex": "1E 42 CC 7B E4 77 95"
+        "patched_hex": "1E 42 CC 7B E4 77 95",
+        "rewrite_runs": [
+          "고대종의 신전"
+        ]
       },
       "parts": [
         "",
@@ -703,12 +1033,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{AERITH}\n「あっ……{CLOUD}。\n たいへん!!」",
-      "baseline": "{AERITH}\n「앗……{CLOUD}.\n 큰일로야!」",
+      "baseline": "{AERITH}\n「앗……{CLOUD}.\n 큰일이야!!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 3,
@@ -717,7 +1047,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 9D D2 D2 EA 3E E7 3F 5F 6D 47 99 AE AE DE",
-        "patched_hex": "ED E7 DD FB 84 D2 D2 EA 3E E7 3F FC 52 90 8E 7F AE DE"
+        "patched_hex": "ED E7 DD FB 84 D2 D2 EA 3E E7 3F FC 52 90 8E 7F AE DE",
+        "rewrite_runs": [
+          "「앗……",
+          ".",
+          " 큰일이야!!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -729,12 +1064,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "{AERITH}\n「古代種の知識がいっぱい」{NEW}\n「ううん、知識なんかじゃない。\n そう……意識……生きてる心……」",
-      "baseline": "{AERITH}\n「고대종의 지식로 가득」{NEW}\n「으응,지식따분가 아불.\n 그래……의식……살아있는 마음……」",
+      "baseline": "{AERITH}\n「고대종의 지식이 가득해」{NEW}\n「아니, 지식 같은 게 아니야.\n 그래……의식……살아 있는 마음……」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 5,
@@ -743,7 +1078,48 @@
           3
         ],
         "japanese_hex": "ED E7 DD FB 2E FB 2F FB 30 7B FC 85 FD 0C 0B 6D 9D 2A 6D DE E8 DD 69 69 99 3D FC 85 FD 0C 73 99 4B 17 9F 73 6D 3E E7 3F 5D 69 D2 D2 FC 81 FD 0C D2 D2 FA 15 4D 65 8B FC 11 D2 D2 DE",
-        "patched_hex": "ED E7 DD 1E 42 CC 7B E4 9B FB 71 8E E4 13 FA 7E DE E8 DD 0B FB BE 3D 9B FB 71 FA 85 89 13 E4 7A 2C 3E E7 3F 24 4F D2 D2 7B FB 71 D2 D2 FB 49 7A 91 31 E4 5A 8C D2 D2 DE"
+        "patched_hex": "ED E7 DD 1E 42 CC 7B E4 9B FB 71 8E E4 13 FA 7E DE E8 DD 0B FB BE 3D 9B FB 71 FA 85 89 13 E4 7A 2C 3E E7 3F 24 4F D2 D2 7B FB 71 D2 D2 FB 49 7A 91 31 E4 5A 8C D2 D2 DE",
+        "rewrite_runs": [
+          "「고대종의 지식이 가득해」",
+          "「아니, 지식 같은 게 아니야.",
+          " 그래……의식……살아 있는 마음……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5723,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              232,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5723,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              232,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -755,12 +1131,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "{AERITH}\n「何か、言いたがってる」",
-      "baseline": "{AERITH}\n「노엇인가,석하고 싶어해」",
+      "baseline": "{AERITH}\n「뭔가, 말하고 싶어 해」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 6,
@@ -769,7 +1145,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD FB 27 4B 3D FC 58 6D 5F 0B 9D 65 8B DE",
-        "patched_hex": "ED E7 DD 5F FD 81 8F 13 3D 5B A5 1E E4 FA AF 09 01 DE"
+        "patched_hex": "ED E7 DD 5F FD 81 8F 13 3D 5B A5 1E E4 FA AF 09 01 DE",
+        "rewrite_runs": [
+          "「뭔가, 말하고 싶어 해」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -777,12 +1156,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
       "japanese": "{AERITH}\n「ごめんね、わからないの」",
-      "baseline": "{AERITH}\n「미안해,모제겠어」",
+      "baseline": "{AERITH}\n「미안해, 무슨 말인지 모르겠어」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 7,
@@ -791,7 +1170,46 @@
           3
         ],
         "japanese_hex": "ED E7 DD 13 83 99 79 3D 97 4B 87 73 6D 7B DE",
-        "patched_hex": "ED E7 DD 62 8D 01 3D 5E 56 1D 09 DE"
+        "patched_hex": "ED E7 DD 62 8D 01 3D 5E 56 1D 09 DE",
+        "rewrite_runs": [
+          "「미안해, 무슨 말인지 모르겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5761,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              160,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5761,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              160,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -799,12 +1217,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016-D2-3": {
       "japanese": "{CAIT SITH}\n「よう見えましたわ。\n ツォンも、災難やったなぁ」",
-      "baseline": "{CAIT SITH}\n「잘 보였어요.\n 청도,큰일로었군요」",
+      "baseline": "{CAIT SITH}\n「똑똑히 보였어요.\n 청도, 봉변을 당했군요」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 16,
@@ -813,7 +1231,47 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 95 69 FB CF 6F 7D 57 5F 97 3E E7 3F 62 AC 98 85 3D FD 8D FD 2D 91 9D 5F 73 A5 DE",
-        "patched_hex": "F0 E7 DD FB C9 E4 67 FB 9F 09 85 3E E7 3F FC 25 45 3D FC 52 90 8E 81 23 85 DE"
+        "patched_hex": "F0 E7 DD FB C9 E4 67 FB 9F 09 85 3E E7 3F FC 25 45 3D FC 52 90 8E 81 23 85 DE",
+        "rewrite_runs": [
+          "「똑똑히 보였어요.",
+          " 청도, 봉변을 당했군요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6651,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              162,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6651,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              162,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -823,12 +1281,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D2-3": {
       "japanese": "{YUFFIE}\n「キモチワリィな〜!」",
-      "baseline": "{YUFFIE}\n「기위 나쁜걸〜!」",
+      "baseline": "{YUFFIE}\n「기분 나쁘네~!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 17,
@@ -837,7 +1295,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 4C 84 60 96 88 A6 73 D1 AE DE",
-        "patched_hex": "EF E7 DD 71 6A E4 28 FA 00 1A D1 AE DE"
+        "patched_hex": "EF E7 DD 71 6A E4 28 FA 00 1A D1 AE DE",
+        "rewrite_runs": [
+          "「기분 나쁘네~!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -845,12 +1306,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D2-3": {
       "japanese": "{VINCENT}\n「古代種が見せた幻影か……」",
-      "baseline": "{VINCENT}\n「고대종로 보여준 환영인가……」",
+      "baseline": "{VINCENT}\n「고대종이 보여준 환영인가……」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 18,
@@ -859,7 +1320,10 @@
           3
         ],
         "japanese_hex": "F1 E7 DD FB 2E FB 2F FB 30 0B FB CF 5B 5F FE 2A FD CB 4B D2 D2 DE",
-        "patched_hex": "F1 E7 DD 1E 42 CC 8E E4 67 82 FB E4 E4 FC A3 FB A0 8F 13 D2 D2 DE"
+        "patched_hex": "F1 E7 DD 1E 42 CC 8E E4 67 82 FB E4 E4 FC A3 FB A0 8F 13 D2 D2 DE",
+        "rewrite_runs": [
+          "「고대종이 보여준 환영인가……」"
+        ]
       },
       "parts": [
         "{VINCENT}\n",
@@ -867,12 +1331,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D2-3": {
       "japanese": "{CID}\n「おいおい!\n どんなシカケになってんだぁ?」",
-      "baseline": "{CID}\n「어로어로!\n 노슨 속임H인 거불?」",
+      "baseline": "{CID}\n「어이어이!\n 대체 무슨 장치를 해 놓은 거냐?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 19,
@@ -881,7 +1345,47 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 71 6D 71 6D AE E7 3F 27 99 73 56 4A 50 75 73 9D 65 99 1F A5 AF DE",
-        "patched_hex": "F2 E7 DD 09 8E 09 8E AE E7 3F 5F FB 6D E4 74 FB C1 DA 8F E4 18 2C AF DE"
+        "patched_hex": "F2 E7 DD 09 8E 09 8E AE E7 3F 5F FB 6D E4 74 FB C1 DA 8F E4 18 2C AF DE",
+        "rewrite_runs": [
+          "「어이어이!",
+          " 대체 무슨 장치를 해 놓은 거냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6399,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              186,
+              57
+            ],
+            "after": [
+              213,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6399,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              186,
+              57
+            ],
+            "after": [
+              213,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -891,12 +1395,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D2-3": {
       "japanese": "{CLOUD}\n「……壁画の部屋はどこだ?」",
-      "baseline": "{CLOUD}\n「……벽화의 방은 어독지?」",
+      "baseline": "{CLOUD}\n「……벽화가 있는 방은 어디지?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 20,
@@ -905,7 +1409,46 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 FC 1F FA 2D 7B FB 18 FB 0F 41 27 53 1F AF DE",
-        "patched_hex": "EA E7 DD D2 D2 FB 2D AC 7B E4 FB 20 8A E4 09 4C 9B AF DE"
+        "patched_hex": "EA E7 DD D2 D2 FB 2D AC 7B E4 FB 20 8A E4 09 4C 9B AF DE",
+        "rewrite_runs": [
+          "「……벽화가 있는 방은 어디지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5437,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              180,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5437,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              180,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -913,12 +1456,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021-D2-3": {
       "japanese": "{AERITH}\n「もうすぐ、ね」",
-      "baseline": "{AERITH}\n「머지않아려,야」",
+      "baseline": "{AERITH}\n「거의 다 왔어, 이제」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 21,
@@ -927,7 +1470,46 @@
           3
         ],
         "japanese_hex": "ED E7 DD 85 69 59 0F 3D 79 DE",
-        "patched_hex": "ED E7 DD FA CE 9B 7C 7A 70 3D 7F DE"
+        "patched_hex": "ED E7 DD FA CE 9B 7C 7A 70 3D 7F DE",
+        "rewrite_runs": [
+          "「거의 다 왔어, 이제」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5918,
+            "id": 3,
+            "before": [
+              170,
+              160,
+              121,
+              41
+            ],
+            "after": [
+              138,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5918,
+            "id": 3,
+            "before": [
+              170,
+              160,
+              121,
+              41
+            ],
+            "after": [
+              138,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -935,12 +1517,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022-D2-3": {
       "japanese": "{CLOUD}\n「セフィロスがいるんだな?」",
-      "baseline": "{CLOUD}\n「세피더스가 있는 거군」",
+      "baseline": "{CLOUD}\n「세피로스가 있는 거지?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 22,
@@ -949,7 +1531,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 0B 6D 8B 99 1F 73 AF DE",
-        "patched_hex": "EA E7 DD 72 76 55 58 13 E4 91 31 E4 18 23 DE"
+        "patched_hex": "EA E7 DD 72 76 55 58 13 E4 91 31 E4 18 23 DE",
+        "rewrite_runs": [
+          "「세피로스가 있는 거지?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -957,12 +1542,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D2-3": {
       "japanese": "{CLOUD}\n「あいつが何を考えようと\n ここで終わりだ」{NEW}\n「俺が倒す!」",
-      "baseline": "{CLOUD}\n「녀말로 뭘 꾸미고 있다해도\n 여기려 끝로다」{NEW}\n「내가 쓰러트리겠어!」",
+      "baseline": "{CLOUD}\n「녀석이 무슨 생각을 하든\n 여기서 끝이야」{NEW}\n「내가 쓰러뜨리겠어!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 23,
@@ -971,7 +1556,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 6D 63 0B FB 27 9B FC 91 6F 95 69 67 E7 3F 53 53 25 FB DA 97 89 1F DE E8 DD FC B1 0B FC B8 59 AE DE",
-        "patched_hex": "EA E7 DD 2F 26 8E E4 FB 12 E4 FD 16 62 1E E4 91 79 01 45 E7 3F 82 71 70 E4 FA 3F 8E 79 DE E8 DD 6F 13 E4 FB 7B 50 66 88 1D 09 AE DE"
+        "patched_hex": "EA E7 DD 2F 26 8E E4 FB 12 E4 FD 16 62 1E E4 91 79 01 45 E7 3F 82 71 70 E4 FA 3F 8E 79 DE E8 DD 6F 13 E4 FB 7B 50 66 88 1D 09 AE DE",
+        "rewrite_runs": [
+          "「녀석이 무슨 생각을 하든",
+          " 여기서 끝이야」",
+          "「내가 쓰러뜨리겠어!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -983,12 +1573,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D2-3": {
       "japanese": "{BARRET}\n「オレたちが、だろ?」",
-      "baseline": "{BARRET}\n「우리들,로겠지?」",
+      "baseline": "{BARRET}\n「우리가, 쓰러뜨리는 거겠지?」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 24,
@@ -997,7 +1587,46 @@
           3
         ],
         "japanese_hex": "EB E7 DD 70 8C 5F 61 0B 3D 1F 8F AF DE",
-        "patched_hex": "EB E7 DD 68 88 4B 3D 8E 1D 9B AF DE"
+        "patched_hex": "EB E7 DD 68 88 4B 3D 8E 1D 9B AF DE",
+        "rewrite_runs": [
+          "「우리가, 쓰러뜨리는 거겠지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6040,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              132,
+              41
+            ],
+            "after": [
+              192,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6040,
+            "id": 3,
+            "before": [
+              8,
+              160,
+              132,
+              41
+            ],
+            "after": [
+              192,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1005,12 +1634,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026-D2-3": {
       "japanese": "{RED XIII}\n「オイラを忘れるなよ!」",
-      "baseline": "{RED XIII}\n「나를 잊지 석라구!」",
+      "baseline": "{RED XIII}\n「나를 잊지 마!」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 26,
@@ -1019,7 +1648,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD 70 6C 86 9B FC 08 8D 8B 73 95 AE DE",
-        "patched_hex": "EE E7 DD 28 0D E4 FB C5 9B E4 5B A8 22 AE DE"
+        "patched_hex": "EE E7 DD 28 0D E4 FB C5 9B E4 5B A8 22 AE DE",
+        "rewrite_runs": [
+          "「나를 잊지 마!」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -1027,12 +1659,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027-D2-3": {
       "japanese": "{CAIT SITH}\n「簡単に倒せんのやろか……」",
-      "baseline": "{CAIT SITH}\n「손쉽게 상대할 H 있을는지……」",
+      "baseline": "{CAIT SITH}\n「쉽게 쓰러뜨릴 수 있을까요……」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 27,
@@ -1041,7 +1673,10 @@
           3
         ],
         "japanese_hex": "F0 E7 DD FE 25 FA CD 75 FC B8 5B 99 7B 91 8F 4B D2 D2 DE",
-        "patched_hex": "F0 E7 DD FB 5A FD 5D 1B E4 0A 42 04 E4 DA E4 91 8B 31 9B D2 D2 DE"
+        "patched_hex": "F0 E7 DD FB 5A FD 5D 1B E4 0A 42 04 E4 DA E4 91 8B 31 9B D2 D2 DE",
+        "rewrite_runs": [
+          "「쉽게 쓰러뜨릴 수 있을까요……」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -1049,12 +1684,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030-D2-3": {
       "japanese": "{CID}\n「おっ、いいねえ!\n 若いやつはそうじゃなきゃいけねえ」",
-      "baseline": "{CID}\n「오,좋구면!\n 젊은 녀말은 그래야지 T」",
+      "baseline": "{CID}\n「오, 좋구만!\n 젊은 녀석은 그래야지」",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 30,
@@ -1063,7 +1698,11 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 71 9D 3D 6D 6D 79 6F AE E7 3F FD 0A 6D 91 63 41 5D 69 17 9F 73 4D 9F 6D 51 79 6F DE",
-        "patched_hex": "F2 E7 DD 83 3D 98 22 59 AE E7 3F FD 8A 8A E4 2F 26 8A E4 24 4F 7F 9B E4 FA 0D DE"
+        "patched_hex": "F2 E7 DD 83 3D 98 22 59 AE E7 3F FD 8A 8A E4 2F 26 8A E4 24 4F 7F 9B E4 FA 0D DE",
+        "rewrite_runs": [
+          "「오, 좋구만!",
+          " 젊은 녀석은 그래야지」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -1073,12 +1712,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D2-3": {
       "japanese": "「ねむねむ……」\n    休む\n    記録\n    用はない",
-      "baseline": "「냠냠……」\n    쉰다\n    기록\n    볼일무어",
+      "baseline": "「졸려졸려……」\n    쉰다\n    기록\n    볼일은 없어",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 33,
@@ -1087,7 +1726,13 @@
           3
         ],
         "japanese_hex": "DD 79 81 79 81 D2 D2 DE E7 3F 3F 3F 3F FC B9 81 E7 3F 3F 3F 3F FC 02 FD 92 E7 3F 3F 3F 3F FC 8C 41 73 6D",
-        "patched_hex": "DD FD 27 FD 27 D2 D2 DE E7 3F 3F 3F 3F FD 6F 79 E7 3F 3F 3F 3F 71 FA AA E7 3F 3F 3F 3F FB 32 90 80 09"
+        "patched_hex": "DD FD 27 FD 27 D2 D2 DE E7 3F 3F 3F 3F FD 6F 79 E7 3F 3F 3F 3F 71 FA AA E7 3F 3F 3F 3F FB 32 90 80 09",
+        "rewrite_runs": [
+          "「졸려졸려……」",
+          "    쉰다",
+          "    기록",
+          "    볼일은 없어"
+        ]
       },
       "parts": [
         "",
@@ -1101,12 +1746,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034-D2-3": {
       "japanese": "HP/MPが回復した!",
-      "baseline": "수P/픔P가 회복했다!",
+      "baseline": "HP/MP가 회복됐다!",
       "seed": {
         "field": "KURO_3.DAT",
         "string_id": 34,
@@ -1115,7 +1760,13 @@
           3
         ],
         "japanese_hex": "BB C3 D4 C0 C3 0B FA 8E FB 7C 57 5F AE",
-        "patched_hex": "BB C3 D4 C0 C3 13 E4 FC A6 FB 30 0E 79 AE"
+        "patched_hex": "BB C3 D4 C0 C3 13 E4 FC A6 FB 30 0E 79 AE",
+        "rewrite_runs": [
+          "HP/MP가 회복됐다!"
+        ],
+        "preserve_latin": [
+          "HP/MP"
+        ]
       },
       "parts": [
         "",
@@ -1125,8 +1776,470 @@
       "latin": [
         "HP/MP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "002-D1": {
+      "japanese": "{CLOUD}\n「だいじょうぶか?\n さすがに、こたえたな」",
+      "baseline": "{CLOUD}\n「괜찮아?\n 확실히, 힘이 들기는 했군」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD 1F 6D 17 A3 69 05 4B AF E7 3F 55 59 0B 75 3D 53 5F 6F 5F 73 DE",
+        "patched_hex": "EA E7 DD FA 21 FD 0E 28 AF E7 3F 20 CB 3D FC 96 A5 23 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「괜찮아?",
+          " 확실히, 힘이 들기는 했군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5420,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              143,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "{CLOUD}\n「だいじょうぶか?\n さすがに、こたえたな」",
+      "baseline": "{CLOUD}\n「괜찮아?\n 확실히, 힘이 들기는 했군」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 1F 6D 17 A3 69 05 4B AF E7 3F 55 59 0B 75 3D 53 5F 6F 5F 73 DE",
+        "patched_hex": "EA E7 DD FA 21 FD 0E 28 AF E7 3F 20 CB 3D FC 96 A5 23 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「괜찮아?",
+          " 확실히, 힘이 들기는 했군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5420,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              143,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "{CLOUD}\n「だいじょうぶか?\n さすがに、こたえたな」",
+      "baseline": "{CLOUD}\n「괜찮아?\n 확실히, 힘이 들기는 했군」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 1F 6D 17 A3 69 05 4B AF E7 3F 55 59 0B 75 3D 53 5F 6F 5F 73 DE",
+        "patched_hex": "EA E7 DD FA 21 FD 0E 28 AF E7 3F 20 CB 3D FC 96 A5 23 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「괜찮아?",
+          " 확실히, 힘이 들기는 했군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5420,
+            "id": 3,
+            "before": [
+              100,
+              160,
+              143,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "010-D1": {
+      "japanese": "{AERITH}\n「……危険?\n 邪悪な……意識?」",
+      "baseline": "{AERITH}\n「……위험?\n 사악한……의식?」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 10,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "ED E7 DD D2 D2 FC 52 FC B6 AF E7 3F FA 39 FC 8F 73 D2 D2 FC 81 FD 0C AF DE",
+        "patched_hex": "ED E7 DD D2 D2 6A FC 96 AF E7 3F 6D FB 80 A6 D2 D2 5A 8C AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「……위험?",
+          " 사악한……의식?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "010-D2": {
+      "japanese": "{AERITH}\n「……危険?\n 邪悪な……意識?」",
+      "baseline": "{AERITH}\n「……위험?\n 사악한……의식?」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 10,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "ED E7 DD D2 D2 FC 52 FC B6 AF E7 3F FA 39 FC 8F 73 D2 D2 FC 81 FD 0C AF DE",
+        "patched_hex": "ED E7 DD D2 D2 89 FC 96 AF E7 3F 6D FB 80 A6 D2 D2 5A 8C AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「……위험?",
+          " 사악한……의식?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "010-D3": {
+      "japanese": "{AERITH}\n「……危険?\n 邪悪な……意識?」",
+      "baseline": "{AERITH}\n「……위험?\n 사악한……의식?」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 10,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "ED E7 DD D2 D2 FC 52 FC B6 AF E7 3F FA 39 FC 8F 73 D2 D2 FC 81 FD 0C AF DE",
+        "patched_hex": "ED E7 DD D2 D2 89 FC 96 AF E7 3F 6D FB 80 A6 D2 D2 5A 8C AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「……위험?",
+          " 사악한……의식?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D1": {
+      "japanese": "{YUFFIE}\n「アタシは関係ないけどね。\n でも、ま、手をかしてやるよ」",
+      "baseline": "{YUFFIE}\n「나랑은 상관없지만 말이야.\n 그래도, 뭐, 도와는 줄게」",
+      "parts": [
+        "{YUFFIE}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 28,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EF E7 DD 6A 5E 56 41 FC B7 FC C0 73 6D 51 27 79 3E E7 3F 25 85 3D 7D 3D FA 72 9B 4B 57 65 91 8B 95 DE",
+        "patched_hex": "EF E7 DD 29 E4 0A 21 30 9B 5C E4 26 7F 3E E7 3F A5 9B 5C 3D 61 3D FC BB 8B E4 FB 41 70 FB E5 1B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「나랑은 상관없지만 말이야.",
+          " 그래도, 뭐, 도와는 줄게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D2": {
+      "japanese": "{YUFFIE}\n「アタシは関係ないけどね。\n でも、ま、手をかしてやるよ」",
+      "baseline": "{YUFFIE}\n「나랑은 상관없지만 말이야.\n 그래도, 뭐, 도와는 줄게」",
+      "parts": [
+        "{YUFFIE}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 28,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EF E7 DD 6A 5E 56 41 FC B7 FC C0 73 6D 51 27 79 3E E7 3F 25 85 3D 7D 3D FA 72 9B 4B 57 65 91 8B 95 DE",
+        "patched_hex": "EF E7 DD 29 E4 0A 21 80 9B 59 E4 5B 7F 3E E7 3F A5 9B 59 3D 61 3D FC BB 8B E4 FB 41 54 FB E5 1B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「나랑은 상관없지만 말이야.",
+          " 그래도, 뭐, 도와는 줄게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D3": {
+      "japanese": "{YUFFIE}\n「アタシは関係ないけどね。\n でも、ま、手をかしてやるよ」",
+      "baseline": "{YUFFIE}\n「나랑은 상관없지만 말이야.\n 그래도, 뭐, 도와는 줄게」",
+      "parts": [
+        "{YUFFIE}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 28,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EF E7 DD 6A 5E 56 41 FC B7 FC C0 73 6D 51 27 79 3E E7 3F 25 85 3D 7D 3D FA 72 9B 4B 57 65 91 8B 95 DE",
+        "patched_hex": "EF E7 DD 29 E4 0A 21 80 9B 59 E4 5B 7F 3E E7 3F A5 9B 59 3D 61 3D FC BB 8B E4 FB 41 54 FB E5 1B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「나랑은 상관없지만 말이야.",
+          " 그래도, 뭐, 도와는 줄게」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D1": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 32,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "1C D0 1C B4 FB 9B",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 7683,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D2": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 32,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 7683,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D3": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_3.DAT",
+        "string_id": 32,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 7683,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA A3 FB 0F",
-        "patched_hex": "FA 76 FA 25"
+        "patched_hex": "FA 76 FA 25",
+        "rewrite_runs": [
+          "약국"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "DD 69 97 9D AE DE",
-        "patched_hex": "DD 68 FB AA AE DE"
+        "patched_hex": "DD 68 FB AA AE DE",
+        "rewrite_runs": [
+          "「우왓!」"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "「おや、クーポンをお持ちですね。\n それでは、商品を1つだけ選んでください」",
-      "baseline": "「오,쿠폰을 가지고 계시네요.\n 그러면 상품을 하나 골라주세요」",
+      "baseline": "「아, 쿠폰을 갖고 계시네요.\n 그럼 상품 하나만 골라 주세요」",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 3,
@@ -58,7 +64,11 @@
           1
         ],
         "japanese_hex": "DD 71 91 3D 4E D0 31 98 9B 71 FA 70 61 25 59 79 3E E7 3F 5D 8D 25 41 3D FB 10 FB 11 9B 34 63 1F 51 FC 04 99 25 4F 1F 55 6D DE",
-        "patched_hex": "DD 83 3D 57 FC 80 8B E4 13 9B 1E E4 FA 17 B0 AA 85 3E E7 3F 24 50 59 E4 0A FC 85 8B E4 A5 28 E4 FA 1B A8 9A 72 85 DE"
+        "patched_hex": "DD 83 3D 57 FC 80 8B E4 13 9B 1E E4 FA 17 B0 AA 85 3E E7 3F 24 50 59 E4 0A FC 85 8B E4 A5 28 E4 FA 1B A8 9A 72 85 DE",
+        "rewrite_runs": [
+          "「아, 쿠폰을 갖고 계시네요.",
+          " 그럼 상품 하나만 골라 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -68,12 +78,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "    消毒薬\n    消臭薬\n    消化薬",
-      "baseline": "    소독제\n    소취제\n    소화제",
+      "baseline": "    소독약\n    소취약\n    소화약",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 4,
@@ -83,7 +93,12 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F FA 98 FA 97 FA A3 E7 3F 3F 3F 3F FA 98 FA 24 FA A3 E7 3F 3F 3F 3F FA 98 FA 7B FA A3",
-        "patched_hex": "3F 3F 3F 3F 73 4C 56 E7 3F 3F 3F 3F 73 FC 34 56 E7 3F 3F 3F 3F 73 AC 56"
+        "patched_hex": "3F 3F 3F 3F 73 4C 56 E7 3F 3F 3F 3F 73 FC 34 56 E7 3F 3F 3F 3F 73 AC 56",
+        "rewrite_runs": [
+          "    소독약",
+          "    소취약",
+          "    소화약"
+        ]
       },
       "parts": [
         "",
@@ -95,12 +110,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「いるならいるって\n 言ってくださいよ」",
-      "baseline": "「있으면 있다고\n 말이라도 해주세요」",
+      "baseline": "「계시면 계시다고\n 말 좀 해 주세요」",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 5,
@@ -110,7 +125,64 @@
           3
         ],
         "japanese_hex": "DD 6D 8B 73 87 6D 8B 9D 65 E7 3F FC 58 9D 65 4F 1F 55 6D 95 DE",
-        "patched_hex": "DD 91 0B 59 E4 91 79 1E E7 3F 26 6C A8 45 E4 01 9A 72 85 DE"
+        "patched_hex": "DD 91 0B 59 E4 91 79 1E E7 3F 26 6C A8 45 E4 01 9A 72 85 DE",
+        "rewrite_runs": [
+          "「계시면 계시다고",
+          " 말 좀 해 주세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1339,
+            "id": 1,
+            "before": [
+              40,
+              20,
+              120,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1339,
+            "id": 1,
+            "before": [
+              40,
+              20,
+              120,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1339,
+            "id": 1,
+            "before": [
+              40,
+              20,
+              120,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -120,12 +192,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "キーアイテム『消毒薬』を手にいれた!",
-      "baseline": "『소독제』를 손에 넣었다!",
+      "baseline": "중요 아이템 『소독약』을 손에 넣었다!",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 6,
@@ -135,7 +207,114 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 FA 98 FA 97 FA A3 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 73 4C 56 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 73 4C 56 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『소독약』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1198,
+            "id": 0,
+            "before": [
+              75,
+              10,
+              166,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1198,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1198,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1458,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1458,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1458,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -143,12 +322,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "キーアイテム『消臭薬』を手にいれた!",
-      "baseline": "『소취제』를 손에 넣었다!",
+      "baseline": "중요 아이템 『소취약』을 손에 넣었다!",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 7,
@@ -158,7 +337,114 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 FA 98 FA 24 FA A3 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 73 FC 34 56 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 73 FC 34 56 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『소취약』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1234,
+            "id": 0,
+            "before": [
+              75,
+              10,
+              166,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1234,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1234,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1494,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1494,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1494,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -166,12 +452,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "キーアイテム『消化薬』を手にいれた!",
-      "baseline": "『소화제』를 손에 넣었다!",
+      "baseline": "중요 아이템 『소화약』을 손에 넣었다!",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 8,
@@ -181,7 +467,114 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 FA 98 FA 7B FA A3 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 73 AC 56 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 73 AC 56 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『소화약』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1264,
+            "id": 0,
+            "before": [
+              75,
+              10,
+              166,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1264,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1264,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1524,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1524,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1524,
+            "id": 0,
+            "before": [
+              43,
+              10,
+              217,
+              25
+            ],
+            "after": [
+              227,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -189,12 +582,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「はいどうぞ」",
-      "baseline": "「자,여기요」",
+      "baseline": "「여기 있어요」",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 9,
@@ -204,7 +597,114 @@
           3
         ],
         "japanese_hex": "DD 41 6D 27 69 1D DE",
-        "patched_hex": "DD 92 3D 82 71 85 DE"
+        "patched_hex": "DD 92 3D 82 71 85 DE",
+        "rewrite_runs": [
+          "「여기 있어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1169,
+            "id": 1,
+            "before": [
+              20,
+              80,
+              95,
+              25
+            ],
+            "after": [
+              98,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1169,
+            "id": 1,
+            "before": [
+              20,
+              80,
+              95,
+              25
+            ],
+            "after": [
+              98,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1169,
+            "id": 1,
+            "before": [
+              20,
+              80,
+              95,
+              25
+            ],
+            "after": [
+              98,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1429,
+            "id": 1,
+            "before": [
+              20,
+              80,
+              95,
+              25
+            ],
+            "after": [
+              98,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1429,
+            "id": 1,
+            "before": [
+              20,
+              80,
+              95,
+              25
+            ],
+            "after": [
+              98,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1429,
+            "id": 1,
+            "before": [
+              20,
+              80,
+              95,
+              25
+            ],
+            "after": [
+              98,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -212,12 +712,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "「おや、クーポンをお持ちですね。\n それでは、商品を1つだけ選んでください」",
-      "baseline": "「오,쿠폰을 갖고 계시네요.\n 그러면 상품을 하나 골라주세요」",
+      "baseline": "「아, 쿠폰을 갖고 계시네요.\n 그럼 상품 하나만 골라 주세요」",
       "seed": {
         "field": "MKT_S3.DAT",
         "string_id": 3,
@@ -226,7 +726,11 @@
           3
         ],
         "japanese_hex": "DD 71 91 3D 4E D0 31 98 9B 71 FA 70 61 25 59 79 3E E7 3F 5D 8D 25 41 3D FB 10 FB 11 9B 34 63 1F 51 FC 04 99 25 4F 1F 55 6D DE",
-        "patched_hex": "DD 83 3D 57 FC 80 8B E4 FC C6 1E E4 FA 17 B0 AA 85 3E E7 3F 24 50 59 E4 0A FC 85 8B E4 A5 28 E4 FA 1B A8 9A 72 85 DE"
+        "patched_hex": "DD 83 3D 57 FC 80 8B E4 FC C6 1E E4 FA 17 B0 AA 85 3E E7 3F 24 50 59 E4 0A FC 85 8B E4 A5 28 E4 FA 1B A8 9A 72 85 DE",
+        "rewrite_runs": [
+          "「아, 쿠폰을 갖고 계시네요.",
+          " 그럼 상품 하나만 골라 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -236,7 +740,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

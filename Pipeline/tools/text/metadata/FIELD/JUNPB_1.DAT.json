@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "神羅会員制BAR",
-      "baseline": "신라회원제 BAR",
+      "baseline": "신라 회원제 BAR",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 0,
@@ -12,7 +12,13 @@
           1
         ],
         "japanese_hex": "FA 35 FA 62 FB 03 FB 04 FB 1F B5 B4 C5",
-        "patched_hex": "77 A8 FC A6 87 56 E4 B5 B4 FC C1"
+        "patched_hex": "77 A8 FC A6 87 56 E4 B5 B4 FC C1",
+        "rewrite_runs": [
+          "신라 회원제 BAR"
+        ],
+        "preserve_latin": [
+          "BAR"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +28,12 @@
       "latin": [
         "BAR"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「だめね、兵隊さん。\n 勤務中でしょ」",
-      "baseline": "「안돼요,병사씨.\n 근무중이죠?」",
+      "baseline": "「안 돼요, 군인 아저씨.\n 근무 중이잖아요」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 1,
@@ -37,7 +43,64 @@
           3
         ],
         "japanese_hex": "DD 1F 83 79 3D FA CC FB B5 55 99 3E E7 3F FE 77 FD 18 FB 9F 25 57 A3 DE",
-        "patched_hex": "DD 8D FC 7E 85 3D FB 2F 6D FB 7E 3E E7 3F FA 2C 80 FA C4 6C 99 AF DE"
+        "patched_hex": "DD 8D FC 7E 85 3D FB 2F 6D FB 7E 3E E7 3F FA 2C 80 FA C4 6C 99 AF DE",
+        "rewrite_runs": [
+          "「안 돼요, 군인 아저씨.",
+          " 근무 중이잖아요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2081,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              130,
+              41
+            ],
+            "after": [
+              150,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2081,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              130,
+              41
+            ],
+            "after": [
+              150,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2081,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              130,
+              41
+            ],
+            "after": [
+              150,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -47,7 +110,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -62,7 +125,11 @@
           3
         ],
         "japanese_hex": "62 AC 98 E7 DD 17 9F 7D 59 8B 73 DE",
-        "patched_hex": "FC 25 E7 DD FB 20 01 A5 9B E4 5A A8 DE"
+        "patched_hex": "FC 25 E7 DD FB 20 01 A5 9B E4 5A A8 DE",
+        "rewrite_runs": [
+          "청",
+          "「방해하지 마라」"
+        ]
       },
       "parts": [
         "",
@@ -72,12 +139,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "レノ\n「オレたちが来たからには\n 社長の警備は万全だ、と」",
-      "baseline": "레노\n「우리들이 왔으니까\n 회장의 경비는 안전하다고」",
+      "baseline": "레노\n「우리가 온 이상\n 사장님 경호는 빈틈없다, 이거지」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 3,
@@ -85,7 +152,31 @@
           1
         ],
         "japanese_hex": "8C 7A E7 DD 70 8C 5F 61 0B FC 87 5F 4B 87 75 41 E7 3F FC 21 FB C5 7B FB AF FA 66 41 FA 63 FA 92 1F 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD 68 88 4B 6C E4 FB AB 0B 32 27 E7 3F FC A6 93 7B E4 FA 15 43 31 E4 8D 95 A5 79 1E DE"
+        "patched_hex": "DC 5F E7 DD 68 88 4B 6C E4 FB AB 0B 32 27 E7 3F FC A6 93 7B E4 FA 15 43 31 E4 8D 95 A5 79 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「우리가 온 이상",
+          " 사장님 경호는 빈틈없다, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1531,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              177,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -97,12 +188,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "イリーナ\n「先輩たち、つまらない仕事だと\n すぐさぼるんだから」",
-      "baseline": "이리나\n「선배들,재미없는 일이라고\n 바로 땡땡이 친다니까」",
+      "baseline": "이리나\n「선배들, 일이 시시하다 싶으면\n 바로 땡땡이를 친다니까」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 4,
@@ -112,7 +203,65 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD FB 0B FE 92 5F 61 3D 63 7D 87 73 6D FC 88 FB 2D 1F 67 E7 3F 59 0F 55 09 8B 99 1F 4B 87 DE",
-        "patched_hex": "6C 88 28 E7 DD FB 50 FB 21 4B 3D FB CE 62 30 31 E4 90 6C A8 1E E7 3F A7 8E E4 FD 71 FD 71 6C E4 FC 39 79 32 27 DE"
+        "patched_hex": "6C 88 28 E7 DD FB 50 FB 21 4B 3D FB CE 62 30 31 E4 90 6C A8 1E E7 3F A7 8E E4 FD 71 FD 71 6C E4 FC 39 79 32 27 DE",
+        "rewrite_runs": [
+          "이리나",
+          "「선배들, 일이 시시하다 싶으면",
+          " 바로 땡땡이를 친다니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1687,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              187,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1687,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              187,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1687,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              187,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -124,12 +273,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「ごめんなさいね。\n うちは神羅社員の\n 会員制BARなの」",
-      "baseline": "「죄송합니다.\n 우리 가게는 신라사원의\n 회원제 BAR예요」",
+      "baseline": "「미안해요.\n 우리 가게는 신라 사원 전용\n 회원제 BAR거든요」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 5,
@@ -139,7 +288,68 @@
           3
         ],
         "japanese_hex": "DD 13 83 99 73 55 6D 79 3E E7 3F 69 61 41 FA 35 FA 62 FC 21 FB 04 7B E7 3F FB 03 FB 04 FB 1F B5 B4 C5 73 7B DE",
-        "patched_hex": "DD FB E2 FB 5C FC 8E 32 79 3E E7 3F 68 88 E4 13 1B 31 E4 77 A8 6D 87 7B E7 3F FC A6 87 56 E4 B5 B4 FC C1 FB A2 85 DE"
+        "patched_hex": "DD FB E2 FB 5C FC 8E 32 79 3E E7 3F 68 88 E4 13 1B 31 E4 77 A8 6D 87 7B E7 3F FC A6 87 56 E4 B5 B4 FC C1 FB A2 85 DE",
+        "rewrite_runs": [
+          "「미안해요.",
+          " 우리 가게는 신라 사원 전용",
+          " 회원제 BAR거든요」"
+        ],
+        "preserve_latin": [
+          "BAR"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2103,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2103,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2103,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -153,12 +363,12 @@
       "latin": [
         "BAR"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「ママぁ……\n ぼくのママぁ……」",
-      "baseline": "「어머니……\n 어머니……」",
+      "baseline": "「엄마아……\n 우리 엄마아……」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 6,
@@ -168,7 +378,64 @@
           3
         ],
         "japanese_hex": "DD 7C 7C A5 D2 D2 E7 3F 09 4F 7B 7C 7C A5 D2 D2 DE",
-        "patched_hex": "DD 09 FA CE 32 D2 D2 E7 3F 09 FA CE 32 D2 D2 DE"
+        "patched_hex": "DD 09 FA CE 32 D2 D2 E7 3F 09 FA CE 32 D2 D2 DE",
+        "rewrite_runs": [
+          "「엄마아……",
+          " 우리 엄마아……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1770,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              123,
+              41
+            ],
+            "after": [
+              127,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1770,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              123,
+              41
+            ],
+            "after": [
+              127,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1770,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              123,
+              41
+            ],
+            "after": [
+              127,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -178,12 +445,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「オレ、制服ぬいだら\n いい男なんだぜ」",
-      "baseline": "「나,제복 벗으면\n 좋은 남자라고」",
+      "baseline": "「나, 제복을 벗으면\n 멋진 남자라고」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 7,
@@ -193,7 +460,11 @@
           3
         ],
         "japanese_hex": "DD 70 8C 3D FB 1F FD 75 77 6D 1F 87 E7 3F 6D 6D FC AB 73 99 1F 1B DE",
-        "patched_hex": "DD 28 3D 56 FB 30 E4 FD 5B 0B 59 E7 3F 98 8A E4 2A 92 A8 1E DE"
+        "patched_hex": "DD 28 3D 56 FB 30 E4 FD 5B 0B 59 E7 3F 98 8A E4 2A 92 A8 1E DE",
+        "rewrite_runs": [
+          "「나, 제복을 벗으면",
+          " 멋진 남자라고」"
+        ]
       },
       "parts": [
         "",
@@ -203,12 +474,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「お酒、お酒!\n 勤務中に飲むさけは格別だな」",
-      "baseline": "「술,술!\n 근무중에 마시는 술은 맛있어」",
+      "baseline": "「술, 술!\n 근무 중에 마시는 술은 또 별미라니까」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 8,
@@ -218,7 +489,64 @@
           3
         ],
         "japanese_hex": "DD 71 FD CA 3D 71 FD CA AE E7 3F FE 77 FD 18 FB 9F 75 FE 32 81 55 51 41 FD 4C FC 89 1F 73 DE",
-        "patched_hex": "DD FB 61 3D FB 61 AE E7 3F FA 2C 80 FA C4 6E E4 5A B0 31 E4 FB 61 8A E4 FA C5 91 09 DE"
+        "patched_hex": "DD FB 61 3D FB 61 AE E7 3F FA 2C 80 FA C4 6E E4 5A B0 31 E4 FB 61 8A E4 FA C5 91 09 DE",
+        "rewrite_runs": [
+          "「술, 술!",
+          " 근무 중에 마시는 술은 또 별미라니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1942,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              193,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1942,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              193,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1942,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              193,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -228,12 +556,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「ごめんなさいね。\n お店閉めることにしたのよ」{NEW}\n「ウェポンにやられて\n 常連さん、みんな死んじゃったの」{NEW}\n「変な人ばっかりだったけど\n 思い出が多くてね」",
-      "baseline": "「죄송합니다.\n 가게 문 닫기로 했어요」{NEW}\n「웨폰에게 당해서\n 단골분들,모두 죽어버린걸요」{NEW}\n「이상한 사람들 뿐이었지만\n 추억이 많답니다」",
+      "baseline": "「미안해요.\n 가게 문을 닫기로 했거든요」{NEW}\n「웨폰에게 당해서\n 단골손님들, 모두 죽고 말았어요」{NEW}\n「별난 사람들뿐이었지만\n 추억이 워낙 많아서요」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 9,
@@ -243,7 +571,68 @@
           3
         ],
         "japanese_hex": "DD 13 83 99 73 55 6D 79 3E E7 3F 71 FD 61 FC 01 83 8B 53 67 75 57 5F 7B 95 DE E8 DD 68 AA 31 98 75 91 87 8D 65 E7 3F FB 45 FA 8F 55 99 3D 7F 99 73 FA 26 99 17 9F 9D 5F 7B DE E8 DD FA 7A 73 FB 91 01 9D 4B 89 1F 9D 5F 51 27 E7 3F FC 8D 6D FA 6F 0B FC 27 4F 65 79 DE",
-        "patched_hex": "DD FB E2 FB 5C FC 8E 32 79 3E E7 3F 13 1B E4 60 E4 FC C7 71 8E E4 0E 09 85 DE E8 DD FB B9 FC 80 6E 1B E4 00 01 54 E7 3F FA 65 FA 1B 89 4B 3D 5E 49 E4 FB E3 09 40 0C 1A 85 DE E8 DD 6C 0A A6 E4 6D A1 4B E4 FD 66 6C 81 9B 5C E7 3F FC 2D FB 8F 6C E4 FA C3 FA 69 32 79 DE"
+        "patched_hex": "DD FB E2 FB 5C FC 8E 32 79 3E E7 3F 13 1B E4 60 E4 FC C7 71 8E E4 0E 09 85 DE E8 DD FB B9 FC 80 6E 1B E4 00 01 54 E7 3F FA 65 FA 1B 89 4B 3D 5E 49 E4 FB E3 09 40 0C 1A 85 DE E8 DD 6C 0A A6 E4 6D A1 4B E4 FD 66 6C 81 9B 5C E7 3F FC 2D FB 8F 6C E4 FA C3 FA 69 32 79 DE",
+        "rewrite_runs": [
+          "「미안해요.",
+          " 가게 문을 닫기로 했거든요」",
+          "「웨폰에게 당해서",
+          " 단골손님들, 모두 죽고 말았어요」",
+          "「별난 사람들뿐이었지만",
+          " 추억이 워낙 많아서요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2054,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              200,
+              41
+            ],
+            "after": [
+              215,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2054,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              200,
+              41
+            ],
+            "after": [
+              215,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2054,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              200,
+              41
+            ],
+            "after": [
+              215,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -261,12 +650,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "神羅会員制BAR",
-      "baseline": "신라회원제 BAR   ",
+      "baseline": "신라 회원제 BAR",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 0,
@@ -275,7 +664,13 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FB 03 FB 04 FB 1F B5 B4 C5",
-        "patched_hex": "77 A8 FC A6 87 56 E4 B5 B4 FC C1 E4 E4 E4"
+        "patched_hex": "77 A8 FC A6 87 56 E4 B5 B4 FC C1 E4 E4 E4",
+        "rewrite_runs": [
+          "신라 회원제 BAR"
+        ],
+        "preserve_latin": [
+          "BAR"
+        ]
       },
       "parts": [
         "",
@@ -285,12 +680,12 @@
       "latin": [
         "BAR"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "レノ\n「オレたちが来たからには\n 社長の警備は万全だ、と」",
-      "baseline": "레노\n「우리들이 왔으니까\n 회장의 경비는 안전해,라고」",
+      "baseline": "레노\n「우리가 온 이상\n 사장님 경호는 빈틈없다, 이거지」",
       "seed": {
         "field": "JUNPB_1.DAT",
         "string_id": 3,
@@ -299,7 +694,48 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 70 8C 5F 61 0B FC 87 5F 4B 87 75 41 E7 3F FC 21 FB C5 7B FB AF FA 66 41 FA 63 FA 92 1F 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD 68 88 4B 6C E4 FB AB 0B 32 27 E7 3F FC A6 93 7B E4 FA 15 43 31 E4 8D 95 01 3D A8 1E DE"
+        "patched_hex": "DC 5F E7 DD 68 88 4B 6C E4 FB AB 0B 32 27 E7 3F FC A6 93 7B E4 FA 15 43 31 E4 8D 95 01 3D A8 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「우리가 온 이상",
+          " 사장님 경호는 빈틈없다, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1531,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              177,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1531,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              177,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -311,7 +747,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

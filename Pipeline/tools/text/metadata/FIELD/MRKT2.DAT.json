@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "ウォールマーケット",
-      "baseline": "월 마켓   ",
+      "baseline": "월 마켓",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "68 AC D0 8A 7C D0 50 9C 66",
-        "patched_hex": "FB B8 E4 5A FC 49 E4 E4 E4"
+        "patched_hex": "FB B8 E4 5A FC 49 E4 E4 E4",
+        "rewrite_runs": [
+          "월 마켓"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{AERITH}\n「ここ、いろんな意味でこわいとこよ。\n とくに女の子にはね。\n 早く{TIFA}さん、見つけなくちゃ」",
-      "baseline": "{AERITH}\n「여기,여러 의미로 무서운 곳이야.\n 특히 여자들한테는 말이지.\n 빨리 {TIFA}씨를 찾아야 해」",
+      "baseline": "{AERITH}\n「여기는 여러모로 무서운 곳이야.\n 특히 여자들한테는 말이지.\n 빨리 {TIFA} 씨를 찾아야겠어」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 3,
@@ -33,7 +36,13 @@
           1
         ],
         "japanese_hex": "ED E7 DD 53 53 3D 6D 8F 99 73 FC 81 FB 88 25 53 97 6D 67 53 95 3E E7 3F 67 4F 75 FA 9C 7B FB 0D 75 41 79 3E E7 3F FC 96 4F EC 55 99 3D FB CF 63 51 73 4F 61 9F DE",
-        "patched_hex": "ED E7 DD 82 71 3D 82 50 E4 7B 62 8E E4 80 54 FC AE E4 FA 1D 6C 7F 3E E7 3F FC 6C AD E4 82 92 4B A6 A3 31 E4 26 6C 9B 3E E7 3F FC 6B 88 E4 EC FB 7E 0D E4 FC 1B 7A 7F E4 01 DE"
+        "patched_hex": "ED E7 DD 82 71 3D 82 50 E4 7B 62 8E E4 80 54 FC AE E4 FA 1D 6C 7F 3E E7 3F FC 6C AD E4 82 92 4B A6 A3 31 E4 26 6C 9B 3E E7 3F FC 6B 88 E4 EC FB 7E 0D E4 FC 1B 7A 7F E4 01 DE",
+        "rewrite_runs": [
+          "「여기는 여러모로 무서운 곳이야.",
+          " 특히 여자들한테는 말이지.",
+          " 빨리 ",
+          " 씨를 찾아야겠어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -47,12 +56,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
       "japanese": "「どうぞ、よっていってください。\n 今なら『薬屋商品クーポン』を\n サービスしますよ」",
-      "baseline": "「어서오십쇼.\n 지금 『약국 상품쿠폰』을\n 서비스 하고 있습니다요」",
+      "baseline": "「어서 들렀다 가세요.\n 지금은 『약국 상품 쿠폰』도\n 드립니다」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 4,
@@ -60,7 +69,12 @@
           1
         ],
         "japanese_hex": "DD 27 69 1D 3D 95 9D 65 6D 9D 65 4F 1F 55 6D 3E E7 3F FB 92 73 87 B0 FA A3 FB 0F FB 10 FB 11 4E D0 31 98 B1 9B E7 3F 54 D0 02 58 57 7D 59 95 DE",
-        "patched_hex": "DD 09 54 83 FB 74 FB 5E 3E E7 3F 9B 25 E4 FD C8 FA 76 FA 25 E4 0A FC 85 57 FC 80 FD C9 8B E7 3F 54 43 58 E4 A5 1E E4 91 FC 66 32 79 85 DE"
+        "patched_hex": "DD 09 54 83 FB 74 FB 5E 3E E7 3F 9B 25 E4 FD C8 FA 76 FA 25 E4 0A FC 85 57 FC 80 FD C9 8B E7 3F 54 43 58 E4 A5 1E E4 91 FC 66 32 79 85 DE",
+        "rewrite_runs": [
+          "「어서 들렀다 가세요.",
+          " 지금은 『약국 상품 쿠폰』도",
+          " 드립니다」"
+        ]
       },
       "parts": [
         "",
@@ -72,12 +86,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「どうぞ、よっていってください」",
-      "baseline": "「어서오십쇼」",
+      "baseline": "「잠깐 들렀다 가세요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 5,
@@ -87,7 +101,10 @@
           3
         ],
         "japanese_hex": "DD 27 69 1D 3D 95 9D 65 6D 9D 65 4F 1F 55 6D DE",
-        "patched_hex": "DD 09 54 83 FB 74 FB 5E DE"
+        "patched_hex": "DD 09 54 83 FB 74 FB 5E DE",
+        "rewrite_runs": [
+          "「잠깐 들렀다 가세요」"
+        ]
       },
       "parts": [
         "",
@@ -95,12 +112,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「戦車じいさんの話によると\n 体力さえあれば、上のプレートへ\n 行けるそうですよ」{NEW}\n「という事で、ぜひ体力のつく食事をどうぞ」",
-      "baseline": "「전차 할아버지께서 말하시길\n 체력만 있으면 위의 플레이트에\n 갈 수 있답니다」{NEW}\n「그렇기에,체력을 위해 식사하러 오세요〜」",
+      "baseline": "「전차 아저씨 얘기로는\n 힘만 있으면 위쪽 플레이트로\n 올라갈 수 있답니다」{NEW}\n「그러니 힘나는 식사 한 끼 하고 가세요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 6,
@@ -110,7 +127,13 @@
           3
         ],
         "japanese_hex": "DD FA AE FB 52 17 6D 55 99 7B FC 9B 75 95 8B 67 E7 3F FA 4F FA C5 55 6F 6B 8D 01 3D FB 2B 7B 2D 8C D0 66 47 E7 3F FA 7E 51 8B 5D 69 25 59 95 DE E8 DD 67 6D 69 FB 2D 25 3D 1B 43 FA 4F FA C5 7B 63 4F FC 6B FB 2D 9B 27 69 1D DE",
-        "patched_hex": "DD 95 FC 13 E4 04 7A 40 9B FA 37 54 E4 26 A5 B0 FA 31 E7 3F BD FA A3 5C E4 91 0B 59 E4 6A 7B E4 7D DC 6C 66 6E E7 3F 16 E4 BB E4 91 FA 69 32 79 DE E8 DD 24 53 71 6E 3D BD FA A3 8B E4 6A 01 E4 FB 71 6D A5 50 E4 83 72 85 D1 DE"
+        "patched_hex": "DD 95 FC 13 E4 04 7A 40 9B FA 37 54 E4 26 A5 B0 FA 31 E7 3F BD FA A3 5C E4 91 0B 59 E4 6A 7B E4 7D DC 6C 66 6E E7 3F 16 E4 BB E4 91 FA 69 32 79 DE E8 DD 24 53 71 6E 3D BD FA A3 8B E4 6A 01 E4 FB 71 6D A5 50 E4 83 72 85 D1 DE",
+        "rewrite_runs": [
+          "「전차 아저씨 얘기로는",
+          " 힘만 있으면 위쪽 플레이트로",
+          " 올라갈 수 있답니다」",
+          "「그러니 힘나는 식사 한 끼 하고 가세요」"
+        ]
       },
       "parts": [
         "",
@@ -124,12 +147,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「なんだかわかんない世の中だけど\n しっかり食事してがんばりましょう」",
-      "baseline": "「뭐가 뭔지 모르는 세상이지만\n 식사만큼은 제대로 하자구요〜」",
+      "baseline": "「세상이 어떻게 돌아가는진 몰라도\n 밥은 든든하게 먹고 힘내자고요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 7,
@@ -139,7 +162,64 @@
           3
         ],
         "japanese_hex": "DD 73 99 1F 4B 97 4B 99 73 6D FA 58 7B FB 9F 1F 51 27 E7 3F 57 9D 4B 89 FC 6B FB 2D 57 65 0B 99 01 89 7D 57 A3 69 DE",
-        "patched_hex": "DD 61 13 E4 FB 11 9B E4 5E 97 31 E4 72 0A 6C 9B 5C E7 3F FB 71 6D 5C FD AC 8A E4 56 42 8E E4 A5 92 22 85 D1 DE"
+        "patched_hex": "DD 61 13 E4 FB 11 9B E4 5E 97 31 E4 72 0A 6C 9B 5C E7 3F FB 71 6D 5C FD AC 8A E4 56 42 8E E4 A5 92 22 85 D1 DE",
+        "rewrite_runs": [
+          "「세상이 어떻게 돌아가는진 몰라도",
+          " 밥은 든든하게 먹고 힘내자고요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2833,
+            "id": 1,
+            "before": [
+              10,
+              20,
+              206,
+              41
+            ],
+            "after": [
+              209,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2833,
+            "id": 1,
+            "before": [
+              10,
+              20,
+              206,
+              41
+            ],
+            "after": [
+              209,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2833,
+            "id": 1,
+            "before": [
+              10,
+              20,
+              206,
+              41
+            ],
+            "after": [
+              209,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -149,12 +229,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D1": {
       "japanese": "「いまいち、ふんぎりがつかねえな。\n うーん」{NEW}\n「えっ? なんの事だって?」{NEW}\n「へへへ、いわせんなよ\n この右手の奥にある店のことだよ」",
-      "baseline": "「좀처럼 결심이 안서는구만.\n 으ー응」{NEW}\n「엉? 뭐가 말이냐고?」{NEW}\n「헤헤헤,말 안할 거야.\n 이 오른쪽 안에 있는 가게 이야기야」",
+      "baseline": "「아직 마음을 못 정하겠네.\n 으음」{NEW}\n「응? 무슨 얘기냐고?」{NEW}\n「헤헤헤, 구태여 말하게 하지 마.\n 이 오른쪽 안에 있는 가게 말이야」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 8,
@@ -162,7 +242,14 @@
           1
         ],
         "japanese_hex": "DD 6D 7D 6D 61 3D 45 99 0D 89 0B 63 4B 79 6F 73 3E E7 3F 69 D0 99 DE E8 DD 6F 9D AF 3F 73 99 7B FB 2D 1F 9D 65 AF DE E8 DD 47 47 47 3D 6D 97 5B 99 73 95 E7 3F 53 7B FA A8 FA 72 7B FB 36 75 6B 8B FD 61 7B 53 67 1F 95 DE",
-        "patched_hex": "DD FB DE FC 20 FB 3F E4 FA 13 FB 73 6C E4 8D 54 31 22 5C 3E E7 3F 0B D0 FB BE DE E8 DD FD 82 AF E4 61 13 E4 26 6C FB 3A 1E AF DE E8 DD 46 46 46 3D 26 E4 8D 04 E4 18 7F 3E E7 3F 6C E4 83 FA B9 FC 12 E4 8D 6E E4 91 31 E4 13 1B E4 6C 7F 71 7F DE"
+        "patched_hex": "DD FB DE FC 20 FB 3F E4 FA 13 FB 73 6C E4 8D 54 31 22 5C 3E E7 3F 0B D0 FB BE DE E8 DD FD 82 AF E4 61 13 E4 26 6C FB 3A 1E AF DE E8 DD 46 46 46 3D 26 E4 8D 04 E4 18 7F 3E E7 3F 6C E4 83 FA B9 FC 12 E4 8D 6E E4 91 31 E4 13 1B E4 6C 7F 71 7F DE",
+        "rewrite_runs": [
+          "「아직 마음을 못 정하겠네.",
+          " 으음」",
+          "「응? 무슨 얘기냐고?」",
+          "「헤헤헤, 구태여 말하게 하지 마.",
+          " 이 오른쪽 안에 있는 가게 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -178,12 +265,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「やっぱり、ふんぎりがつかねえや。\n ええい、これあげるよ。\n これがなきゃ、入れないからな」",
-      "baseline": "「역시,결심이 안서네.\n 에이,이거 줄게.\n 이게 없으면,못 들어가니까」",
+      "baseline": "「아무래도 마음이 안 서네.\n 에이, 이거 네가 가져.\n 이게 없으면 못 들어가거든」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 9,
@@ -193,7 +280,12 @@
           3
         ],
         "japanese_hex": "DD 91 9D 2A 89 3D 45 99 0D 89 0B 63 4B 79 6F 91 3E E7 3F 6F 6F 6D 3D 53 8D 6B 11 8B 95 3E E7 3F 53 8D 0B 73 4D 9F 3D FB 0A 8D 73 6D 4B 87 73 DE",
-        "patched_hex": "DD FB 9A B0 3D FA 13 FB 73 6C E4 8D 54 AA 3E E7 3F 6E 6C 3D 6C 18 E4 FB E5 1B 3E E7 3F 6C 1B E4 30 0B 59 3D FB 0D E4 4B 09 13 32 27 DE"
+        "patched_hex": "DD FB 9A B0 3D FA 13 FB 73 6C E4 8D 54 AA 3E E7 3F 6E 6C 3D 6C 18 E4 FB E5 1B 3E E7 3F 6C 1B E4 30 0B 59 3D FB 0D E4 4B 09 13 32 27 DE",
+        "rewrite_runs": [
+          "「아무래도 마음이 안 서네.",
+          " 에이, 이거 네가 가져.",
+          " 이게 없으면 못 들어가거든」"
+        ]
       },
       "parts": [
         "",
@@ -205,12 +297,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "キーアイテム『蜂蜜の館会員カード』を手にいれた!",
-      "baseline": "키ー아이템『꿀벌관의 회원카드』를 손에 넣었다!",
+      "baseline": "중요 아이템 『꿀벌의 집 회원증』을 손에 넣었다!",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 10,
@@ -220,7 +312,63 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 FB 05 FB 06 7B FB 07 FB 03 FB 04 4A D0 26 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 FA 3B FB 26 21 7B E4 FC A6 87 A0 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 FA 3B FB 26 21 7B E4 FC A6 87 A0 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『꿀벌의 집 회원증』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3843,
+            "id": 0,
+            "before": [
+              11,
+              10,
+              281,
+              25
+            ],
+            "after": [
+              283,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3843,
+            "id": 0,
+            "before": [
+              11,
+              10,
+              281,
+              25
+            ],
+            "after": [
+              283,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3843,
+            "id": 0,
+            "before": [
+              11,
+              10,
+              281,
+              25
+            ],
+            "after": [
+              283,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -228,12 +376,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "「へへへ、お姉さんきれいだね」",
-      "baseline": "「헤헤헤,아가씨 이쁘구만」",
+      "baseline": "「헤헤헤, 예쁜 아가씨네」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 12,
@@ -243,7 +391,10 @@
           3
         ],
         "japanese_hex": "DD 47 47 47 3D 71 FD 77 55 99 4D 8D 6D 1F 79 DE",
-        "patched_hex": "DD 46 46 46 3D 7A 13 FB 7E E4 6C FD 67 22 5C DE"
+        "patched_hex": "DD 46 46 46 3D 7A 13 FB 7E E4 6C FD 67 22 5C DE",
+        "rewrite_runs": [
+          "「헤헤헤, 예쁜 아가씨네」"
+        ]
       },
       "parts": [
         "",
@@ -251,12 +402,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "「おっ! そこのにいさん!\n べっぴんさん連れてるねぇ」{NEW}\n「ドンのところに行けば\n いい金になるよ!」",
-      "baseline": "「여! 거기 형씨!\n 미인을 데리고 다니잖아」{NEW}\n「돈에게 데리고 가면\n 돈 좀 받겠어!」",
+      "baseline": "「오, 거기 형씨!\n 미인을 데리고 다니네」{NEW}\n「돈 코르네오한테 가면\n 돈 좀 만질 수 있겠어!」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 13,
@@ -266,7 +417,13 @@
           3
         ],
         "japanese_hex": "DD 71 9D AE 3F 5D 53 7B 75 6D 55 99 AE E7 3F 07 9D 2C 99 55 99 FA 8F 8D 65 8B 79 AB DE E8 DD 26 98 7B 67 53 8F 75 FA 7E 51 01 E7 3F 6D 6D FA 99 75 73 8B 95 AE DE",
-        "patched_hex": "DD 82 AE E4 18 71 E4 FC 9D FB 7E AE E7 3F 62 8F 8B E4 44 88 1E E4 79 32 FB C8 7A DE E8 DD BE 6E 1B E4 44 88 1E E4 13 59 E7 3F BE E4 FB DE E4 FB 1C 1D 09 AE DE"
+        "patched_hex": "DD 82 AE E4 18 71 E4 FC 9D FB 7E AE E7 3F 62 8F 8B E4 44 88 1E E4 79 32 FB C8 7A DE E8 DD BE 6E 1B E4 44 88 1E E4 13 59 E7 3F BE E4 FB DE E4 FB 1C 1D 09 AE DE",
+        "rewrite_runs": [
+          "「오, 거기 형씨!",
+          " 미인을 데리고 다니네」",
+          "「돈 코르네오한테 가면",
+          " 돈 좀 만질 수 있겠어!」"
+        ]
       },
       "parts": [
         "",
@@ -280,12 +437,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "「おっ! そこのべっぴんさん。\n いい仕事しょうかいするぜ!」{NEW}\n「ドンのとこへ行ってみな。\n たんまり稼げるぜ」",
-      "baseline": "「여! 거기 미인씨.\n 좋은 일을 소개해줄게!」{NEW}\n「돈에게 가보라고.\n 듬뿍 받을 수 있을 테니」",
+      "baseline": "「여, 거기 아가씨.\n 좋은 일 하나 소개해 주지!」{NEW}\n「돈 코르네오한테 가 봐.\n 두둑이 벌 수 있을 거야」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 14,
@@ -295,7 +452,66 @@
           3
         ],
         "japanese_hex": "DD 71 9D AE 3F 5D 53 7B 07 9D 2C 99 55 99 3E E7 3F 6D 6D FC 88 FB 2D 57 A3 69 4B 6D 59 8B 1B AE DE E8 DD 26 98 7B 67 53 47 FA 7E 9D 65 7F 73 3E E7 3F 5F 99 7D 89 FC C4 11 8B 1B DE",
-        "patched_hex": "DD 82 AE E4 18 71 E4 62 8F FB 7E 3E E7 3F 98 8A E4 90 8B E4 73 FC C0 01 FB E5 1B AE DE E8 DD BE 6E 1B E4 13 67 A8 1E 3E E7 3F FE 31 FE 32 E4 FB 1C 8B E4 BB E4 91 8B E4 A3 32 DE"
+        "patched_hex": "DD 82 AE E4 18 71 E4 62 8F FB 7E 3E E7 3F 98 8A E4 90 8B E4 73 FC C0 01 FB E5 1B AE DE E8 DD BE 6E 1B E4 13 67 A8 1E 3E E7 3F FE 31 FE 32 E4 FB 1C 8B E4 BB E4 91 8B E4 A3 32 DE",
+        "rewrite_runs": [
+          "「여, 거기 아가씨.",
+          " 좋은 일 하나 소개해 주지!」",
+          "「돈 코르네오한테 가 봐.",
+          " 두둑이 벌 수 있을 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3587,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              177,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3587,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              177,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3587,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              177,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -309,12 +525,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「まさか、7番プレートが落ちてくるたぁ\n 思わなかったぜ」",
-      "baseline": "「설마,7번 플레이트가 떨어지다니\n 상상도 못했다고」",
+      "baseline": "「설마 7번가 플레이트가\n 떨어질 줄은 몰랐다고」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 15,
@@ -324,7 +540,11 @@
           3
         ],
         "japanese_hex": "DD 7D 55 4B 3D 3A FC 05 2D 8C D0 66 0B FC 28 61 65 4F 8B 5F A5 E7 3F FC 8D 97 73 4B 9D 5F 1B DE",
-        "patched_hex": "DD FB 51 5A 3D 3A B1 E4 7D DC 6C 66 13 E4 FA 8B 09 9B 79 32 E7 3F 0A 0A 45 E4 FB 0D 0E 79 1E DE"
+        "patched_hex": "DD FB 51 5A 3D 3A B1 E4 7D DC 6C 66 13 E4 FA 8B 09 9B 79 32 E7 3F 0A 0A 45 E4 FB 0D 0E 79 1E DE",
+        "rewrite_runs": [
+          "「설마 7번가 플레이트가",
+          " 떨어질 줄은 몰랐다고」"
+        ]
       },
       "parts": [
         "",
@@ -334,12 +554,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "「俺たちは、なにがあっても\n この町を離れないぜ」",
-      "baseline": "「우리들은 뭐가 일어나도\n 이 마을에서 안 떨어질거라고」",
+      "baseline": "「우리는 무슨 일이 있어도\n 이 동네를 떠나지 않을 거야」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 16,
@@ -349,7 +569,64 @@
           3
         ],
         "japanese_hex": "DD FC B1 5F 61 41 3D 73 75 0B 6B 9D 65 85 E7 3F 53 7B FB 34 9B FB 19 8D 73 6D 1B DE",
-        "patched_hex": "DD 68 88 4B 8A E4 61 13 E4 90 09 28 45 E7 3F 6C E4 5A 8B 6E 54 E4 8D E4 FA 8B 09 FC 0B 18 A8 1E DE"
+        "patched_hex": "DD 68 88 4B 8A E4 61 13 E4 90 09 28 45 E7 3F 6C E4 5A 8B 6E 54 E4 8D E4 FA 8B 09 FC 0B 18 A8 1E DE",
+        "rewrite_runs": [
+          "「우리는 무슨 일이 있어도",
+          " 이 동네를 떠나지 않을 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3612,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              157,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3612,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              157,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3612,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              157,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -359,12 +636,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "「ちょっと、そこのおふたりさん。\n 少し休んでかない?」{NEW}\n「きれいな部屋があるんだけど\n どうだい?」",
-      "baseline": "「잠시만요,거기의 두분.\n 조금 쉬지 않겠어요?」{NEW}\n「깨끗한 방이 있다구요.\n 어때요?」",
+      "baseline": "「거기 두 분.\n 잠깐 쉬었다 가지 않겠어요?」{NEW}\n「깨끗한 방이 있거든요.\n 어떠세요?」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 17,
@@ -374,7 +651,117 @@
           3
         ],
         "japanese_hex": "DD 61 A3 9D 67 3D 5D 53 7B 71 45 5F 89 55 99 3E E7 3F FC B2 57 FC B9 99 25 4B 73 6D AF DE E8 DD 4D 8D 6D 73 FB 18 FB 0F 0B 6B 8B 99 1F 51 27 E7 3F 27 69 1F 6D AF DE",
-        "patched_hex": "DD FB CA B0 5C 85 3D 18 71 7B E4 49 89 3E E7 3F C4 25 E4 FB 69 9B E4 7C 1D 09 85 AF DE E8 DD FA 3D FD 1E A6 E4 FB 20 6C E4 91 79 22 85 3E E7 3F 09 4D 85 AF DE"
+        "patched_hex": "DD FB CA B0 5C 85 3D 18 71 7B E4 49 89 3E E7 3F C4 25 E4 FB 69 9B E4 7C 1D 09 85 AF DE E8 DD FA 3D FD 1E A6 E4 FB 20 6C E4 91 79 22 85 3E E7 3F 09 4D 85 AF DE",
+        "rewrite_runs": [
+          "「거기 두 분.",
+          " 잠깐 쉬었다 가지 않겠어요?」",
+          "「깨끗한 방이 있거든요.",
+          " 어떠세요?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3078,
+            "id": 2,
+            "before": [
+              10,
+              120,
+              179,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3078,
+            "id": 2,
+            "before": [
+              10,
+              120,
+              179,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3078,
+            "id": 2,
+            "before": [
+              10,
+              120,
+              179,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3124,
+            "id": 2,
+            "before": [
+              10,
+              120,
+              179,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3124,
+            "id": 2,
+            "before": [
+              10,
+              120,
+              179,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3124,
+            "id": 2,
+            "before": [
+              10,
+              120,
+              179,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -388,12 +775,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「ちょっと、そこの団体さん。\n 泊まっていってくださいよ」",
-      "baseline": "「잠시만요,거기 분들.\n 묵고 가시지 그래요?」",
+      "baseline": "「거기 계신 분들.\n 하룻밤 묵고 가세요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 18,
@@ -403,7 +790,11 @@
           3
         ],
         "japanese_hex": "DD 61 A3 9D 67 3D 5D 53 7B FE 02 FA 4F 55 99 3E E7 3F FD C8 7D 9D 65 6D 9D 65 4F 1F 55 6D 95 DE",
-        "patched_hex": "DD FB CA B0 5C 85 3D 18 71 E4 89 4B 3E E7 3F C5 1E E4 13 B0 9B E4 24 4F 85 AF DE"
+        "patched_hex": "DD FB CA B0 5C 85 3D 18 71 E4 89 4B 3E E7 3F C5 1E E4 13 B0 9B E4 24 4F 85 AF DE",
+        "rewrite_runs": [
+          "「거기 계신 분들.",
+          " 하룻밤 묵고 가세요」"
+        ]
       },
       "parts": [
         "",
@@ -413,12 +804,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "「どうしようかな\n 買っちゃおかな」",
-      "baseline": "「어쩌지,\n 사버릴까…」",
+      "baseline": "「어쩌지.\n 그냥 사 버릴까」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 19,
@@ -428,7 +819,64 @@
           3
         ],
         "japanese_hex": "DD 27 69 57 95 69 4B 73 E7 3F FD 45 9D 61 9F 71 4B 73 DE",
-        "patched_hex": "DD 09 FD 91 9B 3D E7 3F 6D 40 FA BD 27 D2 DE"
+        "patched_hex": "DD 09 FD 91 9B 3D E7 3F 6D 40 FA BD 27 D2 DE",
+        "rewrite_runs": [
+          "「어쩌지.",
+          " 그냥 사 버릴까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3268,
+            "id": 2,
+            "before": [
+              20,
+              20,
+              113,
+              41
+            ],
+            "after": [
+              119,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3268,
+            "id": 2,
+            "before": [
+              20,
+              20,
+              113,
+              41
+            ],
+            "after": [
+              119,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3268,
+            "id": 2,
+            "before": [
+              20,
+              20,
+              113,
+              41
+            ],
+            "after": [
+              119,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -438,12 +886,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "「こわかったよー」",
-      "baseline": "「무서웠다구ー」",
+      "baseline": "「무서웠다니까~」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 20,
@@ -453,7 +901,63 @@
           3
         ],
         "japanese_hex": "DD 53 97 4B 9D 5F 95 D0 DE",
-        "patched_hex": "DD 80 54 FD 86 79 22 D0 DE"
+        "patched_hex": "DD 80 54 FD 86 79 22 D0 DE",
+        "rewrite_runs": [
+          "「무서웠다니까~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3251,
+            "id": 2,
+            "before": [
+              20,
+              20,
+              111,
+              25
+            ],
+            "after": [
+              112,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3251,
+            "id": 2,
+            "before": [
+              20,
+              20,
+              111,
+              25
+            ],
+            "after": [
+              112,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3251,
+            "id": 2,
+            "before": [
+              20,
+              20,
+              111,
+              25
+            ],
+            "after": [
+              112,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -461,12 +965,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "「なんだか、変なフリルの\n ついたのばっかりだなぁ」",
-      "baseline": "「뭔가,이상한 프릴이\n 붙은 것뿐이네」",
+      "baseline": "「뭔가 이상한 프릴이\n 달린 것들뿐이네」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 21,
@@ -476,7 +980,11 @@
           3
         ],
         "japanese_hex": "DD 73 99 1F 4B 3D FA 7A 73 44 88 8A 7B E7 3F 63 6D 5F 7B 01 9D 4B 89 1F 73 A5 DE",
-        "patched_hex": "DD FB 11 13 3D 6C 0A A6 E4 A4 FA BD 6C E7 3F FB 3D 8A E4 1F FD 66 6C AA DE"
+        "patched_hex": "DD FB 11 13 3D 6C 0A A6 E4 A4 FA BD 6C E7 3F FB 3D 8A E4 1F FD 66 6C AA DE",
+        "rewrite_runs": [
+          "「뭔가 이상한 프릴이",
+          " 달린 것들뿐이네」"
+        ]
       },
       "parts": [
         "",
@@ -486,12 +994,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "「ネコは、いいよね。\n これは、ちょっと大きすぎるよね」",
-      "baseline": "「고양이는 참 좋아〜\n 이건 좀 너무 크지만 말야」",
+      "baseline": "「고양이란 참 좋지.\n 이건 너무 크지만 말이야」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 22,
@@ -501,7 +1009,11 @@
           3
         ],
         "japanese_hex": "DD 78 52 41 3D 6D 6D 95 79 3E E7 3F 53 8D 41 3D 61 A3 9D 67 FA 09 4D 59 0D 8B 95 79 DE",
-        "patched_hex": "DD 1E FB 8D 6C 31 E4 FC 18 E4 98 7A D1 E7 3F 6C 19 E4 FB DE E4 2D 80 E4 4E 9B 5C E4 26 7F DE"
+        "patched_hex": "DD 1E FB 8D 6C 31 E4 FC 18 E4 98 7A D1 E7 3F 6C 19 E4 FB DE E4 2D 80 E4 4E 9B 5C E4 26 7F DE",
+        "rewrite_runs": [
+          "「고양이란 참 좋지.",
+          " 이건 너무 크지만 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -511,12 +1023,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "「空からいろいろ降ってきたよ」{NEW}\n「でも全部、戦車好きのじいちゃんが\n もっていっちゃった。\n ぼくもほしかったのに」",
-      "baseline": "「하늘에서 여러가지 떨어졌다구」{NEW}\n「하지만 전부 전차 좋아하는\n 할아버지가 가져가버렸어….\n 나도 갖고 싶었는데…」",
+      "baseline": "「하늘에서 이것저것 떨어졌어」{NEW}\n「그런데 전차 좋아하는 할아버지가\n 죄다 가져갔지 뭐야.\n 나도 갖고 싶었는데」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 23,
@@ -526,7 +1038,13 @@
           3
         ],
         "japanese_hex": "DD FA C7 4B 87 6D 8F 6D 8F FC 4D 9D 65 4D 5F 95 DE E8 DD 25 85 FA 92 FB 18 3D FA AE FB 52 FC 94 4D 7B 17 6D 61 9F 99 0B E7 3F 85 9D 65 6D 9D 61 9F 9D 5F 3E E7 3F 09 4F 85 49 57 4B 9D 5F 7B 75 DE",
-        "patched_hex": "DD A5 FA 5E 6E 54 E4 82 50 13 9B E4 FA 8B 09 FB DA 79 22 DE E8 DD A5 9B 5C E4 95 69 E4 95 FC 13 E4 98 7A A5 31 E7 3F 04 7A 40 9B 13 E4 13 FB D8 13 40 FA A7 09 D2 3E E7 3F 28 45 E4 FC C6 1E E4 FA AF 81 31 44 D2 DE"
+        "patched_hex": "DD A5 FA 5E 6E 54 E4 82 50 13 9B E4 FA 8B 09 FB DA 79 22 DE E8 DD A5 9B 5C E4 95 69 E4 95 FC 13 E4 98 7A A5 31 E7 3F 04 7A 40 9B 13 E4 13 FB D8 13 40 FA A7 09 D2 3E E7 3F 28 45 E4 FC C6 1E E4 FA AF 81 31 44 D2 DE",
+        "rewrite_runs": [
+          "「하늘에서 이것저것 떨어졌어」",
+          "「그런데 전차 좋아하는 할아버지가",
+          " 죄다 가져갔지 뭐야.",
+          " 나도 갖고 싶었는데」"
+        ]
       },
       "parts": [
         "",
@@ -540,12 +1058,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "「本物のネコさんと\n いっしょにくらしたいなぁ」",
-      "baseline": "「진짜 고양이님이랑\n 같이 살고싶어라〜」",
+      "baseline": "「진짜 고양이랑\n 같이 살아 보고 싶다」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 24,
@@ -555,7 +1073,11 @@
           3
         ],
         "japanese_hex": "DD FB AA FA 73 7B 78 52 55 99 67 E7 3F 6D 9D 57 A3 75 4F 87 57 5F 6D 73 A5 DE",
-        "patched_hex": "DD 9D FD 8E E4 1E FB 8D 6C FA 63 6C FA 96 E7 3F 17 6C E4 FB 49 1E FA AF 09 A8 D1 DE"
+        "patched_hex": "DD 9D FD 8E E4 1E FB 8D 6C FA 63 6C FA 96 E7 3F 17 6C E4 FB 49 1E FA AF 09 A8 D1 DE",
+        "rewrite_runs": [
+          "「진짜 고양이랑",
+          " 같이 살아 보고 싶다」"
+        ]
       },
       "parts": [
         "",
@@ -565,12 +1087,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D1": {
       "japanese": "「食べるには、まだ早いようですな。\n もうしばらくしてからおいでなさい」",
-      "baseline": "「잡수시려면 아직 일러유.\n 조금 이따 오셔유」",
+      "baseline": "「식사하기는 아직 일러요.\n 조금 있다 다시 오세요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 25,
@@ -578,7 +1100,11 @@
           1
         ],
         "japanese_hex": "DD FC 6B 07 8B 75 41 3D 7D 1F FC 96 6D 95 69 25 59 73 3E E7 3F 85 69 57 01 87 4F 57 65 4B 87 71 6D 25 73 55 6D DE",
-        "patched_hex": "DD FB CB BB B0 70 59 E4 7A 9C E4 90 50 A9 3E E7 3F C4 25 E4 6C FA 85 E4 83 FB 57 A9 DE"
+        "patched_hex": "DD FB CB BB B0 70 59 E4 7A 9C E4 90 50 A9 3E E7 3F C4 25 E4 6C FA 85 E4 83 FB 57 A9 DE",
+        "rewrite_runs": [
+          "「식사하기는 아직 일러요.",
+          " 조금 있다 다시 오세요」"
+        ]
       },
       "parts": [
         "",
@@ -588,12 +1114,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "「なんじゃ?\n おじょうさんがたも食べるか?」",
-      "baseline": "「뭐에유?\n 아가씨도 묵고 잡수?」",
+      "baseline": "「왜 그러우?\n 아가씨들도 한술 들겠소?」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 26,
@@ -603,7 +1129,11 @@
           3
         ],
         "japanese_hex": "DD 73 99 17 9F AF E7 3F 71 17 A3 69 55 99 0B 5F 85 FC 6B 07 8B 4B AF DE",
-        "patched_hex": "DD 61 6E A9 AF E7 3F 7A 13 FB 7E 45 E4 C5 1E E4 FB CB BB AF DE"
+        "patched_hex": "DD 61 6E A9 AF E7 3F 7A 13 FB 7E 45 E4 C5 1E E4 FB CB BB AF DE",
+        "rewrite_runs": [
+          "「왜 그러우?",
+          " 아가씨들도 한술 들겠소?」"
+        ]
       },
       "parts": [
         "",
@@ -613,12 +1143,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "「ふう、空が落ちてきたからほこりだらけだ。\n また、作り直しだな」",
-      "baseline": "「후우,하늘이 떨어져부러서 먼지구덩이여.\n 다시 맹글어야겠구만유」",
+      "baseline": "「후우, 하늘이 떨어져 온통 먼지군.\n 다시 만들 수밖에 없겠소」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 27,
@@ -628,7 +1158,11 @@
           3
         ],
         "japanese_hex": "DD 45 69 3D FA C7 0B FC 28 61 65 4D 5F 4B 87 49 53 89 1F 87 51 1F 3E E7 3F 7D 5F 3D FB AE 89 FA 82 57 1F 73 DE",
-        "patched_hex": "DD FC A9 68 3D A5 FA 5E 6C E4 FA 8B 09 FB D8 69 50 54 E4 FA D0 9B 22 FA 6F 6C 82 3E E7 3F 79 B0 E4 FE 4D FA 2D 09 7F 1D 22 5C A9 DE"
+        "patched_hex": "DD FC A9 68 3D A5 FA 5E 6C E4 FA 8B 09 FB D8 69 50 54 E4 FA D0 9B 22 FA 6F 6C 82 3E E7 3F 79 B0 E4 FE 4D FA 2D 09 7F 1D 22 5C A9 DE",
+        "rewrite_runs": [
+          "「후우, 하늘이 떨어져 온통 먼지군.",
+          " 다시 만들 수밖에 없겠소」"
+        ]
       },
       "parts": [
         "",
@@ -638,12 +1172,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "「この先どうなるかわからんが\n まずは、腹ごしらえからですな」",
-      "baseline": "「앞으로 어떻게 될지 모르지만,\n 일단 배부터 채워야겠시유」",
+      "baseline": "「앞일이 어떻게 될지 모르지만\n 우선 배는 채워야겠군요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 28,
@@ -653,7 +1187,11 @@
           3
         ],
         "japanese_hex": "DD 53 7B FB 0B 27 69 73 8B 4B 97 4B 87 99 0B E7 3F 7D 19 41 3D FE B1 13 57 87 6F 4B 87 25 59 73 DE",
-        "patched_hex": "DD FB 86 0B 8E E4 09 FA 8C 1B E4 FA 77 9B E4 5E 97 9B 5C 3D E7 3F 90 FA 65 E4 FB 21 69 D9 E4 FC 1C FB B7 7F 1D B0 A9 DE"
+        "patched_hex": "DD FB 86 0B 8E E4 09 FA 8C 1B E4 FA 77 9B E4 5E 97 9B 5C 3D E7 3F 90 FA 65 E4 FB 21 69 D9 E4 FC 1C FB B7 7F 1D B0 A9 DE",
+        "rewrite_runs": [
+          "「앞일이 어떻게 될지 모르지만",
+          " 우선 배는 채워야겠군요」"
+        ]
       },
       "parts": [
         "",
@@ -663,12 +1201,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{CLOUD}\n「どうしたんだ、{AERITH}?」",
-      "baseline": "{CLOUD}\n「왜 그래,{AERITH}?」",
+      "baseline": "{CLOUD}\n「왜 그래, {AERITH}?」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 29,
@@ -678,7 +1216,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 27 69 57 5F 99 1F 3D ED AF DE",
-        "patched_hex": "EA E7 DD FB AD E4 24 4F 3D ED AF DE"
+        "patched_hex": "EA E7 DD FB AD E4 24 4F 3D ED AF DE",
+        "rewrite_runs": [
+          "「왜 그래, ",
+          "?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -688,12 +1230,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "{CLOUD}\n「……そうだった」",
-      "baseline": "{CLOUD}\n「……아 그렇군」",
+      "baseline": "{CLOUD}\n「……그랬었지」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 31,
@@ -703,7 +1245,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 5D 69 1F 9D 5F DE",
-        "patched_hex": "EA E7 DD D2 D2 7A E4 24 53 23 DE"
+        "patched_hex": "EA E7 DD D2 D2 7A E4 24 53 23 DE",
+        "rewrite_runs": [
+          "「……그랬었지」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -711,12 +1256,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "{AERITH}\n「しっかり、ね?\n ステキな{CLOUD}!」",
-      "baseline": "{AERITH}\n「정신차려,응?\n 멋진 {CLOUD}씨!」",
+      "baseline": "{AERITH}\n「정신 좀 차려, 알았지?\n 멋진 {CLOUD} 씨!」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 32,
@@ -726,7 +1271,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 57 9D 4B 89 3D 79 AF E7 3F 58 64 4C 73 EA AE DE",
-        "patched_hex": "ED E7 DD 96 77 FC 13 70 3D FB BE AF E7 3F FD 00 9D E4 EA FB 7E AE DE"
+        "patched_hex": "ED E7 DD 96 77 FC 13 70 3D FB BE AF E7 3F FD 00 9D E4 EA FB 7E AE DE",
+        "rewrite_runs": [
+          "「정신 좀 차려, 알았지?",
+          " 멋진 ",
+          " 씨!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2724,
+            "id": 2,
+            "before": [
+              120,
+              20,
+              166,
+              57
+            ],
+            "after": [
+              168,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2724,
+            "id": 2,
+            "before": [
+              120,
+              20,
+              166,
+              57
+            ],
+            "after": [
+              168,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2724,
+            "id": 2,
+            "before": [
+              120,
+              20,
+              166,
+              57
+            ],
+            "after": [
+              168,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -738,7 +1341,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
@@ -752,7 +1355,10 @@
           3
         ],
         "japanese_hex": "68 AC D0 8A 7C D0 50 9C 66",
-        "patched_hex": "FB B8 E4 5A FC 49"
+        "patched_hex": "FB B8 E4 5A FC 49",
+        "rewrite_runs": [
+          "월 마켓"
+        ]
       },
       "parts": [
         "",
@@ -760,12 +1366,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{AERITH}\n「ここ、いろんな意味でこわいとこよ。\n とくに女の子にはね。\n 早く{TIFA}さん、見つけなくちゃ」",
-      "baseline": "{AERITH}\n「여기,여러 의미로 무서운 곳이야.\n 특히 여자들한테는 말이지.\n 빨리 {TIFA}씨를 찾아야해」",
+      "baseline": "{AERITH}\n「여기는 여러모로 무서운 곳이야.\n 특히 여자들한테는 말이지.\n 빨리 {TIFA} 씨를 찾아야겠어」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 3,
@@ -774,7 +1380,13 @@
           3
         ],
         "japanese_hex": "ED E7 DD 53 53 3D 6D 8F 99 73 FC 81 FB 88 25 53 97 6D 67 53 95 3E E7 3F 67 4F 75 FA 9C 7B FB 0D 75 41 79 3E E7 3F FC 96 4F EC 55 99 3D FB CF 63 51 73 4F 61 9F DE",
-        "patched_hex": "ED E7 DD 82 71 3D 82 50 E4 7B 62 8E E4 80 54 FC AE E4 FA 1D 6C 7F 3E E7 3F FC 6C AD E4 82 92 4B A6 A3 31 E4 26 6C 9B 3E E7 3F FC 6B 88 E4 EC FB 7E 0D E4 FC 1B 7A 7F 01 DE"
+        "patched_hex": "ED E7 DD 82 71 3D 82 50 E4 7B 62 8E E4 80 54 FC AE E4 FA 1D 6C 7F 3E E7 3F FC 6C AD E4 82 92 4B A6 A3 31 E4 26 6C 9B 3E E7 3F FC 6B 88 E4 EC FB 7E 0D E4 FC 1B 7A 7F 01 DE",
+        "rewrite_runs": [
+          "「여기는 여러모로 무서운 곳이야.",
+          " 특히 여자들한테는 말이지.",
+          " 빨리 ",
+          " 씨를 찾아야겠어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -788,12 +1400,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "「どうぞ、よっていってください。\n 今なら『薬屋商品クーポン』を\n サービスしますよ」",
-      "baseline": "「어서오십쇼.\n 지금『약국 상품쿠폰』을\n 서비스 하고 있습니다요」",
+      "baseline": "「어서 들렀다 가세요.\n 지금은 『약국 상품 쿠폰』도\n 드립니다」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 4,
@@ -802,7 +1414,12 @@
           3
         ],
         "japanese_hex": "DD 27 69 1D 3D 95 9D 65 6D 9D 65 4F 1F 55 6D 3E E7 3F FB 92 73 87 B0 FA A3 FB 0F FB 10 FB 11 4E D0 31 98 B1 9B E7 3F 54 D0 02 58 57 7D 59 95 DE",
-        "patched_hex": "DD 09 54 83 FB 74 FB 5E 3E E7 3F 9B 25 FD C8 FA 76 FA 25 E4 0A FC 85 57 FC 80 FD C9 8B E7 3F 54 43 58 E4 A5 1E E4 91 FC 66 32 79 85 DE"
+        "patched_hex": "DD 09 54 83 FB 74 FB 5E 3E E7 3F 9B 25 FD C8 FA 76 FA 25 E4 0A FC 85 57 FC 80 FD C9 8B E7 3F 54 43 58 E4 A5 1E E4 91 FC 66 32 79 85 DE",
+        "rewrite_runs": [
+          "「어서 들렀다 가세요.",
+          " 지금은 『약국 상품 쿠폰』도",
+          " 드립니다」"
+        ]
       },
       "parts": [
         "",
@@ -814,12 +1431,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "「いまいち、ふんぎりがつかねえな。\n うーん」{NEW}\n「えっ? なんの事だって?」{NEW}\n「へへへ、いわせんなよ\n この右手の奥にある店のことだよ」",
-      "baseline": "「좀처럼 결심이 안서는구만.\n 으ー응」{NEW}\n「엉? 뭐가 말이냐고?」{NEW}\n「헤헤헤,말 안할 거야.\n 이 오른쪽 안에 있는 가게 말이야」",
+      "baseline": "「아직 마음을 못 정하겠네.\n 으음」{NEW}\n「응? 무슨 얘기냐고?」{NEW}\n「헤헤헤, 구태여 말하게 하지 마.\n 이 오른쪽 안에 있는 가게 말이야」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 8,
@@ -828,7 +1445,14 @@
           3
         ],
         "japanese_hex": "DD 6D 7D 6D 61 3D 45 99 0D 89 0B 63 4B 79 6F 73 3E E7 3F 69 D0 99 DE E8 DD 6F 9D AF 3F 73 99 7B FB 2D 1F 9D 65 AF DE E8 DD 47 47 47 3D 6D 97 5B 99 73 95 E7 3F 53 7B FA A8 FA 72 7B FB 36 75 6B 8B FD 61 7B 53 67 1F 95 DE",
-        "patched_hex": "DD FB DE FC 20 FB 3F E4 FA 13 FB 73 6C E4 8D 54 31 22 5C 3E E7 3F 0B D0 FB BE DE E8 DD FD 82 AF E4 61 13 E4 26 6C FB 3A 1E AF DE E8 DD 46 46 46 3D 26 E4 8D 04 E4 18 7F 3E E7 3F 6C E4 83 FA B9 FC 12 E4 8D 6E E4 91 31 E4 13 1B E4 26 6C 7F DE"
+        "patched_hex": "DD FB DE FC 20 FB 3F E4 FA 13 FB 73 6C E4 8D 54 31 22 5C 3E E7 3F 0B D0 FB BE DE E8 DD FD 82 AF E4 61 13 E4 26 6C FB 3A 1E AF DE E8 DD 46 46 46 3D 26 E4 8D 04 E4 18 7F 3E E7 3F 6C E4 83 FA B9 FC 12 E4 8D 6E E4 91 31 E4 13 1B E4 26 6C 7F DE",
+        "rewrite_runs": [
+          "「아직 마음을 못 정하겠네.",
+          " 으음」",
+          "「응? 무슨 얘기냐고?」",
+          "「헤헤헤, 구태여 말하게 하지 마.",
+          " 이 오른쪽 안에 있는 가게 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -844,12 +1468,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D2-3": {
       "japanese": "「食べるには、まだ早いようですな。\n もうしばらくしてからおいでなさい」",
-      "baseline": "「묵을려면 아직 일러유.\n 조금 이따 오셔유」",
+      "baseline": "「식사하기는 아직 일러요.\n 조금 있다 다시 오세요」",
       "seed": {
         "field": "MRKT2.DAT",
         "string_id": 25,
@@ -858,7 +1482,11 @@
           3
         ],
         "japanese_hex": "DD FC 6B 07 8B 75 41 3D 7D 1F FC 96 6D 95 69 25 59 73 3E E7 3F 85 69 57 01 87 4F 57 65 4B 87 71 6D 25 73 55 6D DE",
-        "patched_hex": "DD C5 8B 70 59 E4 7A 9C E4 90 50 A9 3E E7 3F C4 25 E4 6C FA 85 E4 83 FB 57 A9 DE"
+        "patched_hex": "DD C5 8B 70 59 E4 7A 9C E4 90 50 A9 3E E7 3F C4 25 E4 6C FA 85 E4 83 FB 57 A9 DE",
+        "rewrite_runs": [
+          "「식사하기는 아직 일러요.",
+          " 조금 있다 다시 오세요」"
+        ]
       },
       "parts": [
         "",
@@ -868,8 +1496,275 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "030-D1": {
+      "japanese": "{AERITH}\n「……どうした?\n あなた、そのまま外、出るの?\n わたし、かまわないけど」",
+      "baseline": "{AERITH}\n「……왜 그러냐고?\n 너, 그 차림 그대로 나가려고?\n 나야 상관없지만」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MRKT2.DAT",
+        "string_id": 30,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "ED E7 DD D2 D2 27 69 57 5F AF E7 3F 6B 73 5F 3D 5D 7B 7D 7D FB 9A 3D FA 6F 8B 7B AF E7 3F 97 5F 57 3D 4B 7D 97 73 6D 51 27 DE",
+        "patched_hex": "ED E7 DD D2 D2 FB AD E4 24 4F 3D A8 32 AF E7 3F EA 3D 24 42 8E E4 A7 FA 34 6E 3D 28 13 31 E4 18 7F AF E7 3F 29 3D 0A 21 30 9B 5C DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「……왜 그러냐고?",
+          " 너, 그 차림 그대로 나가려고?",
+          " 나야 상관없지만」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D2": {
+      "japanese": "{AERITH}\n「……どうした?\n あなた、そのまま外、出るの?\n わたし、かまわないけど」",
+      "baseline": "{AERITH}\n「……왜 그러냐고?\n 너, 그 차림 그대로 나가려고?\n 나야 상관없지만」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MRKT2.DAT",
+        "string_id": 30,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "ED E7 DD D2 D2 27 69 57 5F AF E7 3F 6B 73 5F 3D 5D 7B 7D 7D FB 9A 3D FA 6F 8B 7B AF E7 3F 97 5F 57 3D 4B 7D 97 73 6D 51 27 DE",
+        "patched_hex": "ED E7 DD D2 D2 FB AD E4 24 4F 3D A8 32 AF E7 3F EA 3D 24 42 8E E4 A7 FA 34 6E 3D 28 13 31 E4 18 7F AF E7 3F 29 3D 0A 21 30 9B 5C DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「……왜 그러냐고?",
+          " 너, 그 차림 그대로 나가려고?",
+          " 나야 상관없지만」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D3": {
+      "japanese": "{AERITH}\n「……どうした?\n あなた、そのまま外、出るの?\n わたし、かまわないけど」",
+      "baseline": "{AERITH}\n「……왜 그러냐고?\n 너, 그 차림 그대로 나가려고?\n 나야 상관없지만」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MRKT2.DAT",
+        "string_id": 30,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "ED E7 DD D2 D2 27 69 57 5F AF E7 3F 6B 73 5F 3D 5D 7B 7D 7D FB 9A 3D FA 6F 8B 7B AF E7 3F 97 5F 57 3D 4B 7D 97 73 6D 51 27 DE",
+        "patched_hex": "ED E7 DD D2 D2 FB AD E4 24 4F 3D A8 32 AF E7 3F EA 3D 24 42 8E E4 A7 FA 34 6E 3D 28 13 31 E4 18 7F AF E7 3F 29 3D 0A 21 30 9B 5C DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「……왜 그러냐고?",
+          " 너, 그 차림 그대로 나가려고?",
+          " 나야 상관없지만」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D1": {
+      "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{PURPLE}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MRKT2.DAT",
+        "string_id": 33,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고 ",
+          "「저장」",
+          "를 선택하면",
+          "게임 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 4083,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              100,
+              25
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D2": {
+      "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{PURPLE}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MRKT2.DAT",
+        "string_id": 33,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고 ",
+          "「저장」",
+          "를 선택하면",
+          "게임 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 4083,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              100,
+              25
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D3": {
+      "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{PURPLE}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MRKT2.DAT",
+        "string_id": 33,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고 ",
+          "「저장」",
+          "를 선택하면",
+          "게임 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 4083,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              100,
+              25
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

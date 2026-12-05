@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ウータイ五強聖の塔",
-      "baseline": "오강의 탑  ",
+      "baseline": "우타이 오강성의 탑",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "68 D0 5E 6C FE 81 FB B3 FA 11 7B FB C8",
-        "patched_hex": "83 BA 7B E4 FC 59 E4 E4"
+        "patched_hex": "83 BA 7B E4 FC 59 E4 E4",
+        "rewrite_runs": [
+          "우타이 오강성의 탑"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「あそこに見える五重の塔は\n ウータイ五強聖の塔。\n 五強の塔と呼ばれています」",
-      "baseline": "「저기 보이는 5층탑은\n 우타이 오강성의 탑.\n 오강의 탑으로 불리고 있어요」",
+      "baseline": "「저기 보이는 오층탑은\n 우타이 오강성의 탑입니다.\n 오강의 탑이라고도 부르지요」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 1,
@@ -37,7 +40,65 @@
           3
         ],
         "japanese_hex": "DD 6B 5D 53 75 FB CF 6F 8B FE 81 FA C4 7B FB C8 41 E7 3F 68 D0 5E 6C FE 81 FB B3 FA 11 7B FB C8 3E E7 3F FE 81 FB B3 7B FB C8 67 FA 6E 01 8D 65 6D 7D 59 DE",
-        "patched_hex": "DD 94 71 E4 67 6C 31 E4 38 FC 37 FC 59 8A E7 3F 68 A2 6C E4 83 BA FA 11 7B E4 FC 59 3E E7 3F 83 BA 7B E4 FC 59 0B 8E E4 2C 88 1E E4 91 09 85 DE"
+        "patched_hex": "DD 94 71 E4 67 6C 31 E4 38 FC 37 FC 59 8A E7 3F 68 A2 6C E4 83 BA FA 11 7B E4 FC 59 3E E7 3F 83 BA 7B E4 FC 59 0B 8E E4 2C 88 1E E4 91 09 85 DE",
+        "rewrite_runs": [
+          "「저기 보이는 오층탑은",
+          " 우타이 오강성의 탑입니다.",
+          " 오강의 탑이라고도 부르지요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2635,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              188,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2635,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              188,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2635,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              188,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -49,12 +110,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "レノ\n「フン、コルネオのやつ、あいかわらず\n 逃げ足だけはたいしたものだ、と」",
-      "baseline": "레노\n「흥,콜네오 녀석,변함없이\n 도망치는 다리만은 굉장하군」",
+      "baseline": "레노\n「흥, 코르네오 녀석, 여전히\n 도망치는 솜씨 하나는 대단해, 이거지」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 4,
@@ -64,7 +125,65 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 44 98 3D 52 8A 78 70 7B 91 63 3D 6B 6D 4B 97 87 19 E7 3F FB 84 11 FB BA 1F 51 41 5F 6D 57 5F 85 7B 1F 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD FC B5 3D FC 4D AA 83 E4 2F 5B 3D BC E3 30 6C E7 3F 45 FA C6 9E 31 E4 79 88 5C 8A E4 FA 23 93 A5 23 DE"
+        "patched_hex": "DC 5F E7 DD FC B5 3D FC 4D AA 83 E4 2F 5B 3D BC E3 30 6C E7 3F 45 FA C6 9E 31 E4 79 88 5C 8A E4 FA 23 93 A5 23 DE",
+        "rewrite_runs": [
+          "레노",
+          "「흥, 코르네오 녀석, 여전히",
+          " 도망치는 솜씨 하나는 대단해, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1941,
+            "id": 1,
+            "before": [
+              90,
+              16,
+              220,
+              57
+            ],
+            "after": [
+              244,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1941,
+            "id": 1,
+            "before": [
+              90,
+              16,
+              220,
+              57
+            ],
+            "after": [
+              244,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1941,
+            "id": 1,
+            "before": [
+              90,
+              16,
+              220,
+              57
+            ],
+            "after": [
+              244,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -76,7 +195,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
@@ -91,7 +210,11 @@
           3
         ],
         "japanese_hex": "8A D0 26 E7 DD D2 D2 6C 88 D0 72 DE",
-        "patched_hex": "FA B3 02 E7 DD D2 D2 6C 88 28 DE"
+        "patched_hex": "FA B3 02 E7 DD D2 D2 6C 88 28 DE",
+        "rewrite_runs": [
+          "루드",
+          "「……이리나」"
+        ]
       },
       "parts": [
         "",
@@ -101,12 +224,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "レノ\n「行こうぜ、ルード。\n タークスの仕事\n やつにじっくり見せてやろう」",
-      "baseline": "레노\n「가자,루드.\n 턱스의 일을 놈에게\n 확실히 보여주자고」",
+      "baseline": "레노\n「가자, 루드.\n 턱스가 일하는 모습을\n 놈에게 똑똑히 보여 주자고」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 6,
@@ -116,7 +239,66 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD FA 7E 53 69 1B 3D 8A D0 26 3E E7 3F 5E D0 4E 58 7B FC 88 FB 2D E7 3F 91 63 75 17 9D 4F 89 FB CF 5B 65 91 8F 69 DE",
-        "patched_hex": "DC 5F E7 DD 13 92 3D FA B3 02 3E E7 3F FB 79 58 7B E4 90 8B E4 FA 55 6E 1B E7 3F FC A2 78 AD E4 67 82 9A 92 1E DE"
+        "patched_hex": "DC 5F E7 DD 13 92 3D FA B3 02 3E E7 3F FB 79 58 7B E4 90 8B E4 FA 55 6E 1B E7 3F FC A2 78 AD E4 67 82 9A 92 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「가자, 루드.",
+          " 턱스가 일하는 모습을",
+          " 놈에게 똑똑히 보여 주자고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1977,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              168,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1977,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              168,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1977,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              168,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -130,12 +312,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "レノ\n「……と、言いたいところだが」",
-      "baseline": "레노\n「……라,말하고 싶지만」",
+      "baseline": "레노\n「……라고, 말하고는 싶지만」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 7,
@@ -145,7 +327,64 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD D2 D2 67 3D FC 58 6D 5F 6D 67 53 8F 1F 0B DE",
-        "patched_hex": "DC 5F E7 DD D2 D2 A8 3D 26 A5 1E E4 FA AF 9B 5C DE"
+        "patched_hex": "DC 5F E7 DD D2 D2 A8 3D 26 A5 1E E4 FA AF 9B 5C DE",
+        "rewrite_runs": [
+          "레노",
+          "「……라고, 말하고는 싶지만」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2005,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              179,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2005,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              179,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2005,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              179,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -155,12 +394,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "レノ\n「イリーナが向こうの手に\n わたったとなると\n ちょっとやっかいだぞ、と」{NEW}\n「そこで……と」",
-      "baseline": "레노\n「이리나가 저쪽 손에\n 넘어갔다고 하면\n 조금 귀찮다고,」{NEW}\n「그래서……」",
+      "baseline": "레노\n「이리나가 저쪽 수중에\n 넘어갔다면\n 좀 골치가 아프다, 이거지」{NEW}\n「그래서…… 말이야」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 8,
@@ -170,7 +409,67 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 6C 88 D0 72 0B FD 33 53 69 7B FA 72 75 E7 3F 97 5F 9D 5F 67 73 8B 67 E7 3F 61 A3 9D 67 91 9D 4B 6D 1F 1D 3D 67 DE E8 DD 5D 53 25 D2 D2 67 DE",
-        "patched_hex": "DC 5F E7 DD 6C 88 28 13 E4 94 FC 12 E4 FB 5A 6E E7 3F FA 4F 09 FA 05 79 1E E4 A5 59 E7 3F C4 25 E4 FA 29 FD 0E 79 1E 3D DE E8 DD 24 4F 54 D2 D2 DE"
+        "patched_hex": "DC 5F E7 DD 6C 88 28 13 E4 94 FC 12 E4 FB 5A 6E E7 3F FA 4F 09 FA 05 79 1E E4 A5 59 E7 3F C4 25 E4 FA 29 FD 0E 79 1E 3D DE E8 DD 24 4F 54 D2 D2 DE",
+        "rewrite_runs": [
+          "레노",
+          "「이리나가 저쪽 수중에",
+          " 넘어갔다면",
+          " 좀 골치가 아프다, 이거지」",
+          "「그래서…… 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2022,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              156,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2022,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              156,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2022,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              156,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -186,12 +485,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "{CLOUD}\n「……いいだろう。\n こちらも{YUFFIE}を\n コルネオにさらわれた」{NEW}\n「{YUFFIE}がいないと\n マテリアも取りもどせない」",
-      "baseline": "{CLOUD}\n「……좋아.\n 여기도 {YUFFIE}를\n 콜네오에게 채였다」{NEW}\n「{YUFFIE}가 없으면\n 마테리아도 돌려받을 수 없어」",
+      "baseline": "{CLOUD}\n「……좋아.\n 우리 쪽도 {YUFFIE}가\n 코르네오에게 납치됐어」{NEW}\n「{YUFFIE}가 없으면\n 마테리아도 되찾지 못해」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 9,
@@ -201,7 +500,16 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 6D 6D 1F 8F 69 3E E7 3F 53 61 87 85 EF 9B E7 3F 52 8A 78 70 75 55 87 97 8D 5F DE E8 DD EF 0B 6D 73 6D 67 E7 3F 7C 64 88 6A 85 FB 8F 89 85 27 5B 73 6D DE",
-        "patched_hex": "EA E7 DD D2 D2 98 7A 3E E7 3F 82 71 45 E4 EF 0D E7 3F FC 4D AA 83 6E 1B E4 FC 1C FB 9F 79 DE E8 DD EF 13 E4 30 0B 59 E7 3F 5A A3 88 7A 45 E4 E5 70 FB 1C 8B E4 BB E4 30 09 DE"
+        "patched_hex": "EA E7 DD D2 D2 98 7A 3E E7 3F 82 71 45 E4 EF 0D E7 3F FC 4D AA 83 6E 1B E4 FC 1C FB 9F 79 DE E8 DD EF 13 E4 30 0B 59 E7 3F 5A A3 88 7A 45 E4 E5 70 FB 1C 8B E4 BB E4 30 09 DE",
+        "rewrite_runs": [
+          "「……좋아.",
+          " 우리 쪽도 ",
+          "가",
+          " 코르네오에게 납치됐어」",
+          "「",
+          "가 없으면",
+          " 마테리아도 되찾지 못해」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -221,12 +529,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "{TIFA}\n「……わかったわ。\n 私たちも{YUFFIE}を\n コルネオにさらわれたの」{NEW}\n「あのコがいないと\n マテリアも取りもどせないもの」",
-      "baseline": "{TIFA}\n「……알았어요.\n 우리도 {YUFFIE}를\n 콜네오에게 채였어」{NEW}\n「그 아이가 없으면 마테리아도\n 돌려받을 수 없는걸」",
+      "baseline": "{TIFA}\n「……알았어.\n 우리도 {YUFFIE}가\n 코르네오에게 납치됐거든」{NEW}\n「그 애가 없으면\n 마테리아도 되찾을 수 없으니까」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 10,
@@ -236,7 +544,68 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 97 4B 9D 5F 97 3E E7 3F FC B5 5F 61 85 EF 9B E7 3F 52 8A 78 70 75 55 87 97 8D 5F 7B DE E8 DD 6B 7B 52 0B 6D 73 6D 67 E7 3F 7C 64 88 6A 85 FB 8F 89 85 27 5B 73 6D 85 7B DE",
-        "patched_hex": "EC E7 DD D2 D2 E1 7E 09 85 3E E7 3F 68 88 45 E4 EF 0D E7 3F FC 4D AA 83 6E 1B E4 FC 1C FB 9F 09 DE E8 DD 24 E4 7A 6C 13 E4 30 0B 59 E4 5A A3 88 7A 45 E7 3F E5 70 FB 1C 8B E4 BB E4 30 31 1A DE"
+        "patched_hex": "EC E7 DD D2 D2 E1 7E 09 85 3E E7 3F 68 88 45 E4 EF 0D E7 3F FC 4D AA 83 6E 1B E4 FC 1C FB 9F 09 DE E8 DD 24 E4 7A 6C 13 E4 30 0B 59 E4 5A A3 88 7A 45 E7 3F E5 70 FB 1C 8B E4 BB E4 30 31 1A DE",
+        "rewrite_runs": [
+          "「……알았어.",
+          " 우리도 ",
+          "가",
+          " 코르네오에게 납치됐거든」",
+          "「그 애가 없으면",
+          " 마테리아도 되찾을 수 없으니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1620,
+            "id": 0,
+            "before": [
+              32,
+              32,
+              185,
+              73
+            ],
+            "after": [
+              207,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1620,
+            "id": 0,
+            "before": [
+              32,
+              32,
+              185,
+              73
+            ],
+            "after": [
+              207,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1620,
+            "id": 0,
+            "before": [
+              32,
+              32,
+              185,
+              73
+            ],
+            "after": [
+              207,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -254,12 +623,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{CID}\n「……ケッ、しかたねえか。\n こっちも{YUFFIE}のやつを\n あのヤロウに持ってかれちまったからな」{NEW}\n「あのガキがいねえと\n マテリアも取りもどせねえってこった」",
-      "baseline": "{CID}\n「……쳇,별 수 없군.\n 여기도 {YUFFIE}녀석을\n 그 놈이 가져가버렸으니까」{NEW}\n「그 꼬맹이가 없으면\n 마테리아도 돌려받을 수 없단 거다」",
+      "baseline": "{CID}\n「……쳇, 어쩔 수 없군.\n 이쪽도 {YUFFIE} 녀석이\n 그 자식한테 붙잡혀 갔으니 말이야」{NEW}\n「그 꼬맹이가 없으면\n 마테리아도 되찾을 수 없다는 거지」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 11,
@@ -269,7 +638,15 @@
           3
         ],
         "japanese_hex": "F2 E7 DD D2 D2 50 9C 3D 57 4B 5F 79 6F 4B 3E E7 3F 53 9D 61 85 EF 7B 91 63 9B E7 3F 6B 7B 90 8E 68 75 FA 70 9D 65 4B 8D 61 7D 9D 5F 4B 87 73 DE E8 DD 6B 7B 0A 4C 0B 6D 79 6F 67 E7 3F 7C 64 88 6A 85 FB 8F 89 85 27 5B 79 6F 9D 65 53 9D 5F DE",
-        "patched_hex": "F2 E7 DD D2 D2 FD A0 3D 06 E4 BB E4 30 23 3E E7 3F 82 71 45 E4 EF 2F 5B 8B E7 3F 24 E4 FA 55 6C E4 13 FB D8 13 40 FA A7 0B 32 27 DE E8 DD 24 E4 FB 94 FE 4D 6C 13 E4 30 0B 59 E7 3F 5A A3 88 7A 45 E4 E5 70 FB 1C 8B E4 BB E4 30 FA 65 E4 18 79 DE"
+        "patched_hex": "F2 E7 DD D2 D2 FD A0 3D 06 E4 BB E4 30 23 3E E7 3F 82 71 45 E4 EF 2F 5B 8B E7 3F 24 E4 FA 55 6C E4 13 FB D8 13 40 FA A7 0B 32 27 DE E8 DD 24 E4 FB 94 FE 4D 6C 13 E4 30 0B 59 E7 3F 5A A3 88 7A 45 E4 E5 70 FB 1C 8B E4 BB E4 30 FA 65 E4 18 79 DE",
+        "rewrite_runs": [
+          "「……쳇, 어쩔 수 없군.",
+          " 이쪽도 ",
+          " 녀석이",
+          " 그 자식한테 붙잡혀 갔으니 말이야」",
+          "「그 꼬맹이가 없으면",
+          " 마테리아도 되찾을 수 없다는 거지」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -287,12 +664,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "レノ\n「かんちがいするなよ、と」{NEW}\n「お前らと手を組む気などない。\n ただ、たがいのジャマはしない。\n それだけのことだぞ、と」",
-      "baseline": "레노\n「착각하지 말라고,」{NEW}\n「너희들과 손잡을 생각같은 건 없어.\n 다만,서로 방해하지 않는다.\n 그 뿐인 거라고,」",
+      "baseline": "레노\n「착각하지 말라고, 이 말이지」{NEW}\n「너희와 손잡을 생각 따위는 없어.\n 그냥, 서로 방해하지 말자.\n 그뿐이야, 이거지」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 12,
@@ -302,7 +679,14 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 4B 99 61 0B 6D 59 8B 73 95 3D 67 DE E8 DD 71 FA 83 87 67 FA 72 9B FC 2A 81 FA 3A 73 27 73 6D 3E E7 3F 5F 1F 3D 5F 0B 6D 7B 16 9E 7C 41 57 73 6D 3E E7 3F 5D 8D 1F 51 7B 53 67 1F 1D 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD FC 14 14 A5 9B E4 26 A8 1E 3D DE E8 DD 2D FC B6 4B 20 E4 FB 5A FB CB 8B E4 2B 14 17 8A E4 19 E4 30 09 3E E7 3F 79 5C 3D 54 8E E4 FB 20 01 A5 9B E4 7C 31 79 3E E7 3F 24 E4 FD 66 8F E4 18 A8 1E 3D DE"
+        "patched_hex": "DC 5F E7 DD FC 14 14 A5 9B E4 26 A8 1E 3D DE E8 DD 2D FC B6 4B 20 E4 FB 5A FB CB 8B E4 2B 14 17 8A E4 19 E4 30 09 3E E7 3F 79 5C 3D 54 8E E4 FB 20 01 A5 9B E4 7C 31 79 3E E7 3F 24 E4 FD 66 8F E4 18 A8 1E 3D DE",
+        "rewrite_runs": [
+          "레노",
+          "「착각하지 말라고, 이 말이지」",
+          "「너희와 손잡을 생각 따위는 없어.",
+          " 그냥, 서로 방해하지 말자.",
+          " 그뿐이야, 이거지」"
+        ]
       },
       "parts": [
         "",
@@ -318,12 +702,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{TIFA}\n「ええ、私たちもそのつもり。\n タークスと仲良くあくしゅなんて\n えんりょしておくわ」{NEW}\n「ところで、コルネオは\n いったいどこへ逃げたのかしら?」",
-      "baseline": "{TIFA}\n「에에,우리도 그럴 생각이야.\n 턱스와 사이좋게 악수라니\n 사양해두어요」{NEW}\n「그래서,콜네오는\n 대체 어디로 도망친 거야?」",
+      "baseline": "{TIFA}\n「그래, 우리도 같은 생각이야.\n 턱스와 사이좋게 악수하는 건\n 사양할게」{NEW}\n「그런데, 코르네오는\n 대체 어디로 달아났을까?」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 14,
@@ -333,7 +717,14 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6F 6F 3D FC B5 5F 61 85 5D 7B 63 85 89 3E E7 3F 5E D0 4E 58 67 FB 1C FC C5 4F 6B 4F 57 A1 73 99 65 E7 3F 6F 99 89 A3 57 65 71 4F 97 DE E8 DD 67 53 8F 25 3D 52 8A 78 70 41 E7 3F 6D 9D 5F 6D 27 53 47 FB 84 11 5F 7B 4B 57 87 AF DE",
-        "patched_hex": "EC E7 DD 6E 6E 3D 68 88 45 E4 24 FA 9C E4 2B 14 6C 7F 3E E7 3F FB 79 58 84 E4 6D 6C 98 1B E4 FB 80 BB A8 32 E7 3F 6D FB 8D 01 49 09 85 DE E8 DD 24 4F 54 3D FC 4D AA 83 31 E7 3F 42 BD E4 09 FA 97 8E E4 45 FA C6 FC 39 E4 18 7F AF DE"
+        "patched_hex": "EC E7 DD 6E 6E 3D 68 88 45 E4 24 FA 9C E4 2B 14 6C 7F 3E E7 3F FB 79 58 84 E4 6D 6C 98 1B E4 FB 80 BB A8 32 E7 3F 6D FB 8D 01 49 09 85 DE E8 DD 24 4F 54 3D FC 4D AA 83 31 E7 3F 42 BD E4 09 FA 97 8E E4 45 FA C6 FC 39 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「그래, 우리도 같은 생각이야.",
+          " 턱스와 사이좋게 악수하는 건",
+          " 사양할게」",
+          "「그런데, 코르네오는",
+          " 대체 어디로 달아났을까?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -349,12 +740,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{CID}\n「あったりめえじゃねえか!\n タークスと手を組むなんざ、\n こっちからねがいさげでえ」{NEW}\n「にしてもよ、あのヤロウ\n いったいどこへ逃げやがった?」",
-      "baseline": "{CID}\n「말 같지도 않는 소릴!\n 턱스와 손을 잡는다라니,\n 이쪽에서 거절한다고」{NEW}\n「라고해도,그 녀석\n 대체 어디로 내뺀거지?」",
+      "baseline": "{CID}\n「당연한 거 아니냐!\n 턱스와 손잡는 것 따위는,\n 이쪽에서 사절이야」{NEW}\n「그나저나, 그 자식\n 대체 어디로 달아난 거야?」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 15,
@@ -364,7 +755,14 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 6B 9D 5F 89 83 6F 17 9F 79 6F 4B AE E7 3F 5E D0 4E 58 67 FA 72 9B FC 2A 81 73 99 15 3D E7 3F 53 9D 61 4B 87 79 0B 6D 55 11 25 6F DE E8 DD 75 57 65 85 95 3D 6B 7B 90 8E 68 E7 3F 6D 9D 5F 6D 27 53 47 FB 84 11 91 0B 9D 5F AF DE",
-        "patched_hex": "F2 E7 DD 26 E4 17 9B 45 E4 7C 31 E4 73 FA BD AE E7 3F FB 79 58 84 E4 FB 5A 8B E4 FB CB 31 79 A8 32 3D E7 3F 6C FC 12 6E 54 E4 18 FB D2 A6 79 1E DE E8 DD A8 1E 01 45 3D 24 E4 2F 5B E7 3F 42 BD E4 09 FA 97 8E E4 6F FE 8B 18 9B AF DE"
+        "patched_hex": "F2 E7 DD 26 E4 17 9B 45 E4 7C 31 E4 73 FA BD AE E7 3F FB 79 58 84 E4 FB 5A 8B E4 FB CB 31 79 A8 32 3D E7 3F 6C FC 12 6E 54 E4 18 FB D2 A6 79 1E DE E8 DD A8 1E 01 45 3D 24 E4 2F 5B E7 3F 42 BD E4 09 FA 97 8E E4 6F FE 8B 18 9B AF DE",
+        "rewrite_runs": [
+          "「당연한 거 아니냐!",
+          " 턱스와 손잡는 것 따위는,",
+          " 이쪽에서 사절이야」",
+          "「그나저나, 그 자식",
+          " 대체 어디로 달아난 거야?」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -380,12 +778,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "レノ\n「フン、あの性格だ。\n だいたい想像つくぞ。\n ここらで一番めだつのは……と」",
-      "baseline": "레노\n「흥,그 성격이면 대충 상상이 가.\n 이 근처에서 제일\n 눈에 띄는 것……이라면」",
+      "baseline": "레노\n「흥, 그 성격이니.\n 대충 짐작이 가지.\n 이 근처에서 제일 눈에 띄는 건…… 말이야」",
       "seed": {
         "field": "UUTAI2.DAT",
         "string_id": 16,
@@ -395,7 +793,66 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 44 98 3D 6B 7B FB 65 FD 4C 1F 3E E7 3F 1F 6D 5F 6D FC 24 FB CB 63 4F 1D 3E E7 3F 53 53 87 25 FA 5D FC 05 83 1F 63 7B 41 D2 D2 67 DE",
-        "patched_hex": "DC 5F E7 DD FC B5 3D 24 E4 FA 11 CA 6C 59 E4 42 FC 32 E4 0A 0A 6C E4 13 3E E7 3F 6C E4 FA 2C FC 20 6E 54 E4 56 90 E7 3F FA 59 6E E4 FD 4A 31 E4 1F D2 D2 6C A8 59 DE"
+        "patched_hex": "DC 5F E7 DD FC B5 3D 24 E4 FA 11 CA 6C 59 E4 42 FC 32 E4 0A 0A 6C E4 13 3E E7 3F 6C E4 FA 2C FC 20 6E 54 E4 56 90 E7 3F FA 59 6E E4 FD 4A 31 E4 1F D2 D2 6C A8 59 DE",
+        "rewrite_runs": [
+          "레노",
+          "「흥, 그 성격이니.",
+          " 대충 짐작이 가지.",
+          " 이 근처에서 제일 눈에 띄는 건…… 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2069,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              222,
+              73
+            ],
+            "after": [
+              267,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2069,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              222,
+              73
+            ],
+            "after": [
+              267,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2069,
+            "id": 1,
+            "before": [
+              100,
+              16,
+              222,
+              73
+            ],
+            "after": [
+              267,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -409,8 +866,572 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "002-D1": {
+      "japanese": "「五強聖とは力、速、魔、武\n そして、すべてをかねそなえた\n 総の5人を意味します」{NEW}\n「そしてここウータイでは\n 古くからダチャオ様と\n 水神様がまつられています」{NEW}\n「古来よりこのウータイは\n 五強聖とダチャオ様、水神様により\n 守られてきたと言われているのです」{NEW}\n「しかしこの前の戦では\n それもかなわず……\n やはり伝説は伝説に\n すぎなかったのかもしれません」",
+      "baseline": "「오강성은 힘, 속도, 마법, 무예\n 그리고, 그 모든 자질을 겸비한\n 종합의 고수까지 5명을 말합니다」{NEW}\n「그리고 이곳 우타이에서는\n 옛날부터 다차오 님과\n 수신님을 모셔 왔습니다」{NEW}\n「예로부터 이 우타이는\n 오강성과 다차오 님, 수신님의\n 보호를 받아 왔다고 전해집니다」{NEW}\n「하지만 지난 전쟁에서는\n 그럴 수 없었으니……\n 역시 전설은 전설에\n 지나지 않았을지도 모르겠네요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FE 81 FB B3 FA 11 67 41 FA C5 3D FB 82 3D FA 69 3D FA 34 E7 3F 5D 57 65 3D 59 07 65 9B 4B 79 5D 73 6F 5F E7 3F FD AF 7B 38 FB 91 9B FC 81 FB 88 57 7D 59 DE E8 DD 5D 57 65 53 53 68 D0 5E 6C 25 41 E7 3F FB 2E 4F 4B 87 1E 60 9E 70 FB 22 67 E7 3F FA 49 FA 35 FB 22 0B 7D 63 87 8D 65 6D 7D 59 DE E8 DD FB 2E FC 87 95 89 53 7B 68 D0 5E 6C 41 E7 3F FE 81 FB B3 FA 11 67 1E 60 9E 70 FB 22 3D FA 49 FA 35 FB 22 75 95 89 E7 3F FA 40 87 8D 65 4D 5F 67 FC 58 97 8D 65 6D 8B 7B 25 59 DE E8 DD 57 4B 57 53 7B FA 83 7B FA AE 25 41 E7 3F 5D 8D 85 4B 73 97 19 D2 D2 E7 3F 91 41 89 FD 01 FC CA 41 FD 01 FC CA 75 E7 3F 59 0D 73 4B 9D 5F 7B 4B 85 57 8D 7D 5B 99 DE",
+        "patched_hex": "DD 83 BA FA 11 6C C2 E4 19 E4 FC BB 3D FB 46 FA BA 3D 5A FA A3 3D 71 FB 61 E7 3F 24 88 1E 3D 5E 4A E4 1F 8B E4 FA 14 A6 E7 3F FC 2A 8B E4 FD 49 A5 99 DE E8 DD 24 88 1E E4 82 71 E4 68 A2 6C 31 E7 3F FD 84 69 D9 E4 79 FC 1F 83 FA 63 20 E7 3F BB 77 FA 63 6C E4 5E FB 57 9B 1E E4 91 09 85 DE E8 DD 1E 4F 8E 69 D9 E4 6C FA 1D 8A E7 3F 38 BA FA 11 20 E4 79 FC 1F 83 FA 63 3D BB 77 FA 63 7B E7 3F 13 AB 0D E4 FB 1C 1E E4 91 79 1E E4 95 01 9B 99 DE E8 DD 24 50 28 E4 90 95 7B E4 95 FB D0 6E 54 31 E7 3F 24 53 1B E4 47 9B E4 7C 7E 75 D2 D2 E7 3F FB 9A B0 E4 95 FB 51 8A E4 95 FB 51 6E E7 3F 2C 20 A6 E4 1A 9B 45 E4 5E 97 1D AA 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「오강성은 힘, 속도, 마법, 무예",
+          " 그리고, 그 모든 자질을 겸비한",
+          " 종합의 고수까지 5명을 말합니다」",
+          "「그리고 이곳 우타이에서는",
+          " 옛날부터 다차오 님과",
+          " 수신님을 모셔 왔습니다」",
+          "「예로부터 이 우타이는",
+          " 오강성과 다차오 님, 수신님의",
+          " 보호를 받아 왔다고 전해집니다」",
+          "「하지만 지난 전쟁에서는",
+          " 그럴 수 없었으니……",
+          " 역시 전설은 전설에",
+          " 지나지 않았을지도 모르겠네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2657,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              212,
+              73
+            ],
+            "after": [
+              217,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "「五強聖とは力、速、魔、武\n そして、すべてをかねそなえた\n 総の5人を意味します」{NEW}\n「そしてここウータイでは\n 古くからダチャオ様と\n 水神様がまつられています」{NEW}\n「古来よりこのウータイは\n 五強聖とダチャオ様、水神様により\n 守られてきたと言われているのです」{NEW}\n「しかしこの前の戦では\n それもかなわず……\n やはり伝説は伝説に\n すぎなかったのかもしれません」",
+      "baseline": "「오강성은 힘, 속도, 마법, 무예\n 그리고, 그 모든 자질을 겸비한\n 종합의 고수까지 5명을 말합니다」{NEW}\n「그리고 이곳 우타이에서는\n 옛날부터 다차오 님과\n 수신님을 모셔 왔습니다」{NEW}\n「예로부터 이 우타이는\n 오강성과 다차오 님, 수신님의\n 보호를 받아 왔다고 전해집니다」{NEW}\n「하지만 지난 전쟁에서는\n 그럴 수 없었으니……\n 역시 전설은 전설에\n 지나지 않았을지도 모르겠네요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FE 81 FB B3 FA 11 67 41 FA C5 3D FB 82 3D FA 69 3D FA 34 E7 3F 5D 57 65 3D 59 07 65 9B 4B 79 5D 73 6F 5F E7 3F FD AF 7B 38 FB 91 9B FC 81 FB 88 57 7D 59 DE E8 DD 5D 57 65 53 53 68 D0 5E 6C 25 41 E7 3F FB 2E 4F 4B 87 1E 60 9E 70 FB 22 67 E7 3F FA 49 FA 35 FB 22 0B 7D 63 87 8D 65 6D 7D 59 DE E8 DD FB 2E FC 87 95 89 53 7B 68 D0 5E 6C 41 E7 3F FE 81 FB B3 FA 11 67 1E 60 9E 70 FB 22 3D FA 49 FA 35 FB 22 75 95 89 E7 3F FA 40 87 8D 65 4D 5F 67 FC 58 97 8D 65 6D 8B 7B 25 59 DE E8 DD 57 4B 57 53 7B FA 83 7B FA AE 25 41 E7 3F 5D 8D 85 4B 73 97 19 D2 D2 E7 3F 91 41 89 FD 01 FC CA 41 FD 01 FC CA 75 E7 3F 59 0D 73 4B 9D 5F 7B 4B 85 57 8D 7D 5B 99 DE",
+        "patched_hex": "DD 83 BA FA 11 6C C2 E4 19 E4 FC BB 3D FB 46 FA BA 3D 5A FA A3 3D 71 FB 61 E7 3F 24 88 1E 3D 5E 4A E4 1F 8B E4 FA 14 A6 E7 3F FC 2A 8B E4 FD 49 A5 99 DE E8 DD 24 88 1E E4 82 71 E4 68 A2 6C 31 E7 3F FD 84 69 D9 E4 79 FC 1F 83 FA 63 20 E7 3F BB 77 FA 63 6C E4 5E FB 57 9B 1E E4 91 09 85 DE E8 DD 1E 4F 8E 69 D9 E4 6C FA 1D 8A E7 3F 38 BA FA 11 20 E4 79 FC 1F 83 FA 63 3D BB 77 FA 63 7B E7 3F 13 AB 0D E4 FB 1C 1E E4 91 79 1E E4 95 01 9B 99 DE E8 DD 24 50 28 E4 90 95 7B E4 95 FB D0 6E 54 31 E7 3F 24 53 1B E4 47 9B E4 7C 7E 75 D2 D2 E7 3F FB 9A B0 E4 95 FB 51 8A E4 95 FB 51 6E E7 3F 2C 20 A6 E4 1A 9B 45 E4 5E 97 1D AA 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「오강성은 힘, 속도, 마법, 무예",
+          " 그리고, 그 모든 자질을 겸비한",
+          " 종합의 고수까지 5명을 말합니다」",
+          "「그리고 이곳 우타이에서는",
+          " 옛날부터 다차오 님과",
+          " 수신님을 모셔 왔습니다」",
+          "「예로부터 이 우타이는",
+          " 오강성과 다차오 님, 수신님의",
+          " 보호를 받아 왔다고 전해집니다」",
+          "「하지만 지난 전쟁에서는",
+          " 그럴 수 없었으니……",
+          " 역시 전설은 전설에",
+          " 지나지 않았을지도 모르겠네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2657,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              212,
+              73
+            ],
+            "after": [
+              217,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "「五強聖とは力、速、魔、武\n そして、すべてをかねそなえた\n 総の5人を意味します」{NEW}\n「そしてここウータイでは\n 古くからダチャオ様と\n 水神様がまつられています」{NEW}\n「古来よりこのウータイは\n 五強聖とダチャオ様、水神様により\n 守られてきたと言われているのです」{NEW}\n「しかしこの前の戦では\n それもかなわず……\n やはり伝説は伝説に\n すぎなかったのかもしれません」",
+      "baseline": "「오강성은 힘, 속도, 마법, 무예\n 그리고, 그 모든 자질을 겸비한\n 종합의 고수까지 5명을 말합니다」{NEW}\n「그리고 이곳 우타이에서는\n 옛날부터 다차오 님과\n 수신님을 모셔 왔습니다」{NEW}\n「예로부터 이 우타이는\n 오강성과 다차오 님, 수신님의\n 보호를 받아 왔다고 전해집니다」{NEW}\n「하지만 지난 전쟁에서는\n 그럴 수 없었으니……\n 역시 전설은 전설에\n 지나지 않았을지도 모르겠네요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FE 81 FB B3 FA 11 67 41 FA C5 3D FB 82 3D FA 69 3D FA 34 E7 3F 5D 57 65 3D 59 07 65 9B 4B 79 5D 73 6F 5F E7 3F FD AF 7B 38 FB 91 9B FC 81 FB 88 57 7D 59 DE E8 DD 5D 57 65 53 53 68 D0 5E 6C 25 41 E7 3F FB 2E 4F 4B 87 1E 60 9E 70 FB 22 67 E7 3F FA 49 FA 35 FB 22 0B 7D 63 87 8D 65 6D 7D 59 DE E8 DD FB 2E FC 87 95 89 53 7B 68 D0 5E 6C 41 E7 3F FE 81 FB B3 FA 11 67 1E 60 9E 70 FB 22 3D FA 49 FA 35 FB 22 75 95 89 E7 3F FA 40 87 8D 65 4D 5F 67 FC 58 97 8D 65 6D 8B 7B 25 59 DE E8 DD 57 4B 57 53 7B FA 83 7B FA AE 25 41 E7 3F 5D 8D 85 4B 73 97 19 D2 D2 E7 3F 91 41 89 FD 01 FC CA 41 FD 01 FC CA 75 E7 3F 59 0D 73 4B 9D 5F 7B 4B 85 57 8D 7D 5B 99 DE",
+        "patched_hex": "DD 83 BA FA 11 6C C2 E4 19 E4 FC BB 3D FB 46 FA BA 3D 5A FA A3 3D 71 FB 61 E7 3F 24 88 1E 3D 5E 4A E4 1F 8B E4 FA 14 A6 E7 3F FC 2A 8B E4 FD 49 A5 99 DE E8 DD 24 88 1E E4 82 71 E4 68 A2 6C 31 E7 3F FD 84 69 D9 E4 79 FC 1F 83 FA 63 20 E7 3F BB 77 FA 63 6C E4 5E FB 57 9B 1E E4 91 09 85 DE E8 DD 1E 4F 8E 69 D9 E4 6C FA 1D 8A E7 3F 38 BA FA 11 20 E4 79 FC 1F 83 FA 63 3D BB 77 FA 63 7B E7 3F 13 AB 0D E4 FB 1C 1E E4 91 79 1E E4 95 01 9B 99 DE E8 DD 24 50 28 E4 90 95 7B E4 95 FB D0 6E 54 31 E7 3F 24 53 1B E4 47 9B E4 7C 7E 75 D2 D2 E7 3F FB 9A B0 E4 95 FB 51 8A E4 95 FB 51 6E E7 3F 2C 20 A6 E4 1A 9B 45 E4 5E 97 1D AA 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「오강성은 힘, 속도, 마법, 무예",
+          " 그리고, 그 모든 자질을 겸비한",
+          " 종합의 고수까지 5명을 말합니다」",
+          "「그리고 이곳 우타이에서는",
+          " 옛날부터 다차오 님과",
+          " 수신님을 모셔 왔습니다」",
+          "「예로부터 이 우타이는",
+          " 오강성과 다차오 님, 수신님의",
+          " 보호를 받아 왔다고 전해집니다」",
+          "「하지만 지난 전쟁에서는",
+          " 그럴 수 없었으니……",
+          " 역시 전설은 전설에",
+          " 지나지 않았을지도 모르겠네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2657,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              212,
+              73
+            ],
+            "after": [
+              217,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D1": {
+      "japanese": "「水神様のうろこの\n 話を聞いたことがありますか?」{NEW}\n「なんでも不思議な力を\n ひめたうろこで\n それを前にすると\n どんな炎でも消えてしまうとか」{NEW}\n「とは言え、そんなものがあっても\n さすがにあの、不気味に燃える星の\n 炎までは消せそうもありませんが……」",
+      "baseline": "「수신님의 비늘\n 이야기를 들어 보셨나요?」{NEW}\n「신비로운 힘을\n 품은 비늘이라는데\n 그걸 앞에 놓으면\n 어떤 불길도 꺼진다고 해요」{NEW}\n「하지만, 그런 게 있더라도\n 역시 저, 불길하게 타오르는 별의\n 불길까지는 끌 수 없을 것 같지만요……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 3,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FA 49 FA 35 FB 22 7B 69 8F 53 7B E7 3F FC 9B 9B FC 86 6D 5F 53 67 0B 6B 89 7D 59 4B AF DE E8 DD 73 99 25 85 FB 0C FC 8D FC C6 73 FA C5 9B E7 3F 43 83 5F 69 8F 53 25 E7 3F 5D 8D 9B FA 83 75 59 8B 67 E7 3F 27 99 73 FA 06 25 85 FA 98 6F 65 57 7D 69 67 4B DE E8 DD 67 41 FC 58 6F 3D 5D 99 73 85 7B 0B 6B 9D 65 85 E7 3F 55 59 0B 75 6B 7B 3D FB 0C FA 3A FB 88 75 FE A7 6F 8B FA 3F 7B E7 3F FA 06 7D 25 41 FA 98 5B 5D 69 85 6B 89 7D 5B 99 0B D2 D2 DE",
+        "patched_hex": "DD BB 77 FA 63 7B E4 43 FA 5E 6E E4 42 A6 E7 3F 6C 7F 71 0D E4 4B 8A E4 65 6C E4 91 28 85 AF DE E8 DD 6C 0A A6 E4 FC BB 8B E4 9B FA 61 E4 43 FA 5E 6C A8 E7 3F 24 1A E4 FB 86 6E E4 42 59 E4 09 FA 88 A6 E7 3F 2C FA 31 6C A8 45 E4 6D 24 A8 4A 42 85 DE E8 DD A8 FA 19 E4 01 45 3D 24 51 E4 1F 6C E4 91 09 45 E7 3F 20 CB E4 94 3D 71 89 E4 28 FD 67 1B E4 A2 83 97 31 E4 06 7B E7 3F 2C FA 31 27 9D E4 8D FC 7E 1D 99 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「수신님의 비늘",
+          " 이야기를 들어 보셨나요?」",
+          "「신비로운 힘을",
+          " 품은 비늘이라는데",
+          " 그걸 앞에 놓으면",
+          " 어떤 불길도 꺼진다고 해요」",
+          "「하지만, 그런 게 있더라도",
+          " 역시 저, 불길하게 타오르는 별의",
+          " 불길까지는 끌 수 없을 것 같지만요……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2620,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              230,
+              57
+            ],
+            "after": [
+              251,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D2": {
+      "japanese": "「水神様のうろこの\n 話を聞いたことがありますか?」{NEW}\n「なんでも不思議な力を\n ひめたうろこで\n それを前にすると\n どんな炎でも消えてしまうとか」{NEW}\n「とは言え、そんなものがあっても\n さすがにあの、不気味に燃える星の\n 炎までは消せそうもありませんが……」",
+      "baseline": "「수신님의 비늘\n 이야기를 들어 보셨나요?」{NEW}\n「신비로운 힘을\n 품은 비늘이라는데\n 그걸 앞에 놓으면\n 어떤 불길도 꺼진다고 해요」{NEW}\n「하지만, 그런 게 있더라도\n 역시 저, 불길하게 타오르는 별의\n 불길까지는 끌 수 없을 것 같지만요……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FA 49 FA 35 FB 22 7B 69 8F 53 7B E7 3F FC 9B 9B FC 86 6D 5F 53 67 0B 6B 89 7D 59 4B AF DE E8 DD 73 99 25 85 FB 0C FC 8D FC C6 73 FA C5 9B E7 3F 43 83 5F 69 8F 53 25 E7 3F 5D 8D 9B FA 83 75 59 8B 67 E7 3F 27 99 73 FA 06 25 85 FA 98 6F 65 57 7D 69 67 4B DE E8 DD 67 41 FC 58 6F 3D 5D 99 73 85 7B 0B 6B 9D 65 85 E7 3F 55 59 0B 75 6B 7B 3D FB 0C FA 3A FB 88 75 FE A7 6F 8B FA 3F 7B E7 3F FA 06 7D 25 41 FA 98 5B 5D 69 85 6B 89 7D 5B 99 0B D2 D2 DE",
+        "patched_hex": "DD BB 77 FA 63 7B E4 43 FA 5E 6E E4 42 A6 E7 3F 6C 7F 71 0D E4 4B 8A E4 65 6C E4 91 28 85 AF DE E8 DD 6C 0A A6 E4 FC BB 8B E4 9B FA 61 E4 43 FA 5E 6C A8 E7 3F 24 1A E4 FB 86 6E E4 42 59 E4 09 FA 88 A6 E7 3F 2C FA 31 6C A8 45 E4 6D 24 A8 4A 42 85 DE E8 DD A8 FA 19 E4 01 45 3D 24 51 E4 1F 6C E4 91 09 45 E7 3F 20 CB E4 94 3D 71 89 E4 28 FD 67 1B E4 A2 83 97 31 E4 06 7B E7 3F 2C FA 31 27 9D E4 8D FC 7E 1D 99 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「수신님의 비늘",
+          " 이야기를 들어 보셨나요?」",
+          "「신비로운 힘을",
+          " 품은 비늘이라는데",
+          " 그걸 앞에 놓으면",
+          " 어떤 불길도 꺼진다고 해요」",
+          "「하지만, 그런 게 있더라도",
+          " 역시 저, 불길하게 타오르는 별의",
+          " 불길까지는 끌 수 없을 것 같지만요……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2620,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              230,
+              57
+            ],
+            "after": [
+              251,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "「水神様のうろこの\n 話を聞いたことがありますか?」{NEW}\n「なんでも不思議な力を\n ひめたうろこで\n それを前にすると\n どんな炎でも消えてしまうとか」{NEW}\n「とは言え、そんなものがあっても\n さすがにあの、不気味に燃える星の\n 炎までは消せそうもありませんが……」",
+      "baseline": "「수신님의 비늘\n 이야기를 들어 보셨나요?」{NEW}\n「신비로운 힘을\n 품은 비늘이라는데\n 그걸 앞에 놓으면\n 어떤 불길도 꺼진다고 해요」{NEW}\n「하지만, 그런 게 있더라도\n 역시 저, 불길하게 타오르는 별의\n 불길까지는 끌 수 없을 것 같지만요……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FA 49 FA 35 FB 22 7B 69 8F 53 7B E7 3F FC 9B 9B FC 86 6D 5F 53 67 0B 6B 89 7D 59 4B AF DE E8 DD 73 99 25 85 FB 0C FC 8D FC C6 73 FA C5 9B E7 3F 43 83 5F 69 8F 53 25 E7 3F 5D 8D 9B FA 83 75 59 8B 67 E7 3F 27 99 73 FA 06 25 85 FA 98 6F 65 57 7D 69 67 4B DE E8 DD 67 41 FC 58 6F 3D 5D 99 73 85 7B 0B 6B 9D 65 85 E7 3F 55 59 0B 75 6B 7B 3D FB 0C FA 3A FB 88 75 FE A7 6F 8B FA 3F 7B E7 3F FA 06 7D 25 41 FA 98 5B 5D 69 85 6B 89 7D 5B 99 0B D2 D2 DE",
+        "patched_hex": "DD BB 77 FA 63 7B E4 43 FA 5E 6E E4 42 A6 E7 3F 6C 7F 71 0D E4 4B 8A E4 65 6C E4 91 28 85 AF DE E8 DD 6C 0A A6 E4 FC BB 8B E4 9B FA 61 E4 43 FA 5E 6C A8 E7 3F 24 1A E4 FB 86 6E E4 42 59 E4 09 FA 88 A6 E7 3F 2C FA 31 6C A8 45 E4 6D 24 A8 4A 42 85 DE E8 DD A8 FA 19 E4 01 45 3D 24 51 E4 1F 6C E4 91 09 45 E7 3F 20 CB E4 94 3D 71 89 E4 28 FD 67 1B E4 A2 83 97 31 E4 06 7B E7 3F 2C FA 31 27 9D E4 8D FC 7E 1D 99 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「수신님의 비늘",
+          " 이야기를 들어 보셨나요?」",
+          "「신비로운 힘을",
+          " 품은 비늘이라는데",
+          " 그걸 앞에 놓으면",
+          " 어떤 불길도 꺼진다고 해요」",
+          "「하지만, 그런 게 있더라도",
+          " 역시 저, 불길하게 타오르는 별의",
+          " 불길까지는 끌 수 없을 것 같지만요……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2620,
+            "id": 2,
+            "before": [
+              40,
+              32,
+              230,
+              57
+            ],
+            "after": [
+              251,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "013-D1": {
+      "japanese": "{CLOUD}\n「けっこうだ。\n 俺たちもタークスと協力する\n つもりはサラサラない」{NEW}\n「ところで、コルネオは\n いったいどこへ逃げたんだ?」",
+      "baseline": "{CLOUD}\n「그거면 됐어.\n 우리도 턱스와 협력할\n 생각은 전혀 없으니까」{NEW}\n「그런데, 코르네오는\n 대체 어디로 달아났지?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 13,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD 51 9D 53 69 1F 3E E7 3F FC B1 5F 61 85 5E D0 4E 58 67 FD 9D FA C5 59 8B E7 3F 63 85 89 41 54 86 54 86 73 6D DE E8 DD 67 53 8F 25 3D 52 8A 78 70 41 E7 3F 6D 9D 5F 6D 27 53 47 FB 84 11 5F 99 1F AF DE",
+        "patched_hex": "EA E7 DD 6D FB 8D A5 9B 3E E7 3F 68 88 4B 45 E4 FB 79 58 84 E4 FC 9C FA A3 04 E7 3F 2B 14 8A E4 95 FC 9A E4 30 0B 32 27 DE E8 DD 24 4F 54 3D FC 4D AA 83 31 E7 3F 42 BD E4 09 FA 97 8E E4 45 FA C6 FC 39 E4 18 9B AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그거면 됐어.",
+          " 우리도 턱스와 협력할",
+          " 생각은 전혀 없으니까」",
+          "「그런데, 코르네오는",
+          " 대체 어디로 달아났지?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "013-D2": {
+      "japanese": "{CLOUD}\n「けっこうだ。\n 俺たちもタークスと協力する\n つもりはサラサラない」{NEW}\n「ところで、コルネオは\n いったいどこへ逃げたんだ?」",
+      "baseline": "{CLOUD}\n「그거면 됐어.\n 우리도 턱스와 협력할\n 생각은 전혀 없으니까」{NEW}\n「그런데, 코르네오는\n 대체 어디로 달아났지?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 13,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 51 9D 53 69 1F 3E E7 3F FC B1 5F 61 85 5E D0 4E 58 67 FD 9D FA C5 59 8B E7 3F 63 85 89 41 54 86 54 86 73 6D DE E8 DD 67 53 8F 25 3D 52 8A 78 70 41 E7 3F 6D 9D 5F 6D 27 53 47 FB 84 11 5F 99 1F AF DE",
+        "patched_hex": "EA E7 DD 6D FB 8D A5 9B 3E E7 3F 68 88 4B 45 E4 FB 79 58 84 E4 FC 9C FA A3 04 E7 3F 2B 14 8A E4 95 FC 9A E4 30 0B 32 27 DE E8 DD 24 4F 54 3D FC 4D AA 83 31 E7 3F 42 BD E4 09 FA 97 8E E4 45 FA C6 FC 39 E4 18 9B AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그거면 됐어.",
+          " 우리도 턱스와 협력할",
+          " 생각은 전혀 없으니까」",
+          "「그런데, 코르네오는",
+          " 대체 어디로 달아났지?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "013-D3": {
+      "japanese": "{CLOUD}\n「けっこうだ。\n 俺たちもタークスと協力する\n つもりはサラサラない」{NEW}\n「ところで、コルネオは\n いったいどこへ逃げたんだ?」",
+      "baseline": "{CLOUD}\n「그거면 됐어.\n 우리도 턱스와 협력할\n 생각은 전혀 없으니까」{NEW}\n「그런데, 코르네오는\n 대체 어디로 달아났지?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UUTAI2.DAT",
+        "string_id": 13,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 51 9D 53 69 1F 3E E7 3F FC B1 5F 61 85 5E D0 4E 58 67 FD 9D FA C5 59 8B E7 3F 63 85 89 41 54 86 54 86 73 6D DE E8 DD 67 53 8F 25 3D 52 8A 78 70 41 E7 3F 6D 9D 5F 6D 27 53 47 FB 84 11 5F 99 1F AF DE",
+        "patched_hex": "EA E7 DD 6D FB 8D A5 9B 3E E7 3F 68 88 4B 45 E4 FB 79 58 84 E4 FC 9C FA A3 04 E7 3F 2B 14 8A E4 95 FC 9A E4 30 0B 32 27 DE E8 DD 24 4F 54 3D FC 4D AA 83 31 E7 3F 42 BD E4 09 FA 97 8E E4 45 FA C6 FC 39 E4 18 9B AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그거면 됐어.",
+          " 우리도 턱스와 협력할",
+          " 생각은 전혀 없으니까」",
+          "「그런데, 코르네오는",
+          " 대체 어디로 달아났지?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

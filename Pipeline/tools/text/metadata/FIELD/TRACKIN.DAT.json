@@ -122,7 +122,7 @@
     },
     "020": {
       "japanese": "{CLOUD}\n「すごい雨だな」",
-      "baseline": "{CLOUD}\n「엄청난 비구만」",
+      "baseline": "{CLOUD}\n「엄청나게 쏟아지네」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 20,
@@ -132,7 +132,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD 59 13 6D FB 3C 1F 73 DE",
-        "patched_hex": "EA E7 DD FC 8D FC 25 29 E4 43 22 5C DE"
+        "patched_hex": "EA E7 DD FC 8D FC 25 29 E4 43 22 5C DE",
+        "rewrite_runs": [
+          "「엄청나게 쏟아지네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1438,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              110,
+              41
+            ],
+            "after": [
+              134,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1438,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              110,
+              41
+            ],
+            "after": [
+              134,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1438,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              110,
+              41
+            ],
+            "after": [
+              134,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -140,12 +196,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "{CLOUD}\n「おい、気分はどうだ?」",
-      "baseline": "{CLOUD}\n「어이,기분은 어때?」",
+      "baseline": "{CLOUD}\n「이봐, 속은 좀 어때?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 21,
@@ -155,7 +211,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 71 6D 3D FA 3A FA 81 41 27 69 1F AF DE",
-        "patched_hex": "EA E7 DD 09 6C 3D 71 89 8A E4 09 4D AF DE"
+        "patched_hex": "EA E7 DD 09 6C 3D 71 89 8A E4 09 4D AF DE",
+        "rewrite_runs": [
+          "「이봐, 속은 좀 어때?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -163,7 +222,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -178,7 +237,10 @@
           3
         ],
         "japanese_hex": "DD D2 D2 1F 6D 17 A3 69 05 DE",
-        "patched_hex": "DD D2 D2 FA 21 FD 0E 7A DE"
+        "patched_hex": "DD D2 D2 FA 21 FD 0E 7A DE",
+        "rewrite_runs": [
+          "「……괜찮아」"
+        ]
       },
       "parts": [
         "",
@@ -186,12 +248,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "{CLOUD}\n「俺は乗り物酔いなんて\n なったことないからな」{NEW}\n「よくわからないんだ」",
-      "baseline": "{CLOUD}\n「난 차멀미를 해 본 적이\n 없으니……」{NEW}\n「잘 모르겠군」",
+      "baseline": "{CLOUD}\n「난 멀미를 한 번도\n 해 본 적이 없거든」{NEW}\n「그래서 잘 모르겠어」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 23,
@@ -201,7 +263,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC B1 41 FC 19 89 FA 73 FE 97 6D 73 99 65 E7 3F 73 9D 5F 53 67 73 6D 4B 87 73 DE E8 DD 95 4F 97 4B 87 73 6D 99 1F DE",
-        "patched_hex": "EA E7 DD 29 E4 FC 13 FA D1 62 0D E4 01 E4 FB 31 E4 65 6C E7 3F 30 0B 32 D2 D2 DE E8 DD FB C9 E4 5E 97 1D 23 DE"
+        "patched_hex": "EA E7 DD 29 E4 FC 13 FA D1 62 0D E4 01 E4 FB 31 E4 65 6C E7 3F 30 0B 32 D2 D2 DE E8 DD FB C9 E4 5E 97 1D 23 DE",
+        "rewrite_runs": [
+          "「난 멀미를 한 번도",
+          " 해 본 적이 없거든」",
+          "「그래서 잘 모르겠어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -213,12 +280,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D1-2": {
       "japanese": "{CLOUD}\n「準備はOK?」",
-      "baseline": "{CLOUD}\n「모두 준비 다됐어?」",
+      "baseline": "{CLOUD}\n「준비는 OK?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 24,
@@ -227,7 +294,13 @@
           2
         ],
         "japanese_hex": "EA E7 DD FD 14 FA 66 41 C2 BE AF DE",
-        "patched_hex": "EA E7 DD 5E 49 E4 FB E4 43 E4 79 FA 75 09 AF DE"
+        "patched_hex": "EA E7 DD 5E 49 E4 FB E4 43 E4 79 FA 75 09 AF DE",
+        "rewrite_runs": [
+          "「준비는 OK?」"
+        ],
+        "preserve_latin": [
+          "OK"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -237,12 +310,12 @@
       "latin": [
         "OK"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "セフィロス\n「おい、おまえ」",
-      "baseline": "세피로스\n「이봐,너」",
+      "baseline": "세피로스\n「이봐, 너」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 25,
@@ -252,7 +325,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 71 6D 3D 71 7D 6F DE",
-        "patched_hex": "72 76 8E 58 E7 DD 6C 03 3D 2D DE"
+        "patched_hex": "72 76 8E 58 E7 DD 6C 03 3D 2D DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「이봐, 너」"
+        ]
       },
       "parts": [
         "",
@@ -262,12 +339,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "セフィロス\n「もうすこしおちつけ」",
-      "baseline": "세피로스\n「조금 얌전히 있어라」",
+      "baseline": "세피로스\n「좀 진정해라」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 26,
@@ -277,7 +354,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 85 69 59 53 57 71 61 63 51 DE",
-        "patched_hex": "72 76 8E 58 E7 DD C4 25 E4 FB 8C 95 AD E4 91 09 A8 DE"
+        "patched_hex": "72 76 8E 58 E7 DD C4 25 E4 FB 8C 95 AD E4 91 09 A8 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「좀 진정해라」"
+        ]
       },
       "parts": [
         "",
@@ -287,12 +368,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "{CLOUD}\n「新しいマテリア、支給されたんだ」{NEW}\n「早く使ってみたくて\n おちつかなくてさ」",
-      "baseline": "{CLOUD}\n「새로운 마테리아를 받았단 말이야」{NEW}\n「얼른 써 보고 싶어서\n 몸이 근질거린다고」",
+      "baseline": "{CLOUD}\n「새 마테리아를 지급받았거든」{NEW}\n「빨리 써 보고 싶어서\n 가만히 못 있겠어」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 27,
@@ -302,7 +383,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB A8 57 6D 7C 64 88 6A 3D FC 20 FE 03 55 8D 5F 99 1F DE E8 DD FC 96 4F FA 21 9D 65 7F 5F 4F 65 E7 3F 71 61 63 4B 73 4F 65 55 DE",
-        "patched_hex": "EA E7 DD FB 4B 8E FC AE E4 5A A3 88 7A 0D E4 FB 1C 7E FA 65 E4 26 6C 7F DE E8 DD FB 92 FA B9 E4 FB 78 E4 67 1E E4 FA AF 09 54 E7 3F FB 0C 6C E4 FA 2C FC 0B 18 0C 79 1E DE"
+        "patched_hex": "EA E7 DD FB 4B 8E FC AE E4 5A A3 88 7A 0D E4 FB 1C 7E FA 65 E4 26 6C 7F DE E8 DD FB 92 FA B9 E4 FB 78 E4 67 1E E4 FA AF 09 54 E7 3F FB 0C 6C E4 FA 2C FC 0B 18 0C 79 1E DE",
+        "rewrite_runs": [
+          "「새 마테리아를 지급받았거든」",
+          "「빨리 써 보고 싶어서",
+          " 가만히 못 있겠어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -314,12 +400,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "セフィロス\n「……子供か、おまえは」",
-      "baseline": "세피로스\n「……어린애인가,너는」",
+      "baseline": "세피로스\n「……너, 어린애냐?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 28,
@@ -329,7 +415,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD D2 D2 FB 0D FB 0E 4B 3D 71 7D 6F 41 DE",
-        "patched_hex": "72 76 8E 58 E7 DD D2 D2 09 0C FB 87 8F 13 3D 2D 31 DE"
+        "patched_hex": "72 76 8E 58 E7 DD D2 D2 09 0C FB 87 8F 13 3D 2D 31 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「……너, 어린애냐?」"
+        ]
       },
       "parts": [
         "",
@@ -339,12 +429,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{CLOUD}\n「なあ、そろそろ今回の仕事\n 教えてくれよ」",
-      "baseline": "{CLOUD}\n「이봐,슬슬 이번 일에 대해\n 알려달라구」",
+      "baseline": "{CLOUD}\n「저기, 이제 그만 무슨 임무인지\n 알려줘」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 29,
@@ -354,7 +444,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD 73 6B 3D 5D 8F 5D 8F FB 92 FA 8E 7B FC 88 FB 2D E7 3F FC 76 6F 65 4F 8D 95 DE",
-        "patched_hex": "EA E7 DD 6C 03 3D BF BF E4 6C B1 E4 90 6E E4 42 01 E7 3F E1 70 FA 66 A8 22 DE"
+        "patched_hex": "EA E7 DD 6C 03 3D BF BF E4 6C B1 E4 90 6E E4 42 01 E7 3F E1 70 FA 66 A8 22 DE",
+        "rewrite_runs": [
+          "「저기, 이제 그만 무슨 임무인지",
+          " 알려줘」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1608,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              165,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1608,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              165,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1608,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              165,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -364,12 +511,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "セフィロス\n「……今回の任務は\n いつもとはちがう」",
-      "baseline": "세피로스\n「……이번 임무는\n 평상시완 다르다」",
+      "baseline": "세피로스\n「……이번 임무는\n 평소와는 다르다」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 30,
@@ -379,7 +526,12 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD D2 D2 FB 92 FA 8E 7B FC CC FD 18 41 E7 3F 6D 63 85 67 41 61 0B 69 DE",
-        "patched_hex": "72 76 8E 58 E7 DD D2 D2 6C B1 E4 FB C1 80 31 E7 3F FC 7C 0A B0 FB A9 E4 79 97 79 DE"
+        "patched_hex": "72 76 8E 58 E7 DD D2 D2 6C B1 E4 FB C1 80 31 E7 3F FC 7C 0A B0 FB A9 E4 79 97 79 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「……이번 임무는",
+          " 평소와는 다르다」"
+        ]
       },
       "parts": [
         "",
@@ -391,12 +543,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "{CLOUD}\n「それはうれしいね!」",
-      "baseline": "{CLOUD}\n「그건 기쁜데!」",
+      "baseline": "{CLOUD}\n「그거 반가운 소린데!」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 31,
@@ -406,7 +558,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 8D 41 69 8D 57 6D 79 AE DE",
-        "patched_hex": "EA E7 DD 24 19 E4 71 FA 00 44 AE DE"
+        "patched_hex": "EA E7 DD 24 19 E4 71 FA 00 44 AE DE",
+        "rewrite_runs": [
+          "「그거 반가운 소린데!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1627,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              132,
+              41
+            ],
+            "after": [
+              145,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1627,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              132,
+              41
+            ],
+            "after": [
+              145,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1627,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              132,
+              41
+            ],
+            "after": [
+              145,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -414,7 +622,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
@@ -429,7 +637,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 27 69 57 65 1F AF DE",
-        "patched_hex": "72 76 8E 58 E7 DD FB AD E4 24 53 9B AF DE"
+        "patched_hex": "72 76 8E 58 E7 DD FB AD E4 24 53 9B AF DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「왜 그렇지?」"
+        ]
       },
       "parts": [
         "",
@@ -439,12 +651,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D1-2": {
       "japanese": "{CLOUD}\n「俺はあんたみたいになりたくて\n ソルジャーになったんだ」{NEW}\n「それなのにクラス1STに\n 昇格したのと同時に\n 戦争が終わってしまった」{NEW}\n「俺がヒーローになるチャンスが\n 減ってしまったわけさ」{NEW}\n「だから、そういうチャンスがあるなら\n 俺は絶対にモノにしてみせる」",
-      "baseline": "{CLOUD}\n「난 당신같이 되고 싶어서\n 솔져가 되었어」{NEW}\n「그런데 퍼스트 클래스가\n 되자마자 바로\n 전쟁이 끝나버렸지」{NEW}\n「내가 영웅이 될 기회가\n 없어져버린 거야 」{NEW}\n「그래서,그럴 기회가 있을법한 게\n 있다면 절대로 놓칠 수 없다구」",
+      "baseline": "{CLOUD}\n「난 당신처럼 되고 싶어서\n 솔저가 된 거야」{NEW}\n「그런데 클래스 1ST로\n 승급하자마자\n 전쟁이 끝나 버렸어」{NEW}\n「내가 영웅이 될 기회가\n 줄어들었다는 거지」{NEW}\n「그러니까 그런 기회가 있다면\n 반드시 잡고 말겠어」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 33,
@@ -453,7 +665,21 @@
           2
         ],
         "japanese_hex": "EA E7 DD FC B1 41 6B 99 5F 7F 5F 6D 75 73 89 5F 4F 65 E7 3F 5C 8A 16 9E D0 75 73 9D 5F 99 1F DE E8 DD 5D 8D 73 7B 75 4E 86 58 34 C6 C7 75 E7 3F FD C6 FD 4C 57 5F 7B 67 FB 81 FA AB 75 E7 3F FA AE FD 0F 0B FB DA 97 9D 65 57 7D 9D 5F DE E8 DD FC B1 0B 42 D0 8E D0 75 73 8B 60 9E 98 58 0B E7 3F FB 69 9D 65 57 7D 9D 5F 97 51 55 DE E8 DD 1F 4B 87 3D 5D 69 6D 69 60 9E 98 58 0B 6B 8B 73 87 E7 3F FC B1 41 FC 1E FD 04 75 84 7A 75 57 65 7F 5B 8B DE",
-        "patched_hex": "EA E7 DD 29 E4 00 77 17 6C E4 47 1E E4 FA AF 09 54 E7 3F FB 5B FB D8 13 E4 47 81 09 DE E8 DD 24 51 44 E4 FC 77 58 66 E4 41 4F 58 13 E7 3F 47 92 5A 92 E4 A7 8E E7 3F 95 FB D0 6C E4 FA 3F 28 40 FA A7 9B DE E8 DD 6F 13 E4 FB A0 FB B6 6C E4 FA 77 E4 71 FC A6 13 E7 3F 30 09 FB D8 40 0C E4 18 7F E4 DE E8 DD 24 4F 54 3D 24 FA 9C E4 71 FC A6 13 E4 91 8B FB 28 A6 E4 1B E7 3F 91 79 59 E4 FB D2 42 8E E4 FD 2F FC 3A E4 BB E4 30 79 22 DE"
+        "patched_hex": "EA E7 DD 29 E4 00 77 17 6C E4 47 1E E4 FA AF 09 54 E7 3F FB 5B FB D8 13 E4 47 81 09 DE E8 DD 24 51 44 E4 FC 77 58 66 E4 41 4F 58 13 E7 3F 47 92 5A 92 E4 A7 8E E7 3F 95 FB D0 6C E4 FA 3F 28 40 FA A7 9B DE E8 DD 6F 13 E4 FB A0 FB B6 6C E4 FA 77 E4 71 FC A6 13 E7 3F 30 09 FB D8 40 0C E4 18 7F E4 DE E8 DD 24 4F 54 3D 24 FA 9C E4 71 FC A6 13 E4 91 8B FB 28 A6 E4 1B E7 3F 91 79 59 E4 FB D2 42 8E E4 FD 2F FC 3A E4 BB E4 30 79 22 DE",
+        "rewrite_runs": [
+          "「난 당신처럼 되고 싶어서",
+          " 솔저가 된 거야」",
+          "「그런데 클래스 1ST로",
+          " 승급하자마자",
+          " 전쟁이 끝나 버렸어」",
+          "「내가 영웅이 될 기회가",
+          " 줄어들었다는 거지」",
+          "「그러니까 그런 기회가 있다면",
+          " 반드시 잡고 말겠어」"
+        ],
+        "preserve_latin": [
+          "ST"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -479,12 +705,12 @@
       "latin": [
         "ST"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "{CLOUD}\n「な、どんな気分だ?\n 英雄セフィロスさん?」",
-      "baseline": "{CLOUD}\n「이봐,어떤 기분이야?\n 영웅 세피로스씨?」",
+      "baseline": "{CLOUD}\n「그래서 어떤 기분이야?\n 영웅 세피로스 씨?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 34,
@@ -494,7 +720,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD 73 3D 27 99 73 FA 3A FA 81 1F AF E7 3F FA A4 FA A5 5A 44 A6 8E 58 55 99 AF DE",
-        "patched_hex": "EA E7 DD 6C 03 3D 09 FA 8A E4 71 89 6C 7F AF E7 3F FB A0 FB B6 E4 72 76 8E 58 FB 7E AF DE"
+        "patched_hex": "EA E7 DD 6C 03 3D 09 FA 8A E4 71 89 6C 7F AF E7 3F FB A0 FB B6 E4 72 76 8E 58 FB 7E AF DE",
+        "rewrite_runs": [
+          "「그래서 어떤 기분이야?",
+          " 영웅 세피로스 씨?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1664,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              143,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1664,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              143,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1664,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              143,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -504,12 +787,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "セフィロス\n「……おまえ、今回の任務が\n 知りたかったんじゃないのか?」",
-      "baseline": "세피로스\n「……너,이번 일에 대해\n 알고 싶은 게 아니었나?」",
+      "baseline": "세피로스\n「……너, 이번 임무가\n 궁금했던 거 아니었나?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 35,
@@ -519,7 +802,12 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD D2 D2 71 7D 6F 3D FB 92 FA 8E 7B FC CC FD 18 0B E7 3F FC 85 89 5F 4B 9D 5F 99 17 9F 73 6D 7B 4B AF DE",
-        "patched_hex": "72 76 8E 58 E7 DD D2 D2 2D 3D 6C B1 E4 90 6E E4 42 01 E7 3F E1 1E E4 FA AF 8A E4 1B E4 7A 32 81 28 AF DE"
+        "patched_hex": "72 76 8E 58 E7 DD D2 D2 2D 3D 6C B1 E4 90 6E E4 42 01 E7 3F E1 1E E4 FA AF 8A E4 1B E4 7A 32 81 28 AF DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「……너, 이번 임무가",
+          " 궁금했던 거 아니었나?」"
+        ]
       },
       "parts": [
         "",
@@ -531,12 +819,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "セフィロス\n「今回の任務は\n 老朽化した魔晄炉の調査だ」",
-      "baseline": "세피로스\n「이번 임무는 노후화된\n 마황로를 조사하는 거다」",
+      "baseline": "세피로스\n「이번 임무는\n 노후화된 마황로를 조사하는 거다」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 36,
@@ -546,7 +834,65 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD FB 92 FA 8E 7B FC CC FD 18 41 E7 3F FD 48 FD B3 FA 7B 57 5F FA 69 FA 2B FB A7 7B FD 05 FD 5C 1F DE",
-        "patched_hex": "72 76 8E 58 E7 DD 6C B1 E4 FB C1 80 31 E4 5F FC A9 AC FB 8B E7 3F 5A FC A5 8E 0D E4 C4 6D A5 31 E4 18 79 DE"
+        "patched_hex": "72 76 8E 58 E7 DD 6C B1 E4 FB C1 80 31 E4 5F FC A9 AC FB 8B E7 3F 5A FC A5 8E 0D E4 C4 6D A5 31 E4 18 79 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「이번 임무는",
+          " 노후화된 마황로를 조사하는 거다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1952,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1952,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1952,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -558,12 +904,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "{CLOUD}\n「凶暴な動物……\n 場所はどこだ?」",
-      "baseline": "{CLOUD}\n「흉폭한 동물……\n 장소는 어디지?」",
+      "baseline": "{CLOUD}\n「흉포한 동물……\n 장소는 어디지?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 38,
@@ -573,7 +919,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 29 FB 9B 73 FA 44 FA 73 D2 D2 E7 3F FB 1A FB 1B 41 27 53 1F AF DE",
-        "patched_hex": "EA E7 DD 86 FC 7F A6 E4 FA 74 FB 10 D2 D2 E7 3F 93 73 31 E4 09 FA 97 9B AF DE"
+        "patched_hex": "EA E7 DD 86 FC 7F A6 E4 FA 74 FB 10 D2 D2 E7 3F 93 73 31 E4 09 FA 97 9B AF DE",
+        "rewrite_runs": [
+          "「흉포한 동물……",
+          " 장소는 어디지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1701,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              118,
+              57
+            ],
+            "after": [
+              125,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1701,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              118,
+              57
+            ],
+            "after": [
+              125,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1701,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              118,
+              57
+            ],
+            "after": [
+              125,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -583,7 +986,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039": {
@@ -598,7 +1001,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 74 04 8A 46 6C 80 7B FA 69 FA 2B FB A7 1F DE",
-        "patched_hex": "72 76 8E 58 E7 DD 32 52 46 FB C1 7B E4 5A FC A5 8E 79 DE"
+        "patched_hex": "72 76 8E 58 E7 DD 32 52 46 FB C1 7B E4 5A FC A5 8E 79 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「니블헤임의 마황로다」"
+        ]
       },
       "parts": [
         "",
@@ -608,7 +1015,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
@@ -623,7 +1030,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 74 04 8A 46 6C 80 D2 D2 DE",
-        "patched_hex": "EA E7 DD 32 52 46 FB C1 D2 D2 DE"
+        "patched_hex": "EA E7 DD 32 52 46 FB C1 D2 D2 DE",
+        "rewrite_runs": [
+          "「니블헤임……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -631,7 +1041,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
@@ -646,7 +1056,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 74 04 8A 46 6C 80 41 E7 3F FC B1 7B FA 15 7D 8D FC A0 FC BC 73 99 1F DE",
-        "patched_hex": "EA E7 DD 32 52 46 FB C1 8A E7 3F 6F 13 E4 FC 5B 09 29 E4 1E FC 92 6C 7F DE"
+        "patched_hex": "EA E7 DD 32 52 46 FB C1 8A E7 3F 6F 13 E4 FC 5B 09 29 E4 1E FC 92 6C 7F DE",
+        "rewrite_runs": [
+          "「니블헤임은",
+          " 내가 태어난 고향이야」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -656,12 +1070,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "042": {
       "japanese": "セフィロス\n「そうか……故郷か」",
-      "baseline": "세피로스\n「그런가……고향인가」",
+      "baseline": "세피로스\n「그런가…… 고향이라」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 42,
@@ -671,7 +1085,64 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 5D 69 4B D2 D2 FC A0 FC BC 4B DE",
-        "patched_hex": "72 76 8E 58 E7 DD 24 51 13 D2 D2 1E FC 92 8F 13 DE"
+        "patched_hex": "72 76 8E 58 E7 DD 24 51 13 D2 D2 1E FC 92 8F 13 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「그런가…… 고향이라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2000,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              143,
+              41
+            ],
+            "after": [
+              147,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2000,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              143,
+              41
+            ],
+            "after": [
+              147,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2000,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              143,
+              41
+            ],
+            "after": [
+              147,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -681,12 +1152,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
       "japanese": "「へ、へんな動物が!!\n トラックに突っこんで来ました!」",
-      "baseline": "「이,이상한 동물이!!\n 트럭에 충돌했습니다!」",
+      "baseline": "「이, 이상한 동물이!!\n 트럭을 들이받았습니다!」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 43,
@@ -696,7 +1167,11 @@
           3
         ],
         "japanese_hex": "DD 47 3D 47 99 73 FA 44 FA 73 0B AE AE E7 3F 66 86 9C 4E 75 FB 5C 9D 53 99 25 FC 87 7D 57 5F AE DE",
-        "patched_hex": "DD 6C 3D 6C 0A A6 E4 FA 74 FB 10 6C AE AE E7 3F 66 FA 9B 6E E4 FC 32 E5 0E FC 66 32 79 AE DE"
+        "patched_hex": "DD 6C 3D 6C 0A A6 E4 FA 74 FB 10 6C AE AE E7 3F 66 FA 9B 6E E4 FC 32 E5 0E FC 66 32 79 AE DE",
+        "rewrite_runs": [
+          "「이, 이상한 동물이!!",
+          " 트럭을 들이받았습니다!」"
+        ]
       },
       "parts": [
         "",
@@ -706,12 +1181,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
       "japanese": "セフィロス\n「モンスターのお出ましか」",
-      "baseline": "세피로스\n「몬스터의 등장이군」",
+      "baseline": "세피로스\n「몬스터가 납셨군」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 44,
@@ -721,7 +1196,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 84 98 58 5E D0 7B 71 FA 6F 7D 57 4B DE",
-        "patched_hex": "72 76 8E 58 E7 DD FB 0A 58 D9 7B E4 FA 81 93 6C 23 DE"
+        "patched_hex": "72 76 8E 58 E7 DD FB 0A 58 D9 7B E4 FA 81 93 6C 23 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「몬스터가 납셨군」"
+        ]
       },
       "parts": [
         "",
@@ -731,7 +1210,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D3": {
@@ -803,7 +1282,7 @@
     },
     "024-D3": {
       "japanese": "{CLOUD}\n「準備はOK?」",
-      "baseline": "{CLOUD}\n「모두 준비는 됐어?」",
+      "baseline": "{CLOUD}\n「준비는 OK?」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 24,
@@ -811,7 +1290,13 @@
           3
         ],
         "japanese_hex": "EA E7 DD FD 14 FA 66 41 C2 BE AF DE",
-        "patched_hex": "EA E7 DD 5E 49 E4 FB E4 43 31 E4 FA 75 09 AF DE"
+        "patched_hex": "EA E7 DD 5E 49 E4 FB E4 43 31 E4 FA 75 09 AF DE",
+        "rewrite_runs": [
+          "「준비는 OK?」"
+        ],
+        "preserve_latin": [
+          "OK"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -821,12 +1306,12 @@
       "latin": [
         "OK"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D3": {
       "japanese": "{CLOUD}\n「俺はあんたみたいになりたくて\n ソルジャーになったんだ」{NEW}\n「それなのにクラス1STに\n 昇格したのと同時に\n 戦争が終わってしまった」{NEW}\n「俺がヒーローになるチャンスが\n 減ってしまったわけさ」{NEW}\n「だから、そういうチャンスがあるなら\n 俺は絶対にモノにしてみせる」",
-      "baseline": "{CLOUD}\n「난 당신같이 되고 싶어서\n 솔져가 되었어」{NEW}\n「그런데 퍼스트 클래스가\n 되자마자 동시에\n 전쟁이 끝나버렸지」{NEW}\n「내가 영웅의 될 기회가\n 사라져버린 거야 」{NEW}\n「그래서,그럴 찬스가 있을법한 것이\n 있다면은 절대로 놓칠 수 없다구」",
+      "baseline": "{CLOUD}\n「난 당신처럼 되고 싶어서\n 솔저가 된 거야」{NEW}\n「그런데 클래스 1ST로\n 승급하자마자\n 전쟁이 끝나 버렸어」{NEW}\n「내가 영웅이 될 기회가\n 줄어들었다는 거지」{NEW}\n「그러니까 그런 기회가 있다면\n 반드시 잡고 말겠어」",
       "seed": {
         "field": "TRACKIN.DAT",
         "string_id": 33,
@@ -834,7 +1319,21 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC B1 41 6B 99 5F 7F 5F 6D 75 73 89 5F 4F 65 E7 3F 5C 8A 16 9E D0 75 73 9D 5F 99 1F DE E8 DD 5D 8D 73 7B 75 4E 86 58 34 C6 C7 75 E7 3F FD C6 FD 4C 57 5F 7B 67 FB 81 FA AB 75 E7 3F FA AE FD 0F 0B FB DA 97 9D 65 57 7D 9D 5F DE E8 DD FC B1 0B 42 D0 8E D0 75 73 8B 60 9E 98 58 0B E7 3F FB 69 9D 65 57 7D 9D 5F 97 51 55 DE E8 DD 1F 4B 87 3D 5D 69 6D 69 60 9E 98 58 0B 6B 8B 73 87 E7 3F FC B1 41 FC 1E FD 04 75 84 7A 75 57 65 7F 5B 8B DE",
-        "patched_hex": "EA E7 DD 29 E4 00 77 17 6C E4 47 1E E4 FA AF 09 54 E7 3F FB 5B FB D8 13 E4 47 81 09 DE E8 DD 24 51 44 E4 FC 77 58 66 E4 41 4F 58 13 E7 3F 47 92 5A 92 E4 FA 74 B0 6E E7 3F 95 FB D0 6C E4 FA 3F 28 40 FA A7 9B DE E8 DD 6F 13 E4 FB A0 FB B6 7B E4 FA 77 E4 71 FC A6 13 E7 3F 6D A8 FB D8 40 0C E4 18 7F E4 DE E8 DD 24 4F 54 3D 24 FA 9C E4 FC 15 58 13 E4 91 8B FB 28 A6 E4 1F 6C E7 3F 91 79 59 8A E4 FB D2 42 8E E4 FD 2F FC 3A E4 BB E4 30 79 22 DE"
+        "patched_hex": "EA E7 DD 29 E4 00 77 17 6C E4 47 1E E4 FA AF 09 54 E7 3F FB 5B FB D8 13 E4 47 81 09 DE E8 DD 24 51 44 E4 FC 77 58 66 E4 41 4F 58 13 E7 3F 47 92 5A 92 E4 FA 74 B0 6E E7 3F 95 FB D0 6C E4 FA 3F 28 40 FA A7 9B DE E8 DD 6F 13 E4 FB A0 FB B6 7B E4 FA 77 E4 71 FC A6 13 E7 3F 6D A8 FB D8 40 0C E4 18 7F E4 DE E8 DD 24 4F 54 3D 24 FA 9C E4 FC 15 58 13 E4 91 8B FB 28 A6 E4 1F 6C E7 3F 91 79 59 8A E4 FB D2 42 8E E4 FD 2F FC 3A E4 BB E4 30 79 22 DE",
+        "rewrite_runs": [
+          "「난 당신처럼 되고 싶어서",
+          " 솔저가 된 거야」",
+          "「그런데 클래스 1ST로",
+          " 승급하자마자",
+          " 전쟁이 끝나 버렸어」",
+          "「내가 영웅이 될 기회가",
+          " 줄어들었다는 거지」",
+          "「그러니까 그런 기회가 있다면",
+          " 반드시 잡고 말겠어」"
+        ],
+        "preserve_latin": [
+          "ST"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -860,8 +1359,179 @@
       "latin": [
         "ST"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "037-D1": {
+      "japanese": "セフィロス\n「異常動作を起こしているうえに\n 凶暴な動物が発生している」{NEW}\n「そいつらを始末しつつ\n 原因を見つけだし、排除する」",
+      "baseline": "세피로스\n「이상 작동을 일으키는 데다\n 흉포한 동물도 나타나고 있다」{NEW}\n「놈들을 처리하면서\n 원인을 찾아 제거한다」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TRACKIN.DAT",
+        "string_id": 37,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "5A 44 A6 8E 58 E7 DD FB 44 FB 45 FA 44 FB AE 9B FC 2E 53 57 65 6D 8B 69 6F 75 E7 3F FA 29 FB 9B 73 FA 44 FA 73 0B FA 8D FA 15 57 65 6D 8B DE E8 DD 5D 6D 63 87 9B FB 7A FC 13 57 63 63 E7 3F FD 4D FD B8 9B FB CF 63 51 1F 57 3D FE 16 FC 36 59 8B DE",
+        "patched_hex": "72 76 8E 58 E7 DD 6C 0A FB C6 FA 74 6C E4 FA 45 79 31 E4 67 1E 13 E7 3F 91 31 E4 44 79 E4 86 FC 7F A6 E4 FA 74 FB 10 6C E7 3F FC 30 FB 0B A5 1E E4 91 9B DE E8 DD FA D0 94 E4 24 E4 2F 5B 4B 8B E4 30 FB 87 1E E7 3F 87 8F 8B E4 FC 20 88 A6 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "세피로스",
+          "「이상 작동을 일으키는 데다",
+          " 흉포한 동물도 나타나고 있다」",
+          "「놈들을 처리하면서",
+          " 원인을 찾아 제거한다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1966,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              185,
+              73
+            ],
+            "after": [
+              196,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "037-D2": {
+      "japanese": "セフィロス\n「異常動作を起こしているうえに\n 凶暴な動物が発生している」{NEW}\n「そいつらを始末しつつ\n 原因を見つけだし、排除する」",
+      "baseline": "세피로스\n「이상 작동을 일으키는 데다\n 흉포한 동물도 나타나고 있다」{NEW}\n「놈들을 처리하면서\n 원인을 찾아 제거한다」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TRACKIN.DAT",
+        "string_id": 37,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "5A 44 A6 8E 58 E7 DD FB 44 FB 45 FA 44 FB AE 9B FC 2E 53 57 65 6D 8B 69 6F 75 E7 3F FA 29 FB 9B 73 FA 44 FA 73 0B FA 8D FA 15 57 65 6D 8B DE E8 DD 5D 6D 63 87 9B FB 7A FC 13 57 63 63 E7 3F FD 4D FD B8 9B FB CF 63 51 1F 57 3D FE 16 FC 36 59 8B DE",
+        "patched_hex": "72 76 8E 58 E7 DD 6C 0A FB C6 FA 74 6C E4 FA 45 79 31 E4 67 1E 13 E7 3F 91 31 E4 44 79 E4 86 FC 7F A6 E4 FA 74 FB 10 6C E7 3F FC 30 FB 0B A5 1E E4 91 9B DE E8 DD FA D0 94 E4 24 E4 2F 5B 4B 8B E4 30 FB 87 1E E7 3F 87 8F 8B E4 FC 20 88 A6 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "세피로스",
+          "「이상 작동을 일으키는 데다",
+          " 흉포한 동물도 나타나고 있다」",
+          "「놈들을 처리하면서",
+          " 원인을 찾아 제거한다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1966,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              185,
+              73
+            ],
+            "after": [
+              196,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "037-D3": {
+      "japanese": "セフィロス\n「異常動作を起こしているうえに\n 凶暴な動物が発生している」{NEW}\n「そいつらを始末しつつ\n 原因を見つけだし、排除する」",
+      "baseline": "세피로스\n「이상 작동을 일으키는 데다\n 흉포한 동물도 나타나고 있다」{NEW}\n「놈들을 처리하면서\n 원인을 찾아 제거한다」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TRACKIN.DAT",
+        "string_id": 37,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "5A 44 A6 8E 58 E7 DD FB 44 FB 45 FA 44 FB AE 9B FC 2E 53 57 65 6D 8B 69 6F 75 E7 3F FA 29 FB 9B 73 FA 44 FA 73 0B FA 8D FA 15 57 65 6D 8B DE E8 DD 5D 6D 63 87 9B FB 7A FC 13 57 63 63 E7 3F FD 4D FD B8 9B FB CF 63 51 1F 57 3D FE 16 FC 36 59 8B DE",
+        "patched_hex": "72 76 8E 58 E7 DD 6C 0A FB C6 FA 74 6C E4 FA 45 79 31 E4 67 1E 13 E7 3F 91 31 E4 44 79 E4 86 FC 7F A6 E4 FA 74 FB 10 6C E7 3F FC 30 FB 0B A5 1E E4 91 9B DE E8 DD FA D0 94 E4 24 E4 2F 5B 4B 8B E4 30 FB 87 1E E7 3F 87 8F 8B E4 FC 20 88 A6 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "세피로스",
+          "「이상 작동을 일으키는 데다",
+          " 흉포한 동물도 나타나고 있다」",
+          "「놈들을 처리하면서",
+          " 원인을 찾아 제거한다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1966,
+            "id": 1,
+            "before": [
+              100,
+              10,
+              185,
+              73
+            ],
+            "after": [
+              196,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

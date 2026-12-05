@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F",
-        "patched_hex": "80 71 FB D3"
+        "patched_hex": "80 71 FB D3",
+        "rewrite_runs": [
+          "무기점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "060": {
       "japanese": "「ほお……何か用かい?」\n    武器を買いたい\n    話を聞きたい\n    特に用事はない",
-      "baseline": "「호오……뭐야?」\n    무기를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "baseline": "「호오……무슨 볼일이지?」\n    무기를 사고 싶다\n    이야기를 듣고 싶다\n    별다른 볼일은 없다",
       "seed": {
         "field": "GON_WA2.DAT",
         "string_id": 60,
@@ -37,7 +40,66 @@
           3
         ],
         "japanese_hex": "DD 49 71 D2 D2 FB 27 4B FC 8C 4B 6D AF DE E7 3F 3F 3F 3F FA 34 FA 67 9B FD 45 6D 5F 6D E7 3F 3F 3F 3F FC 9B 9B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB B0 75 FC 8C FB 2D 41 73 6D",
-        "patched_hex": "DD AB 83 D2 D2 61 7F AF DE E7 3F 3F 3F 3F 80 71 0D E4 6D 1E FA AF 79 E7 3F 3F 3F 3F 6C 7F 71 0D E4 FA 7F 1E FA AF 79 E7 3F 3F 3F 3F FB 32 90 30 09"
+        "patched_hex": "DD AB 83 D2 D2 61 7F AF DE E7 3F 3F 3F 3F 80 71 0D E4 6D 1E FA AF 79 E7 3F 3F 3F 3F 6C 7F 71 0D E4 FA 7F 1E FA AF 79 E7 3F 3F 3F 3F FB 32 90 30 09",
+        "rewrite_runs": [
+          "「호오……무슨 볼일이지?」",
+          "    무기를 사고 싶다",
+          "    이야기를 듣고 싶다",
+          "    별다른 볼일은 없다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1174,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              158,
+              73
+            ],
+            "after": [
+              168,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1174,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              158,
+              73
+            ],
+            "after": [
+              168,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1174,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              158,
+              73
+            ],
+            "after": [
+              168,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -51,12 +113,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "067": {
       "japanese": "「神羅のやつらは、村の安全など\n 考えずに、魔晄炉を建設した。\n その結果が、これさ」",
-      "baseline": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "baseline": "「신라 놈들은, 마을의 안전 따위는\n 생각하지도 않고, 마황로를 지었지.\n 그 결과가, 이 꼴이야」",
       "seed": {
         "field": "GON_WA2.DAT",
         "string_id": 67,
@@ -66,7 +128,65 @@
           3
         ],
         "japanese_hex": "DD FA 35 FA 62 7B 91 63 87 41 3D FB 3B 7B FB 00 FA 92 73 27 E7 3F FC 91 6F 19 75 3D FA 69 FA 2B FB A7 9B FD 25 FD A0 57 5F 3E E7 3F 5D 7B FA B5 FA 95 0B 3D 53 8D 55 DE",
-        "patched_hex": "DD 77 A8 2F 5B 4B 8A 3D 5A 8B 7B E4 8D 95 FA 85 FC D1 E7 3F 2B 14 C4 FC 13 E4 8D A5 1E E4 5A FC A5 8E 0D E4 19 FB 51 0E 9B 3E E7 3F 24 E4 FA 13 20 13 E4 6C 18 7F DE"
+        "patched_hex": "DD 77 A8 2F 5B 4B 8A 3D 5A 8B 7B E4 8D 95 FA 85 FC D1 E7 3F 2B 14 C4 FC 13 E4 8D A5 1E E4 5A FC A5 8E 0D E4 19 FB 51 0E 9B 3E E7 3F 24 E4 FA 13 20 13 E4 6C 18 7F DE",
+        "rewrite_runs": [
+          "「신라 놈들은, 마을의 안전 따위는",
+          " 생각하지도 않고, 마황로를 지었지.",
+          " 그 결과가, 이 꼴이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1225,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              224,
+              57
+            ],
+            "after": [
+              228,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1225,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              224,
+              57
+            ],
+            "after": [
+              228,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1225,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              224,
+              57
+            ],
+            "after": [
+              228,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -78,12 +198,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "068": {
       "japanese": "「ある日、魔晄炉が大爆発を起こした。\n その事故に巻きこまれて\n 多くの村人が死んでしまった……」",
-      "baseline": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "baseline": "「어느 날, 마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려\n 많은 마을 사람들이 죽고 말았지……」",
       "seed": {
         "field": "GON_WA2.DAT",
         "string_id": 68,
@@ -93,7 +213,65 @@
           3
         ],
         "japanese_hex": "DD 6B 8B FC 30 3D FA 69 FA 2B FB A7 0B FA 09 FA 20 FA 8D 9B FC 2E 53 57 5F 3E E7 3F 5D 7B FB 2D FC A0 75 FC 1B 4D 53 7D 8D 65 E7 3F FC 27 4F 7B FB 3B FB 91 0B FA 26 99 25 57 7D 9D 5F D2 D2 DE",
-        "patched_hex": "DD 09 FA 5D E4 FA 42 3D 5A FC A5 8E 13 E4 42 FC 7F 63 8B E4 90 0B FD CF 09 3E E7 3F 24 E4 6D 1E 6E E4 FC AC 26 70 54 E7 3F FA C3 8A E4 6D A1 4B 6C E4 FB E3 09 40 FA A7 9B D2 D2 DE"
+        "patched_hex": "DD 09 FA 5D E4 FA 42 3D 5A FC A5 8E 13 E4 42 FC 7F 63 8B E4 90 0B FD CF 09 3E E7 3F 24 E4 6D 1E 6E E4 FC AC 26 70 54 E7 3F FA C3 8A E4 6D A1 4B 6C E4 FB E3 09 40 FA A7 9B D2 D2 DE",
+        "rewrite_runs": [
+          "「어느 날, 마황로가 대폭발을 일으켰어.",
+          " 그 사고에 휘말려",
+          " 많은 마을 사람들이 죽고 말았지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1246,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              232,
+              57
+            ],
+            "after": [
+              238,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1246,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              232,
+              57
+            ],
+            "after": [
+              238,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1246,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              232,
+              57
+            ],
+            "after": [
+              238,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -105,12 +283,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "069": {
       "japanese": "「魔晄炉の爆発事故が起こってから\n ずいぶんたつが、そのつめあとは\n いまだに村のあちこちに残っている」",
-      "baseline": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "baseline": "「마황로 폭발 사고가 일어난 지도\n 오래됐지만, 그 상처는\n 아직도 마을 곳곳에 남아 있지」",
       "seed": {
         "field": "GON_WA2.DAT",
         "string_id": 69,
@@ -120,7 +298,12 @@
           3
         ],
         "japanese_hex": "DD FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 0B FC 2E 53 9D 65 4B 87 E7 3F 19 6D 05 99 5F 63 0B 3D 5D 7B 63 83 6B 67 41 E7 3F 6D 7D 1F 75 FB 3B 7B 6B 61 53 61 75 FC B0 9D 65 6D 8B DE",
-        "patched_hex": "DD 5A FC A5 8E 7B E4 FC 7F 63 6D 1E 13 E4 90 09 29 E4 FC A9 E7 3F FD 15 28 E4 9B FA 45 9B 5C 3D 24 E4 0A FC 20 31 E7 3F 7A 9C 45 E4 5A 8B E4 FA 1D FA 1D 6E E4 2A 7A 91 9B DE"
+        "patched_hex": "DD 5A FC A5 8E 7B E4 FC 7F 63 6D 1E 13 E4 90 09 29 E4 FC A9 E7 3F FD 15 28 E4 9B FA 45 9B 5C 3D 24 E4 0A FC 20 31 E7 3F 7A 9C 45 E4 5A 8B E4 FA 1D FA 1D 6E E4 2A 7A 91 9B DE",
+        "rewrite_runs": [
+          "「마황로 폭발 사고가 일어난 지도",
+          " 오래됐지만, 그 상처는",
+          " 아직도 마을 곳곳에 남아 있지」"
+        ]
       },
       "parts": [
         "",
@@ -132,7 +315,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

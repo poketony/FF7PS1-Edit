@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "神羅ビル・59階",
-      "baseline": "신라빌딩ㆍ59층",
+      "baseline": "신라 빌딩 · 59층",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 38 3C FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 38 3C FC 37"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 38 3C FC 37",
+        "rewrite_runs": [
+          "신라 빌딩 · 59층"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D1": {
       "japanese": "{BARRET}\n「おい、{CLOUD}!」{NEW}\n「ここまできといて\n また1階までもどるのか?」\n    ああ\n    いや……",
-      "baseline": "{BARRET}\n「이봐,{CLOUD}!」{NEW}\n「여기까지 와서 다시\n 1층으로 가는 건가?」\n    그래\n    아니……",
+      "baseline": "{BARRET}\n「이봐, {CLOUD}!」{NEW}\n「여기까지 와 놓고\n 다시 1층으로 돌아갈 거냐?」\n    그래\n    아니……",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 1,
@@ -35,7 +38,68 @@
           1
         ],
         "japanese_hex": "EB E7 DD 71 6D 3D EA AE DE E8 DD 53 53 7D 25 4D 67 6D 65 E7 3F 7D 5F 34 FB 15 7D 25 85 27 8B 7B 4B AF DE E7 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 6D 91 D2 D2",
-        "patched_hex": "EB E7 DD 6C 03 3D EA AE DE E8 DD 82 71 27 9B E4 84 54 E4 79 B0 E7 3F 34 FC 37 0B 8E E4 13 31 E4 19 13 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 7A 32 D2 D2"
+        "patched_hex": "EB E7 DD 6C 03 3D EA AE DE E8 DD 82 71 27 9B E4 84 54 E4 79 B0 E7 3F 34 FC 37 0B 8E E4 13 31 E4 19 13 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 7A 32 D2 D2",
+        "rewrite_runs": [
+          "「이봐, ",
+          "!」",
+          "「여기까지 와 놓고",
+          " 다시 1층으로 돌아갈 거냐?」",
+          "    그래",
+          "    아니……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2727,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2950,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3338,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -53,12 +117,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{BARRET}\n「おう、だよな!\n とっとと先を急ごうぜ!」",
-      "baseline": "{BARRET}\n「오우,그렇지?\n 얼른 서두르자고!」",
+      "baseline": "{BARRET}\n「그래, 그래야지!\n 얼른 위로 가자고!」",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 3,
@@ -66,7 +130,11 @@
           1
         ],
         "japanese_hex": "EB E7 DD 71 69 3D 1F 95 73 AE E7 3F 67 9D 67 67 FB 0B 9B FC 4C 13 69 1B AE DE",
-        "patched_hex": "EB E7 DD 83 68 3D 24 53 9B AF E7 3F FB 92 FA B9 E4 54 49 97 92 1E AE DE"
+        "patched_hex": "EB E7 DD 83 68 3D 24 53 9B AF E7 3F FB 92 FA B9 E4 54 49 97 92 1E AE DE",
+        "rewrite_runs": [
+          "「그래, 그래야지!",
+          " 얼른 위로 가자고!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -76,7 +144,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
@@ -89,7 +157,10 @@
           1
         ],
         "japanese_hex": "DD FE 6A FB 0A FA 5F 9B FE 16 FC 36 57 8F AE DE",
-        "patched_hex": "DD C9 FB C2 92 0D E4 56 18 01 A8 AE DE"
+        "patched_hex": "DD C9 FB C2 92 0D E4 56 18 01 A8 AE DE",
+        "rewrite_runs": [
+          "「침입자를 제거해라!」"
+        ]
       },
       "parts": [
         "",
@@ -97,7 +168,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
@@ -110,7 +181,10 @@
           1
         ],
         "japanese_hex": "EA E7 DD 53 8D 41 D2 D2 DE",
-        "patched_hex": "EA E7 DD 6C 19 D2 D2 DE"
+        "patched_hex": "EA E7 DD 6C 19 D2 D2 DE",
+        "rewrite_runs": [
+          "「이건……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -118,12 +192,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D1": {
       "japanese": "キーアイテム『カードキー60』を手にいれた!",
-      "baseline": "키ー아이템『카드키 60』을 손에 넣었다!",
+      "baseline": "중요 아이템 『카드 키 60』을 손에 넣었다!",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 6,
@@ -131,7 +205,29 @@
           1
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 4A D0 26 4C D0 39 33 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 A0 02 FC 53 E4 39 33 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 A0 02 FC 53 E4 39 33 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『카드 키 60』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2458,
+            "id": 0,
+            "before": [
+              32,
+              10,
+              240,
+              25
+            ],
+            "after": [
+              251,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -139,12 +235,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "{BARRET}\n「おい、{CLOUD}!」{NEW}\n「ここまできといて\n また1階までもどるのか?」\n    ああ\n    いや……",
-      "baseline": "{BARRET}\n「어로,{CLOUD}!」{NEW}\n「여기까지 와려 다시\n 1층으더 가는 건가?」\n    그래\n    아니……",
+      "baseline": "{BARRET}\n「이봐, {CLOUD}!」{NEW}\n「여기까지 와 놓고\n 다시 1층으로 돌아갈 거냐?」\n    그래\n    아니……",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 1,
@@ -153,7 +249,119 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 6D 3D EA AE DE E8 DD 53 53 7D 25 4D 67 6D 65 E7 3F 7D 5F 34 FB 15 7D 25 85 27 8B 7B 4B AF DE E7 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 6D 91 D2 D2",
-        "patched_hex": "EB E7 DD 09 8E 3D EA AE DE E8 DD 82 71 27 9B E4 84 70 E4 79 B0 E7 3F 34 FC 37 0B 55 E4 13 31 E4 19 13 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 7A 32 D2 D2"
+        "patched_hex": "EB E7 DD 09 8E 3D EA AE DE E8 DD 82 71 27 9B E4 84 70 E4 79 B0 E7 3F 34 FC 37 0B 55 E4 13 31 E4 19 13 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 7A 32 D2 D2",
+        "rewrite_runs": [
+          "「이봐, ",
+          "!」",
+          "「여기까지 와 놓고",
+          " 다시 1층으로 돌아갈 거냐?」",
+          "    그래",
+          "    아니……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2727,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2727,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2950,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2950,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3338,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3338,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              170,
+              73
+            ],
+            "after": [
+              189,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -171,12 +379,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{BARRET}\n「おう、だよな!\n とっとと先を急ごうぜ!」",
-      "baseline": "{BARRET}\n「오우,그렇지?\n 얼른 려두제자고!」",
+      "baseline": "{BARRET}\n「그래, 그래야지!\n 얼른 위로 가자고!」",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 3,
@@ -185,7 +393,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 69 3D 1F 95 73 AE E7 3F 67 9D 67 67 FB 0B 9B FC 4C 13 69 1B AE DE",
-        "patched_hex": "EB E7 DD 83 68 3D 24 53 9B AF E7 3F FB 92 FA B9 E4 70 49 56 92 1E AE DE"
+        "patched_hex": "EB E7 DD 83 68 3D 24 53 9B AF E7 3F FB 92 FA B9 E4 70 49 56 92 1E AE DE",
+        "rewrite_runs": [
+          "「그래, 그래야지!",
+          " 얼른 위로 가자고!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -195,12 +407,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "「侵入者を排除しろ!」",
-      "baseline": "「V입자를 르거해라!」",
+      "baseline": "「침입자를 제거해라!」",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 4,
@@ -209,7 +421,10 @@
           3
         ],
         "japanese_hex": "DD FE 6A FB 0A FA 5F 9B FE 16 FC 36 57 8F AE DE",
-        "patched_hex": "DD FC 3B FB C2 92 0D E4 97 18 01 A8 AE DE"
+        "patched_hex": "DD FC 3B FB C2 92 0D E4 97 18 01 A8 AE DE",
+        "rewrite_runs": [
+          "「침입자를 제거해라!」"
+        ]
       },
       "parts": [
         "",
@@ -217,12 +432,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "{CLOUD}\n「これは……」",
-      "baseline": "{CLOUD}\n「로건……」",
+      "baseline": "{CLOUD}\n「이건……」",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 5,
@@ -231,7 +446,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 53 8D 41 D2 D2 DE",
-        "patched_hex": "EA E7 DD 8E 19 D2 D2 DE"
+        "patched_hex": "EA E7 DD 8E 19 D2 D2 DE",
+        "rewrite_runs": [
+          "「이건……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -239,12 +457,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "キーアイテム『カードキー60』を手にいれた!",
-      "baseline": "키ー아로템『카드키 60』을 손에 넣었다!",
+      "baseline": "중요 아이템 『카드 키 60』을 손에 넣었다!",
       "seed": {
         "field": "BLIN59.DAT",
         "string_id": 6,
@@ -253,7 +471,46 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 4A D0 26 4C D0 39 33 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FC 53 D0 7A 8E FC 65 FD C8 A0 02 FC 53 E4 39 33 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FC 53 D0 7A 8E FC 65 FD C8 A0 02 FC 53 E4 39 33 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『카드 키 60』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2458,
+            "id": 0,
+            "before": [
+              32,
+              10,
+              240,
+              25
+            ],
+            "after": [
+              251,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2458,
+            "id": 0,
+            "before": [
+              32,
+              10,
+              240,
+              25
+            ],
+            "after": [
+              251,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -261,8 +518,161 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "002-D1": {
+      "japanese": "{BARRET}\n「そんなヒマは\n ねえんじゃねえのか?\n ま、おまえの勝手だがな」",
+      "baseline": "{BARRET}\n「그럴 시간이\n 어디 있냐?\n 뭐, 네가 알아서 해라」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN59.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EB E7 DD 5D 99 73 42 7C 41 E7 3F 79 6F 99 17 9F 79 6F 7B 4B AF E7 3F 7D 3D 71 7D 6F 7B FC 31 FA 72 1F 0B 73 DE",
+        "patched_hex": "EB E7 DD 24 FA 9C E4 82 A9 31 E4 30 9B E4 7C 28 AF E7 3F 61 3D AA E4 5A 8C 6C 9B 5C E4 26 6C 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그럴 시간이",
+          " 어디 있냐?",
+          " 뭐, 네가 알아서 해라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2754,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              166,
+              57
+            ],
+            "after": [
+              166,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "{BARRET}\n「そんなヒマは\n ねえんじゃねえのか?\n ま、おまえの勝手だがな」",
+      "baseline": "{BARRET}\n「그럴 시간이\n 어디 있냐?\n 뭐, 네가 알아서 해라」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN59.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EB E7 DD 5D 99 73 42 7C 41 E7 3F 79 6F 99 17 9F 79 6F 7B 4B AF E7 3F 7D 3D 71 7D 6F 7B FC 31 FA 72 1F 0B 73 DE",
+        "patched_hex": "EB E7 DD 24 FA 9C E4 82 A9 31 E4 80 9B E4 7C 28 AF E7 3F 61 3D 2E E4 5A 8C 8E 9B 59 E4 5B 8E 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그럴 시간이",
+          " 어디 있냐?",
+          " 뭐, 네가 알아서 해라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2754,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              166,
+              57
+            ],
+            "after": [
+              166,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "{BARRET}\n「そんなヒマは\n ねえんじゃねえのか?\n ま、おまえの勝手だがな」",
+      "baseline": "{BARRET}\n「그럴 시간이\n 어디 있냐?\n 뭐, 네가 알아서 해라」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN59.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EB E7 DD 5D 99 73 42 7C 41 E7 3F 79 6F 99 17 9F 79 6F 7B 4B AF E7 3F 7D 3D 71 7D 6F 7B FC 31 FA 72 1F 0B 73 DE",
+        "patched_hex": "EB E7 DD 24 FA 9C E4 82 A9 31 E4 80 9B E4 7C 28 AF E7 3F 61 3D 2E E4 5A 8C 8E 9B 59 E4 5B 8E 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그럴 시간이",
+          " 어디 있냐?",
+          " 뭐, 네가 알아서 해라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2754,
+            "id": 0,
+            "before": [
+              10,
+              140,
+              166,
+              57
+            ],
+            "after": [
+              166,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

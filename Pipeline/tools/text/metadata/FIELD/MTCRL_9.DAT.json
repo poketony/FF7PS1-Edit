@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "コレル山・西",
-      "baseline": "코렐산ㆍ서쪽 ",
+      "baseline": "코렐산·서쪽",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "52 8C 8A FA 56 CE FC 15",
-        "patched_hex": "9F FA A1 FB 48 CE 54 FC 12 E4"
+        "patched_hex": "9F FA A1 FB 48 CE 54 FC 12 E4",
+        "rewrite_runs": [
+          "코렐산·서쪽"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{YUFFIE}\n「ヘンだ!!\n やってやるよ!」",
-      "baseline": "{YUFFIE}\n「돌좋것!!\n 있진번있을전!」",
+      "baseline": "{YUFFIE}\n「흥!!\n 해 버릴 테니까!」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 1,
@@ -37,7 +40,64 @@
           3
         ],
         "japanese_hex": "EF E7 DD 46 98 1F AE AE E7 3F 91 9D 65 91 8B 95 AE DE",
-        "patched_hex": "EF E7 DD E5 98 1F AE AE E7 3F 91 9D B1 91 8B 95 AE DE"
+        "patched_hex": "EF E7 DD E5 98 1F AE AE E7 3F 91 9D B1 91 8B 95 AE DE",
+        "rewrite_runs": [
+          "「흥!!",
+          " 해 버릴 테니까!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1654,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              105,
+              57
+            ],
+            "after": [
+              126,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1654,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              105,
+              57
+            ],
+            "after": [
+              126,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1654,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              105,
+              57
+            ],
+            "after": [
+              126,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -47,12 +107,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{BARRET}\n「帰ってきちまったか……」",
-      "baseline": "{BARRET}\n「협진번때뭐알진무들……」",
+      "baseline": "{BARRET}\n「돌아와 버렸구만……」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 2,
@@ -62,7 +122,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD FC 9C 9D 65 4D 61 7D 9D 5F 4B D2 D2 DE",
-        "patched_hex": "EB E7 DD FC 9C 9D B1 4D 61 E1 9D 80 4B D2 D2 DE"
+        "patched_hex": "EB E7 DD FC 9C 9D B1 4D 61 E1 9D 80 4B D2 D2 DE",
+        "rewrite_runs": [
+          "「돌아와 버렸구만……」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -70,12 +133,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{TIFA}\n「すごいながめね。\n すいこまれそう」",
-      "baseline": "{TIFA}\n「만가사소으오다.\n 만사렇알안메부」",
+      "baseline": "{TIFA}\n「굉장한 경치네.\n 빨려 들어갈 것 같아」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 3,
@@ -85,7 +148,64 @@
           3
         ],
         "japanese_hex": "EC E7 DD 59 13 6D 73 0B 83 79 3E E7 3F 59 6D 53 7D 8D 5D 69 DE",
-        "patched_hex": "EC E7 DD 5C 13 6D 73 0B 83 79 3E E7 3F 5C 6D 53 E1 8D 5D 69 DE"
+        "patched_hex": "EC E7 DD 5C 13 6D 73 0B 83 79 3E E7 3F 5C 6D 53 E1 8D 5D 69 DE",
+        "rewrite_runs": [
+          "「굉장한 경치네.",
+          " 빨려 들어갈 것 같아」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1500,
+            "id": 1,
+            "before": [
+              100,
+              160,
+              120,
+              57
+            ],
+            "after": [
+              147,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1500,
+            "id": 1,
+            "before": [
+              100,
+              160,
+              120,
+              57
+            ],
+            "after": [
+              147,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1500,
+            "id": 1,
+            "before": [
+              100,
+              160,
+              120,
+              57
+            ],
+            "after": [
+              147,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -95,12 +215,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{CLOUD}\n「んっ……?\n おまえがなに考えてるのか\n だいたい想像がつくな」",
-      "baseline": "{CLOUD}\n「죠진……?\n 기알내으소던핸내번을의들\n 것사무사첫잡으발래소」",
+      "baseline": "{CLOUD}\n「음……?\n 네가 무슨 생각을 하는지\n 대충 짐작이 가는군」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 4,
@@ -110,7 +230,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD 99 9D D2 D2 AF E7 3F 71 7D 6F 0B 73 75 FC 91 6F 65 8B 7B 4B E7 3F 1F 6D 5F 6D FC 24 FB CB 0B 63 4F 73 DE",
-        "patched_hex": "EA E7 DD 99 9D D2 D2 AF E7 3F 71 E1 6F 0B 73 75 FC 91 6F B1 8B 7B 4B E7 3F 1F 6D 80 6D FC 24 FB CB 0B 63 4F 73 DE"
+        "patched_hex": "EA E7 DD 99 9D D2 D2 AF E7 3F 71 E1 6F 0B 73 75 FC 91 6F B1 8B 7B 4B E7 3F 1F 6D 80 6D FC 24 FB CB 0B 63 4F 73 DE",
+        "rewrite_runs": [
+          "「음……?",
+          " 네가 무슨 생각을 하는지",
+          " 대충 짐작이 가는군」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -122,12 +247,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{CLOUD}\n「こわいか?」",
-      "baseline": "{CLOUD}\n「렇제사들?」",
+      "baseline": "{CLOUD}\n「무서워?」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 5,
@@ -137,7 +262,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 53 97 6D 4B AF DE",
-        "patched_hex": "EA E7 DD 53 56 6D 4B AF DE"
+        "patched_hex": "EA E7 DD 53 56 6D 4B AF DE",
+        "rewrite_runs": [
+          "「무서워?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -145,12 +273,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{TIFA}\n「ほんのちょっとね」",
-      "baseline": "{TIFA}\n「두죠의뭐테진보다」",
+      "baseline": "{TIFA}\n「아주 조금은」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 6,
@@ -160,7 +288,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 49 99 7B 61 A3 9D 67 79 DE",
-        "patched_hex": "EC E7 DD 49 99 7B 61 A3 9D 67 79 DE"
+        "patched_hex": "EC E7 DD 49 99 7B 61 A3 9D 67 79 DE",
+        "rewrite_runs": [
+          "「아주 조금은」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -168,12 +299,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{CLOUD}\n「大丈夫だ」\n   俺が受けとめてやる\n   {TIFA}なら落ちても死なないよ",
-      "baseline": "{CLOUD}\n「객뭣낌것」\n   퀵으촌런보오번있을\n   {TIFA}소원초뭐번요굴소소사전",
+      "baseline": "{CLOUD}\n「괜찮아」\n   내가 받아 줄게\n   {TIFA}라면 떨어져도 안 죽어",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 7,
@@ -183,7 +314,13 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 09 FE 47 FD 21 1F DE E7 3F 3F 3F FC B1 0B FC 29 51 67 83 65 91 8B E7 3F 3F 3F EC 73 87 FC 28 61 65 85 FA 26 73 73 6D 95",
-        "patched_hex": "EA E7 DD FA 09 FE 47 FD 21 1F DE E7 3F 3F 3F FC B1 0B FC 29 51 67 83 B1 91 8B E7 3F 3F 3F EC 73 87 FC 28 61 B1 85 FA 26 73 73 6D 95"
+        "patched_hex": "EA E7 DD FA 09 FE 47 FD 21 1F DE E7 3F 3F 3F FC B1 0B FC 29 51 67 83 B1 91 8B E7 3F 3F 3F EC 73 87 FC 28 61 B1 85 FA 26 73 73 6D 95",
+        "rewrite_runs": [
+          "「괜찮아」",
+          "   내가 받아 줄게",
+          "   ",
+          "라면 떨어져도 안 죽어"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -197,12 +334,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{TIFA}\n「{CLOUD}って誰にでもそういうこと\n 言ってそうだよね」",
-      "baseline": "{TIFA}\n「{CLOUD}진번꼬던금요메부사부렇보\n F진번메부것전」",
+      "baseline": "{TIFA}\n「{CLOUD}는 누구한테나 그런 말을\n 하고 다닐 것 같아」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 8,
@@ -212,7 +349,65 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA 9D 65 FB 94 75 25 85 5D 69 6D 69 53 67 E7 3F FC 58 9D 65 5D 69 1F 95 79 DE",
-        "patched_hex": "EC E7 DD EA 9D B1 FB 94 75 25 85 5D 69 6D 69 53 67 E7 3F FC 58 9D B1 5D 69 1F 95 DE"
+        "patched_hex": "EC E7 DD EA 9D B1 FB 94 75 25 85 5D 69 6D 69 53 67 E7 3F FC 58 9D B1 5D 69 1F 95 DE",
+        "rewrite_runs": [
+          "「",
+          "는 누구한테나 그런 말을",
+          " 하고 다닐 것 같아」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1542,
+            "id": 1,
+            "before": [
+              100,
+              160,
+              230,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1542,
+            "id": 1,
+            "before": [
+              100,
+              160,
+              230,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1542,
+            "id": 1,
+            "before": [
+              100,
+              160,
+              230,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -224,12 +419,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{AERITH}\n「……うん」",
-      "baseline": "{AERITH}\n「……부죠」",
+      "baseline": "{AERITH}\n「……응」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 11,
@@ -239,7 +434,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD D2 D2 69 99 DE",
-        "patched_hex": "ED E7 DD D2 D2 69 99 DE"
+        "patched_hex": "ED E7 DD D2 D2 69 99 DE",
+        "rewrite_runs": [
+          "「……응」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -247,12 +445,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{CLOUD}\n「大丈夫だ」\n   俺が受けとめてやる\n   俺といるほうが危険だ",
-      "baseline": "{CLOUD}\n「객뭣낌것」\n   퀵으촌런보오적있을\n   퀵보사을두부으큰희것",
+      "baseline": "{CLOUD}\n「괜찮아」\n   내가 받아 줄게\n   나랑 있는 게 더 위험해",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 12,
@@ -262,7 +460,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 09 FE 47 FD 21 1F DE E7 3F 3F 3F FC B1 0B FC 29 51 67 83 65 91 8B E7 3F 3F 3F FC B1 67 6D 8B 49 69 0B FC 52 FC B6 1F",
-        "patched_hex": "EA E7 DD FA 09 FE 47 FD 21 1F DE E7 3F 3F 3F FC B1 0B FC 29 51 67 83 65 91 8B E7 3F 3F 3F FC B1 67 6D 8B 49 69 0B FC 52 FC B6 1F"
+        "patched_hex": "EA E7 DD FA 09 FE 47 FD 21 1F DE E7 3F 3F 3F FC B1 0B FC 29 51 67 83 65 91 8B E7 3F 3F 3F FC B1 67 6D 8B 49 69 0B FC 52 FC B6 1F",
+        "rewrite_runs": [
+          "「괜찮아」",
+          "   내가 받아 줄게",
+          "   나랑 있는 게 더 위험해"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1311,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1311,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1311,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              73
+            ],
+            "after": [
+              162,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -274,12 +530,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{AERITH}\n「きゃっ、{CLOUD}。\n たのもしっ!」",
-      "baseline": "{AERITH}\n「때코진,{CLOUD}.\n 노의요쿠진!」",
+      "baseline": "{AERITH}\n「꺄, {CLOUD}.\n 든든하네!」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 13,
@@ -289,7 +545,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD 4D 9F 9D 3D EA 3E E7 3F 5F 7B 85 57 9D AE DE",
-        "patched_hex": "ED E7 DD 4D 9F 9D 3D EA 3E E7 3F 5F 7B 85 57 9D AE DE"
+        "patched_hex": "ED E7 DD 4D 9F 9D 3D EA 3E E7 3F 5F 7B 85 57 9D AE DE",
+        "rewrite_runs": [
+          "「꺄, ",
+          ".",
+          " 든든하네!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -301,12 +562,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{AERITH}\n「それもそうかも……」",
-      "baseline": "{AERITH}\n「메안요메부들요……」",
+      "baseline": "{AERITH}\n「그 말도 맞을지 모르겠네……」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 14,
@@ -316,7 +577,63 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 8D 85 5D 69 4B 85 D2 D2 DE",
-        "patched_hex": "ED E7 DD 5D 8D 85 5D 69 4B 85 D2 D2 DE"
+        "patched_hex": "ED E7 DD 5D 8D 85 5D 69 4B 85 D2 D2 DE",
+        "rewrite_runs": [
+          "「그 말도 맞을지 모르겠네……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1394,
+            "id": 1,
+            "before": [
+              159,
+              160,
+              137,
+              57
+            ],
+            "after": [
+              190,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1394,
+            "id": 1,
+            "before": [
+              159,
+              160,
+              137,
+              57
+            ],
+            "after": [
+              190,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1394,
+            "id": 1,
+            "before": [
+              159,
+              160,
+              137,
+              57
+            ],
+            "after": [
+              190,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -324,12 +641,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{RED XIII}\n「人間とは不思議な生き物だな」",
-      "baseline": "{RED XIII}\n「얻밝보클몸엄갖소경때돕것소」",
+      "baseline": "{RED XIII}\n「인간이란 신기한 생물이군」",
       "seed": {
         "field": "MTCRL_9.DAT",
         "string_id": 15,
@@ -339,7 +656,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD FB 91 FB 1D 67 41 FB 0C FC 8D FC C6 73 FA 15 4D FA 73 1F 73 DE",
-        "patched_hex": "EE E7 DD FB 91 FB 1D 67 41 FB 0C FC 8D FC C6 73 FA 15 4D FA 73 1F 73 DE"
+        "patched_hex": "EE E7 DD FB 91 FB 1D 67 41 FB 0C FC 8D FC C6 73 FA 15 4D FA 73 1F 73 DE",
+        "rewrite_runs": [
+          "「인간이란 신기한 생물이군」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -347,8 +667,95 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "009-D1": {
+      "japanese": "{TIFA}\n「あっ、ひど〜い。\n そんなこと思ってるわけ!」",
+      "baseline": "{TIFA}\n「아, 너무~해.\n 그렇게 생각하는 거야!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTCRL_9.DAT",
+        "string_id": 9,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EC E7 DD 6B 9D 3D 43 27 D1 6D 3E E7 3F 5D 99 73 53 67 FC 8D 9D 65 8B 97 51 AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아, 너무~해.",
+          " 그렇게 생각하는 거야!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D2": {
+      "japanese": "{TIFA}\n「あっ、ひど〜い。\n そんなこと思ってるわけ!」",
+      "baseline": "{TIFA}\n「아, 너무~해.\n 그렇게 생각하는 거야!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTCRL_9.DAT",
+        "string_id": 9,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EC E7 DD 6B 9D 3D 43 27 D1 6D 3E E7 3F 5D 99 73 53 67 FC 8D 9D 65 8B 97 51 AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아, 너무~해.",
+          " 그렇게 생각하는 거야!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D3": {
+      "japanese": "{TIFA}\n「あっ、ひど〜い。\n そんなこと思ってるわけ!」",
+      "baseline": "{TIFA}\n「아, 너무~해.\n 그렇게 생각하는 거야!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTCRL_9.DAT",
+        "string_id": 9,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EC E7 DD 6B 9D 3D 43 27 D1 6D 3E E7 3F 5D 99 73 53 67 FC 8D 9D 65 8B 97 51 AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아, 너무~해.",
+          " 그렇게 생각하는 거야!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

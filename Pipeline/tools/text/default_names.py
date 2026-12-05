@@ -1,12 +1,14 @@
 from hashlib import sha256
 
 from common.disc import Disc, image_path
+from common.paths import EDITED
 from font.name_keyboard import install_name_keyboard
 from font.name_menu import install_name_menu_rendering
 from text import field_edits, review
 from text.ff7tools import ff7text
 
 
+INPUT = "INIT/기본 이름.json"
 MENU_OFFSET = 0x8E34
 NAME_SIZE = 12
 PARTY_OFFSET = 0x10
@@ -28,6 +30,34 @@ INIT = (
 )
 
 
+def default_view():
+    rows = dict.fromkeys((*NAMES, *INIT))
+    return {f"{index:03d}": {"일본어": japanese, "번역문": korean}
+            for index, (japanese, korean) in enumerate(row for row in rows if row[0])}
+
+
+def load(project):
+    from text.workspace import read_view
+
+    path = project / "Pipeline" / EDITED / INPUT
+    reference = default_view()
+    view = read_view(path) if path.is_file() else reference
+    if not isinstance(view, dict) or view.keys() != reference.keys():
+        raise ValueError(f"{path.name}: 기본 이름 ID를 유지하세요")
+    names = {"": ""}
+    for key, original in reference.items():
+        entry = view[key]
+        if not isinstance(entry, dict) or entry.keys() != original.keys() or entry["일본어"] != original["일본어"]:
+            raise ValueError(f"{path.name} [{key}]: 일본어와 원문 구조를 유지하세요")
+        text = entry["번역문"]
+        if (not isinstance(text, str) or not text or text != text.strip() or not text.isprintable()
+                or (len(text) > 5 and text != "레드 XIII")):
+            raise ValueError(f"{path.name} [{key}]: 기본 이름은 최대 5글자입니다")
+        names[entry["일본어"]] = text
+    return tuple((japanese, names[japanese]) for japanese, _ in NAMES), tuple(
+        (japanese, names[japanese]) for japanese, _ in INIT)
+
+
 def official_name(text, codes):
     if text == "레드 XIII":
         # E6 is the game's existing condensed Latin XIII sprite, shown as ⑬ by FF7Tools.
@@ -47,7 +77,10 @@ def patch_slots(base, reference, offset, stride, names, codes):
             raise ValueError(f"default name #{index}: the Japanese name differs")
         if b"\xFF" not in stock:
             raise ValueError(f"default name #{index}: the Korean name lacks an end marker")
-        encoded = official_name(korean, codes) + b"\xFF"
+        try:
+            encoded = official_name(korean, codes) + b"\xFF"
+        except KeyError as exc:
+            raise ValueError(f"default name #{index}: no native glyph for {exc.args[0]!r}") from exc
         if len(encoded) > NAME_SIZE:
             raise ValueError(f"default name #{index}: the Korean name does not fit")
         old_end = stock.index(0xFF) + 1
@@ -74,6 +107,7 @@ def edit_menu(project, number, disc, font):
     window = disc.file("INIT", "WINDOW.BIN")[1]
     verify_roman(window, japanese_window)
     codes, _ = field_edits.native_codes(window, japanese_window, font)
-    renamed = patch_slots(source, reference, MENU_OFFSET, NAME_SIZE, NAMES, codes)
+    names, _ = load(project)
+    renamed = patch_slots(source, reference, MENU_OFFSET, NAME_SIZE, names, codes)
     menu = install_name_menu_rendering(renamed)
     return "MENU", "NAMEMENU.MNU", install_name_keyboard(menu, codes, window, japanese_window)

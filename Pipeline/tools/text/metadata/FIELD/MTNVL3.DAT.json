@@ -4,7 +4,7 @@
   "rows": {
     "002": {
       "japanese": "ニブル山",
-      "baseline": "니블산 ",
+      "baseline": "니블산",
       "seed": {
         "field": "MTNVL3.DAT",
         "string_id": 2,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "74 04 8A FA 56",
-        "patched_hex": "32 52 FB 48 E4"
+        "patched_hex": "32 52 FB 48 E4",
+        "rewrite_runs": [
+          "니블산"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "「俺はだいじょうぶ。\n ガイドさんこそ、気をつけて」",
-      "baseline": "「나는 괜찮아.\n 가이드씨에게나 신경써라」",
+      "baseline": "「난 괜찮아.\n 가이드 씨야말로 조심해」",
       "seed": {
         "field": "MTNVL3.DAT",
         "string_id": 27,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "DD FC B1 41 1F 6D 17 A3 69 05 3E E7 3F 0A 6C 26 55 99 53 5D 3D FA 3A 9B 63 51 65 DE",
-        "patched_hex": "DD 28 31 E4 FA 21 FD 0E 7A 3E E7 3F 13 6C 02 FB 7E 6E 1B 28 E4 77 FA 15 FB 78 A8 DE"
+        "patched_hex": "DD 28 31 E4 FA 21 FD 0E 7A 3E E7 3F 13 6C 02 FB 7E 6E 1B 28 E4 77 FA 15 FB 78 A8 DE",
+        "rewrite_runs": [
+          "「난 괜찮아.",
+          " 가이드 씨야말로 조심해」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "「早く行こうぜ」",
-      "baseline": "「얼른 가자구」",
+      "baseline": "「얼른 가자」",
       "seed": {
         "field": "MTNVL3.DAT",
         "string_id": 28,
@@ -62,7 +69,10 @@
           3
         ],
         "japanese_hex": "DD FC 96 4F FA 7E 53 69 1B DE",
-        "patched_hex": "DD FB 92 FA B9 E4 13 92 22 DE"
+        "patched_hex": "DD FB 92 FA B9 E4 13 92 22 DE",
+        "rewrite_runs": [
+          "「얼른 가자」"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +80,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{TIFA}\n「は、橋が!!」",
-      "baseline": "{TIFA}\n「다,다리가!!」",
+      "baseline": "{TIFA}\n「다, 다리가!!」",
       "seed": {
         "field": "MTNVL3.DAT",
         "string_id": 29,
@@ -85,7 +95,63 @@
           3
         ],
         "japanese_hex": "EC E7 DD 41 3D FE B2 0B AE AE DE",
-        "patched_hex": "EC E7 DD 79 3D 79 88 13 AE AE DE"
+        "patched_hex": "EC E7 DD 79 3D 79 88 13 AE AE DE",
+        "rewrite_runs": [
+          "「다, 다리가!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1898,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              107,
+              41
+            ],
+            "after": [
+              108,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1898,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              107,
+              41
+            ],
+            "after": [
+              108,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1898,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              107,
+              41
+            ],
+            "after": [
+              108,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -93,8 +159,152 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "026-D1": {
+      "japanese": "{TIFA}\n「さ、ここからが大変よ!\n ついて来て!」",
+      "baseline": "{TIFA}\n「자, 여기서부터가 힘들어!\n 따라와!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTNVL3.DAT",
+        "string_id": 26,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EC E7 DD 55 3D 53 53 4B 87 0B FA 09 FA 7A 95 AE E7 3F 63 6D 65 FC 87 65 AE DE",
+        "patched_hex": "EC E7 DD 92 3D 82 71 54 69 D9 E4 6A FC 96 A5 32 E7 3F C4 FB 73 AD E4 FA 85 A8 83 72 85 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「자, 여기서부터가 힘들어!",
+          " 따라와!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1539,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              168,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D2": {
+      "japanese": "{TIFA}\n「さ、ここからが大変よ!\n ついて来て!」",
+      "baseline": "{TIFA}\n「자, 여기서부터가 힘들어!\n 따라와!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTNVL3.DAT",
+        "string_id": 26,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EC E7 DD 55 3D 53 53 4B 87 0B FA 09 FA 7A 95 AE E7 3F 63 6D 65 FC 87 65 AE DE",
+        "patched_hex": "EC E7 DD 92 3D 82 71 54 69 D9 E4 6A FC 96 A5 32 E7 3F C4 FB 73 AD E4 FA 85 A8 83 72 85 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「자, 여기서부터가 힘들어!",
+          " 따라와!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1539,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              168,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D3": {
+      "japanese": "{TIFA}\n「さ、ここからが大変よ!\n ついて来て!」",
+      "baseline": "{TIFA}\n「자, 여기서부터가 힘들어!\n 따라와!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTNVL3.DAT",
+        "string_id": 26,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EC E7 DD 55 3D 53 53 4B 87 0B FA 09 FA 7A 95 AE E7 3F 63 6D 65 FC 87 65 AE DE",
+        "patched_hex": "EC E7 DD 92 3D 82 71 54 69 D9 E4 6A FC 96 A5 32 E7 3F C4 FB 73 AD E4 FA 85 A8 83 72 85 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「자, 여기서부터가 힘들어!",
+          " 따라와!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1539,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              168,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

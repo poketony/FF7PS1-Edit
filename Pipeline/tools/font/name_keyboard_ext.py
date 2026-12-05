@@ -707,7 +707,7 @@ def exit_program(runtime):
     return p.binary(EXIT)
 
 
-def bundle(core, charset, characters, runtime, protected_slots=()):
+def bundle(core, charset, characters, runtime, protected_slots=(), *, unnamed_name=None):
     from font import name_page_cache
     from text import default_names
 
@@ -715,7 +715,9 @@ def bundle(core, charset, characters, runtime, protected_slots=()):
         raise ValueError("the native name-menu main entry differs")
     out = bytearray(LOAD_SIZE)
     out[:len(core)] = core
-    unnamed = default_names.official_name(default_names.INIT[0][1], charset.codes) + b"\xFF"
+    if unnamed_name is None:
+        unnamed_name = default_names.INIT[0][1]
+    unnamed = default_names.official_name(unnamed_name, charset.codes) + b"\xFF"
     programs = [(LOOKUP, lookup_program(), NAME_POLICY), (NAME_POLICY, policy_program(), INSERT),
                 (INSERT, insert_program(), SCAN), (SCAN, scan_program(), DELETE),
                 (DELETE, delete_program(), PAGE_ACTION),

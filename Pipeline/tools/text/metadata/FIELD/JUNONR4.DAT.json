@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "アルジュノン",
-      "baseline": "알 쥬논",
+      "baseline": "알 주논",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "6A 8A 16 A0 7A 98",
-        "patched_hex": "E1 E4 FC 04 FE 08"
+        "patched_hex": "E1 E4 FC 04 FE 08",
+        "rewrite_runs": [
+          "알 주논"
+        ]
       },
       "parts": [
         "",
@@ -20,7 +23,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
@@ -35,7 +38,65 @@
           3
         ],
         "japanese_hex": "DD 5D 8D 9D AE AE E7 3F FE DE D2 D2 AE DE 3F 3F",
-        "patched_hex": "DD 9B 25 AE AE E7 3F FE DE D2 D2 AE DE 3F 3F"
+        "patched_hex": "DD 9B 25 AE AE E7 3F FE DE D2 D2 AE DE 3F 3F",
+        "rewrite_runs": [
+          "「지금!!",
+          " ",
+          "……!」  "
+        ],
+        "window_sizes": [
+          {
+            "offset": 3467,
+            "id": 0,
+            "before": [
+              8,
+              49,
+              85,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3467,
+            "id": 0,
+            "before": [
+              8,
+              49,
+              85,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3467,
+            "id": 0,
+            "before": [
+              8,
+              49,
+              85,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -47,12 +108,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "「いっちゃれ!\n さりげな〜く、{CYAN}【後ろ】{WHITE}から!\n ばれないようにしのびこむのだ!」",
-      "baseline": "「가라!\n 자〜연스럽게,{CYAN}【뒤】{WHITE}에서!\n 들키지않게 껴들어가는 거다!」",
+      "baseline": "「가라!\n 자~연스럽게, {CYAN}【뒤】{WHITE}에서!\n 들키지 않게 끼어드는 거다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 2,
@@ -60,7 +121,14 @@
           1
         ],
         "japanese_hex": "DD 6D 9D 61 9F 8D AE E7 3F 55 89 11 73 D1 4F 3D FE D7 D7 FA 88 8F D8 FE D9 4B 87 AE E7 3F 01 8D 73 6D 95 69 75 57 7B 03 53 81 7B 1F AE DE",
-        "patched_hex": "DD 13 A8 AE E7 3F 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 54 AE E7 3F 4B FC 53 9B 7C 1B E4 FC 86 4B 09 13 31 E4 18 79 AE DE"
+        "patched_hex": "DD 13 A8 AE E7 3F 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 54 AE E7 3F 4B FC 53 9B 7C 1B E4 FC 86 4B 09 13 31 E4 18 79 AE DE",
+        "rewrite_runs": [
+          "「가라!",
+          " 자~연스럽게, ",
+          "【뒤】",
+          "에서!",
+          " 들키지 않게 끼어드는 거다!」"
+        ]
       },
       "parts": [
         "",
@@ -76,12 +144,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "「いいか!\n このパレードは全世界の神羅TVに\n 生中継されておる!」{NEW}\n「ぶさまなかっこうをさらせば\n ジュノン軍隊全体のはじとな〜る。\n そこんとこ、きもにめいじて行動せい!」{NEW}\n「んだば!!\n 自分が合図したら列にしのびこ〜め!」{NEW}\n「さりげな〜く、{CYAN}【後ろ】{WHITE}から!\n 列をみだすな!\n 前からいこうとしてもダ〜メだぞ!」",
-      "baseline": "「제군!\n 이 퍼레이드는 전세계의 신라TV에\n 생중계 중이다!」{NEW}\n「추한 모습을 보인다면\n 쥬논군 전체의 수치가 되〜지.\n 그 점을 명심하고서 행동해라!」{NEW}\n「알겠나!!\n 내가 신호하면 열에 끼어드는 거다!」{NEW}\n「자〜연스럽게,{CYAN}【뒤】{WHITE}에서!\n 열을 흐트리지 마라!\n 앞에서 가는 건 안 된다!」",
+      "baseline": "「잘 들어!\n 이 퍼레이드는 전 세계의 신라TV에\n 생중계되고 있다!」{NEW}\n「볼썽사나운 모습을 보이면\n 주논군 전체의 수치가 된~다.\n 그 점을, 명심하고 행동해라!」{NEW}\n「그럼!!\n 내가 신호하면 대열에 몰래 끼어들어~라!」{NEW}\n「자~연스럽게, {CYAN}【뒤】{WHITE}에서!\n 대열을 흐트러뜨리지 마라!\n 앞쪽에서 들어가려 해도 안~된다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 3,
@@ -89,7 +157,44 @@
           1
         ],
         "japanese_hex": "DD 6D 6D 4B AE E7 3F 53 7B 29 8C D0 26 41 FA 92 FA 58 FC 7A 7B FA 35 FA 62 C7 C9 75 E7 3F FA 15 FB 9F FE 01 55 8D 65 71 8B AE DE E8 DD 05 55 7D 73 4B 9D 53 69 9B 55 87 5B 01 E7 3F 16 A0 7A 98 FB 43 FB B5 FA 92 FA 4F 7B 41 17 67 73 D1 8B 3E E7 3F 5D 53 99 67 53 3D 4D 85 75 83 6D 17 65 FA 7E FA 44 5B 6D AE DE E8 DD 99 1F 01 AE AE E7 3F FA 1F FA 81 0B FA 4E FB 26 57 5F 87 FA 87 75 57 7B 03 53 D1 83 AE DE E8 DD 55 89 11 73 D1 4F 3D FE D7 D7 FA 88 8F D8 FE D9 4B 87 AE E7 3F FA 87 9B 7F 1F 59 73 AE E7 3F FA 83 4B 87 6D 53 69 67 57 65 85 1E D1 82 1F 1D AE DE",
-        "patched_hex": "DD 56 23 AE E7 3F 6C E4 FC 77 DC 6C 02 31 E4 95 72 FA 17 7B E4 77 A8 FA 0D FC 3B 6E E7 3F 2B FA C4 FA 17 E4 FA C4 6C 79 AE DE E8 DD FC 2D A6 E4 5E FC 66 8B E4 67 8F 79 59 E7 3F FC 04 FE 08 23 E4 95 BD 7B E4 BB 9E 13 E4 47 D1 9B 3E E7 3F 24 E4 FB D3 8B E4 FB 08 FB 73 A5 1E 54 E4 2E FA 74 01 A8 AE DE E8 DD E1 1D 28 AE AE E7 3F 6F 13 E4 77 AB A5 59 E4 FB 9C 6E E4 FA 40 09 02 31 E4 18 79 AE DE E8 DD 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 54 AE E7 3F FB 9C 8B E4 FC AF 66 88 9B E4 5A A8 AE E7 3F FB 86 6E 54 E4 13 31 E4 19 E4 8D E4 FB 8B 79 AE DE"
+        "patched_hex": "DD 56 23 AE E7 3F 6C E4 FC 77 DC 6C 02 31 E4 95 72 FA 17 7B E4 77 A8 FA 0D FC 3B 6E E7 3F 2B FA C4 FA 17 E4 FA C4 6C 79 AE DE E8 DD FC 2D A6 E4 5E FC 66 8B E4 67 8F 79 59 E7 3F FC 04 FE 08 23 E4 95 BD 7B E4 BB 9E 13 E4 47 D1 9B 3E E7 3F 24 E4 FB D3 8B E4 FB 08 FB 73 A5 1E 54 E4 2E FA 74 01 A8 AE DE E8 DD E1 1D 28 AE AE E7 3F 6F 13 E4 77 AB A5 59 E4 FB 9C 6E E4 FA 40 09 02 31 E4 18 79 AE DE E8 DD 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 54 AE E7 3F FB 9C 8B E4 FC AF 66 88 9B E4 5A A8 AE E7 3F FB 86 6E 54 E4 13 31 E4 19 E4 8D E4 FB 8B 79 AE DE",
+        "rewrite_runs": [
+          "「잘 들어!",
+          " 이 퍼레이드는 전 세계의 신라TV에",
+          " 생중계되고 있다!」",
+          "「볼썽사나운 모습을 보이면",
+          " 주논군 전체의 수치가 된~다.",
+          " 그 점을, 명심하고 행동해라!」",
+          "「그럼!!",
+          " 내가 신호하면 대열에 몰래 끼어들어~라!」",
+          "「자~연스럽게, ",
+          "【뒤】",
+          "에서!",
+          " 대열을 흐트러뜨리지 마라!",
+          " 앞쪽에서 들어가려 해도 안~된다!」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4121,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              224,
+              57
+            ],
+            "after": [
+              261,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -123,7 +228,7 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
@@ -136,7 +241,11 @@
           1
         ],
         "japanese_hex": "DD 95 57 9D AE AE E7 3F 4B 51 FB BA FD 14 FA 66 AE AE DE",
-        "patched_hex": "DD 98 7A AE AE E7 3F 22 67 E4 FB E4 43 AE AE DE"
+        "patched_hex": "DD 98 7A AE AE E7 3F 22 67 E4 FB E4 43 AE AE DE",
+        "rewrite_runs": [
+          "「좋아!!",
+          " 구보 준비!!」"
+        ]
       },
       "parts": [
         "",
@@ -146,12 +255,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
       "japanese": "「とっつげき〜!!」",
-      "baseline": "「돌격〜!!」",
+      "baseline": "「돌격~!!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 7,
@@ -159,7 +268,10 @@
           1
         ],
         "japanese_hex": "DD 67 9D 63 11 4D D1 AE AE DE",
-        "patched_hex": "DD E5 CA D1 AE AE DE"
+        "patched_hex": "DD E5 CA D1 AE AE DE",
+        "rewrite_runs": [
+          "「돌격~!!」"
+        ]
       },
       "parts": [
         "",
@@ -167,12 +279,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「なにやっちょる!!」",
-      "baseline": "「뭐하는 건가!!」",
+      "baseline": "「뭐 하는 거냐!!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 8,
@@ -182,7 +294,10 @@
           3
         ],
         "japanese_hex": "DD 73 75 91 9D 61 A3 8B AE AE DE",
-        "patched_hex": "DD 61 A5 31 E4 19 13 AE AE DE"
+        "patched_hex": "DD 61 A5 31 E4 19 13 AE AE DE",
+        "rewrite_runs": [
+          "「뭐 하는 거냐!!」"
+        ]
       },
       "parts": [
         "",
@@ -190,12 +305,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D1": {
       "japanese": "\nTV中継視ちょう率     %",
-      "baseline": "\n     TV 시청률     %  ",
+      "baseline": "\nTV 중계 시청률     %",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 9,
@@ -203,7 +318,13 @@
           1
         ],
         "japanese_hex": "E7 C7 C9 FB 9F FE 01 FB 86 61 A3 69 FA 75 3F 3F 3F 3F 3F D3",
-        "patched_hex": "E7 3F 3F 3F 3F 3F FA 0D FC 3B E4 B0 FC 25 FC AB 3F 3F 3F 3F 3F D3 3F 3F"
+        "patched_hex": "E7 3F 3F 3F 3F 3F FA 0D FC 3B E4 B0 FC 25 FC AB 3F 3F 3F 3F 3F D3 3F 3F",
+        "rewrite_runs": [
+          "TV 중계 시청률     %"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "\n",
@@ -213,12 +334,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D1": {
       "japanese": "「まずは、自分がいくであります!\n 新入りさんは、よ〜く見て\n 自分のまねをすればいいでありますよ!」",
-      "baseline": "「제가 먼저 가보겠습니다!\n 신참씨는 잘 보고\n 저의 흉내를 내면 됩니다!」",
+      "baseline": "「우선은, 제가 가겠습니다!\n 신참은, 자~알 보고\n 저를 따라 하시면 됩니다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 10,
@@ -226,7 +347,12 @@
           1
         ],
         "japanese_hex": "DD 7D 19 41 3D FA 1F FA 81 0B 6D 4F 25 6B 89 7D 59 AE E7 3F FB A8 FB 0A 89 55 99 41 3D 95 D1 4F FB CF 65 E7 3F FA 1F FA 81 7B 7D 79 9B 59 8D 01 6D 6D 25 6B 89 7D 59 95 AE DE",
-        "patched_hex": "DD 56 13 E4 FA D0 94 E4 13 67 1D FC 66 32 79 AE E7 3F 77 FC 18 FB 7E 31 E4 FB C9 E4 67 1E E7 3F 94 7B E4 86 6F 0D E4 6F 59 E4 FC CE 32 79 AE DE"
+        "patched_hex": "DD 56 13 E4 FA D0 94 E4 13 67 1D FC 66 32 79 AE E7 3F 77 FC 18 FB 7E 31 E4 FB C9 E4 67 1E E7 3F 94 7B E4 86 6F 0D E4 6F 59 E4 FC CE 32 79 AE DE",
+        "rewrite_runs": [
+          "「우선은, 제가 가겠습니다!",
+          " 신참은, 자~알 보고",
+          " 저를 따라 하시면 됩니다!」"
+        ]
       },
       "parts": [
         "",
@@ -238,12 +364,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D1": {
       "japanese": "「うしろから、サササッと\n パレードのあいてる場所に\n しのびこむであります!」",
-      "baseline": "「뒤에서부터 스슥하고\n 행진의 비어있는 장소에\n 끼어들어가면 됩니다!」",
+      "baseline": "「뒤에서, 잽싸게\n 퍼레이드 대열의 빈자리에\n 몰래 끼어드는 겁니다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 11,
@@ -251,7 +377,31 @@
           1
         ],
         "japanese_hex": "DD 69 57 8F 4B 87 3D 54 54 54 9C 67 E7 3F 29 8C D0 26 7B 6B 6D 65 8B FB 1A FB 1B 75 E7 3F 57 7B 03 53 81 25 6B 89 7D 59 AE DE",
-        "patched_hex": "DD FA 7C 6E 54 69 D9 E4 58 FE 41 A5 1E E7 3F 2E 9D 7B E4 43 09 91 31 E4 93 73 6E E7 3F FA 40 09 4B 09 13 59 E4 FC CE 32 79 AE DE"
+        "patched_hex": "DD FA 7C 6E 54 69 D9 E4 58 FE 41 A5 1E E7 3F 2E 9D 7B E4 43 09 91 31 E4 93 73 6E E7 3F FA 40 09 4B 09 13 59 E4 FC CE 32 79 AE DE",
+        "rewrite_runs": [
+          "「뒤에서, 잽싸게",
+          " 퍼레이드 대열의 빈자리에",
+          " 몰래 끼어드는 겁니다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3147,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -263,12 +413,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012-D1": {
       "japanese": "TV番組プロデューサー\n「なんだったんだ!?\n あの兵士は?」",
-      "baseline": "TV 프로듀서\n「대체 뭐야!?\n 저 병사는?」",
+      "baseline": "TV 프로그램 프로듀서\n「대체 뭐였어!?\n 저 병사는?」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 12,
@@ -276,7 +426,34 @@
           1
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 73 99 1F 9D 5F 99 1F AE AF E7 3F 6B 7B FA CC FC B4 41 AF DE",
-        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 42 BD E4 61 7F AE AF E7 3F 94 E4 FB 2F 6D 31 AF DE"
+        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 42 BD E4 61 7F AE AF E7 3F 94 E4 FB 2F 6D 31 AF DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「대체 뭐였어!?",
+          " 저 병사는?」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2765,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              137,
+              57
+            ],
+            "after": [
+              140,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -290,7 +467,7 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -305,7 +482,14 @@
           3
         ],
         "japanese_hex": "B4 B7 E7 DD 55 6B AF DE",
-        "patched_hex": "B4 B7 E7 DD FA 2D FD 75 85 AF DE"
+        "patched_hex": "B4 B7 E7 DD FA 2D FD 75 85 AF DE",
+        "rewrite_runs": [
+          "AD",
+          "「글쎄요?」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ]
       },
       "parts": [
         "",
@@ -317,12 +501,12 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D1": {
       "japanese": "TV番組プロデューサー\n「数字はあがったのか?」",
-      "baseline": "TV 프로듀서\n「시청률은 어때?」",
+      "baseline": "TV 프로그램 프로듀서\n「시청률은 올랐나?」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 14,
@@ -330,7 +514,14 @@
           1
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD FB 8D FB 50 41 6B 0B 9D 5F 7B 4B AF DE",
-        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD B0 FC 25 FC AB 8A E4 09 4D AF DE"
+        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD B0 FC 25 FC AB 8A E4 09 4D AF DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「시청률은 올랐나?」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "",
@@ -342,12 +533,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D1": {
       "japanese": "AD\n「まずまずです」",
-      "baseline": "AD\n「보통이네요」",
+      "baseline": "AD\n「그런대로 괜찮습니다」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 15,
@@ -355,7 +546,33 @@
           1
         ],
         "japanese_hex": "B4 B7 E7 DD 7D 19 7D 19 25 59 DE",
-        "patched_hex": "B4 B7 E7 DD 67 FC 69 6C AA 85 DE"
+        "patched_hex": "B4 B7 E7 DD 67 FC 69 6C AA 85 DE",
+        "rewrite_runs": [
+          "AD",
+          "「그런대로 괜찮습니다」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2881,
+            "id": 1,
+            "before": [
+              148,
+              100,
+              111,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -367,7 +584,7 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
@@ -382,7 +599,14 @@
           3
         ],
         "japanese_hex": "B4 B7 E7 DD FB 39 FB 6B 25 59 AE AE DE",
-        "patched_hex": "B4 B7 E7 DD FC 2B 1E FB C2 32 79 AE AE DE"
+        "patched_hex": "B4 B7 E7 DD FC 2B 1E FB C2 32 79 AE AE DE",
+        "rewrite_runs": [
+          "AD",
+          "「최고입니다!!」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ]
       },
       "parts": [
         "",
@@ -394,12 +618,12 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "AD\n「ズタボロです!\n ボク…クビですかねえ?」",
-      "baseline": "AD\n「반토막입니다!\n 저…해고입니까?」",
+      "baseline": "AD\n「엉망입니다!\n 저…잘리는 건가요?」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 17,
@@ -409,7 +633,15 @@
           3
         ],
         "japanese_hex": "B4 B7 E7 DD 18 5E 08 8E 25 59 AE E7 3F 08 4E D2 4E 02 25 59 4B 79 6F AF DE",
-        "patched_hex": "B4 B7 E7 DD FB 1B 0F FA C2 FB C2 32 79 AE E7 3F 94 D2 01 1E FB C2 32 27 AF DE"
+        "patched_hex": "B4 B7 E7 DD FB 1B 0F FA C2 FB C2 32 79 AE E7 3F 94 D2 01 1E FB C2 32 27 AF DE",
+        "rewrite_runs": [
+          "AD",
+          "「엉망입니다!",
+          " 저…잘리는 건가요?」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ]
       },
       "parts": [
         "",
@@ -423,12 +655,12 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D1": {
       "japanese": "TV番組プロデューサー\n「そうか」{NEW}\n「あの兵士あてに\n 高級そしなでもおくっとけ」",
-      "baseline": "TV 프로듀서\n「그래?」{NEW}\n「저 병사에게\n 좋은 거라도 주어두라고」",
+      "baseline": "TV 프로그램 프로듀서\n「그런가」{NEW}\n「저 병사한테\n 고급 사은품이라도 보내 둬」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 18,
@@ -436,7 +668,35 @@
           1
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 5D 69 4B DE E8 DD 6B 7B FA CC FC B4 6B 65 75 E7 3F FB 6B FB 6C 5D 57 73 25 85 71 4F 9D 67 51 DE",
-        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 24 4F AF DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 98 8A E4 18 A8 45 E4 9A 09 49 A8 1E DE"
+        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 24 4F AF DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 98 8A E4 18 A8 45 E4 9A 09 49 A8 1E DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「그런가」",
+          "「저 병사한테",
+          " 고급 사은품이라도 보내 둬」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2894,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              165,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -452,12 +712,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D1": {
       "japanese": "TV番組プロデューサー\n「でかした!」{NEW}\n「あの兵士あてに\n こころづけでもおくっとけ」",
-      "baseline": "TV 프로듀서\n「좋아!」{NEW}\n「저 병사에게\n 마음을 담은 걸 주라고!」",
+      "baseline": "TV 프로그램 프로듀서\n「잘했어!」{NEW}\n「저 병사한테\n 사례금이라도 보내 둬」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 19,
@@ -465,7 +725,16 @@
           1
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 25 4B 57 5F AE DE E8 DD 6B 7B FA CC FC B4 6B 65 75 E7 3F 53 53 8F 23 51 25 85 71 4F 9D 67 51 DE",
-        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 98 7A AE DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 5A 8C 8B E4 FA 68 8A E4 1A E4 9A A8 1E AE DE"
+        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 98 7A AE DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 5A 8C 8B E4 FA 68 8A E4 1A E4 9A A8 1E AE DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「잘했어!」",
+          "「저 병사한테",
+          " 사례금이라도 보내 둬」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "",
@@ -481,12 +750,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D1": {
       "japanese": "TV番組プロデューサー\n「なぬ!!\n おまえはクビ〜!!」{NEW}\n「あの兵士には爆弾でも\n おくっとけ〜!」",
-      "baseline": "TV 프로듀서\n「이런!!\n 넌 해고다!!」{NEW}\n「저 병사에겐 폭탄이나\n 주라고!」",
+      "baseline": "TV 프로그램 프로듀서\n「뭐라고!!\n 너는 해고~야!!」{NEW}\n「저 병사한테는 폭탄이라도\n 보내 둬~!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 20,
@@ -494,7 +763,36 @@
           1
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 73 77 AE AE E7 3F 71 7D 6F 41 4E 02 D1 AE AE DE E8 DD 6B 7B FA CC FC B4 75 41 FA 20 FA A7 25 85 E7 3F 71 4F 9D 67 51 D1 AE DE",
-        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 6C 51 AE AE E7 3F FA 4D E4 01 1E 79 AE AE DE E8 DD 94 E4 FB 2F 6D 6E FC BF E4 FC 7F FC 57 6C 28 E7 3F 9A A8 1E AE DE"
+        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 6C 51 AE AE E7 3F FA 4D E4 01 1E 79 AE AE DE E8 DD 94 E4 FB 2F 6D 6E FC BF E4 FC 7F FC 57 6C 28 E7 3F 9A A8 1E AE DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「뭐라고!!",
+          " 너는 해고~야!!」",
+          "「저 병사한테는 폭탄이라도",
+          " 보내 둬~!」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3022,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              148,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -512,12 +810,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "『エーテル』6個手にいれた!",
-      "baseline": "「에텔」6개를 손에 넣었다",
+      "baseline": "『에텔』6개를 손에 넣었다!",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 21,
@@ -527,7 +825,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 39 FE 1F FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 6E FC 64 DE 39 FC C0 0D E4 FB 5A 6E E4 FD 2B 81 79"
+        "patched_hex": "DD 6E FC 64 DE 39 FC C0 0D E4 FB 5A 6E E4 FD 2B 81 79",
+        "rewrite_runs": [
+          "『에텔』6개를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -535,7 +836,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -550,7 +851,63 @@
           3
         ],
         "japanese_hex": "38 33 33 33 0C 8A FA 72 75 6D 8D 5F AE",
-        "patched_hex": "38 33 33 33 FA 31 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "38 33 33 33 FA 31 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "5000길을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2858,
+            "id": 1,
+            "before": [
+              83,
+              10,
+              137,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2858,
+            "id": 1,
+            "before": [
+              83,
+              10,
+              137,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2858,
+            "id": 1,
+            "before": [
+              83,
+              10,
+              137,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -558,12 +915,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D1": {
       "japanese": "『手榴弾』を手にいれた!",
-      "baseline": "「수류탄」을 손에 넣었다!",
+      "baseline": "『수류탄』을 손에 넣었다!",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 23,
@@ -571,7 +928,29 @@
           1
         ],
         "japanese_hex": "B0 FA 72 FA A6 FA A7 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD BB FA B8 FC 57 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD BB FA B8 FC 57 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『수류탄』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3054,
+            "id": 1,
+            "before": [
+              74,
+              10,
+              155,
+              25
+            ],
+            "after": [
+              159,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -579,12 +958,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "『ポーション』6個手にいれた!",
-      "baseline": "「포션」6개를 손에 넣었다!",
+      "baseline": "『포션』6개를 손에 넣었다!",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 24,
@@ -594,7 +973,10 @@
           3
         ],
         "japanese_hex": "B0 31 D0 56 A2 98 B1 39 FE 1F FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 48 FB 58 DE 39 FC C0 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 48 FB 58 DE 39 FC C0 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『포션』6개를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -602,12 +984,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D1": {
       "japanese": "TV番組プロデューサー\n「そうか」{NEW}\n「あの兵士あてに\n そしなでもおくっとけ」",
-      "baseline": "TV 프로듀서\n「그래」{NEW}\n「저 병사에게 소정의 \n 상품이라도 주라고」",
+      "baseline": "TV 프로그램 프로듀서\n「그런가」{NEW}\n「저 병사한테\n 사은품이라도 보내 둬」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 25,
@@ -615,7 +997,16 @@
           1
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 5D 69 4B DE E8 DD 6B 7B FA CC FC B4 6B 65 75 E7 3F 5D 57 73 25 85 71 4F 9D 67 51 DE",
-        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 24 4F DE E8 DD 94 E4 FB 2F 6D 6E 1B E4 73 96 7B E4 E7 3F 0A FC 85 6C A8 45 E4 9A A8 1E DE"
+        "patched_hex": "FA 0D FC 3B E4 A4 8E FA 7D 54 E7 DD 24 4F DE E8 DD 94 E4 FB 2F 6D 6E 1B E4 73 96 7B E4 E7 3F 0A FC 85 6C A8 45 E4 9A A8 1E DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「그런가」",
+          "「저 병사한테",
+          " 사은품이라도 보내 둬」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "",
@@ -631,12 +1022,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026-D1": {
       "japanese": "AD\n「まあそこそこってとこです」",
-      "baseline": "AD\n「뭐,그저그렇네요」",
+      "baseline": "AD\n「뭐 그럭저럭입니다」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 26,
@@ -644,7 +1035,14 @@
           1
         ],
         "japanese_hex": "B4 B7 E7 DD 7D 6B 5D 53 5D 53 9D 65 67 53 25 59 DE",
-        "patched_hex": "B4 B7 E7 DD 61 3D 24 94 24 53 AA 85 DE"
+        "patched_hex": "B4 B7 E7 DD 61 3D 24 94 24 53 AA 85 DE",
+        "rewrite_runs": [
+          "AD",
+          "「뭐 그럭저럭입니다」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ]
       },
       "parts": [
         "",
@@ -656,12 +1054,12 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "アルジュノン",
-      "baseline": "플 쥬논 ",
+      "baseline": "알 주논",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 0,
@@ -670,7 +1068,10 @@
           3
         ],
         "japanese_hex": "6A 8A 16 A0 7A 98",
-        "patched_hex": "7D E4 FC 04 FE 08 E4"
+        "patched_hex": "7D E4 FC 04 FE 08 E4",
+        "rewrite_runs": [
+          "알 주논"
+        ]
       },
       "parts": [
         "",
@@ -678,12 +1079,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "「いっちゃれ!\n さりげな〜く、{CYAN}【後ろ】{WHITE}から!\n ばれないようにしのびこむのだ!」",
-      "baseline": "「가라!\n 자〜연스럽게,{CYAN}【뒤】{WHITE}에려!\n 들키지않게 껴들어가는 거다!」",
+      "baseline": "「가라!\n 자~연스럽게, {CYAN}【뒤】{WHITE}에서!\n 들키지 않게 끼어드는 거다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 2,
@@ -692,7 +1093,14 @@
           3
         ],
         "japanese_hex": "DD 6D 9D 61 9F 8D AE E7 3F 55 89 11 73 D1 4F 3D FE D7 D7 FA 88 8F D8 FE D9 4B 87 AE E7 3F 01 8D 73 6D 95 69 75 57 7B 03 53 81 7B 1F AE DE",
-        "patched_hex": "DD 13 A8 AE E7 3F 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 70 AE E7 3F 4B FC 53 9B 7C 1B E4 FC 86 4B 09 13 31 E4 18 79 AE DE"
+        "patched_hex": "DD 13 A8 AE E7 3F 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 70 AE E7 3F 4B FC 53 9B 7C 1B E4 FC 86 4B 09 13 31 E4 18 79 AE DE",
+        "rewrite_runs": [
+          "「가라!",
+          " 자~연스럽게, ",
+          "【뒤】",
+          "에서!",
+          " 들키지 않게 끼어드는 거다!」"
+        ]
       },
       "parts": [
         "",
@@ -708,12 +1116,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "「いいか!\n このパレードは全世界の神羅TVに\n 生中継されておる!」{NEW}\n「ぶさまなかっこうをさらせば\n ジュノン軍隊全体のはじとな〜る。\n そこんとこ、きもにめいじて行動せい!」{NEW}\n「んだば!!\n 自分が合図したら列にしのびこ〜め!」{NEW}\n「さりげな〜く、{CYAN}【後ろ】{WHITE}から!\n 列をみだすな!\n 前からいこうとしてもダ〜メだぞ!」",
-      "baseline": "「르군!\n 로 퍼레로드는 전세계의 신라암침에\n 생중계 중로다!」{NEW}\n「추한 모습을 보인다만\n 쥬논군 전체의 H치가 되〜지.\n 그 점을 명심하고려 네동해라!」{NEW}\n「플겠나!!\n 내가 신호하만 열에 끼어드는 거다!」{NEW}\n「자〜연스럽게,{CYAN}【뒤】{WHITE}에려!\n 열을 흐트리지 마라!\n 앞에려 가는 건 안 된다!」",
+      "baseline": "「잘 들어!\n 이 퍼레이드는 전 세계의 신라TV에\n 생중계되고 있다!」{NEW}\n「볼썽사나운 모습을 보이면\n 주논군 전체의 수치가 된~다.\n 그 점을, 명심하고 행동해라!」{NEW}\n「그럼!!\n 내가 신호하면 대열에 몰래 끼어들어~라!」{NEW}\n「자~연스럽게, {CYAN}【뒤】{WHITE}에서!\n 대열을 흐트러뜨리지 마라!\n 앞쪽에서 들어가려 해도 안~된다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 3,
@@ -722,7 +1130,61 @@
           3
         ],
         "japanese_hex": "DD 6D 6D 4B AE E7 3F 53 7B 29 8C D0 26 41 FA 92 FA 58 FC 7A 7B FA 35 FA 62 C7 C9 75 E7 3F FA 15 FB 9F FE 01 55 8D 65 71 8B AE DE E8 DD 05 55 7D 73 4B 9D 53 69 9B 55 87 5B 01 E7 3F 16 A0 7A 98 FB 43 FB B5 FA 92 FA 4F 7B 41 17 67 73 D1 8B 3E E7 3F 5D 53 99 67 53 3D 4D 85 75 83 6D 17 65 FA 7E FA 44 5B 6D AE DE E8 DD 99 1F 01 AE AE E7 3F FA 1F FA 81 0B FA 4E FB 26 57 5F 87 FA 87 75 57 7B 03 53 D1 83 AE DE E8 DD 55 89 11 73 D1 4F 3D FE D7 D7 FA 88 8F D8 FE D9 4B 87 AE E7 3F FA 87 9B 7F 1F 59 73 AE E7 3F FA 83 4B 87 6D 53 69 67 57 65 85 1E D1 82 1F 1D AE DE",
-        "patched_hex": "DD 97 23 AE E7 3F 8E E4 FC 77 DC 8E 02 31 E4 95 72 FA 17 7B E4 77 A8 C7 C9 6E E7 3F 2B FA C4 FA 17 E4 FA C4 8E 79 AE DE E8 DD FC 2D A6 E4 5E FC 66 8B E4 67 8F 79 5C E7 3F FC 04 FE 08 23 E4 95 BD 7B E4 DA 9E 13 E4 47 D1 9B 3E E7 3F 24 E4 FB D3 8B E4 FB 08 FB 73 A5 1E 70 E4 AA FA 74 01 A8 AE DE E8 DD 7D 1D 28 AE AE E7 3F 6F 13 E4 77 AB A5 5C E4 FB 9C 6E E4 FA 40 09 02 31 E4 18 79 AE DE E8 DD 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 70 AE E7 3F FB 9C 8B E4 FC AF 66 88 9B E4 5A A8 AE E7 3F FB 86 6E 70 E4 13 31 E4 19 E4 8D E4 FB 8B 79 AE DE"
+        "patched_hex": "DD 97 23 AE E7 3F 8E E4 FC 77 DC 8E 02 31 E4 95 72 FA 17 7B E4 77 A8 C7 C9 6E E7 3F 2B FA C4 FA 17 E4 FA C4 8E 79 AE DE E8 DD FC 2D A6 E4 5E FC 66 8B E4 67 8F 79 5C E7 3F FC 04 FE 08 23 E4 95 BD 7B E4 DA 9E 13 E4 47 D1 9B 3E E7 3F 24 E4 FB D3 8B E4 FB 08 FB 73 A5 1E 70 E4 AA FA 74 01 A8 AE DE E8 DD 7D 1D 28 AE AE E7 3F 6F 13 E4 77 AB A5 5C E4 FB 9C 6E E4 FA 40 09 02 31 E4 18 79 AE DE E8 DD 92 D1 CB 58 FA 9D 1B 3D FE D7 FD CB FA 7C FD CC FE D9 6E 70 AE E7 3F FB 9C 8B E4 FC AF 66 88 9B E4 5A A8 AE E7 3F FB 86 6E 70 E4 13 31 E4 19 E4 8D E4 FB 8B 79 AE DE",
+        "rewrite_runs": [
+          "「잘 들어!",
+          " 이 퍼레이드는 전 세계의 신라TV에",
+          " 생중계되고 있다!」",
+          "「볼썽사나운 모습을 보이면",
+          " 주논군 전체의 수치가 된~다.",
+          " 그 점을, 명심하고 행동해라!」",
+          "「그럼!!",
+          " 내가 신호하면 대열에 몰래 끼어들어~라!」",
+          "「자~연스럽게, ",
+          "【뒤】",
+          "에서!",
+          " 대열을 흐트러뜨리지 마라!",
+          " 앞쪽에서 들어가려 해도 안~된다!」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4121,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              224,
+              57
+            ],
+            "after": [
+              261,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4121,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              224,
+              57
+            ],
+            "after": [
+              261,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -756,12 +1218,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "「よしっ!!\n かけ足準備!!」",
-      "baseline": "「좋아!!\n 구보 준이!!」",
+      "baseline": "「좋아!!\n 구보 준비!!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 4,
@@ -770,7 +1232,11 @@
           3
         ],
         "japanese_hex": "DD 95 57 9D AE AE E7 3F 4B 51 FB BA FD 14 FA 66 AE AE DE",
-        "patched_hex": "DD 98 7A AE AE E7 3F 22 67 E4 FB E4 6C AE AE DE"
+        "patched_hex": "DD 98 7A AE AE E7 3F 22 67 E4 FB E4 6C AE AE DE",
+        "rewrite_runs": [
+          "「좋아!!",
+          " 구보 준비!!」"
+        ]
       },
       "parts": [
         "",
@@ -780,12 +1246,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
       "japanese": "「とっつげき〜!!」",
-      "baseline": "「헤격〜!!」",
+      "baseline": "「돌격~!!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 7,
@@ -794,7 +1260,10 @@
           3
         ],
         "japanese_hex": "DD 67 9D 63 11 4D D1 AE AE DE",
-        "patched_hex": "DD 46 CA D1 AE AE DE"
+        "patched_hex": "DD 46 CA D1 AE AE DE",
+        "rewrite_runs": [
+          "「돌격~!!」"
+        ]
       },
       "parts": [
         "",
@@ -802,12 +1271,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D2-3": {
       "japanese": "\nTV中継視ちょう率     %",
-      "baseline": "\n     암침 시청률     %  ",
+      "baseline": "\nTV 중계 시청률     %",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 9,
@@ -816,7 +1285,13 @@
           3
         ],
         "japanese_hex": "E7 C7 C9 FB 9F FE 01 FB 86 61 A3 69 FA 75 3F 3F 3F 3F 3F D3",
-        "patched_hex": "E7 3F 3F 3F 3F 3F C7 C9 E4 B0 FC 25 FC AB 3F 3F 3F 3F 3F D3 3F 3F"
+        "patched_hex": "E7 3F 3F 3F 3F 3F C7 C9 E4 B0 FC 25 FC AB 3F 3F 3F 3F 3F D3 3F 3F",
+        "rewrite_runs": [
+          "TV 중계 시청률     %"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "\n",
@@ -826,12 +1301,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D2-3": {
       "japanese": "「まずは、自分がいくであります!\n 新入りさんは、よ〜く見て\n 自分のまねをすればいいでありますよ!」",
-      "baseline": "「르가 먼저 가보겠습니다!\n 신참씨는 잘 보고\n 저의 흉내를 내만 됩니다!」",
+      "baseline": "「우선은, 제가 가겠습니다!\n 신참은, 자~알 보고\n 저를 따라 하시면 됩니다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 10,
@@ -840,7 +1315,12 @@
           3
         ],
         "japanese_hex": "DD 7D 19 41 3D FA 1F FA 81 0B 6D 4F 25 6B 89 7D 59 AE E7 3F FB A8 FB 0A 89 55 99 41 3D 95 D1 4F FB CF 65 E7 3F FA 1F FA 81 7B 7D 79 9B 59 8D 01 6D 6D 25 6B 89 7D 59 95 AE DE",
-        "patched_hex": "DD 97 13 E4 FA D0 94 E4 13 67 1D FC 66 32 79 AE E7 3F 77 FC 18 FB 7E 31 E4 FB C9 E4 67 1E E7 3F 94 7B E4 86 6F 0D E4 6F 5C E4 FC CE 32 79 AE DE"
+        "patched_hex": "DD 97 13 E4 FA D0 94 E4 13 67 1D FC 66 32 79 AE E7 3F 77 FC 18 FB 7E 31 E4 FB C9 E4 67 1E E7 3F 94 7B E4 86 6F 0D E4 6F 5C E4 FC CE 32 79 AE DE",
+        "rewrite_runs": [
+          "「우선은, 제가 가겠습니다!",
+          " 신참은, 자~알 보고",
+          " 저를 따라 하시면 됩니다!」"
+        ]
       },
       "parts": [
         "",
@@ -852,12 +1332,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D2-3": {
       "japanese": "「うしろから、サササッと\n パレードのあいてる場所に\n しのびこむであります!」",
-      "baseline": "「뒤에려부터 스슥하고\n 네진의 이어있는 장소에\n 끼어들어가만 됩니다!」",
+      "baseline": "「뒤에서, 잽싸게\n 퍼레이드 대열의 빈자리에\n 몰래 끼어드는 겁니다!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 11,
@@ -866,7 +1346,48 @@
           3
         ],
         "japanese_hex": "DD 69 57 8F 4B 87 3D 54 54 54 9C 67 E7 3F 29 8C D0 26 7B 6B 6D 65 8B FB 1A FB 1B 75 E7 3F 57 7B 03 53 81 25 6B 89 7D 59 AE DE",
-        "patched_hex": "DD FA 7C 6E 70 69 D9 E4 58 FE 41 A5 1E E7 3F AA 9D 7B E4 6C 09 91 31 E4 93 73 6E E7 3F FA 40 09 4B 09 13 5C E4 FC CE 32 79 AE DE"
+        "patched_hex": "DD FA 7C 6E 70 69 D9 E4 58 FE 41 A5 1E E7 3F AA 9D 7B E4 6C 09 91 31 E4 93 73 6E E7 3F FA 40 09 4B 09 13 5C E4 FC CE 32 79 AE DE",
+        "rewrite_runs": [
+          "「뒤에서, 잽싸게",
+          " 퍼레이드 대열의 빈자리에",
+          " 몰래 끼어드는 겁니다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3147,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3147,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              169,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -878,12 +1399,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012-D2-3": {
       "japanese": "TV番組プロデューサー\n「なんだったんだ!?\n あの兵士は?」",
-      "baseline": "암침 프더듀려\n「대체 뭐야!?\n 저 병사는?」",
+      "baseline": "TV 프로그램 프로듀서\n「대체 뭐였어!?\n 저 병사는?」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 12,
@@ -892,7 +1413,51 @@
           3
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 73 99 1F 9D 5F 99 1F AE AF E7 3F 6B 7B FA CC FC B4 41 AF DE",
-        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 42 BD E4 61 7F AE AF E7 3F 94 E4 FB 2F 6D 31 AF DE"
+        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 42 BD E4 61 7F AE AF E7 3F 94 E4 FB 2F 6D 31 AF DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「대체 뭐였어!?",
+          " 저 병사는?」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2765,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              137,
+              57
+            ],
+            "after": [
+              140,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2765,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              137,
+              57
+            ],
+            "after": [
+              140,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -906,12 +1471,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D2-3": {
       "japanese": "TV番組プロデューサー\n「数字はあがったのか?」",
-      "baseline": "암침 프더듀려\n「시청률은 어때?」",
+      "baseline": "TV 프로그램 프로듀서\n「시청률은 올랐나?」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 14,
@@ -920,7 +1485,14 @@
           3
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD FB 8D FB 50 41 6B 0B 9D 5F 7B 4B AF DE",
-        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD B0 FC 25 FC AB 8A E4 09 4D AF DE"
+        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD B0 FC 25 FC AB 8A E4 09 4D AF DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「시청률은 올랐나?」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "",
@@ -932,12 +1504,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D2-3": {
       "japanese": "AD\n「まずまずです」",
-      "baseline": "AD\n「보통로행요」",
+      "baseline": "AD\n「그런대로 괜찮습니다」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 15,
@@ -946,7 +1518,50 @@
           3
         ],
         "japanese_hex": "B4 B7 E7 DD 7D 19 7D 19 25 59 DE",
-        "patched_hex": "B4 B7 E7 DD 67 FC 69 8E 2E 85 DE"
+        "patched_hex": "B4 B7 E7 DD 67 FC 69 8E 2E 85 DE",
+        "rewrite_runs": [
+          "AD",
+          "「그런대로 괜찮습니다」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2881,
+            "id": 1,
+            "before": [
+              148,
+              100,
+              111,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2881,
+            "id": 1,
+            "before": [
+              148,
+              100,
+              111,
+              41
+            ],
+            "after": [
+              146,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -958,12 +1573,12 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D2-3": {
       "japanese": "TV番組プロデューサー\n「そうか」{NEW}\n「あの兵士あてに\n 高級そしなでもおくっとけ」",
-      "baseline": "암침 프더듀려\n「그래?」{NEW}\n「저 병사에게\n 좋은 거라도 주어두라고」",
+      "baseline": "TV 프로그램 프로듀서\n「그런가」{NEW}\n「저 병사한테\n 고급 사은품이라도 보내 둬」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 18,
@@ -972,7 +1587,52 @@
           3
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 5D 69 4B DE E8 DD 6B 7B FA CC FC B4 6B 65 75 E7 3F FB 6B FB 6C 5D 57 73 25 85 71 4F 9D 67 51 DE",
-        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 24 4F AF DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 98 8A E4 18 A8 45 E4 9A 09 49 A8 1E DE"
+        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 24 4F AF DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 98 8A E4 18 A8 45 E4 9A 09 49 A8 1E DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「그런가」",
+          "「저 병사한테",
+          " 고급 사은품이라도 보내 둬」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2894,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              165,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2894,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              165,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -988,12 +1648,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D2-3": {
       "japanese": "TV番組プロデューサー\n「でかした!」{NEW}\n「あの兵士あてに\n こころづけでもおくっとけ」",
-      "baseline": "암침 프더듀려\n「좋아!」{NEW}\n「저 병사에게\n 마음을 담은 걸 주라고!」",
+      "baseline": "TV 프로그램 프로듀서\n「잘했어!」{NEW}\n「저 병사한테\n 사례금이라도 보내 둬」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 19,
@@ -1002,7 +1662,16 @@
           3
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 25 4B 57 5F AE DE E8 DD 6B 7B FA CC FC B4 6B 65 75 E7 3F 53 53 8F 23 51 25 85 71 4F 9D 67 51 DE",
-        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 98 7A AE DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 5A 8C 8B E4 FA 68 8A E4 1A E4 9A A8 1E AE DE"
+        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 98 7A AE DE E8 DD 94 E4 FB 2F 6D 6E 1B E7 3F 5A 8C 8B E4 FA 68 8A E4 1A E4 9A A8 1E AE DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「잘했어!」",
+          "「저 병사한테",
+          " 사례금이라도 보내 둬」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "",
@@ -1018,12 +1687,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D2-3": {
       "japanese": "TV番組プロデューサー\n「なぬ!!\n おまえはクビ〜!!」{NEW}\n「あの兵士には爆弾でも\n おくっとけ〜!」",
-      "baseline": "암침 프더듀려\n「로런!!\n 넌 해고다!!」{NEW}\n「저 병사에M 폭탄로나\n 주라고!」",
+      "baseline": "TV 프로그램 프로듀서\n「뭐라고!!\n 너는 해고~야!!」{NEW}\n「저 병사한테는 폭탄이라도\n 보내 둬~!」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 20,
@@ -1032,7 +1701,53 @@
           3
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 73 77 AE AE E7 3F 71 7D 6F 41 4E 02 D1 AE AE DE E8 DD 6B 7B FA CC FC B4 75 41 FA 20 FA A7 25 85 E7 3F 71 4F 9D 67 51 D1 AE DE",
-        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 8E 51 AE AE E7 3F FA 4D E4 01 1E 79 AE AE DE E8 DD 94 E4 FB 2F 6D 6E 1C E4 FC 7F FC 57 8E 28 E7 3F 9A A8 1E AE DE"
+        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 8E 51 AE AE E7 3F FA 4D E4 01 1E 79 AE AE DE E8 DD 94 E4 FB 2F 6D 6E 1C E4 FC 7F FC 57 8E 28 E7 3F 9A A8 1E AE DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「뭐라고!!",
+          " 너는 해고~야!!」",
+          "「저 병사한테는 폭탄이라도",
+          " 보내 둬~!」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3022,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              148,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3022,
+            "id": 1,
+            "before": [
+              28,
+              59,
+              148,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1050,12 +1765,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D2-3": {
       "japanese": "『手榴弾』を手にいれた!",
-      "baseline": "「H류탄」을 손에 넣었다!",
+      "baseline": "『수류탄』을 손에 넣었다!",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 23,
@@ -1064,7 +1779,46 @@
           3
         ],
         "japanese_hex": "B0 FA 72 FA A6 FA A7 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD DA FA B8 FC 57 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD DA FA B8 FC 57 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『수류탄』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3054,
+            "id": 1,
+            "before": [
+              74,
+              10,
+              155,
+              25
+            ],
+            "after": [
+              159,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3054,
+            "id": 1,
+            "before": [
+              74,
+              10,
+              155,
+              25
+            ],
+            "after": [
+              159,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1072,12 +1826,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D2-3": {
       "japanese": "TV番組プロデューサー\n「そうか」{NEW}\n「あの兵士あてに\n そしなでもおくっとけ」",
-      "baseline": "암침 프더듀려\n「그래」{NEW}\n「저 병사에게 소정의 \n 상품로라도 주라고」",
+      "baseline": "TV 프로그램 프로듀서\n「그런가」{NEW}\n「저 병사한테\n 사은품이라도 보내 둬」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 25,
@@ -1086,7 +1840,16 @@
           3
         ],
         "japanese_hex": "C7 C9 FC 05 FC 2A 2D 8E 24 A0 D0 54 D0 E7 DD 5D 69 4B DE E8 DD 6B 7B FA CC FC B4 6B 65 75 E7 3F 5D 57 73 25 85 71 4F 9D 67 51 DE",
-        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 24 4F DE E8 DD 94 E4 FB 2F 6D 6E 1B E4 73 96 7B E4 E7 3F 0A FC 85 8E A8 45 E4 9A A8 1E DE"
+        "patched_hex": "C7 C9 E4 A4 55 FA 7D 70 E7 DD 24 4F DE E8 DD 94 E4 FB 2F 6D 6E 1B E4 73 96 7B E4 E7 3F 0A FC 85 8E A8 45 E4 9A A8 1E DE",
+        "rewrite_runs": [
+          "TV 프로그램 프로듀서",
+          "「그런가」",
+          "「저 병사한테",
+          " 사은품이라도 보내 둬」"
+        ],
+        "preserve_latin": [
+          "TV"
+        ]
       },
       "parts": [
         "",
@@ -1102,12 +1865,12 @@
       "latin": [
         "TV"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026-D2-3": {
       "japanese": "AD\n「まあそこそこってとこです」",
-      "baseline": "AD\n「뭐,그저그렇행요」",
+      "baseline": "AD\n「뭐 그럭저럭입니다」",
       "seed": {
         "field": "JUNONR4.DAT",
         "string_id": 26,
@@ -1116,7 +1879,14 @@
           3
         ],
         "japanese_hex": "B4 B7 E7 DD 7D 6B 5D 53 5D 53 9D 65 67 53 25 59 DE",
-        "patched_hex": "B4 B7 E7 DD 61 3D 24 94 24 53 2E 85 DE"
+        "patched_hex": "B4 B7 E7 DD 61 3D 24 94 24 53 2E 85 DE",
+        "rewrite_runs": [
+          "AD",
+          "「뭐 그럭저럭입니다」"
+        ],
+        "preserve_latin": [
+          "AD"
+        ]
       },
       "parts": [
         "",
@@ -1128,8 +1898,296 @@
       "latin": [
         "AD"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "005-D1": {
+      "japanese": "「こりゃ!!\n 逃げようとすな!」",
+      "baseline": "「이봐!!\n 도망치려 하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNONR4.DAT",
+        "string_id": 5,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 89 9F AE AE E7 3F FB 84 11 95 69 67 59 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F 45 FA C6 9E 70 E4 A5 9B 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 도망치려 하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4240,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              142,
+              41
+            ],
+            "after": [
+              151,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "「こりゃ!!\n 逃げようとすな!」",
+      "baseline": "「이봐!!\n 도망치려 하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNONR4.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 89 9F AE AE E7 3F FB 84 11 95 69 67 59 73 AE DE",
+        "patched_hex": "DD 8E FE 5B AE AE E7 3F 45 FA C6 9E 54 E4 A5 9B 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 도망치려 하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4240,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              142,
+              41
+            ],
+            "after": [
+              151,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "「こりゃ!!\n 逃げようとすな!」",
+      "baseline": "「이봐!!\n 도망치려 하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNONR4.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 89 9F AE AE E7 3F FB 84 11 95 69 67 59 73 AE DE",
+        "patched_hex": "DD 8E FE 5B AE AE E7 3F 45 FA C6 9E 54 E4 A5 9B 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 도망치려 하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4240,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              142,
+              41
+            ],
+            "after": [
+              151,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D1": {
+      "japanese": "「こりゃ!!\n 楽しようとすな!」",
+      "baseline": "「이봐!!\n 꾀부리려 하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNONR4.DAT",
+        "string_id": 6,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 89 9F AE AE E7 3F FB 38 57 95 69 67 59 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F 5F 31 E4 1B E4 7A 32 79 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 꾀부리려 하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4213,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              139,
+              41
+            ],
+            "after": [
+              151,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D2": {
+      "japanese": "「こりゃ!!\n 楽しようとすな!」",
+      "baseline": "「이봐!!\n 꾀부리려 하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNONR4.DAT",
+        "string_id": 6,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 89 9F AE AE E7 3F FB 38 57 95 69 67 59 73 AE DE",
+        "patched_hex": "DD 8E FE 5B AE AE E7 3F 30 31 E4 1B E4 7A 32 79 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 꾀부리려 하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4213,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              139,
+              41
+            ],
+            "after": [
+              151,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D3": {
+      "japanese": "「こりゃ!!\n 楽しようとすな!」",
+      "baseline": "「이봐!!\n 꾀부리려 하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNONR4.DAT",
+        "string_id": 6,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 89 9F AE AE E7 3F FB 38 57 95 69 67 59 73 AE DE",
+        "patched_hex": "DD 8E FE 5B AE AE E7 3F 30 31 E4 1B E4 7A 32 79 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 꾀부리려 하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4213,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              139,
+              41
+            ],
+            "after": [
+              151,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -4,7 +4,7 @@
   "rows": {
     "002": {
       "japanese": "「ジィちゃんったら久しぶりに\n 機関車を見てはしゃいじゃって」",
-      "baseline": "「할아버지도 참, 오랜만에\n 기관차를 보시곤 들뜨셔서」",
+      "baseline": "「할아버지도 참 오랜만에\n 기관차를 보시고는 신이 나셔서」",
       "seed": {
         "field": "NCOIN1.DAT",
         "string_id": 2,
@@ -14,7 +14,64 @@
           3
         ],
         "japanese_hex": "DD 16 A6 61 9F 99 9D 5F 87 FC 22 57 05 89 75 E7 3F FB A4 FC B7 FB 52 9B FB CF 65 41 57 9F 6D 17 9F 9D 65 DE",
-        "patched_hex": "DD 04 7A 40 9B 45 E4 FC 18 3D E4 83 FA 71 5C 6E E7 3F 71 21 FC 13 0D E4 67 B0 FA 19 E4 4B FD 48 FB 57 54 DE"
+        "patched_hex": "DD 04 7A 40 9B 45 E4 FC 18 3D E4 83 FA 71 5C 6E E7 3F 71 21 FC 13 0D E4 67 B0 FA 19 E4 4B FD 48 FB 57 54 DE",
+        "rewrite_runs": [
+          "「할아버지도 참 오랜만에",
+          " 기관차를 보시고는 신이 나셔서」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 938,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              186,
+              41
+            ],
+            "after": [
+              207,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 938,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              186,
+              41
+            ],
+            "after": [
+              207,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 938,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              186,
+              41
+            ],
+            "after": [
+              207,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -24,12 +81,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「ここにいるかぎり、ジィちゃんは\n 機関車のことを忘れられないみたいね」{NEW}\n「{CYAN}【南の島ミディール】{WHITE}にでも引っ越して\n 気分をかえてみようかしら」",
-      "baseline": "「여기 계시는 한,할아버진\n 기관차를 잊으실 수 없으실 거야」{NEW}\n「{CYAN}【남쪽 섬 미딜】{WHITE}에라도 이사를\n 해드려야 되겠는걸」",
+      "baseline": "「여기 있는 한, 할아버지는\n 기관차를 잊지 못하실 것 같아」{NEW}\n「{CYAN}【남쪽 섬 미딜】{WHITE}로 이사라도 가서\n 기분 전환을 해 볼까」",
       "seed": {
         "field": "NCOIN1.DAT",
         "string_id": 3,
@@ -39,7 +96,15 @@
           3
         ],
         "japanese_hex": "DD 53 53 75 6D 8B 4B 0D 89 3D 16 A6 61 9F 99 41 E7 3F FB A4 FC B7 FB 52 7B 53 67 9B FC 08 8D 87 8D 73 6D 7F 5F 6D 79 DE E8 DD FE D7 D7 FA B2 7B FE 08 7E 24 A6 D0 8A D8 FE D9 75 25 85 FC 33 9D FE 34 57 65 E7 3F FA 3A FA 81 9B 4B 6F 65 7F 95 69 4B 57 87 DE",
-        "patched_hex": "DD 82 71 E4 FA 17 B0 31 E4 A6 3D 04 7A 40 9D E7 3F 71 21 FC 13 0D E4 FB C5 0B 78 E4 BB E4 30 0B 78 E4 18 7F DE E8 DD FE D7 FD CB 2A FC 12 E4 CD E4 62 FA 83 FD CC FE D9 6E A8 45 E4 6C 6D 0D E7 3F 01 02 70 7F E4 47 1D 31 1A DE"
+        "patched_hex": "DD 82 71 E4 FA 17 B0 31 E4 A6 3D 04 7A 40 9D E7 3F 71 21 FC 13 0D E4 FB C5 0B 78 E4 BB E4 30 0B 78 E4 18 7F DE E8 DD FE D7 FD CB 2A FC 12 E4 CD E4 62 FA 83 FD CC FE D9 6E A8 45 E4 6C 6D 0D E7 3F 01 02 70 7F E4 47 1D 31 1A DE",
+        "rewrite_runs": [
+          "「여기 있는 한, 할아버지는",
+          " 기관차를 잊지 못하실 것 같아」",
+          "「",
+          "【남쪽 섬 미딜】",
+          "로 이사라도 가서",
+          " 기분 전환을 해 볼까」"
+        ]
       },
       "parts": [
         "",
@@ -57,12 +122,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「メテオが落ちてくるんじゃ\n どこへ引っ越しても同じかしら……」",
-      "baseline": "「메테오가 떨어지면\n 어디로 이사를 가도 똑같으려나……」",
+      "baseline": "「메테오가 떨어진다는데\n 어디로 이사를 가든 똑같으려나……」",
       "seed": {
         "field": "NCOIN1.DAT",
         "string_id": 4,
@@ -72,7 +137,64 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 0B FC 28 61 65 4F 8B 99 17 9F E7 3F 27 53 47 FC 33 9D FE 34 57 65 85 FB 81 17 4B 57 87 D2 D2 DE",
-        "patched_hex": "DD 5D A3 83 13 E4 FA 8B 09 9B 59 E7 3F 09 FA 97 8E E4 6C 6D 0D E4 13 45 E4 FD 43 17 0B 70 28 D2 D2 DE"
+        "patched_hex": "DD 5D A3 83 13 E4 FA 8B 09 9B 59 E7 3F 09 FA 97 8E E4 6C 6D 0D E4 13 45 E4 FD 43 17 0B 70 28 D2 D2 DE",
+        "rewrite_runs": [
+          "「메테오가 떨어진다는데",
+          " 어디로 이사를 가든 똑같으려나……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 953,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              208,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 953,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              208,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 953,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              208,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -82,12 +204,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「もうすぐ、次の列車がくるぞ」",
-      "baseline": "「곧,다음 열차가 온다」",
+      "baseline": "「곧, 다음 열차가 올 게다」",
       "seed": {
         "field": "NCOIN1.DAT",
         "string_id": 5,
@@ -97,7 +219,10 @@
           3
         ],
         "japanese_hex": "DD 85 69 59 0F 3D FD 38 7B FA 87 FB 52 0B 4F 8B 1D DE",
-        "patched_hex": "DD FD 13 3D 79 8C E4 FB 9C FC 13 13 E4 FB A4 79 DE"
+        "patched_hex": "DD FD 13 3D 79 8C E4 FB 9C FC 13 13 E4 FB A4 79 DE",
+        "rewrite_runs": [
+          "「곧, 다음 열차가 올 게다」"
+        ]
       },
       "parts": [
         "",
@@ -105,12 +230,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「なんじゃ?\n 列車にひかれるなよ!」",
-      "baseline": "「뭔가?\n 열차를 당기지 말게!」",
+      "baseline": "「뭔가?\n 열차에 치이지 않게 조심하게!」",
       "seed": {
         "field": "NCOIN1.DAT",
         "string_id": 6,
@@ -120,7 +245,64 @@
           3
         ],
         "japanese_hex": "DD 73 99 17 9F AF E7 3F FA 87 FB 52 75 43 4B 8D 8B 73 95 AE DE",
-        "patched_hex": "DD FB 11 13 AF E7 3F FB 9C FC 13 0D E4 00 71 9B E4 26 1B AE DE"
+        "patched_hex": "DD FB 11 13 AF E7 3F FB 9C FC 13 0D E4 00 71 9B E4 26 1B AE DE",
+        "rewrite_runs": [
+          "「뭔가?",
+          " 열차에 치이지 않게 조심하게!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1092,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              147,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1092,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              147,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1092,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              147,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -130,12 +312,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "『エーテル』を手にいれた!",
-      "baseline": "『에텔』을 입수!",
+      "baseline": "『에텔』을 손에 넣었다!",
       "seed": {
         "field": "NCOIN1.DAT",
         "string_id": 7,
@@ -145,7 +327,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB C2 BB AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB C2 BB AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -153,8 +338,248 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D1": {
+      "japanese": "テントの中",
+      "baseline": "텐트 안",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NCOIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "64 98 66 7B FB 9F",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "텐트 안"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D2": {
+      "japanese": "テントの中",
+      "baseline": "텐트 안",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NCOIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "64 98 66 7B FB 9F",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "텐트 안"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "テントの中",
+      "baseline": "텐트 안",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NCOIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "64 98 66 7B FB 9F",
+        "patched_hex": "E4 E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "텐트 안"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D1": {
+      "japanese": "「ジィちゃんは、その昔\n たんこう列車の運転手だったの」{NEW}\n「その時のクセが\n まだぬけないみたい」",
+      "baseline": "「할아버지는, 옛날에\n 탄광 열차 운전사셨어」{NEW}\n「그때의 버릇이\n 아직 남아 있는 모양이야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NCOIN1.DAT",
+        "string_id": 1,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 16 A6 61 9F 99 41 3D 5D 7B FE 2C E7 3F 5F 99 53 69 FA 87 FB 52 7B FC 0D FA 14 FA 72 1F 9D 5F 7B DE E8 DD 5D 7B FA AB 7B 4E 5A 0B E7 3F 7D 1F 77 51 73 6D 7F 5F 6D DE",
+        "patched_hex": "DD 04 7A 40 9B 31 E4 FD 84 FA 42 6E E7 3F 5B FC 57 FB 9C FC 13 E4 FC AE 95 BB FC 2C 42 DE E8 DD 24 4D 7B E4 FC 66 21 6C E4 7A 9C E7 3F FB C5 FC 9A 9B 9B E4 7C 0B 77 E4 1F E4 17 7A DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「할아버지는, 옛날에",
+          " 탄광 열차 운전사셨어」",
+          "「그때의 버릇이",
+          " 아직 남아 있는 모양이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 991,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              168,
+              41
+            ],
+            "after": [
+              171,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D2": {
+      "japanese": "「ジィちゃんは、その昔\n たんこう列車の運転手だったの」{NEW}\n「その時のクセが\n まだぬけないみたい」",
+      "baseline": "「할아버지는, 옛날에\n 탄광 열차 운전사셨어」{NEW}\n「그때의 버릇이\n 아직 남아 있는 모양이야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NCOIN1.DAT",
+        "string_id": 1,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 16 A6 61 9F 99 41 3D 5D 7B FE 2C E7 3F 5F 99 53 69 FA 87 FB 52 7B FC 0D FA 14 FA 72 1F 9D 5F 7B DE E8 DD 5D 7B FA AB 7B 4E 5A 0B E7 3F 7D 1F 77 51 73 6D 7F 5F 6D DE",
+        "patched_hex": "DD 04 7A 40 9B 31 E4 FD 84 FA 42 6E E7 3F 5B FC 57 FB 9C FC 13 E4 FC AE 95 BB FC 2C 42 DE E8 DD 24 4D 7B E4 FC 66 21 6C E4 7A 9C E7 3F FB C5 FC 9A 9B 9B E4 7C 0B 77 E4 1F E4 17 7A DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「할아버지는, 옛날에",
+          " 탄광 열차 운전사셨어」",
+          "「그때의 버릇이",
+          " 아직 남아 있는 모양이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 991,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              168,
+              41
+            ],
+            "after": [
+              171,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D3": {
+      "japanese": "「ジィちゃんは、その昔\n たんこう列車の運転手だったの」{NEW}\n「その時のクセが\n まだぬけないみたい」",
+      "baseline": "「할아버지는, 옛날에\n 탄광 열차 운전사셨어」{NEW}\n「그때의 버릇이\n 아직 남아 있는 모양이야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NCOIN1.DAT",
+        "string_id": 1,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 16 A6 61 9F 99 41 3D 5D 7B FE 2C E7 3F 5F 99 53 69 FA 87 FB 52 7B FC 0D FA 14 FA 72 1F 9D 5F 7B DE E8 DD 5D 7B FA AB 7B 4E 5A 0B E7 3F 7D 1F 77 51 73 6D 7F 5F 6D DE",
+        "patched_hex": "DD 04 7A 40 9B 31 E4 FD 84 FA 42 6E E7 3F 5B FC 57 FB 9C FC 13 E4 FC AE 95 BB FC 2C 42 DE E8 DD 24 4D 7B E4 FC 66 21 6C E4 7A 9C E7 3F FB C5 FC 9A 9B 9B E4 7C 0B 77 E4 1F E4 17 7A DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「할아버지는, 옛날에",
+          " 탄광 열차 운전사셨어」",
+          "「그때의 버릇이",
+          " 아직 남아 있는 모양이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 991,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              168,
+              41
+            ],
+            "after": [
+              171,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

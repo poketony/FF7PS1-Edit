@@ -391,7 +391,7 @@ def verify(project, prepared):
                     label + ": actual NAME preview helper does not use the verified 12px renderer")
             font_calls = font_sizes(original, revised, number, runtime, keyboard)
             prefix = revised.file("MENU", "NAMEMENU.MNU")[1]
-            for index, (_, default) in enumerate(default_names.NAMES):
+            for index, (_, default) in enumerate(default_names.load(project)[0]):
                 at = default_names.MENU_OFFSET + index * default_names.NAME_SIZE
                 encoded = default_names.official_name(default, charset.codes) + b"\xFF"
                 require(prefix[at:at + len(encoded)] == encoded,

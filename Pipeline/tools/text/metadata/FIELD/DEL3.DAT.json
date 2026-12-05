@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "コスタ・デル・ソル",
-      "baseline": "코스타ㆍ델ㆍ솔",
+      "baseline": "코스타 델 솔",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "52 58 5E CE 24 8A CE 5C 8A",
-        "patched_hex": "9F 58 A2 CE FA 70 CE FB 5B"
+        "patched_hex": "9F 58 A2 CE FA 70 CE FB 5B",
+        "rewrite_runs": [
+          "코스타 델 솔"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
@@ -37,7 +40,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 9D AE E7 3F EA AE AE DE",
-        "patched_hex": "ED E7 DD FB 84 AE E7 3F EA AE AE DE"
+        "patched_hex": "ED E7 DD FB 84 AE E7 3F EA AE AE DE",
+        "rewrite_runs": [
+          "「앗!",
+          " ",
+          "!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2379,
+            "id": 3,
+            "before": [
+              190,
+              100,
+              130,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2379,
+            "id": 3,
+            "before": [
+              190,
+              100,
+              130,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2379,
+            "id": 3,
+            "before": [
+              190,
+              100,
+              130,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -49,12 +110,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{TIFA}\n「あれ、見て!」",
-      "baseline": "{TIFA}\n「저길 봐!」",
+      "baseline": "{TIFA}\n「저기, 봐!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 2,
@@ -64,7 +125,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6B 8D 3D FB CF 65 AE DE",
-        "patched_hex": "EC E7 DD 94 FA 31 E4 03 AE DE"
+        "patched_hex": "EC E7 DD 94 FA 31 E4 03 AE DE",
+        "rewrite_runs": [
+          "「저기, 봐!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -72,12 +136,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{CLOUD}\n「ん……?」\n    あいつは宝条…\n    水着の女の子か…",
-      "baseline": "{CLOUD}\n「음……?」\n    저녀석은 호조…\n    비키니의 여자아이인가…",
+      "baseline": "{CLOUD}\n「음……?」\n    저 녀석은 호조…\n    수영복 차림의 여자애인가…",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 3,
@@ -87,7 +151,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD 99 D2 D2 AF DE E7 3F 3F 3F 3F 6B 6D 63 41 FB C9 FB CA D2 E7 3F 3F 3F 3F FA 49 FB 09 7B FA 9C 7B FB 0D 4B D2",
-        "patched_hex": "EA E7 DD 8C D2 D2 AF DE E7 3F 3F 3F 3F 94 2F 5B 8A E4 AB C4 D2 E7 3F 3F 3F 3F 43 FC 53 32 7B E4 82 92 7A 6C 8F 13 D2"
+        "patched_hex": "EA E7 DD 8C D2 D2 AF DE E7 3F 3F 3F 3F 94 2F 5B 8A E4 AB C4 D2 E7 3F 3F 3F 3F 43 FC 53 32 7B E4 82 92 7A 6C 8F 13 D2",
+        "rewrite_runs": [
+          "「음……?」",
+          "    저 녀석은 호조…",
+          "    수영복 차림의 여자애인가…"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1843,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              183,
+              73
+            ],
+            "after": [
+              193,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1843,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              183,
+              73
+            ],
+            "after": [
+              193,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1843,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              183,
+              73
+            ],
+            "after": [
+              193,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -99,12 +221,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{CLOUD}\n「あの男、宝条か?」",
-      "baseline": "{CLOUD}\n「저 남자,호조인가?」",
+      "baseline": "{CLOUD}\n「저 남자, 호조인가?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 4,
@@ -114,7 +236,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 7B FC AB 3D FB C9 FB CA 4B AF DE",
-        "patched_hex": "EA E7 DD 94 E4 2A 92 3D AB C4 8F 13 AF DE"
+        "patched_hex": "EA E7 DD 94 E4 2A 92 3D AB C4 8F 13 AF DE",
+        "rewrite_runs": [
+          "「저 남자, 호조인가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1866,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              132,
+              41
+            ],
+            "after": [
+              144,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1866,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              132,
+              41
+            ],
+            "after": [
+              144,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1866,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              132,
+              41
+            ],
+            "after": [
+              144,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -122,12 +300,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{TIFA}\n「ね、話つけてきてよ」",
-      "baseline": "{TIFA}\n「저기,말 걸어보자」",
+      "baseline": "{TIFA}\n「저기, 가서 얘기 좀 하고 와」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 5,
@@ -137,7 +315,114 @@
           3
         ],
         "japanese_hex": "EC E7 DD 79 3D FC 9B 63 51 65 4D 65 95 DE",
-        "patched_hex": "EC E7 DD 94 71 3D 26 E4 1A 09 67 92 DE"
+        "patched_hex": "EC E7 DD 94 71 3D 26 E4 1A 09 67 92 DE",
+        "rewrite_runs": [
+          "「저기, 가서 얘기 좀 하고 와」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2755,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              135,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2755,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              135,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2755,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              135,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2895,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              135,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2895,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              135,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2895,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              135,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -145,12 +430,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{CLOUD}\n「悪くないながめだな…」",
-      "baseline": "{CLOUD}\n「나쁘지않은 풍경이군…」",
+      "baseline": "{CLOUD}\n「경치가 나쁘지 않은데…」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 6,
@@ -160,7 +445,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 8F 4F 73 6D 73 0B 83 1F 73 D2 DE",
-        "patched_hex": "EA E7 DD 28 FD 67 9B 7C 8A E4 FA 38 FA 15 6C 23 D2 DE"
+        "patched_hex": "EA E7 DD 28 FD 67 9B 7C 8A E4 FA 38 FA 15 6C 23 D2 DE",
+        "rewrite_runs": [
+          "「경치가 나쁘지 않은데…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1885,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              155,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1885,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              155,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1885,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              155,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -168,12 +509,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{TIFA}\n「もう!! どこ見てんのよ!」{NEW}\n「あそこの男、神羅の宝条よ!\n ふざけてないで\n 話つけてきて!」",
-      "baseline": "{TIFA}\n「정말!! 어딜 보는 거야!」{NEW}\n「저쪽의 남자,신라의 호조라구!\n 장난치지 말고\n 얘기하러 가보자!」",
+      "baseline": "{TIFA}\n「정말!! 어딜 보고 있는 거야!」{NEW}\n「저기 있는 남자, 신라의 호조잖아!\n 장난치지 말고\n 가서 얘기 좀 하고 와!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 7,
@@ -183,7 +524,13 @@
           3
         ],
         "japanese_hex": "EC E7 DD 85 69 AE AE 3F 27 53 FB CF 65 99 7B 95 AE DE E8 DD 6B 5D 53 7B FC AB 3D FA 35 FA 62 7B FB C9 FB CA 95 AE E7 3F 45 15 51 65 73 6D 25 E7 3F FC 9B 63 51 65 4D 65 AE DE",
-        "patched_hex": "EC E7 DD 96 26 AE AE E4 09 FA 83 E4 67 31 E4 18 7F AE DE E8 DD 94 FC 12 7B E4 2A 92 3D 77 A8 7B E4 AB C4 A8 22 AE E7 3F 93 29 9E 9B E4 26 1E E7 3F FD 54 71 A5 50 E4 13 67 92 AE DE"
+        "patched_hex": "EC E7 DD 96 26 AE AE E4 09 FA 83 E4 67 31 E4 18 7F AE DE E8 DD 94 FC 12 7B E4 2A 92 3D 77 A8 7B E4 AB C4 A8 22 AE E7 3F 93 29 9E 9B E4 26 1E E7 3F FD 54 71 A5 50 E4 13 67 92 AE DE",
+        "rewrite_runs": [
+          "「정말!! 어딜 보고 있는 거야!」",
+          "「저기 있는 남자, 신라의 호조잖아!",
+          " 장난치지 말고",
+          " 가서 얘기 좀 하고 와!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -197,12 +544,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「あら!!\n なにか御用?」\n    そこの男に用がある\n    そいつは宝条か?",
-      "baseline": "「어머!!\n 뭔가 볼일이라도?」\n    남자에게 볼일이 있다\n    그녀석은 호조인가?",
+      "baseline": "「어머!!\n 무슨 볼일이라도?」\n    저 남자에게 볼일이 있어\n    저 녀석이 호조인가?",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 8,
@@ -212,7 +559,66 @@
           3
         ],
         "japanese_hex": "DD 6B 87 AE AE E7 3F 73 75 4B FA 8C FC 8C AF DE E7 3F 3F 3F 3F 5D 53 7B FC AB 75 FC 8C 0B 6B 8B E7 3F 3F 3F 3F 5D 6D 63 41 FB C9 FB CA 4B AF",
-        "patched_hex": "DD 09 FA CE AE AE E7 3F FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 2A 92 6E 1B E4 FB 32 90 6C E4 91 79 E7 3F 3F 3F 3F 24 2F 5B 8A E4 AB C4 8F 13 AF"
+        "patched_hex": "DD 09 FA CE AE AE E7 3F FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 2A 92 6E 1B E4 FB 32 90 6C E4 91 79 E7 3F 3F 3F 3F 24 2F 5B 8A E4 AB C4 8F 13 AF",
+        "rewrite_runs": [
+          "「어머!!",
+          " 무슨 볼일이라도?」",
+          "    저 남자에게 볼일이 있어",
+          "    저 녀석이 호조인가?"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1582,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              164,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1582,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              164,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1582,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              164,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -226,12 +632,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「(なによっ、えらそうに)」{NEW}\n「ねぇ、宝条博士〜。\n こわい人が、用があるって〜」",
-      "baseline": "「(뭐야,잘난 듯이)」{NEW}\n「저기,호조박사님〜.\n 무서운 사람이,볼일이 있대요〜」",
+      "baseline": "「(뭐야, 잘난 척은)」{NEW}\n「저기, 호조 박사님~.\n 무서운 사람이, 볼일이 있대~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 9,
@@ -241,7 +647,12 @@
           3
         ],
         "japanese_hex": "DD DF 73 75 95 9D 3D 6F 87 5D 69 75 E0 DE E8 DD 79 AB 3D FB C9 FB CA FE 29 FC B4 D1 3E E7 3F 53 97 6D FB 91 0B 3D FC 8C 0B 6B 8B 9D 65 D1 DE",
-        "patched_hex": "DD DF 61 7F 3D FB C9 29 E4 FD 3E 6C FC 05 DE E8 DD 94 71 3D AB C4 FB 19 6D FA 63 D1 3E E7 3F 80 54 FC AE E4 6D A1 6C 3D FB 32 90 6C E4 91 42 85 D1 DE"
+        "patched_hex": "DD DF 61 7F 3D FB C9 29 E4 FD 3E 6C FC 05 DE E8 DD 94 71 3D AB C4 FB 19 6D FA 63 D1 3E E7 3F 80 54 FC AE E4 6D A1 6C 3D FB 32 90 6C E4 91 42 85 D1 DE",
+        "rewrite_runs": [
+          "「(뭐야, 잘난 척은)」",
+          "「저기, 호조 박사님~.",
+          " 무서운 사람이, 볼일이 있대~」"
+        ]
       },
       "parts": [
         "",
@@ -253,12 +664,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "「(なんなのこの人)」{NEW}\n「そうよぅ〜。\n 博士なのよぅ〜」",
-      "baseline": "「(뭐야 이 사람)」{NEW}\n「그래요〜.\n 박사님이에요〜」",
+      "baseline": "「(뭐야 이 사람)」{NEW}\n「맞아~.\n 박사님이야~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 10,
@@ -268,7 +679,12 @@
           3
         ],
         "japanese_hex": "DD DF 73 99 73 7B 53 7B FB 91 E0 DE E8 DD 5D 69 95 A9 D1 3E E7 3F FE 29 FC B4 73 7B 95 A9 D1 DE",
-        "patched_hex": "DD DF 61 7F E4 6C E4 6D A1 FC 05 DE E8 DD 24 4F 85 D1 3E E7 3F FB 19 6D FA 63 6C 6E 85 D1 DE"
+        "patched_hex": "DD DF 61 7F E4 6C E4 6D A1 FC 05 DE E8 DD 24 4F 85 D1 3E E7 3F FB 19 6D FA 63 6C 6E 85 D1 DE",
+        "rewrite_runs": [
+          "「(뭐야 이 사람)」",
+          "「맞아~.",
+          " 박사님이야~」"
+        ]
       },
       "parts": [
         "",
@@ -280,12 +696,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「博士〜\n お客さんよぅ」",
-      "baseline": "「박사님〜\n 손님이에요오」",
+      "baseline": "「박사님~\n 손님이야」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 11,
@@ -295,7 +711,11 @@
           3
         ],
         "japanese_hex": "DD FE 29 FC B4 D1 E7 3F 71 FD 17 55 99 95 A9 DE",
-        "patched_hex": "DD FB 19 6D FA 63 D1 E7 3F FB 5A FA 63 6C 6E 85 83 DE"
+        "patched_hex": "DD FB 19 6D FA 63 D1 E7 3F FB 5A FA 63 6C 6E 85 83 DE",
+        "rewrite_runs": [
+          "「박사님~",
+          " 손님이야」"
+        ]
       },
       "parts": [
         "",
@@ -305,12 +725,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「やな予感するね」",
-      "baseline": "{AERITH}\n「싫은 예감이 드네」",
+      "baseline": "{AERITH}\n「안 좋은 예감이 드네」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 12,
@@ -320,7 +740,63 @@
           3
         ],
         "japanese_hex": "ED E7 DD 91 73 FC 26 FC 9F 59 8B 79 DE",
-        "patched_hex": "ED E7 DD FB 72 8A E4 FB A2 FA 01 6C E4 02 AA DE"
+        "patched_hex": "ED E7 DD FB 72 8A E4 FB A2 FA 01 6C E4 02 AA DE",
+        "rewrite_runs": [
+          "「안 좋은 예감이 드네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2326,
+            "id": 3,
+            "before": [
+              100,
+              100,
+              132,
+              41
+            ],
+            "after": [
+              142,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2326,
+            "id": 3,
+            "before": [
+              100,
+              100,
+              132,
+              41
+            ],
+            "after": [
+              142,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2326,
+            "id": 3,
+            "before": [
+              100,
+              100,
+              132,
+              41
+            ],
+            "after": [
+              142,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -328,12 +804,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "宝条\n「いまいそがしい」",
-      "baseline": "호조\n「지금 난 바빠」",
+      "baseline": "호조\n「지금 바쁘다」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 13,
@@ -343,7 +819,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 6D 7D 6D 5D 0B 57 6D DE",
-        "patched_hex": "AB C4 E7 DD 9B 25 E4 29 E4 A7 FB 46 DE"
+        "patched_hex": "AB C4 E7 DD 9B 25 E4 29 E4 A7 FB 46 DE",
+        "rewrite_runs": [
+          "호조",
+          "「지금 바쁘다」"
+        ]
       },
       "parts": [
         "",
@@ -353,12 +833,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "「……だって〜。\n 残念でしたぁ〜」",
-      "baseline": "「……라네요〜.\n 아쉽군요〜」",
+      "baseline": "「……그렇대~.\n 아쉽게 됐네~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 14,
@@ -368,7 +848,11 @@
           3
         ],
         "japanese_hex": "DD D2 D2 1F 9D 65 D1 3E E7 3F FC B0 FD B0 25 57 5F A5 D1 DE",
-        "patched_hex": "DD D2 D2 A8 AA 85 D1 3E E7 3F 7A FD 5D 23 85 D1 DE"
+        "patched_hex": "DD D2 D2 A8 AA 85 D1 3E E7 3F 7A FD 5D 23 85 D1 DE",
+        "rewrite_runs": [
+          "「……그렇대~.",
+          " 아쉽게 됐네~」"
+        ]
       },
       "parts": [
         "",
@@ -378,12 +862,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "宝条\n「いや、まちたまえ。\n きみはたしか、私の記憶にある……」",
-      "baseline": "호조\n「아니,잠시만.\n 너는 분명,기억하고 있어……」",
+      "baseline": "호조\n「아니, 기다리게.\n 자네는 분명, 본 기억이 있는데……」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 15,
@@ -393,7 +877,65 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 6D 91 3D 7D 61 5F 7D 6F 3E E7 3F 4D 7F 41 5F 57 4B 3D FC B5 7B FC 02 FC 03 75 6B 8B D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD 7A 32 3D FB CA B0 5C 3E E7 3F 2D 31 E4 89 FB 08 3D 71 FB 8F A5 1E E4 91 09 D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD 7A 32 3D FB CA B0 5C 3E E7 3F 2D 31 E4 89 FB 08 3D 71 FB 8F A5 1E E4 91 09 D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「아니, 기다리게.",
+          " 자네는 분명, 본 기억이 있는데……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3282,
+            "id": 2,
+            "before": [
+              190,
+              100,
+              217,
+              57
+            ],
+            "after": [
+              231,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3282,
+            "id": 2,
+            "before": [
+              190,
+              100,
+              217,
+              57
+            ],
+            "after": [
+              231,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3282,
+            "id": 2,
+            "before": [
+              190,
+              100,
+              217,
+              57
+            ],
+            "after": [
+              231,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -405,12 +947,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "宝条\n「クックックッ……。\n わかったよ、騒々しいなきみは」{NEW}\n「ひさしぶりだな\n {CLOUD}くん」",
-      "baseline": "호조\n「큭큭큭…….\n 알았어,소란스럽군 너는」{NEW}\n「오랜만이야.\n {CLOUD}군」",
+      "baseline": "호조\n「큭큭큭…….\n 알겠네, 자네는 참 소란스럽군」{NEW}\n「오랜만이네\n {CLOUD} 군」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 16,
@@ -420,7 +962,68 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 4E 9C 4E 9C 4E 9C D2 D2 3E E7 3F 97 4B 9D 5F 95 3D FE 45 FB 74 57 6D 73 4D 7F 41 DE E8 DD 43 55 57 05 89 1F 73 E7 3F EA 4F 99 DE",
-        "patched_hex": "AB C4 E7 DD FD AB FD AB FD AB D2 D2 3E E7 3F E1 7E 09 3D 73 C2 58 FA 9D 23 E4 2D 31 DE E8 DD 83 FA 71 5C 6C 7F 3E E7 3F EA 23 DE"
+        "patched_hex": "AB C4 E7 DD FD AB FD AB FD AB D2 D2 3E E7 3F E1 7E 09 3D 73 C2 58 FA 9D 23 E4 2D 31 DE E8 DD 83 FA 71 5C 6C 7F 3E E7 3F EA 23 DE",
+        "rewrite_runs": [
+          "호조",
+          "「큭큭큭…….",
+          " 알겠네, 자네는 참 소란스럽군」",
+          "「오랜만이네",
+          " ",
+          " 군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3348,
+            "id": 2,
+            "before": [
+              190,
+              100,
+              186,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3348,
+            "id": 2,
+            "before": [
+              190,
+              100,
+              186,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3348,
+            "id": 2,
+            "before": [
+              190,
+              100,
+              186,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -438,12 +1041,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "宝条\n「ああ、そうそう。\n 思い出しましたよ」{NEW}\n「ひさしぶりだな\n {CLOUD}くん」",
-      "baseline": "호조\n「아아,그래그래.\n 기억났어」{NEW}\n「오랜만이야.\n {CLOUD}군」",
+      "baseline": "호조\n「아아, 그래그래.\n 이제 생각났군」{NEW}\n「오랜만이네\n {CLOUD} 군」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 17,
@@ -453,7 +1056,15 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 6B 6B 3D 5D 69 5D 69 3E E7 3F FC 8D 6D FA 6F 57 7D 57 5F 95 DE E8 DD 43 55 57 05 89 1F 73 E7 3F EA 4F 99 DE",
-        "patched_hex": "AB C4 E7 DD 7A 7A 3D 24 4F 24 4F 3E E7 3F 71 FB 8F FA 45 09 DE E8 DD 83 FA 71 5C 6C 7F 3E E7 3F EA 23 DE"
+        "patched_hex": "AB C4 E7 DD 7A 7A 3D 24 4F 24 4F 3E E7 3F 71 FB 8F FA 45 09 DE E8 DD 83 FA 71 5C 6C 7F 3E E7 3F EA 23 DE",
+        "rewrite_runs": [
+          "호조",
+          "「아아, 그래그래.",
+          " 이제 생각났군」",
+          "「오랜만이네",
+          " ",
+          " 군」"
+        ]
       },
       "parts": [
         "",
@@ -471,7 +1082,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
@@ -486,7 +1097,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB C9 FB CA D2 D2 DE",
-        "patched_hex": "EA E7 DD AB C4 D2 D2 DE"
+        "patched_hex": "EA E7 DD AB C4 D2 D2 DE",
+        "rewrite_runs": [
+          "「호조……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -494,12 +1108,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "宝条\n「たまにはこういうのも\n いいものだね」",
-      "baseline": "호조\n「가끔은 이런 것도\n 좋지 않나」",
+      "baseline": "호조\n「가끔은 이런 것도\n 괜찮은 법이지」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 19,
@@ -509,7 +1123,12 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 5F 7D 75 41 53 69 6D 69 7B 85 E7 3F 6D 6D 85 7B 1F 79 DE",
-        "patched_hex": "AB C4 E7 DD 13 FD 1D 8A E4 6C 51 E4 1F 45 E7 3F 98 9B E4 7C 28 DE"
+        "patched_hex": "AB C4 E7 DD 13 FD 1D 8A E4 6C 51 E4 1F 45 E7 3F 98 9B E4 7C 28 DE",
+        "rewrite_runs": [
+          "호조",
+          "「가끔은 이런 것도",
+          " 괜찮은 법이지」"
+        ]
       },
       "parts": [
         "",
@@ -521,12 +1140,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{CLOUD}\n「……何をしている」",
-      "baseline": "{CLOUD}\n「……뭘하고 있는 거지?」",
+      "baseline": "{CLOUD}\n「……뭘 하고 있는 거지」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 20,
@@ -536,7 +1155,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 FB 27 9B 57 65 6D 8B DE",
-        "patched_hex": "EA E7 DD D2 D2 FB 12 A5 1E E4 91 31 E4 18 9B AF DE"
+        "patched_hex": "EA E7 DD D2 D2 FB 12 A5 1E E4 91 31 E4 18 9B AF DE",
+        "rewrite_runs": [
+          "「……뭘 하고 있는 거지」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -544,12 +1166,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "宝条\n「見てのとおりだ。\n 日光浴」",
-      "baseline": "호조\n「보시다시피,\n 일광욕 중이지」",
+      "baseline": "호조\n「보는 그대로다.\n 일광욕」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 21,
@@ -559,7 +1181,12 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD FB CF 65 7B 67 71 89 1F 3E E7 3F FC 30 FA BE FD 47 DE",
-        "patched_hex": "AB C4 E7 DD 67 B0 79 B0 76 3D E7 3F 90 FA 1F FB B0 E4 FA C4 6C 9B DE"
+        "patched_hex": "AB C4 E7 DD 67 B0 79 B0 76 3D E7 3F 90 FA 1F FB B0 E4 FA C4 6C 9B DE",
+        "rewrite_runs": [
+          "호조",
+          "「보는 그대로다.",
+          " 일광욕」"
+        ]
       },
       "parts": [
         "",
@@ -571,12 +1198,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "{CLOUD}\n「まじめに答えろ!」",
-      "baseline": "{CLOUD}\n「똑바로 대답해라!」",
+      "baseline": "{CLOUD}\n「똑바로 대답해!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 22,
@@ -586,7 +1213,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 7D 17 83 75 FD 13 6F 8F AE DE",
-        "patched_hex": "EA E7 DD FD 43 A7 8E E4 42 FA 69 01 A8 AE DE"
+        "patched_hex": "EA E7 DD FD 43 A7 8E E4 42 FA 69 01 A8 AE DE",
+        "rewrite_runs": [
+          "「똑바로 대답해!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -594,12 +1224,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "宝条\n「ふん……\n 私の目的は君と同じだと思うが」",
-      "baseline": "호조\n「흠……\n 나의 목적은 너와 같다고 생각하는데」",
+      "baseline": "호조\n「흥……\n 내 목적은 자네와 같을 텐데」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 23,
@@ -609,7 +1239,12 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 45 99 D2 D2 E7 3F FC B5 7B FA C2 FB 75 41 FB AB 67 FB 81 17 1F 67 FC 8D 69 0B DE",
-        "patched_hex": "AB C4 E7 DD FC B3 D2 D2 E7 3F 28 7B E4 FB 09 65 8A E4 2D 84 E4 17 79 1E E4 2B 14 A5 31 44 DE"
+        "patched_hex": "AB C4 E7 DD FC B3 D2 D2 E7 3F 28 7B E4 FB 09 65 8A E4 2D 84 E4 17 79 1E E4 2B 14 A5 31 44 DE",
+        "rewrite_runs": [
+          "호조",
+          "「흥……",
+          " 내 목적은 자네와 같을 텐데」"
+        ]
       },
       "parts": [
         "",
@@ -621,7 +1256,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
@@ -636,7 +1271,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 4B AF DE",
-        "patched_hex": "EA E7 DD 72 76 8E 58 E4 26 8F 13 AF DE"
+        "patched_hex": "EA E7 DD 72 76 8E 58 E4 26 8F 13 AF DE",
+        "rewrite_runs": [
+          "「세피로스 말인가?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -644,12 +1282,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "宝条\n「君たちは会えたのか?」",
-      "baseline": "호조\n「너희들은 만났나?」",
+      "baseline": "호조\n「자네들은 만났나?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 25,
@@ -659,7 +1297,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD FB AB 5F 61 41 FB 03 6F 5F 7B 4B AF DE",
-        "patched_hex": "AB C4 E7 DD 2D FC B6 4B 8A E4 5C FA 45 28 AF DE"
+        "patched_hex": "AB C4 E7 DD 2D FC B6 4B 8A E4 5C FA 45 28 AF DE",
+        "rewrite_runs": [
+          "호조",
+          "「자네들은 만났나?」"
+        ]
       },
       "parts": [
         "",
@@ -669,12 +1311,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "宝条\n「そうか……ふむふむ」",
-      "baseline": "호조\n「그런가……흠」",
+      "baseline": "호조\n「그런가……흠흠」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 26,
@@ -684,7 +1326,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 5D 69 4B D2 D2 45 81 45 81 DE",
-        "patched_hex": "AB C4 E7 DD 24 51 13 D2 D2 FC B3 DE"
+        "patched_hex": "AB C4 E7 DD 24 51 13 D2 D2 FC B3 DE",
+        "rewrite_runs": [
+          "호조",
+          "「그런가……흠흠」"
+        ]
       },
       "parts": [
         "",
@@ -694,12 +1340,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "{CLOUD}\n「なんだ?」",
-      "baseline": "{CLOUD}\n「뭐지?」",
+      "baseline": "{CLOUD}\n「뭐야?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 27,
@@ -709,7 +1355,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 73 99 1F AF DE",
-        "patched_hex": "EA E7 DD 61 9B AF DE"
+        "patched_hex": "EA E7 DD 61 9B AF DE",
+        "rewrite_runs": [
+          "「뭐야?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -717,12 +1366,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "宝条\n「いや、ちょっとした仮説を\n 思いついたのだが……」{NEW}\n「君は、何かに呼ばれているという\n 感じがしたことはないかな?」{NEW}\n「または、どうしてもある場所へ\n 行かなくてはならないという\n 気持ちになるとか……」",
-      "baseline": "호조\n「아니,잠깐 가설에 대해\n 생각했을 뿐이야……」{NEW}\n「너는,뭔가에 이끌리는\n 듯한 걸 느낀 적이 없나?」{NEW}\n「또는,걷잡을 수 없이\n 어느 곳에 가고 싶다고\n 느껴지거나 말야……」",
+      "baseline": "호조\n「아니, 작은 가설이 하나\n 떠올랐네만……」{NEW}\n「자네는, 뭔가가 부르고 있다는\n 느낌이 든 적은 없나?」{NEW}\n「혹은, 어떻게든 어떤 장소로\n 가야만 한다는\n 기분이 든다거나……」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 28,
@@ -732,7 +1381,17 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 6D 91 3D 61 A3 9D 67 57 5F FE 90 FC CA 9B E7 3F FC 8D 6D 63 6D 5F 7B 1F 0B D2 D2 DE E8 DD FB AB 41 3D FB 27 4B 75 FA 6E 01 8D 65 6D 8B 67 6D 69 E7 3F FC 9F 17 0B 57 5F 53 67 41 73 6D 4B 73 AF DE E8 DD 7D 5F 41 3D 27 69 57 65 85 6B 8B FB 1A FB 1B 47 E7 3F FA 7E 4B 73 4F 65 41 73 87 73 6D 67 6D 69 E7 3F FA 3A FA 70 61 75 73 8B 67 4B D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD 7A 32 3D FB CA FA 33 E4 13 FB 51 6E E4 42 01 E7 3F 2B 14 0E 8B E4 FD 66 6C 7F D2 D2 DE E8 DD 2D 31 3D FB 11 13 6E E4 6C FD 1C 88 31 E7 3F FD 3E A6 E4 1A E4 FA 5D FA 41 E4 65 6C E4 30 28 AF DE E8 DD FA 8E 31 3D FD 01 FB CB 8B E4 BB E4 30 6C E7 3F 09 FA 5D E4 FA 1D 6E E4 13 1E E4 FA AF 79 1E E7 3F FA 5D FC 86 9B 18 28 E4 26 7F D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD 7A 32 3D FB CA FA 33 E4 13 FB 51 6E E4 42 01 E7 3F 2B 14 0E 8B E4 FD 66 6C 7F D2 D2 DE E8 DD 2D 31 3D FB 11 13 6E E4 6C FD 1C 88 31 E7 3F FD 3E A6 E4 1A E4 FA 5D FA 41 E4 65 6C E4 30 28 AF DE E8 DD FA 8E 31 3D FD 01 FB CB 8B E4 BB E4 30 6C E7 3F 09 FA 5D E4 FA 1D 6E E4 13 1E E4 FA AF 79 1E E7 3F FA 5D FC 86 9B 18 28 E4 26 7F D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「아니, 작은 가설이 하나",
+          " 떠올랐네만……」",
+          "「자네는, 뭔가가 부르고 있다는",
+          " 느낌이 든 적은 없나?」",
+          "「혹은, 어떻게든 어떤 장소로",
+          " 가야만 한다는",
+          " 기분이 든다거나……」"
+        ]
       },
       "parts": [
         "",
@@ -754,12 +1413,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{CLOUD}\n「俺はセフィロスがいる場所なら\n どこへでも行く!」{NEW}\n「あいつを倒すために!\n 決着をつけるためにな!」",
-      "baseline": "{CLOUD}\n「나는 세피로스가 있는 곳이라면\n 어디든 간다!」{NEW}\n「그녀석을 쓰러트리기 위해!\n 끝장을 내야하니까!」",
+      "baseline": "{CLOUD}\n「나는 세피로스가 있는 곳이라면\n 어디든 가겠어!」{NEW}\n「그 녀석을 쓰러뜨리기 위해!\n 결판을 내려고 말이야!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 29,
@@ -769,7 +1428,13 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC B1 41 5A 44 A6 8E 58 0B 6D 8B FB 1A FB 1B 73 87 E7 3F 27 53 47 25 85 FA 7E 4F AE DE E8 DD 6B 6D 63 9B FC B8 59 5F 83 75 AE E7 3F FA 7F FB 09 9B 63 51 8B 5F 83 75 73 AE DE",
-        "patched_hex": "EA E7 DD 28 31 E4 72 76 8E 58 13 E4 91 31 E4 FA 1D 6C A8 59 E7 3F 09 FA 97 4A E4 15 79 AE DE E8 DD 24 2F 5B 8B E4 FB 7B 50 66 88 71 E4 6A 01 AE E7 3F FA 3F 93 8B E4 6F 7F A5 32 27 AE DE"
+        "patched_hex": "EA E7 DD 28 31 E4 72 76 8E 58 13 E4 91 31 E4 FA 1D 6C A8 59 E7 3F 09 FA 97 4A E4 15 79 AE DE E8 DD 24 2F 5B 8B E4 FB 7B 50 66 88 71 E4 6A 01 AE E7 3F FA 3F 93 8B E4 6F 7F A5 32 27 AE DE",
+        "rewrite_runs": [
+          "「나는 세피로스가 있는 곳이라면",
+          " 어디든 가겠어!」",
+          "「그 녀석을 쓰러뜨리기 위해!",
+          " 결판을 내려고 말이야!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -783,7 +1448,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
@@ -798,7 +1463,65 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 99 D2 73 99 1F AF E7 3F FA 0D 25 85 77 4F 4B AF DE",
-        "patched_hex": "AB C4 E7 DD 8C D2 FB 11 13 AF E7 3F FC 3F 6C A8 45 E4 FD 65 8B E4 FC 63 13 AF DE"
+        "patched_hex": "AB C4 E7 DD 8C D2 FB 11 13 AF E7 3F FC 3F 6C A8 45 E4 FD 65 8B E4 FC 63 13 AF DE",
+        "rewrite_runs": [
+          "호조",
+          "「음…뭔가?",
+          " 칼이라도 뽑을 텐가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3535,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              137,
+              57
+            ],
+            "after": [
+              153,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3535,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              137,
+              57
+            ],
+            "after": [
+              153,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3535,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              137,
+              57
+            ],
+            "after": [
+              153,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -810,12 +1533,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "{AERITH}\n「{CLOUD}、だめっ!\n この人、死んだら\n 何もわからなくなっちゃう!」",
-      "baseline": "{AERITH}\n「{CLOUD},안 돼!\n 이 사람,죽어버리면\n 아무것도 알 수 없게 돼버려!」",
+      "baseline": "{AERITH}\n「{CLOUD}, 안 돼!\n 이 사람이, 죽으면\n 아무것도 알아낼 수 없잖아!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 32,
@@ -825,7 +1548,66 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA 3D 1F 83 9D AE E7 3F 53 7B FB 91 3D FA 26 99 1F 87 E7 3F FB 27 85 97 4B 87 73 4F 73 9D 61 9F 69 AE DE",
-        "patched_hex": "ED E7 DD EA 3D 8D E4 FC 7E AE E7 3F 6C E4 6D A1 3D FB E3 09 40 88 59 E7 3F 7A 80 1F 45 E4 E1 E4 BB E4 30 1B E4 FC 7E 40 70 AE DE"
+        "patched_hex": "ED E7 DD EA 3D 8D E4 FC 7E AE E7 3F 6C E4 6D A1 3D FB E3 09 40 88 59 E7 3F 7A 80 1F 45 E4 E1 E4 BB E4 30 1B E4 FC 7E 40 70 AE DE",
+        "rewrite_runs": [
+          "「",
+          ", 안 돼!",
+          " 이 사람이, 죽으면",
+          " 아무것도 알아낼 수 없잖아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2357,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              170,
+              73
+            ],
+            "after": [
+              190,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2357,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              170,
+              73
+            ],
+            "after": [
+              190,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2357,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              170,
+              73
+            ],
+            "after": [
+              190,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -839,12 +1621,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "{TIFA}\n「やめて、{CLOUD}!\n 気持ちはわかるけど、ダメよ」",
-      "baseline": "{TIFA}\n「그만둬,{CLOUD}!\n 마음은 알겠지만,안된다구」",
+      "baseline": "{TIFA}\n「그만해, {CLOUD}!\n 마음은 알겠지만, 안 돼」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 33,
@@ -854,7 +1636,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD 91 83 65 3D EA AE E7 3F FA 3A FA 70 61 41 97 4B 8B 51 27 3D 1E 82 95 DE",
-        "patched_hex": "EC E7 DD 24 5C FA 7B 3D EA AE E7 3F 5A 8C 8A E4 E1 1D 9B 5C 3D 8D FB 8B 79 22 DE"
+        "patched_hex": "EC E7 DD 24 5C FA 7B 3D EA AE E7 3F 5A 8C 8A E4 E1 1D 9B 5C 3D 8D FB 8B 79 22 DE",
+        "rewrite_runs": [
+          "「그만해, ",
+          "!",
+          " 마음은 알겠지만, 안 돼」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -866,12 +1653,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "{BARRET}\n「お、おいっ!\n こいつをやるのは\n マズイんじゃねえのか?」",
-      "baseline": "{BARRET}\n「어,어이!\n 이녀석을 해치우는 건\n 좀 아니지않나?」",
+      "baseline": "{BARRET}\n「어, 어이!\n 이 녀석을 죽이면\n 곤란하지 않겠냐?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 34,
@@ -881,7 +1668,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 3D 71 6D 9D AE E7 3F 53 6D 63 9B 91 8B 7B 41 E7 3F 7C 18 6C 99 17 9F 79 6F 7B 4B AF DE",
-        "patched_hex": "EB E7 DD 09 3D 09 6C AE E7 3F 6C 2F 5B 8B E4 01 9E 68 31 E4 19 E7 3F FB DE E4 7A 32 9B 7C 28 AF DE"
+        "patched_hex": "EB E7 DD 09 3D 09 6C AE E7 3F 6C 2F 5B 8B E4 01 9E 68 31 E4 19 E7 3F FB DE E4 7A 32 9B 7C 28 AF DE",
+        "rewrite_runs": [
+          "「어, 어이!",
+          " 이 녀석을 죽이면",
+          " 곤란하지 않겠냐?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -893,12 +1685,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "{YUFFIE}\n「だめだよ、{CLOUD}!\n アタシにはわかんないけど\n こいつ、いろいろ知ってんだろ?」",
-      "baseline": "{YUFFIE}\n「안된다구,{CLOUD}!\n 난 잘 모르겠지만\n 이녀석,여러 가지 알고 있는 거지?」",
+      "baseline": "{YUFFIE}\n「안 돼, {CLOUD}!\n 나는 잘 모르겠지만\n 이 녀석, 아는 게 많잖아?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 36,
@@ -908,7 +1700,13 @@
           3
         ],
         "japanese_hex": "EF E7 DD 1F 83 1F 95 3D EA AE E7 3F 6A 5E 56 75 41 97 4B 99 73 6D 51 27 E7 3F 53 6D 63 3D 6D 8F 6D 8F FC 85 9D 65 99 1F 8F AF DE",
-        "patched_hex": "EF E7 DD 8D FB 8B 79 22 3D EA AE E7 3F 29 E4 FB C9 E4 5E 97 1D 9B 5C E7 3F 6C 2F 5B 3D 82 50 E4 13 9B E4 E1 1E E4 91 31 E4 18 9B AF DE"
+        "patched_hex": "EF E7 DD 8D FB 8B 79 22 3D EA AE E7 3F 29 E4 FB C9 E4 5E 97 1D 9B 5C E7 3F 6C 2F 5B 3D 82 50 E4 13 9B E4 E1 1E E4 91 31 E4 18 9B AF DE",
+        "rewrite_runs": [
+          "「안 돼, ",
+          "!",
+          " 나는 잘 모르겠지만",
+          " 이 녀석, 아는 게 많잖아?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -922,7 +1720,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
@@ -937,7 +1735,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 4E 9C 4E 9C 4E 9C D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD FD AB FD AB FD AB D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD FD AB FD AB FD AB D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「큭큭큭……」"
+        ]
       },
       "parts": [
         "",
@@ -947,12 +1749,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "宝条\n「おや、ときにきみは……\n 古代種の娘ではないか」",
-      "baseline": "호조\n「이런,그리고 넌……\n 고대종의 딸이잖은가」",
+      "baseline": "호조\n「이런, 그러고 보니 자네는……\n 고대종 아가씨 아닌가」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 38,
@@ -962,7 +1764,65 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD 71 91 3D 67 4D 75 4D 7F 41 D2 D2 E7 3F FB 2E FB 2F FB 30 7B FB 32 25 41 73 6D 4B DE",
-        "patched_hex": "AB C4 E7 DD 6C 51 3D 24 88 1E E4 FA 4D D2 D2 E7 3F 1E 42 CC 7B E4 FC 50 6C FB C8 8A 13 DE"
+        "patched_hex": "AB C4 E7 DD 6C 51 3D 24 88 1E E4 FA 4D D2 D2 E7 3F 1E 42 CC 7B E4 FC 50 6C FB C8 8A 13 DE",
+        "rewrite_runs": [
+          "호조",
+          "「이런, 그러고 보니 자네는……",
+          " 고대종 아가씨 아닌가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3599,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              159,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3599,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              159,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3599,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              159,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -974,12 +1834,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039": {
       "japanese": "{AERITH}\n「わたし、{AERITH}。\n 名前くらい覚えなさいよ」",
-      "baseline": "{AERITH}\n「난,{AERITH}.\n 이름정도는 기억하라구요」",
+      "baseline": "{AERITH}\n「나, {AERITH}야.\n 이름 정도는 기억해 둬야지」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 39,
@@ -989,7 +1849,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 97 5F 57 3D ED 3E E7 3F FB DD FA 83 4F 87 6D FA 86 6F 73 55 6D 95 DE",
-        "patched_hex": "ED E7 DD 29 3D ED 3E E7 3F 6C FA BA 96 45 31 E4 71 FB 8F A5 A8 22 85 DE"
+        "patched_hex": "ED E7 DD 29 3D ED 3E E7 3F 6C FA BA 96 45 31 E4 71 FB 8F A5 A8 22 85 DE",
+        "rewrite_runs": [
+          "「나, ",
+          "야.",
+          " 이름 정도는 기억해 둬야지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2435,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              169,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2435,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              169,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2435,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              169,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1001,12 +1919,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
       "japanese": "{AERITH}\n「ねえ、宝条博士\n 教えてほしいの」",
-      "baseline": "{AERITH}\n「저기,호조박사님\n 알려줬으면 좋겠는데」",
+      "baseline": "{AERITH}\n「저기, 호조 박사\n 알려 줬으면 좋겠어」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 40,
@@ -1016,7 +1934,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 79 6F 3D FB C9 FB CA FE 29 FC B4 E7 3F FC 76 6F 65 49 57 6D 7B DE",
-        "patched_hex": "ED E7 DD 94 71 3D AB C4 FB 19 6D FA 63 E7 3F E1 70 FD 8C 0B 59 E4 98 1D 31 44 DE"
+        "patched_hex": "ED E7 DD 94 71 3D AB C4 FB 19 6D FA 63 E7 3F E1 70 FD 8C 0B 59 E4 98 1D 31 44 DE",
+        "rewrite_runs": [
+          "「저기, 호조 박사",
+          " 알려 줬으면 좋겠어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1026,12 +1948,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
       "japanese": "{AERITH}\n「わたし、自分が古代種なのは知ってる。\n 母さんに聞いたから」",
-      "baseline": "{AERITH}\n「나,내 자신이 고대종이란 건 알아요.\n 엄마에게 들었으니까」",
+      "baseline": "{AERITH}\n「나, 내가 고대종이라는 건 알아.\n 엄마한테 들었으니까」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 41,
@@ -1041,7 +1963,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 97 5F 57 3D FA 1F FA 81 0B FB 2E FB 2F FB 30 73 7B 41 FC 85 9D 65 8B 3E E7 3F FC AA 55 99 75 FC 86 6D 5F 4B 87 DE",
-        "patched_hex": "ED E7 DD 28 3D 6F E4 92 77 6C E4 1E 42 CC 6C C2 E4 19 E4 E1 7A 85 3E E7 3F FC 8D 5A 6E 1B E4 4B 81 0B 32 27 DE"
+        "patched_hex": "ED E7 DD 28 3D 6F E4 92 77 6C E4 1E 42 CC 6C C2 E4 19 E4 E1 7A 85 3E E7 3F FC 8D 5A 6E 1B E4 4B 81 0B 32 27 DE",
+        "rewrite_runs": [
+          "「나, 내가 고대종이라는 건 알아.",
+          " 엄마한테 들었으니까」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1051,12 +1977,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "042": {
       "japanese": "宝条\n「母さん?\n ああ、イファルナか。\n 元気にしてるのか?」",
-      "baseline": "호조\n「엄마?\n 아아,이파르나인가.\n 잘 지내고 있나?」",
+      "baseline": "호조\n「엄마?\n 아아, 이파르나 말인가.\n 잘 지내고 있나?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 42,
@@ -1066,7 +1992,66 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD FC AA 55 99 AF E7 3F 6B 6B 3D 6C 44 A4 8A 72 4B 3E E7 3F FB D6 FA 3A 75 57 65 8B 7B 4B AF DE",
-        "patched_hex": "AB C4 E7 DD FC 8D 5A AF E7 3F 7A 7A 3D 6C 08 97 28 8F 13 3E E7 3F FB C9 E4 9B 6F 1E E4 91 28 AF DE"
+        "patched_hex": "AB C4 E7 DD FC 8D 5A AF E7 3F 7A 7A 3D 6C 08 97 28 8F 13 3E E7 3F FB C9 E4 9B 6F 1E E4 91 28 AF DE",
+        "rewrite_runs": [
+          "호조",
+          "「엄마?",
+          " 아아, 이파르나 말인가.",
+          " 잘 지내고 있나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3624,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              136,
+              57
+            ],
+            "after": [
+              163,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3624,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              136,
+              57
+            ],
+            "after": [
+              163,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3624,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              136,
+              57
+            ],
+            "after": [
+              163,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1080,7 +2065,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
@@ -1095,7 +2080,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD FC 85 87 73 6D 7B AF E7 3F FA 26 99 17 9F 9D 5F 95 DE",
-        "patched_hex": "ED E7 DD 5E 97 31 E4 18 7F AF E7 3F E5 7A 13 FC 2C 09 DE"
+        "patched_hex": "ED E7 DD 5E 97 31 E4 18 7F AF E7 3F E5 7A 13 FC 2C 09 DE",
+        "rewrite_runs": [
+          "「모르는 거야?",
+          " 돌아가셨어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1105,12 +2094,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
       "japanese": "宝条\n「……そうか」",
-      "baseline": "호조\n「……그렇군」",
+      "baseline": "호조\n「……그런가」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 44,
@@ -1120,7 +2109,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD D2 D2 5D 69 4B DE",
-        "patched_hex": "AB C4 E7 DD D2 D2 24 53 23 DE"
+        "patched_hex": "AB C4 E7 DD D2 D2 24 53 23 DE",
+        "rewrite_runs": [
+          "호조",
+          "「……그런가」"
+        ]
       },
       "parts": [
         "",
@@ -1130,12 +2123,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "{AERITH}\n「……ねえ、博士」{NEW}\n「ジェノバは古代種なの?\n セフィロスは古代種なの?\n わたしと同じ血、流れてるの?」",
-      "baseline": "{AERITH}\n「……저기,박사님」{NEW}\n「제노바는 고대종인 거야?\n 세피로스는 고대종이야?\n 나와 같은 피가 흐르는 거야?」",
+      "baseline": "{AERITH}\n「……저기, 박사」{NEW}\n「제노바는 고대종이야?\n 세피로스는 고대종이야?\n 나와 같은 피가, 흐르는 거야?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 45,
@@ -1145,7 +2138,66 @@
           3
         ],
         "japanese_hex": "ED E7 DD D2 D2 79 6F 3D FE 29 FC B4 DE E8 DD 16 AA 7A 00 41 FB 2E FB 2F FB 30 73 7B AF E7 3F 5A 44 A6 8E 58 41 FB 2E FB 2F FB 30 73 7B AF E7 3F 97 5F 57 67 FB 81 17 FA 59 3D FC A5 8D 65 8B 7B AF DE",
-        "patched_hex": "ED E7 DD D2 D2 94 71 3D FB 19 6D FA 63 DE E8 DD 56 5F A7 31 E4 1E 42 CC 8F E4 18 7F AF E7 3F 72 76 8E 58 31 E4 1E 42 CC 6C 7F AF E7 3F 28 84 E4 17 8A E4 76 13 E4 FC AF 97 31 E4 18 7F AF DE"
+        "patched_hex": "ED E7 DD D2 D2 94 71 3D FB 19 6D FA 63 DE E8 DD 56 5F A7 31 E4 1E 42 CC 8F E4 18 7F AF E7 3F 72 76 8E 58 31 E4 1E 42 CC 6C 7F AF E7 3F 28 84 E4 17 8A E4 76 13 E4 FC AF 97 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「……저기, 박사」",
+          "「제노바는 고대종이야?",
+          " 세피로스는 고대종이야?",
+          " 나와 같은 피가, 흐르는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2508,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              187,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              187,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              187,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1159,7 +2211,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046": {
@@ -1174,7 +2226,11 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD D2 D2 D2 D2 D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD D2 D2 D2 D2 D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD D2 D2 D2 D2 D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「………………」"
+        ]
       },
       "parts": [
         "",
@@ -1184,12 +2240,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "047": {
       "japanese": "宝条\n「……ボソボソ………西へ…\n ………………」",
-      "baseline": "호조\n「……중얼중얼………서쪽에…\n ………………」",
+      "baseline": "호조\n「……중얼중얼………서쪽으로…\n ………………」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 47,
@@ -1199,7 +2255,65 @@
           3
         ],
         "japanese_hex": "FB C9 FB CA E7 DD D2 D2 08 5C 08 5C D2 D2 D2 FC 15 47 D2 E7 3F D2 D2 D2 D2 D2 D2 DE",
-        "patched_hex": "AB C4 E7 DD D2 D2 FA C4 FB 92 FA C4 FB 92 D2 D2 D2 54 FC 12 6E D2 E7 3F D2 D2 D2 D2 D2 D2 DE"
+        "patched_hex": "AB C4 E7 DD D2 D2 FA C4 FB 92 FA C4 FB 92 D2 D2 D2 54 FC 12 6E D2 E7 3F D2 D2 D2 D2 D2 D2 DE",
+        "rewrite_runs": [
+          "호조",
+          "「……중얼중얼………서쪽으로…",
+          " ………………」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2526,
+            "id": 2,
+            "before": [
+              178,
+              8,
+              181,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2526,
+            "id": 2,
+            "before": [
+              178,
+              8,
+              181,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2526,
+            "id": 2,
+            "before": [
+              178,
+              8,
+              181,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1211,12 +2325,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "048": {
       "japanese": "{AERITH}\n「ボソボソ作戦?\n ってことは、何か隠してる!」",
-      "baseline": "{AERITH}\n「중얼중얼?\n 이라는 건,뭔가 숨기고 있어!」",
+      "baseline": "{AERITH}\n「중얼중얼 작전이야?\n 그렇다면, 뭔가 숨기고 있어!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 48,
@@ -1226,7 +2340,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 08 5C 08 5C FB AE FA AE AF E7 3F 9D 65 53 67 41 3D FB 27 4B FC 42 57 65 8B AE DE",
-        "patched_hex": "ED E7 DD FA C4 FB 92 FA C4 FB 92 AF E7 3F 6C A8 31 E4 19 3D FB 11 13 E4 FB 62 71 1E E4 91 09 AE DE"
+        "patched_hex": "ED E7 DD FA C4 FB 92 FA C4 FB 92 AF E7 3F 6C A8 31 E4 19 3D FB 11 13 E4 FB 62 71 1E E4 91 09 AE DE",
+        "rewrite_runs": [
+          "「중얼중얼 작전이야?",
+          " 그렇다면, 뭔가 숨기고 있어!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1236,12 +2354,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "049": {
       "japanese": "{TIFA}\n「ねぇ!\n 答えなさいよ!!」",
-      "baseline": "{TIFA}\n「저기!\n 대답하라구!!」",
+      "baseline": "{TIFA}\n「이봐!\n 대답하라고!!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 49,
@@ -1251,7 +2369,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 79 AB AE E7 3F FD 13 6F 73 55 6D 95 AE AE DE",
-        "patched_hex": "EC E7 DD 94 71 AE E7 3F 42 FA 69 A5 A8 22 AE AE DE"
+        "patched_hex": "EC E7 DD 94 71 AE E7 3F 42 FA 69 A5 A8 22 AE AE DE",
+        "rewrite_runs": [
+          "「이봐!",
+          " 대답하라고!!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1261,12 +2383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "051": {
       "japanese": "{CLOUD}\n「……だめだ。\n むだだよ」",
-      "baseline": "{CLOUD}\n「……젠장.\n 시간낭비다」",
+      "baseline": "{CLOUD}\n「……안 되겠군.\n 소용없어」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 51,
@@ -1276,7 +2398,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 1F 83 1F 3E E7 3F 81 1F 1F 95 DE",
-        "patched_hex": "EA E7 DD D2 D2 FB D6 93 3E E7 3F B0 15 FA 46 43 79 DE"
+        "patched_hex": "EA E7 DD D2 D2 FB D6 93 3E E7 3F B0 15 FA 46 43 79 DE",
+        "rewrite_runs": [
+          "「……안 되겠군.",
+          " 소용없어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2166,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              99,
+              57
+            ],
+            "after": [
+              110,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2166,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              99,
+              57
+            ],
+            "after": [
+              110,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2166,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              99,
+              57
+            ],
+            "after": [
+              110,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1286,12 +2465,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "053": {
       "japanese": "「この暑さのなか、実験服をぬぐことはない。\n 知的な男のダンディズムよね〜」",
-      "baseline": "「이 더위에 연구복을 벗지 않다니.\n 지적인 남자의 댄디즘이네〜」",
+      "baseline": "「이 더위에도, 실험복을 벗지 않다니.\n 지적인 남자의 댄디즘이네~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 53,
@@ -1301,7 +2480,11 @@
           3
         ],
         "japanese_hex": "DD 53 7B FE B7 55 7B 73 4B 3D FA CB FB D8 FD 75 9B 77 0F 53 67 41 73 6D 3E E7 3F FC 85 FB 75 73 FC AB 7B 1E 98 24 A6 18 80 95 79 D1 DE",
-        "patched_hex": "DD 6C E4 55 6A 6E E4 CB 22 FB 30 8B E4 FD 5B 9B E4 7C 79 32 3E E7 3F 9B 65 8F E4 2A 92 7B E4 FB 01 FA 97 FC 09 6C AA D1 DE"
+        "patched_hex": "DD 6C E4 55 6A 6E E4 CB 22 FB 30 8B E4 FD 5B 9B E4 7C 79 32 3E E7 3F 9B 65 8F E4 2A 92 7B E4 FB 01 FA 97 FC 09 6C AA D1 DE",
+        "rewrite_runs": [
+          "「이 더위에도, 실험복을 벗지 않다니.",
+          " 지적인 남자의 댄디즘이네~」"
+        ]
       },
       "parts": [
         "",
@@ -1311,12 +2494,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "058": {
       "japanese": "「そうだっ!!\n わすれてたわ!」{NEW}\n「な〜んか、あなたにつたえなきゃ \n いけないことがあったのよ」",
-      "baseline": "「그래!!\n 잊어버리고 있었다!」{NEW}\n「뭔〜가,당신에게 전하지 않으면\n 안되는 게 있었어요」",
+      "baseline": "「맞다!!\n 잊고 있었어!」{NEW}\n「뭔~가, 너한테 전해야 할 \n 말이 있었는데」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 58,
@@ -1326,7 +2509,13 @@
           3
         ],
         "japanese_hex": "DD 5D 69 1F 9D AE AE E7 3F 97 59 8D 65 5F 97 AE DE E8 DD 73 D1 99 4B 3D 6B 73 5F 75 63 5F 6F 73 4D 9F 3F E7 3F 6D 51 73 6D 53 67 0B 6B 9D 5F 7B 95 DE",
-        "patched_hex": "DD 24 4F AE AE E7 3F FB C5 09 40 88 1E E4 91 81 79 AE DE E8 DD FB 11 D1 13 3D 00 77 6E 1B E4 95 A5 9B E4 7C 0B 59 E7 3F 8D 47 31 E4 1B E4 91 81 09 85 DE"
+        "patched_hex": "DD 24 4F AE AE E7 3F FB C5 09 40 88 1E E4 91 81 79 AE DE E8 DD FB 11 D1 13 3D 00 77 6E 1B E4 95 A5 9B E4 7C 0B 59 E7 3F 8D 47 31 E4 1B E4 91 81 09 85 DE",
+        "rewrite_runs": [
+          "「맞다!!",
+          " 잊고 있었어!」",
+          "「뭔~가, 너한테 전해야 할 ",
+          " 말이 있었는데」"
+        ]
       },
       "parts": [
         "",
@@ -1340,7 +2529,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "059": {
@@ -1355,7 +2544,11 @@
           3
         ],
         "japanese_hex": "DD 5D 69 95 AE E7 3F 6B 8D 95 AE DE",
-        "patched_hex": "DD 24 4F AE E7 3F 24 18 7F AE DE"
+        "patched_hex": "DD 24 4F AE E7 3F 24 18 7F AE DE",
+        "rewrite_runs": [
+          "「그래!",
+          " 그거야!」"
+        ]
       },
       "parts": [
         "",
@@ -1365,12 +2558,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "060": {
       "japanese": "「きのうのことなんだけど\n 海から黒マントの男があがってきたの。\n ザバザバってさあ」{NEW}\n「ゴールドソーサーのチケットもってたような\n 気がしたけど……そんなわけないよね。\n あれって、まぼろしかなあ」",
-      "baseline": "「어제 있었던 일인데\n 바다에서 검은 망토의 남자가 나왔어요.\n 저벅저벅하면서 말이죠」{NEW}\n「골드 소서의 티켓을 가지고 있던 것\n 같기도……그럴 일은 없겠지만 말이죠.\n 그건,환상이었으려나」",
+      "baseline": "「어제 있었던 일인데\n 바다에서 검은 망토 남자가 올라왔어.\n 철벅철벅거리면서 말이야」{NEW}\n「골드 소서 티켓을 가지고 있었던 것\n 같은데……그럴 리는 없겠지.\n 그거, 환상이었을까」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 60,
@@ -1380,7 +2573,68 @@
           3
         ],
         "japanese_hex": "DD 4D 7B 69 7B 53 67 73 99 1F 51 27 E7 3F FA 0F 4B 87 FA 18 7C 98 66 7B FC AB 0B 6B 0B 9D 65 4D 5F 7B 3E E7 3F 14 00 14 00 9D 65 55 6B DE E8 DD 12 D0 8A 26 5C D0 54 D0 7B 60 50 9C 66 85 9D 65 5F 95 69 73 E7 3F FA 3A 0B 57 5F 51 27 D2 D2 5D 99 73 97 51 73 6D 95 79 3E E7 3F 6B 8D 9D 65 3D 7D 09 8F 57 4B 73 6B DE",
-        "patched_hex": "DD 09 56 E4 91 81 75 E4 90 8F 44 E7 3F A7 79 6E 54 E4 FA 0B 8A E4 FA C6 0F 7B E4 2A 92 13 E4 28 FB AB 09 85 3E E7 3F 94 FE 5C 94 FE 5C A5 59 54 E4 26 6C 99 DE E8 DD FA 1B 02 E4 73 54 7B E4 07 FC 49 8B E4 13 9B 1E E4 91 75 E4 1F E7 3F 17 71 45 D2 D2 24 FA 9C E4 90 8A E4 30 1D 9B 5C E4 26 6C 99 3E E7 3F 24 19 3D FC A3 0A 6C 81 0B 70 28 DE"
+        "patched_hex": "DD 09 56 E4 91 81 75 E4 90 8F 44 E7 3F A7 79 6E 54 E4 FA 0B 8A E4 FA C6 0F 7B E4 2A 92 13 E4 28 FB AB 09 85 3E E7 3F 94 FE 5C 94 FE 5C A5 59 54 E4 26 6C 99 DE E8 DD FA 1B 02 E4 73 54 7B E4 07 FC 49 8B E4 13 9B 1E E4 91 75 E4 1F E7 3F 17 71 45 D2 D2 24 FA 9C E4 90 8A E4 30 1D 9B 5C E4 26 6C 99 3E E7 3F 24 19 3D FC A3 0A 6C 81 0B 70 28 DE",
+        "rewrite_runs": [
+          "「어제 있었던 일인데",
+          " 바다에서 검은 망토 남자가 올라왔어.",
+          " 철벅철벅거리면서 말이야」",
+          "「골드 소서 티켓을 가지고 있었던 것",
+          " 같은데……그럴 리는 없겠지.",
+          " 그거, 환상이었을까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3858,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              230,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3858,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              230,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3858,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              230,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1398,12 +2652,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "061": {
       "japanese": "「ねえ、ねえ?\n きのう、ルーファウス来たんでしょ」",
-      "baseline": "「저기,저기?\n 어제,루퍼스씨가 왔잖아」",
+      "baseline": "「저기, 저기?\n 어제, 루퍼스가 왔잖아」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 61,
@@ -1413,7 +2667,11 @@
           3
         ],
         "japanese_hex": "DD 79 6F 3D 79 6F AF E7 3F 4D 7B 69 3D 8A D0 44 A4 68 58 FC 87 5F 99 25 57 A3 DE",
-        "patched_hex": "DD 94 71 3D 94 71 AF E7 3F 09 56 3D FA B3 FC 77 58 FB 7E 13 E4 FB AB FB C8 7A DE"
+        "patched_hex": "DD 94 71 3D 94 71 AF E7 3F 09 56 3D FA B3 FC 77 58 FB 7E 13 E4 FB AB FB C8 7A DE",
+        "rewrite_runs": [
+          "「저기, 저기?",
+          " 어제, 루퍼스가 왔잖아」"
+        ]
       },
       "parts": [
         "",
@@ -1423,12 +2681,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "062": {
       "japanese": "「彼、昔はプレジデントのボンボンで〜。\n ついたあだなが、プレジデントボンボン!」{NEW}\n「そこで遊んでるサーファーたちと\n たいして変わらなかったのよ」",
-      "baseline": "「그는 옛날엔 회장의 도련님이어서〜\n 붙여진 별명이 회장도련님!」{NEW}\n「저기서 놀고있는 서퍼들과\n 별반 다를 게 없었어」",
+      "baseline": "「그 사람, 예전에는 사장네 도련님이었거든~.\n 그래서 붙은 별명이, 사장 도련님!」{NEW}\n「저기서 놀고 있는 서퍼들하고\n 별로 다르지 않았어」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 62,
@@ -1438,7 +2696,66 @@
           3
         ],
         "japanese_hex": "DD FD 51 3D FE 2C 41 2D 8C 16 24 98 66 7B 08 98 08 98 25 D1 3E E7 3F 63 6D 5F 6B 1F 73 0B 3D 2D 8C 16 24 98 66 08 98 08 98 AE DE E8 DD 5D 53 25 FD 35 99 25 8B 54 D0 44 A4 D0 5F 61 67 E7 3F 5F 6D 57 65 FA 7A 97 87 73 4B 9D 5F 7B 95 DE",
-        "patched_hex": "DD 24 31 E4 FD 84 FA 42 FB 98 E4 FC A6 93 7B E4 45 FA A4 FA 63 6C 09 54 D1 E7 3F FB 3D 82 9D E4 06 FB 08 6C E4 FC A6 93 45 FA A4 FA 63 AE DE E8 DD 94 71 54 E4 FA 54 1E 91 31 E4 54 FC 77 4B 20 E7 3F 06 FB 1B E4 79 0D E4 1B E4 30 81 09 DE"
+        "patched_hex": "DD 24 31 E4 FD 84 FA 42 FB 98 E4 FC A6 93 7B E4 45 FA A4 FA 63 6C 09 54 D1 E7 3F FB 3D 82 9D E4 06 FB 08 6C E4 FC A6 93 45 FA A4 FA 63 AE DE E8 DD 94 71 54 E4 FA 54 1E 91 31 E4 54 FC 77 4B 20 E7 3F 06 FB 1B E4 79 0D E4 1B E4 30 81 09 DE",
+        "rewrite_runs": [
+          "「그 사람, 예전에는 사장네 도련님이었거든~.",
+          " 그래서 붙은 별명이, 사장 도련님!」",
+          "「저기서 놀고 있는 서퍼들하고",
+          " 별로 다르지 않았어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4045,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              238,
+              41
+            ],
+            "after": [
+              268,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4045,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              238,
+              41
+            ],
+            "after": [
+              268,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4045,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              238,
+              41
+            ],
+            "after": [
+              268,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1452,12 +2769,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "063": {
       "japanese": "「へへ……\n ぜんぶ、とられちゃったよ」",
-      "baseline": "「헤헤……\n 전부,찍었다구」",
+      "baseline": "「헤헤……\n 전부, 뺏겨 버렸네」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 63,
@@ -1467,7 +2784,11 @@
           3
         ],
         "japanese_hex": "DD 47 47 D2 D2 E7 3F 1B 99 05 3D 67 87 8D 61 9F 9D 5F 95 DE",
-        "patched_hex": "DD 46 46 D2 D2 E7 3F 95 69 3D FD 9E 81 79 22 DE"
+        "patched_hex": "DD 46 46 D2 D2 E7 3F 95 69 3D FD 9E 81 79 22 DE",
+        "rewrite_runs": [
+          "「헤헤……",
+          " 전부, 뺏겨 버렸네」"
+        ]
       },
       "parts": [
         "",
@@ -1477,12 +2798,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "064": {
       "japanese": "「いまきた子でがまんすっか?」",
-      "baseline": "「지금 온 애로 적당히 어때?」",
+      "baseline": "「방금 온 애로 만족할까?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 64,
@@ -1492,7 +2813,10 @@
           3
         ],
         "japanese_hex": "DD 6D 7D 4D 5F FB 0D 25 0B 7D 99 59 9D 4B AF DE",
-        "patched_hex": "DD 9B 25 E4 FB A4 E4 FB 87 8E E4 65 00 AD E4 09 4D AF DE"
+        "patched_hex": "DD 9B 25 E4 FB A4 E4 FB 87 8E E4 65 00 AD E4 09 4D AF DE",
+        "rewrite_runs": [
+          "「방금 온 애로 만족할까?」"
+        ]
       },
       "parts": [
         "",
@@ -1500,12 +2824,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "065": {
       "japanese": "「でも、彼がいっしょじゃん」",
-      "baseline": "「이봐,남자친구 있잖아」",
+      "baseline": "「그래도, 남자친구가 같이 있잖아」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 65,
@@ -1515,7 +2839,114 @@
           3
         ],
         "japanese_hex": "DD 25 85 3D FD 51 0B 6D 9D 57 A3 17 9F 99 DE",
-        "patched_hex": "DD 6C 03 3D 2A 92 FC 39 22 E4 91 FB C8 7A DE"
+        "patched_hex": "DD 6C 03 3D 2A 92 FC 39 22 E4 91 FB C8 7A DE",
+        "rewrite_runs": [
+          "「그래도, 남자친구가 같이 있잖아」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4805,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              160,
+              25
+            ],
+            "after": [
+              210,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4805,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              160,
+              25
+            ],
+            "after": [
+              210,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4805,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              160,
+              25
+            ],
+            "after": [
+              210,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4862,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              160,
+              25
+            ],
+            "after": [
+              210,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4862,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              160,
+              25
+            ],
+            "after": [
+              210,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4862,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              160,
+              25
+            ],
+            "after": [
+              210,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1523,12 +2954,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "066": {
       "japanese": "「あんくらいなら\n だいじょぶだいじょぶ」",
-      "baseline": "「저정도라면\n 괜찮아,괜찮아」",
+      "baseline": "「저 정도면\n 괜찮아 괜찮아」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 66,
@@ -1538,7 +2969,11 @@
           3
         ],
         "japanese_hex": "DD 6B 99 4F 87 6D 73 87 E7 3F 1F 6D 17 A3 05 1F 6D 17 A3 05 DE",
-        "patched_hex": "DD 94 96 45 A8 59 E7 3F FA 21 FD 0E 7A 3D FA 21 FD 0E 7A DE"
+        "patched_hex": "DD 94 96 45 A8 59 E7 3F FA 21 FD 0E 7A 3D FA 21 FD 0E 7A DE",
+        "rewrite_runs": [
+          "「저 정도면",
+          " 괜찮아 괜찮아」"
+        ]
       },
       "parts": [
         "",
@@ -1548,12 +2983,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "067": {
       "japanese": "「ねぇ? そだろ!」",
-      "baseline": "「응? 안그래?」",
+      "baseline": "「응? 그렇지!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 67,
@@ -1563,7 +2998,10 @@
           3
         ],
         "japanese_hex": "DD 79 AB AF 3F 5D 1F 8F AE DE",
-        "patched_hex": "DD FB BE AF E4 8D 24 4F AF DE"
+        "patched_hex": "DD FB BE AF E4 8D 24 4F AF DE",
+        "rewrite_runs": [
+          "「응? 그렇지!」"
+        ]
       },
       "parts": [
         "",
@@ -1571,12 +3009,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "068": {
       "japanese": "「ウヒ……\n あの二人組にするか?」",
-      "baseline": "「우히……\n 저 2명은 어때?」",
+      "baseline": "「우히……\n 저 둘로 할까?」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 68,
@@ -1586,7 +3024,11 @@
           3
         ],
         "japanese_hex": "DD 68 42 D2 D2 E7 3F 6B 7B FD CD FB 91 FC 2A 75 59 8B 4B AF DE",
-        "patched_hex": "DD 68 AD D2 D2 E7 3F 94 E4 35 FB 08 8A E4 09 4D AF DE"
+        "patched_hex": "DD 68 AD D2 D2 E7 3F 94 E4 35 FB 08 8A E4 09 4D AF DE",
+        "rewrite_runs": [
+          "「우히……",
+          " 저 둘로 할까?」"
+        ]
       },
       "parts": [
         "",
@@ -1596,12 +3038,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "069": {
       "japanese": "「へへ……\n おれ、左の子がいい!」",
-      "baseline": "「헤헤……\n 난,왼쪽의 애로!」",
+      "baseline": "「헤헤……\n 나는, 왼쪽 애가 좋아!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 69,
@@ -1611,7 +3053,64 @@
           3
         ],
         "japanese_hex": "DD 47 47 D2 D2 E7 3F 71 8D 3D FB C2 7B FB 0D 0B 6D 6D AE DE",
-        "patched_hex": "DD 46 46 D2 D2 E7 3F 29 3D FB AF FC 12 7B E4 FB 87 8E AE DE"
+        "patched_hex": "DD 46 46 D2 D2 E7 3F 29 3D FB AF FC 12 7B E4 FB 87 8E AE DE",
+        "rewrite_runs": [
+          "「헤헤……",
+          " 나는, 왼쪽 애가 좋아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4916,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              147,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4916,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              147,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4916,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              147,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1621,12 +3120,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "070": {
       "japanese": "「じゃ、おれ右でがまんするよ」",
-      "baseline": "「그럼,난 오른쪽 애로 하지」",
+      "baseline": "「그럼, 나는 오른쪽으로 만족할게」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 70,
@@ -1636,7 +3135,63 @@
           3
         ],
         "japanese_hex": "DD 17 9F 3D 71 8D FA A8 25 0B 7D 99 59 8B 95 DE",
-        "patched_hex": "DD 24 FB 3F 3D 29 E4 83 FA B9 FC 12 E4 FB 87 8E E4 A5 9B DE"
+        "patched_hex": "DD 24 FB 3F 3D 29 E4 83 FA B9 FC 12 E4 FB 87 8E E4 A5 9B DE",
+        "rewrite_runs": [
+          "「그럼, 나는 오른쪽으로 만족할게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4929,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              180,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4929,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              180,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4929,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              180,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1644,12 +3199,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "071": {
       "japanese": "「ねぇねぇ……\n ヘヘ……ちょっとは俺とも話してよ」",
-      "baseline": "「저기저기……\n 헤헤……나랑 좀 얘기 안할래?」",
+      "baseline": "「저기 저기……\n 헤헤……나하고도 얘기 좀 해 줘」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 71,
@@ -1659,7 +3214,64 @@
           3
         ],
         "japanese_hex": "DD 79 AB 79 AB D2 D2 E7 3F 46 46 D2 D2 61 A3 9D 67 41 FC B1 67 85 FC 9B 57 65 95 DE",
-        "patched_hex": "DD 94 71 94 71 D2 D2 E7 3F 46 46 D2 D2 28 FA 96 E4 FB DE E4 FD 54 71 E4 8D 04 4F AF DE"
+        "patched_hex": "DD 94 71 94 71 D2 D2 E7 3F 46 46 D2 D2 28 FA 96 E4 FB DE E4 FD 54 71 E4 8D 04 4F AF DE",
+        "rewrite_runs": [
+          "「저기 저기……",
+          " 헤헤……나하고도 얘기 좀 해 줘」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5292,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              206,
+              41
+            ],
+            "after": [
+              212,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5292,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              206,
+              41
+            ],
+            "after": [
+              212,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5292,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              206,
+              41
+            ],
+            "after": [
+              212,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1669,12 +3281,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "072": {
       "japanese": "「うひゃ〜!!\n たちけて〜!!」{NEW}\n「ハァッハァッ……!\n いきつぎわすれちゃうだろ〜!!」",
-      "baseline": "「우햐〜!!\n 살려줘어〜!!」{NEW}\n「하악하악……!\n 숨쉬는거 잊어버렸잖아〜!!」",
+      "baseline": "「우햐~!!\n 살려 줘~!!」{NEW}\n「하악하악……!\n 숨 쉬는 걸 잊어버리겠잖아~!!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 72,
@@ -1684,7 +3296,66 @@
           3
         ],
         "japanese_hex": "DD 69 43 9F D1 AE AE E7 3F 5F 61 51 65 D1 AE AE DE E8 DD 40 A4 9C 40 A4 9C D2 D2 AE E7 3F 6D 4D 63 0D 97 59 8D 61 9F 69 1F 8F D1 AE AE DE",
-        "patched_hex": "DD 68 FE 56 D1 AE AE E7 3F FB 49 70 FC 02 09 D1 AE AE DE E8 DD A5 FB 80 A5 FB 80 D2 D2 AE E7 3F FB 62 FB 69 31 18 E4 FB C5 09 40 FA A7 FB C8 7A D1 AE AE DE"
+        "patched_hex": "DD 68 FE 56 D1 AE AE E7 3F FB 49 70 FC 02 09 D1 AE AE DE E8 DD A5 FB 80 A5 FB 80 D2 D2 AE E7 3F FB 62 FB 69 31 18 E4 FB C5 09 40 FA A7 FB C8 7A D1 AE AE DE",
+        "rewrite_runs": [
+          "「우햐~!!",
+          " 살려 줘~!!」",
+          "「하악하악……!",
+          " 숨 쉬는 걸 잊어버리겠잖아~!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4757,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              194,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4757,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              194,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4757,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              194,
+              41
+            ],
+            "after": [
+              203,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1698,12 +3369,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "073": {
       "japanese": "「きみたち、コレル山へ向かうなら\n 『金の針』を買っていくほうがいいよ」{NEW}\n「よくいうでしょう?」{NEW}\n「そなえあればうれいなし。\n とらぬたぬきのかわざんようってば\n ボクってインテリ!」",
-      "baseline": "「당신들,코렐산에 가는 거면\n 『금침』을 사갖고 가는 게 좋아」{NEW}\n「자주 말하잖아?」{NEW}\n「유비무환,\n 독장수셈을 한다고,\n 역시 나는 똑똑해!」",
+      "baseline": "「너희, 코렐산에 갈 거라면\n 『금침』을 사 가는 게 좋겠어」{NEW}\n「흔히들 그러잖아?」{NEW}\n「유비무환이라잖아.\n 김칫국부터 마신다는 말도 있고\n 나 좀 유식하지!」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 73,
@@ -1713,7 +3384,15 @@
           3
         ],
         "japanese_hex": "DD 4D 7F 5F 61 3D 52 8C 8A FA 56 47 FD 33 4B 69 73 87 E7 3F B0 FA 99 7B FA 9A B1 9B FD 45 9D 65 6D 4F 49 69 0B 6D 6D 95 DE E8 DD 95 4F 6D 69 25 57 A3 69 AF DE E8 DD 5D 73 6F 6B 8D 01 69 8D 6D 73 57 3E E7 3F 67 87 77 5F 77 4D 7B 4B 97 15 99 95 69 9D 65 01 E7 3F 08 4E 9D 65 6C 98 64 88 AE DE",
-        "patched_hex": "DD 00 77 4B 3D 9F FA A1 FB 48 6E E4 13 31 E4 18 59 E7 3F FD C8 25 C9 FD C9 8B E4 6D FC C6 1E E4 13 31 E4 1B E4 98 7A DE E8 DD 92 9A E4 26 A5 FB C8 7A AF DE E8 DD A9 43 80 FC A3 3D E7 3F 4C 93 BB FD 6D 8B E4 A6 79 1E 3D E7 3F FB 9A B0 E4 28 31 E4 FD 43 FD 43 01 AE DE"
+        "patched_hex": "DD 00 77 4B 3D 9F FA A1 FB 48 6E E4 13 31 E4 18 59 E7 3F FD C8 25 C9 FD C9 8B E4 6D FC C6 1E E4 13 31 E4 1B E4 98 7A DE E8 DD 92 9A E4 26 A5 FB C8 7A AF DE E8 DD A9 43 80 FC A3 3D E7 3F 4C 93 BB FD 6D 8B E4 A6 79 1E 3D E7 3F FB 9A B0 E4 28 31 E4 FD 43 FD 43 01 AE DE",
+        "rewrite_runs": [
+          "「너희, 코렐산에 갈 거라면",
+          " 『금침』을 사 가는 게 좋겠어」",
+          "「흔히들 그러잖아?」",
+          "「유비무환이라잖아.",
+          " 김칫국부터 마신다는 말도 있고",
+          " 나 좀 유식하지!」"
+        ]
       },
       "parts": [
         "",
@@ -1731,12 +3410,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "076": {
       "japanese": "「うひゃ!!\n 話しかけないで〜!」{NEW}\n「ウップ! ブクブク………\n しずんじゃうよ〜」",
-      "baseline": "「우햐!!\n 말걸지 말라고〜!」{NEW}\n「으흡! 꼬로록\n 가라앉는다구〜」",
+      "baseline": "「우햐!!\n 말 걸지 마~!」{NEW}\n「우웁! 꼬르륵………\n 가라앉잖아~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 76,
@@ -1746,7 +3425,13 @@
           3
         ],
         "japanese_hex": "DD 69 43 9F AE AE E7 3F FC 9B 57 4B 51 73 6D 25 D1 AE DE E8 DD 68 9C 2D AE 3F 04 4E 04 4E D2 D2 D2 E7 3F 57 19 99 17 9F 69 95 D1 DE",
-        "patched_hex": "DD 68 FE 56 AE AE E7 3F 26 1A 9B E4 26 A8 1E D1 AE DE E8 DD 0B FC B4 AE E4 FB 94 8E FA AA E7 3F 13 A8 FB 81 31 79 22 D1 DE"
+        "patched_hex": "DD 68 FE 56 AE AE E7 3F 26 1A 9B E4 26 A8 1E D1 AE DE E8 DD 0B FC B4 AE E4 FB 94 8E FA AA E7 3F 13 A8 FB 81 31 79 22 D1 DE",
+        "rewrite_runs": [
+          "「우햐!!",
+          " 말 걸지 마~!」",
+          "「우웁! 꼬르륵………",
+          " 가라앉잖아~」"
+        ]
       },
       "parts": [
         "",
@@ -1760,12 +3445,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "077": {
       "japanese": "「いつものことだが\n 本日もあいてにされないのであった」",
-      "baseline": "「늘상 있는 일이지만\n 오늘도 상대해주는 사람이 없었어」",
+      "baseline": "「늘 있는 일이지만\n 오늘도 상대해 주는 사람이 없었다」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 77,
@@ -1775,7 +3460,64 @@
           3
         ],
         "japanese_hex": "DD 6D 63 85 7B 53 67 1F 0B E7 3F FB AA FC 30 85 6B 6D 65 75 55 8D 73 6D 7B 25 6B 9D 5F DE",
-        "patched_hex": "DD FA 5E 0A E4 91 31 E4 90 6C 9B 5C E7 3F 83 FA 5E 45 E4 0A 42 01 9A 31 E4 6D A1 6C E4 30 81 09 DE"
+        "patched_hex": "DD FA 5E 0A E4 91 31 E4 90 6C 9B 5C E7 3F 83 FA 5E 45 E4 0A 42 01 9A 31 E4 6D A1 6C E4 30 81 09 DE",
+        "rewrite_runs": [
+          "「늘 있는 일이지만",
+          " 오늘도 상대해 주는 사람이 없었다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5271,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              212,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5271,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              212,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5271,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              212,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1785,12 +3527,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "079": {
       "japanese": "「海の風と太陽。\n 自然っていいわね〜。\n いきかえるわ〜」",
-      "baseline": "「바닷바람과 태양\n 자연은 좋구나〜\n 살아있어〜」",
+      "baseline": "「바닷바람과 태양.\n 자연은 참 좋네~.\n 다시 살 것 같아~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 79,
@@ -1800,7 +3542,12 @@
           3
         ],
         "japanese_hex": "DD FA 0F 7B FA 38 67 FC 78 FC 79 3E E7 3F FA 1F FC 92 9D 65 6D 6D 97 79 D1 3E E7 3F 6D 4D 4B 6F 8B 97 D1 DE",
-        "patched_hex": "DD A7 FA 6A A7 A1 20 E4 FC 5B FB 8D E7 3F 92 CB 8A E4 98 22 28 D1 E7 3F FB 49 7A 91 09 D1 DE"
+        "patched_hex": "DD A7 FA 6A A7 A1 20 E4 FC 5B FB 8D E7 3F 92 CB 8A E4 98 22 28 D1 E7 3F FB 49 7A 91 09 D1 DE",
+        "rewrite_runs": [
+          "「바닷바람과 태양.",
+          " 자연은 참 좋네~.",
+          " 다시 살 것 같아~」"
+        ]
       },
       "parts": [
         "",
@@ -1812,12 +3559,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "080": {
       "japanese": "「あら? ちょうどいいところに」{NEW}\n「オイルぬって\n いただけますか?」\n    よろこんで\n    おことわりだ",
-      "baseline": "「어라? 마침 딱 이네요」{NEW}\n「오일 발라주실 수\n 있나요?」\n    기쁘게\n    거절한다",
+      "baseline": "「어머? 마침 잘 왔네」{NEW}\n「오일을 발라\n 주시겠어요?」\n    기꺼이\n    거절하겠어",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 80,
@@ -1827,7 +3574,14 @@
           3
         ],
         "japanese_hex": "DD 6B 87 AF 3F 61 A3 69 27 6D 6D 67 53 8F 75 DE E8 DD 70 6C 8A 77 9D 65 E7 3F 6D 5F 1F 51 7D 59 4B AF DE E7 3F 3F 3F 3F 95 8F 53 99 25 E7 3F 3F 3F 3F 71 53 67 97 89 1F",
-        "patched_hex": "DD 09 A8 AF E4 5A C9 E4 FD 3F E4 6C AA 85 DE E8 DD 83 90 E4 63 A8 9A 78 E4 BB E7 3F 91 28 85 AF DE E7 3F 3F 3F 3F 71 FD 67 1B E7 3F 3F 3F 3F 18 FB D2 A6 79"
+        "patched_hex": "DD 09 A8 AF E4 5A C9 E4 FD 3F E4 6C AA 85 DE E8 DD 83 90 E4 63 A8 9A 78 E4 BB E7 3F 91 28 85 AF DE E7 3F 3F 3F 3F 71 FD 67 1B E7 3F 3F 3F 3F 18 FB D2 A6 79",
+        "rewrite_runs": [
+          "「어머? 마침 잘 왔네」",
+          "「오일을 발라",
+          " 주시겠어요?」",
+          "    기꺼이",
+          "    거절하겠어"
+        ]
       },
       "parts": [
         "",
@@ -1843,12 +3597,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "082": {
       "japanese": "「あら、おかたいのね」",
-      "baseline": "「어머,딱딱하시긴」",
+      "baseline": "「어머, 고지식하시기는」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 82,
@@ -1858,7 +3612,63 @@
           3
         ],
         "japanese_hex": "DD 6B 87 3D 71 4B 5F 6D 7B 79 DE",
-        "patched_hex": "DD 09 FA CE 3D FD 3F FD 3F A5 B0 FA 30 DE"
+        "patched_hex": "DD 09 FA CE 3D FD 3F FD 3F A5 B0 FA 30 DE",
+        "rewrite_runs": [
+          "「어머, 고지식하시기는」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4253,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              138,
+              25
+            ],
+            "after": [
+              155,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4253,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              138,
+              25
+            ],
+            "after": [
+              155,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4253,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              138,
+              25
+            ],
+            "after": [
+              155,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1866,12 +3676,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "084": {
       "japanese": "「うひゃ!!\n 話しかけないで〜!」{NEW}\n「世界の終わりまでに\n 上手におよげるように\n がんばってんだから〜」",
-      "baseline": "「우햐!!\n 말걸지 말라고〜!」{NEW}\n「세상이 끝나기 전까진\n 헤엄 잘 칠 수 있게\n 열심히 할 거니까〜」",
+      "baseline": "「우햐!!\n 말 걸지 마~!」{NEW}\n「세상이 끝나기 전에는\n 수영을 잘할 수 있도록\n 열심히 연습하고 있는 거니까~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 84,
@@ -1881,7 +3691,67 @@
           3
         ],
         "japanese_hex": "DD 69 43 9F AE AE E7 3F FC 9B 57 4B 51 73 6D 25 D1 AE DE E8 DD FA 58 FC 7A 7B FB DA 97 89 7D 25 75 E7 3F FB 2B FA 72 75 71 95 11 8B 95 69 75 E7 3F 0B 99 01 9D 65 99 1F 4B 87 D1 DE",
-        "patched_hex": "DD 68 FE 56 AE AE E7 3F 26 1A 9B E4 26 A8 1E D1 AE DE E8 DD 72 0A 6C E4 FA 3F 28 71 E4 95 27 9D E7 3F 46 FC 8D E4 FB C9 E4 FC 3A E4 BB E4 91 1B E7 3F FB 9C FB 73 AD E4 04 E4 18 32 27 D1 DE"
+        "patched_hex": "DD 68 FE 56 AE AE E7 3F 26 1A 9B E4 26 A8 1E D1 AE DE E8 DD 72 0A 6C E4 FA 3F 28 71 E4 95 27 9D E7 3F 46 FC 8D E4 FB C9 E4 FC 3A E4 BB E4 91 1B E7 3F FB 9C FB 73 AD E4 04 E4 18 32 27 D1 DE",
+        "rewrite_runs": [
+          "「우햐!!",
+          " 말 걸지 마~!」",
+          "「세상이 끝나기 전에는",
+          " 수영을 잘할 수 있도록",
+          " 열심히 연습하고 있는 거니까~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4667,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              149,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4667,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              149,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4667,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              149,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1897,12 +3767,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "085": {
       "japanese": "「メテオはねてまてか……\n なんだってあんなもんが\n ふってくんだろ」",
-      "baseline": "「메테오는 누구를 기다리는 건가……\n 왜 저런 게\n 내려오는걸까」",
+      "baseline": "「메테오는 누워서 기다리란 건가……\n 어쩌다 저런 게\n 떨어지는 걸까」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 85,
@@ -1912,7 +3782,65 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 41 79 65 7D 65 4B D2 D2 E7 3F 73 99 1F 9D 65 6B 99 73 85 99 0B E7 3F 45 9D 65 4F 99 1F 8F DE",
-        "patched_hex": "DD 5D A3 83 31 E4 FA 58 22 0D E4 71 79 88 31 E4 19 13 D2 D2 E7 3F FB AD E4 94 51 E4 1B E7 3F 6F 70 83 31 1A 27 DE"
+        "patched_hex": "DD 5D A3 83 31 E4 FA 58 22 0D E4 71 79 88 31 E4 19 13 D2 D2 E7 3F FB AD E4 94 51 E4 1B E7 3F 6F 70 83 31 1A 27 DE",
+        "rewrite_runs": [
+          "「메테오는 누워서 기다리란 건가……",
+          " 어쩌다 저런 게",
+          " 떨어지는 걸까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5248,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              153,
+              57
+            ],
+            "after": [
+              216,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5248,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              153,
+              57
+            ],
+            "after": [
+              216,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5248,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              153,
+              57
+            ],
+            "after": [
+              216,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1924,12 +3852,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "086": {
       "japanese": "「だんだん近づいてきてるの。\n だれか、なんとかしてくれるのよね」",
-      "baseline": "「점점 가까워지고 있어.\n 누군가,어떻게든 해주겠지?」",
+      "baseline": "「점점 가까이 오고 있어.\n 누군가, 어떻게든 해 주겠지」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 86,
@@ -1939,7 +3867,11 @@
           3
         ],
         "japanese_hex": "DD 1F 99 1F 99 FD 22 23 6D 65 4D 65 8B 7B 3E E7 3F 1F 8D 4B 3D 73 99 67 4B 57 65 4F 8D 8B 7B 95 79 DE",
-        "patched_hex": "DD FB D3 FB D3 E4 13 27 FB B7 9B 1E E4 91 09 3E E7 3F FA 58 23 13 3D 09 FA 8C 1B 4A E4 01 9A 1D 9B AF DE"
+        "patched_hex": "DD FB D3 FB D3 E4 13 27 FB B7 9B 1E E4 91 09 3E E7 3F FA 58 23 13 3D 09 FA 8C 1B 4A E4 01 9A 1D 9B AF DE",
+        "rewrite_runs": [
+          "「점점 가까이 오고 있어.",
+          " 누군가, 어떻게든 해 주겠지」"
+        ]
       },
       "parts": [
         "",
@@ -1949,12 +3881,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "087": {
       "japanese": "「海の風と太陽とメテオ。\n 自然って不思議よね〜」",
-      "baseline": "「바닷바람과 태양과 메테오\n 자연이란 건 신기하네〜」",
+      "baseline": "「바닷바람과 태양과 메테오.\n 자연은 참 신기하네~」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 87,
@@ -1964,7 +3896,64 @@
           3
         ],
         "japanese_hex": "DD FA 0F 7B FA 38 67 FC 78 FC 79 67 82 64 70 3E E7 3F FA 1F FC 92 9D 65 FB 0C FC 8D FC C6 95 79 D1 DE",
-        "patched_hex": "DD A7 FA 6A A7 A1 20 E4 FC 5B FB 8D 20 E4 5D A3 83 E7 3F 92 CB 6C C2 E4 19 E4 77 71 A5 AA D1 DE"
+        "patched_hex": "DD A7 FA 6A A7 A1 20 E4 FC 5B FB 8D 20 E4 5D A3 83 E7 3F 92 CB 6C C2 E4 19 E4 77 71 A5 AA D1 DE",
+        "rewrite_runs": [
+          "「바닷바람과 태양과 메테오.",
+          " 자연은 참 신기하네~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3980,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              153,
+              41
+            ],
+            "after": [
+              174,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3980,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              153,
+              41
+            ],
+            "after": [
+              174,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3980,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              153,
+              41
+            ],
+            "after": [
+              174,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1974,12 +3963,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "088": {
       "japanese": "「世界の終わりでも\n おいしいカクテルを飲みながら\n ゆるりゆるゆるとすごしたいわ〜!」{NEW}\n「ウェッ……の・み・す・ぎ」",
-      "baseline": "「세계의 종말이라해도\n 맛있는 칵테일을 마시면서\n 느긋이 천〜천〜히 지내고 싶어〜!」{NEW}\n「우에……너ㆍ무ㆍ마ㆍ셨ㆍ다」",
+      "baseline": "「세상이 끝나더라도\n 맛있는 칵테일을 마시면서\n 느긋하게 아주 느긋하게 지내고 싶어~!」{NEW}\n「우웩……과・음・했・어」",
       "seed": {
         "field": "DEL3.DAT",
         "string_id": 88,
@@ -1989,7 +3978,66 @@
           3
         ],
         "japanese_hex": "DD FA 58 FC 7A 7B FB DA 97 89 25 85 E7 3F 71 6D 57 6D 4A 4E 64 8A 9B FE 32 7F 73 0B 87 E7 3F 93 8B 89 93 8B 93 8B 67 59 13 57 5F 6D 97 D1 AE DE E8 DD 68 AA 9C D2 D2 7B CE 7F CE 59 CE 0D DE",
-        "patched_hex": "DD 72 FA 17 7B E4 CC 26 6C A8 01 45 E7 3F FA C5 91 31 E4 FC 3D A3 90 8B E4 5A B0 59 54 E7 3F FA 5D FD 08 6C E4 FC 22 D1 FC 22 D1 AD E4 9B 6F 1E E4 FA AF 09 D1 AE DE E8 DD 68 6E D2 D2 2D CE 80 CE 5A CE FC 2C CE 79 DE"
+        "patched_hex": "DD 72 FA 17 7B E4 CC 26 6C A8 01 45 E7 3F FA C5 91 31 E4 FC 3D A3 90 8B E4 5A B0 59 54 E7 3F FA 5D FD 08 6C E4 FC 22 D1 FC 22 D1 AD E4 9B 6F 1E E4 FA AF 09 D1 AE DE E8 DD 68 6E D2 D2 2D CE 80 CE 5A CE FC 2C CE 79 DE",
+        "rewrite_runs": [
+          "「세상이 끝나더라도",
+          " 맛있는 칵테일을 마시면서",
+          " 느긋하게 아주 느긋하게 지내고 싶어~!」",
+          "「우웩……과・음・했・어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4177,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              203,
+              57
+            ],
+            "after": [
+              250,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4177,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              203,
+              57
+            ],
+            "after": [
+              250,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4177,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              203,
+              57
+            ],
+            "after": [
+              250,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -2003,8 +4051,1163 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "030-D1": {
+      "japanese": "宝条\n「なるほど……\n これはイケるかもしれないな」{NEW}\n「ソルジャーか……クックックッ。\n ん、私の実験のサンプルにならんか?」",
+      "baseline": "호조\n「과연……\n 이건 잘될지도 모르겠군」{NEW}\n「솔저라……큭큭큭.\n 음, 내 실험의 샘플이 되지 않겠나?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 30,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FB C9 FB CA E7 DD 73 8B 49 27 D2 D2 E7 3F 53 8D 41 6C 50 8B 4B 85 57 8D 73 6D 73 DE E8 DD 5C 8A 16 9E D0 4B D2 D2 4E 9C 4E 9C 4E 9C 3E E7 3F 99 3D FC B5 7B FA CB FB D8 7B 54 98 2D 8A 75 73 87 99 4B AF DE",
+        "patched_hex": "AB C4 E7 DD 20 CB D2 D2 E7 3F 6C 19 E4 FB C9 E4 FA 77 9B 45 E4 5E 97 1D 09 DE E8 DD FB 5B FB D8 8F 13 D2 D2 FD AB FD AB FD AB 3E E7 3F 8C 3D 28 7B E4 78 FC 96 FB 4E 7D 6C E4 47 9B E4 7C 1D 28 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "호조",
+          "「과연……",
+          " 이건 잘될지도 모르겠군」",
+          "「솔저라……큭큭큭.",
+          " 음, 내 실험의 샘플이 되지 않겠나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3518,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              226,
+              57
+            ],
+            "after": [
+              234,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D2": {
+      "japanese": "宝条\n「なるほど……\n これはイケるかもしれないな」{NEW}\n「ソルジャーか……クックックッ。\n ん、私の実験のサンプルにならんか?」",
+      "baseline": "호조\n「과연……\n 이건 잘될지도 모르겠군」{NEW}\n「솔저라……큭큭큭.\n 음, 내 실험의 샘플이 되지 않겠나?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 30,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FB C9 FB CA E7 DD 73 8B 49 27 D2 D2 E7 3F 53 8D 41 6C 50 8B 4B 85 57 8D 73 6D 73 DE E8 DD 5C 8A 16 9E D0 4B D2 D2 4E 9C 4E 9C 4E 9C 3E E7 3F 99 3D FC B5 7B FA CB FB D8 7B 54 98 2D 8A 75 73 87 99 4B AF DE",
+        "patched_hex": "AB C4 E7 DD 20 CB D2 D2 E7 3F 6C 19 E4 FB C9 E4 FA 77 9B 45 E4 5E 97 1D 09 DE E8 DD FB 5B FB D8 8F 13 D2 D2 FD AB FD AB FD AB 3E E7 3F 8C 3D 28 7B E4 78 FC 96 FB 4E 7D 6C E4 47 9B E4 7C 1D 28 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "호조",
+          "「과연……",
+          " 이건 잘될지도 모르겠군」",
+          "「솔저라……큭큭큭.",
+          " 음, 내 실험의 샘플이 되지 않겠나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3518,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              226,
+              57
+            ],
+            "after": [
+              234,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D3": {
+      "japanese": "宝条\n「なるほど……\n これはイケるかもしれないな」{NEW}\n「ソルジャーか……クックックッ。\n ん、私の実験のサンプルにならんか?」",
+      "baseline": "호조\n「과연……\n 이건 잘될지도 모르겠군」{NEW}\n「솔저라……큭큭큭.\n 음, 내 실험의 샘플이 되지 않겠나?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 30,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FB C9 FB CA E7 DD 73 8B 49 27 D2 D2 E7 3F 53 8D 41 6C 50 8B 4B 85 57 8D 73 6D 73 DE E8 DD 5C 8A 16 9E D0 4B D2 D2 4E 9C 4E 9C 4E 9C 3E E7 3F 99 3D FC B5 7B FA CB FB D8 7B 54 98 2D 8A 75 73 87 99 4B AF DE",
+        "patched_hex": "AB C4 E7 DD 20 CB D2 D2 E7 3F 6C 19 E4 FB C9 E4 FA 77 9B 45 E4 5E 97 1D 09 DE E8 DD FB 5B FB D8 8F 13 D2 D2 FD AB FD AB FD AB 3E E7 3F 8C 3D 28 7B E4 78 FC 96 FB 4E 7D 6C E4 47 9B E4 7C 1D 28 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "호조",
+          "「과연……",
+          " 이건 잘될지도 모르겠군」",
+          "「솔저라……큭큭큭.",
+          " 음, 내 실험의 샘플이 되지 않겠나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3518,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              226,
+              57
+            ],
+            "after": [
+              234,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "035-D1": {
+      "japanese": "{RED XIII}\n「ゼェゼェ……\n やめろ、{CLOUD}」",
+      "baseline": "{RED XIII}\n「헥헥……\n 그만둬, {CLOUD}」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 35,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EE E7 DD 1A AA 1A AA D2 D2 E7 3F 91 83 8F 3D EA DE",
+        "patched_hex": "EE E7 DD FD BC FD BC D2 D2 E7 3F 24 5C FA 7B A8 3D EA DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「헥헥……",
+          " 그만둬, ",
+          "」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3073,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              156,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "035-D2": {
+      "japanese": "{RED XIII}\n「ゼェゼェ……\n やめろ、{CLOUD}」",
+      "baseline": "{RED XIII}\n「헥헥……\n 그만둬, {CLOUD}」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 35,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EE E7 DD 1A AA 1A AA D2 D2 E7 3F 91 83 8F 3D EA DE",
+        "patched_hex": "EE E7 DD FD BC FD BC D2 D2 E7 3F 24 5C FA 7B A8 3D EA DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「헥헥……",
+          " 그만둬, ",
+          "」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3073,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              156,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "035-D3": {
+      "japanese": "{RED XIII}\n「ゼェゼェ……\n やめろ、{CLOUD}」",
+      "baseline": "{RED XIII}\n「헥헥……\n 그만둬, {CLOUD}」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 35,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EE E7 DD 1A AA 1A AA D2 D2 E7 3F 91 83 8F 3D EA DE",
+        "patched_hex": "EE E7 DD FD BC FD BC D2 D2 E7 3F 24 5C FA 7B A8 3D EA DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「헥헥……",
+          " 그만둬, ",
+          "」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3073,
+            "id": 3,
+            "before": [
+              8,
+              100,
+              156,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "050-D1": {
+      "japanese": "{RED XIII}\n「ガルルル……!!\n ……ゼェハァ……」",
+      "baseline": "{RED XIII}\n「가르르르……!!\n ……헥하악……」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 50,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EE E7 DD 0A 8A 8A 8A D2 D2 AE AE E7 3F D2 D2 1A AA 40 A4 D2 D2 DE",
+        "patched_hex": "EE E7 DD 13 97 97 97 D2 D2 AE AE E7 3F D2 D2 FD BC A5 FB 80 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「가르르르……!!",
+          " ……헥하악……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "050-D2": {
+      "japanese": "{RED XIII}\n「ガルルル……!!\n ……ゼェハァ……」",
+      "baseline": "{RED XIII}\n「가르르르……!!\n ……헥하악……」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 50,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EE E7 DD 0A 8A 8A 8A D2 D2 AE AE E7 3F D2 D2 1A AA 40 A4 D2 D2 DE",
+        "patched_hex": "EE E7 DD 13 97 97 97 D2 D2 AE AE E7 3F D2 D2 FD BC A5 FB 80 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「가르르르……!!",
+          " ……헥하악……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "050-D3": {
+      "japanese": "{RED XIII}\n「ガルルル……!!\n ……ゼェハァ……」",
+      "baseline": "{RED XIII}\n「가르르르……!!\n ……헥하악……」",
+      "parts": [
+        "{RED XIII}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 50,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EE E7 DD 0A 8A 8A 8A D2 D2 AE AE E7 3F D2 D2 1A AA 40 A4 D2 D2 DE",
+        "patched_hex": "EE E7 DD 13 97 97 97 D2 D2 AE AE E7 3F D2 D2 FD BC A5 FB 80 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「가르르르……!!",
+          " ……헥하악……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "054-D1": {
+      "japanese": "「宝条先生のボソボソを通訳するね」{NEW}\n「ここから西のコレル山をこえて\n 進んでる……」{NEW}\n「わかったかしら?\n わたし、よくわかんな〜い」",
+      "baseline": "「호조 선생님의 중얼중얼을 통역해 줄게」{NEW}\n「여기서 서쪽의 코렐산을 넘어\n 나아가고 있다……」{NEW}\n「알겠어?\n 나는, 잘 모르겠네~」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 54,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FB C9 FB CA FB 0B FA 15 7B 08 5C 08 5C 9B FB 46 FE 41 59 8B 79 DE E8 DD 53 53 4B 87 FC 15 7B 52 8C 8A FA 56 9B 53 6F 65 E7 3F FB 2C 99 25 8B D2 D2 DE E8 DD 97 4B 9D 5F 4B 57 87 AF E7 3F 97 5F 57 3D 95 4F 97 4B 99 73 D1 6D DE",
+        "patched_hex": "DD AB C4 FB 19 6D FA 63 7B E4 FA C4 FB 92 18 FA BE 8B E7 3F FC 69 FB 9A 01 FB E5 1B 85 DE E8 DD 82 71 54 E4 54 FC 12 7B E4 9F FA A1 FB 48 8B E4 FA 4F 09 54 E7 3F 28 7A 15 79 D2 D2 DE E8 DD E1 1D 28 85 AF E7 3F 45 FC 69 E4 80 FB 6D E4 26 8F 9B E4 5E 97 1D AA D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조 선생님의 중얼중얼을 통역해 줄게」",
+          "「여기서 서쪽의 코렐산을 넘어",
+          " 나아가고 있다……」",
+          "「알겠어?",
+          " 나는, 잘 모르겠네~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4070,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              214,
+              41
+            ],
+            "after": [
+              242,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "054-D2": {
+      "japanese": "「宝条先生のボソボソを通訳するね」{NEW}\n「ここから西のコレル山をこえて\n 進んでる……」{NEW}\n「わかったかしら?\n わたし、よくわかんな〜い」",
+      "baseline": "「호조 선생님의 중얼중얼을 통역해 줄게」{NEW}\n「여기서 서쪽의 코렐산을 넘어\n 나아가고 있다……」{NEW}\n「알겠어?\n 나는, 잘 모르겠네~」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 54,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FB C9 FB CA FB 0B FA 15 7B 08 5C 08 5C 9B FB 46 FE 41 59 8B 79 DE E8 DD 53 53 4B 87 FC 15 7B 52 8C 8A FA 56 9B 53 6F 65 E7 3F FB 2C 99 25 8B D2 D2 DE E8 DD 97 4B 9D 5F 4B 57 87 AF E7 3F 97 5F 57 3D 95 4F 97 4B 99 73 D1 6D DE",
+        "patched_hex": "DD AB C4 FB 19 6D FA 63 7B E4 FA C4 FB 92 18 FA BE 8B E7 3F FC 69 FB 9A 01 FB E5 1B 85 DE E8 DD 82 71 54 E4 54 FC 12 7B E4 9F FA A1 FB 48 8B E4 FA 4F 09 54 E7 3F 28 7A 15 79 D2 D2 DE E8 DD E1 1D 28 85 AF E7 3F 45 FC 69 E4 80 FB 6D E4 26 8F 9B E4 5E 97 1D AA D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조 선생님의 중얼중얼을 통역해 줄게」",
+          "「여기서 서쪽의 코렐산을 넘어",
+          " 나아가고 있다……」",
+          "「알겠어?",
+          " 나는, 잘 모르겠네~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4070,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              214,
+              41
+            ],
+            "after": [
+              242,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "054-D3": {
+      "japanese": "「宝条先生のボソボソを通訳するね」{NEW}\n「ここから西のコレル山をこえて\n 進んでる……」{NEW}\n「わかったかしら?\n わたし、よくわかんな〜い」",
+      "baseline": "「호조 선생님의 중얼중얼을 통역해 줄게」{NEW}\n「여기서 서쪽의 코렐산을 넘어\n 나아가고 있다……」{NEW}\n「알겠어?\n 나는, 잘 모르겠네~」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 54,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FB C9 FB CA FB 0B FA 15 7B 08 5C 08 5C 9B FB 46 FE 41 59 8B 79 DE E8 DD 53 53 4B 87 FC 15 7B 52 8C 8A FA 56 9B 53 6F 65 E7 3F FB 2C 99 25 8B D2 D2 DE E8 DD 97 4B 9D 5F 4B 57 87 AF E7 3F 97 5F 57 3D 95 4F 97 4B 99 73 D1 6D DE",
+        "patched_hex": "DD AB C4 FB 19 6D FA 63 7B E4 FA C4 FB 92 18 FA BE 8B E7 3F FC 69 FB 9A 01 FB E5 1B 85 DE E8 DD 82 71 54 E4 54 FC 12 7B E4 9F FA A1 FB 48 8B E4 FA 4F 09 54 E7 3F 28 7A 15 79 D2 D2 DE E8 DD E1 1D 28 85 AF E7 3F 45 FC 69 E4 80 FB 6D E4 26 8F 9B E4 5E 97 1D AA D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조 선생님의 중얼중얼을 통역해 줄게」",
+          "「여기서 서쪽의 코렐산을 넘어",
+          " 나아가고 있다……」",
+          "「알겠어?",
+          " 나는, 잘 모르겠네~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4070,
+            "id": 1,
+            "before": [
+              8,
+              100,
+              214,
+              41
+            ],
+            "after": [
+              242,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "055-D1": {
+      "japanese": "「宝条先生だったら、よろこんで\n 実験台になっちゃう!」",
+      "baseline": "「호조 선생님이라면, 기꺼이\n 실험 대상이 될래!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 55,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FB C9 FB CA FB 0B FA 15 1F 9D 5F 87 3D 95 8F 53 99 25 E7 3F FA CB FB D8 FE 89 75 73 9D 61 9F 69 AE DE",
+        "patched_hex": "DD AB C4 FB 19 6D FA 63 6C A8 59 3D 71 FD 67 1B E7 3F 78 FC 96 BD 13 E4 FA 77 4F 85 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조 선생님이라면, 기꺼이",
+          " 실험 대상이 될래!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "055-D2": {
+      "japanese": "「宝条先生だったら、よろこんで\n 実験台になっちゃう!」",
+      "baseline": "「호조 선생님이라면, 기꺼이\n 실험 대상이 될래!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 55,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FB C9 FB CA FB 0B FA 15 1F 9D 5F 87 3D 95 8F 53 99 25 E7 3F FA CB FB D8 FE 89 75 73 9D 61 9F 69 AE DE",
+        "patched_hex": "DD AB C4 FB 19 6D FA 63 6C A8 59 3D 71 FD 67 1B E7 3F 78 FC 96 BD 13 E4 FA 77 4F 85 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조 선생님이라면, 기꺼이",
+          " 실험 대상이 될래!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "055-D3": {
+      "japanese": "「宝条先生だったら、よろこんで\n 実験台になっちゃう!」",
+      "baseline": "「호조 선생님이라면, 기꺼이\n 실험 대상이 될래!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 55,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FB C9 FB CA FB 0B FA 15 1F 9D 5F 87 3D 95 8F 53 99 25 E7 3F FA CB FB D8 FE 89 75 73 9D 61 9F 69 AE DE",
+        "patched_hex": "DD AB C4 FB 19 6D FA 63 6C A8 59 3D 71 FD 67 1B E7 3F 78 FC 96 BD 13 E4 FA 77 4F 85 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「호조 선생님이라면, 기꺼이",
+          " 실험 대상이 될래!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "056-D1": {
+      "japanese": "「はあ……宝条先生。\n いま、いずこ」{NEW}\n「先生、なにかを発見〜\n 解明〜したみたいなの」{NEW}\n「で、それっきり……\n やっぱり、西のコレル山にむかったのかしら」",
+      "baseline": "「하아……호조 선생님.\n 지금, 어디에 계실까」{NEW}\n「선생님이, 뭔가를 발견~\n 규명~하신 것 같아」{NEW}\n「그러고는, 그 뒤로 감감무소식……\n 역시, 서쪽 코렐산으로 가신 걸까」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 56,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 41 6B D2 D2 FB C9 FB CA FB 0B FA 15 3E E7 3F 6D 7D 3D 6D 19 53 DE E8 DD FB 0B FA 15 3D 73 75 4B 9B FA 8D FB CF D1 E7 3F FC 35 FA 52 D1 57 5F 7F 5F 6D 73 7B DE E8 DD 25 3D 5D 8D 9D 4D 89 D2 D2 E7 3F 91 9D 2A 89 3D FC 15 7B 52 8C 8A FA 56 75 81 4B 9D 5F 7B 4B 57 87 DE",
+        "patched_hex": "DD A5 7A D2 D2 AB C4 FB 19 6D FA 63 3E E7 3F 9B 25 3D 09 FA 97 6E E4 FA 17 78 27 DE E8 DD FB 19 6D FA 63 3D FB 11 13 0D E4 63 FA 12 0E FC 66 32 79 D1 E7 3F 01 FB 08 69 FC 56 02 FA BF 32 79 AE E7 3F A8 1E E4 01 67 1E E4 FA AF 8A 44 DE E8 DD 24 FD 66 8F 44 D2 D2 E7 3F FB 9A B0 3D 54 FC 12 7B E4 9F FA A1 FB 48 6E E4 13 FC 2C 8B 70 28 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하아……호조 선생님.",
+          " 지금, 어디에 계실까」",
+          "「선생님이, 뭔가를 발견~",
+          " 규명~하신 것 같아」",
+          "「그러고는, 그 뒤로 감감무소식……",
+          " 역시, 서쪽 코렐산으로 가신 걸까」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "056-D2": {
+      "japanese": "「はあ……宝条先生。\n いま、いずこ」{NEW}\n「先生、なにかを発見〜\n 解明〜したみたいなの」{NEW}\n「で、それっきり……\n やっぱり、西のコレル山にむかったのかしら」",
+      "baseline": "「하아……호조 선생님.\n 지금, 어디에 계실까」{NEW}\n「선생님이, 뭔가를 발견~\n 규명~하신 것 같아」{NEW}\n「그러고는, 그 뒤로 감감무소식……\n 역시, 서쪽 코렐산으로 가신 걸까」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 56,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 41 6B D2 D2 FB C9 FB CA FB 0B FA 15 3E E7 3F 6D 7D 3D 6D 19 53 DE E8 DD FB 0B FA 15 3D 73 75 4B 9B FA 8D FB CF D1 E7 3F FC 35 FA 52 D1 57 5F 7F 5F 6D 73 7B DE E8 DD 25 3D 5D 8D 9D 4D 89 D2 D2 E7 3F 91 9D 2A 89 3D FC 15 7B 52 8C 8A FA 56 75 81 4B 9D 5F 7B 4B 57 87 DE",
+        "patched_hex": "DD A5 7A D2 D2 AB C4 FB 19 6D FA 63 3E E7 3F 9B 25 3D 09 FA 97 6E E4 FA 17 78 27 DE E8 DD FB 19 6D FA 63 3D FB 11 13 0D E4 63 FA 12 0E FC 66 32 79 D1 E7 3F 01 FB 08 69 FC 56 02 FA BF 32 79 AE E7 3F A8 1E E4 01 67 1E E4 FA AF 8A 44 DE E8 DD 24 FD 66 8F 44 D2 D2 E7 3F FB 9A B0 3D 54 FC 12 7B E4 9F FA A1 FB 48 6E E4 13 FC 2C 8B 70 28 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하아……호조 선생님.",
+          " 지금, 어디에 계실까」",
+          "「선생님이, 뭔가를 발견~",
+          " 규명~하신 것 같아」",
+          "「그러고는, 그 뒤로 감감무소식……",
+          " 역시, 서쪽 코렐산으로 가신 걸까」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "056-D3": {
+      "japanese": "「はあ……宝条先生。\n いま、いずこ」{NEW}\n「先生、なにかを発見〜\n 解明〜したみたいなの」{NEW}\n「で、それっきり……\n やっぱり、西のコレル山にむかったのかしら」",
+      "baseline": "「하아……호조 선생님.\n 지금, 어디에 계실까」{NEW}\n「선생님이, 뭔가를 발견~\n 규명~하신 것 같아」{NEW}\n「그러고는, 그 뒤로 감감무소식……\n 역시, 서쪽 코렐산으로 가신 걸까」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 56,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 41 6B D2 D2 FB C9 FB CA FB 0B FA 15 3E E7 3F 6D 7D 3D 6D 19 53 DE E8 DD FB 0B FA 15 3D 73 75 4B 9B FA 8D FB CF D1 E7 3F FC 35 FA 52 D1 57 5F 7F 5F 6D 73 7B DE E8 DD 25 3D 5D 8D 9D 4D 89 D2 D2 E7 3F 91 9D 2A 89 3D FC 15 7B 52 8C 8A FA 56 75 81 4B 9D 5F 7B 4B 57 87 DE",
+        "patched_hex": "DD A5 7A D2 D2 AB C4 FB 19 6D FA 63 3E E7 3F 9B 25 3D 09 FA 97 6E E4 FA 17 78 27 DE E8 DD FB 19 6D FA 63 3D FB 11 13 0D E4 63 FA 12 0E FC 66 32 79 D1 E7 3F 01 FB 08 69 FC 56 02 FA BF 32 79 AE E7 3F A8 1E E4 01 67 1E E4 FA AF 8A 44 DE E8 DD 24 FD 66 8F 44 D2 D2 E7 3F FB 9A B0 3D 54 FC 12 7B E4 9F FA A1 FB 48 6E E4 13 FC 2C 8B 70 28 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하아……호조 선생님.",
+          " 지금, 어디에 계실까」",
+          "「선생님이, 뭔가를 발견~",
+          " 규명~하신 것 같아」",
+          "「그러고는, 그 뒤로 감감무소식……",
+          " 역시, 서쪽 코렐산으로 가신 걸까」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "057-D1": {
+      "japanese": "「ちょっとくやしかったな」{NEW}\n「宝条先生、なにかを発見したとき\n 子供みたいにうれしそうな顔で\n クックックッって笑って……」{NEW}\n「あと、追っかけちゃおうかな。\n コレル山からゴールドソーサーへ\n ふたりのバカンス♥」",
+      "baseline": "「조금은 속상했어」{NEW}\n「호조 선생님이, 뭔가를 발견했을 때\n 어린애처럼 기쁜 얼굴로\n 큭큭큭 웃더니……」{NEW}\n「뒤를, 쫓아가 볼까.\n 코렐산에서 골드 소서로\n 둘만의 바캉스♥」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 57,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 61 A3 9D 67 4F 91 57 4B 9D 5F 73 DE E8 DD FB C9 FB CA FB 0B FA 15 3D 73 75 4B 9B FA 8D FB CF 57 5F 67 4D E7 3F FB 0D FB 0E 7F 5F 6D 75 69 8D 57 5D 69 73 FC D0 25 E7 3F 4E 9C 4E 9C 4E 9C 9D 65 FD 32 9D 65 D2 D2 DE E8 DD 6B 67 3D FC C9 9D 4B 51 61 9F 71 69 4B 73 3E E7 3F 52 8C 8A FA 56 4B 87 12 D0 8A 26 5C D0 54 D0 47 E7 3F 45 5F 89 7B 00 4A 98 58 D9 DE",
+        "patched_hex": "DD C4 25 E4 24 88 FC AE 1A DE E8 DD AB C4 FB 19 6D FA 63 3D FB 11 13 E4 63 FA 12 0E 8B E4 4D 3D E7 3F 7A 6C FC 20 FB 3F E4 71 FA 00 E4 FB 92 FA 26 8B E4 A5 1E FB 50 E7 3F FD AB FD AB FD AB A5 59 54 E4 FB B5 0B B0 1E D2 D2 DE E8 DD 79 8C FB 98 3D FD 9A 7A 13 FB 32 27 28 3E E7 3F 9F FA A1 FB 48 6E 54 E4 FA 1B 02 E4 73 54 8E E7 3F FA 79 5C 7B E4 A7 FE 68 58 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「조금은 속상했어」",
+          "「호조 선생님이, 뭔가를 발견했을 때",
+          " 어린애처럼 기쁜 얼굴로",
+          " 큭큭큭 웃더니……」",
+          "「뒤를, 쫓아가 볼까.",
+          " 코렐산에서 골드 소서로",
+          " 둘만의 바캉스♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4284,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              199,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "057-D2": {
+      "japanese": "「ちょっとくやしかったな」{NEW}\n「宝条先生、なにかを発見したとき\n 子供みたいにうれしそうな顔で\n クックックッって笑って……」{NEW}\n「あと、追っかけちゃおうかな。\n コレル山からゴールドソーサーへ\n ふたりのバカンス♥」",
+      "baseline": "「조금은 속상했어」{NEW}\n「호조 선생님이, 뭔가를 발견했을 때\n 어린애처럼 기쁜 얼굴로\n 큭큭큭 웃더니……」{NEW}\n「뒤를, 쫓아가 볼까.\n 코렐산에서 골드 소서로\n 둘만의 바캉스♥」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 57,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 61 A3 9D 67 4F 91 57 4B 9D 5F 73 DE E8 DD FB C9 FB CA FB 0B FA 15 3D 73 75 4B 9B FA 8D FB CF 57 5F 67 4D E7 3F FB 0D FB 0E 7F 5F 6D 75 69 8D 57 5D 69 73 FC D0 25 E7 3F 4E 9C 4E 9C 4E 9C 9D 65 FD 32 9D 65 D2 D2 DE E8 DD 6B 67 3D FC C9 9D 4B 51 61 9F 71 69 4B 73 3E E7 3F 52 8C 8A FA 56 4B 87 12 D0 8A 26 5C D0 54 D0 47 E7 3F 45 5F 89 7B 00 4A 98 58 D9 DE",
+        "patched_hex": "DD C4 25 E4 24 88 FC AE 1A DE E8 DD AB C4 FB 19 6D FA 63 3D FB 11 13 E4 63 FA 12 0E 8B E4 4D 3D E7 3F 7A 6C FC 20 FB 3F E4 71 FA 00 E4 FB 92 FA 26 8B E4 A5 1E FB 50 E7 3F FD AB FD AB FD AB A5 59 54 E4 FB B5 0B B0 1E D2 D2 DE E8 DD 79 8C FB 98 3D FD 9A 7A 13 FB 32 27 28 3E E7 3F 9F FA A1 FB 48 6E 54 E4 FA 1B 02 E4 73 54 8E E7 3F FA 79 5C 7B E4 A7 FE 68 58 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「조금은 속상했어」",
+          "「호조 선생님이, 뭔가를 발견했을 때",
+          " 어린애처럼 기쁜 얼굴로",
+          " 큭큭큭 웃더니……」",
+          "「뒤를, 쫓아가 볼까.",
+          " 코렐산에서 골드 소서로",
+          " 둘만의 바캉스♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4284,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              199,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "057-D3": {
+      "japanese": "「ちょっとくやしかったな」{NEW}\n「宝条先生、なにかを発見したとき\n 子供みたいにうれしそうな顔で\n クックックッって笑って……」{NEW}\n「あと、追っかけちゃおうかな。\n コレル山からゴールドソーサーへ\n ふたりのバカンス♥」",
+      "baseline": "「조금은 속상했어」{NEW}\n「호조 선생님이, 뭔가를 발견했을 때\n 어린애처럼 기쁜 얼굴로\n 큭큭큭 웃더니……」{NEW}\n「뒤를, 쫓아가 볼까.\n 코렐산에서 골드 소서로\n 둘만의 바캉스♥」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 57,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 61 A3 9D 67 4F 91 57 4B 9D 5F 73 DE E8 DD FB C9 FB CA FB 0B FA 15 3D 73 75 4B 9B FA 8D FB CF 57 5F 67 4D E7 3F FB 0D FB 0E 7F 5F 6D 75 69 8D 57 5D 69 73 FC D0 25 E7 3F 4E 9C 4E 9C 4E 9C 9D 65 FD 32 9D 65 D2 D2 DE E8 DD 6B 67 3D FC C9 9D 4B 51 61 9F 71 69 4B 73 3E E7 3F 52 8C 8A FA 56 4B 87 12 D0 8A 26 5C D0 54 D0 47 E7 3F 45 5F 89 7B 00 4A 98 58 D9 DE",
+        "patched_hex": "DD C4 25 E4 24 88 FC AE 1A DE E8 DD AB C4 FB 19 6D FA 63 3D FB 11 13 E4 63 FA 12 0E 8B E4 4D 3D E7 3F 7A 6C FC 20 FB 3F E4 71 FA 00 E4 FB 92 FA 26 8B E4 A5 1E FB 50 E7 3F FD AB FD AB FD AB A5 59 54 E4 FB B5 0B B0 1E D2 D2 DE E8 DD 79 8C FB 98 3D FD 9A 7A 13 FB 32 27 28 3E E7 3F 9F FA A1 FB 48 6E 54 E4 FA 1B 02 E4 73 54 8E E7 3F FA 79 5C 7B E4 A7 FE 68 58 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「조금은 속상했어」",
+          "「호조 선생님이, 뭔가를 발견했을 때",
+          " 어린애처럼 기쁜 얼굴로",
+          " 큭큭큭 웃더니……」",
+          "「뒤를, 쫓아가 볼까.",
+          " 코렐산에서 골드 소서로",
+          " 둘만의 바캉스♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4284,
+            "id": 2,
+            "before": [
+              100,
+              100,
+              199,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "078-D1": {
+      "japanese": "「ナンパならおことわりよ。\n まにあってますから」",
+      "baseline": "「헌팅이라면 사양할게요.\n 아쉬울 건 없거든요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 78,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 72 98 29 73 87 71 53 67 97 89 95 3E E7 3F 7D 75 6B 9D 65 7D 59 4B 87 DE",
+        "patched_hex": "DD FC 95 FC 72 6C A8 59 E4 6D FB 8D 6C 6E 85 3E E7 3F FD 34 09 40 88 32 27 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「헌팅이라면 사양할게요.",
+          " 아쉬울 건 없거든요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "078-D2": {
+      "japanese": "「ナンパならおことわりよ。\n まにあってますから」",
+      "baseline": "「헌팅이라면 사양할게요.\n 아쉬울 건 없거든요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 78,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 72 98 29 73 87 71 53 67 97 89 95 3E E7 3F 7D 75 6B 9D 65 7D 59 4B 87 DE",
+        "patched_hex": "DD FC 95 FC 72 6C A8 59 E4 6D FB 8D 6C 6E 85 3E E7 3F FD 34 09 40 88 32 27 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「헌팅이라면 사양할게요.",
+          " 아쉬울 건 없거든요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "078-D3": {
+      "japanese": "「ナンパならおことわりよ。\n まにあってますから」",
+      "baseline": "「헌팅이라면 사양할게요.\n 아쉬울 건 없거든요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 78,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 72 98 29 73 87 71 53 67 97 89 95 3E E7 3F 7D 75 6B 9D 65 7D 59 4B 87 DE",
+        "patched_hex": "DD FC 95 FC 72 6C A8 59 E4 6D FB 8D 6C 6E 85 3E E7 3F FD 34 09 40 88 32 27 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「헌팅이라면 사양할게요.",
+          " 아쉬울 건 없거든요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "081-D1": {
+      "japanese": "「あ〜ん♥」{NEW}\n「ありがと♥」",
+      "baseline": "「아~앙♥」{NEW}\n「고마워♥」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 81,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 6B D1 99 D9 DE E8 DD 6B 89 0B 67 D9 DE",
+        "patched_hex": "DD FB 85 D1 FD CD DE E8 DD 1E 5A FB B7 85 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아~앙♥」",
+          "「고마워♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "081-D2": {
+      "japanese": "「あ〜ん♥」{NEW}\n「ありがと♥」",
+      "baseline": "「아~앙♥」{NEW}\n「고마워♥」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 81,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 6B D1 99 D9 DE E8 DD 6B 89 0B 67 D9 DE",
+        "patched_hex": "DD FB 85 D1 FD CD DE E8 DD 1E 5A FB B7 85 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아~앙♥」",
+          "「고마워♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "081-D3": {
+      "japanese": "「あ〜ん♥」{NEW}\n「ありがと♥」",
+      "baseline": "「아~앙♥」{NEW}\n「고마워♥」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "DEL3.DAT",
+        "string_id": 81,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 6B D1 99 D9 DE E8 DD 6B 89 0B 67 D9 DE",
+        "patched_hex": "DD FB 85 D1 FD CD DE E8 DD 1E 5A FB B7 85 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아~앙♥」",
+          "「고마워♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

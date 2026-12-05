@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "テントの中",
-      "baseline": "텐트 안   ",
+      "baseline": "텐트 안",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "64 98 66 7B FB 9F",
-        "patched_hex": "FC 63 66 E4 8D E4 E4 E4"
+        "patched_hex": "FC 63 66 E4 8D E4 E4 E4",
+        "rewrite_runs": [
+          "텐트 안"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「事故は、ふせぎようがなかったことは\n み〜んなわかっておるんじゃ」{NEW}\n「でも、だれかに責任を\n 押しつけなければ\n 気がおさまらんかったのじゃよ」",
-      "baseline": "「어쩔 수 없었던 사고란 건\n 모〜두 알고 있지」{NEW}\n「하지만,누군가에게\n 책임을 물고\n 싶었던 게야」",
+      "baseline": "「그 사고는, 막을 도리가 없었다는 걸\n 모~두 알고 있지」{NEW}\n「하지만, 누군가에게 책임을\n 떠넘기지 않으면\n 분이 풀리지 않았던 게야」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 1,
@@ -37,7 +40,67 @@
           3
         ],
         "japanese_hex": "DD FB 2D FC A0 41 3D 45 5B 0D 95 69 0B 73 4B 9D 5F 53 67 41 E7 3F 7F D1 99 73 97 4B 9D 65 71 8B 99 17 9F DE E8 DD 25 85 3D 1F 8D 4B 75 FD 24 FC CC 9B E7 3F FC 72 57 63 51 73 51 8D 01 E7 3F FA 3A 0B 71 55 7D 87 99 4B 9D 5F 7B 17 9F 95 DE",
-        "patched_hex": "DD 09 FD 94 E4 BB E4 30 81 75 E4 6D 1E C2 E4 19 E7 3F 5E D1 49 E4 E1 1E E4 91 9B DE E8 DD A5 9B 5C 3D FA 58 23 13 6E 1B E7 3F FC 1D FB C1 8B E4 FB 10 1E E7 3F FA AF 81 75 E4 1B 7F DE"
+        "patched_hex": "DD 09 FD 94 E4 BB E4 30 81 75 E4 6D 1E C2 E4 19 E7 3F 5E D1 49 E4 E1 1E E4 91 9B DE E8 DD A5 9B 5C 3D FA 58 23 13 6E 1B E7 3F FC 1D FB C1 8B E4 FB 10 1E E7 3F FA AF 81 75 E4 1B 7F DE",
+        "rewrite_runs": [
+          "「그 사고는, 막을 도리가 없었다는 걸",
+          " 모~두 알고 있지」",
+          "「하지만, 누군가에게 책임을",
+          " 떠넘기지 않으면",
+          " 분이 풀리지 않았던 게야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 858,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 858,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 858,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -53,12 +116,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「空から何か降ってくるらしいね?」",
-      "baseline": "「하늘에서 뭐가 떨어진다고 하던데?」",
+      "baseline": "「하늘에서 뭔가 떨어진다더구나?」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 2,
@@ -68,7 +131,63 @@
           3
         ],
         "japanese_hex": "DD FA C7 4B 87 FB 27 4B FC 4D 9D 65 4F 8B 87 57 6D 79 AF DE",
-        "patched_hex": "DD A5 FA 5E 6E 54 E4 61 13 E4 FA 8B 09 9D 79 1E E4 A5 75 44 AF DE"
+        "patched_hex": "DD A5 FA 5E 6E 54 E4 61 13 E4 FA 8B 09 9D 79 1E E4 A5 75 44 AF DE",
+        "rewrite_runs": [
+          "「하늘에서 뭔가 떨어진다더구나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 828,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              199,
+              25
+            ],
+            "after": [
+              209,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 828,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              199,
+              25
+            ],
+            "after": [
+              209,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 828,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              199,
+              25
+            ],
+            "after": [
+              209,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -76,12 +195,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「あんたらのおかげで命びろいしたよ。\n と言っても、あたしゃもう長くないがね」",
-      "baseline": "「당신들 덕분에 수명이 늘었구만.\n 그래봤자 얼마 남지않은 수명이지만 말야」",
+      "baseline": "「자네들 덕분에 목숨을 건졌네.\n 그래봤자, 내 살날도 얼마 남지 않았지만 말이야」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 3,
@@ -91,7 +210,64 @@
           3
         ],
         "japanese_hex": "DD 6B 99 5F 87 7B 71 4B 11 25 FA 42 03 8F 6D 57 5F 95 3E E7 3F 67 FC 58 9D 65 85 3D 6B 5F 57 9F 85 69 FB C5 4F 73 6D 0B 79 DE",
-        "patched_hex": "DD 00 77 4B E4 FA 6B 89 6E E4 BB FB 08 6C E4 FA 5E 81 22 5C 3E E7 3F 24 4F FD 53 92 E4 FB 92 5A E4 2A 9B 7C 8A E4 BB FB 08 6C 9B 5C E4 26 7F DE"
+        "patched_hex": "DD 00 77 4B E4 FA 6B 89 6E E4 BB FB 08 6C E4 FA 5E 81 22 5C 3E E7 3F 24 4F FD 53 92 E4 FB 92 5A E4 2A 9B 7C 8A E4 BB FB 08 6C 9B 5C E4 26 7F DE",
+        "rewrite_runs": [
+          "「자네들 덕분에 목숨을 건졌네.",
+          " 그래봤자, 내 살날도 얼마 남지 않았지만 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 843,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              225,
+              41
+            ],
+            "after": [
+              299,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 843,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              225,
+              41
+            ],
+            "after": [
+              299,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 843,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              225,
+              41
+            ],
+            "after": [
+              299,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -101,12 +277,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「こんなガラクタの町なんかすててよ\n どこかで人生をやり直してぇんだ」",
-      "baseline": "「이런 쓰레기 마을따윈 버리고\n 다른 곳에서 새로 시작하고싶어」",
+      "baseline": "「이런 고물투성이 마을 따위는 버리고\n 다른 데서 인생을 다시 시작하고 싶어」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 4,
@@ -116,7 +292,64 @@
           3
         ],
         "japanese_hex": "DD 53 99 73 0A 86 4E 5E 7B FB 34 73 99 4B 59 65 65 95 E7 3F 27 53 4B 25 FB 91 FA 15 9B 91 89 FA 82 57 65 AB 99 1F DE",
-        "patched_hex": "DD 6C 51 E4 FB 7B DC 71 E4 5A 8B FA 85 FC D1 E4 40 88 1E E7 3F 79 FA B9 E4 FA 1D 6E 54 E4 FB 4B 8E E4 B0 FB C6 A5 1E FA AF 09 DE"
+        "patched_hex": "DD 6C 51 E4 FB 7B DC 71 E4 5A 8B FA 85 FC D1 E4 40 88 1E E7 3F 79 FA B9 E4 FA 1D 6E 54 E4 FB 4B 8E E4 B0 FB C6 A5 1E FA AF 09 DE",
+        "rewrite_runs": [
+          "「이런 고물투성이 마을 따위는 버리고",
+          " 다른 데서 인생을 다시 시작하고 싶어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 925,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              204,
+              41
+            ],
+            "after": [
+              240,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 925,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              204,
+              41
+            ],
+            "after": [
+              240,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 925,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              204,
+              41
+            ],
+            "after": [
+              240,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -126,12 +359,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「バギーカーでも持ってりゃ\n 南のサバクを越えて、川向こうの村に\n 渡れるんだけどよ……」",
-      "baseline": "「버기카 라도 가지고 있다면\n 남쪽의 사막을 넘어,강 건너의 마을에\n 갈 수 있을 텐데……」",
+      "baseline": "「버기카라도 있으면\n 남쪽 사막을 넘어, 강 건너 마을로\n 갈 수 있을 텐데……」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 5,
@@ -141,7 +374,12 @@
           3
         ],
         "japanese_hex": "DD 00 0C D0 4A D0 25 85 FA 70 9D 65 89 9F E7 3F FA B2 7B 54 00 4E 9B FE 34 6F 65 3D FD 6E FD 33 53 69 7B FB 3B 75 E7 3F FD 5D 8D 8B 99 1F 51 27 95 D2 D2 DE",
-        "patched_hex": "DD 40 71 A0 E4 A8 45 E4 13 9B 1E E4 91 79 59 E7 3F 2A FC 12 7B E4 6D FA C2 8B E4 FA 4F 09 3D BA E4 19 2D 7B E4 5A 8B 6E E7 3F 16 E4 BB E4 91 8B E4 FC 63 44 D2 D2 DE"
+        "patched_hex": "DD 40 71 A0 E4 A8 45 E4 13 9B 1E E4 91 79 59 E7 3F 2A FC 12 7B E4 6D FA C2 8B E4 FA 4F 09 3D BA E4 19 2D 7B E4 5A 8B 6E E7 3F 16 E4 BB E4 91 8B E4 FC 63 44 D2 D2 DE",
+        "rewrite_runs": [
+          "「버기카라도 있으면",
+          " 남쪽 사막을 넘어, 강 건너 마을로",
+          " 갈 수 있을 텐데……」"
+        ]
       },
       "parts": [
         "",
@@ -153,12 +391,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「向こうのイドの中で\n 何かが光ってたんだよ」{NEW}\n「ひろったら、お金にかえて\n ゴールドソーサーに行くんだ!」",
-      "baseline": "「저쪽의 우물 안에\n 뭔가가 빛났다구」{NEW}\n「줍게되면,돈이랑 바꿔서\n 골드 소서에 갈 거야!」",
+      "baseline": "「저쪽 우물 안에서\n 뭔가 빛나고 있었어」{NEW}\n「건져 올리면, 돈으로 바꿔서\n 골드 소서에 갈 거야!」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 6,
@@ -168,7 +406,13 @@
           3
         ],
         "japanese_hex": "DD FD 33 53 69 7B 6C 26 7B FB 9F 25 E7 3F FB 27 4B 0B FA BE 9D 65 5F 99 1F 95 DE E8 DD 43 8F 9D 5F 87 3D 71 FA 99 75 4B 6F 65 E7 3F 12 D0 8A 26 5C D0 54 D0 75 FA 7E 4F 99 1F AE DE",
-        "patched_hex": "DD 94 FC 12 7B E4 68 FB 10 E4 8D 6E E7 3F FB 11 13 13 E4 FB 45 FA 45 79 22 DE E8 DD FB E6 1B 47 59 3D BE 6C FA 96 E4 A7 FD 1A 54 E7 3F FA 1B 02 E4 73 54 6E E4 16 E4 18 7F AE DE"
+        "patched_hex": "DD 94 FC 12 7B E4 68 FB 10 E4 8D 6E E7 3F FB 11 13 13 E4 FB 45 FA 45 79 22 DE E8 DD FB E6 1B 47 59 3D BE 6C FA 96 E4 A7 FD 1A 54 E7 3F FA 1B 02 E4 73 54 6E E4 16 E4 18 7F AE DE",
+        "rewrite_runs": [
+          "「저쪽 우물 안에서",
+          " 뭔가 빛나고 있었어」",
+          "「건져 올리면, 돈으로 바꿔서",
+          " 골드 소서에 갈 거야!」"
+        ]
       },
       "parts": [
         "",
@@ -182,12 +426,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「大きくなったら\n 世界中の光る石を集めに行くんだ!」",
-      "baseline": "「어른이 되면\n 세계의 빛나는 돌을 모아볼 거야!」",
+      "baseline": "「내가 크면\n 온 세상의 빛나는 돌을 모으러 갈 거야!」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 7,
@@ -197,7 +441,64 @@
           3
         ],
         "japanese_hex": "DD FA 09 4D 4F 73 9D 5F 87 E7 3F FA 58 FC 7A FB 9F 7B FA BE 8B FB 72 9B FC 8A 83 75 FA 7E 4F 99 1F AE DE",
-        "patched_hex": "DD 09 FA B9 6C E4 47 59 E7 3F 72 FA 17 7B E4 FB 45 28 31 E4 E5 8B E4 5E 7A FB 32 E4 18 7F AE DE"
+        "patched_hex": "DD 09 FA B9 6C E4 47 59 E7 3F 72 FA 17 7B E4 FB 45 28 31 E4 E5 8B E4 5E 7A FB 32 E4 18 7F AE DE",
+        "rewrite_runs": [
+          "「내가 크면",
+          " 온 세상의 빛나는 돌을 모으러 갈 거야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1040,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              219,
+              41
+            ],
+            "after": [
+              250,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1040,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              219,
+              41
+            ],
+            "after": [
+              250,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1040,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              219,
+              41
+            ],
+            "after": [
+              250,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -207,12 +508,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「イドの中からひろい上げたんだ。\n きっとスゴ〜イ石だよ!!」",
-      "baseline": "「우물 안에서 건져 올렸어.\n 분명 엄〜청난 돌일 거야!!」",
+      "baseline": "「우물 안에서 건져 올렸어.\n 분명 엄~청난 돌일 거야!!」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 8,
@@ -222,7 +523,11 @@
           3
         ],
         "japanese_hex": "DD 6C 26 7B FB 9F 4B 87 43 8F 6D FB 2B 11 5F 99 1F 3E E7 3F 4D 9D 67 58 12 D1 6C FB 72 1F 95 AE AE DE",
-        "patched_hex": "DD 68 FB 10 E4 8D 6E 54 E4 19 FB D8 E4 FB A5 FA A7 09 3E E7 3F 89 FB 08 E4 FC 8D D1 FC 25 29 E4 E5 90 E4 18 7F AE AE DE"
+        "patched_hex": "DD 68 FB 10 E4 8D 6E 54 E4 19 FB D8 E4 FB A5 FA A7 09 3E E7 3F 89 FB 08 E4 FC 8D D1 FC 25 29 E4 E5 90 E4 18 7F AE AE DE",
+        "rewrite_runs": [
+          "「우물 안에서 건져 올렸어.",
+          " 분명 엄~청난 돌일 거야!!」"
+        ]
       },
       "parts": [
         "",
@@ -232,12 +537,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「あれれ?\n それじゃ、持ちきれないよ」{NEW}\n「ポケットにしまっておくから\n また、あとで取りにきてね!」",
-      "baseline": "「어라라?\n 그럼,줄 수 없다구」{NEW}\n「주머니에 잘 둘 테니까\n 나중에 또 가지러 와!」",
+      "baseline": "「어라라?\n 그럼, 더는 못 들고 가겠네」{NEW}\n「주머니에 넣어 둘 테니까\n 나중에, 다시 가지러 와!」",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 9,
@@ -247,7 +552,66 @@
           3
         ],
         "japanese_hex": "DD 6B 8D 8D AF E7 3F 5D 8D 17 9F 3D FA 70 61 4D 8D 73 6D 95 DE E8 DD 31 50 9C 66 75 57 7D 9D 65 71 4F 4B 87 E7 3F 7D 5F 3D 6B 67 25 FB 8F 89 75 4D 65 79 AE DE",
-        "patched_hex": "DD 09 A8 A8 AF E7 3F 24 FB 3F 3D FB E5 E4 BB E4 30 79 22 DE E8 DD 9A FA CE 32 6E E4 FB C9 E4 FA 79 E4 A3 32 27 E7 3F 28 FA C4 6E E4 FA 8E E4 13 9B 50 E4 84 AE DE"
+        "patched_hex": "DD 09 A8 A8 AF E7 3F 24 FB 3F 3D FB E5 E4 BB E4 30 79 22 DE E8 DD 9A FA CE 32 6E E4 FB C9 E4 FA 79 E4 A3 32 27 E7 3F 28 FA C4 6E E4 FA 8E E4 13 9B 50 E4 84 AE DE",
+        "rewrite_runs": [
+          "「어라라?",
+          " 그럼, 더는 못 들고 가겠네」",
+          "「주머니에 넣어 둘 테니까",
+          " 나중에, 다시 가지러 와!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1111,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              172,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1111,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              172,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1111,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              172,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -261,12 +625,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "『アルテマ』のマテリアを手にいれた!",
-      "baseline": "『알테마』마테리아를 손에 넣었다!",
+      "baseline": "『알테마』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "NCOIN2.DAT",
         "string_id": 10,
@@ -276,7 +640,63 @@
           3
         ],
         "japanese_hex": "B0 6A 8A 64 7C B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 E1 A3 5A FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 E1 A3 5A FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『알테마』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1084,
+            "id": 0,
+            "before": [
+              47,
+              100,
+              210,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1084,
+            "id": 0,
+            "before": [
+              47,
+              100,
+              210,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1084,
+            "id": 0,
+            "before": [
+              47,
+              100,
+              210,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -284,7 +704,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

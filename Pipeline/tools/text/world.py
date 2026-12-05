@@ -6,7 +6,7 @@ from hashlib import sha256
 from struct import pack, pack_into, unpack_from
 from unicodedata import normalize
 
-from text.workspace import read_manifest
+from text.workspace import UNMAPPED, read_manifest
 from zlib import decompressobj
 
 from common import lzss
@@ -38,6 +38,22 @@ def module(data):
     if not reader.eof or len(raw) != unpack_from("<I", data)[0] or reader.unused_data.strip(b"\0"):
         raise ValueError("WORLD.BIN compression or padding differs")
     return raw
+
+
+def encounter_formations(data):
+    """Formation IDs from enabled tables in the Japanese International overlay."""
+    start, count, stride = 0x1D9B8, 64, 32
+    data = module(data)[start:start + count * stride]
+    if len(data) != count * stride:
+        raise ValueError("unexpected world encounter table size")
+    formations = set()
+    for at in range(0, len(data), stride):
+        row = data[at:at + stride]
+        if row[0] not in (0, 1) or row[30:] != bytes(2):
+            raise ValueError("unexpected world encounter table layout")
+        if row[0]:
+            formations.update(value & 0x3FF for value in unpack_from("<14H", row, 2) if value >> 10)
+    return formations
 
 
 def strings(data):
@@ -86,6 +102,14 @@ def display(tokens, reading=None):
         return review.render(tokens)
     return "".join((reading.get(raw) or f"<{raw.hex().upper()}>") if glyph
                    else (review.render([(raw, False)]) or f"<{raw.hex().upper()}>") for raw, glyph in tokens)
+
+
+def editable_text(japanese, korean):
+    literal = review.CONTROL.sub("", japanese).strip()
+    # Punctuation-only messages can restore glyphs, while the assembler
+    # preserves their normalized contents and all original controls.
+    return (bool(korean) and not UNMAPPED.search(korean) and bool(literal)
+            and (review.JAPANESE.search(literal) is not None or not any(c.isalnum() for c in literal)))
 
 
 def view_size(tokens, widths):
@@ -286,22 +310,27 @@ def edit_assets(project, number, disc, font, plan, align_quotes=False):
         literal = review.CONTROL.sub("", display(source) or "")
         if jp_bytes != b"".join(raw for raw, _ in source) or ko_bytes != expected[index]:
             raise ValueError(f"{label}: the Japanese or Korean source string differs")
-        if not review.JAPANESE.search(literal) or kernel.western(literal):
-            raise ValueError(f"{label}: the Japanese source is missing or contains protected Latin text")
+        if not review.JAPANESE.search(literal):
+            if normalize("NFKC", review.CONTROL.sub("", value)) != normalize("NFKC", literal):
+                raise ValueError(f"{label}: non-Japanese text permits glyph restoration only")
+        source_words = review.LATIN.findall(normalize("NFKC", literal))
+        remaining = iter(review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", value))))
+        if any(not any(word == candidate for candidate in remaining) for word in source_words):
+            raise ValueError(f"{label}: preserve every original English fragment")
         uses = [call for *_, calls in scripts.values() for call in calls.get(index, ())]
         value = encode(value, source, codes, label, choice=any(op == CHOICE for _, op, _ in uses))
         expected[index] = value
         size = view_size(review.read_string(value + b"\xFF", 0, len(value) + 1), widths)
         if size[0] > 304 or size[1] > 216:
             raise ValueError(f"{label}: text extent {size} exceeds the world map screen")
-        if index >= REGION_COUNT:
+        if index >= REGION_COUNT and uses:
             sizes[index] = size
     if align_quotes:
         from text import line_layout
 
         widths[b"\xDD"] = widths[b"\x3F"]
         for index in range(REGION_COUNT, COUNT):
-            uses = (call for *_, calls in scripts.values() for call in calls.get(index, ()))
+            uses = [call for *_, calls in scripts.values() for call in calls.get(index, ())]
             if any(op == CHOICE for _, op, _ in uses):
                 continue
             value = expected[index] + b"\xFF"
@@ -315,7 +344,8 @@ def edit_assets(project, number, disc, font, plan, align_quotes=False):
                 if size[0] > 304 or size[1] > 216:
                     raise ValueError(f"Disc {number} world text #{index}: aligned text exceeds the screen")
                 expected[index] = result
-                sizes[index] = size
+                if uses:
+                    sizes[index] = size
     table = bytearray(2 + 2 * COUNT)
     pack_into("<H", table, 0, COUNT)
     for index, value in enumerate(expected):
@@ -363,7 +393,7 @@ def export(project, output, font):
             if kernel.western(literal):
                 status = "protected_latin"
             elif not review.JAPANESE.search(literal):
-                status = "no_japanese_text"
+                status = "glyph_restoration" if editable_text(original, current) else "no_japanese_text"
             elif index >= REGION_COUNT and not windows:
                 status = "no_script_reference"
             elif not current:
@@ -376,6 +406,7 @@ def export(project, output, font):
     output.mkdir(parents=True, exist_ok=False)
     transcript = output / "world-lines.jsonl"
     transcript.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in records), encoding="utf-8")
-    draft = [{**row, "text": ""} for row in records if row["status"] in ("editable", "missing_korean")]
+    draft = [{**row, "text": ""} for row in records
+             if row["status"] == "missing_korean" or editable_text(row["japanese"], row["korean"])]
     (output / "world-edits.json").write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return transcript

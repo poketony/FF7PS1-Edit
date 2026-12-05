@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "武器屋",
-      "baseline": "무기점   ",
+      "baseline": "무기 상점",
       "seed": {
         "field": "UJUN_W.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F",
-        "patched_hex": "80 71 FB D3 E4 E4 E4"
+        "patched_hex": "80 71 FB D3 E4 E4 E4",
+        "rewrite_runs": [
+          "무기 상점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "武器屋\n「ワシが、ほしいのかい?」",
-      "baseline": "무기상인\n「내가,필요한가?」",
+      "baseline": "무기상인\n「내가, 탐나는 게냐?」",
       "seed": {
         "field": "UJUN_W.DAT",
         "string_id": 1,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F E7 DD 96 56 0B 3D 49 57 6D 7B 4B 6D AF DE",
-        "patched_hex": "80 71 0A 8F E7 DD 6F 13 3D FC 8A 85 A6 13 AF DE"
+        "patched_hex": "80 71 0A 8F E7 DD 6F 13 3D FC 8A 85 A6 13 AF DE",
+        "rewrite_runs": [
+          "무기상인",
+          "「내가, 탐나는 게냐?」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "武器屋\n「ほしい武器があったら\n 買っていっておくれ」",
-      "baseline": "무기상인\n「필요한 무기가 있다면\n 사두게나」",
+      "baseline": "무기상인\n「탐나는 무기가 있으면\n 사 가게나」",
       "seed": {
         "field": "UJUN_W.DAT",
         "string_id": 2,
@@ -62,7 +69,65 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F E7 DD 49 57 6D FA 34 FA 67 0B 6B 9D 5F 87 E7 3F FD 45 9D 65 6D 9D 65 71 4F 8D DE",
-        "patched_hex": "80 71 0A 8F E7 DD FC 8A 85 A6 E4 80 71 13 E4 91 79 59 E7 3F 6D 49 1B 28 DE"
+        "patched_hex": "80 71 0A 8F E7 DD FC 8A 85 A6 E4 80 71 13 E4 91 79 59 E7 3F 6D 49 1B 28 DE",
+        "rewrite_runs": [
+          "무기상인",
+          "「탐나는 무기가 있으면",
+          " 사 가게나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 628,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              139,
+              57
+            ],
+            "after": [
+              140,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 628,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              139,
+              57
+            ],
+            "after": [
+              140,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 628,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              139,
+              57
+            ],
+            "after": [
+              140,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -74,7 +139,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

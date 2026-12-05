@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "のみどころ「かめ道楽」",
-      "baseline": "주점「거북도락」 ",
+      "baseline": "주점「거북 도락」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "7B 7F 27 53 8F DD 4B 83 FC 16 FB 38 DE",
-        "patched_hex": "9A FB D3 DD 18 FB 39 45 FA 91 DE E4"
+        "patched_hex": "9A FB D3 DD 18 FB 39 45 FA 91 DE E4",
+        "rewrite_runs": [
+          "주점「거북 도락」"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "イリーナ\n「お、お前たち!?\n なんでこんなところへ……」",
-      "baseline": "이리나\n「네,네녀석들!?\n 어째서 이런 곳에……」",
+      "baseline": "이리나\n「너, 너희들!?\n 어째서 이런 곳에……」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 1,
@@ -35,7 +38,12 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 71 3D 71 FA 83 5F 61 AE AF E7 3F 73 99 25 53 99 73 67 53 8F 47 D2 D2 DE",
-        "patched_hex": "6C 88 28 E7 DD AA 3D AA 2F 5B 4B AE AF E7 3F 09 FC 11 54 E4 6C 51 E4 FA 1D 6E D2 D2 DE"
+        "patched_hex": "6C 88 28 E7 DD AA 3D AA 2F 5B 4B AE AF E7 3F 09 FC 11 54 E4 6C 51 E4 FA 1D 6E D2 D2 DE",
+        "rewrite_runs": [
+          "이리나",
+          "「너, 너희들!?",
+          " 어째서 이런 곳에……」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +55,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「そ、そんなことどうでもいいわ。\n 私たちタークスに会ったのが\n 運のつき」{NEW}\n「さあ、かくごしなさいっ!!」",
-      "baseline": "「그,그런 건 아무래도 좋아요.\n 우리 턱스를 만나게 된 건\n 운이 나빴군요」{NEW}\n「자,각오하세요!!」",
+      "baseline": "「그, 그런 건 아무래도 좋아.\n 우리 턱스를 만난 순간\n 너희 운은 여기까지야」{NEW}\n「자, 각오해!!」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 2,
@@ -62,7 +70,13 @@
           3
         ],
         "japanese_hex": "DD 5D 3D 5D 99 73 53 67 27 69 25 85 6D 6D 97 3E E7 3F FC B5 5F 61 5E D0 4E 58 75 FB 03 9D 5F 7B 0B E7 3F FC 0D 7B 63 4D DE E8 DD 55 6B 3D 4B 4F 13 57 73 55 6D 9D AE AE DE",
-        "patched_hex": "DD 24 3D 24 51 E4 19 E4 7A 80 4F 45 E4 98 7A 85 3E E7 3F 68 88 E4 FB 79 58 0D E4 5C 28 1B E4 FB 8B E4 19 E7 3F FC AE 6C E4 28 FD 5E 23 85 DE E8 DD 92 3D 14 83 A5 72 85 AE AE DE"
+        "patched_hex": "DD 24 3D 24 51 E4 19 E4 7A 80 4F 45 E4 98 7A 85 3E E7 3F 68 88 E4 FB 79 58 0D E4 5C 28 1B E4 FB 8B E4 19 E7 3F FC AE 6C E4 28 FD 5E 23 85 DE E8 DD 92 3D 14 83 A5 72 85 AE AE DE",
+        "rewrite_runs": [
+          "「그, 그런 건 아무래도 좋아.",
+          " 우리 턱스를 만난 순간",
+          " 너희 운은 여기까지야」",
+          "「자, 각오해!!」"
+        ]
       },
       "parts": [
         "",
@@ -76,12 +90,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "レノ\n「……イリーナ、うるさいぞ、と」",
-      "baseline": "레노\n「……이리나,시끄럽다고」",
+      "baseline": "레노\n「……이리나, 시끄럽다고」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 3,
@@ -91,7 +105,11 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD D2 D2 6C 88 D0 72 3D 69 8B 55 6D 1D 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD D2 D2 6C 88 28 3D B0 FA 3E FA 9D 79 1E DE"
+        "patched_hex": "DC 5F E7 DD D2 D2 6C 88 28 3D B0 FA 3E FA 9D 79 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「……이리나, 시끄럽다고」"
+        ]
       },
       "parts": [
         "",
@@ -101,12 +119,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "イリーナ\n「せ、先輩!?」",
-      "baseline": "이리나\n「서,선배!?」",
+      "baseline": "이리나\n「서, 선배!?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 4,
@@ -116,7 +134,11 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 5B 3D FB 0B FE 92 AE AF DE",
-        "patched_hex": "6C 88 28 E7 DD 54 3D FB 50 FB 21 AE AF DE"
+        "patched_hex": "6C 88 28 E7 DD 54 3D FB 50 FB 21 AE AF DE",
+        "rewrite_runs": [
+          "이리나",
+          "「서, 선배!?」"
+        ]
       },
       "parts": [
         "",
@@ -126,12 +148,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "レノ\n「俺たちがこんないなかに\n 来てるのは、何のためだ?」",
-      "baseline": "레노\n「우리들이 이런 시골에\n 온 이유는,뭘 위해서지?」",
+      "baseline": "레노\n「우리가 이런 시골까지\n 온 건, 뭐 때문이지?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 5,
@@ -141,7 +163,12 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD FC B1 5F 61 0B 53 99 73 6D 73 4B 75 E7 3F FC 87 65 8B 7B 41 3D FB 27 7B 5F 83 1F AF DE",
-        "patched_hex": "DC 5F E7 DD 68 88 4B 6C E4 6C 51 E4 B0 FA 1B 6E E7 3F FB A4 E4 6C A9 31 3D FB 12 E4 6A 01 54 9B AF DE"
+        "patched_hex": "DC 5F E7 DD 68 88 4B 6C E4 6C 51 E4 B0 FA 1B 6E E7 3F FB A4 E4 6C A9 31 3D FB 12 E4 6A 01 54 9B AF DE",
+        "rewrite_runs": [
+          "레노",
+          "「우리가 이런 시골까지",
+          " 온 건, 뭐 때문이지?」"
+        ]
       },
       "parts": [
         "",
@@ -153,12 +180,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "イリーナ\n「そ、それは、休暇をとって\n ひごろのつかれをいやすため……です」",
-      "baseline": "이리나\n「그,그것은,휴가를 얻어\n 평소의 피로를 달래기 위해서……입니다」",
+      "baseline": "이리나\n「그, 그건, 휴가를 내서\n 평소에 쌓인 피로를 풀기 위해서……입니다」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 6,
@@ -168,7 +195,65 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 5D 3D 5D 8D 41 3D FC B9 FD 69 9B 67 9D 65 E7 3F 43 13 8F 7B 63 4B 8D 9B 6D 91 59 5F 83 D2 D2 25 59 DE",
-        "patched_hex": "6C 88 28 E7 DD 24 3D 24 1F 8A 3D FC AD 13 0D E4 FB 91 09 E7 3F FC 7C 73 7B E4 76 8E 0D E4 FA 66 4F 71 E4 6A 01 54 D2 D2 FB C2 32 79 DE"
+        "patched_hex": "6C 88 28 E7 DD 24 3D 24 1F 8A 3D FC AD 13 0D E4 FB 91 09 E7 3F FC 7C 73 7B E4 76 8E 0D E4 FA 66 4F 71 E4 6A 01 54 D2 D2 FB C2 32 79 DE",
+        "rewrite_runs": [
+          "이리나",
+          "「그, 그건, 휴가를 내서",
+          " 평소에 쌓인 피로를 풀기 위해서……입니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2667,
+            "id": 2,
+            "before": [
+              32,
+              16,
+              253,
+              57
+            ],
+            "after": [
+              271,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2667,
+            "id": 2,
+            "before": [
+              32,
+              16,
+              253,
+              57
+            ],
+            "after": [
+              271,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2667,
+            "id": 2,
+            "before": [
+              32,
+              16,
+              253,
+              57
+            ],
+            "after": [
+              271,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -180,12 +265,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "レノ\n「せっかくの休暇が\n つぶれちまうぞ、と」",
-      "baseline": "레노\n「모처럼의 휴가가\n 날아가버린다고」",
+      "baseline": "레노\n「모처럼의 휴가가\n 날아가 버리겠어, 이거지」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 7,
@@ -195,7 +280,65 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 5B 9D 4B 4F 7B FC B9 FD 69 0B E7 3F 63 05 8D 61 7D 69 1D 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD 5E FC 20 FB 3F 7B E4 FC AD 13 13 E7 3F FA 42 7A 13 40 0C 79 1E DE"
+        "patched_hex": "DC 5F E7 DD 5E FC 20 FB 3F 7B E4 FC AD 13 13 E7 3F FA 42 7A 13 40 0C 79 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「모처럼의 휴가가",
+          " 날아가 버리겠어, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3301,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              134,
+              57
+            ],
+            "after": [
+              175,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3301,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              134,
+              57
+            ],
+            "after": [
+              175,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3301,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              134,
+              57
+            ],
+            "after": [
+              175,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -207,12 +350,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "イリーナ\n「で、でも……」",
-      "baseline": "이리나\n「하,하지만……」",
+      "baseline": "이리나\n「하, 하지만……」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 8,
@@ -222,7 +365,64 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 25 3D 25 85 D2 D2 DE",
-        "patched_hex": "6C 88 28 E7 DD A5 3D A5 9B 5C D2 D2 DE"
+        "patched_hex": "6C 88 28 E7 DD A5 3D A5 9B 5C D2 D2 DE",
+        "rewrite_runs": [
+          "이리나",
+          "「하, 하지만……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2684,
+            "id": 2,
+            "before": [
+              32,
+              16,
+              116,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2684,
+            "id": 2,
+            "before": [
+              32,
+              16,
+              116,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2684,
+            "id": 2,
+            "before": [
+              32,
+              16,
+              116,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -232,12 +432,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "ルード\n「……せっかくの酒もマズくなる」",
-      "baseline": "루드\n「……모처럼의 술도 맛이 없어진다」",
+      "baseline": "루드\n「……모처럼 마시는 술맛도 떨어지는군」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 9,
@@ -247,7 +447,64 @@
           3
         ],
         "japanese_hex": "8A D0 26 E7 DD D2 D2 5B 9D 4B 4F 7B FD CA 85 7C 18 4F 73 8B DE",
-        "patched_hex": "FA B3 02 E7 DD D2 D2 5E FC 20 FB 3F 7B E4 FB 61 45 E4 FA C5 6C E4 30 09 9D 79 DE"
+        "patched_hex": "FA B3 02 E7 DD D2 D2 5E FC 20 FB 3F 7B E4 FB 61 45 E4 FA C5 6C E4 30 09 9D 79 DE",
+        "rewrite_runs": [
+          "루드",
+          "「……모처럼 마시는 술맛도 떨어지는군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3077,
+            "id": 1,
+            "before": [
+              100,
+              32,
+              213,
+              41
+            ],
+            "after": [
+              238,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3077,
+            "id": 1,
+            "before": [
+              100,
+              32,
+              213,
+              41
+            ],
+            "after": [
+              238,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3077,
+            "id": 1,
+            "before": [
+              100,
+              32,
+              213,
+              41
+            ],
+            "after": [
+              238,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -257,7 +514,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
@@ -272,7 +529,11 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD D2 D2 41 6D D2 D2 DE",
-        "patched_hex": "6C 88 28 E7 DD D2 D2 FB A2 D2 D2 DE"
+        "patched_hex": "6C 88 28 E7 DD D2 D2 FB A2 D2 D2 DE",
+        "rewrite_runs": [
+          "이리나",
+          "「……예……」"
+        ]
       },
       "parts": [
         "",
@@ -282,12 +543,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "ルード\n「タークスに……\n レノに……かんぱい」",
-      "baseline": "루드\n「턱스에게……\n 레노에게……건배」",
+      "baseline": "루드\n「턱스를 위해……\n 레노를 위해……건배」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 12,
@@ -297,7 +558,65 @@
           3
         ],
         "japanese_hex": "8A D0 26 E7 DD 5E D0 4E 58 75 D2 D2 E7 3F 8C 7A 75 D2 D2 4B 99 2A 6D DE",
-        "patched_hex": "FA B3 02 E7 DD FB 79 58 6E 1B D2 D2 E7 3F DC 5F 6E 1B D2 D2 19 FB 21 DE"
+        "patched_hex": "FA B3 02 E7 DD FB 79 58 6E 1B D2 D2 E7 3F DC 5F 6E 1B D2 D2 19 FB 21 DE",
+        "rewrite_runs": [
+          "루드",
+          "「턱스를 위해……",
+          " 레노를 위해……건배」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3042,
+            "id": 2,
+            "before": [
+              150,
+              140,
+              135,
+              57
+            ],
+            "after": [
+              151,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3042,
+            "id": 2,
+            "before": [
+              150,
+              140,
+              135,
+              57
+            ],
+            "after": [
+              151,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3042,
+            "id": 2,
+            "before": [
+              150,
+              140,
+              135,
+              57
+            ],
+            "after": [
+              151,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -309,12 +628,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "イリーナ\n「フン、運がよかったわね。\n さっさと消えなさい!」{NEW}\n「この次に会った時は\n ようしゃしないからね!」",
-      "baseline": "이리나\n「흥,운이 좋았군요.\n 얼른 사라지세요!」{NEW}\n「다음에 만났을 때는\n 봐주지 않을테니까!」",
+      "baseline": "이리나\n「흥, 운이 좋았네.\n 얼른 사라져!」{NEW}\n「다음에 만날 때는\n 안 봐줄 테니까!」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 13,
@@ -324,7 +643,14 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 44 98 3D FC 0D 0B 95 4B 9D 5F 97 79 3E E7 3F 55 9D 55 67 FA 98 6F 73 55 6D AE DE E8 DD 53 7B FD 38 75 FB 03 9D 5F FA AB 41 E7 3F 95 69 57 9F 57 73 6D 4B 87 79 AE DE",
-        "patched_hex": "6C 88 28 E7 DD FC B5 3D FC AE 6C E4 98 7E 23 85 3E E7 3F FB 92 FA B9 E4 6D A8 9B 72 85 AE DE E8 DD 79 8C 6E E4 5C FA 45 8B E4 4D 31 E7 3F 03 9A 9B E4 7C 8B A3 32 27 AE DE"
+        "patched_hex": "6C 88 28 E7 DD FC B5 3D FC AE 6C E4 98 7E 23 85 3E E7 3F FB 92 FA B9 E4 6D A8 9B 72 85 AE DE E8 DD 79 8C 6E E4 5C FA 45 8B E4 4D 31 E7 3F 03 9A 9B E4 7C 8B A3 32 27 AE DE",
+        "rewrite_runs": [
+          "이리나",
+          "「흥, 운이 좋았네.",
+          " 얼른 사라져!」",
+          "「다음에 만날 때는",
+          " 안 봐줄 테니까!」"
+        ]
       },
       "parts": [
         "",
@@ -340,12 +666,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "「はいはい、いらっしゃい。\n お客さんも旅の人だね?\n ゆっくりしてっておくれナ」{NEW}\n「今のウータイは、旅の人が\n 観光にきてくれるおかげで\n もってるようなものだからナ」",
-      "baseline": "「네네,어서오세요.\n 손님께서도 여행자시군요?\n 푹 쉬어두시라구요」{NEW}\n「요즘 우타이는,여행자분들이\n 관광하러 와주시는 덕분에\n 그나마 잘돌아가고 있으니까 말이죠」",
+      "baseline": "「예예, 어서 오세요.\n 손님들도 여행 중이시죠?\n 편히 쉬었다 가세요」{NEW}\n「요즘 우타이는, 여행객들이\n 관광하러 와 주는 덕분에\n 버티고 있는 셈이니까요」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 14,
@@ -353,7 +679,15 @@
           1
         ],
         "japanese_hex": "DD 41 6D 41 6D 3D 6D 87 9D 57 9F 6D 3E E7 3F 71 FD 17 55 99 85 FC D1 7B FB 91 1F 79 AF E7 3F 93 9D 4F 89 57 65 9D 65 71 4F 8D 72 DE E8 DD FB 92 7B 68 D0 5E 6C 41 3D FC D1 7B FB 91 0B E7 3F FE C3 FA BE 75 4D 65 4F 8D 8B 71 4B 11 25 E7 3F 85 9D 65 8B 95 69 73 85 7B 1F 4B 87 72 DE",
-        "patched_hex": "DD AA AA 3D 09 54 83 72 85 3E E7 3F FB 5A FA 63 FA 37 54 45 E4 82 2E 92 B0 23 85 AF E7 3F FD B8 E4 FB 69 09 49 B0 A8 22 85 DE E8 DD 85 FC 09 E4 68 A2 6C 31 3D 82 2E 92 89 4B 6C E7 3F 21 FA 1F A5 50 E4 84 9A B0 31 E4 FA 6B 89 6E E7 3F 24 28 5A E4 FB C9 E5 7A 13 1E E4 91 0B 32 27 E4 26 6C 99 DE"
+        "patched_hex": "DD AA AA 3D 09 54 83 72 85 3E E7 3F FB 5A FA 63 FA 37 54 45 E4 82 2E 92 B0 23 85 AF E7 3F FD B8 E4 FB 69 09 49 B0 A8 22 85 DE E8 DD 85 FC 09 E4 68 A2 6C 31 3D 82 2E 92 89 4B 6C E7 3F 21 FA 1F A5 50 E4 84 9A B0 31 E4 FA 6B 89 6E E7 3F 24 28 5A E4 FB C9 E5 7A 13 1E E4 91 0B 32 27 E4 26 6C 99 DE",
+        "rewrite_runs": [
+          "「예예, 어서 오세요.",
+          " 손님들도 여행 중이시죠?",
+          " 편히 쉬었다 가세요」",
+          "「요즘 우타이는, 여행객들이",
+          " 관광하러 와 주는 덕분에",
+          " 버티고 있는 셈이니까요」"
+        ]
       },
       "parts": [
         "",
@@ -371,12 +705,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「なんだかお客さんたちが\n きてから、そうぞうしいナ。\n なんかあったのかい?」",
-      "baseline": "「왠지 손님들이\n 오시고 나서,소란스럽군요.\n 무슨 일 있었나요?」",
+      "baseline": "「어째 손님들이\n 오시고 나서, 소란스러워졌네요.\n 무슨 일이라도 있었나요?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 15,
@@ -386,7 +720,65 @@
           3
         ],
         "japanese_hex": "DD 73 99 1F 4B 71 FD 17 55 99 5F 61 0B E7 3F 4D 65 4B 87 3D 5D 69 1D 69 57 6D 72 3E E7 3F 73 99 4B 6B 9D 5F 7B 4B 6D AF DE",
-        "patched_hex": "DD FD 85 9B E4 FB 5A FA 63 4B 6C E7 3F 83 B0 1E E4 28 54 3D 73 C2 58 FA 9D 23 85 3E E7 3F 80 FB 6D E4 90 E4 91 81 28 85 AF DE"
+        "patched_hex": "DD FD 85 9B E4 FB 5A FA 63 4B 6C E7 3F 83 B0 1E E4 28 54 3D 73 C2 58 FA 9D 23 85 3E E7 3F 80 FB 6D E4 90 E4 91 81 28 85 AF DE",
+        "rewrite_runs": [
+          "「어째 손님들이",
+          " 오시고 나서, 소란스러워졌네요.",
+          " 무슨 일이라도 있었나요?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1997,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              185,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1997,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              185,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1997,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              185,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -398,12 +790,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "「地面がグラグラゆれたと思ったら\n 今度はあのでっかい星……」{NEW}\n「や、やっぱりもう……\n ダメなのかいナ?」",
-      "baseline": "「땅이 흔들거렸다고 생각했더니만\n 이번엔 저 아주 큰 별이……」{NEW}\n「여,역시 이제……\n 끝이라는 건가?」",
+      "baseline": "「땅이 흔들흔들 요동치더니\n 이번에는 저 커다란 별……」{NEW}\n「여, 역시 이제……\n 끝인 걸까요?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 16,
@@ -413,7 +805,13 @@
           3
         ],
         "japanese_hex": "DD FA 03 FA 4A 0B 0E 86 0E 86 93 8D 5F 67 FC 8D 9D 5F 87 E7 3F FB 92 FE 8A 41 6B 7B 25 9D 4B 6D FA 3F D2 D2 DE E8 DD 91 3D 91 9D 2A 89 85 69 D2 D2 E7 3F 1E 82 73 7B 4B 6D 72 AF DE",
-        "patched_hex": "DD FA 86 6C E4 FE 73 4B 18 FA A7 79 1E E4 2B 14 0E 55 32 5C E7 3F 6C B1 FB 98 E4 94 E4 7A 9A E4 FC 52 E4 06 6C D2 D2 DE E8 DD 82 3D FB 9A B0 E4 6C 56 D2 D2 E7 3F FA 3F 6C A8 31 E4 19 13 AF DE"
+        "patched_hex": "DD FA 86 6C E4 FE 73 4B 18 FA A7 79 1E E4 2B 14 0E 55 32 5C E7 3F 6C B1 FB 98 E4 94 E4 7A 9A E4 FC 52 E4 06 6C D2 D2 DE E8 DD 82 3D FB 9A B0 E4 6C 56 D2 D2 E7 3F FA 3F 6C A8 31 E4 19 13 AF DE",
+        "rewrite_runs": [
+          "「땅이 흔들흔들 요동치더니",
+          " 이번에는 저 커다란 별……」",
+          "「여, 역시 이제……",
+          " 끝인 걸까요?」"
+        ]
       },
       "parts": [
         "",
@@ -427,12 +825,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「それにしても、おもては\n さっきからバタバタ\n さわがしいナ……」{NEW}\n「また誰か、おもてのツボに\n 悪さでもしてるのかナ?」",
-      "baseline": "「그렇다 치더라도,바깥은\n 조금 전부터 떠들썩하니\n 소란스럽네요……」{NEW}\n「또 누가,바깥에 있는 항아리에\n 뭔가 하고 있는 건가?」",
+      "baseline": "「그나저나, 밖이\n 아까부터 부산하게\n 소란스럽네……」{NEW}\n「또 누가, 밖에 있는 항아리에\n 장난이라도 치는 건가?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 18,
@@ -442,7 +840,14 @@
           3
         ],
         "japanese_hex": "DD 5D 8D 75 57 65 85 3D 71 85 65 41 E7 3F 55 9D 4D 4B 87 00 5E 00 5E E7 3F 55 97 0B 57 6D 72 D2 D2 DE E8 DD 7D 5F FB 94 4B 3D 71 85 65 7B 62 08 75 E7 3F FC 8F 55 25 85 57 65 8B 7B 4B 72 AF DE",
-        "patched_hex": "DD 24 53 79 E4 9E 55 A8 45 3D A7 FA 34 8A E7 3F C4 25 E4 95 69 D9 E4 FA 88 4B FD AD A5 32 E7 3F 73 C2 58 FA 9D AA 85 D2 D2 DE E8 DD FA 8E E4 FA 58 13 3D A7 FA 34 6E E4 91 31 E4 FC 90 7A 88 6E E7 3F FB 11 13 E4 A5 1E E4 91 31 E4 19 13 AF DE"
+        "patched_hex": "DD 24 53 79 E4 9E 55 A8 45 3D A7 FA 34 8A E7 3F C4 25 E4 95 69 D9 E4 FA 88 4B FD AD A5 32 E7 3F 73 C2 58 FA 9D AA 85 D2 D2 DE E8 DD FA 8E E4 FA 58 13 3D A7 FA 34 6E E4 91 31 E4 FC 90 7A 88 6E E7 3F FB 11 13 E4 A5 1E E4 91 31 E4 19 13 AF DE",
+        "rewrite_runs": [
+          "「그나저나, 밖이",
+          " 아까부터 부산하게",
+          " 소란스럽네……」",
+          "「또 누가, 밖에 있는 항아리에",
+          " 장난이라도 치는 건가?」"
+        ]
       },
       "parts": [
         "",
@@ -458,12 +863,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "レノ\n「……やなこった、と」",
-      "baseline": "레노\n「……싫어,라고」",
+      "baseline": "레노\n「……싫다고, 이 말이야」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 21,
@@ -473,7 +878,64 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD D2 D2 91 73 53 9D 5F 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD D2 D2 FB 72 09 3D A8 1E DE"
+        "patched_hex": "DC 5F E7 DD D2 D2 FB 72 09 3D A8 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「……싫다고, 이 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3318,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              132,
+              41
+            ],
+            "after": [
+              158,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3318,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              132,
+              41
+            ],
+            "after": [
+              158,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3318,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              132,
+              41
+            ],
+            "after": [
+              158,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -483,12 +945,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "神羅兵\n「い、今なんと……?」",
-      "baseline": "신라병\n「지,지금 뭐라고……?」",
+      "baseline": "신라병\n「지, 지금 뭐라고……?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 22,
@@ -498,7 +960,11 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FA CC E7 DD 6D 3D FB 92 73 99 67 D2 D2 AF DE",
-        "patched_hex": "77 A8 FB 2F E7 DD 9B 3D 9B 25 E4 61 A8 1E D2 D2 AF DE"
+        "patched_hex": "77 A8 FB 2F E7 DD 9B 3D 9B 25 E4 61 A8 1E D2 D2 AF DE",
+        "rewrite_runs": [
+          "신라병",
+          "「지, 지금 뭐라고……?」"
+        ]
       },
       "parts": [
         "",
@@ -508,12 +974,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "レノ\n「俺たちは休暇中につき\n あんたらのおもりはできないぞ、と」",
-      "baseline": "레노\n「우리들은 휴가중에\n 너희들에게 협조할 수 없다고」",
+      "baseline": "레노\n「우리는 휴가 중이라\n 너희 뒤치다꺼리는 못 해, 이거지」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 23,
@@ -523,7 +989,65 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD FC B1 5F 61 41 FC B9 FD 69 FB 9F 75 63 4D E7 3F 6B 99 5F 87 7B 71 85 89 41 25 4D 73 6D 1D 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD 68 88 4B 8A E4 FC AD 13 FA C4 6E E7 3F 2D FC B6 4B 6E 1B E4 FC 9C C4 04 E4 BB E4 30 79 1E DE"
+        "patched_hex": "DC 5F E7 DD 68 88 4B 8A E4 FC AD 13 FA C4 6E E7 3F 2D FC B6 4B 6E 1B E4 FC 9C C4 04 E4 BB E4 30 79 1E DE",
+        "rewrite_runs": [
+          "레노",
+          "「우리는 휴가 중이라",
+          " 너희 뒤치다꺼리는 못 해, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3335,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              207,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3335,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              207,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3335,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              207,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -535,12 +1059,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "神羅兵\n「き、君たちが休暇中なのは\n 我々も知っている。\n しかし……」",
-      "baseline": "신라병\n「너,너희들이 휴가중인 것은\n 우리도 알고 있다.\n 하지만……」",
+      "baseline": "신라병\n「너, 너희가 휴가 중인 건\n 우리도 알고 있다.\n 하지만……」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 24,
@@ -550,7 +1074,13 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FA CC E7 DD 4D 3D FB AB 5F 61 0B FC B9 FD 69 FB 9F 73 7B 41 E7 3F FC BA FB 74 85 FC 85 9D 65 6D 8B 3E E7 3F 57 4B 57 D2 D2 DE",
-        "patched_hex": "77 A8 FB 2F E7 DD 2D 3D 2D FC B6 4B 6C E4 FC AD 13 FA C4 8F E4 1F 8A E7 3F 68 88 45 E4 E1 1E E4 91 79 3E E7 3F A5 9B 5C D2 D2 DE"
+        "patched_hex": "77 A8 FB 2F E7 DD 2D 3D 2D FC B6 4B 6C E4 FC AD 13 FA C4 8F E4 1F 8A E7 3F 68 88 45 E4 E1 1E E4 91 79 3E E7 3F A5 9B 5C D2 D2 DE",
+        "rewrite_runs": [
+          "신라병",
+          "「너, 너희가 휴가 중인 건",
+          " 우리도 알고 있다.",
+          " 하지만……」"
+        ]
       },
       "parts": [
         "",
@@ -564,12 +1094,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "「知ってるなら消えてくれ、と。\n あんたらのカッコを見てると\n 酔いがさめちまう」",
-      "baseline": "「알고 있다면 꺼져달라고.\n 너희들을 보고 있으면\n 취기가 사그라드니까」",
+      "baseline": "「알면 꺼져 줘, 이 말이야.\n 너희 그 차림을 보고 있자니\n 술이 다 깨네」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 25,
@@ -579,7 +1109,65 @@
           3
         ],
         "japanese_hex": "DD FC 85 9D 65 8B 73 87 FA 98 6F 65 4F 8D 3D 67 3E E7 3F 6B 99 5F 87 7B 4A 9C 52 9B FB CF 65 8B 67 E7 3F FE 97 6D 0B 55 83 61 7D 69 DE",
-        "patched_hex": "DD E1 1E E4 91 79 59 E4 FA 35 FB D8 FA 66 A8 1E 3E E7 3F 2D FC B6 4B 8B E4 67 1E E4 91 0B 59 E7 3F FC 34 71 13 E4 6D 24 A8 02 32 27 DE"
+        "patched_hex": "DD E1 1E E4 91 79 59 E4 FA 35 FB D8 FA 66 A8 1E 3E E7 3F 2D FC B6 4B 8B E4 67 1E E4 91 0B 59 E7 3F FC 34 71 13 E4 6D 24 A8 02 32 27 DE",
+        "rewrite_runs": [
+          "「알면 꺼져 줘, 이 말이야.",
+          " 너희 그 차림을 보고 있자니",
+          " 술이 다 깨네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3352,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              172,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3352,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              172,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3352,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              172,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -591,12 +1179,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "神羅兵\n「このことは本社に\n 報告しておくからな!!」",
-      "baseline": "신라병\n「이 일은 본사에다\n 보고해둘 테다!」",
+      "baseline": "신라병\n「이 일은 본사에\n 보고해 둘 테니까!!」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 28,
@@ -606,7 +1194,12 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FA CC E7 DD 53 7B 53 67 41 FB AA FC 21 75 E7 3F FB D0 FA 28 57 65 71 4F 4B 87 73 AE AE DE",
-        "patched_hex": "77 A8 FB 2F E7 DD 6C E4 90 8A E4 FB 31 6D 6E 79 E7 3F 67 1E 01 FA 79 E4 A3 79 AE DE"
+        "patched_hex": "77 A8 FB 2F E7 DD 6C E4 90 8A E4 FB 31 6D 6E 79 E7 3F 67 1E 01 FA 79 E4 A3 79 AE DE",
+        "rewrite_runs": [
+          "신라병",
+          "「이 일은 본사에",
+          " 보고해 둘 테니까!!」"
+        ]
       },
       "parts": [
         "",
@@ -618,12 +1211,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "イリーナ\n「レノ先輩!\n 本当にそれでいいんですか!?」{NEW}\n「これがプロフェッショナルの\n タークスなんですか!?」",
-      "baseline": "이리나\n「레노 선배!\n 정말로 괜찮습니까!」{NEW}\n「이게 프로페셔널한\n 턱스입니까!」",
+      "baseline": "이리나\n「레노 선배!\n 정말 그래도 되는 거예요!?」{NEW}\n「이게 프로라던\n 턱스의 모습인가요!?」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 29,
@@ -633,7 +1226,14 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 8C 7A FB 0B FE 92 AE E7 3F FB AA FB 95 75 5D 8D 25 6D 6D 99 25 59 4B AE AF DE E8 DD 53 8D 0B 2D 8E 44 AA 9C 56 A2 72 8A 7B E7 3F 5E D0 4E 58 73 99 25 59 4B AE AF DE",
-        "patched_hex": "6C 88 28 E7 DD DC 5F E4 FB 50 FB 21 AE E7 3F 96 26 8E E4 FA 21 FD 0E FC 66 32 27 AE DE E8 DD 6C 1B E4 A4 8E FC 78 FB 57 FA 4E A6 E7 3F FB 79 58 FB C2 32 27 AE DE"
+        "patched_hex": "6C 88 28 E7 DD DC 5F E4 FB 50 FB 21 AE E7 3F 96 26 8E E4 FA 21 FD 0E FC 66 32 27 AE DE E8 DD 6C 1B E4 A4 8E FC 78 FB 57 FA 4E A6 E7 3F FB 79 58 FB C2 32 27 AE DE",
+        "rewrite_runs": [
+          "이리나",
+          "「레노 선배!",
+          " 정말 그래도 되는 거예요!?」",
+          "「이게 프로라던",
+          " 턱스의 모습인가요!?」"
+        ]
       },
       "parts": [
         "",
@@ -649,12 +1249,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "レノ\n「イリーナ。\n かんちがいするなよ、と」{NEW}\n「仕事のためにすべてを\n 犠牲にするのがプロじゃない。\n そんなのはただの仕事バカだ、と」",
-      "baseline": "레노\n「이리나.\n 착각하지 말라고」{NEW}\n「일을 위해서 모든 것을\n 희생하는 것은 프로가 아니다.\n 그런 것은 단순한 일벌레라고,」",
+      "baseline": "레노\n「이리나.\n 착각하지 말라고, 이 말이지」{NEW}\n「일 때문에 모든 걸\n 희생해야 프로가 되는 건 아니거든.\n 그런 건 그냥 일벌레야, 이거지」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 30,
@@ -664,7 +1264,68 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 6C 88 D0 72 3E E7 3F 4B 99 61 0B 6D 59 8B 73 95 3D 67 DE E8 DD FC 88 FB 2D 7B 5F 83 75 59 07 65 9B E7 3F FE A8 FE A6 75 59 8B 7B 0B 2D 8E 17 9F 73 6D 3E E7 3F 5D 99 73 7B 41 5F 1F 7B FC 88 FB 2D 00 4A 1F 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD 6C 88 28 3E E7 3F FC 14 14 A5 9B E4 26 A8 1E DE E8 DD 90 8B E4 6A 01 54 E4 5E 4A E4 1F 8B E7 3F FC B6 2B A5 31 E4 1F 8A E4 A4 8E 13 E4 7A 32 79 3E E7 3F 24 51 E4 1F 8A E4 FA 65 FB 60 A6 E4 90 FB 26 DC A8 1E 3D DE"
+        "patched_hex": "DC 5F E7 DD 6C 88 28 3E E7 3F FC 14 14 A5 9B E4 26 A8 1E DE E8 DD 90 8B E4 6A 01 54 E4 5E 4A E4 1F 8B E7 3F FC B6 2B A5 31 E4 1F 8A E4 A4 8E 13 E4 7A 32 79 3E E7 3F 24 51 E4 1F 8A E4 FA 65 FB 60 A6 E4 90 FB 26 DC A8 1E 3D DE",
+        "rewrite_runs": [
+          "레노",
+          "「이리나.",
+          " 착각하지 말라고, 이 말이지」",
+          "「일 때문에 모든 걸",
+          " 희생해야 프로가 되는 건 아니거든.",
+          " 그런 건 그냥 일벌레야, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3370,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              215,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3370,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              215,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3370,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              215,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -682,7 +1343,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
@@ -697,7 +1358,11 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD 8A D0 26 FB 0B FE 92 D2 D2 DE",
-        "patched_hex": "6C 88 28 E7 DD FA B3 02 E4 FB 50 FB 21 D2 D2 DE"
+        "patched_hex": "6C 88 28 E7 DD FA B3 02 E4 FB 50 FB 21 D2 D2 DE",
+        "rewrite_runs": [
+          "이리나",
+          "「루드 선배……」"
+        ]
       },
       "parts": [
         "",
@@ -707,7 +1372,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
@@ -722,7 +1387,11 @@
           3
         ],
         "japanese_hex": "8A D0 26 E7 DD D2 D2 D2 D2 DE",
-        "patched_hex": "FA B3 02 E7 DD D2 D2 D2 D2 DE"
+        "patched_hex": "FA B3 02 E7 DD D2 D2 D2 D2 DE",
+        "rewrite_runs": [
+          "루드",
+          "「…………」"
+        ]
       },
       "parts": [
         "",
@@ -732,12 +1401,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "イリーナ\n「私にはわかりません!\n ……失礼します!!」",
-      "baseline": "이리나\n「전 이해할 수 없어요!\n ……실례하겠습니다!」",
+      "baseline": "이리나\n「전 이해할 수 없어요!\n ……실례하겠습니다!!」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 33,
@@ -747,7 +1416,65 @@
           3
         ],
         "japanese_hex": "6C 88 D0 72 E7 DD FC B5 75 41 97 4B 89 7D 5B 99 AE E7 3F D2 D2 FC 60 FC A8 57 7D 59 AE AE DE",
-        "patched_hex": "6C 88 28 E7 DD 95 E4 6C 01 04 E4 BB E4 30 09 85 AE E7 3F D2 D2 78 FA A9 A5 1D FC 66 32 79 AE DE"
+        "patched_hex": "6C 88 28 E7 DD 95 E4 6C 01 04 E4 BB E4 30 09 85 AE E7 3F D2 D2 78 FA A9 A5 1D FC 66 32 79 AE DE",
+        "rewrite_runs": [
+          "이리나",
+          "「전 이해할 수 없어요!",
+          " ……실례하겠습니다!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2895,
+            "id": 2,
+            "before": [
+              25,
+              32,
+              147,
+              57
+            ],
+            "after": [
+              162,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2895,
+            "id": 2,
+            "before": [
+              25,
+              32,
+              147,
+              57
+            ],
+            "after": [
+              162,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2895,
+            "id": 2,
+            "before": [
+              25,
+              32,
+              147,
+              57
+            ],
+            "after": [
+              162,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -759,12 +1486,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "レノ\n「ほうっておけよ。\n こどもじゃないんだ。\n 好きにさせるさ、と……」",
-      "baseline": "레노\n「그냥 놔둬.\n 어린애가 아니다.\n 마음대로 하게 두라고……」",
+      "baseline": "레노\n「내버려 둬.\n 어린애도 아니잖아.\n 마음대로 하게 두겠어, 뭐……」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 34,
@@ -774,7 +1501,66 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD 49 69 9D 65 71 51 95 3E E7 3F 53 27 85 17 9F 73 6D 99 1F 3E E7 3F FC 94 4D 75 55 5B 8B 55 3D 67 D2 D2 DE",
-        "patched_hex": "DC 5F E7 DD 24 FA 4C E4 FA 57 FA 7B 3E E7 3F 09 0C FB 87 13 E4 7A 32 79 3E E7 3F 5A 8C 42 8E E4 A5 1B E4 49 A8 1E D2 D2 DE"
+        "patched_hex": "DC 5F E7 DD 24 FA 4C E4 FA 57 FA 7B 3E E7 3F 09 0C FB 87 13 E4 7A 32 79 3E E7 3F 5A 8C 42 8E E4 A5 1B E4 49 A8 1E D2 D2 DE",
+        "rewrite_runs": [
+          "레노",
+          "「내버려 둬.",
+          " 어린애도 아니잖아.",
+          " 마음대로 하게 두겠어, 뭐……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3406,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              193,
+              73
+            ],
+            "after": [
+              204,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3406,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              193,
+              73
+            ],
+            "after": [
+              204,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3406,
+            "id": 1,
+            "before": [
+              16,
+              16,
+              193,
+              73
+            ],
+            "after": [
+              204,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -788,12 +1574,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "レノ\n「…………\n 休暇だから手を出さないだけだ」{NEW}\n「お前らと酒を飲む気はない。\n 気安くはなしかけるなよ、と」",
-      "baseline": "레노\n「…………\n 휴가니까 상관하지 않는 것뿐이다」{NEW}\n「너희들과 술을 마실 생각은 없어.\n 거리낌없이 굴지는 말라고,」",
+      "baseline": "레노\n「…………\n 휴가라서 손을 안 대는 것뿐이야」{NEW}\n「너희랑 술 마실 생각은 없어.\n 친한 척 말 걸지 마, 이거지」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 35,
@@ -803,7 +1589,14 @@
           3
         ],
         "japanese_hex": "8C 7A E7 DD D2 D2 D2 D2 E7 3F FC B9 FD 69 1F 4B 87 FA 72 9B FA 6F 55 73 6D 1F 51 1F DE E8 DD 71 FA 83 87 67 FD CA 9B FE 32 81 FA 3A 41 73 6D 3E E7 3F FA 3A FB 00 4F 41 73 57 4B 51 8B 73 95 3D 67 DE",
-        "patched_hex": "DC 5F E7 DD D2 D2 D2 D2 E7 3F FC AD 13 32 27 E4 0A 21 A5 9B E4 7C 31 E4 1F FD 66 6C 79 DE E8 DD 2D FC B6 4B 20 E4 FB 61 8B E4 5A 78 E4 2B 14 8A E4 30 09 3E E7 3F 18 88 FD 21 30 6C E4 FA 26 9B 31 E4 26 A8 1E 3D DE"
+        "patched_hex": "DC 5F E7 DD D2 D2 D2 D2 E7 3F FC AD 13 32 27 E4 0A 21 A5 9B E4 7C 31 E4 1F FD 66 6C 79 DE E8 DD 2D FC B6 4B 20 E4 FB 61 8B E4 5A 78 E4 2B 14 8A E4 30 09 3E E7 3F 18 88 FD 21 30 6C E4 FA 26 9B 31 E4 26 A8 1E 3D DE",
+        "rewrite_runs": [
+          "레노",
+          "「…………",
+          " 휴가라서 손을 안 대는 것뿐이야」",
+          "「너희랑 술 마실 생각은 없어.",
+          " 친한 척 말 걸지 마, 이거지」"
+        ]
       },
       "parts": [
         "",
@@ -819,12 +1612,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
       "japanese": "「おお!\n アナタ、この『かめ道楽』の\n チラシを、6枚すべて\n 見つけられましたね!」{NEW}\n「なんとすばらしい!\n それではお約束どうり\n ささやかな景品を!!」",
-      "baseline": "「오오!\n 당신,이『거북도락』의\n 광고지를,6장 모두\n 찾아내 주셨군요!」{NEW}\n「정말 대단하시네요!\n 그러면 약속한\n 자그마한 경품을!」",
+      "baseline": "「오오!\n 손님, 이 『거북 도락』의\n 전단지를, 6장 모두\n 찾으셨군요!」{NEW}\n「정말 대단하십니다!\n 그럼 약속한 대로\n 자그마한 경품을 드리죠!!」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 37,
@@ -834,7 +1627,69 @@
           3
         ],
         "japanese_hex": "DD 71 71 AE E7 3F 6A 72 5E 3D 53 7B B0 4B 83 FC 16 FB 38 B1 7B E7 3F 60 86 56 9B 3D 39 FE 37 59 07 65 E7 3F FB CF 63 51 87 8D 7D 57 5F 79 AE DE E8 DD 73 99 67 59 01 87 57 6D AE E7 3F 5D 8D 25 41 71 FC A6 FC A9 27 69 89 E7 3F 55 55 91 4B 73 FB 12 FB 11 9B AE AE DE",
-        "patched_hex": "DD 83 83 AE E7 3F 00 77 3D 6C FD C8 18 FB 39 45 FA 91 FD C9 7B E7 3F FA 1F 1E 9B 0D 3D 39 93 E4 5E 49 E7 3F FC 1B 7A 6F E4 9A FC 2C 23 85 AE DE E8 DD 96 26 E4 42 FA 65 A5 B0 AA 85 AE E7 3F 24 50 59 E4 FA 76 74 A6 E7 3F 92 24 5A A6 E4 FA 15 FC 85 8B AE DE"
+        "patched_hex": "DD 83 83 AE E7 3F 00 77 3D 6C FD C8 18 FB 39 45 FA 91 FD C9 7B E7 3F FA 1F 1E 9B 0D 3D 39 93 E4 5E 49 E7 3F FC 1B 7A 6F E4 9A FC 2C 23 85 AE DE E8 DD 96 26 E4 42 FA 65 A5 B0 AA 85 AE E7 3F 24 50 59 E4 FA 76 74 A6 E7 3F 92 24 5A A6 E4 FA 15 FC 85 8B AE DE",
+        "rewrite_runs": [
+          "「오오!",
+          " 손님, 이 『거북 도락』의",
+          " 전단지를, 6장 모두",
+          " 찾으셨군요!」",
+          "「정말 대단하십니다!",
+          " 그럼 약속한 대로",
+          " 자그마한 경품을 드리죠!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2076,
+            "id": 1,
+            "before": [
+              16,
+              130,
+              170,
+              73
+            ],
+            "after": [
+              182,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2076,
+            "id": 1,
+            "before": [
+              16,
+              130,
+              170,
+              73
+            ],
+            "after": [
+              182,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2076,
+            "id": 1,
+            "before": [
+              16,
+              130,
+              170,
+              73
+            ],
+            "after": [
+              182,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -854,12 +1709,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "「これからも『かめ道楽』を\n よろしくおねがいします!」",
-      "baseline": "「앞으로도『거북도락』을\n 모쪼록 잘 부탁드려요!」",
+      "baseline": "「앞으로도 『거북 도락』을\n 잘 부탁드립니다!」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 38,
@@ -869,7 +1724,11 @@
           3
         ],
         "japanese_hex": "DD 53 8D 4B 87 85 B0 4B 83 FC 16 FB 38 B1 9B E7 3F 95 8F 57 4F 71 79 0B 6D 57 7D 59 AE DE",
-        "patched_hex": "DD FB 86 0B 8E 45 FD C8 18 FB 39 45 FA 91 FD C9 8B E7 3F 5E FD 98 FA AA E4 FB C9 E4 69 FC 56 02 70 85 AE DE"
+        "patched_hex": "DD FB 86 0B 8E 45 FD C8 18 FB 39 45 FA 91 FD C9 8B E7 3F 5E FD 98 FA AA E4 FB C9 E4 69 FC 56 02 70 85 AE DE",
+        "rewrite_runs": [
+          "「앞으로도 『거북 도락』을",
+          " 잘 부탁드립니다!」"
+        ]
       },
       "parts": [
         "",
@@ -879,12 +1738,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039": {
       "japanese": "『ラストエリクサー』を手にいれた!",
-      "baseline": "「라스트 엘릭서」입수!",
+      "baseline": "『라스트 엘릭서』를 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 39,
@@ -894,7 +1753,63 @@
           3
         ],
         "japanese_hex": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD A8 58 66 E4 FB 99 FB 8E 54 DE FB C2 BB AE"
+        "patched_hex": "DD A8 58 66 E4 FB 99 FB 8E 54 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『라스트 엘릭서』를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2250,
+            "id": 0,
+            "before": [
+              56,
+              16,
+              191,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2250,
+            "id": 0,
+            "before": [
+              56,
+              16,
+              191,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2250,
+            "id": 0,
+            "before": [
+              56,
+              16,
+              191,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -902,12 +1817,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
       "japanese": "『パワーアップ』を手にいれた!",
-      "baseline": "「파워 업」입수!",
+      "baseline": "『파워 업』을 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 40,
@@ -917,7 +1832,10 @@
           3
         ],
         "japanese_hex": "B0 29 96 D0 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 08 FB B7 E4 FB 95 DE FB C2 BB AE"
+        "patched_hex": "DD 08 FB B7 E4 FB 95 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『파워 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -925,12 +1843,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
       "japanese": "『ガードアップ』を手にいれた!",
-      "baseline": "「가드 업」입수!",
+      "baseline": "『가드 업』을 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 41,
@@ -940,7 +1858,10 @@
           3
         ],
         "japanese_hex": "B0 0A D0 26 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 13 02 E4 FB 95 DE FB C2 BB AE"
+        "patched_hex": "DD 13 02 E4 FB 95 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『가드 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -948,12 +1869,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "042": {
       "japanese": "『マジックアップ』を手にいれた!",
-      "baseline": "「매직 업」입수!",
+      "baseline": "『매직 업』을 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 42,
@@ -963,7 +1884,10 @@
           3
         ],
         "japanese_hex": "B0 7C 16 9C 4E 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD B2 9C E4 FB 95 DE FB C2 BB AE"
+        "patched_hex": "DD B2 9C E4 FB 95 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『매직 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -971,12 +1895,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
       "japanese": "『マインドアップ』を手にいれた!",
-      "baseline": "「마인드 업」입수!",
+      "baseline": "『마인드 업』을 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 43,
@@ -986,7 +1910,10 @@
           3
         ],
         "japanese_hex": "B0 7C 6C 98 26 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 5A 8F 02 E4 FB 95 DE FB C2 BB AE"
+        "patched_hex": "DD 5A 8F 02 E4 FB 95 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『마인드 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -994,12 +1921,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
       "japanese": "『スピードアップ』を手にいれた!",
-      "baseline": "「스피드 업」입수!",
+      "baseline": "『스피드 업』을 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 44,
@@ -1009,7 +1936,10 @@
           3
         ],
         "japanese_hex": "B0 58 2B D0 26 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 58 76 02 E4 FB 95 DE FB C2 BB AE"
+        "patched_hex": "DD 58 76 02 E4 FB 95 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『스피드 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1017,12 +1947,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "『ラックアップ』を手にいれた!",
-      "baseline": "「럭 업」입수!",
+      "baseline": "『럭 업』을 손에 넣었다!",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 45,
@@ -1032,7 +1962,10 @@
           3
         ],
         "japanese_hex": "B0 86 9C 4E 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FA 9B E4 FB 95 DE FB C2 BB AE"
+        "patched_hex": "DD FA 9B E4 FB 95 DE FB C2 BB AE",
+        "rewrite_runs": [
+          "『럭 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1040,12 +1973,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "のみどころ「かめ道楽」",
-      "baseline": "주점「거북도락」  ",
+      "baseline": "주점「거북 도락」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 0,
@@ -1054,7 +1987,10 @@
           3
         ],
         "japanese_hex": "7B 7F 27 53 8F DD 4B 83 FC 16 FB 38 DE",
-        "patched_hex": "9A FB D3 DD 18 FB 39 45 FA 91 DE E4 E4"
+        "patched_hex": "9A FB D3 DD 18 FB 39 45 FA 91 DE E4 E4",
+        "rewrite_runs": [
+          "주점「거북 도락」"
+        ]
       },
       "parts": [
         "",
@@ -1062,12 +1998,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "「ウーイ。\n さびしい店だろ?」{NEW}\n「まあ、世の中がこんなに\n なっちまっちゃあ\n それもしかたないか」{NEW}\n「ジタバタしたって\n どうしようもねえんだ。\n みんなも酒でも飲めばいいのに……」",
-      "baseline": "「여어ー.\n 쓸쓸한 가게죠?」{NEW}\n「뭐,세상이 이렇게\n 되어버리면\n 여기도 별 수 없네요」{NEW}\n「우왕좌왕 해봤자\n 어떻게도 안된다구요.\n 모두들 술이라도 마시면 좋을텐데……」",
+      "baseline": "「여어ー.\n 가게가 썰렁하지?」{NEW}\n「뭐, 세상이 이렇게\n 돼 버렸으니\n 어쩔 수 없겠지」{NEW}\n「발버둥 쳐 봤자\n 어쩔 도리도 없잖아.\n 다들 술이나 마시면 좋을 텐데……」",
       "seed": {
         "field": "UTAPB.DAT",
         "string_id": 19,
@@ -1076,7 +2012,17 @@
           3
         ],
         "japanese_hex": "DD 68 D0 6C 3E E7 3F 55 03 57 6D FD 61 1F 8F AF DE E8 DD 7D 6B 3D FA 58 7B FB 9F 0B 53 99 73 75 E7 3F 73 9D 61 7D 9D 61 9F 6B E7 3F 5D 8D 85 57 4B 5F 73 6D 4B DE E8 DD 16 5E 00 5E 57 5F 9D 65 E7 3F 27 69 57 95 69 85 79 6F 99 1F 3E E7 3F 7F 99 73 85 FD CA 25 85 FE 32 83 01 6D 6D 7B 75 D2 D2 DE",
-        "patched_hex": "DD 82 09 D0 3E E7 3F FB 7D FB 7D A6 E4 13 1B 99 AF DE E8 DD 61 3D 72 0A 6C E4 6C 53 1B E7 3F 47 09 40 88 59 E7 3F 82 71 45 E4 06 E4 BB E4 30 AA 85 DE E8 DD 68 FB AC FB E1 FB AC E4 01 FD 53 92 E7 3F 09 FA 8C 1B 45 E4 8D FB 8B 79 22 85 3E E7 3F 5E 49 4B E4 FB 61 6C A8 45 E4 5A B0 59 E4 98 8B FC 63 44 D2 D2 DE"
+        "patched_hex": "DD 82 09 D0 3E E7 3F FB 7D FB 7D A6 E4 13 1B 99 AF DE E8 DD 61 3D 72 0A 6C E4 6C 53 1B E7 3F 47 09 40 88 59 E7 3F 82 71 45 E4 06 E4 BB E4 30 AA 85 DE E8 DD 68 FB AC FB E1 FB AC E4 01 FD 53 92 E7 3F 09 FA 8C 1B 45 E4 8D FB 8B 79 22 85 3E E7 3F 5E 49 4B E4 FB 61 6C A8 45 E4 5A B0 59 E4 98 8B FC 63 44 D2 D2 DE",
+        "rewrite_runs": [
+          "「여어ー.",
+          " 가게가 썰렁하지?」",
+          "「뭐, 세상이 이렇게",
+          " 돼 버렸으니",
+          " 어쩔 수 없겠지」",
+          "「발버둥 쳐 봤자",
+          " 어쩔 도리도 없잖아.",
+          " 다들 술이나 마시면 좋을 텐데……」"
+        ]
       },
       "parts": [
         "",
@@ -1098,8 +2044,1142 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "011-D1": {
+      "japanese": "レノ\n「もっと飲めよ、ルード、と。\n お前とくんでもう何年になる……?」{NEW}\n「タークスの仕事はツライことも\n あるけど、ま、俺はやってきて\n よかったと思ってるぜ」{NEW}\n「お前みたいなヘンなやつにも\n であえたぞ、と」",
+      "baseline": "레노\n「좀 더 마셔, 루드.\n 너랑 짝을 이룬 지도 벌써 몇 년이지……?」{NEW}\n「턱스 일은 힘든 때도\n 있지만, 뭐, 난 이 일을 해 오길\n 잘했다고 생각해」{NEW}\n「너처럼 별난 녀석도\n 만났고, 이거지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 11,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "8C 7A E7 DD 85 9D 67 FE 32 83 95 3D 8A D0 26 3D 67 3E E7 3F 71 FA 83 67 4F 99 25 85 69 FB 27 FC AC 75 73 8B D2 D2 AF DE E8 DD 5E D0 4E 58 7B FC 88 FB 2D 41 62 86 6C 53 67 85 E7 3F 6B 8B 51 27 3D 7D 3D FC B1 41 91 9D 65 4D 65 E7 3F 95 4B 9D 5F 67 FC 8D 9D 65 8B 1B DE E8 DD 71 FA 83 7F 5F 6D 73 46 98 73 91 63 75 85 E7 3F 25 6B 6F 5F 1D 3D 67 DE",
+        "patched_hex": "DC 5F E7 DD FB DE E4 55 E4 5A FB 57 3D FA B3 02 3E E7 3F 2D 84 31 E4 FB 26 FB 78 E4 FC C4 FA 50 FC 11 9B D2 D2 AF DE E8 DD FB 79 58 7B E4 90 8A E4 FC BB 4A E4 90 45 E7 3F FA C3 9B 5C 3D 61 3D 29 E4 FB 79 58 13 E4 47 09 E7 3F 98 7E 79 1E E4 2B 14 A6 79 1E DE E8 DD 2D 17 8A E4 6C 0A A6 E4 2F 5B 20 45 E7 3F 5C FA 42 E4 BB E4 91 09 54 3D A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "레노",
+          "「좀 더 마셔, 루드.",
+          " 너랑 짝을 이룬 지도 벌써 몇 년이지……?」",
+          "「턱스 일은 힘든 때도",
+          " 있지만, 뭐, 난 이 일을 해 오길",
+          " 잘했다고 생각해」",
+          "「너처럼 별난 녀석도",
+          " 만났고, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3235,
+            "id": 2,
+            "before": [
+              16,
+              40,
+              215,
+              57
+            ],
+            "after": [
+              265,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "011-D2": {
+      "japanese": "レノ\n「もっと飲めよ、ルード、と。\n お前とくんでもう何年になる……?」{NEW}\n「タークスの仕事はツライことも\n あるけど、ま、俺はやってきて\n よかったと思ってるぜ」{NEW}\n「お前みたいなヘンなやつにも\n であえたぞ、と」",
+      "baseline": "레노\n「좀 더 마셔, 루드.\n 너랑 짝을 이룬 지도 벌써 몇 년이지……?」{NEW}\n「턱스 일은 힘든 때도\n 있지만, 뭐, 난 이 일을 해 오길\n 잘했다고 생각해」{NEW}\n「너처럼 별난 녀석도\n 만났고, 이거지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 11,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "8C 7A E7 DD 85 9D 67 FE 32 83 95 3D 8A D0 26 3D 67 3E E7 3F 71 FA 83 67 4F 99 25 85 69 FB 27 FC AC 75 73 8B D2 D2 AF DE E8 DD 5E D0 4E 58 7B FC 88 FB 2D 41 62 86 6C 53 67 85 E7 3F 6B 8B 51 27 3D 7D 3D FC B1 41 91 9D 65 4D 65 E7 3F 95 4B 9D 5F 67 FC 8D 9D 65 8B 1B DE E8 DD 71 FA 83 7F 5F 6D 73 46 98 73 91 63 75 85 E7 3F 25 6B 6F 5F 1D 3D 67 DE",
+        "patched_hex": "DC 5F E7 DD FB DE E4 55 E4 5A FB 57 3D FA B3 02 3E E7 3F 2D 84 31 E4 FB 26 FB 78 E4 FC C4 FA 50 FC 11 9B D2 D2 AF DE E8 DD FB 79 58 7B E4 90 8A E4 FC BB 4A E4 90 45 E7 3F FA C3 9B 5C 3D 61 3D 29 E4 FB 79 58 13 E4 47 09 E7 3F 98 7E 79 1E E4 2B 14 A6 79 1E DE E8 DD 2D 17 8A E4 6C 0A A6 E4 2F 5B 20 45 E7 3F 5C FA 42 E4 BB E4 91 09 54 3D A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "레노",
+          "「좀 더 마셔, 루드.",
+          " 너랑 짝을 이룬 지도 벌써 몇 년이지……?」",
+          "「턱스 일은 힘든 때도",
+          " 있지만, 뭐, 난 이 일을 해 오길",
+          " 잘했다고 생각해」",
+          "「너처럼 별난 녀석도",
+          " 만났고, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3235,
+            "id": 2,
+            "before": [
+              16,
+              40,
+              215,
+              57
+            ],
+            "after": [
+              265,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "011-D3": {
+      "japanese": "レノ\n「もっと飲めよ、ルード、と。\n お前とくんでもう何年になる……?」{NEW}\n「タークスの仕事はツライことも\n あるけど、ま、俺はやってきて\n よかったと思ってるぜ」{NEW}\n「お前みたいなヘンなやつにも\n であえたぞ、と」",
+      "baseline": "레노\n「좀 더 마셔, 루드.\n 너랑 짝을 이룬 지도 벌써 몇 년이지……?」{NEW}\n「턱스 일은 힘든 때도\n 있지만, 뭐, 난 이 일을 해 오길\n 잘했다고 생각해」{NEW}\n「너처럼 별난 녀석도\n 만났고, 이거지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 11,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "8C 7A E7 DD 85 9D 67 FE 32 83 95 3D 8A D0 26 3D 67 3E E7 3F 71 FA 83 67 4F 99 25 85 69 FB 27 FC AC 75 73 8B D2 D2 AF DE E8 DD 5E D0 4E 58 7B FC 88 FB 2D 41 62 86 6C 53 67 85 E7 3F 6B 8B 51 27 3D 7D 3D FC B1 41 91 9D 65 4D 65 E7 3F 95 4B 9D 5F 67 FC 8D 9D 65 8B 1B DE E8 DD 71 FA 83 7F 5F 6D 73 46 98 73 91 63 75 85 E7 3F 25 6B 6F 5F 1D 3D 67 DE",
+        "patched_hex": "DC 5F E7 DD FB DE E4 55 E4 5A FB 57 3D FA B3 02 3E E7 3F 2D 84 31 E4 FB 26 FB 78 E4 FC C4 FA 50 FC 11 9B D2 D2 AF DE E8 DD FB 79 58 7B E4 90 8A E4 FC BB 4A E4 90 45 E7 3F FA C3 9B 5C 3D 61 3D 29 E4 FB 79 58 13 E4 47 09 E7 3F 98 7E 79 1E E4 2B 14 A6 79 1E DE E8 DD 2D 17 8A E4 6C 0A A6 E4 2F 5B 20 45 E7 3F 5C FA 42 E4 BB E4 91 09 54 3D A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "레노",
+          "「좀 더 마셔, 루드.",
+          " 너랑 짝을 이룬 지도 벌써 몇 년이지……?」",
+          "「턱스 일은 힘든 때도",
+          " 있지만, 뭐, 난 이 일을 해 오길",
+          " 잘했다고 생각해」",
+          "「너처럼 별난 녀석도",
+          " 만났고, 이거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3235,
+            "id": 2,
+            "before": [
+              16,
+              40,
+              215,
+              57
+            ],
+            "after": [
+              265,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "014-D2": {
+      "japanese": "「はいはい、いらっしゃい。\n お客さんも旅の人だね?\n ゆっくりしてっておくれナ」{NEW}\n「今のウータイは、旅の人が\n 観光にきてくれるおかげで\n もってるようなものだからナ」",
+      "baseline": "「예예, 어서 오세요.\n 손님들도 여행 중이시죠?\n 편히 쉬었다 가세요」{NEW}\n「요즘 우타이는, 여행객들이\n 관광하러 와 주는 덕분에\n 버티고 있는 셈이니까요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 14,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 41 6D 41 6D 3D 6D 87 9D 57 9F 6D 3E E7 3F 71 FD 17 55 99 85 FC D1 7B FB 91 1F 79 AF E7 3F 93 9D 4F 89 57 65 9D 65 71 4F 8D 72 DE E8 DD FB 92 7B 68 D0 5E 6C 41 3D FC D1 7B FB 91 0B E7 3F FE C3 FA BE 75 4D 65 4F 8D 8B 71 4B 11 25 E7 3F 85 9D 65 8B 95 69 73 85 7B 1F 4B 87 72 DE",
+        "patched_hex": "DD 09 54 83 FB 74 FB 5E D0 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「예예, 어서 오세요.",
+          " 손님들도 여행 중이시죠?",
+          " 편히 쉬었다 가세요」",
+          "「요즘 우타이는, 여행객들이",
+          " 관광하러 와 주는 덕분에",
+          " 버티고 있는 셈이니까요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2012,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              120,
+              25
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "014-D3": {
+      "japanese": "「はいはい、いらっしゃい。\n お客さんも旅の人だね?\n ゆっくりしてっておくれナ」{NEW}\n「今のウータイは、旅の人が\n 観光にきてくれるおかげで\n もってるようなものだからナ」",
+      "baseline": "「예예, 어서 오세요.\n 손님들도 여행 중이시죠?\n 편히 쉬었다 가세요」{NEW}\n「요즘 우타이는, 여행객들이\n 관광하러 와 주는 덕분에\n 버티고 있는 셈이니까요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 14,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 41 6D 41 6D 3D 6D 87 9D 57 9F 6D 3E E7 3F 71 FD 17 55 99 85 FC D1 7B FB 91 1F 79 AF E7 3F 93 9D 4F 89 57 65 9D 65 71 4F 8D 72 DE E8 DD FB 92 7B 68 D0 5E 6C 41 3D FC D1 7B FB 91 0B E7 3F FE C3 FA BE 75 4D 65 4F 8D 8B 71 4B 11 25 E7 3F 85 9D 65 8B 95 69 73 85 7B 1F 4B 87 72 DE",
+        "patched_hex": "DD 09 54 83 FB 74 FB 5E D0 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「예예, 어서 오세요.",
+          " 손님들도 여행 중이시죠?",
+          " 편히 쉬었다 가세요」",
+          "「요즘 우타이는, 여행객들이",
+          " 관광하러 와 주는 덕분에",
+          " 버티고 있는 셈이니까요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2012,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              120,
+              25
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "019-D1": {
+      "japanese": "「ウーイ。\n さびしい店だろ?」{NEW}\n「まあ、世の中がこんなに\n なっちまっちゃあ\n それもしかたないか」{NEW}\n「ジタバタしたって\n どうしようもねえんだ。\n みんなも酒でも飲めばいいのに……」",
+      "baseline": "「여어ー.\n 가게가 썰렁하지?」{NEW}\n「뭐, 세상이 이렇게\n 돼 버렸으니\n 어쩔 수 없겠지」{NEW}\n「발버둥 쳐 봤자\n 어쩔 도리도 없잖아.\n 다들 술이나 마시면 좋을 텐데……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 19,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 68 D0 6C 3E E7 3F 55 03 57 6D FD 61 1F 8F AF DE E8 DD 7D 6B 3D FA 58 7B FB 9F 0B 53 99 73 75 E7 3F 73 9D 61 7D 9D 61 9F 6B E7 3F 5D 8D 85 57 4B 5F 73 6D 4B DE E8 DD 16 5E 00 5E 57 5F 9D 65 E7 3F 27 69 57 95 69 85 79 6F 99 1F 3E E7 3F 7F 99 73 85 FD CA 25 85 FE 32 83 01 6D 6D 7B 75 D2 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「여어ー.",
+          " 가게가 썰렁하지?」",
+          "「뭐, 세상이 이렇게",
+          " 돼 버렸으니",
+          " 어쩔 수 없겠지」",
+          "「발버둥 쳐 봤자",
+          " 어쩔 도리도 없잖아.",
+          " 다들 술이나 마시면 좋을 텐데……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2348,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              222,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D1": {
+      "japanese": "神羅兵\n「おお、やはり休暇でこちらに\n きているという情報は本当だったか!」{NEW}\n「ついにヤツを発見したのだ!\n タークスにも協力をたのみたい!」",
+      "baseline": "신라병\n「오오, 역시 휴가로 이곳에\n 와 있다는 정보가 사실이었군!」{NEW}\n「마침내 녀석을 발견했다!\n 턱스에게도 협력을 요청한다!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 20,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FA 35 FA 62 FA CC E7 DD 71 71 3D 91 41 89 FC B9 FD 69 25 53 61 87 75 E7 3F 4D 65 6D 8B 67 6D 69 FD 1F FB D0 41 FB AA FB 95 1F 9D 5F 4B AE DE E8 DD 63 6D 75 90 62 9B FA 8D FB CF 57 5F 7B 1F AE E7 3F 5E D0 4E 58 75 85 FD 9D FA C5 9B 5F 7B 7F 5F 6D AE DE",
+        "patched_hex": "77 A8 FB 2F E7 DD 83 83 3D FB 9A B0 E4 FC AD 13 8E E4 82 71 6E E7 3F 84 91 79 31 E4 96 67 31 E4 6D 78 6C 81 23 AE DE E8 DD 02 FA 97 09 E4 2F 5B 8B E4 63 FA 12 0E 79 AE E7 3F FB 79 58 45 E4 FC 9C FA A3 8B E4 A7 C2 79 AE DE E7",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "신라병",
+          "「오오, 역시 휴가로 이곳에",
+          " 와 있다는 정보가 사실이었군!」",
+          "「마침내 녀석을 발견했다!",
+          " 턱스에게도 협력을 요청한다!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D2": {
+      "japanese": "神羅兵\n「おお、やはり休暇でこちらに\n きているという情報は本当だったか!」{NEW}\n「ついにヤツを発見したのだ!\n タークスにも協力をたのみたい!」",
+      "baseline": "신라병\n「오오, 역시 휴가로 이곳에\n 와 있다는 정보가 사실이었군!」{NEW}\n「마침내 녀석을 발견했다!\n 턱스에게도 협력을 요청한다!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 20,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FA 35 FA 62 FA CC E7 DD 71 71 3D 91 41 89 FC B9 FD 69 25 53 61 87 75 E7 3F 4D 65 6D 8B 67 6D 69 FD 1F FB D0 41 FB AA FB 95 1F 9D 5F 4B AE DE E8 DD 63 6D 75 90 62 9B FA 8D FB CF 57 5F 7B 1F AE E7 3F 5E D0 4E 58 75 85 FD 9D FA C5 9B 5F 7B 7F 5F 6D AE DE",
+        "patched_hex": "77 A8 FB 2F E7 DD 83 83 3D FB 9A B0 E4 FC AD 13 8E E4 82 71 6E E7 3F 84 91 79 31 E4 96 67 31 E4 6D 78 6C 81 23 AE DE E8 DD 02 FA 97 09 E4 2F 5B 8B E4 63 FA 12 0E 79 AE E7 3F FB 79 58 45 E4 FC 9C FA A3 8B E4 A7 C2 79 AE DE E7",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "신라병",
+          "「오오, 역시 휴가로 이곳에",
+          " 와 있다는 정보가 사실이었군!」",
+          "「마침내 녀석을 발견했다!",
+          " 턱스에게도 협력을 요청한다!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D3": {
+      "japanese": "神羅兵\n「おお、やはり休暇でこちらに\n きているという情報は本当だったか!」{NEW}\n「ついにヤツを発見したのだ!\n タークスにも協力をたのみたい!」",
+      "baseline": "신라병\n「오오, 역시 휴가로 이곳에\n 와 있다는 정보가 사실이었군!」{NEW}\n「마침내 녀석을 발견했다!\n 턱스에게도 협력을 요청한다!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 20,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FA 35 FA 62 FA CC E7 DD 71 71 3D 91 41 89 FC B9 FD 69 25 53 61 87 75 E7 3F 4D 65 6D 8B 67 6D 69 FD 1F FB D0 41 FB AA FB 95 1F 9D 5F 4B AE DE E8 DD 63 6D 75 90 62 9B FA 8D FB CF 57 5F 7B 1F AE E7 3F 5E D0 4E 58 75 85 FD 9D FA C5 9B 5F 7B 7F 5F 6D AE DE",
+        "patched_hex": "77 A8 FB 2F E7 DD 83 83 3D FB 9A B0 E4 FC AD 13 8E E4 82 71 6E E7 3F 84 91 79 31 E4 96 67 31 E4 6D 78 6C 81 23 AE DE E8 DD 02 FA 97 09 E4 2F 5B 8B E4 63 FA 12 0E 79 AE E7 3F FB 79 58 45 E4 FC 9C FA A3 8B E4 A7 C2 79 AE DE E7",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "신라병",
+          "「오오, 역시 휴가로 이곳에",
+          " 와 있다는 정보가 사실이었군!」",
+          "「마침내 녀석을 발견했다!",
+          " 턱스에게도 협력을 요청한다!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D1": {
+      "japanese": "神羅兵\n「しかし、ヤツを探せという\n 指令が本社から君たちにも\n 出されているはず……!」",
+      "baseline": "신라병\n「하지만, 녀석을 찾으라는\n 지령이 본사에서 너희에게도\n 내려왔을 텐데……!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 26,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FA 35 FA 62 FA CC E7 DD 57 4B 57 3D 90 62 9B FD 03 5B 67 6D 69 E7 3F FB 76 FC 40 0B FB AA FC 21 4B 87 FB AB 5F 61 75 85 E7 3F FA 6F 55 8D 65 6D 8B 41 19 D2 D2 AE DE",
+        "patched_hex": "77 A8 FB 2F E7 DD A5 9B 5C 3D 2F 5B 8B E4 FC 1B 0B C2 E7 3F 9B FA A8 6C E4 FB 31 6D 8E 69 D9 E4 E7 3F 2D FC B6 4B 6E 1B 45 E4 E7 3F 28 84 E4 91 8B E4 D9 D2 D2 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "신라병",
+          "「하지만, 녀석을 찾으라는",
+          " 지령이 본사에서 너희에게도",
+          " 내려왔을 텐데……!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3526,
+            "id": 3,
+            "before": [
+              120,
+              32,
+              167,
+              89
+            ],
+            "after": [
+              181,
+              89
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D2": {
+      "japanese": "神羅兵\n「しかし、ヤツを探せという\n 指令が本社から君たちにも\n 出されているはず……!」",
+      "baseline": "신라병\n「하지만, 녀석을 찾으라는\n 지령이 본사에서 너희에게도\n 내려왔을 텐데……!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 26,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FA 35 FA 62 FA CC E7 DD 57 4B 57 3D 90 62 9B FD 03 5B 67 6D 69 E7 3F FB 76 FC 40 0B FB AA FC 21 4B 87 FB AB 5F 61 75 85 E7 3F FA 6F 55 8D 65 6D 8B 41 19 D2 D2 AE DE",
+        "patched_hex": "77 A8 FB 2F E7 DD A5 9B 5C 3D 2F 5B 8B E4 FC 1B 0B C2 E7 3F 9B FA A8 6C E4 FB 31 6D 8E 69 D9 E4 E7 3F 2D FC B6 4B 6E 1B 45 E4 E7 3F 28 84 E4 91 8B E4 D9 D2 D2 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "신라병",
+          "「하지만, 녀석을 찾으라는",
+          " 지령이 본사에서 너희에게도",
+          " 내려왔을 텐데……!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3526,
+            "id": 3,
+            "before": [
+              120,
+              32,
+              167,
+              89
+            ],
+            "after": [
+              181,
+              89
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D3": {
+      "japanese": "神羅兵\n「しかし、ヤツを探せという\n 指令が本社から君たちにも\n 出されているはず……!」",
+      "baseline": "신라병\n「하지만, 녀석을 찾으라는\n 지령이 본사에서 너희에게도\n 내려왔을 텐데……!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 26,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FA 35 FA 62 FA CC E7 DD 57 4B 57 3D 90 62 9B FD 03 5B 67 6D 69 E7 3F FB 76 FC 40 0B FB AA FC 21 4B 87 FB AB 5F 61 75 85 E7 3F FA 6F 55 8D 65 6D 8B 41 19 D2 D2 AE DE",
+        "patched_hex": "77 A8 FB 2F E7 DD A5 9B 5C 3D 2F 5B 8B E4 FC 1B 0B C2 E7 3F 9B FA A8 6C E4 FB 31 6D 8E 69 D9 E4 E7 3F 2D FC B6 4B 6E 1B 45 E4 E7 3F 28 84 E4 91 8B E4 D9 D2 D2 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "신라병",
+          "「하지만, 녀석을 찾으라는",
+          " 지령이 본사에서 너희에게도",
+          " 내려왔을 텐데……!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3526,
+            "id": 3,
+            "before": [
+              120,
+              32,
+              167,
+              89
+            ],
+            "after": [
+              181,
+              89
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "027-D1": {
+      "japanese": "「ええい、もういい!\n タークスの力などかりなくても\n ヤツをつかまえてみせる!」",
+      "baseline": "「에잇, 됐다!\n 턱스의 힘 따위 빌리지 않아도\n 녀석을 잡아 보이겠어!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 27,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 6F 6F 6D 3D 85 69 6D 6D AE E7 3F 5E D0 4E 58 7B FA C5 73 27 4B 89 73 4F 65 85 E7 3F 90 62 9B 63 4B 7D 6F 65 7F 5B 8B AE DE",
+        "patched_hex": "DD 6E 6E 6C 3D FC 8A 85 30 79 AE E7 3F FB 79 58 7B E4 FC BB FA 85 6A E4 30 55 A8 45 E7 3F 2F 5B 8B E4 FB CB 7A E4 67 6C 1D 09 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「에잇, 됐다!",
+          " 턱스의 힘 따위 빌리지 않아도",
+          " 녀석을 잡아 보이겠어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3549,
+            "id": 3,
+            "before": [
+              120,
+              32,
+              173,
+              57
+            ],
+            "after": [
+              190,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "027-D2": {
+      "japanese": "「ええい、もういい!\n タークスの力などかりなくても\n ヤツをつかまえてみせる!」",
+      "baseline": "「에잇, 됐다!\n 턱스의 힘 따위 빌리지 않아도\n 녀석을 잡아 보이겠어!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 27,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 6F 6F 6D 3D 85 69 6D 6D AE E7 3F 5E D0 4E 58 7B FA C5 73 27 4B 89 73 4F 65 85 E7 3F 90 62 9B 63 4B 7D 6F 65 7F 5B 8B AE DE",
+        "patched_hex": "DD 6E 6E 6C 3D FC 8A 85 30 79 AE E7 3F FB 79 58 7B E4 FC BB FA 85 6A E4 30 55 A8 45 E7 3F 2F 5B 8B E4 FB CB 7A E4 67 6C 1D 09 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「에잇, 됐다!",
+          " 턱스의 힘 따위 빌리지 않아도",
+          " 녀석을 잡아 보이겠어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3549,
+            "id": 3,
+            "before": [
+              120,
+              32,
+              173,
+              57
+            ],
+            "after": [
+              190,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "027-D3": {
+      "japanese": "「ええい、もういい!\n タークスの力などかりなくても\n ヤツをつかまえてみせる!」",
+      "baseline": "「에잇, 됐다!\n 턱스의 힘 따위 빌리지 않아도\n 녀석을 잡아 보이겠어!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 27,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 6F 6F 6D 3D 85 69 6D 6D AE E7 3F 5E D0 4E 58 7B FA C5 73 27 4B 89 73 4F 65 85 E7 3F 90 62 9B 63 4B 7D 6F 65 7F 5B 8B AE DE",
+        "patched_hex": "DD 6E 6E 6C 3D FC 8A 85 30 79 AE E7 3F FB 79 58 7B E4 FC BB FA 85 6A E4 30 55 A8 45 E7 3F 2F 5B 8B E4 FB CB 7A E4 67 6C 1D 09 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「에잇, 됐다!",
+          " 턱스의 힘 따위 빌리지 않아도",
+          " 녀석을 잡아 보이겠어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3549,
+            "id": 3,
+            "before": [
+              120,
+              32,
+              173,
+              57
+            ],
+            "after": [
+              190,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "036-D1": {
+      "japanese": "「ウーイ。\n 旅の人、知ってるかい?\n このウータイには\n むかし水神様がいたんだナ」{NEW}\n「そりゃあでっけえ\n ヘビみてえな神様だったって\n 話だ」{NEW}\n「今は魔晄の世の中だ。\n そんなもん信じる人間も\n 少なくなったけどナ」{NEW}\n「でもこのウータイや\n 世界のどこかには\n まだあるらしいんだナ」{NEW}\n「水神様のうろこだとか\n 水神様の力をふうじた\n マテリアとかがさ」",
+      "baseline": "「여어ー.\n 여행자 양반, 알고 있나?\n 이 우타이에는\n 옛날에 수신님이 계셨다네」{NEW}\n「엄청나게 커다란\n 뱀 같은 신이었다는\n 얘기지」{NEW}\n「지금은 마황의 시대야.\n 그런 걸 믿는 사람도\n 줄어들었지만 말이야」{NEW}\n「하지만 이 우타이나\n 세계 어딘가에는\n 아직도 있다더군」{NEW}\n「수신님의 비늘이라든가\n 수신님의 힘을 봉인한\n 마테리아 같은 게 말이야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 36,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 68 D0 6C 3E E7 3F FC D1 7B FB 91 3D FC 85 9D 65 8B 4B 6D AF E7 3F 53 7B 68 D0 5E 6C 75 41 E7 3F 81 4B 57 FA 49 FA 35 FB 22 0B 6D 5F 99 1F 72 DE E8 DD 5D 89 9F 6B 25 9D 51 6F E7 3F 46 02 7F 65 6F 73 FA 35 FB 22 1F 9D 5F 9D 65 E7 3F FC 9B 1F DE E8 DD FB 92 41 FA 69 FA 2B 7B FA 58 7B FB 9F 1F 3E E7 3F 5D 99 73 85 99 FC 8B 17 8B FB 91 FB 1D 85 E7 3F FC B2 73 4F 73 9D 5F 51 27 72 DE E8 DD 25 85 53 7B 68 D0 5E 6C 91 E7 3F FA 58 FC 7A 7B 27 53 4B 75 41 E7 3F 7D 1F 6B 8B 87 57 6D 99 1F 72 DE E8 DD FA 49 FA 35 FB 22 7B 69 8F 53 1F 67 4B E7 3F FA 49 FA 35 FB 22 7B FA C5 9B 45 69 17 5F E7 3F 7C 64 88 6A 67 4B 0B 55 DE",
+        "patched_hex": "DD 82 09 D0 3E E7 3F 82 2E 92 89 4B 3D E1 1E E4 FA 17 72 85 AF E7 3F 6C E4 68 A2 6C 6E 31 E7 3F FD 84 FA 42 6E E4 BB 77 FA 63 6C E4 91 81 42 85 DE E8 DD 24 1B E4 26 6C 99 3D FC 8D D1 FC 25 28 1B E4 FC 52 E7 3F FB 24 58 51 E4 BB 77 6C 81 79 31 E7 3F 6C 7F 71 FB A2 85 DE E8 DD 9B 25 8A E4 5A FC A5 7B E4 72 0A 6C 32 E7 3F 24 51 E4 1A E4 FB 16 31 E4 6D A1 45 E7 3F 65 09 FB DA 9B 5C E4 26 6C 99 DE E8 DD A5 9B 5C E4 6C E4 68 A2 6C 28 E7 3F 72 FA 17 7B E4 09 FA 97 FB 98 13 31 E7 3F 7A 9C E4 91 79 1E E4 01 85 DE E8 DD BB 77 FA 63 7B E4 43 FA 5E 6C A8 4A 13 E7 3F BB 77 FA 63 7B E4 FC BB 8B E4 FB 36 8F A6 E7 3F 5A A3 88 7A A8 4A 13 E4 26 6C 99 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「여어ー.",
+          " 여행자 양반, 알고 있나?",
+          " 이 우타이에는",
+          " 옛날에 수신님이 계셨다네」",
+          "「엄청나게 커다란",
+          " 뱀 같은 신이었다는",
+          " 얘기지」",
+          "「지금은 마황의 시대야.",
+          " 그런 걸 믿는 사람도",
+          " 줄어들었지만 말이야」",
+          "「하지만 이 우타이나",
+          " 세계 어딘가에는",
+          " 아직도 있다더군」",
+          "「수신님의 비늘이라든가",
+          " 수신님의 힘을 봉인한",
+          " 마테리아 같은 게 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2369,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              176,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2384,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              176,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "036-D2": {
+      "japanese": "「ウーイ。\n 旅の人、知ってるかい?\n このウータイには\n むかし水神様がいたんだナ」{NEW}\n「そりゃあでっけえ\n ヘビみてえな神様だったって\n 話だ」{NEW}\n「今は魔晄の世の中だ。\n そんなもん信じる人間も\n 少なくなったけどナ」{NEW}\n「でもこのウータイや\n 世界のどこかには\n まだあるらしいんだナ」{NEW}\n「水神様のうろこだとか\n 水神様の力をふうじた\n マテリアとかがさ」",
+      "baseline": "「여어ー.\n 여행자 양반, 알고 있나?\n 이 우타이에는\n 옛날에 수신님이 계셨다네」{NEW}\n「엄청나게 커다란\n 뱀 같은 신이었다는\n 얘기지」{NEW}\n「지금은 마황의 시대야.\n 그런 걸 믿는 사람도\n 줄어들었지만 말이야」{NEW}\n「하지만 이 우타이나\n 세계 어딘가에는\n 아직도 있다더군」{NEW}\n「수신님의 비늘이라든가\n 수신님의 힘을 봉인한\n 마테리아 같은 게 말이야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 36,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 68 D0 6C 3E E7 3F FC D1 7B FB 91 3D FC 85 9D 65 8B 4B 6D AF E7 3F 53 7B 68 D0 5E 6C 75 41 E7 3F 81 4B 57 FA 49 FA 35 FB 22 0B 6D 5F 99 1F 72 DE E8 DD 5D 89 9F 6B 25 9D 51 6F E7 3F 46 02 7F 65 6F 73 FA 35 FB 22 1F 9D 5F 9D 65 E7 3F FC 9B 1F DE E8 DD FB 92 41 FA 69 FA 2B 7B FA 58 7B FB 9F 1F 3E E7 3F 5D 99 73 85 99 FC 8B 17 8B FB 91 FB 1D 85 E7 3F FC B2 73 4F 73 9D 5F 51 27 72 DE E8 DD 25 85 53 7B 68 D0 5E 6C 91 E7 3F FA 58 FC 7A 7B 27 53 4B 75 41 E7 3F 7D 1F 6B 8B 87 57 6D 99 1F 72 DE E8 DD FA 49 FA 35 FB 22 7B 69 8F 53 1F 67 4B E7 3F FA 49 FA 35 FB 22 7B FA C5 9B 45 69 17 5F E7 3F 7C 64 88 6A 67 4B 0B 55 DE",
+        "patched_hex": "DD 82 09 D0 3E E7 3F 82 2E 92 89 4B 3D E1 1E E4 FA 17 72 85 AF E7 3F 6C E4 68 A2 6C 6E 31 E7 3F FD 84 FA 42 6E E4 BB 77 FA 63 6C E4 91 81 42 85 DE E8 DD 24 1B E4 26 6C 99 3D FC 8D D1 FC 25 28 1B E4 FC 52 E7 3F FB 24 58 51 E4 BB 77 6C 81 79 31 E7 3F 6C 7F 71 FB A2 85 DE E8 DD 9B 25 8A E4 5A FC A5 7B E4 72 0A 6C 32 E7 3F 24 51 E4 1A E4 FB 16 31 E4 6D A1 45 E7 3F 65 09 FB DA 9B 5C E4 26 6C 99 DE E8 DD A5 9B 5C E4 6C E4 68 A2 6C 28 E7 3F 72 FA 17 7B E4 09 FA 97 FB 98 13 31 E7 3F 7A 9C E4 91 79 1E E4 01 85 DE E8 DD BB 77 FA 63 7B E4 43 FA 5E 6C A8 4A 13 E7 3F BB 77 FA 63 7B E4 FC BB 8B E4 FB 36 8F A6 E7 3F 5A A3 88 7A A8 4A 13 E4 26 6C 99 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「여어ー.",
+          " 여행자 양반, 알고 있나?",
+          " 이 우타이에는",
+          " 옛날에 수신님이 계셨다네」",
+          "「엄청나게 커다란",
+          " 뱀 같은 신이었다는",
+          " 얘기지」",
+          "「지금은 마황의 시대야.",
+          " 그런 걸 믿는 사람도",
+          " 줄어들었지만 말이야」",
+          "「하지만 이 우타이나",
+          " 세계 어딘가에는",
+          " 아직도 있다더군」",
+          "「수신님의 비늘이라든가",
+          " 수신님의 힘을 봉인한",
+          " 마테리아 같은 게 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2369,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              176,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2384,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              176,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "036-D3": {
+      "japanese": "「ウーイ。\n 旅の人、知ってるかい?\n このウータイには\n むかし水神様がいたんだナ」{NEW}\n「そりゃあでっけえ\n ヘビみてえな神様だったって\n 話だ」{NEW}\n「今は魔晄の世の中だ。\n そんなもん信じる人間も\n 少なくなったけどナ」{NEW}\n「でもこのウータイや\n 世界のどこかには\n まだあるらしいんだナ」{NEW}\n「水神様のうろこだとか\n 水神様の力をふうじた\n マテリアとかがさ」",
+      "baseline": "「여어ー.\n 여행자 양반, 알고 있나?\n 이 우타이에는\n 옛날에 수신님이 계셨다네」{NEW}\n「엄청나게 커다란\n 뱀 같은 신이었다는\n 얘기지」{NEW}\n「지금은 마황의 시대야.\n 그런 걸 믿는 사람도\n 줄어들었지만 말이야」{NEW}\n「하지만 이 우타이나\n 세계 어딘가에는\n 아직도 있다더군」{NEW}\n「수신님의 비늘이라든가\n 수신님의 힘을 봉인한\n 마테리아 같은 게 말이야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTAPB.DAT",
+        "string_id": 36,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 68 D0 6C 3E E7 3F FC D1 7B FB 91 3D FC 85 9D 65 8B 4B 6D AF E7 3F 53 7B 68 D0 5E 6C 75 41 E7 3F 81 4B 57 FA 49 FA 35 FB 22 0B 6D 5F 99 1F 72 DE E8 DD 5D 89 9F 6B 25 9D 51 6F E7 3F 46 02 7F 65 6F 73 FA 35 FB 22 1F 9D 5F 9D 65 E7 3F FC 9B 1F DE E8 DD FB 92 41 FA 69 FA 2B 7B FA 58 7B FB 9F 1F 3E E7 3F 5D 99 73 85 99 FC 8B 17 8B FB 91 FB 1D 85 E7 3F FC B2 73 4F 73 9D 5F 51 27 72 DE E8 DD 25 85 53 7B 68 D0 5E 6C 91 E7 3F FA 58 FC 7A 7B 27 53 4B 75 41 E7 3F 7D 1F 6B 8B 87 57 6D 99 1F 72 DE E8 DD FA 49 FA 35 FB 22 7B 69 8F 53 1F 67 4B E7 3F FA 49 FA 35 FB 22 7B FA C5 9B 45 69 17 5F E7 3F 7C 64 88 6A 67 4B 0B 55 DE",
+        "patched_hex": "DD 82 09 D0 3E E7 3F 82 2E 92 89 4B 3D E1 1E E4 FA 17 72 85 AF E7 3F 6C E4 68 A2 6C 6E 31 E7 3F FD 84 FA 42 6E E4 BB 77 FA 63 6C E4 91 81 42 85 DE E8 DD 24 1B E4 26 6C 99 3D FC 8D D1 FC 25 28 1B E4 FC 52 E7 3F FB 24 58 51 E4 BB 77 6C 81 79 31 E7 3F 6C 7F 71 FB A2 85 DE E8 DD 9B 25 8A E4 5A FC A5 7B E4 72 0A 6C 32 E7 3F 24 51 E4 1A E4 FB 16 31 E4 6D A1 45 E7 3F 65 09 FB DA 9B 5C E4 26 6C 99 DE E8 DD A5 9B 5C E4 6C E4 68 A2 6C 28 E7 3F 72 FA 17 7B E4 09 FA 97 FB 98 13 31 E7 3F 7A 9C E4 91 79 1E E4 01 85 DE E8 DD BB 77 FA 63 7B E4 43 FA 5E 6C A8 4A 13 E7 3F BB 77 FA 63 7B E4 FC BB 8B E4 FB 36 8F A6 E7 3F 5A A3 88 7A A8 4A 13 E4 26 6C 99 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「여어ー.",
+          " 여행자 양반, 알고 있나?",
+          " 이 우타이에는",
+          " 옛날에 수신님이 계셨다네」",
+          "「엄청나게 커다란",
+          " 뱀 같은 신이었다는",
+          " 얘기지」",
+          "「지금은 마황의 시대야.",
+          " 그런 걸 믿는 사람도",
+          " 줄어들었지만 말이야」",
+          "「하지만 이 우타이나",
+          " 세계 어딘가에는",
+          " 아직도 있다더군」",
+          "「수신님의 비늘이라든가",
+          " 수신님의 힘을 봉인한",
+          " 마테리아 같은 게 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2369,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              176,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2384,
+            "id": 1,
+            "before": [
+              16,
+              140,
+              176,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

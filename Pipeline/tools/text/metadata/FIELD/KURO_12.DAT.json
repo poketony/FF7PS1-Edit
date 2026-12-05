@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "古代種の神殿",
-      "baseline": "고대종의 신전  ",
+      "baseline": "고대종의 신전",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FB 2E FB 2F FB 30 7B FA 35 FB 21",
-        "patched_hex": "1E 42 CC 7B E4 77 95 E4 E4"
+        "patched_hex": "1E 42 CC 7B E4 77 95 E4 E4",
+        "rewrite_runs": [
+          "고대종의 신전"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{CLOUD}\n「開くわけないか…。\n あとまわしだな」",
-      "baseline": "{CLOUD}\n「잠겨있군….\n 되돌아가지」",
+      "baseline": "{CLOUD}\n「열릴 리가 없겠지….\n 나중에 봐야겠군」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 1,
@@ -37,7 +40,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB 79 4F 97 51 73 6D 4B D2 3E E7 3F 6B 67 7D 97 57 1F 73 DE",
-        "patched_hex": "EA E7 DD FB CA FA 0F 91 23 D2 3E E7 3F 47 E5 7A 13 9B DE"
+        "patched_hex": "EA E7 DD FB CA FA 0F 91 23 D2 3E E7 3F 47 E5 7A 13 9B DE",
+        "rewrite_runs": [
+          "「열릴 리가 없겠지….",
+          " 나중에 봐야겠군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1739,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              131,
+              57
+            ],
+            "after": [
+              138,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1739,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              131,
+              57
+            ],
+            "after": [
+              138,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1739,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              131,
+              57
+            ],
+            "after": [
+              138,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -47,7 +107,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -62,7 +122,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 73 7D 6B 5F 5F 4B 6D D2 DE",
-        "patched_hex": "EA E7 DD 62 9B FA 2C 01 D2 DE"
+        "patched_hex": "EA E7 DD 62 9B FA 2C 01 D2 DE",
+        "rewrite_runs": [
+          "「미지근해…」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -70,7 +133,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
@@ -85,7 +148,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA D2 D2 E7 3F D2 D2 69 57 8F DE",
-        "patched_hex": "ED E7 DD EA D2 D2 E7 3F D2 D2 FA 7C 6E DE"
+        "patched_hex": "ED E7 DD EA D2 D2 E7 3F D2 D2 FA 7C 6E DE",
+        "rewrite_runs": [
+          "「",
+          "……",
+          " ……뒤에」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -97,12 +165,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{CAIT SITH}\n「おまちどうさん!!\n {CAIT SITH}です〜!」",
-      "baseline": "{CAIT SITH}\n「잠깐만요!!\n {CAIT SITH}입니다〜!」",
+      "baseline": "{CAIT SITH}\n「기다리셨죠!!\n {CAIT SITH}입니다~!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 5,
@@ -112,7 +180,65 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 71 7D 61 27 69 55 99 AE AE E7 3F F0 25 59 D1 AE DE",
-        "patched_hex": "F0 E7 DD FB CA FA 33 5C 85 AE AE E7 3F F0 FB C2 32 79 D1 AE DE"
+        "patched_hex": "F0 E7 DD FB CA FA 33 5C 85 AE AE E7 3F F0 FB C2 32 79 D1 AE DE",
+        "rewrite_runs": [
+          "「기다리셨죠!!",
+          " ",
+          "입니다~!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2424,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              159,
+              57
+            ],
+            "after": [
+              166,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2424,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              159,
+              57
+            ],
+            "after": [
+              166,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2424,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              159,
+              57
+            ],
+            "after": [
+              166,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -124,12 +250,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{CAIT SITH}\n「あとのことは\n まかせてもらいましょ!」",
-      "baseline": "{CAIT SITH}\n「이 다음은\n 저에게 맡겨주세요!」",
+      "baseline": "{CAIT SITH}\n「나머지는\n 저에게 맡겨 주세요!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 6,
@@ -139,7 +265,115 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 6B 67 7B 53 67 41 E7 3F 7D 4B 5B 65 85 87 6D 7D 57 A3 AE DE",
-        "patched_hex": "F0 E7 DD 6C E4 79 8C 8A E7 3F 94 6E 1B E4 FA C8 FA 0F 9A 72 85 AE DE"
+        "patched_hex": "F0 E7 DD 6C E4 79 8C 8A E7 3F 94 6E 1B E4 FA C8 FA 0F 9A 72 85 AE DE",
+        "rewrite_runs": [
+          "「나머지는",
+          " 저에게 맡겨 주세요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2444,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2444,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2444,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2504,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2504,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2504,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              150,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -149,12 +383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{CAIT SITH}\n「ほんな、みなさん\n お元気で!」",
-      "baseline": "{CAIT SITH}\n「그럼,여러분\n 몸 건강히!」",
+      "baseline": "{CAIT SITH}\n「그럼, 여러분\n 건강히 지내세요!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 7,
@@ -164,7 +398,115 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 49 99 73 3D 7F 73 55 99 E7 3F 71 FB D6 FA 3A 25 AE DE",
-        "patched_hex": "F0 E7 DD 24 FB 3F 3D 82 50 89 E7 3F FB 0C E4 19 BA AD AE DE"
+        "patched_hex": "F0 E7 DD 24 FB 3F 3D 82 50 89 E7 3F FB 0C E4 19 BA AD AE DE",
+        "rewrite_runs": [
+          "「그럼, 여러분",
+          " 건강히 지내세요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2466,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              117,
+              57
+            ],
+            "after": [
+              134,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2466,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              117,
+              57
+            ],
+            "after": [
+              134,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2466,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              117,
+              57
+            ],
+            "after": [
+              134,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2526,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              117,
+              57
+            ],
+            "after": [
+              134,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2526,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              117,
+              57
+            ],
+            "after": [
+              134,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2526,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              117,
+              57
+            ],
+            "after": [
+              134,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -174,12 +516,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "{AERITH}\n「ほら、{CLOUD}…。\n なにかいってあげなきゃ」",
-      "baseline": "{AERITH}\n「자,{CLOUD}….\n 뭐라고 말해주라구」",
+      "baseline": "{AERITH}\n「자, {CLOUD}….\n 뭐라도 말해 줘야지」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 9,
@@ -189,7 +531,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD 49 87 3D EA D2 3E E7 3F 73 75 4B 6D 9D 65 6B 11 73 4D 9F DE",
-        "patched_hex": "ED E7 DD 92 3D EA D2 3E E7 3F 61 A8 1E E4 26 01 9A A8 22 DE"
+        "patched_hex": "ED E7 DD 92 3D EA D2 3E E7 3F 61 A8 1E E4 26 01 9A A8 22 DE",
+        "rewrite_runs": [
+          "「자, ",
+          "….",
+          " 뭐라도 말해 줘야지」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -201,7 +548,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
@@ -216,7 +563,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 75 0B 65 73 99 1F DE",
-        "patched_hex": "EA E7 DD D2 D2 6C 51 E4 19 E4 54 FE 8C 50 DE"
+        "patched_hex": "EA E7 DD D2 D2 6C 51 E4 19 E4 54 FE 8C 50 DE",
+        "rewrite_runs": [
+          "「……이런 건 서툴러」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -224,12 +574,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{CAIT SITH}\n「ん〜、ようわかりますわ〜\n ボクも同じような\n 気持ちですわ」",
-      "baseline": "{CAIT SITH}\n「음〜,잘 알겠어요〜\n 저도 비슷한\n 기분인걸요」",
+      "baseline": "{CAIT SITH}\n「음~, 잘 알겠어요~\n 저도 비슷한\n 기분이거든요」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 11,
@@ -239,7 +589,12 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 99 D1 3D 95 69 97 4B 89 7D 59 97 D1 E7 3F 08 4E 85 FB 81 17 95 69 73 E7 3F FA 3A FA 70 61 25 59 97 DE",
-        "patched_hex": "F0 E7 DD 8C D1 3D FB C9 E4 E1 1D 09 85 D1 E7 3F 94 45 E4 43 FD 72 A6 E7 3F 71 89 8F 1A 85 DE"
+        "patched_hex": "F0 E7 DD 8C D1 3D FB C9 E4 E1 1D 09 85 D1 E7 3F 94 45 E4 43 FD 72 A6 E7 3F 71 89 8F 1A 85 DE",
+        "rewrite_runs": [
+          "「음~, 잘 알겠어요~",
+          " 저도 비슷한",
+          " 기분이거든요」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -251,12 +606,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「そうだ!\n ねえ、うらなってよ」",
-      "baseline": "{AERITH}\n「아 맞아!\n 있잖아,점 좀 봐줘」",
+      "baseline": "{AERITH}\n「맞다!\n 있잖아, 점 좀 봐줘」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 12,
@@ -266,7 +621,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 69 1F AE E7 3F 79 6F 3D 69 87 73 9D 65 95 DE",
-        "patched_hex": "ED E7 DD 7A E4 FA C7 7A AE E7 3F 91 FB C8 7A 3D FB D3 E4 FB DE E4 03 FC 02 DE"
+        "patched_hex": "ED E7 DD 7A E4 FA C7 7A AE E7 3F 91 FB C8 7A 3D FB D3 E4 FB DE E4 03 FC 02 DE",
+        "rewrite_runs": [
+          "「맞다!",
+          " 있잖아, 점 좀 봐줘」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -276,12 +635,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{CAIT SITH}\n「そうやな〜。\n それも、ひさしぶりですねぇ」{NEW}\n「わくわくしますなぁ〜\n 当たるも〜{CAIT SITH}\n 当たらぬも〜{CAIT SITH}」{NEW}\n「ほんな、なに占いましょ?」",
-      "baseline": "{CAIT SITH}\n「그렇네요〜.\n 그것도,오랜만이군요」{NEW}\n「두근거립니다〜\n 맞아도〜{CAIT SITH}\n 맞지 않아도〜{CAIT SITH}」{NEW}\n「그럼,무엇을 점칠까요?」",
+      "baseline": "{CAIT SITH}\n「그러게요~.\n 점도, 오랜만이네요」{NEW}\n「두근거리는데요~\n 맞아도~{CAIT SITH}\n 안 맞아도~{CAIT SITH}」{NEW}\n「그럼, 무슨 점을 볼까요?」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 13,
@@ -291,7 +650,16 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 5D 69 91 73 D1 3E E7 3F 5D 8D 85 3D 43 55 57 05 89 25 59 79 AB DE E8 DD 97 4F 97 4F 57 7D 59 73 A5 D1 E7 3F FB 95 5F 8B 85 D1 F0 E7 3F FB 95 5F 87 77 85 D1 F0 DE E8 DD 49 99 73 3D 73 75 FD 08 6D 7D 57 A3 AF DE",
-        "patched_hex": "F0 E7 DD 24 53 AA 85 D1 3E E7 3F 24 1F 45 3D 83 FA 71 5C 6C 23 85 DE E8 DD 49 FA 2C 18 FA BF 32 79 D1 E7 3F FA C7 7A 45 D1 F0 E7 3F FA C7 9B E4 7C 7A 45 D1 F0 DE E8 DD 24 FB 3F 3D 80 FD 81 8B E4 FB D3 FC 3A 27 85 AF DE"
+        "patched_hex": "F0 E7 DD 24 53 AA 85 D1 3E E7 3F 24 1F 45 3D 83 FA 71 5C 6C 23 85 DE E8 DD 49 FA 2C 18 FA BF 32 79 D1 E7 3F FA C7 7A 45 D1 F0 E7 3F FA C7 9B E4 7C 7A 45 D1 F0 DE E8 DD 24 FB 3F 3D 80 FD 81 8B E4 FB D3 FC 3A 27 85 AF DE",
+        "rewrite_runs": [
+          "「그러게요~.",
+          " 점도, 오랜만이네요」",
+          "「두근거리는데요~",
+          " 맞아도~",
+          " 안 맞아도~",
+          "」",
+          "「그럼, 무슨 점을 볼까요?」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -311,12 +679,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{AERITH}\n「そうねえ……。\n {CLOUD}とわたしの相性!」",
-      "baseline": "{AERITH}\n「으음…….\n {CLOUD}와 나의 궁합!」",
+      "baseline": "{AERITH}\n「글쎄…….\n {CLOUD}와 내 궁합!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 14,
@@ -326,7 +694,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 69 79 6F D2 D2 3E E7 3F EA 67 97 5F 57 7B FA 71 FB 65 AE DE",
-        "patched_hex": "ED E7 DD 0B 8C D2 D2 3E E7 3F EA 84 E4 28 7B E4 FA 27 FC 8E AE DE"
+        "patched_hex": "ED E7 DD 0B 8C D2 D2 3E E7 3F EA 84 E4 28 7B E4 FA 27 FC 8E AE DE",
+        "rewrite_runs": [
+          "「글쎄…….",
+          " ",
+          "와 내 궁합!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -338,12 +711,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{CAIT SITH}\n「そりゃ、たこうつくで。\n デート1回やね!」",
-      "baseline": "{CAIT SITH}\n「그건,좀 비싸겠네요.\n 데이트 1회예요!」",
+      "baseline": "{CAIT SITH}\n「그건, 비싸게 받겠는데요.\n 데이트 1번이면 돼요!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 15,
@@ -353,7 +726,64 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 5D 89 9F 3D 5F 53 69 63 4F 25 3E E7 3F 24 D0 66 34 FA 8E 91 79 AE DE",
-        "patched_hex": "F0 E7 DD 24 19 3D FB DE E4 43 FB 76 1D AA 85 3E E7 3F 44 6C 66 E4 34 FC A6 FB A2 85 AE DE"
+        "patched_hex": "F0 E7 DD 24 19 3D FB DE E4 43 FB 76 1D AA 85 3E E7 3F 44 6C 66 E4 34 FC A6 FB A2 85 AE DE",
+        "rewrite_runs": [
+          "「그건, 비싸게 받겠는데요.",
+          " 데이트 1번이면 돼요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2607,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              146,
+              57
+            ],
+            "after": [
+              170,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2607,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              146,
+              57
+            ],
+            "after": [
+              170,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2607,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              146,
+              57
+            ],
+            "after": [
+              170,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -363,12 +793,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{CAIT SITH}\n「ほんな、やりまっせ!」",
-      "baseline": "{CAIT SITH}\n「그럼,갑니다!」",
+      "baseline": "{CAIT SITH}\n「그럼, 시작합니다!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 16,
@@ -378,7 +808,10 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 49 99 73 3D 91 89 7D 9D 5B AE DE",
-        "patched_hex": "F0 E7 DD 24 FB 3F 3D FA 02 32 79 AE DE"
+        "patched_hex": "F0 E7 DD 24 FB 3F 3D FA 02 32 79 AE DE",
+        "rewrite_runs": [
+          "「그럼, 시작합니다!」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -386,12 +819,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{CAIT SITH}\n「こりゃあかんわ\n ちょっと、言えませんわ」{NEW}\n「{TIFA}さんに\n わるいわ」",
-      "baseline": "{CAIT SITH}\n「이건 안되겠어요\n 약간,말할 수 없네요」{NEW}\n「{TIFA}씨에게\n 미안하네요」",
+      "baseline": "{CAIT SITH}\n「이건 안 되겠네요\n 차마, 말씀 못 드리겠어요」{NEW}\n「{TIFA} 씨한테\n 미안하잖아요」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 17,
@@ -401,7 +834,67 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 53 89 9F 6B 4B 99 97 E7 3F 61 A3 9D 67 3D FC 58 6F 7D 5B 99 97 DE E8 DD EC 55 99 75 E7 3F 97 8B 6D 97 DE",
-        "patched_hex": "F0 E7 DD 6C 19 E4 8D 47 1D 09 85 E7 3F FA 76 15 3D 26 04 E4 BB E4 30 AA 85 DE E8 DD EC FB 7E 6E 1B E7 3F 62 8D A5 AA 85 DE"
+        "patched_hex": "F0 E7 DD 6C 19 E4 8D 47 1D 09 85 E7 3F FA 76 15 3D 26 04 E4 BB E4 30 AA 85 DE E8 DD EC FB 7E 6E 1B E7 3F 62 8D A5 AA 85 DE",
+        "rewrite_runs": [
+          "「이건 안 되겠네요",
+          " 차마, 말씀 못 드리겠어요」",
+          "「",
+          " 씨한테",
+          " 미안하잖아요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2706,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              161,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2706,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              161,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2706,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              161,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -417,12 +910,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "{AERITH}\n「ダメ!\n 教えて!」{NEW}\n「ぜっ〜たい\n おどろかないから」",
-      "baseline": "{AERITH}\n「안 돼!\n 가르쳐 줘!」{NEW}\n「절〜대로\n 놀라지 않을 테니까」",
+      "baseline": "{AERITH}\n「안 돼!\n 알려 줘!」{NEW}\n「절~대로\n 안 놀랄 테니까」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 18,
@@ -432,7 +925,13 @@
           3
         ],
         "japanese_hex": "ED E7 DD 1E 82 AE E7 3F FC 76 6F 65 AE DE E8 DD 1B 9D D1 5F 6D E7 3F 71 27 8F 4B 73 6D 4B 87 DE",
-        "patched_hex": "ED E7 DD 8D E4 FC 7E AE E7 3F 13 97 FC 27 E4 FC 02 AE DE E8 DD FB D2 D1 42 8E E7 3F FA 54 A8 9B E4 7C 8B E4 A3 32 27 DE"
+        "patched_hex": "ED E7 DD 8D E4 FC 7E AE E7 3F 13 97 FC 27 E4 FC 02 AE DE E8 DD FB D2 D1 42 8E E7 3F FA 54 A8 9B E4 7C 8B E4 A3 32 27 DE",
+        "rewrite_runs": [
+          "「안 돼!",
+          " 알려 줘!」",
+          "「절~대로",
+          " 안 놀랄 테니까」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -446,12 +945,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "{CAIT SITH}\n「そうですか?\n ほんな、いいますよ」{NEW}\n「ええかんじですよ。\n おふたりの相性、ぴったりですわ!」{NEW}\n「{AERITH}さんの星と\n {CLOUD}さんの星!\n すてきな未来が約束されてます!」{NEW}\n「{CLOUD}さん\n ボク、司会でも仲人でもスパイでも\n なんでもしますわ〜」{NEW}\n「そんときには\n きっと、よんでくださいね」",
-      "baseline": "{CAIT SITH}\n「그래요?\n 그럼,말하겠습니다」{NEW}\n「좋은 느낌이에요.\n 두 분은 찰떡궁합,딱 이에요!」{NEW}\n「{AERITH}씨의 별과\n {CLOUD}씨의 별!\n 멋진 미래가 약속되어 있습니다!」{NEW}\n「{CLOUD}씨\n 저,사회자도 중매도 스파이도\n 뭐든지 합니다〜」{NEW}\n「그땐\n 꼭,불러주셔야 해요!」",
+      "baseline": "{CAIT SITH}\n「그래요?\n 그럼, 말씀드릴게요」{NEW}\n「좋은데요.\n 두 분의 궁합은, 딱 맞아요!」{NEW}\n「{AERITH} 씨의 별과\n {CLOUD} 씨의 별!\n 멋진 미래가 약속되어 있어요!」{NEW}\n「{CLOUD} 씨\n 저는, 사회자든 중매인이든 스파이든\n 뭐든 할게요~」{NEW}\n「그때는\n 꼭, 불러 주세요」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 19,
@@ -461,7 +960,77 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 5D 69 25 59 4B AF E7 3F 49 99 73 3D 6D 6D 7D 59 95 DE E8 DD 6F 6F 4B 99 17 25 59 95 3E E7 3F 71 45 5F 89 7B FA 71 FB 65 3D 2C 9D 5F 89 25 59 97 AE DE E8 DD ED 55 99 7B FA 3F 67 E7 3F EA 55 99 7B FA 3F AE E7 3F 59 65 4D 73 FC CF FC 87 0B FC A6 FC A9 55 8D 65 7D 59 AE DE E8 DD EA 55 99 E7 3F 08 4E 3D FD 97 FB 03 25 85 FB 1C FB 91 25 85 58 29 6C 25 85 E7 3F 73 99 25 85 57 7D 59 97 D1 DE E8 DD 5D 99 67 4D 75 41 E7 3F 4D 9D 67 3D 95 99 25 4F 1F 55 6D 79 DE",
-        "patched_hex": "F0 E7 DD 24 4F 85 AF E7 3F 24 FB 3F 3D 26 A5 1D FC 66 32 79 DE E8 DD 98 8A E4 FA 5D FD 21 6C 6E 85 3E E7 3F 49 E4 89 8A E4 FC 17 FD 37 FA 27 FC 8E 3D FD 3F E4 6C 6E 85 AE DE E8 DD ED FB 7E 7B E4 06 20 E7 3F EA FB 7E 7B E4 06 AE E7 3F FD 00 9D E4 62 4F 13 E4 FA 76 74 47 09 E4 91 FC 66 32 79 AE DE E8 DD EA FB 7E E7 3F 94 3D 6D FC A6 92 45 E4 FA C4 B2 45 E4 58 08 6C 45 E7 3F 61 4A 9B E4 FC 8E 32 79 D1 DE E8 DD 24 FE 2D E7 3F FD 11 3D 2C 50 9A FB 57 7F E4 01 85 AE DE"
+        "patched_hex": "F0 E7 DD 24 4F 85 AF E7 3F 24 FB 3F 3D 26 A5 1D FC 66 32 79 DE E8 DD 98 8A E4 FA 5D FD 21 6C 6E 85 3E E7 3F 49 E4 89 8A E4 FC 17 FD 37 FA 27 FC 8E 3D FD 3F E4 6C 6E 85 AE DE E8 DD ED FB 7E 7B E4 06 20 E7 3F EA FB 7E 7B E4 06 AE E7 3F FD 00 9D E4 62 4F 13 E4 FA 76 74 47 09 E4 91 FC 66 32 79 AE DE E8 DD EA FB 7E E7 3F 94 3D 6D FC A6 92 45 E4 FA C4 B2 45 E4 58 08 6C 45 E7 3F 61 4A 9B E4 FC 8E 32 79 D1 DE E8 DD 24 FE 2D E7 3F FD 11 3D 2C 50 9A FB 57 7F E4 01 85 AE DE",
+        "rewrite_runs": [
+          "「그래요?",
+          " 그럼, 말씀드릴게요」",
+          "「좋은데요.",
+          " 두 분의 궁합은, 딱 맞아요!」",
+          "「",
+          " 씨의 별과",
+          " ",
+          " 씨의 별!",
+          " 멋진 미래가 약속되어 있어요!」",
+          "「",
+          " 씨",
+          " 저는, 사회자든 중매인이든 스파이든",
+          " 뭐든 할게요~」",
+          "「그때는",
+          " 꼭, 불러 주세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2745,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              219,
+              57
+            ],
+            "after": [
+              229,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2745,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              219,
+              57
+            ],
+            "after": [
+              229,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2745,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              219,
+              57
+            ],
+            "after": [
+              229,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -497,12 +1066,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{CAIT SITH}\n「スパイのボクのこと\n 信じてくれて、おおきに!」{NEW}\n「ほんまに、ほんまに……\n いってきます!」",
-      "baseline": "{CAIT SITH}\n「스파이인 저를\n 믿어 주셔서,정말로!」{NEW}\n「진짜로,정말로……\n 다녀오겠습니다!」",
+      "baseline": "{CAIT SITH}\n「스파이인 저를\n 믿어 주셔서, 감사합니다!」{NEW}\n「정말로, 정말로……\n 다녀오겠습니다!」",
       "seed": {
         "field": "KURO_12.DAT",
         "string_id": 20,
@@ -512,7 +1081,66 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 58 29 6C 7B 08 4E 7B 53 67 E7 3F FC 8B 17 65 4F 8D 65 3D 71 71 4D 75 AE DE E8 DD 49 99 7D 75 3D 49 99 7D 75 D2 D2 E7 3F 6D 9D 65 4D 7D 59 AE DE",
-        "patched_hex": "F0 E7 DD 58 08 6C 8F E4 94 0D E7 3F FB 16 09 E4 9A FB 57 54 3D 96 26 8E AE DE E8 DD 9D FD 8E 8E 3D 96 26 8E D2 D2 E7 3F 79 2F 83 1D FC 66 32 79 AE DE"
+        "patched_hex": "F0 E7 DD 58 08 6C 8F E4 94 0D E7 3F FB 16 09 E4 9A FB 57 54 3D 96 26 8E AE DE E8 DD 9D FD 8E 8E 3D 96 26 8E D2 D2 E7 3F 79 2F 83 1D FC 66 32 79 AE DE",
+        "rewrite_runs": [
+          "「스파이인 저를",
+          " 믿어 주셔서, 감사합니다!」",
+          "「정말로, 정말로……",
+          " 다녀오겠습니다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2794,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2794,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2794,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -526,8 +1154,239 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "003-D1": {
+      "japanese": "{CLOUD}\n「やばいな……」",
+      "baseline": "{CLOUD}\n「위험하군……」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_12.DAT",
+        "string_id": 3,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD 91 01 6D 73 D2 D2 DE",
+        "patched_hex": "EA E7 DD 6A FC 96 A5 23 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「위험하군……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D2": {
+      "japanese": "{CLOUD}\n「やばいな……」",
+      "baseline": "{CLOUD}\n「위험하군……」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_12.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 91 01 6D 73 D2 D2 DE",
+        "patched_hex": "EA E7 DD 6A FC 96 A5 23 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「위험하군……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "{CLOUD}\n「やばいな……」",
+      "baseline": "{CLOUD}\n「위험하군……」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_12.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 91 01 6D 73 D2 D2 DE",
+        "patched_hex": "EA E7 DD 6A FC 96 A5 23 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「위험하군……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "{AERITH}\n「がんばって\n {CAIT SITH}!!」",
+      "baseline": "{AERITH}\n「힘내\n {CAIT SITH}!!」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "{CAIT SITH}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_12.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "ED E7 DD 0B 99 01 9D 65 E7 3F F0 AE AE DE",
+        "patched_hex": "ED E7 DD FC BB 6F E7 3F F0 AE AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「힘내",
+          " ",
+          "!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1545,
+            "id": 0,
+            "before": [
+              87,
+              75,
+              130,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D2": {
+      "japanese": "{AERITH}\n「がんばって\n {CAIT SITH}!!」",
+      "baseline": "{AERITH}\n「힘내\n {CAIT SITH}!!」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "{CAIT SITH}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_12.DAT",
+        "string_id": 21,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "ED E7 DD 0B 99 01 9D 65 E7 3F F0 AE AE DE",
+        "patched_hex": "ED E7 DD FC BB 6F E7 3F F0 AE AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「힘내",
+          " ",
+          "!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1545,
+            "id": 0,
+            "before": [
+              87,
+              75,
+              130,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D3": {
+      "japanese": "{AERITH}\n「がんばって\n {CAIT SITH}!!」",
+      "baseline": "{AERITH}\n「힘내\n {CAIT SITH}!!」",
+      "parts": [
+        "{AERITH}\n",
+        null,
+        "\n",
+        null,
+        "{CAIT SITH}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "KURO_12.DAT",
+        "string_id": 21,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "ED E7 DD 0B 99 01 9D 65 E7 3F F0 AE AE DE",
+        "patched_hex": "ED E7 DD FC BB 6F E7 3F F0 AE AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「힘내",
+          " ",
+          "!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1545,
+            "id": 0,
+            "before": [
+              87,
+              75,
+              130,
+              57
+            ],
+            "after": [
+              131,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

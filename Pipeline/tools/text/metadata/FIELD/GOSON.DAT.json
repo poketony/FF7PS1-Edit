@@ -4,7 +4,7 @@
   "rows": {
     "008": {
       "japanese": "村長の家",
-      "baseline": "촌장의 집  ",
+      "baseline": "촌장의 집",
       "seed": {
         "field": "GOSON.DAT",
         "string_id": 8,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FB 3B FB C5 7B FC 18",
-        "patched_hex": "FC 29 93 7B E4 FC 0D E4 E4"
+        "patched_hex": "FC 29 93 7B E4 FC 0D E4 E4",
+        "rewrite_runs": [
+          "촌장의 집"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "B0 48 96 6C 66 82 0A 48 98 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 AC 6C 66 E4 5D 13 FC 80 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 AC 6C 66 E4 5D 13 FC 80 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『화이트 메가폰』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "064": {
       "japanese": "村長\n「ここは、ゴンガガ村。\n 魔晄炉の爆発事故のために\n 多くの人々を失った村じゃ」",
-      "baseline": "촌장\n「여기는 공가가 마을일세.\n 마황로의 폭발사고 때문에\n 많은 사람들을 잃은 마을이지」",
+      "baseline": "촌장\n「여기는, 곤가가 마을일세.\n 마황로 폭발 사고로\n 많은 사람을 잃은 마을이지」",
       "seed": {
         "field": "GOSON.DAT",
         "string_id": 64,
@@ -60,7 +66,13 @@
           3
         ],
         "japanese_hex": "FB 3B FB C5 E7 DD 53 53 41 3D 12 98 0A 0A FB 3B 3E E7 3F FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 7B 5F 83 75 E7 3F FC 27 4F 7B FB 91 FB 74 9B FC 60 9D 5F FB 3B 17 9F DE",
-        "patched_hex": "FC 29 93 E7 DD 82 71 31 E4 FA 1E 13 13 E4 5A 8B 90 72 3E E7 3F 5A FC A5 8E 7B E4 FC 7F 63 6D 1E E4 4D 60 6E E7 3F FA C3 8A E4 6D A1 4B 8B E4 FD 89 8A E4 5A 8B 6C 9B DE"
+        "patched_hex": "FC 29 93 E7 DD 82 71 31 E4 FA 1E 13 13 E4 5A 8B 90 72 3E E7 3F 5A FC A5 8E 7B E4 FC 7F 63 6D 1E E4 4D 60 6E E7 3F FA C3 8A E4 6D A1 4B 8B E4 FD 89 8A E4 5A 8B 6C 9B DE",
+        "rewrite_runs": [
+          "촌장",
+          "「여기는, 곤가가 마을일세.",
+          " 마황로 폭발 사고로",
+          " 많은 사람을 잃은 마을이지」"
+        ]
       },
       "parts": [
         "",
@@ -74,12 +86,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "065": {
       "japanese": "村長\n「神羅のものたちは、魔晄炉が\n できれば幸せになると言いおった。\n しかし、魔晄炉はわしらに\n 悲しみしか与えなかった……」",
-      "baseline": "촌장\n「신라란 것들은,마황로가\n 생기면 행복하게 될 거라고 말했었어.\n 하지만,마황로는 우리들에게\n 슬픔밖에는 주지 않았지……」",
+      "baseline": "촌장\n「신라 놈들은, 마황로가\n 생기면 행복해질 거라고 말하더군.\n 하지만, 마황로는 우리에게\n 슬픔만 안겨 주었네……」",
       "seed": {
         "field": "GOSON.DAT",
         "string_id": 65,
@@ -89,7 +101,14 @@
           3
         ],
         "japanese_hex": "FB 3B FB C5 E7 DD FA 35 FA 62 7B 85 7B 5F 61 41 3D FA 69 FA 2B FB A7 0B E7 3F 25 4D 8D 01 FD 1C 5B 75 73 8B 67 FC 58 6D 71 9D 5F 3E E7 3F 57 4B 57 3D FA 69 FA 2B FB A7 41 97 57 87 75 E7 3F FB DE 57 7F 57 4B FA 79 6F 73 4B 9D 5F D2 D2 DE",
-        "patched_hex": "FC 29 93 E7 DD 77 A8 C2 E4 1F 4B 8A 3D 5A FC A5 8E 13 E7 3F 2B 71 59 E4 2E FB 30 A5 1B E4 FA 77 E4 18 A8 1E E4 26 0E 81 09 3E E7 3F A5 9B 5C 3D 5A FC A5 8E 31 E4 68 88 4B 6E 1B E7 3F BF C0 FB 1A 6E 31 E4 9A 9B E4 7C 7E 9B D2 D2 DE"
+        "patched_hex": "FC 29 93 E7 DD 77 A8 C2 E4 1F 4B 8A 3D 5A FC A5 8E 13 E7 3F 2B 71 59 E4 2E FB 30 A5 1B E4 FA 77 E4 18 A8 1E E4 26 0E 81 09 3E E7 3F A5 9B 5C 3D 5A FC A5 8E 31 E4 68 88 4B 6E 1B E7 3F BF C0 FB 1A 6E 31 E4 9A 9B E4 7C 7E 9B D2 D2 DE",
+        "rewrite_runs": [
+          "촌장",
+          "「신라 놈들은, 마황로가",
+          " 생기면 행복해질 거라고 말하더군.",
+          " 하지만, 마황로는 우리에게",
+          " 슬픔만 안겨 주었네……」"
+        ]
       },
       "parts": [
         "",
@@ -105,12 +124,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "095": {
       "japanese": "「おしえてくれ、若者よ」",
-      "baseline": "「알려주게나,젊은이」",
+      "baseline": "「알려 주게나, 젊은이」",
       "seed": {
         "field": "GOSON.DAT",
         "string_id": 95,
@@ -120,7 +139,63 @@
           3
         ],
         "japanese_hex": "DD 71 57 6F 65 4F 8D 3D FD 0A FA 5F 95 DE",
-        "patched_hex": "DD E1 70 9A 1B 28 3D FD 8A 8A 6C DE"
+        "patched_hex": "DD E1 70 9A 1B 28 3D FD 8A 8A 6C DE",
+        "rewrite_runs": [
+          "「알려 주게나, 젊은이」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 971,
+            "id": 1,
+            "before": [
+              8,
+              199,
+              145,
+              25
+            ],
+            "after": [
+              146,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 971,
+            "id": 1,
+            "before": [
+              8,
+              199,
+              145,
+              25
+            ],
+            "after": [
+              146,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 971,
+            "id": 1,
+            "before": [
+              8,
+              199,
+              145,
+              25
+            ],
+            "after": [
+              146,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -128,12 +203,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "096": {
       "japanese": "「幸せは、犠牲なしに得ることは\n できないのじゃろうか?」",
-      "baseline": "「행복이란 건,희생없인 얻을 수\n 없는 겐가?」",
+      "baseline": "「행복은, 희생 없이는 얻을 수\n 없는 것인가?」",
       "seed": {
         "field": "GOSON.DAT",
         "string_id": 96,
@@ -143,7 +218,11 @@
           3
         ],
         "japanese_hex": "DD FD 1C 5B 41 3D FE A8 FE A6 73 57 75 FB DC 8B 53 67 41 E7 3F 25 4D 73 6D 7B 17 9F 8F 69 4B AF DE",
-        "patched_hex": "DD 2E FB 30 6C C2 E4 19 3D FC B6 2B 30 8F E4 FB 91 8B E4 BB E7 3F 30 31 E4 FC BF 13 AF DE"
+        "patched_hex": "DD 2E FB 30 6C C2 E4 19 3D FC B6 2B 30 8F E4 FB 91 8B E4 BB E7 3F 30 31 E4 FC BF 13 AF DE",
+        "rewrite_runs": [
+          "「행복은, 희생 없이는 얻을 수",
+          " 없는 것인가?」"
+        ]
       },
       "parts": [
         "",
@@ -153,12 +232,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "097": {
       "japanese": "「時代は、不幸なしに越えることは\n できないのじゃろうか……」",
-      "baseline": "「불행이 없는 시대같은 건\n 정녕 불가능한 것인가……」",
+      "baseline": "「새 시대로는, 불행 없이는 나아갈 수\n 없는 것인가……」",
       "seed": {
         "field": "GOSON.DAT",
         "string_id": 97,
@@ -168,7 +247,64 @@
           3
         ],
         "japanese_hex": "DD FA AB FB 2F 41 3D FB 0C FD 1C 73 57 75 FE 34 6F 8B 53 67 41 E7 3F 25 4D 73 6D 7B 17 9F 8F 69 4B D2 D2 DE",
-        "patched_hex": "DD 2C 2E 6C E4 30 31 E4 B0 42 17 8A E4 19 E7 3F 96 FD 2D E4 2C 13 FA 5F A6 E4 1F 8F 13 D2 D2 DE"
+        "patched_hex": "DD 2C 2E 6C E4 30 31 E4 B0 42 17 8A E4 19 E7 3F 96 FD 2D E4 2C 13 FA 5F A6 E4 1F 8F 13 D2 D2 DE",
+        "rewrite_runs": [
+          "「새 시대로는, 불행 없이는 나아갈 수",
+          " 없는 것인가……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1017,
+            "id": 1,
+            "before": [
+              8,
+              183,
+              195,
+              41
+            ],
+            "after": [
+              221,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1017,
+            "id": 1,
+            "before": [
+              8,
+              183,
+              195,
+              41
+            ],
+            "after": [
+              221,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1017,
+            "id": 1,
+            "before": [
+              8,
+              183,
+              195,
+              41
+            ],
+            "after": [
+              221,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -178,7 +314,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

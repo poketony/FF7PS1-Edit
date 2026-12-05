@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "コレル山・西",
-      "baseline": "코렐산",
+      "baseline": "코렐산·서쪽",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "52 8C 8A FA 56 CE FC 15",
-        "patched_hex": "9F FA A1 FB 48"
+        "patched_hex": "9F FA A1 FB 48",
+        "rewrite_runs": [
+          "코렐산·서쪽"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{AERITH}\n「きゃっ、かわいいっ!」",
-      "baseline": "{AERITH}\n「꺅,귀여워어!」",
+      "baseline": "{AERITH}\n「꺄, 귀여워!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 1,
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 4D 9F 9D 3D 4B 97 6D 6D 9D AE DE",
-        "patched_hex": "ED E7 DD FD 29 3D FA 29 82 FB B7 09 AE DE"
+        "patched_hex": "ED E7 DD FD 29 3D FA 29 82 FB B7 09 AE DE",
+        "rewrite_runs": [
+          "「꺄, 귀여워!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{TIFA}\n「かわいいね!!」",
-      "baseline": "{TIFA}\n「귀엽다아!!」",
+      "baseline": "{TIFA}\n「귀엽네!!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 2,
@@ -60,7 +66,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 4B 97 6D 6D 79 AE AE DE",
-        "patched_hex": "EC E7 DD FA 29 FB 9E 79 7A AE AE DE"
+        "patched_hex": "EC E7 DD FA 29 FB 9E 79 7A AE AE DE",
+        "rewrite_runs": [
+          "「귀엽네!!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -68,12 +77,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{TIFA}\n「うん!!\n ……かわいいね」",
-      "baseline": "{TIFA}\n「응!!\n ……귀엽다」",
+      "baseline": "{TIFA}\n「응!!\n ……귀엽네」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 3,
@@ -83,7 +92,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 69 99 AE AE E7 3F D2 D2 4B 97 6D 6D 79 DE",
-        "patched_hex": "EC E7 DD FB BE AE AE E7 3F D2 D2 FA 29 FB 9E 79 DE"
+        "patched_hex": "EC E7 DD FB BE AE AE E7 3F D2 D2 FA 29 FB 9E 79 DE",
+        "rewrite_runs": [
+          "「응!!",
+          " ……귀엽네」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -93,7 +106,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
@@ -108,7 +121,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD 71 71 9D AE E7 3F 71 FB C9 AE AE DE",
-        "patched_hex": "EF E7 DD 83 FB A8 AE E7 3F 67 FB 10 AE AE DE"
+        "patched_hex": "EF E7 DD 83 FB A8 AE E7 3F 67 FB 10 AE AE DE",
+        "rewrite_runs": [
+          "「오옷!",
+          " 보물!!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -118,12 +135,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{BARRET}\n「ひゅ〜!!」",
-      "baseline": "{BARRET}\n「휴〜!!」",
+      "baseline": "{BARRET}\n「휘~!!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 5,
@@ -133,7 +150,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 43 A1 D1 AE AE DE",
-        "patched_hex": "EB E7 DD FC AD D1 AE AE DE"
+        "patched_hex": "EB E7 DD FC AD D1 AE AE DE",
+        "rewrite_runs": [
+          "「휘~!!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -141,12 +161,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{RED XIII}\n「はぅっ…はぅっ…」",
-      "baseline": "{RED XIII}\n「하웃…하웃…」",
+      "baseline": "{RED XIII}\n「헥…헥…」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 6,
@@ -156,7 +176,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD 41 A9 9D D2 41 A9 9D D2 DE",
-        "patched_hex": "EE E7 DD A5 FB B5 D2 A5 FB B5 D2 DE"
+        "patched_hex": "EE E7 DD A5 FB B5 D2 A5 FB B5 D2 DE",
+        "rewrite_runs": [
+          "「헥…헥…」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -164,12 +187,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{CLOUD}\n「どうするか…」\n    宝をもらってくぞ\n    おいていってあげようか",
-      "baseline": "{CLOUD}\n「어쩌지…」\n    보물을 가져간다\n    놔두고간다",
+      "baseline": "{CLOUD}\n「어떻게 할까…」\n    보물은 가져간다\n    그냥 두고 가 줄까",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 7,
@@ -179,7 +202,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD 27 69 59 8B 4B D2 DE E7 3F 3F 3F 3F FB C9 9B 85 87 9D 65 4F 1D E7 3F 3F 3F 3F 71 6D 65 6D 9D 65 6B 11 95 69 4B",
-        "patched_hex": "EA E7 DD 09 FD 91 9B D2 DE E7 3F 3F 3F 3F 67 FB 10 8B E4 13 FB D8 15 79 E7 3F 3F 3F 3F FA 57 49 1E 15 79"
+        "patched_hex": "EA E7 DD 09 FD 91 9B D2 DE E7 3F 3F 3F 3F 67 FB 10 8B E4 13 FB D8 15 79 E7 3F 3F 3F 3F FA 57 49 1E 15 79",
+        "rewrite_runs": [
+          "「어떻게 할까…」",
+          "    보물은 가져간다",
+          "    그냥 두고 가 줄까"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -191,12 +219,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "{CLOUD}\n「……俺たちには関係ない。\n 無視だな」",
-      "baseline": "{CLOUD}\n「……우리들관 무관하다.\n 무시하지」",
+      "baseline": "{CLOUD}\n「……우리와는 상관없어.\n 못 본 척하자」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 9,
@@ -206,7 +234,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 FC B1 5F 61 75 41 FC B7 FC C0 73 6D 3E E7 3F FB 1E FB 86 1F 73 DE",
-        "patched_hex": "EA E7 DD D2 D2 68 88 4B 21 E4 80 21 A5 79 3E E7 3F 80 B0 A5 9B DE"
+        "patched_hex": "EA E7 DD D2 D2 68 88 4B 21 E4 80 21 A5 79 3E E7 3F 80 B0 A5 9B DE",
+        "rewrite_runs": [
+          "「……우리와는 상관없어.",
+          " 못 본 척하자」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -216,12 +248,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "{TIFA}\n「うん!\n {CLOUD}、えらいえらい」",
-      "baseline": "{TIFA}\n「응!\n {CLOUD},장하다,장해」",
+      "baseline": "{TIFA}\n「응!\n {CLOUD}, 잘했어 잘했어」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 10,
@@ -231,7 +263,65 @@
           3
         ],
         "japanese_hex": "EC E7 DD 69 99 AE E7 3F EA 3D 6F 87 6D 6F 87 6D DE",
-        "patched_hex": "EC E7 DD FB BE AE E7 3F EA 3D 93 A5 79 3D 93 01 DE"
+        "patched_hex": "EC E7 DD FB BE AE E7 3F EA 3D 93 A5 79 3D 93 01 DE",
+        "rewrite_runs": [
+          "「응!",
+          " ",
+          ", 잘했어 잘했어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1993,
+            "id": 0,
+            "before": [
+              159,
+              8,
+              186,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1993,
+            "id": 0,
+            "before": [
+              159,
+              8,
+              186,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1993,
+            "id": 0,
+            "before": [
+              159,
+              8,
+              186,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -243,12 +333,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{TIFA}\n「{CLOUD}ったら!!\n チョコボ頭のくせに!」",
-      "baseline": "{TIFA}\n「{CLOUD}도 참!!\n 쵸코보 머리 주제에!」",
+      "baseline": "{TIFA}\n「{CLOUD}도 참!!\n 초코보 머리 주제에!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 11,
@@ -258,7 +348,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA 9D 5F 87 AE AE E7 3F 60 A2 52 08 FB BC 7B 4F 5B 75 AE DE",
-        "patched_hex": "EC E7 DD EA 45 E4 FC 18 AE AE E7 3F DB 9F 67 E4 FA CE 88 E4 9A 56 6E AE DE"
+        "patched_hex": "EC E7 DD EA 45 E4 FC 18 AE AE E7 3F DB 9F 67 E4 FA CE 88 E4 9A 56 6E AE DE",
+        "rewrite_runs": [
+          "「",
+          "도 참!!",
+          " 초코보 머리 주제에!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -270,12 +365,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{YUFFIE}\n「ええ、まじぃ?」",
-      "baseline": "{YUFFIE}\n「에엑,진심?」",
+      "baseline": "{YUFFIE}\n「뭐, 진짜야?」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 13,
@@ -285,7 +380,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6F 6F 3D 7D 17 A7 AF DE",
-        "patched_hex": "EF E7 DD 6E FB 96 3D 9D FB 73 AF DE"
+        "patched_hex": "EF E7 DD 6E FB 96 3D 9D FB 73 AF DE",
+        "rewrite_runs": [
+          "「뭐, 진짜야?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -293,12 +391,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{RED XIII}\n「ゴっ……ゴクっ!」",
-      "baseline": "{RED XIII}\n「꾸……꿀꺽!」",
+      "baseline": "{RED XIII}\n「꿀……꿀꺽!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 14,
@@ -308,7 +406,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD 12 9D D2 D2 12 4E 9D AE DE",
-        "patched_hex": "EE E7 DD FD 16 D2 D2 FA 3B FE 37 AE DE"
+        "patched_hex": "EE E7 DD FD 16 D2 D2 FA 3B FE 37 AE DE",
+        "rewrite_runs": [
+          "「꿀……꿀꺽!」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -316,12 +417,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{YUFFIE}\n「いただきますっ!!」",
-      "baseline": "{YUFFIE}\n「잘먹겠습니다!!」",
+      "baseline": "{YUFFIE}\n「잘 먹겠습니다!!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 15,
@@ -331,7 +432,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6D 5F 1F 4D 7D 59 9D AE AE DE",
-        "patched_hex": "EF E7 DD FB C9 FA CF 1D FC 66 32 79 AE AE DE"
+        "patched_hex": "EF E7 DD FB C9 FA CF 1D FC 66 32 79 AE AE DE",
+        "rewrite_runs": [
+          "「잘 먹겠습니다!!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -339,12 +443,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{BARRET}\n「ひゅ〜ひゅ〜!!」",
-      "baseline": "{BARRET}\n「휴〜휴〜!!」",
+      "baseline": "{BARRET}\n「휘~휘~!!」",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 16,
@@ -354,7 +458,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 43 A1 D1 43 A1 D1 AE AE DE",
-        "patched_hex": "EB E7 DD FC AD D1 FC AD D1 AE AE DE"
+        "patched_hex": "EB E7 DD FC AD D1 FC AD D1 AE AE DE",
+        "rewrite_runs": [
+          "「휘~휘~!!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -362,12 +469,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "『フェニックスの尾』を10枚手にいれた!",
-      "baseline": "『피닉스의 꼬리』10개를 손에 넣었다!",
+      "baseline": "『피닉스의 꼬리』를 10개 손에 넣었다!",
       "seed": {
         "field": "MTCRL_8.DAT",
         "string_id": 17,
@@ -377,7 +484,63 @@
           3
         ],
         "japanese_hex": "B0 44 AA 74 9C 4E 58 7B FA 96 B1 9B 34 33 FE 37 FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 76 FA 60 58 7B E4 FB 94 88 FD C9 34 33 FC C0 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 76 FA 60 58 7B E4 FB 94 88 FD C9 34 33 FC C0 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『피닉스의 꼬리』를 10개 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1561,
+            "id": 2,
+            "before": [
+              38,
+              10,
+              228,
+              25
+            ],
+            "after": [
+              231,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1561,
+            "id": 2,
+            "before": [
+              38,
+              10,
+              228,
+              25
+            ],
+            "after": [
+              231,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1561,
+            "id": 2,
+            "before": [
+              38,
+              10,
+              228,
+              25
+            ],
+            "after": [
+              231,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -385,8 +548,95 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "008-D1": {
+      "japanese": "{CLOUD}\n「世の中はきびしいからな…。\n お宝はいただく」",
+      "baseline": "{CLOUD}\n「세상은 냉혹하니까…。\n 보물은 받아 가지」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTCRL_8.DAT",
+        "string_id": 8,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD FA 58 7B FB 9F 41 4D 03 57 6D 4B 87 73 D2 3E E7 3F 71 FB C9 41 6D 5F 1F 4F DE",
+        "patched_hex": "EA E7 DD 72 0A 8A E4 FC 96 A6 E4 18 79 D2 3E E7 3F 67 FB 10 8A E4 FB 1C 7A 13 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「세상은 냉혹하니까…。",
+          " 보물은 받아 가지」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D2": {
+      "japanese": "{CLOUD}\n「世の中はきびしいからな…。\n お宝はいただく」",
+      "baseline": "{CLOUD}\n「세상은 냉혹하니까…。\n 보물은 받아 가지」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTCRL_8.DAT",
+        "string_id": 8,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD FA 58 7B FB 9F 41 4D 03 57 6D 4B 87 73 D2 3E E7 3F 71 FB C9 41 6D 5F 1F 4F DE",
+        "patched_hex": "EA E7 DD 72 0A 8A E4 FC 96 A6 E4 18 79 D2 3E E7 3F 67 FB 10 8A E4 FB 1C 7A 13 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「세상은 냉혹하니까…。",
+          " 보물은 받아 가지」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D3": {
+      "japanese": "{CLOUD}\n「世の中はきびしいからな…。\n お宝はいただく」",
+      "baseline": "{CLOUD}\n「세상은 냉혹하니까…。\n 보물은 받아 가지」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MTCRL_8.DAT",
+        "string_id": 8,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD FA 58 7B FB 9F 41 4D 03 57 6D 4B 87 73 D2 3E E7 3F 71 FB C9 41 6D 5F 1F 4F DE",
+        "patched_hex": "EA E7 DD 72 0A 8A E4 FC 96 A6 E4 18 79 D2 3E E7 3F 67 FB 10 8A E4 FB 1C 7A 13 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「세상은 냉혹하니까…。",
+          " 보물은 받아 가지」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

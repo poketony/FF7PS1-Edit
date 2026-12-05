@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "地下室",
-      "baseline": "지하실   ",
+      "baseline": "지하실",
       "seed": {
         "field": "DELMIN12.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 03 FB 08 FD 8E",
-        "patched_hex": "9B A5 78 E4 E4 E4"
+        "patched_hex": "9B A5 78 E4 E4 E4",
+        "rewrite_runs": [
+          "지하실"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「グーグー……」",
-      "baseline": "「쿨ー쿨ー……」",
+      "baseline": "「쿨쿨……」",
       "seed": {
         "field": "DELMIN12.DAT",
         "string_id": 1,
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "DD 0E D0 0E D0 D2 D2 DE",
-        "patched_hex": "DD FC 51 D0 FC 51 D0 D2 D2 DE"
+        "patched_hex": "DD FC 51 D0 FC 51 D0 D2 D2 DE",
+        "rewrite_runs": [
+          "「쿨쿨……」"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「ん〜 \n こしがいたい〜」",
-      "baseline": "「응〜\n 등이 아파〜」",
+      "baseline": "「음~ \n 허리가 아파~」",
       "seed": {
         "field": "DELMIN12.DAT",
         "string_id": 2,
@@ -60,7 +66,11 @@
           3
         ],
         "japanese_hex": "DD 99 D1 3F E7 3F 53 57 0B 6D 5F 6D D1 DE",
-        "patched_hex": "DD FB BE D1 E7 3F FA 81 6C E4 7A 08 D1 DE"
+        "patched_hex": "DD FB BE D1 E7 3F FA 81 6C E4 7A 08 D1 DE",
+        "rewrite_runs": [
+          "「음~ ",
+          " 허리가 아파~」"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +80,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「ハッ!!」",
-      "baseline": "「핫!!」",
+      "baseline": "「헉!!」",
       "seed": {
         "field": "DELMIN12.DAT",
         "string_id": 3,
@@ -85,7 +95,10 @@
           3
         ],
         "japanese_hex": "DD 40 9C AE AE DE",
-        "patched_hex": "DD FC 8F AE AE DE"
+        "patched_hex": "DD FC 8F AE AE DE",
+        "rewrite_runs": [
+          "「헉!!」"
+        ]
       },
       "parts": [
         "",
@@ -93,12 +106,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「ども!\n わし、管理人です」{NEW}\n「どぞ、よろしく」{NEW}\n「では、失礼して…\n おやすみなさい」",
-      "baseline": "「이런!\n 전,관리인입니다」{NEW}\n「부디,모쪼록」{NEW}\n「그럼,실례…\n 안녕히 주무세요」",
+      "baseline": "「반가워요!\n 저는, 관리인입니다」{NEW}\n「모쪼록, 잘 부탁해요」{NEW}\n「그럼, 실례 좀 할게요…\n 안녕히 주무세요」",
       "seed": {
         "field": "DELMIN12.DAT",
         "string_id": 4,
@@ -108,7 +121,67 @@
           3
         ],
         "japanese_hex": "DD 27 85 AE E7 3F 97 57 3D FD 4E FB 80 FB 91 25 59 DE E8 DD 27 1D 3D 95 8F 57 4F DE E8 DD 25 41 3D FC 60 FC A8 57 65 D2 E7 3F 71 91 59 7F 73 55 6D DE",
-        "patched_hex": "DD 6C 51 AE E7 3F 95 3D 21 88 8F FB C2 32 79 DE E8 DD 69 FA 97 3D 5E FD 98 FA AA DE E8 DD 24 FB 3F 3D 78 FA A9 D2 E7 3F 8D FD 2D AD E4 9A 80 72 85 DE"
+        "patched_hex": "DD 6C 51 AE E7 3F 95 3D 21 88 8F FB C2 32 79 DE E8 DD 69 FA 97 3D 5E FD 98 FA AA DE E8 DD 24 FB 3F 3D 78 FA A9 D2 E7 3F 8D FD 2D AD E4 9A 80 72 85 DE",
+        "rewrite_runs": [
+          "「반가워요!",
+          " 저는, 관리인입니다」",
+          "「모쪼록, 잘 부탁해요」",
+          "「그럼, 실례 좀 할게요…",
+          " 안녕히 주무세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 974,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              129,
+              41
+            ],
+            "after": [
+              153,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 974,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              129,
+              41
+            ],
+            "after": [
+              153,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 974,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              129,
+              41
+            ],
+            "after": [
+              153,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -124,12 +197,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「あっ、そのへんの品は\n サービスですから\n ご自由におもちください」",
-      "baseline": "「앗,그 물건은\n 서비스이니\n 마음대로 해주세요」",
+      "baseline": "「아, 그쪽 물건들은\n 서비스니까\n 마음대로 가져가세요」",
       "seed": {
         "field": "DELMIN12.DAT",
         "string_id": 5,
@@ -139,7 +212,12 @@
           3
         ],
         "japanese_hex": "DD 6B 9D 3D 5D 7B 47 99 7B FB 11 41 E7 3F 54 D0 02 58 25 59 4B 87 E7 3F 13 FA 1F FC 00 75 71 85 61 4F 1F 55 6D DE",
-        "patched_hex": "DD FB 84 3D 24 E4 FB 10 19 8A E7 3F 54 43 58 6C 32 E7 3F 5A 8C 42 8E E4 01 9A 72 85 DE"
+        "patched_hex": "DD FB 84 3D 24 E4 FB 10 19 8A E7 3F 54 43 58 6C 32 E7 3F 5A 8C 42 8E E4 01 9A 72 85 DE",
+        "rewrite_runs": [
+          "「아, 그쪽 물건들은",
+          " 서비스니까",
+          " 마음대로 가져가세요」"
+        ]
       },
       "parts": [
         "",
@@ -151,7 +229,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
@@ -166,7 +244,10 @@
           3
         ],
         "japanese_hex": "B0 84 D0 5E D0 26 86 6C 04 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 5E D9 E4 02 A8 6C 6B FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 5E D9 E4 02 A8 6C 6B FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『모터 드라이브』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -174,7 +255,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
@@ -189,7 +270,10 @@
           3
         ],
         "japanese_hex": "B0 FA 06 7B FB 76 FB 54 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 2C 7B E4 FB 1B 9B FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 2C 7B E4 FB 1B 9B FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『불의 반지』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -197,7 +281,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
@@ -212,7 +296,10 @@
           3
         ],
         "japanese_hex": "B0 29 96 D0 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 08 FB B7 E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 08 FB B7 E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『파워 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -220,7 +307,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

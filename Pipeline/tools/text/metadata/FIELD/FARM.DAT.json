@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "「クエっ!」",
-      "baseline": "「쿠엑!」",
+      "baseline": "「꾸엑!」",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "DD 4E 6E 9D AE DE",
-        "patched_hex": "DD 57 FB 96 AE DE"
+        "patched_hex": "DD 57 FB 96 AE DE",
+        "rewrite_runs": [
+          "「꾸엑!」"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「クエっ?\n クエクエクェ クエ?」\n    クエっ\n    クエエ",
-      "baseline": "「쿠엑?\n 쿠에쿠에쿠에 쿠에?」\n    쿠엑\n    쿠에에",
+      "baseline": "「꾸엑?\n 꾸엑꾸엑꾸엑 꾸엑?」\n    꾸엑\n    꾸에에",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 1,
@@ -37,7 +40,13 @@
           3
         ],
         "japanese_hex": "DD 4E 6E 9D AF E7 3F 4E 6E 4E 6E 4E AA 3F 4E 6E AF DE E7 3F 3F 3F 3F 4E 6E 9D E7 3F 3F 3F 3F 4E 6E 6E",
-        "patched_hex": "DD 57 FB 96 AF E7 3F 57 6E 57 6E 57 6E E4 57 6E AF DE E7 3F 3F 3F 3F 57 FB 96 E7 3F 3F 3F 3F 57 6E 6E"
+        "patched_hex": "DD 57 FB 96 AF E7 3F 57 6E 57 6E 57 6E E4 57 6E AF DE E7 3F 3F 3F 3F 57 FB 96 E7 3F 3F 3F 3F 57 6E 6E",
+        "rewrite_runs": [
+          "「꾸엑?",
+          " 꾸엑꾸엑꾸엑 꾸엑?」",
+          "    꾸엑",
+          "    꾸에에"
+        ]
       },
       "parts": [
         "",
@@ -51,12 +60,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「クエェ〜〜」",
-      "baseline": "「쿠에에〜〜」",
+      "baseline": "「꾸에에~~」",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 2,
@@ -66,7 +75,10 @@
           3
         ],
         "japanese_hex": "DD 4E 6E AA D1 D1 DE",
-        "patched_hex": "DD 57 6E 6E D1 D1 DE"
+        "patched_hex": "DD 57 6E 6E D1 D1 DE",
+        "rewrite_runs": [
+          "「꾸에에~~」"
+        ]
       },
       "parts": [
         "",
@@ -74,12 +86,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「クエっ!! クエエっ!!!」",
-      "baseline": "「쿠엑!! 쿠에엑!!!」",
+      "baseline": "「꾸엑!! 꾸에엑!!!」",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 3,
@@ -89,7 +101,10 @@
           3
         ],
         "japanese_hex": "DD 4E 6E 9D AE AE 3F 4E 6E 6E 9D AE AE AE DE",
-        "patched_hex": "DD 57 FB 96 AE AE E4 57 6E FB 96 AE AE AE DE"
+        "patched_hex": "DD 57 FB 96 AE AE E4 57 6E FB 96 AE AE AE DE",
+        "rewrite_runs": [
+          "「꾸엑!! 꾸에엑!!!」"
+        ]
       },
       "parts": [
         "",
@@ -97,12 +112,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "『なにかをくれようとしたのだが\n もらうことが出来なかった』",
-      "baseline": "『뭔가를 주려고 했던 것 같지만\n 받을 수가 없었다』",
+      "baseline": "『뭔가를 주려고 했지만\n 받을 수 없었다』",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 5,
@@ -112,7 +127,11 @@
           3
         ],
         "japanese_hex": "B0 73 75 4B 9B 4F 8D 95 69 67 57 5F 7B 1F 0B E7 3F 85 87 69 53 67 0B FA 6F FC 87 73 4B 9D 5F B1",
-        "patched_hex": "FD C8 FB 11 13 0D E4 9A 70 1E E4 0E 75 E4 1F E4 17 9B 5C E7 3F FB 1C 8B E4 BB 13 E4 30 81 79 FD C9"
+        "patched_hex": "FD C8 FB 11 13 0D E4 9A 70 1E E4 0E 75 E4 1F E4 17 9B 5C E7 3F FB 1C 8B E4 BB 13 E4 30 81 79 FD C9",
+        "rewrite_runs": [
+          "『뭔가를 주려고 했지만",
+          " 받을 수 없었다』"
+        ]
       },
       "parts": [
         "",
@@ -122,12 +141,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "チョコボファーム",
-      "baseline": "쵸코보 농장",
+      "baseline": "초코보 농장",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 6,
@@ -137,7 +156,10 @@
           3
         ],
         "japanese_hex": "60 A2 52 08 44 A4 D0 80",
-        "patched_hex": "DB 9F 67 E4 FA 56 93"
+        "patched_hex": "DB 9F 67 E4 FA 56 93",
+        "rewrite_runs": [
+          "초코보 농장"
+        ]
       },
       "parts": [
         "",
@@ -145,12 +167,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "『チョコボよせ』のマテリアを手にいれた!",
-      "baseline": "『쵸코보 부름』마테리아를 손에 넣었다!",
+      "baseline": "『초코보 유인』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "FARM.DAT",
         "string_id": 7,
@@ -160,7 +182,10 @@
           3
         ],
         "japanese_hex": "B0 60 A2 52 08 95 5B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 DB 9F 67 E4 69 FA BA FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 DB 9F 67 E4 69 FA BA FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『초코보 유인』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -168,8 +193,239 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "004-D1": {
+      "japanese": "『チョコボ&モーグリ』のマテリア\n      を手にいれた!",
+      "baseline": "『초코보&모그리』의 마테리아\n      를 손에 넣었다!",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FARM.DAT",
+        "string_id": 4,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 60 A2 52 08 D6 84 D0 0E 88 B1 7B 7C 64 88 6A E7 3F 3F 3F 3F 3F 3F 9B FA 72 75 6D 8D 5F AE",
+        "patched_hex": "FD C8 DB 9F 67 D6 5E 24 88 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『초코보&모그리』의 마테리아",
+          "      를 손에 넣었다!"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "004-D2": {
+      "japanese": "『チョコボ&モーグリ』のマテリア\n      を手にいれた!",
+      "baseline": "『초코보&모그리』의 마테리아\n      를 손에 넣었다!",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FARM.DAT",
+        "string_id": 4,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 60 A2 52 08 D6 84 D0 0E 88 B1 7B 7C 64 88 6A E7 3F 3F 3F 3F 3F 3F 9B FA 72 75 6D 8D 5F AE",
+        "patched_hex": "FD C8 DB 9F 67 D6 5E 24 88 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『초코보&모그리』의 마테리아",
+          "      를 손에 넣었다!"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "004-D3": {
+      "japanese": "『チョコボ&モーグリ』のマテリア\n      を手にいれた!",
+      "baseline": "『초코보&모그리』의 마테리아\n      를 손에 넣었다!",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FARM.DAT",
+        "string_id": 4,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 60 A2 52 08 D6 84 D0 0E 88 B1 7B 7C 64 88 6A E7 3F 3F 3F 3F 3F 3F 9B FA 72 75 6D 8D 5F AE",
+        "patched_hex": "FD C8 DB 9F 67 D6 5E 24 88 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『초코보&모그리』의 마테리아",
+          "      를 손에 넣었다!"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D1": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FARM.DAT",
+        "string_id": 8,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2330,
+            "id": 1,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D2": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FARM.DAT",
+        "string_id": 8,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2330,
+            "id": 1,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D3": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FARM.DAT",
+        "string_id": 8,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2330,
+            "id": 1,
+            "before": [
+              54,
+              10,
+              196,
+              25
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

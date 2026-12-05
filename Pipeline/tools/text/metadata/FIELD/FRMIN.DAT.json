@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "グリン\n「お客さんたち、この先の\n 湿地帯をこえるつもりですか?」{NEW}\n    ああ\n    興味ないね",
-      "baseline": "그린\n「손님,이 앞의\n 습지대를 건너가실 예정이세요?」{NEW}\n    그래\n    흥미없어",
+      "baseline": "그린\n「손님들, 이 앞의\n 습지대를 건너가실 생각이십니까?」{NEW}\n    그래\n    관심 없어",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 0,
@@ -12,7 +12,33 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 71 FD 17 55 99 5F 61 3D 53 7B FB 0B 7B E7 3F FD 2C FA 03 FD 2F 9B 53 6F 8B 63 85 89 25 59 4B AF DE E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F FA 9D FB 88 73 6D 79",
-        "patched_hex": "24 0C E7 DD FB 5A FA 63 3D 6C E4 FB 86 7B E7 3F FC 66 9B 42 0D E4 19 2D 13 78 E4 FB A2 96 6C 72 85 AF DE E8 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "24 0C E7 DD FB 5A FA 63 3D 6C E4 FB 86 7B E7 3F FC 66 9B 42 0D E4 19 2D 13 78 E4 FB A2 96 6C 72 85 AF DE E8 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "그린",
+          "「손님들, 이 앞의",
+          " 습지대를 건너가실 생각이십니까?」",
+          "    그래",
+          "    관심 없어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 612,
+            "id": 0,
+            "before": [
+              56,
+              0,
+              211,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -28,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "グリン\n「ふむ、それならチョコボを\n 手に入れたほうが安全ですな」",
-      "baseline": "그린\n「흠,그러시다면 쵸코보를\n 구해서 가시는 게 안전할 거예요」",
+      "baseline": "그린\n「흠, 그렇다면 초코보를\n 구해 가시는 게 안전하겠군요」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 1,
@@ -41,7 +67,12 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 45 81 3D 5D 8D 73 87 60 A2 52 08 9B E7 3F FA 72 75 FB 0A 8D 5F 49 69 0B FB 00 FA 92 25 59 73 DE",
-        "patched_hex": "24 0C E7 DD FC B3 3D 24 50 B0 79 59 E4 DB 9F 67 0D E7 3F 22 01 54 E4 13 B0 31 E4 1B E4 8D 95 04 E4 18 FB A2 85 DE"
+        "patched_hex": "24 0C E7 DD FC B3 3D 24 50 B0 79 59 E4 DB 9F 67 0D E7 3F 22 01 54 E4 13 B0 31 E4 1B E4 8D 95 04 E4 18 FB A2 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「흠, 그렇다면 초코보를",
+          " 구해 가시는 게 안전하겠군요」"
+        ]
       },
       "parts": [
         "",
@@ -53,12 +84,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "グリン\n「チョコボで湿地帯を\n イッキにかけ抜けるわけです」{NEW}\n「これがミドガルズオルムに\n 襲われない方法」",
-      "baseline": "그린\n「쵸코보로 습지대를\n 단박에 빠져나갈 수 있거든요」{NEW}\n「이것이 미드갈 즈오름에게\n 습격되지 않는 방법이죠」",
+      "baseline": "그린\n「초코보로 습지대를\n 단숨에 빠져나가는 겁니다」{NEW}\n「이게 미드가르드오름의\n 공격을 피하는 방법이지요」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 2,
@@ -66,7 +97,14 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 25 FD 2C FA 03 FD 2F 9B E7 3F 6C 9C 4C 75 4B 51 FA 55 51 8B 97 51 25 59 DE E8 DD 53 8D 0B 7E 26 0A 8A 18 70 8A 80 75 E7 3F FD 36 97 8D 73 6D FA 7D FA 6A DE",
-        "patched_hex": "24 0C E7 DD DB 9F 67 8E E4 FC 66 9B 42 0D E7 3F FA 65 FB 19 6E E4 FB 46 FB D8 28 16 E4 BB E4 91 18 4A 85 DE E8 DD 6C 1F 6C E4 62 02 16 E4 E0 83 FA BA 6E 1B E7 3F FC 66 CA 47 9B E4 7C 31 E4 FB 20 FB 28 6C 99 DE"
+        "patched_hex": "24 0C E7 DD DB 9F 67 8E E4 FC 66 9B 42 0D E7 3F FA 65 FB 19 6E E4 FB 46 FB D8 28 16 E4 BB E4 91 18 4A 85 DE E8 DD 6C 1F 6C E4 62 02 16 E4 E0 83 FA BA 6E 1B E7 3F FC 66 CA 47 9B E4 7C 31 E4 FB 20 FB 28 6C 99 DE",
+        "rewrite_runs": [
+          "그린",
+          "「초코보로 습지대를",
+          " 단숨에 빠져나가는 겁니다」",
+          "「이게 미드가르드오름의",
+          " 공격을 피하는 방법이지요」"
+        ]
       },
       "parts": [
         "",
@@ -82,12 +120,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "グリン\n「ミドガルズオルムとは…」",
-      "baseline": "그린\n「미드갈 즈오름이란 건…」",
+      "baseline": "그린\n「미드가르드오름이란…」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 3,
@@ -95,7 +133,11 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 7E 26 0A 8A 18 70 8A 80 67 41 D2 DE",
-        "patched_hex": "24 0C E7 DD 62 02 16 E4 E0 83 FA BA 6C C2 E4 19 D2 DE"
+        "patched_hex": "24 0C E7 DD 62 02 16 E4 E0 83 FA BA 6C C2 E4 19 D2 DE",
+        "rewrite_runs": [
+          "그린",
+          "「미드가르드오름이란…」"
+        ]
       },
       "parts": [
         "",
@@ -105,12 +147,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "グリン\n「身のたけ10メートルにならんとする\n ヘビのバケモノ!!」",
-      "baseline": "그린\n「몸뚱이만 10미터나 되는\n 엄청난 뱀괴물!!」",
+      "baseline": "그린\n「몸 길이가 10미터에 이르는\n 괴물 뱀!!」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 4,
@@ -118,7 +160,12 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD FB 9E 7B 5F 51 34 33 82 D0 66 8A 75 73 87 99 67 59 8B E7 3F 46 02 7B 00 50 84 7A AE AE DE",
-        "patched_hex": "24 0C E7 DD FB 0C FB 65 6C 5C E4 34 33 62 D9 28 E4 47 31 E7 3F FC 8D FC 25 29 E4 FB 24 FA 22 FB 10 AE AE DE"
+        "patched_hex": "24 0C E7 DD FB 0C FB 65 6C 5C E4 34 33 62 D9 28 E4 47 31 E7 3F FC 8D FC 25 29 E4 FB 24 FA 22 FB 10 AE AE DE",
+        "rewrite_runs": [
+          "그린",
+          "「몸 길이가 10미터에 이르는",
+          " 괴물 뱀!!」"
+        ]
       },
       "parts": [
         "",
@@ -130,12 +177,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "グリン\n「湿地帯を進む\n ズボズボ音を聞きつけ…」",
-      "baseline": "그린\n「습지대를 건널 때의\n 첨벙거리는 소리를 듣고…」",
+      "baseline": "그린\n「습지대를 걷는\n 철벅철벅 소리를 듣고…」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 5,
@@ -143,7 +190,12 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD FD 2C FA 03 FD 2F 9B FB 2C 81 E7 3F 18 08 18 08 FA 46 9B FC 86 4D 63 51 D2 DE",
-        "patched_hex": "24 0C E7 DD FC 66 9B 42 0D E4 19 FA 4E E4 4D 7B E7 3F FE 53 FA 07 18 88 31 E4 73 88 0D E4 FA 7F 1E D2 DE"
+        "patched_hex": "24 0C E7 DD FC 66 9B 42 0D E4 19 FA 4E E4 4D 7B E7 3F FE 53 FA 07 18 88 31 E4 73 88 0D E4 FA 7F 1E D2 DE",
+        "rewrite_runs": [
+          "그린",
+          "「습지대를 걷는",
+          " 철벅철벅 소리를 듣고…」"
+        ]
       },
       "parts": [
         "",
@@ -155,12 +207,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "グリン\n「ウギャーッとおそいかかる!!!」",
-      "baseline": "그린\n「우갸악ー하고 습격하는!!!」",
+      "baseline": "그린\n「으갸악 하고 덮치는 겁니다!!!」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 6,
@@ -168,7 +220,30 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 68 0C 9E D0 9C 67 71 5D 6D 4B 4B 8B AE AE AE DE",
-        "patched_hex": "24 0C E7 DD 68 FE 54 FB 80 D0 A5 1E E4 FC 66 CA A5 31 AE AE AE DE"
+        "patched_hex": "24 0C E7 DD 68 FE 54 FB 80 D0 A5 1E E4 FC 66 CA A5 31 AE AE AE DE",
+        "rewrite_runs": [
+          "그린",
+          "「으갸악 하고 덮치는 겁니다!!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 791,
+            "id": 0,
+            "before": [
+              59,
+              0,
+              185,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -178,12 +253,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "グリン\n「そうならないためにも!\n グリン&グリングリン牧場の\n チョコボをお買い上げください」{NEW}\n「チョコボのお買い上げは\n 向かって一番右の建物\n チョコボ小屋におります孫に\n お申し付け下さい」",
-      "baseline": "그린\n「그렇기 때문에!\n 그린&그린그린 목장의\n 쵸코보를 사두시는 게 좋아요」{NEW}\n「쵸코보를 사실려면\n 여기서 바로 오른쪽의 건물\n 쵸코보 축사에 있는 손자에게\n 말씀하시면 됩니다」",
+      "baseline": "그린\n「그런 일을 당하지 않으려면!\n 그린&그린그린 목장의\n 초코보를 사 가십시오」{NEW}\n「초코보를 사실 분은\n 정면에서 맨 오른쪽 건물인\n 초코보 오두막에 있는 손자에게\n 말씀해 주십시오」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 7,
@@ -191,7 +266,36 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 5D 69 73 87 73 6D 5F 83 75 85 AE E7 3F 0E 88 98 D6 0E 88 98 0E 88 98 FD 4F FB 1A 7B E7 3F 60 A2 52 08 9B 71 FD 45 6D FB 2B 11 4F 1F 55 6D DE E8 DD 60 A2 52 08 7B 71 FD 45 6D FB 2B 11 41 E7 3F FD 33 4B 9D 65 FA 5D FC 05 FA A8 7B FD 25 FA 73 E7 3F 60 A2 52 08 FB 7E FB 0F 75 71 89 7D 59 FE 00 75 E7 3F 71 FD 37 57 FA 78 51 FB 08 55 6D DE",
-        "patched_hex": "24 0C E7 DD 24 53 71 E4 4D 60 6E AE E7 3F 24 0C D6 24 0C 24 0C E4 FB 09 93 7B E7 3F DB 9F 67 0D E4 6D 49 B0 31 E4 1B E4 98 7A 85 DE E8 DD DB 9F 67 0D E4 6D 78 70 59 E7 3F 82 71 54 E4 A7 8E E4 83 FA B9 FC 12 7B E4 19 FB 10 E7 3F DB 9F 67 E4 FC 2E 6D 6E E4 91 31 E4 FB 5A 92 6E 1B E7 3F 26 FD 7A A5 B0 59 E4 FC CE 32 79 DE"
+        "patched_hex": "24 0C E7 DD 24 53 71 E4 4D 60 6E AE E7 3F 24 0C D6 24 0C 24 0C E4 FB 09 93 7B E7 3F DB 9F 67 0D E4 6D 49 B0 31 E4 1B E4 98 7A 85 DE E8 DD DB 9F 67 0D E4 6D 78 70 59 E7 3F 82 71 54 E4 A7 8E E4 83 FA B9 FC 12 7B E4 19 FB 10 E7 3F DB 9F 67 E4 FC 2E 6D 6E E4 91 31 E4 FB 5A 92 6E 1B E7 3F 26 FD 7A A5 B0 59 E4 FC CE 32 79 DE",
+        "rewrite_runs": [
+          "그린",
+          "「그런 일을 당하지 않으려면!",
+          " 그린&그린그린 목장의",
+          " 초코보를 사 가십시오」",
+          "「초코보를 사실 분은",
+          " 정면에서 맨 오른쪽 건물인",
+          " 초코보 오두막에 있는 손자에게",
+          " 말씀해 주십시오」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 810,
+            "id": 0,
+            "before": [
+              57,
+              0,
+              189,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -213,12 +317,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D1": {
       "japanese": "グリン\n「そういえば少し前に\n {CYAN}【湿地帯】{WHITE}に向かった人が\n いたんですよ」{NEW}\n「チョコボなしで湿地帯なんて\n きっとミドガルズオルムに\n やられちまったでしょうな。\n 真っ黒なマントの人でしたがね」",
-      "baseline": "그린\n「그러고 보니 조금 전에\n {CYAN}【습지대】{WHITE}로 향한 사람이\n 있었습니다」{NEW}\n「쵸코보도 없이 습지대를 가다니\n 분명 미드갈 즈오름에게\n 당해버렸겠지요.\n 새카만 망토의 사람이었어요」",
+      "baseline": "그린\n「그러고 보니 조금 전에\n {CYAN}【습지대】{WHITE}로 향한 사람이\n 있었습니다」{NEW}\n「초코보도 없이 습지대에 갔으니\n 분명 미드가르드오름에게\n 당했겠지요.\n 새카만 망토를 걸친 사람이었는데」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 8,
@@ -226,7 +330,38 @@
           1
         ],
         "japanese_hex": "0E 88 98 E7 DD 5D 69 6D 6F 01 FC B2 57 FA 83 75 E7 3F FE D7 D7 FD 2C FA 03 FD 2F D8 FE D9 75 FD 33 4B 9D 5F FB 91 0B E7 3F 6D 5F 99 25 59 95 DE E8 DD 60 A2 52 08 73 57 25 FD 2C FA 03 FD 2F 73 99 65 E7 3F 4D 9D 67 7E 26 0A 8A 18 70 8A 80 75 E7 3F 91 87 8D 61 7D 9D 5F 25 57 A3 69 73 3E E7 3F FA 84 9D FA 18 73 7C 98 66 7B FB 91 25 57 5F 0B 79 DE",
-        "patched_hex": "24 0C E7 DD 24 50 1E E4 67 32 E4 C4 25 E4 95 6E E7 3F FE D7 FD CB FC 66 9B 42 FD CC FE D9 8E E4 FC 92 A6 E4 6D A1 6C E7 3F 91 81 FC 66 32 79 DE E8 DD DB 9F 67 45 E4 30 6C E4 FC 66 9B 42 0D E4 13 79 32 E7 3F 89 FB 08 E4 62 02 16 E4 E0 83 FA BA 6E 1B E7 3F 00 01 40 FA A7 1D 9B 85 3E E7 3F FB 4B A0 5C E4 FA C6 0F 7B E4 6D A1 6C 81 09 85 DE"
+        "patched_hex": "24 0C E7 DD 24 50 1E E4 67 32 E4 C4 25 E4 95 6E E7 3F FE D7 FD CB FC 66 9B 42 FD CC FE D9 8E E4 FC 92 A6 E4 6D A1 6C E7 3F 91 81 FC 66 32 79 DE E8 DD DB 9F 67 45 E4 30 6C E4 FC 66 9B 42 0D E4 13 79 32 E7 3F 89 FB 08 E4 62 02 16 E4 E0 83 FA BA 6E 1B E7 3F 00 01 40 FA A7 1D 9B 85 3E E7 3F FB 4B A0 5C E4 FA C6 0F 7B E4 6D A1 6C 81 09 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「그러고 보니 조금 전에",
+          " ",
+          "【습지대】",
+          "로 향한 사람이",
+          " 있었습니다」",
+          "「초코보도 없이 습지대에 갔으니",
+          " 분명 미드가르드오름에게",
+          " 당했겠지요.",
+          " 새카만 망토를 걸친 사람이었는데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 930,
+            "id": 0,
+            "before": [
+              57,
+              0,
+              190,
+              73
+            ],
+            "after": [
+              219,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -252,12 +387,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "グリン\n「いらっしゃいませ」",
-      "baseline": "그린\n「어서오세요」",
+      "baseline": "그린\n「어서 오십시오」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 9,
@@ -267,7 +402,11 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 6D 87 9D 57 9F 6D 7D 5B DE",
-        "patched_hex": "24 0C E7 DD 09 54 83 72 85 DE"
+        "patched_hex": "24 0C E7 DD 09 54 83 72 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「어서 오십시오」"
+        ]
       },
       "parts": [
         "",
@@ -277,12 +416,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "グリン\n「どうですか?\n チョコボよせマテリアは?」{NEW}\n「あの、マテリアは\n レベルがあがるほどチョコボに\n 会いやすくなるんですよ」",
-      "baseline": "그린\n「어떠십니까?\n 쵸코보 부름 마테리아는?」{NEW}\n「저기,그 마테리아는\n 레벨이 오를수록 쵸코보에게\n 만나기가 쉬워진답니다」",
+      "baseline": "그린\n「어떻습니까?\n 초코보 유인 마테리아는?」{NEW}\n「그 마테리아는\n 레벨이 오를수록 초코보를\n 만나기가 쉬워진답니다」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 10,
@@ -292,7 +431,15 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 27 69 25 59 4B AF E7 3F 60 A2 52 08 95 5B 7C 64 88 6A 41 AF DE E8 DD 6B 7B 3D 7C 64 88 6A 41 E7 3F 8C 06 8A 0B 6B 0B 8B 49 27 60 A2 52 08 75 E7 3F FB 03 6D 91 59 4F 73 8B 99 25 59 95 DE",
-        "patched_hex": "24 0C E7 DD 09 FA 88 FB 74 32 27 AF E7 3F DB 9F 67 E4 69 FA BA E4 5A A3 88 7A 31 AF DE E8 DD 94 71 3D 24 E4 5A A3 88 7A 31 E7 3F DC FB 2B 6C E4 83 0D BB FA AA E4 DB 9F 67 6E 1B E7 3F 5C 28 71 13 E4 FB 69 FB B7 9D FA 69 32 79 DE"
+        "patched_hex": "24 0C E7 DD 09 FA 88 FB 74 32 27 AF E7 3F DB 9F 67 E4 69 FA BA E4 5A A3 88 7A 31 AF DE E8 DD 94 71 3D 24 E4 5A A3 88 7A 31 E7 3F DC FB 2B 6C E4 83 0D BB FA AA E4 DB 9F 67 6E 1B E7 3F 5C 28 71 13 E4 FB 69 FB B7 9D FA 69 32 79 DE",
+        "rewrite_runs": [
+          "그린",
+          "「어떻습니까?",
+          " 초코보 유인 마테리아는?」",
+          "「그 마테리아는",
+          " 레벨이 오를수록 초코보를",
+          " 만나기가 쉬워진답니다」"
+        ]
       },
       "parts": [
         "",
@@ -310,12 +457,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "グリン\n「ふむ、それなら、関係ないですな」",
-      "baseline": "그린\n「흠,그렇다면,상관없겠군요」",
+      "baseline": "그린\n「흠, 그렇다면, 상관없는 일이군요」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 11,
@@ -325,7 +472,166 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 45 81 3D 5D 8D 73 87 3D FC B7 FC C0 73 6D 25 59 73 DE",
-        "patched_hex": "24 0C E7 DD FC B3 3D 24 53 79 59 3D 0A 21 30 1D 23 85 DE"
+        "patched_hex": "24 0C E7 DD FC B3 3D 24 53 79 59 3D 0A 21 30 1D 23 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「흠, 그렇다면, 상관없는 일이군요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 665,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 665,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 665,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2087,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2087,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2087,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2135,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2135,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2135,
+            "id": 0,
+            "before": [
+              49,
+              0,
+              205,
+              41
+            ],
+            "after": [
+              218,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -335,12 +641,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "グリン\n「やはり湿地帯を\n こえるつもりですか?」{NEW}\n    ああ\n    こえない",
-      "baseline": "그린\n「역시 습지대를\n 지날 생각이십니까?」{NEW}\n    그래\n    안넘는다",
+      "baseline": "그린\n「역시 습지대를\n 건너가실 생각이십니까?」{NEW}\n    그래\n    안 건너가",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 12,
@@ -350,7 +656,67 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 91 41 89 FD 2C FA 03 FD 2F 9B E7 3F 53 6F 8B 63 85 89 25 59 4B AF DE E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 53 6F 73 6D",
-        "patched_hex": "24 0C E7 DD FB 9A B0 E4 FC 66 9B 42 0D E7 3F 9B FA 42 E4 2B 14 6C FB 74 32 27 AF DE E8 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 8D FA 4F 31 79"
+        "patched_hex": "24 0C E7 DD FB 9A B0 E4 FC 66 9B 42 0D E7 3F 9B FA 42 E4 2B 14 6C FB 74 32 27 AF DE E8 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 8D FA 4F 31 79",
+        "rewrite_runs": [
+          "그린",
+          "「역시 습지대를",
+          " 건너가실 생각이십니까?」",
+          "    그래",
+          "    안 건너가"
+        ],
+        "window_sizes": [
+          {
+            "offset": 635,
+            "id": 0,
+            "before": [
+              81,
+              0,
+              142,
+              57
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 635,
+            "id": 0,
+            "before": [
+              81,
+              0,
+              142,
+              57
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 635,
+            "id": 0,
+            "before": [
+              81,
+              0,
+              142,
+              57
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -366,12 +732,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "グリン\n「宿をお探しですか?」\n    ああ\n    興味ない",
-      "baseline": "그린\n「묵으실 곳을 찾으십니까?」\n    그래\n    흥미없어",
+      "baseline": "그린\n「묵을 곳을 찾으십니까?」\n    그래\n    관심 없어",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 13,
@@ -381,7 +747,13 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD FC 14 9B 71 FD 03 57 25 59 4B AF DE E7 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "24 0C E7 DD C5 0B 78 E4 FA 1D 8B E4 FC 1B 0B FB 74 32 27 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "24 0C E7 DD C5 0B 78 E4 FA 1D 8B E4 FC 1B 0B FB 74 32 27 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "그린",
+          "「묵을 곳을 찾으십니까?」",
+          "    그래",
+          "    관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -395,12 +767,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "グリン\n「宿をお探しですか?」\n    うん\n    いいえ",
-      "baseline": "그린\n「묵으실 곳을 찾으십니까?」\n    응\n    아뇨",
+      "baseline": "그린\n「묵을 곳을 찾으십니까?」\n    응\n    아니요",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 14,
@@ -410,7 +782,13 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD FC 14 9B 71 FD 03 57 25 59 4B AF DE E7 3F 3F 3F 3F 69 99 E7 3F 3F 3F 3F 6D 6D 6F",
-        "patched_hex": "24 0C E7 DD C5 0B 78 E4 FA 1D 8B E4 FC 1B 0B FB 74 32 27 AF DE E7 3F 3F 3F 3F FB BE E7 3F 3F 3F 3F 7A FD 30"
+        "patched_hex": "24 0C E7 DD C5 0B 78 E4 FA 1D 8B E4 FC 1B 0B FB 74 32 27 AF DE E7 3F 3F 3F 3F FB BE E7 3F 3F 3F 3F 7A FD 30",
+        "rewrite_runs": [
+          "그린",
+          "「묵을 곳을 찾으십니까?」",
+          "    응",
+          "    아니요"
+        ]
       },
       "parts": [
         "",
@@ -424,12 +802,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "グリン\n「宿をお探しですか?」\n    そうだ\n    探してない",
-      "baseline": "그린\n「묵으실 곳을 찾으십니까?」\n    그래\n    뭐임마",
+      "baseline": "그린\n「묵을 곳을 찾으십니까?」\n    그래\n    찾는 게 아니야",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 15,
@@ -439,7 +817,13 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD FC 14 9B 71 FD 03 57 25 59 4B AF DE E7 3F 3F 3F 3F 5D 69 1F E7 3F 3F 3F 3F FD 03 57 65 73 6D",
-        "patched_hex": "24 0C E7 DD C5 0B 78 E4 FA 1D 8B E4 FC 1B 0B FB 74 32 27 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 61 FB C1 5A"
+        "patched_hex": "24 0C E7 DD C5 0B 78 E4 FA 1D 8B E4 FC 1B 0B FB 74 32 27 AF DE E7 3F 3F 3F 3F 24 4F E7 3F 3F 3F 3F 61 FB C1 5A",
+        "rewrite_runs": [
+          "그린",
+          "「묵을 곳을 찾으십니까?」",
+          "    그래",
+          "    찾는 게 아니야"
+        ]
       },
       "parts": [
         "",
@@ -453,12 +837,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "グリン\n「どうでしょう一泊 100ギルで…」\n    泊まる\n    先を急ぐ",
-      "baseline": "그린\n「100길에 어떠신지…」\n    묵는다\n    서두르지",
+      "baseline": "그린\n「하룻밤에 100길, 어떻습니까…」\n    묵는다\n    길을 서두른다",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 16,
@@ -468,7 +852,66 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 27 69 25 57 A3 69 FA 5D FD C8 3F 34 33 33 0C 8A 25 D2 DE E7 3F 3F 3F 3F FD C8 7D 8B E7 3F 3F 3F 3F FB 0B 9B FC 4C 0F",
-        "patched_hex": "24 0C E7 DD 34 33 33 FA 31 6E E4 09 FA 88 77 9B D2 DE E7 3F 3F 3F 3F C5 31 79 E7 3F 3F 3F 3F 54 49 97 9B"
+        "patched_hex": "24 0C E7 DD 34 33 33 FA 31 6E E4 09 FA 88 77 9B D2 DE E7 3F 3F 3F 3F C5 31 79 E7 3F 3F 3F 3F 54 49 97 9B",
+        "rewrite_runs": [
+          "그린",
+          "「하룻밤에 100길, 어떻습니까…」",
+          "    묵는다",
+          "    길을 서두른다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2106,
+            "id": 0,
+            "before": [
+              50,
+              0,
+              204,
+              73
+            ],
+            "after": [
+              207,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2106,
+            "id": 0,
+            "before": [
+              50,
+              0,
+              204,
+              73
+            ],
+            "after": [
+              207,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2106,
+            "id": 0,
+            "before": [
+              50,
+              0,
+              204,
+              73
+            ],
+            "after": [
+              207,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -482,12 +925,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "グリン\n「まいど、ありがとうございます」",
-      "baseline": "그린\n「매번,정말 감사합니다」",
+      "baseline": "그린\n「찾아 주셔서, 감사합니다」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 17,
@@ -497,7 +940,11 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 7D 6D 27 3D 6B 89 0B 67 69 13 15 6D 7D 59 DE",
-        "patched_hex": "24 0C E7 DD B2 B1 3D 96 26 E4 FA 01 6D FC 8E 32 79 DE"
+        "patched_hex": "24 0C E7 DD B2 B1 3D 96 26 E4 FA 01 6D FC 8E 32 79 DE",
+        "rewrite_runs": [
+          "그린",
+          "「찾아 주셔서, 감사합니다」"
+        ]
       },
       "parts": [
         "",
@@ -507,12 +954,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D1-2": {
       "japanese": "グリン\n「…………\n あの〜、お金が足りませんが…」",
-      "baseline": "그린\n「…………\n 저기〜,돈이 부족하신 것 같은데…」",
+      "baseline": "그린\n「…………\n 저기~, 돈이 부족합니다만…」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 18,
@@ -521,7 +968,12 @@
           2
         ],
         "japanese_hex": "0E 88 98 E7 DD D2 D2 D2 D2 E7 3F 6B 7B D1 3D 71 FA 99 0B FB BA 89 7D 5B 99 0B D2 DE",
-        "patched_hex": "24 0C E7 DD D2 D2 D2 D2 E7 3F 94 71 D1 3D BE 6C E4 69 FB DC A5 77 E4 1F E4 17 8A 44 D2 DE"
+        "patched_hex": "24 0C E7 DD D2 D2 D2 D2 E7 3F 94 71 D1 3D BE 6C E4 69 FB DC A5 77 E4 1F E4 17 8A 44 D2 DE",
+        "rewrite_runs": [
+          "그린",
+          "「…………",
+          " 저기~, 돈이 부족합니다만…」"
+        ]
       },
       "parts": [
         "",
@@ -533,7 +985,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
@@ -548,7 +1000,10 @@
           3
         ],
         "japanese_hex": "0E 88 98 D6 0E 88 98 0E 88 98 7B FC 18",
-        "patched_hex": "24 0C D6 24 0C 24 0C 7B E4 FC 0D"
+        "patched_hex": "24 0C D6 24 0C 24 0C 7B E4 FC 0D",
+        "rewrite_runs": [
+          "그린&그린그린의 집"
+        ]
       },
       "parts": [
         "",
@@ -556,12 +1011,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "グリン\n「そういえば少し前に\n {CYAN}【湿地帯】{WHITE}に向かった人が\n いたんですよ」{NEW}\n「チョコボなしで湿地帯なんて\n きっとミドガルズオルムに\n やられちまったでしょうな。\n 真っ黒なマントの人でしたがね」",
-      "baseline": "그린\n「그러고 보면 조금 전에\n {CYAN}【습지대】{WHITE}로 향한 사람이\n 있었습니다」{NEW}\n「쵸코보도 없이 습지대를 가다니\n 분명 미드갈 즈오름에게\n 당해버렸겠지요.\n 새카만 망토의 사람이었어요」",
+      "baseline": "그린\n「그러고 보니 조금 전에\n {CYAN}【습지대】{WHITE}로 향한 사람이\n 있었습니다」{NEW}\n「초코보도 없이 습지대에 갔으니\n 분명 미드가르드오름에게\n 당했겠지요.\n 새카만 망토를 걸친 사람이었는데」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 8,
@@ -570,7 +1025,55 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 5D 69 6D 6F 01 FC B2 57 FA 83 75 E7 3F FE D7 D7 FD 2C FA 03 FD 2F D8 FE D9 75 FD 33 4B 9D 5F FB 91 0B E7 3F 6D 5F 99 25 59 95 DE E8 DD 60 A2 52 08 73 57 25 FD 2C FA 03 FD 2F 73 99 65 E7 3F 4D 9D 67 7E 26 0A 8A 18 70 8A 80 75 E7 3F 91 87 8D 61 7D 9D 5F 25 57 A3 69 73 3E E7 3F FA 84 9D FA 18 73 7C 98 66 7B FB 91 25 57 5F 0B 79 DE",
-        "patched_hex": "24 0C E7 DD 24 50 1E E4 67 59 E4 C4 25 E4 95 6E E7 3F FE D7 FD CB FC 66 9B 42 FD CC FE D9 8E E4 FC 92 A6 E4 6D A1 6C E7 3F 91 81 FC 66 32 79 DE E8 DD DB 9F 67 45 E4 30 6C E4 FC 66 9B 42 0D E4 13 79 32 E7 3F 89 FB 08 E4 62 02 16 E4 E0 83 FA BA 6E 1B E7 3F 00 01 40 FA A7 1D 9B 85 3E E7 3F FB 4B A0 5C E4 FA C6 0F 7B E4 6D A1 6C 81 09 85 DE"
+        "patched_hex": "24 0C E7 DD 24 50 1E E4 67 59 E4 C4 25 E4 95 6E E7 3F FE D7 FD CB FC 66 9B 42 FD CC FE D9 8E E4 FC 92 A6 E4 6D A1 6C E7 3F 91 81 FC 66 32 79 DE E8 DD DB 9F 67 45 E4 30 6C E4 FC 66 9B 42 0D E4 13 79 32 E7 3F 89 FB 08 E4 62 02 16 E4 E0 83 FA BA 6E 1B E7 3F 00 01 40 FA A7 1D 9B 85 3E E7 3F FB 4B A0 5C E4 FA C6 0F 7B E4 6D A1 6C 81 09 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「그러고 보니 조금 전에",
+          " ",
+          "【습지대】",
+          "로 향한 사람이",
+          " 있었습니다」",
+          "「초코보도 없이 습지대에 갔으니",
+          " 분명 미드가르드오름에게",
+          " 당했겠지요.",
+          " 새카만 망토를 걸친 사람이었는데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 930,
+            "id": 0,
+            "before": [
+              57,
+              0,
+              190,
+              73
+            ],
+            "after": [
+              219,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 930,
+            "id": 0,
+            "before": [
+              57,
+              0,
+              190,
+              73
+            ],
+            "after": [
+              219,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -596,12 +1099,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "グリン\n「あっ、お客さん方\n いや、なんですな」{NEW}\n「空から星が落ちてくるとかなんとか\n 大変な世の中になってしまいましたね」",
-      "baseline": "그린\n「아,손님들\n 이야,정말이지」{NEW}\n「하늘에서 별이 떨어진다던가 뭐라던가\n 대단한 세상이 돼버렸네요」",
+      "baseline": "그린\n「아, 손님들\n 아니, 그게 말입니다」{NEW}\n「하늘에서 별이 떨어진다느니 뭐니\n 참 뒤숭숭한 세상이 됐지요」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 21,
@@ -610,7 +1113,14 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 6B 9D 3D 71 FD 17 55 99 FA 7D E7 3F 6D 91 3D 73 99 25 59 73 DE E8 DD FA C7 4B 87 FA 3F 0B FC 28 61 65 4F 8B 67 4B 73 99 67 4B E7 3F FA 09 FA 7A 73 FA 58 7B FB 9F 75 73 9D 65 57 7D 6D 7D 57 5F 79 DE",
-        "patched_hex": "24 0C E7 DD 7A 3D FB 5A FA 63 4B E7 3F 6C 7F 3D 96 26 6C 9B DE E8 DD A5 FA 5E 6E 54 E4 06 6C E4 FA 8B 09 9D 79 75 13 E4 61 A8 75 13 E7 3F 42 FA 65 A6 E4 72 0A 6C E4 FC 7E 40 FA A7 AA 85 DE"
+        "patched_hex": "24 0C E7 DD 7A 3D FB 5A FA 63 4B E7 3F 6C 7F 3D 96 26 6C 9B DE E8 DD A5 FA 5E 6E 54 E4 06 6C E4 FA 8B 09 9D 79 75 13 E4 61 A8 75 13 E7 3F 42 FA 65 A6 E4 72 0A 6C E4 FC 7E 40 FA A7 AA 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「아, 손님들",
+          " 아니, 그게 말입니다」",
+          "「하늘에서 별이 떨어진다느니 뭐니",
+          " 참 뒤숭숭한 세상이 됐지요」"
+        ]
       },
       "parts": [
         "",
@@ -626,12 +1136,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "グリン\n「こんな、ご時世です、どうでしょう\n チョコボなど育ててみては?」{NEW}\n「いえいえ、商売っ気をだしているんでは\n なくてですな。\n こういう時だからこそ!」{NEW}\n「こう、建設的にですな\n チョコボを育てるのも\n お客様のためではないかと……」",
-      "baseline": "그린\n「이런,시대입니다만,어떻습니까\n 쵸코보라도 길러 보는게?」{NEW}\n「아뇨,아뇨,장사치이기 뿐만이\n 아닙니다.\n 이런 때이기 때문에 더더욱이!」{NEW}\n「이렇게,건설적으로 말이죠\n 쵸코보를 기르는 것도\n 손님을 위하는 것이 아닐까하고……」",
+      "baseline": "그린\n「이런 시국이니, 말입니다, 어떻습니까\n 초코보라도 길러보시는 건?」{NEW}\n「아뇨 아뇨, 장삿속이 있어서\n 이러는 건 아니고요.\n 이런 때일수록!」{NEW}\n「이렇게, 건설적인 일로\n 초코보를 키워보시는 게\n 손님께도 도움이 되지 않을까 해서……」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 22,
@@ -640,7 +1150,54 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 53 99 73 3D 13 FA AB FA 58 25 59 3D 27 69 25 57 A3 69 E7 3F 60 A2 52 08 73 27 FB A3 65 65 7F 65 41 AF DE E8 DD 6D 6F 6D 6F 3D FB 10 FC A1 9D FA 3A 9B 1F 57 65 6D 8B 99 25 41 E7 3F 73 4F 65 25 59 73 3E E7 3F 53 69 6D 69 FA AB 1F 4B 87 53 5D AE DE E8 DD 53 69 3D FD 25 FD A0 FB 75 75 25 59 73 E7 3F 60 A2 52 08 9B FB A3 65 8B 7B 85 E7 3F 71 FD 17 FB 22 7B 5F 83 25 41 73 6D 4B 67 D2 D2 DE",
-        "patched_hex": "24 0C E7 DD 6C 51 3D B0 42 FB C2 32 79 5C 3D 09 FA 8C FC 66 32 27 E7 3F DB 9F 67 A8 45 E4 FA 31 50 E4 67 31 1B AF DE E8 DD 7A FD 30 3D 7A FD 30 3D 93 6D 9E 6C 71 E4 FD 66 5C 6C E7 3F 7A FD 36 32 79 3E E7 3F 6C 51 E4 4D 6C 71 E4 4D 60 6E E4 55 55 FB B2 6C AE DE E8 DD 6C 53 1B 3D 19 FB 51 65 0B 8E E4 26 6C 99 E7 3F DB 9F 67 0D E4 71 97 31 E4 1F 45 E7 3F FB 5A FA 63 8B E4 6A A5 31 E4 1F 6C E4 7A FA 62 27 A5 1E D2 D2 DE"
+        "patched_hex": "24 0C E7 DD 6C 51 3D B0 42 FB C2 32 79 5C 3D 09 FA 8C FC 66 32 27 E7 3F DB 9F 67 A8 45 E4 FA 31 50 E4 67 31 1B AF DE E8 DD 7A FD 30 3D 7A FD 30 3D 93 6D 9E 6C 71 E4 FD 66 5C 6C E7 3F 7A FD 36 32 79 3E E7 3F 6C 51 E4 4D 6C 71 E4 4D 60 6E E4 55 55 FB B2 6C AE DE E8 DD 6C 53 1B 3D 19 FB 51 65 0B 8E E4 26 6C 99 E7 3F DB 9F 67 0D E4 71 97 31 E4 1F 45 E7 3F FB 5A FA 63 8B E4 6A A5 31 E4 1F 6C E4 7A FA 62 27 A5 1E D2 D2 DE",
+        "rewrite_runs": [
+          "그린",
+          "「이런 시국이니, 말입니다, 어떻습니까",
+          " 초코보라도 길러보시는 건?」",
+          "「아뇨 아뇨, 장삿속이 있어서",
+          " 이러는 건 아니고요.",
+          " 이런 때일수록!」",
+          "「이렇게, 건설적인 일로",
+          " 초코보를 키워보시는 게",
+          " 손님께도 도움이 되지 않을까 해서……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1099,
+            "id": 0,
+            "before": [
+              39,
+              0,
+              235,
+              57
+            ],
+            "after": [
+              247,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1099,
+            "id": 0,
+            "before": [
+              39,
+              0,
+              235,
+              57
+            ],
+            "after": [
+              247,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -664,12 +1221,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "グリン\n「テヘヘヘヘ……\n お客さんは運がよろしい!」{NEW}\n「今はぐうぜんにも、うちの牧場には\n 他のお客様からおあずかりしている\n チョコボもいませんし」",
-      "baseline": "그린\n「에헤헤헤헤……\n 손님은 운이 좋네요!」{NEW}\n「지금 우연히도,우리 목장에\n 다른 손님에게 맡겨진\n 쵸코보도 없고」",
+      "baseline": "그린\n「에헤헤헤헤……\n 손님은 운이 좋으십니다!」{NEW}\n「마침 우연히도, 저희 목장에는\n 다른 손님에게서 맡아 둔\n 초코보가 없거든요」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 23,
@@ -678,7 +1235,15 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 64 46 46 46 46 D2 D2 E7 3F 71 FD 17 55 99 41 FC 0D 0B 95 8F 57 6D AE DE E8 DD FB 92 41 0F 69 1B 99 75 85 3D 69 61 7B FD 4F FB 1A 75 41 E7 3F FD 1A 7B 71 FD 17 FB 22 4B 87 71 6B 19 4B 89 57 65 6D 8B E7 3F 60 A2 52 08 85 6D 7D 5B 99 57 DE",
-        "patched_hex": "24 0C E7 DD 6E 46 46 46 46 D2 D2 E7 3F FB 5A FA 63 8A E4 FC AE 6C E4 98 AA 85 AE DE E8 DD 9B 25 E4 68 CB AD 45 3D 68 88 E4 FB 09 93 6E E7 3F 79 FA B9 E4 FB 5A FA 63 6E 1B E4 FA C8 FA 0F 9D E7 3F DB 9F 67 45 E4 30 1E DE"
+        "patched_hex": "24 0C E7 DD 6E 46 46 46 46 D2 D2 E7 3F FB 5A FA 63 8A E4 FC AE 6C E4 98 AA 85 AE DE E8 DD 9B 25 E4 68 CB AD 45 3D 68 88 E4 FB 09 93 6E E7 3F 79 FA B9 E4 FB 5A FA 63 6E 1B E4 FA C8 FA 0F 9D E7 3F DB 9F 67 45 E4 30 1E DE",
+        "rewrite_runs": [
+          "그린",
+          "「에헤헤헤헤……",
+          " 손님은 운이 좋으십니다!」",
+          "「마침 우연히도, 저희 목장에는",
+          " 다른 손님에게서 맡아 둔",
+          " 초코보가 없거든요」"
+        ]
       },
       "parts": [
         "",
@@ -696,12 +1261,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "グリン\n「今なら、1匹 10000ギルで\n 6匹までおあずかりできますが\n どうでしょう?」",
-      "baseline": "그린\n「지금이라면,한개에 10000 길로\n 6개까지 빌릴 수 있습니다만\n 어떻습니까?」",
+      "baseline": "그린\n「지금은, 1마리에 10000길씩\n 6마리까지 맡아 드릴 수 있는데\n 어떻습니까?」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 24,
@@ -710,7 +1275,13 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD FB 92 73 87 3D 34 FE B5 3F 34 33 33 33 33 0C 8A 25 E7 3F 39 FE B5 7D 25 71 6B 19 4B 89 25 4D 7D 59 0B E7 3F 27 69 25 57 A3 69 AF DE",
-        "patched_hex": "24 0C E7 DD 9B 25 6C A8 59 3D A6 FC C0 6E E4 34 33 33 33 33 E4 FA 31 8E E7 3F 39 FC C0 27 9B E4 FB 41 FA BD E4 BB E4 91 FC 66 32 79 5C E7 3F 09 FA 8C FC 66 32 27 AF DE"
+        "patched_hex": "24 0C E7 DD 9B 25 6C A8 59 3D A6 FC C0 6E E4 34 33 33 33 33 E4 FA 31 8E E7 3F 39 FC C0 27 9B E4 FB 41 FA BD E4 BB E4 91 FC 66 32 79 5C E7 3F 09 FA 8C FC 66 32 27 AF DE",
+        "rewrite_runs": [
+          "그린",
+          "「지금은, 1마리에 10000길씩",
+          " 6마리까지 맡아 드릴 수 있는데",
+          " 어떻습니까?」"
+        ]
       },
       "parts": [
         "",
@@ -724,12 +1295,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "    チョコボをあずかってくれ\n    他の話が聞きたい\n    育成の話が聞きたい\n    なんでもない",
-      "baseline": "    쵸코보를 맡아줘\n    다른 얘기를 듣고 싶다\n    육성에 대해 듣고 싶다\n    아무것도 아니다",
+      "baseline": "    초코보를 맡아 줘\n    다른 얘기가 듣고 싶어\n    기르는 법이 듣고 싶어\n    아무것도 아니야",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 25,
@@ -738,7 +1309,13 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 60 A2 52 08 9B 6B 19 4B 9D 65 4F 8D E7 3F 3F 3F 3F FD 1A 7B FC 9B 0B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB A3 FB E1 7B FC 9B 0B FC 86 4D 5F 6D E7 3F 3F 3F 3F 73 99 25 85 73 6D",
-        "patched_hex": "3F 3F 3F 3F DB 9F 67 0D E4 FA C8 7A FC 02 E7 3F 3F 3F 3F 79 FA B9 E4 FD 54 71 0D E4 FA 7F 1E E4 FA AF 79 E7 3F 3F 3F 3F FB BA FA 11 6E E4 42 01 E4 FA 7F 1E E4 FA AF 79 E7 3F 3F 3F 3F 7A 80 1F 45 E4 7A 32 79"
+        "patched_hex": "3F 3F 3F 3F DB 9F 67 0D E4 FA C8 7A FC 02 E7 3F 3F 3F 3F 79 FA B9 E4 FD 54 71 0D E4 FA 7F 1E E4 FA AF 79 E7 3F 3F 3F 3F FB BA FA 11 6E E4 42 01 E4 FA 7F 1E E4 FA AF 79 E7 3F 3F 3F 3F 7A 80 1F 45 E4 7A 32 79",
+        "rewrite_runs": [
+          "    초코보를 맡아 줘",
+          "    다른 얘기가 듣고 싶어",
+          "    기르는 법이 듣고 싶어",
+          "    아무것도 아니야"
+        ]
       },
       "parts": [
         "",
@@ -752,12 +1329,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "    チョコボあずかって\n    他の話が聞きたいな\n    育成の話聞かせて\n    なんでもないの",
-      "baseline": "    쵸코보를 맡아줘요\n    다른 얘기를 듣고 싶은데\n    육성에 대해 들려줘요\n    아무것도 아니에요",
+      "baseline": "    초코보 좀 맡아 주세요\n    다른 얘기도 듣고 싶어요\n    기르는 법을 알려 주세요\n    아무것도 아니에요",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 26,
@@ -766,7 +1343,13 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 60 A2 52 08 6B 19 4B 9D 65 E7 3F 3F 3F 3F FD 1A 7B FC 9B 0B FC 86 4D 5F 6D 73 E7 3F 3F 3F 3F FB A3 FB E1 7B FC 9B FC 86 4B 5B 65 E7 3F 3F 3F 3F 73 99 25 85 73 6D 7B",
-        "patched_hex": "3F 3F 3F 3F DB 9F 67 0D E4 FA C8 7A FC 02 85 E7 3F 3F 3F 3F 79 FA B9 E4 FD 54 71 0D E4 FA 7F 1E E4 FA AF 8A 44 E7 3F 3F 3F 3F FB BA FA 11 6E E4 42 01 E4 4B 70 FC 02 85 E7 3F 3F 3F 3F 7A 80 1F 45 E4 7A 32 6E 85"
+        "patched_hex": "3F 3F 3F 3F DB 9F 67 0D E4 FA C8 7A FC 02 85 E7 3F 3F 3F 3F 79 FA B9 E4 FD 54 71 0D E4 FA 7F 1E E4 FA AF 8A 44 E7 3F 3F 3F 3F FB BA FA 11 6E E4 42 01 E4 4B 70 FC 02 85 E7 3F 3F 3F 3F 7A 80 1F 45 E4 7A 32 6E 85",
+        "rewrite_runs": [
+          "    초코보 좀 맡아 주세요",
+          "    다른 얘기도 듣고 싶어요",
+          "    기르는 법을 알려 주세요",
+          "    아무것도 아니에요"
+        ]
       },
       "parts": [
         "",
@@ -780,12 +1363,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "    チョコボをあずかってくれや\n    他の話を聞かせろよ\n    育成の話が聞きてぇな\n    なんでもねぇ",
-      "baseline": "    쵸코보를 맡아줘라\n    다른 얘기를 해봐라\n    육성에 대해 듣고 싶군\n    아무것도 아냐",
+      "baseline": "    초코보 좀 맡아 줘\n    다른 얘기도 해 봐\n    기르는 법이 듣고 싶구만\n    아무것도 아냐",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 27,
@@ -794,7 +1377,13 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 60 A2 52 08 9B 6B 19 4B 9D 65 4F 8D 91 E7 3F 3F 3F 3F FD 1A 7B FC 9B 9B FC 86 4B 5B 8F 95 E7 3F 3F 3F 3F FB A3 FB E1 7B FC 9B 0B FC 86 4D 65 AB 73 E7 3F 3F 3F 3F 73 99 25 85 79 AB",
-        "patched_hex": "3F 3F 3F 3F DB 9F 67 0D E4 FA C8 7A FC 02 A8 E7 3F 3F 3F 3F 79 FA B9 E4 FD 54 71 0D E4 01 03 A8 E7 3F 3F 3F 3F FB BA FA 11 6E E4 42 01 E4 FA 7F 1E E4 FA AF 23 E7 3F 3F 3F 3F 7A 80 1F 45 E4 7A FB 3A"
+        "patched_hex": "3F 3F 3F 3F DB 9F 67 0D E4 FA C8 7A FC 02 A8 E7 3F 3F 3F 3F 79 FA B9 E4 FD 54 71 0D E4 01 03 A8 E7 3F 3F 3F 3F FB BA FA 11 6E E4 42 01 E4 FA 7F 1E E4 FA AF 23 E7 3F 3F 3F 3F 7A 80 1F 45 E4 7A FB 3A",
+        "rewrite_runs": [
+          "    초코보 좀 맡아 줘",
+          "    다른 얘기도 해 봐",
+          "    기르는 법이 듣고 싶구만",
+          "    아무것도 아냐"
+        ]
       },
       "parts": [
         "",
@@ -808,12 +1397,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "グリン\n「『チョコぼう』は、お1つ\n 10000ギルになりますが?」{NEW}\n    貸して\n    いらない",
-      "baseline": "그린\n「『축사』는,한개에\n 10000 길 입니다만?」{NEW}\n    빌려줘\n    필요없어",
+      "baseline": "그린\n「『초코보 룸』은, 하나에\n 10000길입니다만?」{NEW}\n    빌려 줘\n    필요 없어",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 29,
@@ -822,7 +1411,14 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD B0 60 A2 52 09 69 B1 41 3D 71 34 63 E7 3F 34 33 33 33 33 0C 8A 75 73 89 7D 59 0B AF DE E8 3F 3F 3F 3F FD 28 57 65 E7 3F 3F 3F 3F 6D 87 73 6D",
-        "patched_hex": "24 0C E7 DD FD C8 FC 2E 6D FD C9 31 3D A6 FC C0 6E E7 3F 34 33 33 33 33 E4 FA 31 E4 FB C2 32 79 5C AF DE E8 3F 3F 3F 3F FB 41 70 FC 02 E7 3F 3F 3F 3F FC 8A 85 30 09"
+        "patched_hex": "24 0C E7 DD FD C8 FC 2E 6D FD C9 31 3D A6 FC C0 6E E7 3F 34 33 33 33 33 E4 FA 31 E4 FB C2 32 79 5C AF DE E8 3F 3F 3F 3F FB 41 70 FC 02 E7 3F 3F 3F 3F FC 8A 85 30 09",
+        "rewrite_runs": [
+          "그린",
+          "「『초코보 룸』은, 하나에",
+          " 10000길입니다만?」",
+          "    빌려 줘",
+          "    필요 없어"
+        ]
       },
       "parts": [
         "",
@@ -838,12 +1434,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "グリン\n「こちらも、6つ以上お貸しする\n よゆうがありませんので…」",
-      "baseline": "그린\n「이쪽도,6개 이상 빌려 드릴 순\n 없습니다만…」",
+      "baseline": "그린\n「저희도, 6개 넘게 빌려 드릴\n 여유는 없어서요…」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 30,
@@ -852,7 +1448,12 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 53 61 87 85 3D 39 63 FB 99 FB 2B 71 FD 28 57 59 8B E7 3F 95 93 69 0B 6B 89 7D 5B 99 7B 25 D2 DE",
-        "patched_hex": "24 0C E7 DD 6C FC 12 45 3D 39 FC C0 E4 6C 0A E4 FB 41 70 E4 02 FA BD E4 FB 60 E7 3F 30 FC 66 32 79 5C D2 DE"
+        "patched_hex": "24 0C E7 DD 6C FC 12 45 3D 39 FC C0 E4 6C 0A E4 FB 41 70 E4 02 FA BD E4 FB 60 E7 3F 30 FC 66 32 79 5C D2 DE",
+        "rewrite_runs": [
+          "그린",
+          "「저희도, 6개 넘게 빌려 드릴",
+          " 여유는 없어서요…」"
+        ]
       },
       "parts": [
         "",
@@ -864,12 +1465,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "グリン\n「ありがとうございます」{NEW}\n「世話の方は、向かって一番右の建物\n チョコボ小屋におります孫が\n やっておりますので\n そちらに、お申し付け下さい」",
-      "baseline": "그린\n「감사합니다」{NEW}\n「관리는,나가서 제일 오른쪽 건물\n 쵸코보 축사에 있는 손자가\n 하고 있으므로,그쪽에\n 분부를 부탁드립니다」",
+      "baseline": "그린\n「감사합니다」{NEW}\n「돌보는 일은, 정면에서 맨 오른쪽 건물의\n 초코보 오두막에 있는 손자가\n 맡고 있으니\n 그쪽에 말씀해 주십시오」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 31,
@@ -878,7 +1479,51 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 6B 89 0B 67 69 13 15 6D 7D 59 DE E8 DD FA 58 FC 9B 7B FA 7D 41 3D FD 33 4B 9D 65 FA 5D FC 05 FA A8 7B FD 25 FA 73 E7 3F 60 A2 52 08 FB 7E FB 0F 75 71 89 7D 59 FE 00 0B E7 3F 91 9D 65 71 89 7D 59 7B 25 E7 3F 5D 61 87 75 3D 71 FD 37 57 FA 78 51 FB 08 55 6D DE",
-        "patched_hex": "24 0C E7 DD FA 01 6D FC 8E 32 79 DE E8 DD 21 88 31 3D 28 13 54 E4 56 90 E4 83 FA B9 FC 12 E4 19 FB 10 E7 3F DB 9F 67 E4 FC 2E 6D 6E E4 91 31 E4 FB 5A 92 13 E7 3F A5 1E E4 91 0B FB 13 8E 3D 24 FC 12 6E E7 3F 89 69 0D E4 69 FC 56 02 FA BF 32 79 DE"
+        "patched_hex": "24 0C E7 DD FA 01 6D FC 8E 32 79 DE E8 DD 21 88 31 3D 28 13 54 E4 56 90 E4 83 FA B9 FC 12 E4 19 FB 10 E7 3F DB 9F 67 E4 FC 2E 6D 6E E4 91 31 E4 FB 5A 92 13 E7 3F A5 1E E4 91 0B FB 13 8E 3D 24 FC 12 6E E7 3F 89 69 0D E4 69 FC 56 02 FA BF 32 79 DE",
+        "rewrite_runs": [
+          "그린",
+          "「감사합니다」",
+          "「돌보는 일은, 정면에서 맨 오른쪽 건물의",
+          " 초코보 오두막에 있는 손자가",
+          " 맡고 있으니",
+          " 그쪽에 말씀해 주십시오」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1676,
+            "id": 0,
+            "before": [
+              43,
+              0,
+              218,
+              73
+            ],
+            "after": [
+              244,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1676,
+            "id": 0,
+            "before": [
+              43,
+              0,
+              218,
+              73
+            ],
+            "after": [
+              244,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -896,12 +1541,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "グリン\n「人から聞いた話なんですがね\n この世界のどこかに\n チョコボせんにんなんて呼ばれてる人が」{NEW}\n「いるらしいんですわ。\n なんでも、その、せんにんは\n すんごいチョコボの育て方を知っている\n とかいないとか」{NEW}\n「まぁ、本当にいるのなら\n 私も会ってみたいものですな」",
-      "baseline": "그린\n「다른 이에게서 들은 얘기입니다만\n 이 세계의 어디엔가\n 쵸코보 선인이라 불리우는 사람이」{NEW}\n「있다고 합니다.\n 뭐든지,그,선인은\n 대단한 쵸코보의 육성방법을 알고\n 있다던가 없다던가」{NEW}\n「아무튼,정말로 있다면\n 저도 만나 보고 싶네요」",
+      "baseline": "그린\n「어디서 들은 얘깁니다만\n 이 세상 어딘가에\n 초코보 선인이라고 불리는 사람이」{NEW}\n「있다고 하더군요.\n 뭐, 그, 선인은\n 엄청난 초코보를 기르는 법을 안다나\n 모른다나 합니다」{NEW}\n「뭐, 정말 있는 분이라면\n 저도 한번 만나보고 싶군요」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 32,
@@ -910,7 +1555,19 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD FB 91 4B 87 FC 86 6D 5F FC 9B 73 99 25 59 0B 79 E7 3F 53 7B FA 58 FC 7A 7B 27 53 4B 75 E7 3F 60 A2 52 08 5B 99 75 99 73 99 65 FA 6E 01 8D 65 8B FB 91 0B DE E8 DD 6D 8B 87 57 6D 99 25 59 97 3E E7 3F 73 99 25 85 3D 5D 7B 3D 5B 99 75 99 41 E7 3F 59 99 13 6D 60 A2 52 08 7B FB A3 65 FA 7D 9B FC 85 9D 65 6D 8B E7 3F 67 4B 6D 73 6D 67 4B DE E8 DD 7D A5 3D FB AA FB 95 75 6D 8B 7B 73 87 E7 3F FC B5 85 FB 03 9D 65 7F 5F 6D 85 7B 25 59 73 DE",
-        "patched_hex": "24 0C E7 DD 79 FA B9 E4 6C 6E 1B 54 E4 4B 8A E4 FD 54 71 FB C2 32 79 5C E7 3F 6C E4 72 FA 17 7B E4 09 FA 97 FB 98 13 E7 3F DB 9F 67 E4 FB 50 8F 6C A8 E4 2C 88 68 31 E4 6D A1 6C DE E8 DD 91 79 1E E4 FC 8E 32 79 3E E7 3F 61 4A 9B 3D 24 3D FB 50 8F 8A E7 3F 42 FA 65 A6 E4 DB 9F 67 7B E4 FB BA FA 11 FB 20 FB 28 8B E4 E1 1E E7 3F 91 79 75 13 E4 30 79 75 13 DE E8 DD 7A 80 FC 6D 3D 96 26 8E E4 91 79 59 E7 3F 94 45 E4 5C 28 E4 67 1E E4 FA AF AA 85 DE"
+        "patched_hex": "24 0C E7 DD 79 FA B9 E4 6C 6E 1B 54 E4 4B 8A E4 FD 54 71 FB C2 32 79 5C E7 3F 6C E4 72 FA 17 7B E4 09 FA 97 FB 98 13 E7 3F DB 9F 67 E4 FB 50 8F 6C A8 E4 2C 88 68 31 E4 6D A1 6C DE E8 DD 91 79 1E E4 FC 8E 32 79 3E E7 3F 61 4A 9B 3D 24 3D FB 50 8F 8A E7 3F 42 FA 65 A6 E4 DB 9F 67 7B E4 FB BA FA 11 FB 20 FB 28 8B E4 E1 1E E7 3F 91 79 75 13 E4 30 79 75 13 DE E8 DD 7A 80 FC 6D 3D 96 26 8E E4 91 79 59 E7 3F 94 45 E4 5C 28 E4 67 1E E4 FA AF AA 85 DE",
+        "rewrite_runs": [
+          "그린",
+          "「어디서 들은 얘깁니다만",
+          " 이 세상 어딘가에",
+          " 초코보 선인이라고 불리는 사람이」",
+          "「있다고 하더군요.",
+          " 뭐, 그, 선인은",
+          " 엄청난 초코보를 기르는 법을 안다나",
+          " 모른다나 합니다」",
+          "「뭐, 정말 있는 분이라면",
+          " 저도 한번 만나보고 싶군요」"
+        ]
       },
       "parts": [
         "",
@@ -936,12 +1593,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D2": {
       "japanese": "グリン\n「チョコボを育てるのに、お客様の手を\n わずらわす事はありません」{NEW}\n「普段の世話は\n こちらがしっかりやりますので」{NEW}\n「ただ、チョコボにあたえるエサは\n お客様がお買いになるかして\n 直接おあたえください」{NEW}\n「チョコボはそのエサによって\n 能力が大きく変わりますので\n ご自分で、お好きなようにエサを\n 選んでください」{NEW}\n「それから、オスとメスのチョコボは\n カップルにすることが出来まして\n カップルにしたチョコボに『実』を\n あたえますとタマゴが生まれます」{NEW}\n「タマゴから生まれた子チョコボは\n 大抵父と母の能力を引き継いだ\n チョコボになりますが」{NEW}\n「まれに、特異な能力を持った\n チョコボになることがあるようです。\n 私もほとんど見たことがないんですがね」",
-      "baseline": "그린\n「쵸코보를 기르는데,손님을\n 번거롭게 하는 건 없습니다」{NEW}\n「평상시 관리는\n 저희가 확실히 하니까요」{NEW}\n「다만,쵸코보를 성장시키는 \n 먹이는 손님이 구하셔서\n 직접 주시길」{NEW}\n「쵸코보는 그 먹이에 따라\n 능력이 크게 바뀌기 때문에\n 손님이,좋을대로 먹이를\n 선택해주세요」{NEW}\n「그리고,수컷과 암컷의 쵸코보는\n 커플링 할 수 있어서\n 커플로 한 쵸코보에『열매』를\n 주면 알이 태어납니다」{NEW}\n「알에서 태어난 아이 쵸코보는\n 대체로 아버지와 어머니의 능력을 계승한\n 쵸코보가 됩니다만」{NEW}\n「보기 드물게,특이한 능력을 가진\n 쵸코보가 되는 경우도 있다고 합니다.\n 저도 거의 본 적이 없지만 말이죠」",
+      "baseline": "그린\n「초코보를 기르는 일로, 손님께서\n 수고하실 필요는 없습니다」{NEW}\n「평소에 돌보는 일은\n 저희가 확실히 해 드리니까요」{NEW}\n「다만, 초코보에게 줄 먹이는\n 손님께서 사 오시든 해서\n 직접 주십시오」{NEW}\n「초코보는 먹이에 따라\n 능력이 크게 달라지니\n 손님께서, 원하시는 먹이를\n 직접 고르시면 됩니다」{NEW}\n「그리고, 수컷과 암컷 초코보의\n 짝을 지어 줄 수 있는데\n 짝을 지은 초코보에게 『열매』를\n 주시면 알이 생깁니다」{NEW}\n「알에서 태어나는 아기 초코보는\n 대개 아빠와 엄마의 능력을 물려받은\n 초코보가 됩니다만」{NEW}\n「드물게, 특별한 능력을 지닌\n 초코보가 될 때도 있는 듯합니다.\n 저도 거의 본 적이 없긴 합니다만」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 33,
@@ -949,7 +1606,50 @@
           2
         ],
         "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 9B FB A3 65 8B 7B 75 3D 71 FD 17 FB 22 7B FA 72 9B E7 3F 97 19 87 97 59 FB 2D 41 6B 89 7D 5B 99 DE E8 DD FD 3C FC 49 7B FA 58 FC 9B 41 E7 3F 53 61 87 0B 57 9D 4B 89 91 89 7D 59 7B 25 DE E8 DD 5F 1F 3D 60 A2 52 08 75 6B 5F 6F 8B 6E 54 41 E7 3F 71 FD 17 FB 22 0B 71 FD 45 6D 75 73 8B 4B 57 65 E7 3F FA 82 FD 8B 71 6B 5F 6F 4F 1F 55 6D DE E8 DD 60 A2 52 08 41 5D 7B 6E 54 75 95 9D 65 E7 3F FA A2 FA C5 0B FA 09 4D 4F FA 7A 97 89 7D 59 7B 25 E7 3F 13 FA 1F FA 81 25 3D 71 FC 94 4D 73 95 69 75 6E 54 9B E7 3F FC 04 99 25 4F 1F 55 6D DE E8 DD 5D 8D 4B 87 3D 70 58 67 82 58 7B 60 A2 52 08 41 E7 3F 4A 9C 2D 8A 75 59 8B 53 67 0B FA 6F FC 87 7D 57 65 E7 3F 4A 9C 2D 8A 75 57 5F 60 A2 52 08 75 B0 FA CB B1 9B E7 3F 6B 5F 6F 7D 59 67 5E 7C 12 0B FA 15 7D 8D 7D 59 DE E8 DD 5E 7C 12 4B 87 FA 15 7D 8D 5F FB 0D 60 A2 52 08 41 E7 3F FA 09 FE AD FB 48 67 FC AA 7B FA A2 FA C5 9B FC 33 4D FE 01 6D 1F E7 3F 60 A2 52 08 75 73 89 7D 59 0B DE E8 DD 7D 8D 75 3D FB B0 FB 44 73 FA A2 FA C5 9B FA 70 9D 5F E7 3F 60 A2 52 08 75 73 8B 53 67 0B 6B 8B 95 69 25 59 3E E7 3F FC B5 85 49 67 99 27 FB CF 5F 53 67 0B 73 6D 99 25 59 0B 79 DE",
-        "patched_hex": "24 0C E7 DD DB 9F 67 0D E4 71 97 31 44 3D FB 5A FA 63 8B E7 3F B1 18 FA AD 1B E4 A5 31 E4 19 E4 30 FC 66 32 79 DE E8 DD FC 7C 0A B0 E4 21 88 31 E7 3F 94 FC B6 13 E4 FC A2 78 AD E4 A5 32 27 85 DE E8 DD 79 5C 3D DB 9F 67 0D E4 FA 11 93 B0 FC 53 31 E4 E7 3F FA CF 6C 31 E4 FB 5A FA 63 6C E4 22 A5 FB 57 54 E7 3F 9C FB D4 E4 9A B0 FA 31 DE E8 DD DB 9F 67 31 E4 24 E4 FA CF 6C 6E E4 FA 85 A8 E7 3F FA 5F FA A3 6C E4 4E 1B E4 A7 FD 1B 71 E4 4D 60 6E E7 3F FB 5A FA 63 6C 3D 98 8B 42 8E E4 FA CF 6C 0D E7 3F FB 50 FC 5C 01 9A 72 85 DE E8 DD 24 88 1E 3D BB FC 48 20 E4 C7 FC 48 7B E4 DB 9F 67 31 E7 3F FC 45 7D FA C1 E4 04 E4 BB E4 91 09 54 E7 3F FC 45 7D 8E E4 A6 E4 DB 9F 67 6E FD C8 FB 9C B2 FD C9 0D E7 3F 9A 59 E4 E1 6C E4 FC 5B 09 FA 43 32 79 DE E8 DD E1 6E 54 E4 FC 5B 09 29 E4 7A 6C E4 DB 9F 67 31 E7 3F 42 BD 8E E4 7A 40 9B 84 E4 09 FA CE 32 7B E4 FA 5F FA A3 8B E4 FA 17 FB 70 A6 E7 3F DB 9F 67 13 E4 FC CE 32 79 5C DE E8 DD 67 71 E4 02 FB 10 1B 3D FC 6C 6C A6 E4 FA 5F FA A3 8B E4 13 9D E7 3F DB 9F 67 13 E4 47 31 E4 FA 15 68 45 E4 91 79 1E E4 FC 8E 32 79 3E E7 3F 94 45 E4 18 7B E4 FB 31 E4 65 6C E4 30 9B 5C E4 26 6C 99 DE"
+        "patched_hex": "24 0C E7 DD DB 9F 67 0D E4 71 97 31 44 3D FB 5A FA 63 8B E7 3F B1 18 FA AD 1B E4 A5 31 E4 19 E4 30 FC 66 32 79 DE E8 DD FC 7C 0A B0 E4 21 88 31 E7 3F 94 FC B6 13 E4 FC A2 78 AD E4 A5 32 27 85 DE E8 DD 79 5C 3D DB 9F 67 0D E4 FA 11 93 B0 FC 53 31 E4 E7 3F FA CF 6C 31 E4 FB 5A FA 63 6C E4 22 A5 FB 57 54 E7 3F 9C FB D4 E4 9A B0 FA 31 DE E8 DD DB 9F 67 31 E4 24 E4 FA CF 6C 6E E4 FA 85 A8 E7 3F FA 5F FA A3 6C E4 4E 1B E4 A7 FD 1B 71 E4 4D 60 6E E7 3F FB 5A FA 63 6C 3D 98 8B 42 8E E4 FA CF 6C 0D E7 3F FB 50 FC 5C 01 9A 72 85 DE E8 DD 24 88 1E 3D BB FC 48 20 E4 C7 FC 48 7B E4 DB 9F 67 31 E7 3F FC 45 7D FA C1 E4 04 E4 BB E4 91 09 54 E7 3F FC 45 7D 8E E4 A6 E4 DB 9F 67 6E FD C8 FB 9C B2 FD C9 0D E7 3F 9A 59 E4 E1 6C E4 FC 5B 09 FA 43 32 79 DE E8 DD E1 6E 54 E4 FC 5B 09 29 E4 7A 6C E4 DB 9F 67 31 E7 3F 42 BD 8E E4 7A 40 9B 84 E4 09 FA CE 32 7B E4 FA 5F FA A3 8B E4 FA 17 FB 70 A6 E7 3F DB 9F 67 13 E4 FC CE 32 79 5C DE E8 DD 67 71 E4 02 FB 10 1B 3D FC 6C 6C A6 E4 FA 5F FA A3 8B E4 13 9D E7 3F DB 9F 67 13 E4 47 31 E4 FA 15 68 45 E4 91 79 1E E4 FC 8E 32 79 3E E7 3F 94 45 E4 18 7B E4 FB 31 E4 65 6C E4 30 9B 5C E4 26 6C 99 DE",
+        "rewrite_runs": [
+          "그린",
+          "「초코보를 기르는 일로, 손님께서",
+          " 수고하실 필요는 없습니다」",
+          "「평소에 돌보는 일은",
+          " 저희가 확실히 해 드리니까요」",
+          "「다만, 초코보에게 줄 먹이는",
+          " 손님께서 사 오시든 해서",
+          " 직접 주십시오」",
+          "「초코보는 먹이에 따라",
+          " 능력이 크게 달라지니",
+          " 손님께서, 원하시는 먹이를",
+          " 직접 고르시면 됩니다」",
+          "「그리고, 수컷과 암컷 초코보의",
+          " 짝을 지어 줄 수 있는데",
+          " 짝을 지은 초코보에게 『열매』를",
+          " 주시면 알이 생깁니다」",
+          "「알에서 태어나는 아기 초코보는",
+          " 대개 아빠와 엄마의 능력을 물려받은",
+          " 초코보가 됩니다만」",
+          "「드물게, 특별한 능력을 지닌",
+          " 초코보가 될 때도 있는 듯합니다.",
+          " 저도 거의 본 적이 없긴 합니다만」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1735,
+            "id": 0,
+            "before": [
+              33,
+              0,
+              246,
+              70
+            ],
+            "after": [
+              246,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -999,12 +1699,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D3": {
       "japanese": "グリン\n「…………\n あの〜、お金が足りませんが…」",
-      "baseline": "그린\n「…………\n 저기〜,돈이 부족하신 듯한데…」",
+      "baseline": "그린\n「…………\n 저기~, 돈이 부족합니다만…」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 18,
@@ -1012,7 +1712,12 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD D2 D2 D2 D2 E7 3F 6B 7B D1 3D 71 FA 99 0B FB BA 89 7D 5B 99 0B D2 DE",
-        "patched_hex": "24 0C E7 DD D2 D2 D2 D2 E7 3F 94 71 D1 3D BE 6C E4 69 FB DC A5 77 E4 FD 3E A6 44 D2 DE"
+        "patched_hex": "24 0C E7 DD D2 D2 D2 D2 E7 3F 94 71 D1 3D BE 6C E4 69 FB DC A5 77 E4 FD 3E A6 44 D2 DE",
+        "rewrite_runs": [
+          "그린",
+          "「…………",
+          " 저기~, 돈이 부족합니다만…」"
+        ]
       },
       "parts": [
         "",
@@ -1024,12 +1729,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D3": {
       "japanese": "グリン\n「チョコボを育てるのに、お客様の手を\n わずらわす事はありません」{NEW}\n「普段の世話は\n こちらがしっかりやりますので」{NEW}\n「ただ、チョコボにあたえるエサは\n お客様がお買いになるかして\n 直接おあたえください」{NEW}\n「チョコボはそのエサによって\n 能力が大きく変わりますので\n ご自分で、お好きなようにエサを\n 選んでください」{NEW}\n「それから、オスとメスのチョコボは\n カップルにすることが出来まして\n カップルにしたチョコボに『実』を\n あたえますとタマゴが生まれます」{NEW}\n「タマゴから生まれた子チョコボは\n 大抵父と母の能力を引き継いだ\n チョコボになりますが」{NEW}\n「まれに、特異な能力を持った\n チョコボになることがあるようです。\n 私もほとんど見たことがないんですがね」",
-      "baseline": "그린\n「쵸코보를 기르는데,손님을\n 번거롭게 하는 건 없습니다」{NEW}\n「평상시 관리는\n 저희가 확실히 하니까요」{NEW}\n「다만,쵸코보를 성장시키는 \n 먹이는 손님이 구하셔서\n 직접 주시길」{NEW}\n「쵸코보는 그 먹이에 따라\n 능력이 크게 바뀌기 때문에\n 손님이,좋을대로 먹이를\n 선택해주세요」{NEW}\n「그리고,수컷과 암컷의 쵸코보는\n 커플링 할 수 있어서\n 커플로 한 쵸코보에『열매』를\n 주면 알이 태어납니다」{NEW}\n「알에서 태어난 아이 쵸코보는\n 대체로 아버지와 어머니의 능력을 계승한\n 쵸코보가 됩니다만」{NEW}\n「보기 드물게,특이한 능력을 가진\n 쵸코보가 되는 경우도 있는 듯합니다.\n 저도 거의 본 적이 없지만 말이죠」",
+      "baseline": "그린\n「초코보를 기르는 일로, 손님께서\n 수고하실 필요는 없습니다」{NEW}\n「평소에 돌보는 일은\n 저희가 확실히 해 드리니까요」{NEW}\n「다만, 초코보에게 줄 먹이는\n 손님께서 사 오시든 해서\n 직접 주십시오」{NEW}\n「초코보는 먹이에 따라\n 능력이 크게 달라지니\n 손님께서, 원하시는 먹이를\n 직접 고르시면 됩니다」{NEW}\n「그리고, 수컷과 암컷 초코보의\n 짝을 지어 줄 수 있는데\n 짝을 지은 초코보에게 『열매』를\n 주시면 알이 생깁니다」{NEW}\n「알에서 태어나는 아기 초코보는\n 대개 아빠와 엄마의 능력을 물려받은\n 초코보가 됩니다만」{NEW}\n「드물게, 특별한 능력을 지닌\n 초코보가 될 때도 있는 듯합니다.\n 저도 거의 본 적이 없긴 합니다만」",
       "seed": {
         "field": "FRMIN.DAT",
         "string_id": 33,
@@ -1037,7 +1742,31 @@
           3
         ],
         "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 9B FB A3 65 8B 7B 75 3D 71 FD 17 FB 22 7B FA 72 9B E7 3F 97 19 87 97 59 FB 2D 41 6B 89 7D 5B 99 DE E8 DD FD 3C FC 49 7B FA 58 FC 9B 41 E7 3F 53 61 87 0B 57 9D 4B 89 91 89 7D 59 7B 25 DE E8 DD 5F 1F 3D 60 A2 52 08 75 6B 5F 6F 8B 6E 54 41 E7 3F 71 FD 17 FB 22 0B 71 FD 45 6D 75 73 8B 4B 57 65 E7 3F FA 82 FD 8B 71 6B 5F 6F 4F 1F 55 6D DE E8 DD 60 A2 52 08 41 5D 7B 6E 54 75 95 9D 65 E7 3F FA A2 FA C5 0B FA 09 4D 4F FA 7A 97 89 7D 59 7B 25 E7 3F 13 FA 1F FA 81 25 3D 71 FC 94 4D 73 95 69 75 6E 54 9B E7 3F FC 04 99 25 4F 1F 55 6D DE E8 DD 5D 8D 4B 87 3D 70 58 67 82 58 7B 60 A2 52 08 41 E7 3F 4A 9C 2D 8A 75 59 8B 53 67 0B FA 6F FC 87 7D 57 65 E7 3F 4A 9C 2D 8A 75 57 5F 60 A2 52 08 75 B0 FA CB B1 9B E7 3F 6B 5F 6F 7D 59 67 5E 7C 12 0B FA 15 7D 8D 7D 59 DE E8 DD 5E 7C 12 4B 87 FA 15 7D 8D 5F FB 0D 60 A2 52 08 41 E7 3F FA 09 FE AD FB 48 67 FC AA 7B FA A2 FA C5 9B FC 33 4D FE 01 6D 1F E7 3F 60 A2 52 08 75 73 89 7D 59 0B DE E8 DD 7D 8D 75 3D FB B0 FB 44 73 FA A2 FA C5 9B FA 70 9D 5F E7 3F 60 A2 52 08 75 73 8B 53 67 0B 6B 8B 95 69 25 59 3E E7 3F FC B5 85 49 67 99 27 FB CF 5F 53 67 0B 73 6D 99 25 59 0B 79 DE",
-        "patched_hex": "24 0C E7 DD DB 9F 67 0D E4 71 97 31 44 3D FB 5A FA 63 8B E7 3F B1 18 FA AD 1B E4 A5 31 E4 19 E4 30 FC 66 32 79 DE E8 DD FC 7C 0A B0 E4 21 88 31 E7 3F 94 FC B6 13 E4 FC A2 78 AD E4 A5 32 27 85 DE E8 DD 79 5C 3D DB 9F 67 0D E4 FA 11 93 B0 FC 53 31 E4 E7 3F FA CF 6C 31 E4 FB 5A FA 63 6C E4 22 A5 FB 57 54 E7 3F 9C FB D4 E4 9A B0 FA 31 DE E8 DD DB 9F 67 31 E4 24 E4 FA CF 6C 6E E4 FA 85 A8 E7 3F FA 5F FA A3 6C E4 4E 1B E4 A7 FD 1B 71 E4 4D 60 6E E7 3F FB 5A FA 63 6C 3D 98 8B 42 8E E4 FA CF 6C 0D E7 3F FB 50 FC 5C 01 9A 72 85 DE E8 DD 24 88 1E 3D BB FC 48 20 E4 C7 FC 48 7B E4 DB 9F 67 31 E7 3F FC 45 7D FA C1 E4 04 E4 BB E4 91 09 54 E7 3F FC 45 7D 8E E4 A6 E4 DB 9F 67 6E FD C8 FB 9C B2 FD C9 0D E7 3F 9A 59 E4 E1 6C E4 FC 5B 09 FA 43 32 79 DE E8 DD E1 6E 54 E4 FC 5B 09 29 E4 7A 6C E4 DB 9F 67 31 E7 3F 42 BD 8E E4 7A 40 9B 84 E4 09 FA CE 32 7B E4 FA 5F FA A3 8B E4 FA 17 FB 70 A6 E7 3F DB 9F 67 13 E4 FC CE 32 79 5C DE E8 DD 67 71 E4 02 FB 10 1B 3D FC 6C 6C A6 E4 FA 5F FA A3 8B E4 13 9D E7 3F DB 9F 67 13 E4 47 31 E4 FA 15 68 45 E4 91 31 E4 FD 3E FC 8E 32 79 3E E7 3F 94 45 E4 18 7B E4 FB 31 E4 65 6C E4 30 9B 5C E4 26 6C 99 DE"
+        "patched_hex": "24 0C E7 DD DB 9F 67 0D E4 71 97 31 44 3D FB 5A FA 63 8B E7 3F B1 18 FA AD 1B E4 A5 31 E4 19 E4 30 FC 66 32 79 DE E8 DD FC 7C 0A B0 E4 21 88 31 E7 3F 94 FC B6 13 E4 FC A2 78 AD E4 A5 32 27 85 DE E8 DD 79 5C 3D DB 9F 67 0D E4 FA 11 93 B0 FC 53 31 E4 E7 3F FA CF 6C 31 E4 FB 5A FA 63 6C E4 22 A5 FB 57 54 E7 3F 9C FB D4 E4 9A B0 FA 31 DE E8 DD DB 9F 67 31 E4 24 E4 FA CF 6C 6E E4 FA 85 A8 E7 3F FA 5F FA A3 6C E4 4E 1B E4 A7 FD 1B 71 E4 4D 60 6E E7 3F FB 5A FA 63 6C 3D 98 8B 42 8E E4 FA CF 6C 0D E7 3F FB 50 FC 5C 01 9A 72 85 DE E8 DD 24 88 1E 3D BB FC 48 20 E4 C7 FC 48 7B E4 DB 9F 67 31 E7 3F FC 45 7D FA C1 E4 04 E4 BB E4 91 09 54 E7 3F FC 45 7D 8E E4 A6 E4 DB 9F 67 6E FD C8 FB 9C B2 FD C9 0D E7 3F 9A 59 E4 E1 6C E4 FC 5B 09 FA 43 32 79 DE E8 DD E1 6E 54 E4 FC 5B 09 29 E4 7A 6C E4 DB 9F 67 31 E7 3F 42 BD 8E E4 7A 40 9B 84 E4 09 FA CE 32 7B E4 FA 5F FA A3 8B E4 FA 17 FB 70 A6 E7 3F DB 9F 67 13 E4 FC CE 32 79 5C DE E8 DD 67 71 E4 02 FB 10 1B 3D FC 6C 6C A6 E4 FA 5F FA A3 8B E4 13 9D E7 3F DB 9F 67 13 E4 47 31 E4 FA 15 68 45 E4 91 31 E4 FD 3E FC 8E 32 79 3E E7 3F 94 45 E4 18 7B E4 FB 31 E4 65 6C E4 30 9B 5C E4 26 6C 99 DE",
+        "rewrite_runs": [
+          "그린",
+          "「초코보를 기르는 일로, 손님께서",
+          " 수고하실 필요는 없습니다」",
+          "「평소에 돌보는 일은",
+          " 저희가 확실히 해 드리니까요」",
+          "「다만, 초코보에게 줄 먹이는",
+          " 손님께서 사 오시든 해서",
+          " 직접 주십시오」",
+          "「초코보는 먹이에 따라",
+          " 능력이 크게 달라지니",
+          " 손님께서, 원하시는 먹이를",
+          " 직접 고르시면 됩니다」",
+          "「그리고, 수컷과 암컷 초코보의",
+          " 짝을 지어 줄 수 있는데",
+          " 짝을 지은 초코보에게 『열매』를",
+          " 주시면 알이 생깁니다」",
+          "「알에서 태어나는 아기 초코보는",
+          " 대개 아빠와 엄마의 능력을 물려받은",
+          " 초코보가 됩니다만」",
+          "「드물게, 특별한 능력을 지닌",
+          " 초코보가 될 때도 있는 듯합니다.",
+          " 저도 거의 본 적이 없긴 합니다만」"
+        ]
       },
       "parts": [
         "",
@@ -1087,8 +1816,1469 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D2": {
+      "japanese": "グリン\n「お客さんたち、この先の\n 湿地帯をこえるつもりですか?」{NEW}\n    ああ\n    興味ないね",
+      "baseline": "그린\n「손님들, 이 앞의\n 습지대를 건너가실 생각이십니까?」{NEW}\n    그래\n    관심 없어",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 71 FD 17 55 99 5F 61 3D 53 7B FB 0B 7B E7 3F FD 2C FA 03 FD 2F 9B 53 6F 8B 63 85 89 25 59 4B AF DE E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F FA 9D FB 88 73 6D 79",
+        "patched_hex": "E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「손님들, 이 앞의",
+          " 습지대를 건너가실 생각이십니까?」",
+          "    그래",
+          "    관심 없어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 612,
+            "id": 0,
+            "before": [
+              56,
+              0,
+              211,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "グリン\n「お客さんたち、この先の\n 湿地帯をこえるつもりですか?」{NEW}\n    ああ\n    興味ないね",
+      "baseline": "그린\n「손님들, 이 앞의\n 습지대를 건너가실 생각이십니까?」{NEW}\n    그래\n    관심 없어",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 71 FD 17 55 99 5F 61 3D 53 7B FB 0B 7B E7 3F FD 2C FA 03 FD 2F 9B 53 6F 8B 63 85 89 25 59 4B AF DE E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F FA 9D FB 88 73 6D 79",
+        "patched_hex": "E4 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「손님들, 이 앞의",
+          " 습지대를 건너가실 생각이십니까?」",
+          "    그래",
+          "    관심 없어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 612,
+            "id": 0,
+            "before": [
+              56,
+              0,
+              211,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D2": {
+      "japanese": "グリン\n「ふむ、それならチョコボを\n 手に入れたほうが安全ですな」",
+      "baseline": "그린\n「흠, 그렇다면 초코보를\n 구해 가시는 게 안전하겠군요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 1,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 45 81 3D 5D 8D 73 87 60 A2 52 08 9B E7 3F FA 72 75 FB 0A 8D 5F 49 69 0B FB 00 FA 92 25 59 73 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「흠, 그렇다면 초코보를",
+          " 구해 가시는 게 안전하겠군요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D3": {
+      "japanese": "グリン\n「ふむ、それならチョコボを\n 手に入れたほうが安全ですな」",
+      "baseline": "그린\n「흠, 그렇다면 초코보를\n 구해 가시는 게 안전하겠군요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 1,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 45 81 3D 5D 8D 73 87 60 A2 52 08 9B E7 3F FA 72 75 FB 0A 8D 5F 49 69 0B FB 00 FA 92 25 59 73 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「흠, 그렇다면 초코보를",
+          " 구해 가시는 게 안전하겠군요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "グリン\n「チョコボで湿地帯を\n イッキにかけ抜けるわけです」{NEW}\n「これがミドガルズオルムに\n 襲われない方法」",
+      "baseline": "그린\n「초코보로 습지대를\n 단숨에 빠져나가는 겁니다」{NEW}\n「이게 미드가르드오름의\n 공격을 피하는 방법이지요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 25 FD 2C FA 03 FD 2F 9B E7 3F 6C 9C 4C 75 4B 51 FA 55 51 8B 97 51 25 59 DE E8 DD 53 8D 0B 7E 26 0A 8A 18 70 8A 80 75 E7 3F FD 36 97 8D 73 6D FA 7D FA 6A DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「초코보로 습지대를",
+          " 단숨에 빠져나가는 겁니다」",
+          "「이게 미드가르드오름의",
+          " 공격을 피하는 방법이지요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "グリン\n「チョコボで湿地帯を\n イッキにかけ抜けるわけです」{NEW}\n「これがミドガルズオルムに\n 襲われない方法」",
+      "baseline": "그린\n「초코보로 습지대를\n 단숨에 빠져나가는 겁니다」{NEW}\n「이게 미드가르드오름의\n 공격을 피하는 방법이지요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 25 FD 2C FA 03 FD 2F 9B E7 3F 6C 9C 4C 75 4B 51 FA 55 51 8B 97 51 25 59 DE E8 DD 53 8D 0B 7E 26 0A 8A 18 70 8A 80 75 E7 3F FD 36 97 8D 73 6D FA 7D FA 6A DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「초코보로 습지대를",
+          " 단숨에 빠져나가는 겁니다」",
+          "「이게 미드가르드오름의",
+          " 공격을 피하는 방법이지요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D2": {
+      "japanese": "グリン\n「ミドガルズオルムとは…」",
+      "baseline": "그린\n「미드가르드오름이란…」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 7E 26 0A 8A 18 70 8A 80 67 41 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「미드가르드오름이란…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "グリン\n「ミドガルズオルムとは…」",
+      "baseline": "그린\n「미드가르드오름이란…」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 7E 26 0A 8A 18 70 8A 80 67 41 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「미드가르드오름이란…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "004-D2": {
+      "japanese": "グリン\n「身のたけ10メートルにならんとする\n ヘビのバケモノ!!」",
+      "baseline": "그린\n「몸 길이가 10미터에 이르는\n 괴물 뱀!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 4,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD FB 9E 7B 5F 51 34 33 82 D0 66 8A 75 73 87 99 67 59 8B E7 3F 46 02 7B 00 50 84 7A AE AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「몸 길이가 10미터에 이르는",
+          " 괴물 뱀!!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "004-D3": {
+      "japanese": "グリン\n「身のたけ10メートルにならんとする\n ヘビのバケモノ!!」",
+      "baseline": "그린\n「몸 길이가 10미터에 이르는\n 괴물 뱀!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 4,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD FB 9E 7B 5F 51 34 33 82 D0 66 8A 75 73 87 99 67 59 8B E7 3F 46 02 7B 00 50 84 7A AE AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「몸 길이가 10미터에 이르는",
+          " 괴물 뱀!!」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "グリン\n「湿地帯を進む\n ズボズボ音を聞きつけ…」",
+      "baseline": "그린\n「습지대를 걷는\n 철벅철벅 소리를 듣고…」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD FD 2C FA 03 FD 2F 9B FB 2C 81 E7 3F 18 08 18 08 FA 46 9B FC 86 4D 63 51 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「습지대를 걷는",
+          " 철벅철벅 소리를 듣고…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "グリン\n「湿地帯を進む\n ズボズボ音を聞きつけ…」",
+      "baseline": "그린\n「습지대를 걷는\n 철벅철벅 소리를 듣고…」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD FD 2C FA 03 FD 2F 9B FB 2C 81 E7 3F 18 08 18 08 FA 46 9B FC 86 4D 63 51 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「습지대를 걷는",
+          " 철벅철벅 소리를 듣고…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D2": {
+      "japanese": "グリン\n「ウギャーッとおそいかかる!!!」",
+      "baseline": "그린\n「으갸악 하고 덮치는 겁니다!!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 6,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 68 0C 9E D0 9C 67 71 5D 6D 4B 4B 8B AE AE AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「으갸악 하고 덮치는 겁니다!!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 791,
+            "id": 0,
+            "before": [
+              59,
+              0,
+              185,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D3": {
+      "japanese": "グリン\n「ウギャーッとおそいかかる!!!」",
+      "baseline": "그린\n「으갸악 하고 덮치는 겁니다!!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 6,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 68 0C 9E D0 9C 67 71 5D 6D 4B 4B 8B AE AE AE DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「으갸악 하고 덮치는 겁니다!!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 791,
+            "id": 0,
+            "before": [
+              59,
+              0,
+              185,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D2": {
+      "japanese": "グリン\n「そうならないためにも!\n グリン&グリングリン牧場の\n チョコボをお買い上げください」{NEW}\n「チョコボのお買い上げは\n 向かって一番右の建物\n チョコボ小屋におります孫に\n お申し付け下さい」",
+      "baseline": "그린\n「그런 일을 당하지 않으려면!\n 그린&그린그린 목장의\n 초코보를 사 가십시오」{NEW}\n「초코보를 사실 분은\n 정면에서 맨 오른쪽 건물인\n 초코보 오두막에 있는 손자에게\n 말씀해 주십시오」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 7,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 5D 69 73 87 73 6D 5F 83 75 85 AE E7 3F 0E 88 98 D6 0E 88 98 0E 88 98 FD 4F FB 1A 7B E7 3F 60 A2 52 08 9B 71 FD 45 6D FB 2B 11 4F 1F 55 6D DE E8 DD 60 A2 52 08 7B 71 FD 45 6D FB 2B 11 41 E7 3F FD 33 4B 9D 65 FA 5D FC 05 FA A8 7B FD 25 FA 73 E7 3F 60 A2 52 08 FB 7E FB 0F 75 71 89 7D 59 FE 00 75 E7 3F 71 FD 37 57 FA 78 51 FB 08 55 6D DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「그런 일을 당하지 않으려면!",
+          " 그린&그린그린 목장의",
+          " 초코보를 사 가십시오」",
+          "「초코보를 사실 분은",
+          " 정면에서 맨 오른쪽 건물인",
+          " 초코보 오두막에 있는 손자에게",
+          " 말씀해 주십시오」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 810,
+            "id": 0,
+            "before": [
+              57,
+              0,
+              189,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D3": {
+      "japanese": "グリン\n「そうならないためにも!\n グリン&グリングリン牧場の\n チョコボをお買い上げください」{NEW}\n「チョコボのお買い上げは\n 向かって一番右の建物\n チョコボ小屋におります孫に\n お申し付け下さい」",
+      "baseline": "그린\n「그런 일을 당하지 않으려면!\n 그린&그린그린 목장의\n 초코보를 사 가십시오」{NEW}\n「초코보를 사실 분은\n 정면에서 맨 오른쪽 건물인\n 초코보 오두막에 있는 손자에게\n 말씀해 주십시오」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 7,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 5D 69 73 87 73 6D 5F 83 75 85 AE E7 3F 0E 88 98 D6 0E 88 98 0E 88 98 FD 4F FB 1A 7B E7 3F 60 A2 52 08 9B 71 FD 45 6D FB 2B 11 4F 1F 55 6D DE E8 DD 60 A2 52 08 7B 71 FD 45 6D FB 2B 11 41 E7 3F FD 33 4B 9D 65 FA 5D FC 05 FA A8 7B FD 25 FA 73 E7 3F 60 A2 52 08 FB 7E FB 0F 75 71 89 7D 59 FE 00 75 E7 3F 71 FD 37 57 FA 78 51 FB 08 55 6D DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「그런 일을 당하지 않으려면!",
+          " 그린&그린그린 목장의",
+          " 초코보를 사 가십시오」",
+          "「초코보를 사실 분은",
+          " 정면에서 맨 오른쪽 건물인",
+          " 초코보 오두막에 있는 손자에게",
+          " 말씀해 주십시오」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 810,
+            "id": 0,
+            "before": [
+              57,
+              0,
+              189,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "グリン\n「あっ、お客さん方\n いや、なんですな」{NEW}\n「空から星が落ちてくるとかなんとか\n 大変な世の中になってしまいましたね」",
+      "baseline": "그린\n「아, 손님들\n 아니, 그게 말입니다」{NEW}\n「하늘에서 별이 떨어진다느니 뭐니\n 참 뒤숭숭한 세상이 됐지요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 6B 9D 3D 71 FD 17 55 99 FA 7D E7 3F 6D 91 3D 73 99 25 59 73 DE E8 DD FA C7 4B 87 FA 3F 0B FC 28 61 65 4F 8B 67 4B 73 99 67 4B E7 3F FA 09 FA 7A 73 FA 58 7B FB 9F 75 73 9D 65 57 7D 6D 7D 57 5F 79 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「아, 손님들",
+          " 아니, 그게 말입니다」",
+          "「하늘에서 별이 떨어진다느니 뭐니",
+          " 참 뒤숭숭한 세상이 됐지요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D1": {
+      "japanese": "グリン\n「こんな、ご時世です、どうでしょう\n チョコボなど育ててみては?」{NEW}\n「いえいえ、商売っ気をだしているんでは\n なくてですな。\n こういう時だからこそ!」{NEW}\n「こう、建設的にですな\n チョコボを育てるのも\n お客様のためではないかと……」",
+      "baseline": "그린\n「이런 시국이니, 말입니다, 어떻습니까\n 초코보라도 길러보시는 건?」{NEW}\n「아뇨 아뇨, 장삿속이 있어서\n 이러는 건 아니고요.\n 이런 때일수록!」{NEW}\n「이렇게, 건설적인 일로\n 초코보를 키워보시는 게\n 손님께도 도움이 되지 않을까 해서……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 22,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 53 99 73 3D 13 FA AB FA 58 25 59 3D 27 69 25 57 A3 69 E7 3F 60 A2 52 08 73 27 FB A3 65 65 7F 65 41 AF DE E8 DD 6D 6F 6D 6F 3D FB 10 FC A1 9D FA 3A 9B 1F 57 65 6D 8B 99 25 41 E7 3F 73 4F 65 25 59 73 3E E7 3F 53 69 6D 69 FA AB 1F 4B 87 53 5D AE DE E8 DD 53 69 3D FD 25 FD A0 FB 75 75 25 59 73 E7 3F 60 A2 52 08 9B FB A3 65 8B 7B 85 E7 3F 71 FD 17 FB 22 7B 5F 83 25 41 73 6D 4B 67 D2 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「이런 시국이니, 말입니다, 어떻습니까",
+          " 초코보라도 길러보시는 건?」",
+          "「아뇨 아뇨, 장삿속이 있어서",
+          " 이러는 건 아니고요.",
+          " 이런 때일수록!」",
+          "「이렇게, 건설적인 일로",
+          " 초코보를 키워보시는 게",
+          " 손님께도 도움이 되지 않을까 해서……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1099,
+            "id": 0,
+            "before": [
+              39,
+              0,
+              225,
+              57
+            ],
+            "after": [
+              247,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "023-D1": {
+      "japanese": "グリン\n「テヘヘヘヘ……\n お客さんは運がよろしい!」{NEW}\n「今はぐうぜんにも、うちの牧場には\n 他のお客様からおあずかりしている\n チョコボもいませんし」",
+      "baseline": "그린\n「에헤헤헤헤……\n 손님은 운이 좋으십니다!」{NEW}\n「마침 우연히도, 저희 목장에는\n 다른 손님에게서 맡아 둔\n 초코보가 없거든요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 23,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 64 46 46 46 46 D2 D2 E7 3F 71 FD 17 55 99 41 FC 0D 0B 95 8F 57 6D AE DE E8 DD FB 92 41 0F 69 1B 99 75 85 3D 69 61 7B FD 4F FB 1A 75 41 E7 3F FD 1A 7B 71 FD 17 FB 22 4B 87 71 6B 19 4B 89 57 65 6D 8B E7 3F 60 A2 52 08 85 6D 7D 5B 99 57 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「에헤헤헤헤……",
+          " 손님은 운이 좋으십니다!」",
+          "「마침 우연히도, 저희 목장에는",
+          " 다른 손님에게서 맡아 둔",
+          " 초코보가 없거든요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D1": {
+      "japanese": "グリン\n「今なら、1匹 10000ギルで\n 6匹までおあずかりできますが\n どうでしょう?」",
+      "baseline": "그린\n「지금은, 1마리에 10000길씩\n 6마리까지 맡아 드릴 수 있는데\n 어떻습니까?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 24,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD FB 92 73 87 3D 34 FE B5 3F 34 33 33 33 33 0C 8A 25 E7 3F 39 FE B5 7D 25 71 6B 19 4B 89 25 4D 7D 59 0B E7 3F 27 69 25 57 A3 69 AF DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「지금은, 1마리에 10000길씩",
+          " 6마리까지 맡아 드릴 수 있는데",
+          " 어떻습니까?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1145,
+            "id": 0,
+            "before": [
+              59,
+              0,
+              186,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D1": {
+      "japanese": "    チョコボをあずかってくれ\n    他の話が聞きたい\n    育成の話が聞きたい\n    なんでもない",
+      "baseline": "    초코보를 맡아 줘\n    다른 얘기가 듣고 싶어\n    기르는 법이 듣고 싶어\n    아무것도 아니야",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 25,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F 3F 3F 3F 60 A2 52 08 9B 6B 19 4B 9D 65 4F 8D E7 3F 3F 3F 3F FD 1A 7B FC 9B 0B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB A3 FB E1 7B FC 9B 0B FC 86 4D 5F 6D E7 3F 3F 3F 3F 73 99 25 85 73 6D",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "    초코보를 맡아 줘",
+          "    다른 얘기가 듣고 싶어",
+          "    기르는 법이 듣고 싶어",
+          "    아무것도 아니야"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "026-D1": {
+      "japanese": "    チョコボあずかって\n    他の話が聞きたいな\n    育成の話聞かせて\n    なんでもないの",
+      "baseline": "    초코보 좀 맡아 주세요\n    다른 얘기도 듣고 싶어요\n    기르는 법을 알려 주세요\n    아무것도 아니에요",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 26,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F 3F 3F 3F 60 A2 52 08 6B 19 4B 9D 65 E7 3F 3F 3F 3F FD 1A 7B FC 9B 0B FC 86 4D 5F 6D 73 E7 3F 3F 3F 3F FB A3 FB E1 7B FC 9B FC 86 4B 5B 65 E7 3F 3F 3F 3F 73 99 25 85 73 6D 7B",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "    초코보 좀 맡아 주세요",
+          "    다른 얘기도 듣고 싶어요",
+          "    기르는 법을 알려 주세요",
+          "    아무것도 아니에요"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1247,
+            "id": 0,
+            "before": [
+              73,
+              0,
+              158,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "027-D1": {
+      "japanese": "    チョコボをあずかってくれや\n    他の話を聞かせろよ\n    育成の話が聞きてぇな\n    なんでもねぇ",
+      "baseline": "    초코보 좀 맡아 줘\n    다른 얘기도 해 봐\n    기르는 법이 듣고 싶구만\n    아무것도 아냐",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 27,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F 3F 3F 3F 60 A2 52 08 9B 6B 19 4B 9D 65 4F 8D 91 E7 3F 3F 3F 3F FD 1A 7B FC 9B 9B FC 86 4B 5B 8F 95 E7 3F 3F 3F 3F FB A3 FB E1 7B FC 9B 0B FC 86 4D 65 AB 73 E7 3F 3F 3F 3F 73 99 25 85 79 AB",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "    초코보 좀 맡아 줘",
+          "    다른 얘기도 해 봐",
+          "    기르는 법이 듣고 싶구만",
+          "    아무것도 아냐"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D1": {
+      "japanese": "グリン\n「チョコボをお育てになるには\n 『チョコぼう』と呼ばれる部屋みたいな\n ものが必要となりまして」{NEW}\n「そちらを1つお貸しするのに\n 10000ギルいただいております。\n ただいま『チョコぼう』は6つまで\n お客様にお貸しできます」{NEW}\n「こちら、お借りいただきますと\n お客様が捕まえになられました\n チョコボを一時的に外のサクの中に\n 4匹までおあずかりいたしまして」{NEW}\n「後日、お客様が『チョコぼう』に\n 選んで、お入れになる形になります」",
+      "baseline": "그린\n「초코보를 기르시려면\n 『초코보 룸』이라고 하는 방 같은 게\n 필요합니다」{NEW}\n「하나 빌리시는 데\n 10000길을 받고 있습니다.\n 지금은 『초코보 룸』을 6개까지\n 빌려 드릴 수 있지요」{NEW}\n「이걸 빌리시면\n 손님께서 잡으신 초코보를\n 바깥 울타리 안에 임시로\n 4마리까지 맡아 드립니다」{NEW}\n「나중에 손님께서 골라서\n 『초코보 룸』에 넣으시면 됩니다」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 28,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 9B 71 FB A3 65 75 73 8B 75 41 E7 3F B0 60 A2 52 09 69 B1 67 FA 6E 01 8D 8B FB 18 FB 0F 7F 5F 6D 73 E7 3F 85 7B 0B FA 00 FC BE 67 73 89 7D 57 65 DE E8 DD 5D 61 87 9B 34 63 71 FD 28 57 59 8B 7B 75 E7 3F 34 33 33 33 33 0C 8A 6D 5F 1F 6D 65 71 89 7D 59 3E E7 3F 5F 1F 6D 7D B0 60 A2 52 09 69 B1 41 39 63 7D 25 E7 3F 71 FD 17 FB 22 75 71 FD 28 57 25 4D 7D 59 DE E8 DD 53 61 87 3D 71 FE 91 89 6D 5F 1F 4D 7D 59 67 E7 3F 71 FD 17 FB 22 0B FE 48 7D 6F 75 73 87 8D 7D 57 5F E7 3F 60 A2 52 08 9B FA 5D FA AB FB 75 75 FB 9A 7B 54 4E 7B FB 9F 75 E7 3F 37 FE B5 7D 25 71 6B 19 4B 89 6D 5F 57 7D 57 65 DE E8 DD FA 88 FC 30 3D 71 FD 17 FB 22 0B B0 60 A2 52 09 69 B1 75 E7 3F FC 04 99 25 3D 71 FB 0A 8D 75 73 8B FC 32 75 73 89 7D 59 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「초코보를 기르시려면",
+          " 『초코보 룸』이라고 하는 방 같은 게",
+          " 필요합니다」",
+          "「하나 빌리시는 데",
+          " 10000길을 받고 있습니다.",
+          " 지금은 『초코보 룸』을 6개까지",
+          " 빌려 드릴 수 있지요」",
+          "「이걸 빌리시면",
+          " 손님께서 잡으신 초코보를",
+          " 바깥 울타리 안에 임시로",
+          " 4마리까지 맡아 드립니다」",
+          "「나중에 손님께서 골라서",
+          " 『초코보 룸』에 넣으시면 됩니다」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D2": {
+      "japanese": "グリン\n「チョコボをお育てになるには\n 『チョコぼう』と呼ばれる部屋みたいな\n ものが必要となりまして」{NEW}\n「そちらを1つお貸しするのに\n 10000ギルいただいております。\n ただいま『チョコぼう』は6つまで\n お客様にお貸しできます」{NEW}\n「こちら、お借りいただきますと\n お客様が捕まえになられました\n チョコボを一時的に外のサクの中に\n 4匹までおあずかりいたしまして」{NEW}\n「後日、お客様が『チョコぼう』に\n 選んで、お入れになる形になります」",
+      "baseline": "그린\n「초코보를 기르시려면\n 『초코보 룸』이라고 하는 방 같은 게\n 필요합니다」{NEW}\n「하나 빌리시는 데\n 10000길을 받고 있습니다.\n 지금은 『초코보 룸』을 6개까지\n 빌려 드릴 수 있지요」{NEW}\n「이걸 빌리시면\n 손님께서 잡으신 초코보를\n 바깥 울타리 안에 임시로\n 4마리까지 맡아 드립니다」{NEW}\n「나중에 손님께서 골라서\n 『초코보 룸』에 넣으시면 됩니다」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 28,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 9B 71 FB A3 65 75 73 8B 75 41 E7 3F B0 60 A2 52 09 69 B1 67 FA 6E 01 8D 8B FB 18 FB 0F 7F 5F 6D 73 E7 3F 85 7B 0B FA 00 FC BE 67 73 89 7D 57 65 DE E8 DD 5D 61 87 9B 34 63 71 FD 28 57 59 8B 7B 75 E7 3F 34 33 33 33 33 0C 8A 6D 5F 1F 6D 65 71 89 7D 59 3E E7 3F 5F 1F 6D 7D B0 60 A2 52 09 69 B1 41 39 63 7D 25 E7 3F 71 FD 17 FB 22 75 71 FD 28 57 25 4D 7D 59 DE E8 DD 53 61 87 3D 71 FE 91 89 6D 5F 1F 4D 7D 59 67 E7 3F 71 FD 17 FB 22 0B FE 48 7D 6F 75 73 87 8D 7D 57 5F E7 3F 60 A2 52 08 9B FA 5D FA AB FB 75 75 FB 9A 7B 54 4E 7B FB 9F 75 E7 3F 37 FE B5 7D 25 71 6B 19 4B 89 6D 5F 57 7D 57 65 DE E8 DD FA 88 FC 30 3D 71 FD 17 FB 22 0B B0 60 A2 52 09 69 B1 75 E7 3F FC 04 99 25 3D 71 FB 0A 8D 75 73 8B FC 32 75 73 89 7D 59 DE",
+        "patched_hex": "24 0C E7 DD DB 9F 67 0D E4 71 97 B0 70 59 E7 3F FD C8 FC 2E 6D FD C9 8E E4 2C 88 31 E4 FB 20 17 8A E7 3F 1B E4 FC 8A 85 A5 9B 85 DE E8 DD 24 E4 1A E4 A6 FC C0 E4 FB 41 70 02 88 31 44 E7 3F 34 33 33 33 33 E4 FA 31 E4 FB 1C 1E E4 91 FC 66 32 79 3E E7 3F 9B 25 E4 FC 9B FB CE FD C8 FC 2E 6D FD C9 31 E4 39 FC C0 27 9B E7 3F FB 5A FA 63 FA 37 E4 FB 41 70 02 FA BD E4 BB E4 91 FC 66 32 79 DE E8 DD 6C 1A 3D FB 41 70 9A 77 79 59 E7 3F FB 5A FA 63 6C E4 FB CB 0B 77 E7 3F DB 9F 67 0D E4 90 B0 65 0B 8E E4 FB 1A 7B E4 FB B3 A2 88 6E E7 3F 37 5A 88 27 9B E4 FA C8 FA 0F 49 78 E4 BB E4 91 0B FB 06 DE E8 DD 28 FA C4 6E 3D FB 5A FA 63 6C FD C8 FC 2E 6D FD C9 6E E7 3F FB 50 FC 5C A5 82 3D FD 2B 0B 78 E4 BB E4 91 FC 66 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「초코보를 기르시려면",
+          " 『초코보 룸』이라고 하는 방 같은 게",
+          " 필요합니다」",
+          "「하나 빌리시는 데",
+          " 10000길을 받고 있습니다.",
+          " 지금은 『초코보 룸』을 6개까지",
+          " 빌려 드릴 수 있지요」",
+          "「이걸 빌리시면",
+          " 손님께서 잡으신 초코보를",
+          " 바깥 울타리 안에 임시로",
+          " 4마리까지 맡아 드립니다」",
+          "「나중에 손님께서 골라서",
+          " 『초코보 룸』에 넣으시면 됩니다」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "028-D3": {
+      "japanese": "グリン\n「チョコボをお育てになるには\n 『チョコぼう』と呼ばれる部屋みたいな\n ものが必要となりまして」{NEW}\n「そちらを1つお貸しするのに\n 10000ギルいただいております。\n ただいま『チョコぼう』は6つまで\n お客様にお貸しできます」{NEW}\n「こちら、お借りいただきますと\n お客様が捕まえになられました\n チョコボを一時的に外のサクの中に\n 4匹までおあずかりいたしまして」{NEW}\n「後日、お客様が『チョコぼう』に\n 選んで、お入れになる形になります」",
+      "baseline": "그린\n「초코보를 기르시려면\n 『초코보 룸』이라고 하는 방 같은 게\n 필요합니다」{NEW}\n「하나 빌리시는 데\n 10000길을 받고 있습니다.\n 지금은 『초코보 룸』을 6개까지\n 빌려 드릴 수 있지요」{NEW}\n「이걸 빌리시면\n 손님께서 잡으신 초코보를\n 바깥 울타리 안에 임시로\n 4마리까지 맡아 드립니다」{NEW}\n「나중에 손님께서 골라서\n 『초코보 룸』에 넣으시면 됩니다」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 28,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 9B 71 FB A3 65 75 73 8B 75 41 E7 3F B0 60 A2 52 09 69 B1 67 FA 6E 01 8D 8B FB 18 FB 0F 7F 5F 6D 73 E7 3F 85 7B 0B FA 00 FC BE 67 73 89 7D 57 65 DE E8 DD 5D 61 87 9B 34 63 71 FD 28 57 59 8B 7B 75 E7 3F 34 33 33 33 33 0C 8A 6D 5F 1F 6D 65 71 89 7D 59 3E E7 3F 5F 1F 6D 7D B0 60 A2 52 09 69 B1 41 39 63 7D 25 E7 3F 71 FD 17 FB 22 75 71 FD 28 57 25 4D 7D 59 DE E8 DD 53 61 87 3D 71 FE 91 89 6D 5F 1F 4D 7D 59 67 E7 3F 71 FD 17 FB 22 0B FE 48 7D 6F 75 73 87 8D 7D 57 5F E7 3F 60 A2 52 08 9B FA 5D FA AB FB 75 75 FB 9A 7B 54 4E 7B FB 9F 75 E7 3F 37 FE B5 7D 25 71 6B 19 4B 89 6D 5F 57 7D 57 65 DE E8 DD FA 88 FC 30 3D 71 FD 17 FB 22 0B B0 60 A2 52 09 69 B1 75 E7 3F FC 04 99 25 3D 71 FB 0A 8D 75 73 8B FC 32 75 73 89 7D 59 DE",
+        "patched_hex": "24 0C E7 DD DB 9F 67 0D E4 71 97 B0 70 59 E7 3F FD C8 FC 2E 6D FD C9 8E E4 2C 88 31 E4 FB 20 17 8A E7 3F 1B E4 FC 8A 85 A5 9B 85 DE E8 DD 24 E4 1A E4 A6 FC C0 E4 FB 41 70 02 88 31 44 E7 3F 34 33 33 33 33 E4 FA 31 E4 FB 1C 1E E4 91 FC 66 32 79 3E E7 3F 9B 25 E4 FC 9B FB CE FD C8 FC 2E 6D FD C9 31 E4 39 FC C0 27 9B E7 3F FB 5A FA 63 FA 37 E4 FB 41 70 02 FA BD E4 BB E4 91 FC 66 32 79 DE E8 DD 6C 1A 3D FB 41 70 9A 77 79 59 E7 3F FB 5A FA 63 6C E4 FB CB 0B 77 E7 3F DB 9F 67 0D E4 90 B0 65 0B 8E E4 FB 1A 7B E4 FB B3 A2 88 6E E7 3F 37 5A 88 27 9B E4 FA C8 FA 0F 49 78 E4 BB E4 91 0B FB 06 DE E8 DD 28 FA C4 6E 3D FB 5A FA 63 6C FD C8 FC 2E 6D FD C9 6E E7 3F FB 50 FC 5C A5 82 3D FD 2B 0B 78 E4 BB E4 91 FC 66 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「초코보를 기르시려면",
+          " 『초코보 룸』이라고 하는 방 같은 게",
+          " 필요합니다」",
+          "「하나 빌리시는 데",
+          " 10000길을 받고 있습니다.",
+          " 지금은 『초코보 룸』을 6개까지",
+          " 빌려 드릴 수 있지요」",
+          "「이걸 빌리시면",
+          " 손님께서 잡으신 초코보를",
+          " 바깥 울타리 안에 임시로",
+          " 4마리까지 맡아 드립니다」",
+          "「나중에 손님께서 골라서",
+          " 『초코보 룸』에 넣으시면 됩니다」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "029-D1": {
+      "japanese": "グリン\n「『チョコぼう』は、お1つ\n 10000ギルになりますが?」{NEW}\n    貸して\n    いらない",
+      "baseline": "그린\n「『초코보 룸』은, 하나에\n 10000길입니다만?」{NEW}\n    빌려 줘\n    필요 없어",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 29,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD B0 60 A2 52 09 69 B1 41 3D 71 34 63 E7 3F 34 33 33 33 33 0C 8A 75 73 89 7D 59 0B AF DE E8 3F 3F 3F 3F FD 28 57 65 E7 3F 3F 3F 3F 6D 87 73 6D",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「『초코보 룸』은, 하나에",
+          " 10000길입니다만?」",
+          "    빌려 줘",
+          "    필요 없어"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D1": {
+      "japanese": "グリン\n「こちらも、6つ以上お貸しする\n よゆうがありませんので…」",
+      "baseline": "그린\n「저희도, 6개 넘게 빌려 드릴\n 여유는 없어서요…」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 30,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 53 61 87 85 3D 39 63 FB 99 FB 2B 71 FD 28 57 59 8B E7 3F 95 93 69 0B 6B 89 7D 5B 99 7B 25 D2 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「저희도, 6개 넘게 빌려 드릴",
+          " 여유는 없어서요…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D1": {
+      "japanese": "グリン\n「ありがとうございます」{NEW}\n「世話の方は、向かって一番右の建物\n チョコボ小屋におります孫が\n やっておりますので\n そちらに、お申し付け下さい」",
+      "baseline": "그린\n「감사합니다」{NEW}\n「돌보는 일은, 정면에서 맨 오른쪽 건물의\n 초코보 오두막에 있는 손자가\n 맡고 있으니\n 그쪽에 말씀해 주십시오」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 31,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 6B 89 0B 67 69 13 15 6D 7D 59 DE E8 DD FA 58 FC 9B 7B FA 7D 41 3D FD 33 4B 9D 65 FA 5D FC 05 FA A8 7B FD 25 FA 73 E7 3F 60 A2 52 08 FB 7E FB 0F 75 71 89 7D 59 FE 00 0B E7 3F 91 9D 65 71 89 7D 59 7B 25 E7 3F 5D 61 87 75 3D 71 FD 37 57 FA 78 51 FB 08 55 6D DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「감사합니다」",
+          "「돌보는 일은, 정면에서 맨 오른쪽 건물의",
+          " 초코보 오두막에 있는 손자가",
+          " 맡고 있으니",
+          " 그쪽에 말씀해 주십시오」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1676,
+            "id": 0,
+            "before": [
+              43,
+              0,
+              218,
+              73
+            ],
+            "after": [
+              244,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "032-D1": {
+      "japanese": "グリン\n「人から聞いた話なんですがね\n この世界のどこかに\n チョコボせんにんなんて呼ばれてる人が」{NEW}\n「いるらしいんですわ。\n なんでも、その、せんにんは\n すんごいチョコボの育て方を知っている\n とかいないとか」{NEW}\n「まぁ、本当にいるのなら\n 私も会ってみたいものですな」",
+      "baseline": "그린\n「어디서 들은 얘깁니다만\n 이 세상 어딘가에\n 초코보 선인이라고 불리는 사람이」{NEW}\n「있다고 하더군요.\n 뭐, 그, 선인은\n 엄청난 초코보를 기르는 법을 안다나\n 모른다나 합니다」{NEW}\n「뭐, 정말 있는 분이라면\n 저도 한번 만나보고 싶군요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 32,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD FB 91 4B 87 FC 86 6D 5F FC 9B 73 99 25 59 0B 79 E7 3F 53 7B FA 58 FC 7A 7B 27 53 4B 75 E7 3F 60 A2 52 08 5B 99 75 99 73 99 65 FA 6E 01 8D 65 8B FB 91 0B DE E8 DD 6D 8B 87 57 6D 99 25 59 97 3E E7 3F 73 99 25 85 3D 5D 7B 3D 5B 99 75 99 41 E7 3F 59 99 13 6D 60 A2 52 08 7B FB A3 65 FA 7D 9B FC 85 9D 65 6D 8B E7 3F 67 4B 6D 73 6D 67 4B DE E8 DD 7D A5 3D FB AA FB 95 75 6D 8B 7B 73 87 E7 3F FC B5 85 FB 03 9D 65 7F 5F 6D 85 7B 25 59 73 DE",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「어디서 들은 얘깁니다만",
+          " 이 세상 어딘가에",
+          " 초코보 선인이라고 불리는 사람이」",
+          "「있다고 하더군요.",
+          " 뭐, 그, 선인은",
+          " 엄청난 초코보를 기르는 법을 안다나",
+          " 모른다나 합니다」",
+          "「뭐, 정말 있는 분이라면",
+          " 저도 한번 만나보고 싶군요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D1": {
+      "japanese": "グリン\n「チョコボを育てるのに、お客様の手を\n わずらわす事はありません」{NEW}\n「普段の世話は\n こちらがしっかりやりますので」{NEW}\n「ただ、チョコボにあたえるエサは\n お客様がお買いになるかして\n 直接おあたえください」{NEW}\n「チョコボはそのエサによって\n 能力が大きく変わりますので\n ご自分で、お好きなようにエサを\n 選んでください」{NEW}\n「それから、オスとメスのチョコボは\n カップルにすることが出来まして\n カップルにしたチョコボに『実』を\n あたえますとタマゴが生まれます」{NEW}\n「タマゴから生まれた子チョコボは\n 大抵父と母の能力を引き継いだ\n チョコボになりますが」{NEW}\n「まれに、特異な能力を持った\n チョコボになることがあるようです。\n 私もほとんど見たことがないんですがね」",
+      "baseline": "그린\n「초코보를 기르는 일로, 손님께서\n 수고하실 필요는 없습니다」{NEW}\n「평소에 돌보는 일은\n 저희가 확실히 해 드리니까요」{NEW}\n「다만, 초코보에게 줄 먹이는\n 손님께서 사 오시든 해서\n 직접 주십시오」{NEW}\n「초코보는 먹이에 따라\n 능력이 크게 달라지니\n 손님께서, 원하시는 먹이를\n 직접 고르시면 됩니다」{NEW}\n「그리고, 수컷과 암컷 초코보의\n 짝을 지어 줄 수 있는데\n 짝을 지은 초코보에게 『열매』를\n 주시면 알이 생깁니다」{NEW}\n「알에서 태어나는 아기 초코보는\n 대개 아빠와 엄마의 능력을 물려받은\n 초코보가 됩니다만」{NEW}\n「드물게, 특별한 능력을 지닌\n 초코보가 될 때도 있는 듯합니다.\n 저도 거의 본 적이 없긴 합니다만」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "FRMIN.DAT",
+        "string_id": 33,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "0E 88 98 E7 DD 60 A2 52 08 9B FB A3 65 8B 7B 75 3D 71 FD 17 FB 22 7B FA 72 9B E7 3F 97 19 87 97 59 FB 2D 41 6B 89 7D 5B 99 DE E8 DD FD 3C FC 49 7B FA 58 FC 9B 41 E7 3F 53 61 87 0B 57 9D 4B 89 91 89 7D 59 7B 25 DE E8 DD 5F 1F 3D 60 A2 52 08 75 6B 5F 6F 8B 6E 54 41 E7 3F 71 FD 17 FB 22 0B 71 FD 45 6D 75 73 8B 4B 57 65 E7 3F FA 82 FD 8B 71 6B 5F 6F 4F 1F 55 6D DE E8 DD 60 A2 52 08 41 5D 7B 6E 54 75 95 9D 65 E7 3F FA A2 FA C5 0B FA 09 4D 4F FA 7A 97 89 7D 59 7B 25 E7 3F 13 FA 1F FA 81 25 3D 71 FC 94 4D 73 95 69 75 6E 54 9B E7 3F FC 04 99 25 4F 1F 55 6D DE E8 DD 5D 8D 4B 87 3D 70 58 67 82 58 7B 60 A2 52 08 41 E7 3F 4A 9C 2D 8A 75 59 8B 53 67 0B FA 6F FC 87 7D 57 65 E7 3F 4A 9C 2D 8A 75 57 5F 60 A2 52 08 75 B0 FA CB B1 9B E7 3F 6B 5F 6F 7D 59 67 5E 7C 12 0B FA 15 7D 8D 7D 59 DE E8 DD 5E 7C 12 4B 87 FA 15 7D 8D 5F FB 0D 60 A2 52 08 41 E7 3F FA 09 FE AD FB 48 67 FC AA 7B FA A2 FA C5 9B FC 33 4D FE 01 6D 1F E7 3F 60 A2 52 08 75 73 89 7D 59 0B DE E8 DD 7D 8D 75 3D FB B0 FB 44 73 FA A2 FA C5 9B FA 70 9D 5F E7 3F 60 A2 52 08 75 73 8B 53 67 0B 6B 8B 95 69 25 59 3E E7 3F FC B5 85 49 67 99 27 FB CF 5F 53 67 0B 73 6D 99 25 59 0B 79 DE",
+        "patched_hex": "00 00 00 E4",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "그린",
+          "「초코보를 기르는 일로, 손님께서",
+          " 수고하실 필요는 없습니다」",
+          "「평소에 돌보는 일은",
+          " 저희가 확실히 해 드리니까요」",
+          "「다만, 초코보에게 줄 먹이는",
+          " 손님께서 사 오시든 해서",
+          " 직접 주십시오」",
+          "「초코보는 먹이에 따라",
+          " 능력이 크게 달라지니",
+          " 손님께서, 원하시는 먹이를",
+          " 직접 고르시면 됩니다」",
+          "「그리고, 수컷과 암컷 초코보의",
+          " 짝을 지어 줄 수 있는데",
+          " 짝을 지은 초코보에게 『열매』를",
+          " 주시면 알이 생깁니다」",
+          "「알에서 태어나는 아기 초코보는",
+          " 대개 아빠와 엄마의 능력을 물려받은",
+          " 초코보가 됩니다만」",
+          "「드물게, 특별한 능력을 지닌",
+          " 초코보가 될 때도 있는 듯합니다.",
+          " 저도 거의 본 적이 없긴 합니다만」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

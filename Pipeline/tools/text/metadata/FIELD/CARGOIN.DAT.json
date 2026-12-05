@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ミッドガル発最終列車",
-      "baseline": "미드갈역발 막차",
+      "baseline": "미드가르발 막차",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "7E 9C 26 0A 8A FA 8D FB 39 FB DA FA 87 FB 52",
-        "patched_hex": "62 02 16 FB 9A 63 E4 FA C2 FC 13"
+        "patched_hex": "62 02 16 FB 9A 63 E4 FA C2 FC 13",
+        "rewrite_runs": [
+          "미드가르발 막차"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "ウェッジ\n「{CLOUD}さん\n こなかったっすね」",
-      "baseline": "웨지\n「{CLOUD}씨\n 오지 않았슴다…」",
+      "baseline": "웨지\n「{CLOUD} 씨가\n 안 왔네요」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 1,
@@ -37,7 +40,66 @@
           3
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD EA 55 99 E7 3F 53 73 4B 9D 5F 9D 59 79 DE",
-        "patched_hex": "FB B9 9B E7 DD EA FB 7E E7 3F 83 9B E4 7C 7E FB 6F 79 D2 DE"
+        "patched_hex": "FB B9 9B E7 DD EA FB 7E E7 3F 83 9B E4 7C 7E FB 6F 79 D2 DE",
+        "rewrite_runs": [
+          "웨지",
+          "「",
+          " 씨가",
+          " 안 왔네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2998,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              129,
+              57
+            ],
+            "after": [
+              130,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2998,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              129,
+              57
+            ],
+            "after": [
+              130,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2998,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              129,
+              57
+            ],
+            "after": [
+              130,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -51,12 +113,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "ビッグス\n「{CLOUD}……\n やられちまったのかな」",
-      "baseline": "빅스\n「{CLOUD}……\n 당해버린걸까」",
+      "baseline": "빅스\n「{CLOUD}……\n 당한 건가」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 2,
@@ -64,7 +126,13 @@
           1
         ],
         "japanese_hex": "02 9C 0E 58 E7 DD EA D2 D2 E7 3F 91 87 8D 61 7D 9D 5F 7B 4B 73 DE",
-        "patched_hex": "FB 40 58 E7 DD EA D2 D2 E7 3F 00 01 40 0C 1A 27 DE"
+        "patched_hex": "FB 40 58 E7 DD EA D2 D2 E7 3F 00 01 40 0C 1A 27 DE",
+        "rewrite_runs": [
+          "빅스",
+          "「",
+          "……",
+          " 당한 건가」"
+        ]
       },
       "parts": [
         "",
@@ -78,12 +146,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{BARRET}\n「ケッ……!!」{NEW}\n「あの野郎が金ももらわねえで\n いなくなるわけねえだろ!!」",
-      "baseline": "{BARRET}\n「큭……!!」{NEW}\n「그 녀석은 돈도 안받고\n 사라질 놈이 아냐!!」",
+      "baseline": "{BARRET}\n「쳇……!!」{NEW}\n「그 자식이 돈도 안 받고\n 사라질 리가 없잖아!!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 3,
@@ -91,7 +159,12 @@
           1
         ],
         "japanese_hex": "EB E7 DD 50 9C D2 D2 AE AE DE E8 DD 6B 7B FA C9 FD BD 0B FA 99 85 85 87 97 79 6F 25 E7 3F 6D 73 4F 73 8B 97 51 79 6F 1F 8F AE AE DE",
-        "patched_hex": "EB E7 DD FD AB D2 D2 AE AE DE E8 DD 24 E4 2F 5B 8A E4 BE 45 E4 8D FB 1C 1E E7 3F 6D A8 FC 0B E4 FA 55 6C E4 7A FB 3A AE AE DE"
+        "patched_hex": "EB E7 DD FD AB D2 D2 AE AE DE E8 DD 24 E4 2F 5B 8A E4 BE 45 E4 8D FB 1C 1E E7 3F 6D A8 FC 0B E4 FA 55 6C E4 7A FB 3A AE AE DE",
+        "rewrite_runs": [
+          "「쳇……!!」",
+          "「그 자식이 돈도 안 받고",
+          " 사라질 리가 없잖아!!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -103,7 +176,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
@@ -116,7 +189,12 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD EA D2 D2 DE",
-        "patched_hex": "56 B0 E7 DD EA D2 D2 DE"
+        "patched_hex": "56 B0 E7 DD EA D2 D2 DE",
+        "rewrite_runs": [
+          "제시",
+          "「",
+          "……」"
+        ]
       },
       "parts": [
         "",
@@ -128,12 +206,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
       "japanese": "「チッ!!\n おまえらがもうすこし\n たよりになりゃよ……」{NEW}\n「あんな野郎、やとわねえでも\n いいんだがな…」",
-      "baseline": "「쳇!!\n 너희들이 좀 더\n 믿음직했다면……」{NEW}\n「그딴 녀석,고용하지\n 않아도 됐었는데…」",
+      "baseline": "「쳇!!\n 너희가 조금만 더\n 믿음직했으면……」{NEW}\n「저런 자식까지\n 고용할 일도 없었지…」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 7,
@@ -141,7 +219,14 @@
           1
         ],
         "japanese_hex": "DD 60 9C AE AE E7 3F 71 7D 6F 87 0B 85 69 59 53 57 E7 3F 5F 95 89 75 73 89 9F 95 D2 D2 DE E8 DD 6B 99 73 FA C9 FD BD 3D 91 67 97 79 6F 25 85 E7 3F 6D 6D 99 1F 0B 73 D2 DE",
-        "patched_hex": "DD FD A0 AE AE E7 3F 2D FC B6 4B 6C E4 FB DE E4 55 E7 3F FB 16 8C 9C 0E 79 59 D2 D2 DE E8 DD 24 FC C9 E4 2F 5B 3D 1E FB B1 A5 9B E7 3F 7C 7A 45 E4 FA 75 81 31 44 D2 DE"
+        "patched_hex": "DD FD A0 AE AE E7 3F 2D FC B6 4B 6C E4 FB DE E4 55 E7 3F FB 16 8C 9C 0E 79 59 D2 D2 DE E8 DD 24 FC C9 E4 2F 5B 3D 1E FB B1 A5 9B E7 3F 7C 7A 45 E4 FA 75 81 31 44 D2 DE",
+        "rewrite_runs": [
+          "「쳇!!",
+          " 너희가 조금만 더",
+          " 믿음직했으면……」",
+          "「저런 자식까지",
+          " 고용할 일도 없었지…」"
+        ]
       },
       "parts": [
         "",
@@ -157,12 +242,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D1": {
       "japanese": "ウェッジ\n「あ、{BARRET}さん\n 俺たちの給料……」",
-      "baseline": "웨지\n「아,{BARRET}씨\n 우리들의 보수는……」",
+      "baseline": "웨지\n「아, {BARRET} 씨.\n 저희 보수는……」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 8,
@@ -170,7 +255,32 @@
           1
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD 6B 3D EB 55 99 E7 3F FC B1 5F 61 7B FE 03 FB 29 D2 D2 DE",
-        "patched_hex": "FB B9 9B E7 DD 7A 3D EB FB 7E E7 3F 68 88 4B 7B E4 67 BB 31 D2 D2 DE"
+        "patched_hex": "FB B9 9B E7 DD 7A 3D EB FB 7E E7 3F 68 88 4B 7B E4 67 BB 31 D2 D2 DE",
+        "rewrite_runs": [
+          "웨지",
+          "「아, ",
+          " 씨.",
+          " 저희 보수는……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3039,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              152,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -184,12 +294,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D1": {
       "japanese": "「や、なんでもないっす…」",
-      "baseline": "「아, 아무것도 아님다…」",
+      "baseline": "「아뇨, 아무것도요…」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 9,
@@ -197,7 +307,10 @@
           1
         ],
         "japanese_hex": "DD 91 3D 73 99 25 85 73 6D 9D 59 D2 DE",
-        "patched_hex": "DD 7A 3D E4 7A 80 1F 45 E4 7A FA 63 79 D2 DE"
+        "patched_hex": "DD 7A 3D E4 7A 80 1F 45 E4 7A FA 63 79 D2 DE",
+        "rewrite_runs": [
+          "「아뇨, 아무것도요…」"
+        ]
       },
       "parts": [
         "",
@@ -205,12 +318,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "アバランチの面々\n「ふっ〜〜……」",
-      "baseline": "모두\n「후우〜……」",
+      "baseline": "아발란치 일행\n「후우~~……」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 10,
@@ -220,7 +333,11 @@
           3
         ],
         "japanese_hex": "6A 00 86 98 60 7B FA 4A FB 74 E7 DD 45 9D D1 D1 D2 D2 DE",
-        "patched_hex": "5E 49 E7 DD FC A9 68 D1 D2 D2 DE"
+        "patched_hex": "5E 49 E7 DD FC A9 68 D1 D2 D2 DE",
+        "rewrite_runs": [
+          "아발란치 일행",
+          "「후우~~……」"
+        ]
       },
       "parts": [
         "",
@@ -230,7 +347,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
@@ -245,7 +362,12 @@
           3
         ],
         "japanese_hex": "02 9C 0E 58 E7 DD EA AE AE DE",
-        "patched_hex": "FB 40 58 E7 DD EA AE AE DE"
+        "patched_hex": "FB 40 58 E7 DD EA AE AE DE",
+        "rewrite_runs": [
+          "빅스",
+          "「",
+          "!!」"
+        ]
       },
       "parts": [
         "",
@@ -257,12 +379,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "ウェッジ\n「{CLOUD}さんっ!」",
-      "baseline": "웨지\n「{CLOUD}씨!」",
+      "baseline": "웨지\n「{CLOUD} 씨!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 12,
@@ -272,7 +394,12 @@
           3
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD EA 55 99 9D AE DE",
-        "patched_hex": "FB B9 9B E7 DD EA FB 7E AE DE"
+        "patched_hex": "FB B9 9B E7 DD EA FB 7E AE DE",
+        "rewrite_runs": [
+          "웨지",
+          "「",
+          " 씨!」"
+        ]
       },
       "parts": [
         "",
@@ -284,7 +411,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -299,7 +426,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC A6 FC A9 7B FA AB FB 1D 75 E7 3F FB 83 8D 5F 95 69 1F DE",
-        "patched_hex": "EA E7 DD FA 76 74 E4 B0 15 6E E7 3F FD 34 8A E4 1F E4 17 23 DE"
+        "patched_hex": "EA E7 DD FA 76 74 E4 B0 15 6E E7 3F FD 34 8A E4 1F E4 17 23 DE",
+        "rewrite_runs": [
+          "「약속 시간에",
+          " 늦은 것 같군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1995,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              105,
+              57
+            ],
+            "after": [
+              107,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1995,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              105,
+              57
+            ],
+            "after": [
+              107,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1995,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              105,
+              57
+            ],
+            "after": [
+              107,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -309,12 +493,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D1": {
       "japanese": "{BARRET}\n「おい! 遅刻野郎!!」{NEW}\n「ずいぶん派手な\n おでましじゃねぇか」",
-      "baseline": "{BARRET}\n「어이! 지각쟁이!!」{NEW}\n「꽤나 화려한\n 등장인데?」",
+      "baseline": "{BARRET}\n「이봐! 지각쟁이!!」{NEW}\n「등장 한번\n 요란하구만」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 14,
@@ -322,7 +506,12 @@
           1
         ],
         "japanese_hex": "EB E7 DD 71 6D AE 3F FB 83 FE CF FA C9 FD BD AE AE DE E8 DD 19 6D 05 99 FD 6B FA 72 73 E7 3F 71 25 7D 57 17 9F 79 AB 4B DE",
-        "patched_hex": "EB E7 DD 09 6C AE E4 9B 14 FB D0 6C AE AE DE E8 DD FD 15 28 E4 AC 70 A6 E7 3F FA 81 93 8F 44 AF DE"
+        "patched_hex": "EB E7 DD 09 6C AE E4 9B 14 FB D0 6C AE AE DE E8 DD FD 15 28 E4 AC 70 A6 E7 3F FA 81 93 8F 44 AF DE",
+        "rewrite_runs": [
+          "「이봐! 지각쟁이!!」",
+          "「등장 한번",
+          " 요란하구만」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -334,12 +523,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D1": {
       "japanese": "{CLOUD}\n「そうでもない。\n ふつうだ」",
-      "baseline": "{CLOUD}\n「그렇지도 않아.\n 보통이지」",
+      "baseline": "{CLOUD}\n「별거 아냐.\n 평소대로지」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 15,
@@ -347,7 +536,11 @@
           1
         ],
         "japanese_hex": "EA E7 DD 5D 69 25 85 73 6D 3E E7 3F 45 63 69 1F DE",
-        "patched_hex": "EA E7 DD 24 53 9B 45 E4 7C 7A 3E E7 3F 67 FC 69 6C 9B DE"
+        "patched_hex": "EA E7 DD 24 53 9B 45 E4 7C 7A 3E E7 3F 67 FC 69 6C 9B DE",
+        "rewrite_runs": [
+          "「별거 아냐.",
+          " 평소대로지」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -357,12 +550,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{CLOUD}\n「ほう……?\n 心配してくれたのか」",
-      "baseline": "{CLOUD}\n「호오…?\n 걱정해준 건가」",
+      "baseline": "{CLOUD}\n「호오……?\n 걱정해 줬어?」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 17,
@@ -372,7 +565,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 49 69 D2 D2 AF E7 3F FC 11 FC 99 57 65 4F 8D 5F 7B 4B DE",
-        "patched_hex": "EA E7 DD AB 83 D2 AF E7 3F FA 0A 96 01 FB E4 E4 19 13 DE"
+        "patched_hex": "EA E7 DD AB 83 D2 AF E7 3F FA 0A 96 01 FB E4 E4 19 13 DE",
+        "rewrite_runs": [
+          "「호오……?",
+          " 걱정해 줬어?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -382,12 +579,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D1": {
       "japanese": "{BARRET}\n「なにっ!!」{NEW}\n「チッ……{PAUSE}遅刻のぶんは\n 報酬からひくからな」",
-      "baseline": "{BARRET}\n「뭐라고!?」{NEW}\n「쳇……{PAUSE}지각한 만큼\n 보수가 줄어들 줄 알아!」",
+      "baseline": "{BARRET}\n「뭐라고!!」{NEW}\n「쳇……{PAUSE}지각한 만큼\n 보수에서 깎을 테니까!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 18,
@@ -395,7 +592,13 @@
           1
         ],
         "japanese_hex": "EB E7 DD 73 75 9D AE AE DE E8 DD 60 9C D2 D2 FE DC FB 83 FE CF 7B 05 99 41 E7 3F FB D0 FD 64 4B 87 43 4F 4B 87 73 DE",
-        "patched_hex": "EB E7 DD 61 A8 1E AE AF DE E8 DD FD A0 D2 D2 FE DC 9B 14 A6 E4 5C FD AC E7 3F 67 BB 13 E4 FB E5 09 4B E4 FB E5 E4 E1 7A AE DE"
+        "patched_hex": "EB E7 DD 61 A8 1E AE AF DE E8 DD FD A0 D2 D2 FE DC 9B 14 A6 E4 5C FD AC E7 3F 67 BB 13 E4 FB E5 09 4B E4 FB E5 E4 E1 7A AE DE",
+        "rewrite_runs": [
+          "「뭐라고!!」",
+          "「쳇……",
+          "지각한 만큼",
+          " 보수에서 깎을 테니까!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -409,12 +612,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D1": {
       "japanese": "{BARRET}\n「おい、おめえら!」{NEW}\n「場所変えるぞ。\n ついてこい!」",
-      "baseline": "{BARRET}\n「어이! 너희들!」{NEW}\n「장소를 바꾼다.\n 따라와!」",
+      "baseline": "{BARRET}\n「이봐, 너희들!」{NEW}\n「자리를 옮긴다.\n 따라와!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 19,
@@ -422,7 +625,12 @@
           1
         ],
         "japanese_hex": "EB E7 DD 71 6D 3D 71 83 6F 87 AE DE E8 DD FB 1A FB 1B FA 7A 6F 8B 1D 3E E7 3F 63 6D 65 53 6D AE DE",
-        "patched_hex": "EB E7 DD 09 6C AE E4 2D FC B6 4B AE DE E8 DD 93 73 0D E4 A7 FD 18 79 3E E7 3F FA 85 A8 84 AE DE"
+        "patched_hex": "EB E7 DD 09 6C AE E4 2D FC B6 4B AE DE E8 DD 93 73 0D E4 A7 FD 18 79 3E E7 3F FA 85 A8 84 AE DE",
+        "rewrite_runs": [
+          "「이봐, 너희들!」",
+          "「자리를 옮긴다.",
+          " 따라와!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -434,12 +642,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D1": {
       "japanese": "ウェッジ\n「あっ、{CLOUD}さん!!\n おつかれっす!」",
-      "baseline": "웨지\n「앗,{CLOUD}씨!!\n 수고하셨슴다!」",
+      "baseline": "웨지\n「아, {CLOUD} 씨!!\n 수고하셨어요!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 20,
@@ -447,7 +655,13 @@
           1
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD 6B 9D 3D EA 55 99 AE AE E7 3F 71 63 4B 8D 9D 59 AE DE",
-        "patched_hex": "FB B9 9B E7 DD FB 84 3D EA FB 7E AE AE E7 3F BB 1E A5 FC 2C FB 6F 79 AE DE"
+        "patched_hex": "FB B9 9B E7 DD FB 84 3D EA FB 7E AE AE E7 3F BB 1E A5 FC 2C FB 6F 79 AE DE",
+        "rewrite_runs": [
+          "웨지",
+          "「아, ",
+          " 씨!!",
+          " 수고하셨어요!」"
+        ]
       },
       "parts": [
         "",
@@ -461,7 +675,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D1": {
@@ -474,7 +688,13 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 91 1F AE 3F EA AE AE E7 3F FC D0 3D 7D 9D 4F 8F D2 D2 DE",
-        "patched_hex": "56 B0 E7 DD 09 FA CE AE E4 EA AE AE E7 3F FB 92 FA 26 6C E4 FB 4B 27 FA C9 AA D2 D2 DE"
+        "patched_hex": "56 B0 E7 DD 09 FA CE AE E4 EA AE AE E7 3F FB 92 FA 26 6C E4 FB 4B 27 FA C9 AA D2 D2 DE",
+        "rewrite_runs": [
+          "제시",
+          "「어머! ",
+          "!!",
+          " 얼굴이 새까맣네……」"
+        ]
       },
       "parts": [
         "",
@@ -488,7 +708,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D1": {
@@ -501,7 +721,11 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 41 6D 3D 25 4D 6B 0B 89 AE DE",
-        "patched_hex": "56 B0 E7 DD 92 3D E4 FA 75 79 AE DE"
+        "patched_hex": "56 B0 E7 DD 92 3D E4 FA 75 79 AE DE",
+        "rewrite_runs": [
+          "제시",
+          "「자, 됐다!」"
+        ]
       },
       "parts": [
         "",
@@ -511,12 +735,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D1": {
       "japanese": "ジェシー\n「ね、魔晄炉で助けてくれて\n ありがとう!」",
-      "baseline": "제시\n「저기,마황로에서\n 도와줘서 고마워」",
+      "baseline": "제시\n「있잖아, 마황로에서\n 구해 줘서 고마워!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 25,
@@ -524,7 +748,12 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 79 3D FA 69 FA 2B FB A7 25 FC BD 51 65 4F 8D 65 E7 3F 6B 89 0B 67 69 AE DE",
-        "patched_hex": "56 B0 E7 DD 94 71 3D 5A FC A5 8E 6E 54 E7 3F 45 84 FC 02 54 E4 1E 5A FB B7 DE"
+        "patched_hex": "56 B0 E7 DD 94 71 3D 5A FC A5 8E 6E 54 E7 3F 45 84 FC 02 54 E4 1E 5A FB B7 DE",
+        "rewrite_runs": [
+          "제시",
+          "「있잖아, 마황로에서",
+          " 구해 줘서 고마워!」"
+        ]
       },
       "parts": [
         "",
@@ -536,12 +765,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "{CLOUD}\n「ああ……」\n    気にするな\n    礼なんかやめてくれ",
-      "baseline": "{CLOUD}\n「아아……」\n    신경쓰지마\n    감사따윈 관둬",
+      "baseline": "{CLOUD}\n「그래……」\n    신경 쓰지 마\n    고맙단 말은 됐어",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 26,
@@ -551,7 +780,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 6B D2 D2 DE E7 3F 3F 3F 3F FA 3A 75 59 8B 73 E7 3F 3F 3F 3F FC A8 73 99 4B 91 83 65 4F 8D",
-        "patched_hex": "EA E7 DD 7A 7A D2 D2 DE E7 3F 3F 3F 3F 77 FA 15 FB 7B 9B 5A E7 3F 3F 3F 3F FA 01 6D FA 85 FC D1 E4 21 FA 7B"
+        "patched_hex": "EA E7 DD 7A 7A D2 D2 DE E7 3F 3F 3F 3F 77 FA 15 FB 7B 9B 5A E7 3F 3F 3F 3F FA 01 6D FA 85 FC D1 E4 21 FA 7B",
+        "rewrite_runs": [
+          "「그래……」",
+          "    신경 쓰지 마",
+          "    고맙단 말은 됐어"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -563,12 +797,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027-D1": {
       "japanese": "{CLOUD}\n「気にするな。\n 当然のことをしたまでさ」",
-      "baseline": "{CLOUD}\n「신경쓰지마.\n 당연한걸 했을뿐이다」",
+      "baseline": "{CLOUD}\n「신경 쓰지 마.\n 당연한 일을 했을 뿐이야」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 27,
@@ -576,7 +810,30 @@
           1
         ],
         "japanese_hex": "EA E7 DD FA 3A 75 59 8B 73 3E E7 3F FB 95 FC 92 7B 53 67 9B 57 5F 7D 25 55 DE",
-        "patched_hex": "EA E7 DD 77 FA 15 FB 7B 9B 5A 3E E7 3F 00 CB A6 1A E4 0E 8B FD 66 6C 79 DE"
+        "patched_hex": "EA E7 DD 77 FA 15 FB 7B 9B 5A 3E E7 3F 00 CB A6 1A E4 0E 8B FD 66 6C 79 DE",
+        "rewrite_runs": [
+          "「신경 쓰지 마.",
+          " 당연한 일을 했을 뿐이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2102,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              151,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -586,12 +843,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028-D1": {
       "japanese": "{CLOUD}\n「感謝などされても困る。\n これも仕事のうちだからな」",
-      "baseline": "{CLOUD}\n「감사해봤자 곤란해.\n 이것도 일중 하나니까」",
+      "baseline": "{CLOUD}\n「고맙다는 말은 됐어.\n 이것도 내가 맡은 일이니까」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 28,
@@ -599,7 +856,30 @@
           1
         ],
         "japanese_hex": "EA E7 DD FC 9F FE 78 73 27 55 8D 65 85 FD 12 8B 3E E7 3F 53 8D 85 FC 88 FB 2D 7B 69 61 1F 4B 87 73 DE",
-        "patched_hex": "EA E7 DD FA 01 6D 01 FD 53 92 E4 FA 19 C2 01 3E E7 3F 6C 1F 45 E4 90 FA C4 E4 A5 28 32 27 DE"
+        "patched_hex": "EA E7 DD FA 01 6D 01 FD 53 92 E4 FA 19 C2 01 3E E7 3F 6C 1F 45 E4 90 FA C4 E4 A5 28 32 27 DE",
+        "rewrite_runs": [
+          "「고맙다는 말은 됐어.",
+          " 이것도 내가 맡은 일이니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2158,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -609,12 +889,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "ビッグス\n「{CLOUD}……\n やられちまったのかな」",
-      "baseline": "빅스\n「{CLOUD}……\n 당해롱린걸까」",
+      "baseline": "빅스\n「{CLOUD}……\n 당한 건가」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 2,
@@ -623,7 +903,13 @@
           3
         ],
         "japanese_hex": "02 9C 0E 58 E7 DD EA D2 D2 E7 3F 91 87 8D 61 7D 9D 5F 7B 4B 73 DE",
-        "patched_hex": "FB 40 58 E7 DD EA D2 D2 E7 3F 00 01 64 0C 1A 27 DE"
+        "patched_hex": "FB 40 58 E7 DD EA D2 D2 E7 3F 00 01 64 0C 1A 27 DE",
+        "rewrite_runs": [
+          "빅스",
+          "「",
+          "……",
+          " 당한 건가」"
+        ]
       },
       "parts": [
         "",
@@ -637,12 +923,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{BARRET}\n「ケッ……!!」{NEW}\n「あの野郎が金ももらわねえで\n いなくなるわけねえだろ!!」",
-      "baseline": "{BARRET}\n「큭……!!」{NEW}\n「그 녀말은 E도 안받고\n 사라질 놈로 아불!!」",
+      "baseline": "{BARRET}\n「쳇……!!」{NEW}\n「그 자식이 돈도 안 받고\n 사라질 리가 없잖아!!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 3,
@@ -651,7 +937,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD 50 9C D2 D2 AE AE DE E8 DD 6B 7B FA C9 FD BD 0B FA 99 85 85 87 97 79 6F 25 E7 3F 6D 73 4F 73 8B 97 51 79 6F 1F 8F AE AE DE",
-        "patched_hex": "EB E7 DD FD AB D2 D2 AE AE DE E8 DD 24 E4 2F 26 8A E4 B8 45 E4 8D FB 1C 1E E7 3F 6D A8 FC 0B E4 FA 55 8E E4 7A 2C AE AE DE"
+        "patched_hex": "EB E7 DD FD AB D2 D2 AE AE DE E8 DD 24 E4 2F 26 8A E4 B8 45 E4 8D FB 1C 1E E7 3F 6D A8 FC 0B E4 FA 55 8E E4 7A 2C AE AE DE",
+        "rewrite_runs": [
+          "「쳇……!!」",
+          "「그 자식이 돈도 안 받고",
+          " 사라질 리가 없잖아!!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -663,12 +954,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "ジェシー\n「{CLOUD}……」",
-      "baseline": "르시\n「{CLOUD}……」",
+      "baseline": "제시\n「{CLOUD}……」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 4,
@@ -677,7 +968,12 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD EA D2 D2 DE",
-        "patched_hex": "97 B0 E7 DD EA D2 D2 DE"
+        "patched_hex": "97 B0 E7 DD EA D2 D2 DE",
+        "rewrite_runs": [
+          "제시",
+          "「",
+          "……」"
+        ]
       },
       "parts": [
         "",
@@ -689,12 +985,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
       "japanese": "「チッ!!\n おまえらがもうすこし\n たよりになりゃよ……」{NEW}\n「あんな野郎、やとわねえでも\n いいんだがな…」",
-      "baseline": "「쳇!!\n 너희들로 좀 비\n 믿음직했다만……」{NEW}\n「그딴 녀말,고용하지\n 않아도 됐었는데…」",
+      "baseline": "「쳇!!\n 너희가 조금만 더\n 믿음직했으면……」{NEW}\n「저런 자식까지\n 고용할 일도 없었지…」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 7,
@@ -703,7 +999,14 @@
           3
         ],
         "japanese_hex": "DD 60 9C AE AE E7 3F 71 7D 6F 87 0B 85 69 59 53 57 E7 3F 5F 95 89 75 73 89 9F 95 D2 D2 DE E8 DD 6B 99 73 FA C9 FD BD 3D 91 67 97 79 6F 25 85 E7 3F 6D 6D 99 1F 0B 73 D2 DE",
-        "patched_hex": "DD FD A0 AE AE E7 3F 2D FC B6 4B 8E E4 FB DE E4 43 E7 3F FB 16 8C 9C 0E 79 5C D2 D2 DE E8 DD 24 FC C9 E4 2F 26 3D 1E FB B1 A5 9B E7 3F 7C 7A 45 E4 FA 75 81 31 44 D2 DE"
+        "patched_hex": "DD FD A0 AE AE E7 3F 2D FC B6 4B 8E E4 FB DE E4 43 E7 3F FB 16 8C 9C 0E 79 5C D2 D2 DE E8 DD 24 FC C9 E4 2F 26 3D 1E FB B1 A5 9B E7 3F 7C 7A 45 E4 FA 75 81 31 44 D2 DE",
+        "rewrite_runs": [
+          "「쳇!!",
+          " 너희가 조금만 더",
+          " 믿음직했으면……」",
+          "「저런 자식까지",
+          " 고용할 일도 없었지…」"
+        ]
       },
       "parts": [
         "",
@@ -719,12 +1022,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "ウェッジ\n「あ、{BARRET}さん\n 俺たちの給料……」",
-      "baseline": "웨지\n「아,{BARRET}씨\n 우리들의 보H는……」",
+      "baseline": "웨지\n「아, {BARRET} 씨.\n 저희 보수는……」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 8,
@@ -733,7 +1036,49 @@
           3
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD 6B 3D EB 55 99 E7 3F FC B1 5F 61 7B FE 03 FB 29 D2 D2 DE",
-        "patched_hex": "FB B9 9B E7 DD 7A 3D EB FB 7E E7 3F 68 88 4B 7B E4 67 DA 31 D2 D2 DE"
+        "patched_hex": "FB B9 9B E7 DD 7A 3D EB FB 7E E7 3F 68 88 4B 7B E4 67 DA 31 D2 D2 DE",
+        "rewrite_runs": [
+          "웨지",
+          "「아, ",
+          " 씨.",
+          " 저희 보수는……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3039,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              152,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3039,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              149,
+              57
+            ],
+            "after": [
+              152,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -747,12 +1092,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D2-3": {
       "japanese": "「や、なんでもないっす…」",
-      "baseline": "「아, 아노것도 아님다…」",
+      "baseline": "「아뇨, 아무것도요…」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 9,
@@ -761,7 +1106,10 @@
           3
         ],
         "japanese_hex": "DD 91 3D 73 99 25 85 73 6D 9D 59 D2 DE",
-        "patched_hex": "DD 7A 3D E4 7A 5F 1F 45 E4 7A FA 63 79 D2 DE"
+        "patched_hex": "DD 7A 3D E4 7A 5F 1F 45 E4 7A FA 63 79 D2 DE",
+        "rewrite_runs": [
+          "「아뇨, 아무것도요…」"
+        ]
       },
       "parts": [
         "",
@@ -769,12 +1117,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D2-3": {
       "japanese": "{BARRET}\n「おい! 遅刻野郎!!」{NEW}\n「ずいぶん派手な\n おでましじゃねぇか」",
-      "baseline": "{BARRET}\n「어로! 지각쟁로!!」{NEW}\n「꽤나 화서한\n 등장인데?」",
+      "baseline": "{BARRET}\n「이봐! 지각쟁이!!」{NEW}\n「등장 한번\n 요란하구만」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 14,
@@ -783,7 +1131,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 6D AE 3F FB 83 FE CF FA C9 FD BD AE AE DE E8 DD 19 6D 05 99 FD 6B FA 72 73 E7 3F 71 25 7D 57 17 9F 79 AB 4B DE",
-        "patched_hex": "EB E7 DD 09 8E AE E4 9B 14 FB D0 8E AE AE DE E8 DD FD 15 28 E4 AC 54 A6 E7 3F FA 81 93 8F 44 AF DE"
+        "patched_hex": "EB E7 DD 09 8E AE E4 9B 14 FB D0 8E AE AE DE E8 DD FD 15 28 E4 AC 54 A6 E7 3F FA 81 93 8F 44 AF DE",
+        "rewrite_runs": [
+          "「이봐! 지각쟁이!!」",
+          "「등장 한번",
+          " 요란하구만」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -795,12 +1148,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D2-3": {
       "japanese": "{CLOUD}\n「そうでもない。\n ふつうだ」",
-      "baseline": "{CLOUD}\n「그렇지도 않아\n 보통로지」",
+      "baseline": "{CLOUD}\n「별거 아냐.\n 평소대로지」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 15,
@@ -809,7 +1162,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 69 25 85 73 6D 3E E7 3F 45 63 69 1F DE",
-        "patched_hex": "EA E7 DD 24 53 9B 45 E4 7C 7A E7 3F 67 FC 69 8E 9B DE"
+        "patched_hex": "EA E7 DD 24 53 9B 45 E4 7C 7A E7 3F 67 FC 69 8E 9B DE",
+        "rewrite_runs": [
+          "「별거 아냐.",
+          " 평소대로지」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -819,12 +1176,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D2-3": {
       "japanese": "{BARRET}\n「なにっ!!」{NEW}\n「チッ……{PAUSE}遅刻のぶんは\n 報酬からひくからな」",
-      "baseline": "{BARRET}\n「뭐라고!?」{NEW}\n「쳇……{PAUSE}지각한 면큼\n 보H가 줄어들줄 플아!」",
+      "baseline": "{BARRET}\n「뭐라고!!」{NEW}\n「쳇……{PAUSE}지각한 만큼\n 보수에서 깎을 테니까!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 18,
@@ -833,7 +1190,49 @@
           3
         ],
         "japanese_hex": "EB E7 DD 73 75 9D AE AE DE E8 DD 60 9C D2 D2 FE DC FB 83 FE CF 7B 05 99 41 E7 3F FB D0 FD 64 4B 87 43 4F 4B 87 73 DE",
-        "patched_hex": "EB E7 DD 61 A8 1E AE AF DE E8 DD FD A0 D2 D2 FE DC 9B 14 A6 E4 59 FD AC E7 3F 67 DA 13 E4 FB E5 09 4B FB E5 E4 7D 7A AE DE"
+        "patched_hex": "EB E7 DD 61 A8 1E AE AF DE E8 DD FD A0 D2 D2 FE DC 9B 14 A6 E4 59 FD AC E7 3F 67 DA 13 E4 FB E5 09 4B FB E5 E4 7D 7A AE DE",
+        "rewrite_runs": [
+          "「뭐라고!!」",
+          "「쳇……",
+          "지각한 만큼",
+          " 보수에서 깎을 테니까!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2583,
+            "id": 1,
+            "before": [
+              100,
+              8,
+              156,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2583,
+            "id": 1,
+            "before": [
+              100,
+              8,
+              156,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -847,12 +1246,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D2-3": {
       "japanese": "{BARRET}\n「おい、おめえら!」{NEW}\n「場所変えるぞ。\n ついてこい!」",
-      "baseline": "{BARRET}\n「어로! 너희들!」{NEW}\n「장소를 바꾼다.\n 따라와!」",
+      "baseline": "{BARRET}\n「이봐, 너희들!」{NEW}\n「자리를 옮긴다.\n 따라와!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 19,
@@ -861,7 +1260,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 6D 3D 71 83 6F 87 AE DE E8 DD FB 1A FB 1B FA 7A 6F 8B 1D 3E E7 3F 63 6D 65 53 6D AE DE",
-        "patched_hex": "EB E7 DD 09 8E AE E4 2D FC B6 4B AE DE E8 DD 93 73 0D E4 A7 FD 18 79 3E E7 3F FA 85 A8 84 AE DE"
+        "patched_hex": "EB E7 DD 09 8E AE E4 2D FC B6 4B AE DE E8 DD 93 73 0D E4 A7 FD 18 79 3E E7 3F FA 85 A8 84 AE DE",
+        "rewrite_runs": [
+          "「이봐, 너희들!」",
+          "「자리를 옮긴다.",
+          " 따라와!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -873,12 +1277,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D2-3": {
       "japanese": "ウェッジ\n「あっ、{CLOUD}さん!!\n おつかれっす!」",
-      "baseline": "웨지\n「앗,{CLOUD}씨!!\n H고하셨슴다!」",
+      "baseline": "웨지\n「아, {CLOUD} 씨!!\n 수고하셨어요!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 20,
@@ -887,7 +1291,13 @@
           3
         ],
         "japanese_hex": "68 AA 9C 16 E7 DD 6B 9D 3D EA 55 99 AE AE E7 3F 71 63 4B 8D 9D 59 AE DE",
-        "patched_hex": "FB B9 9B E7 DD FB 84 3D EA FB 7E AE AE E7 3F DA 1E A5 FC 2C FB 6F 79 AE DE"
+        "patched_hex": "FB B9 9B E7 DD FB 84 3D EA FB 7E AE AE E7 3F DA 1E A5 FC 2C FB 6F 79 AE DE",
+        "rewrite_runs": [
+          "웨지",
+          "「아, ",
+          " 씨!!",
+          " 수고하셨어요!」"
+        ]
       },
       "parts": [
         "",
@@ -901,12 +1311,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023-D2-3": {
       "japanese": "ジェシー\n「やだ! {CLOUD}!!\n 顔、まっくろ……」",
-      "baseline": "르시\n「어머!{CLOUD}!!\n 얼굴로 새까맣행……」",
+      "baseline": "제시\n「어머! {CLOUD}!!\n 얼굴이 새까맣네……」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 23,
@@ -915,7 +1325,13 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 91 1F AE 3F EA AE AE E7 3F FC D0 3D 7D 9D 4F 8F D2 D2 DE",
-        "patched_hex": "97 B0 E7 DD 09 FA CE AE EA AE AE E7 3F FB 92 FA 26 8E E4 FB 4B 27 FA C9 2E D2 D2 DE"
+        "patched_hex": "97 B0 E7 DD 09 FA CE AE EA AE AE E7 3F FB 92 FA 26 8E E4 FB 4B 27 FA C9 2E D2 D2 DE",
+        "rewrite_runs": [
+          "제시",
+          "「어머! ",
+          "!!",
+          " 얼굴이 새까맣네……」"
+        ]
       },
       "parts": [
         "",
@@ -929,12 +1345,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D2-3": {
       "japanese": "ジェシー\n「はい、できあがり!」",
-      "baseline": "르시\n「자, 됐다!」",
+      "baseline": "제시\n「자, 됐다!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 24,
@@ -943,7 +1359,11 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 41 6D 3D 25 4D 6B 0B 89 AE DE",
-        "patched_hex": "97 B0 E7 DD 92 3D E4 FA 75 79 AE DE"
+        "patched_hex": "97 B0 E7 DD 92 3D E4 FA 75 79 AE DE",
+        "rewrite_runs": [
+          "제시",
+          "「자, 됐다!」"
+        ]
       },
       "parts": [
         "",
@@ -953,12 +1373,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025-D2-3": {
       "japanese": "ジェシー\n「ね、魔晄炉で助けてくれて\n ありがとう!」",
-      "baseline": "르시\n「저기,마황더에려\n 도와줘려 고마워」",
+      "baseline": "제시\n「있잖아, 마황로에서\n 구해 줘서 고마워!」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 25,
@@ -967,7 +1387,12 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 79 3D FA 69 FA 2B FB A7 25 FC BD 51 65 4F 8D 65 E7 3F 6B 89 0B 67 69 AE DE",
-        "patched_hex": "97 B0 E7 DD 94 71 3D 5A FC A5 55 6E 70 E7 3F 45 84 FC 02 70 E4 1E 5A FB B7 DE"
+        "patched_hex": "97 B0 E7 DD 94 71 3D 5A FC A5 55 6E 70 E7 3F 45 84 FC 02 70 E4 1E 5A FB B7 DE",
+        "rewrite_runs": [
+          "제시",
+          "「있잖아, 마황로에서",
+          " 구해 줘서 고마워!」"
+        ]
       },
       "parts": [
         "",
@@ -979,12 +1404,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027-D2-3": {
       "japanese": "{CLOUD}\n「気にするな。\n 当然のことをしたまでさ」",
-      "baseline": "{CLOUD}\n「신경쓰지마.\n 당연한걸 했을뿐로다」",
+      "baseline": "{CLOUD}\n「신경 쓰지 마.\n 당연한 일을 했을 뿐이야」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 27,
@@ -993,7 +1418,47 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 3A 75 59 8B 73 3E E7 3F FB 95 FC 92 7B 53 67 9B 57 5F 7D 25 55 DE",
-        "patched_hex": "EA E7 DD 77 FA 15 FB 7B 9B 5A 3E E7 3F 00 CB A6 1A E4 0E 8B FD 66 8E 79 DE"
+        "patched_hex": "EA E7 DD 77 FA 15 FB 7B 9B 5A 3E E7 3F 00 CB A6 1A E4 0E 8B FD 66 8E 79 DE",
+        "rewrite_runs": [
+          "「신경 쓰지 마.",
+          " 당연한 일을 했을 뿐이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2102,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              151,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2102,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              151,
+              73
+            ],
+            "after": [
+              173,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1003,12 +1468,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028-D2-3": {
       "japanese": "{CLOUD}\n「感謝などされても困る。\n これも仕事のうちだからな」",
-      "baseline": "{CLOUD}\n「감사해봤자 곤O해.\n 로것도 일중 하나니까」",
+      "baseline": "{CLOUD}\n「고맙다는 말은 됐어.\n 이것도 내가 맡은 일이니까」",
       "seed": {
         "field": "CARGOIN.DAT",
         "string_id": 28,
@@ -1017,7 +1482,47 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 9F FE 78 73 27 55 8D 65 85 FD 12 8B 3E E7 3F 53 8D 85 FC 88 FB 2D 7B 69 61 1F 4B 87 73 DE",
-        "patched_hex": "EA E7 DD FA 01 6D 01 FD 53 92 E4 FA 19 FA 92 01 3E E7 3F 8E 1F 45 E4 90 FA C4 E4 A5 28 32 27 DE"
+        "patched_hex": "EA E7 DD FA 01 6D 01 FD 53 92 E4 FA 19 FA 92 01 3E E7 3F 8E 1F 45 E4 90 FA C4 E4 A5 28 32 27 DE",
+        "rewrite_runs": [
+          "「고맙다는 말은 됐어.",
+          " 이것도 내가 맡은 일이니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2158,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2158,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1027,8 +1532,839 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "005-D1": {
+      "japanese": "ビッグス\n「なあ、{CLOUD}ってさ…」{NEW}\n「最後まで、おれたち…\n アバランチのために\n 戦ってくれんのか?」",
+      "baseline": "빅스\n「있잖아, {CLOUD} 말인데…」{NEW}\n「끝까지 우리…\n 아발란치를 위해\n 싸워 줄까?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 5,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "02 9C 0E 58 E7 DD 73 6B 3D EA 9D 65 55 D2 DE E8 DD FB 39 FA 88 7D 25 3D 71 8D 5F 61 D2 E7 3F 6A 00 86 98 60 7B 5F 83 75 E7 3F FA AE 9D 65 4F 8D 99 7B 4B AF DE",
+        "patched_hex": "FB 40 58 E7 DD 94 71 3D EA E4 26 7F D2 DE E8 DD 5A 9B FA C2 27 9B 3D 68 88 4B D2 E7 3F 7A 63 C2 9E 0D E4 6A 01 E4 FB 76 FB B7 FB E5 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "빅스",
+          "「있잖아, ",
+          " 말인데…」",
+          "「끝까지 우리…",
+          " 아발란치를 위해",
+          " 싸워 줄까?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2809,
+            "id": 1,
+            "before": [
+              39,
+              8,
+              190,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "ビッグス\n「なあ、{CLOUD}ってさ…」{NEW}\n「最後まで、おれたち…\n アバランチのために\n 戦ってくれんのか?」",
+      "baseline": "빅스\n「있잖아, {CLOUD} 말인데…」{NEW}\n「끝까지 우리…\n 아발란치를 위해\n 싸워 줄까?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "02 9C 0E 58 E7 DD 73 6B 3D EA 9D 65 55 D2 DE E8 DD FB 39 FA 88 7D 25 3D 71 8D 5F 61 D2 E7 3F 6A 00 86 98 60 7B 5F 83 75 E7 3F FA AE 9D 65 4F 8D 99 7B 4B AF DE",
+        "patched_hex": "FB 40 58 E7 DD 94 71 3D EA E4 5B 7F D2 DE E8 DD 5A 9B FA C2 27 9B 3D 68 88 4B D2 E7 3F 7A 63 FA 92 9E 0D E4 89 01 E4 FB 76 FB B7 FB E5 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "빅스",
+          "「있잖아, ",
+          " 말인데…」",
+          "「끝까지 우리…",
+          " 아발란치를 위해",
+          " 싸워 줄까?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2809,
+            "id": 1,
+            "before": [
+              39,
+              8,
+              190,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "ビッグス\n「なあ、{CLOUD}ってさ…」{NEW}\n「最後まで、おれたち…\n アバランチのために\n 戦ってくれんのか?」",
+      "baseline": "빅스\n「있잖아, {CLOUD} 말인데…」{NEW}\n「끝까지 우리…\n 아발란치를 위해\n 싸워 줄까?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "02 9C 0E 58 E7 DD 73 6B 3D EA 9D 65 55 D2 DE E8 DD FB 39 FA 88 7D 25 3D 71 8D 5F 61 D2 E7 3F 6A 00 86 98 60 7B 5F 83 75 E7 3F FA AE 9D 65 4F 8D 99 7B 4B AF DE",
+        "patched_hex": "FB 40 58 E7 DD 94 71 3D EA E4 5B 7F D2 DE E8 DD 5A 9B FA C2 27 9B 3D 68 88 4B D2 E7 3F 7A 63 FA 92 9E 0D E4 89 01 E4 FB 76 FB B7 FB E5 27 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "빅스",
+          "「있잖아, ",
+          " 말인데…」",
+          "「끝까지 우리…",
+          " 아발란치를 위해",
+          " 싸워 줄까?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2809,
+            "id": 1,
+            "before": [
+              39,
+              8,
+              190,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D1": {
+      "japanese": "{BARRET}\n「さあな……\n 知らねえよ」",
+      "baseline": "{BARRET}\n「글쎄……\n 나도 몰라」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 6,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EB E7 DD 55 6B 73 D2 D2 E7 3F FC 85 87 79 6F 95 DE",
+        "patched_hex": "EB E7 DD 6F 13 E4 09 FA 8C 1B E4 E1 7A AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「글쎄……",
+          " 나도 몰라」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D2": {
+      "japanese": "{BARRET}\n「さあな……\n 知らねえよ」",
+      "baseline": "{BARRET}\n「글쎄……\n 나도 몰라」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 6,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EB E7 DD 55 6B 73 D2 D2 E7 3F FC 85 87 79 6F 95 DE",
+        "patched_hex": "EB E7 DD 6F 13 E4 09 FA 8C 1B E4 7D 7A AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「글쎄……",
+          " 나도 몰라」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D3": {
+      "japanese": "{BARRET}\n「さあな……\n 知らねえよ」",
+      "baseline": "{BARRET}\n「글쎄……\n 나도 몰라」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 6,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EB E7 DD 55 6B 73 D2 D2 E7 3F FC 85 87 79 6F 95 DE",
+        "patched_hex": "EB E7 DD 6F 13 E4 09 FA 8C 1B E4 7D 7A AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「글쎄……",
+          " 나도 몰라」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D1": {
+      "japanese": "{BARRET}\n「ケッ!!」{NEW}\n「心配させやがって\n 勝手な野郎だ!」",
+      "baseline": "{BARRET}\n「쳇!!」{NEW}\n「걱정이나 시키고,\n 제멋대로인 놈!」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 16,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EB E7 DD 50 9C AE AE DE E8 DD FC 11 FC 99 55 5B 91 0B 9D 65 E7 3F FC 31 FA 72 73 FA C9 FD BD 1F AE DE",
+        "patched_hex": "EB E7 DD FD A0 AE AE DE E8 DD FA 0A 96 6C 28 E4 B0 FC 53 1E 3D E7 3F 96 26 E4 56 FD 00 42 8E 8F E7 3F 2F 5B 6C 23 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「쳇!!」",
+          "「걱정이나 시키고,",
+          " 제멋대로인 놈!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2566,
+            "id": 1,
+            "before": [
+              100,
+              8,
+              121,
+              57
+            ],
+            "after": [
+              122,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D2": {
+      "japanese": "{BARRET}\n「ケッ!!」{NEW}\n「心配させやがって\n 勝手な野郎だ!」",
+      "baseline": "{BARRET}\n「쳇!!」{NEW}\n「걱정이나 시키고,\n 제멋대로인 놈!」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 16,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EB E7 DD 50 9C AE AE DE E8 DD FC 11 FC 99 55 5B 91 0B 9D 65 E7 3F FC 31 FA 72 73 FA C9 FD BD 1F AE DE",
+        "patched_hex": "EB E7 DD FD A0 AE AE DE E8 DD FA 0A 96 8E 28 E4 B0 FC 53 1E 3D E7 3F 96 5B E4 97 FD 00 42 55 8F E7 3F 2F 26 8E 23 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「쳇!!」",
+          "「걱정이나 시키고,",
+          " 제멋대로인 놈!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2566,
+            "id": 1,
+            "before": [
+              100,
+              8,
+              121,
+              57
+            ],
+            "after": [
+              122,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D3": {
+      "japanese": "{BARRET}\n「ケッ!!」{NEW}\n「心配させやがって\n 勝手な野郎だ!」",
+      "baseline": "{BARRET}\n「쳇!!」{NEW}\n「걱정이나 시키고,\n 제멋대로인 놈!」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 16,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EB E7 DD 50 9C AE AE DE E8 DD FC 11 FC 99 55 5B 91 0B 9D 65 E7 3F FC 31 FA 72 73 FA C9 FD BD 1F AE DE",
+        "patched_hex": "EB E7 DD FD A0 AE AE DE E8 DD FA 0A 96 8E 28 E4 B0 FC 53 1E 3D E7 3F 96 5B E4 97 FD 00 42 55 8F E7 3F 2F 26 8E 23 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「쳇!!」",
+          "「걱정이나 시키고,",
+          " 제멋대로인 놈!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2566,
+            "id": 1,
+            "before": [
+              100,
+              8,
+              121,
+              57
+            ],
+            "after": [
+              122,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "ビッグス\n「へへ……{CLOUD}!\n 次の作戦も、がんばろうな」",
+      "baseline": "빅스\n「헤헤…… {CLOUD}!\n 다음 작전도 힘내자고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "02 9C 0E 58 E7 DD 47 47 D2 D2 EA AE E7 3F FD 38 7B FB AE FA AE 85 3D 0B 99 01 8F 69 73 DE",
+        "patched_hex": "FB 40 58 E7 DD 46 46 D2 D2 EA AE E7 3F 79 8C E4 FB C6 95 45 3D FC BB 6F 92 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "빅스",
+          "「헤헤…… ",
+          "!",
+          " 다음 작전도 힘내자고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D2": {
+      "japanese": "ビッグス\n「へへ……{CLOUD}!\n 次の作戦も、がんばろうな」",
+      "baseline": "빅스\n「헤헤…… {CLOUD}!\n 다음 작전도 힘내자고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 21,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "02 9C 0E 58 E7 DD 47 47 D2 D2 EA AE E7 3F FD 38 7B FB AE FA AE 85 3D 0B 99 01 8F 69 73 DE",
+        "patched_hex": "FB 40 58 E7 DD E5 E5 D2 D2 EA AE E7 3F 79 8C E4 FB C6 95 45 3D FC BB 6F 92 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "빅스",
+          "「헤헤…… ",
+          "!",
+          " 다음 작전도 힘내자고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D3": {
+      "japanese": "ビッグス\n「へへ……{CLOUD}!\n 次の作戦も、がんばろうな」",
+      "baseline": "빅스\n「헤헤…… {CLOUD}!\n 다음 작전도 힘내자고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 21,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "02 9C 0E 58 E7 DD 47 47 D2 D2 EA AE E7 3F FD 38 7B FB AE FA AE 85 3D 0B 99 01 8F 69 73 DE",
+        "patched_hex": "FB 40 58 E7 DD E5 E5 D2 D2 EA AE E7 3F 79 8C E4 FB C6 95 45 3D FC BB 6F 92 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "빅스",
+          "「헤헤…… ",
+          "!",
+          " 다음 작전도 힘내자고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D1": {
+      "japanese": "ジェシー\n「あぶないから\n 閉めとくね」",
+      "baseline": "제시\n「위험하니까\n 문을 닫아 둘게」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 22,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "16 AA 56 D0 E7 DD 6B 05 73 6D 4B 87 E7 3F FC 01 83 67 4F 79 DE",
+        "patched_hex": "56 B0 E7 DD 6A FC 96 A5 32 27 E7 3F FC C7 7A FA 57 7F 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "제시",
+          "「위험하니까",
+          " 문을 닫아 둘게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3354,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              99,
+              57
+            ],
+            "after": [
+              119,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D2": {
+      "japanese": "ジェシー\n「あぶないから\n 閉めとくね」",
+      "baseline": "제시\n「위험하니까\n 문을 닫아 둘게」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 22,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "16 AA 56 D0 E7 DD 6B 05 73 6D 4B 87 E7 3F FC 01 83 67 4F 79 DE",
+        "patched_hex": "97 B0 E7 DD 89 FC 96 A5 32 27 E7 3F FC C7 7A FA 57 7F 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "제시",
+          "「위험하니까",
+          " 문을 닫아 둘게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3354,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              99,
+              57
+            ],
+            "after": [
+              119,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D3": {
+      "japanese": "ジェシー\n「あぶないから\n 閉めとくね」",
+      "baseline": "제시\n「위험하니까\n 문을 닫아 둘게」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 22,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "16 AA 56 D0 E7 DD 6B 05 73 6D 4B 87 E7 3F FC 01 83 67 4F 79 DE",
+        "patched_hex": "97 B0 E7 DD 89 FC 96 A5 32 27 E7 3F FC C7 7A FA 57 7F 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "제시",
+          "「위험하니까",
+          " 문을 닫아 둘게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3354,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              99,
+              57
+            ],
+            "after": [
+              119,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D1": {
+      "japanese": "クラウド\n「まだできてないんだ…\n ウオオ…!!」",
+      "baseline": "클라우드\n「아직 안 됐어…\n 으아아…!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 31,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "4E 86 68 26 E7 DD 7D 1F 25 4D 65 73 6D 99 1F D2 E7 3F 68 70 70 D2 AE AE DE",
+        "patched_hex": "EA E7 DD 7A 9C E4 8D FA 75 FB C8 7A D2 E7 3F 68 83 83 D2 AE AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "클라우드",
+          "「아직 안 됐어…",
+          " 으아아…!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2268,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              97,
+              57
+            ],
+            "after": [
+              104,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D2": {
+      "japanese": "クラウド\n「まだできてないんだ…\n ウオオ…!!」",
+      "baseline": "클라우드\n「아직 안 됐어…\n 으아아…!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 31,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "4E 86 68 26 E7 DD 7D 1F 25 4D 65 73 6D 99 1F D2 E7 3F 68 70 70 D2 AE AE DE",
+        "patched_hex": "EA E7 DD 7A 9C E4 8D FA 75 FB C8 7A D2 E7 3F 68 83 83 D2 AE AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "클라우드",
+          "「아직 안 됐어…",
+          " 으아아…!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2268,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              97,
+              57
+            ],
+            "after": [
+              104,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D3": {
+      "japanese": "クラウド\n「まだできてないんだ…\n ウオオ…!!」",
+      "baseline": "클라우드\n「아직 안 됐어…\n 으아아…!!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "CARGOIN.DAT",
+        "string_id": 31,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "4E 86 68 26 E7 DD 7D 1F 25 4D 65 73 6D 99 1F D2 E7 3F 68 70 70 D2 AE AE DE",
+        "patched_hex": "EA E7 DD 7A 9C E4 8D FA 75 FB C8 7A D2 E7 3F 68 83 83 D2 AE AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "클라우드",
+          "「아직 안 됐어…",
+          " 으아아…!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2268,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              97,
+              57
+            ],
+            "after": [
+              104,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

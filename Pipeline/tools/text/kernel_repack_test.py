@@ -11,7 +11,8 @@ if __package__ in (None, ""):
 
 from common.disc import Disc, image_path
 from font.psx_pages import dialogue_source, read_glyph_source
-from text import field_edits, kernel
+from text import kernel
+from text.legacy_codebook import large_text_codes
 
 
 def rejects(action):
@@ -40,11 +41,18 @@ def guards():
     complete = pack("<2H", 4, 6) + b"A\xffB\xff\xff"
     full = kernel.compact_strings(len(complete), kernel.strings(complete, 2), {0: b"CD"})
     assert [(e.raw, e.terminated) for e in kernel.strings(full, 2)] == [(b"CD", True), (b"B", True)]
-    return {"unsafe_cases_rejected": 5, "shared_suffix_and_original_pointer_preserved": True,
-            "no_op_unchanged": True, "complete_tables_still_supported": True}
+    rejects(lambda: kernel.compact_strings(len(data), entries, {0: b"Z" * 20}, grow_complete=True))
+    expanded = kernel.compact_strings(len(complete), kernel.strings(complete, 2),
+                                      {0: b"Q" * 20}, grow_complete=True)
+    assert len(expanded) > len(complete) and len(expanded) % 4 == 0
+    assert [(e.raw, e.terminated) for e in kernel.strings(expanded, 2)] == [
+        (b"Q" * 20, True), (b"B", True)]
+    return {"unsafe_cases_rejected": 6, "shared_suffix_and_original_pointer_preserved": True,
+            "no_op_unchanged": True, "complete_tables_still_supported": True,
+            "complete_table_can_grow": True}
 
 
-def native_getter(executable, chunks, expected):
+def native_getter(executable, chunks, expected, flags=0):
     from unicorn import Uc, UC_ARCH_MIPS, UC_MODE_MIPS32, UC_MODE_LITTLE_ENDIAN
     from unicorn import mips_const as reg
 
@@ -66,7 +74,7 @@ def native_getter(executable, chunks, expected):
         for register, value in canaries.items():
             cpu.reg_write(register, value)
         # Native enum13/14 maps to help table6/7 when A2 is zero.
-        for name, value in (("A0", enum), ("A1", index), ("A2", 0), ("GP", gp),
+        for name, value in (("A0", enum), ("A1", index), ("A2", flags), ("GP", gp),
                             ("SP", stack), ("RA", stop)):
             cpu.reg_write(getattr(reg, "UC_MIPS_REG_" + name), value)
         cpu.emu_start(0x80015224, stop, count=100_000)
@@ -96,7 +104,7 @@ def verify(project):
             executable = disc.file(None, f"SLPS_010.{56 + number}")[1]
         with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
             japanese = Disc(stream).file("INIT", "WINDOW.BIN")[1]
-        codes, _ = field_edits.native_codes(window, japanese, font)
+        codes = large_text_codes(window, japanese, font, extended=True)
         chunks = kernel.archive(stock)
         updates, expected, tables = {}, {}, []
         for table, enum in (("key_item_help", 14), ("materia_help", 13)):
@@ -106,9 +114,10 @@ def verify(project):
             changes = {i: b"".join(codes[c] for c in value)
                        for i, (_, _, value) in plans[number][table].items()}
             changed = {i: value for i, value in changes.items() if value != entries[i].raw}
-            result = kernel.replacements(source, entries, changed)
+            result = kernel.replacements(source, entries, changed, grow_complete=True)
             actual = kernel.strings(result, count)
-            assert len(result) == len(source)
+            assert len(result) == len(source) or (len(result) > len(source) and len(result) % 4 == 0
+                                                   and all(e.terminated for e in entries))
             assert [(e.raw, e.terminated) for e in actual] == [
                 (changes[i], True) if i in changes else (e.raw, e.terminated)
                 for i, e in enumerate(entries)]

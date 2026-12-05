@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아를 더는 소지할 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "COLNE_B1.DAT",
         "discs": [
@@ -16,7 +16,7 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
         "rewrite_runs": [
-          "마테리아를 더는 소지할 수 없습니다.",
+          "마테리아를 더 지닐 수 없습니다.",
           "마테리아를 하나 버려 주세요."
         ]
       },
@@ -133,7 +133,15 @@
     },
     "141": {
       "japanese": "{TIFA}\n「もう!\n サイテーね、これ」",
-      "baseline": "{TIFA}\n「정말 최악이야」",
+      "baseline": "{TIFA}\n「아, 정말!\n 이건 최악이야」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "COLNE_B1.DAT",
         "discs": [
@@ -145,7 +153,8 @@
         "japanese_hex": "EC E7 DD 85 69 AE E7 3F 54 6C 64 D0 79 3D 53 8D DE",
         "patched_hex": "EC E7 DD 96 26 AE E4 FC 2B FB 80 6C 7F DE",
         "rewrite_runs": [
-          "「정말 최악이야」"
+          "「아, 정말!",
+          " 이건 최악이야」"
         ],
         "references": [
           {
@@ -157,16 +166,12 @@
             "matching_phrase": "정말 최악이야",
             "column": "kr_text"
           }
-        ]
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{TIFA}\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "142": {
       "japanese": "{CLOUD}\n「だいじょうぶか?」",
@@ -222,7 +227,7 @@
     },
     "144": {
       "japanese": "{AERITH}\n「ま、最悪の事態からは\n のがれられた……」",
-      "baseline": "{AERITH}\n「그나마 최악은\n 피했나 했는데……」",
+      "baseline": "{AERITH}\n「뭐, 그나마 최악은\n 피했나 했는데……」",
       "seed": {
         "field": "COLNE_B1.DAT",
         "discs": [
@@ -234,7 +239,7 @@
         "japanese_hex": "ED E7 DD 7D 3D FB 39 FC 8F 7B FB 2D FB 6E 4B 87 41 E7 3F 7B 0B 8D 87 8D 5F D2 D2 DE",
         "patched_hex": "ED E7 DD 24 4F 45 3D FC 2B FB 80 7B E4 6D FC 5B 31 E7 3F 76 01 15 D2 D2 DE",
         "rewrite_runs": [
-          "「그나마 최악은",
+          "「뭐, 그나마 최악은",
           " 피했나 했는데……」"
         ]
       },
@@ -306,7 +311,23 @@
     },
     "147": {
       "japanese": "{TIFA}\n「もうダメだわ……\n マリン……{BARRET}\n ……スラムの人たち」",
-      "baseline": "{TIFA}\n「이젠 끝이야……\n 마린…… {BARRET}\n ……슬럼 사람들까지」",
+      "baseline": "{TIFA}\n「이제는 틀렸어……\n 마린…… {BARRET}……\n ……슬럼 사람들까지」",
+      "parts": [
+        "",
+        null,
+        "{TIFA}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{BARRET}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "COLNE_B1.DAT",
         "discs": [
@@ -318,27 +339,76 @@
         "japanese_hex": "EC E7 DD 85 69 1E 82 1F 97 D2 D2 E7 3F 7C 88 98 D2 D2 EB E7 3F D2 D2 58 86 80 7B FB 91 5F 61 DE",
         "patched_hex": "EC E7 DD 6C 56 E4 FA 3F 6C 7F D2 D2 E7 3F 5A 0C D2 D2 EB E7 3F D2 D2 BF FB 3F 13 7B E4 6D A1 4B DE",
         "rewrite_runs": [
-          "「이젠 끝이야……",
+          "",
+          "",
+          "「이제는 틀렸어……",
           " 마린…… ",
+          "……",
           " ……슬럼 사람들까지」"
+        ],
+        "allow_empty_runs": true,
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 1802,
+            "id": 2,
+            "before": [
+              120,
+              140,
+              158,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1802,
+            "id": 2,
+            "before": [
+              120,
+              140,
+              158,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1802,
+            "id": 2,
+            "before": [
+              120,
+              140,
+              158,
+              73
+            ],
+            "after": [
+              183,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "{TIFA}\n",
-        null,
-        "\n",
-        null,
-        "{BARRET}\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "148": {
       "japanese": "{AERITH}\n「あきらめない、あきらめない。\n 柱、壊すなんて\n そんなに簡単じゃない、でしょ?」",
-      "baseline": "{AERITH}\n「포기하지 마.\n 기둥을 무너뜨리는 게\n 그렇게 쉽진 않잖아?」",
+      "baseline": "{AERITH}\n「포기하지 마, 아직 포기하면 안 돼.\n 기둥을 무너뜨리는 게\n 그렇게 쉽지는 않잖아?」",
       "seed": {
         "field": "COLNE_B1.DAT",
         "discs": [
@@ -350,9 +420,62 @@
         "japanese_hex": "ED E7 DD 6B 4D 87 83 73 6D 3D 6B 4D 87 83 73 6D 3E E7 3F FC CD 3D FA 1C 59 73 99 65 E7 3F 5D 99 73 75 FE 25 FA CD 17 9F 73 6D 3D 25 57 A3 AF DE",
         "patched_hex": "ED E7 DD 48 71 A5 9B E4 5A 3D FC B6 FA C6 8B E4 40 70 FB 50 E4 8D E4 FC 7E 3E E7 3F 71 FA 7A 8B E4 FC 7F 08 B0 FC 53 31 E4 19 E7 3F 15 FA 65 A6 E4 1B E4 7A 32 FB C8 7A AF DE",
         "rewrite_runs": [
-          "「포기하지 마.",
+          "「포기하지 마, 아직 포기하면 안 돼.",
           " 기둥을 무너뜨리는 게",
-          " 그렇게 쉽진 않잖아?」"
+          " 그렇게 쉽지는 않잖아?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1623,
+            "id": 1,
+            "before": [
+              10,
+              100,
+              219,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1623,
+            "id": 1,
+            "before": [
+              10,
+              100,
+              219,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1623,
+            "id": 1,
+            "before": [
+              10,
+              100,
+              219,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -370,7 +493,7 @@
     },
     "149": {
       "japanese": "{TIFA}\n「…………そうね……そうよね!\n まだ時間はあるわよね」",
-      "baseline": "{TIFA}\n「……그래, 그렇지!\n 아직 시간은 있어」",
+      "baseline": "{TIFA}\n「…………그래…… 네 말이 맞아!\n 우리에게 아직 시간이 있어」",
       "seed": {
         "field": "COLNE_B1.DAT",
         "discs": [
@@ -382,8 +505,61 @@
         "japanese_hex": "EC E7 DD D2 D2 D2 D2 5D 69 79 D2 D2 5D 69 95 79 AE E7 3F 7D 1F FA AB FB 1D 41 6B 8B 97 95 79 DE",
         "patched_hex": "EC E7 DD D2 D2 D2 D2 24 4F D2 D2 FA C7 7A AE E7 3F 7A 9C E4 FD 34 9B E4 7C 7E 09 AE DE",
         "rewrite_runs": [
-          "「……그래, 그렇지!",
-          " 아직 시간은 있어」"
+          "「…………그래…… 네 말이 맞아!",
+          " 우리에게 아직 시간이 있어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1819,
+            "id": 2,
+            "before": [
+              100,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1819,
+            "id": 2,
+            "before": [
+              100,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1819,
+            "id": 2,
+            "before": [
+              100,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [

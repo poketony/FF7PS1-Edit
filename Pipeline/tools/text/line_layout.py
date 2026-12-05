@@ -117,37 +117,50 @@ def align_strings(layout, name, added=None, original=None):
     return revised, corrections
 
 
-def align_fields(disc, fields, font=None):
+def align_field(name, stored, stock, glyphs, edited):
+    try:
+        layout = review.read_field(stored)
+    except (ValueError, IndexError, error):
+        if edited:
+            raise
+        # The disc also labels non-field data and dummy files .DAT.
+        return None
+    added = field_runtime.read_field_glyphs(layout.raw, glyphs)
+    original = review.read_field(stock) if edited else layout
+    revised, corrections = align_strings(layout, name, added, original)
+    if not corrections:
+        return None
+    length, = unpack_from("<I", stored)
+    packed = lzss.patch_literals_and_references(stored[4:4 + length], revised)
+    if packed is None:
+        try:
+            result = pack_field(stored, revised, name, capacity=len(stored))
+        except FieldCapacityError:
+            packed = lzss.compress_compact(revised)
+            result = pack("<I", len(packed)) + packed
+            if len(result) > data_allocation(len(stored)):
+                raise FieldCapacityError(f"{name}: aligned dialogue exceeds its CD sectors")
+    else:
+        result = (pack("<I", len(packed)) + packed).ljust(len(stored), b"\0")
+    checked = review.read_field(result)
+    if (checked.raw != revised or len(checked.raw) != len(layout.raw)
+            or checked.references != layout.references):
+        raise ValueError(f"{name}: the aligned dialogue changed the layout or script")
+    return result
+
+
+def align_fields(disc, fields, font=None, *, cache=None):
+    from build.cache import key, remember
+
     glyphs = field_runtime.glyph_characters(font) if font else {}
+    font_key = key(font) if cache else None
     for name, (lba, size) in disc.directory(*disc.root["FIELD"]).items():
         if not name.endswith(".DAT"):
             continue
-        stored = fields[name] if name in fields else disc.read(lba, size)
-        try:
-            layout = review.read_field(stored)
-        except (ValueError, IndexError, error):
-            if name in fields:
-                raise
-            # The disc also labels non-field data and dummy files .DAT.
-            continue
-        added = field_runtime.read_field_glyphs(layout.raw, glyphs)
-        original = review.read_field(disc.read(lba, size)) if name in fields else layout
-        revised, corrections = align_strings(layout, name, added, original)
-        if corrections:
-            length, = unpack_from("<I", stored)
-            packed = lzss.patch_literals_and_references(stored[4:4 + length], revised)
-            if packed is None:
-                try:
-                    result = pack_field(stored, revised, name, capacity=len(stored))
-                except FieldCapacityError:
-                    packed = lzss.compress_compact(revised)
-                    result = pack("<I", len(packed)) + packed
-                    if len(result) > data_allocation(len(stored)):
-                        raise FieldCapacityError(f"{name}: aligned dialogue exceeds its CD sectors")
-            else:
-                result = (pack("<I", len(packed)) + packed).ljust(len(stored), b"\0")
-            checked = review.read_field(result)
-            if (checked.raw != revised or len(checked.raw) != len(layout.raw)
-                    or checked.references != layout.references):
-                raise ValueError(f"{name}: the aligned dialogue changed the layout or script")
+        edited = name in fields
+        stock = disc.read(lba, size)
+        stored = fields[name] if edited else stock
+        version = key(font_key, stored, stock, edited) if cache else None
+        result = remember(cache, "FIELD 문단 정렬", name, version, align_field, name, stored, stock, glyphs, edited)
+        if result is not None:
             fields[name] = result

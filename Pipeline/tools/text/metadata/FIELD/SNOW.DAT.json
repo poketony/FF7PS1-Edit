@@ -28,7 +28,7 @@
     },
     "001-D1": {
       "japanese": "{CLOUD}\n「この先に、何があるんだ?」",
-      "baseline": "{CLOUD}\n「이 앞엔 뭐가 있지?」",
+      "baseline": "{CLOUD}\n「이 앞에는, 뭐가 있지?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -38,7 +38,7 @@
         "japanese_hex": "EA E7 DD 53 7B FB 0B 75 3D FB 27 0B 6B 8B 99 1F AF DE",
         "patched_hex": "EA E7 DD 53 7B FB 0B 75 3D FB 27 0B 6B 8B 99 1F AF DE",
         "rewrite_runs": [
-          "「이 앞엔 뭐가 있지?」"
+          "「이 앞에는, 뭐가 있지?」"
         ]
       },
       "parts": [
@@ -52,7 +52,7 @@
     },
     "002-D1": {
       "japanese": "{CLOUD}\n「ボス……ツォンのことか?\n あれは俺たちじゃない。\n セフィロスが、やったんだ」",
-      "baseline": "{CLOUD}\n「보스…… 청 말인가?\n 우리 짓이 아니야.\n 세피로스가 한 짓이지」",
+      "baseline": "{CLOUD}\n「보스……청 말이야?\n 그건 우리 짓이 아니야.\n 세피로스가, 한 짓이지」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -62,9 +62,9 @@
         "japanese_hex": "EA E7 DD 08 58 D2 D2 62 AC 98 7B 53 67 4B AF E7 3F 6B 8D 41 FC B1 5F 61 17 9F 73 6D 3E E7 3F 5A 44 A6 8E 58 0B 3D 91 9D 5F 99 1F DE",
         "patched_hex": "EA E7 DD 08 58 D2 D2 62 AC 98 7B 53 67 4B AF E7 3F 6B 8D 41 FC B1 5F 61 17 9F 73 6D 3E E7 3F 5A 44 A6 8E 58 0B 3D 91 9D 5F 99 1F DE",
         "rewrite_runs": [
-          "「보스…… 청 말인가?",
-          " 우리 짓이 아니야.",
-          " 세피로스가 한 짓이지」"
+          "「보스……청 말이야?",
+          " 그건 우리 짓이 아니야.",
+          " 세피로스가, 한 짓이지」"
         ],
         "references": [
           {
@@ -75,6 +75,25 @@
             ],
             "matching_phrase": "청",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5301,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              159,
+              73
+            ],
+            "after": [
+              164,
+              73
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -93,7 +112,7 @@
     },
     "003-D1": {
       "japanese": "{CLOUD}\n「ウソなんかついてない……\n セフィロスなんだ」",
-      "baseline": "{CLOUD}\n「거짓말이 아니야……\n 세피로스였어」",
+      "baseline": "{CLOUD}\n「거짓말을 하는 게 아니야……\n 세피로스라고」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -103,8 +122,27 @@
         "japanese_hex": "EA E7 DD 68 5C 73 99 4B 63 6D 65 73 6D D2 D2 E7 3F 5A 44 A6 8E 58 73 99 1F DE",
         "patched_hex": "EA E7 DD 68 5C 73 99 4B 63 6D 65 73 6D D2 D2 E7 3F 5A 44 A6 8E 58 73 99 1F DE",
         "rewrite_runs": [
-          "「거짓말이 아니야……",
-          " 세피로스였어」"
+          "「거짓말을 하는 게 아니야……",
+          " 세피로스라고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3384,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              163,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -144,7 +182,7 @@
     },
     "006-D1": {
       "japanese": "イリーナ\n「いたわ、いそいで!!」",
-      "baseline": "이리나\n「있다! 서둘러!」",
+      "baseline": "이리나\n「찾았다, 서둘러!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -155,7 +193,7 @@
         "patched_hex": "6C 88 D0 72 E7 DD 6D 5F 97 3D 6D 5D 6D 25 AE AE DE",
         "rewrite_runs": [
           "이리나",
-          "「있다! 서둘러!」"
+          "「찾았다, 서둘러!!」"
         ],
         "references": [
           {
@@ -182,7 +220,7 @@
     },
     "007-D1": {
       "japanese": "イリーナ\n「{CLOUD}……ハァ、ハァ」{NEW}\n「ここから先へは進ませないわよ!」",
-      "baseline": "이리나\n「{CLOUD}…… 하아, 하아」{NEW}\n「여기서부턴 못 지나가!」",
+      "baseline": "이리나\n「{CLOUD}……하아, 하아」{NEW}\n「여기서 더는 못 지나가!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -194,8 +232,8 @@
         "rewrite_runs": [
           "이리나",
           "「",
-          "…… 하아, 하아」",
-          "「여기서부턴 못 지나가!」"
+          "……하아, 하아」",
+          "「여기서 더는 못 지나가!」"
         ],
         "references": [
           {
@@ -226,7 +264,7 @@
     },
     "008-D1": {
       "japanese": "イリーナ\n「ヒ・ミ・ツ」{NEW}\n「そんなことは、どうでもいいの!\n よくも私のボスを\n やってくれたわね!」",
-      "baseline": "이리나\n「비밀이야」{NEW}\n「그런 건 아무래도 좋아!\n 감히 내 보스한테\n 그런 짓을 하다니!」",
+      "baseline": "이리나\n「비·밀·이야」{NEW}\n「그런 건, 아무래도 좋아!\n 감히 내 보스한테\n 그런 짓을 하다니!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -237,8 +275,8 @@
         "patched_hex": "6C 88 D0 72 E7 DD 42 CE 7E CE 62 DE E8 DD 5D 99 73 53 67 41 3D 27 69 25 85 6D 6D 7B AE E7 3F 95 4F 85 FC B5 7B 08 58 9B E7 3F 91 9D 65 4F 8D 5F 97 79 AE DE",
         "rewrite_runs": [
           "이리나",
-          "「비밀이야」",
-          "「그런 건 아무래도 좋아!",
+          "「비·밀·이야」",
+          "「그런 건, 아무래도 좋아!",
           " 감히 내 보스한테",
           " 그런 짓을 하다니!」"
         ],
@@ -273,7 +311,7 @@
     },
     "009-D1": {
       "japanese": "イリーナ\n「いいえ、だまされるもんですか」",
-      "baseline": "이리나\n「그런 말에 속을 줄 알아?」",
+      "baseline": "이리나\n「아니, 속아 넘어갈 줄 알고」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -284,7 +322,7 @@
         "patched_hex": "6C 88 D0 72 E7 DD 6D 6D 6F 3D 1F 7D 55 8D 8B 85 99 25 59 4B DE",
         "rewrite_runs": [
           "이리나",
-          "「그런 말에 속을 줄 알아?」"
+          "「아니, 속아 넘어갈 줄 알고」"
         ],
         "references": [
           {
@@ -311,7 +349,7 @@
     },
     "010-D1": {
       "japanese": "イリーナ\n「いくら、しらをきってもムダよ。\n 絶対、許せない!!」",
-      "baseline": "이리나\n「시치미를 떼도 소용없어.\n 절대 용서 못 해!」",
+      "baseline": "이리나\n「아무리, 시치미를 떼도 소용없어.\n 절대로, 용서 못 해!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -322,8 +360,8 @@
         "patched_hex": "6C 88 D0 72 E7 DD 6D 4F 87 3D 57 87 9B 4D 9D 65 85 80 1E 95 3E E7 3F FC 1E FD 04 3D FC BB 5B 73 6D AE AE DE",
         "rewrite_runs": [
           "이리나",
-          "「시치미를 떼도 소용없어.",
-          " 절대 용서 못 해!」"
+          "「아무리, 시치미를 떼도 소용없어.",
+          " 절대로, 용서 못 해!!」"
         ],
         "references": [
           {
@@ -334,6 +372,25 @@
             ],
             "matching_phrase": "이리나",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 3881,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              175,
+              57
+            ],
+            "after": [
+              210,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -352,7 +409,7 @@
     },
     "011-D1": {
       "japanese": "イリーナ\n「口で言ってもムダなんだったら\n 体に聞いてもらおうじゃないの!」",
-      "baseline": "이리나\n「말로 해 봐야 소용없다면\n 몸으로 가르쳐 주지!」",
+      "baseline": "이리나\n「말로 해도 소용없다면\n 몸으로 알아듣게 해 주지!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -363,8 +420,8 @@
         "patched_hex": "6C 88 D0 72 E7 DD FC 39 25 FC 58 9D 65 85 80 1E 73 99 1F 9D 5F 87 E7 3F FA 4F 75 FC 86 6D 65 85 87 71 69 17 9F 73 6D 7B AE DE",
         "rewrite_runs": [
           "이리나",
-          "「말로 해 봐야 소용없다면",
-          " 몸으로 가르쳐 주지!」"
+          "「말로 해도 소용없다면",
+          " 몸으로 알아듣게 해 주지!」"
         ],
         "references": [
           {
@@ -393,7 +450,7 @@
     },
     "012-D1": {
       "japanese": "イリーナ\n「いえ、私1人で十分よ!\n 私のパンチをよけられるはずがないわ」",
-      "baseline": "이리나\n「아니, 나 혼자면 충분해!\n 내 주먹은 못 피할걸!」",
+      "baseline": "이리나\n「아니, 나 1명이면 충분해!\n 내 펀치는 피할 수 없을걸」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -404,8 +461,8 @@
         "patched_hex": "6C 88 D0 72 E7 DD 6D 6F 3D FC B5 34 FB 91 25 FB 4F FA 81 95 AE E7 3F FC B5 7B 29 98 60 9B 95 51 87 8D 8B 41 19 0B 73 6D 97 DE",
         "rewrite_runs": [
           "이리나",
-          "「아니, 나 혼자면 충분해!",
-          " 내 주먹은 못 피할걸!」"
+          "「아니, 나 1명이면 충분해!",
+          " 내 펀치는 피할 수 없을걸」"
         ],
         "references": [
           {
@@ -434,7 +491,7 @@
     },
     "014-D1": {
       "japanese": "イリーナ\n「なぜ?\n わざと、よけなかった……」",
-      "baseline": "이리나\n「왜?\n 일부러 안 피했어……」",
+      "baseline": "이리나\n「왜?\n 일부러, 안 피했어……」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -446,7 +503,7 @@
         "rewrite_runs": [
           "이리나",
           "「왜?",
-          " 일부러 안 피했어……」"
+          " 일부러, 안 피했어……」"
         ],
         "references": [
           {
@@ -475,7 +532,7 @@
     },
     "015-D1": {
       "japanese": "イリーナ\n「どうせ、あの大氷河を\n 越えられるはずがないわ」{NEW}\n「どこかの家に\n ほうりこんでおいて!」",
-      "baseline": "이리나\n「어차피 저 대빙하를\n 넘을 수 있을 리 없어」{NEW}\n「아무 집에나\n 넣어 둬!」",
+      "baseline": "이리나\n「어차피, 저 대빙하를\n 넘을 수 있을 리가 없어」{NEW}\n「아무 집에나\n 처넣어 둬!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -486,10 +543,10 @@
         "patched_hex": "6C 88 D0 72 E7 DD 27 69 5B 3D 6B 7B FA 09 FB 24 FB 25 9B E7 3F FE 34 6F 87 8D 8B 41 19 0B 73 6D 97 DE E8 DD 27 53 4B 7B FC 18 75 E7 3F 49 69 89 53 99 25 71 6D 65 AE DE",
         "rewrite_runs": [
           "이리나",
-          "「어차피 저 대빙하를",
-          " 넘을 수 있을 리 없어」",
+          "「어차피, 저 대빙하를",
+          " 넘을 수 있을 리가 없어」",
           "「아무 집에나",
-          " 넣어 둬!」"
+          " 처넣어 둬!」"
         ],
         "references": [
           {
@@ -500,6 +557,25 @@
             ],
             "matching_phrase": "이리나",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 4062,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              162,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -522,7 +598,7 @@
     },
     "016-D1": {
       "japanese": "「ハイッ!!」",
-      "baseline": "「네!」",
+      "baseline": "「네!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -532,7 +608,7 @@
         "japanese_hex": "DD 40 6C 9C AE AE DE",
         "patched_hex": "DD 40 6C 9C AE AE DE",
         "rewrite_runs": [
-          "「네!」"
+          "「네!!」"
         ]
       },
       "parts": [
@@ -546,7 +622,7 @@
     },
     "017-D1": {
       "japanese": "「わたしたちが、コイツを!」",
-      "baseline": "「이 녀석은 저희가!」",
+      "baseline": "「저희가, 이 녀석을!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -556,7 +632,7 @@
         "japanese_hex": "DD 97 5F 57 5F 61 0B 3D 52 6C 62 9B AE DE",
         "patched_hex": "DD 97 5F 57 5F 61 0B 3D 52 6C 62 9B AE DE",
         "rewrite_runs": [
-          "「이 녀석은 저희가!」"
+          "「저희가, 이 녀석을!」"
         ]
       },
       "parts": [
@@ -594,7 +670,7 @@
     },
     "019-D1": {
       "japanese": "「この村は、しばらく閉鎖だ!」\n   (すなおに、したがう)\n   (こいつをぶっとばす)",
-      "baseline": "「마을은 당분간 통제다!」\n       (순순히 따른다)\n       (날려 버린다)",
+      "baseline": "「이 마을은, 당분간 폐쇄다!」\n   (순순히, 따른다)\n   (이 녀석을 날려 버린다)",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -604,9 +680,62 @@
         "japanese_hex": "DD 53 7B FB 3B 41 3D 57 01 87 4F FC 01 FB B9 1F AE DE E7 3F 3F 3F DF 59 73 71 75 3D 57 5F 0B 69 E0 E7 3F 3F 3F DF 53 6D 63 9B 05 9D 67 01 59 E0",
         "patched_hex": "DD 53 7B FB 3B 41 3D 57 01 87 4F FC 01 FB B9 1F AE DE E7 3F 3F 3F DF 59 73 71 75 3D 57 5F 0B 69 E0 E7 3F 3F 3F DF 53 6D 63 9B 05 9D 67 01 59 E0",
         "rewrite_runs": [
-          "「마을은 당분간 통제다!」",
-          "       (순순히 따른다)",
-          "       (날려 버린다)"
+          "「이 마을은, 당분간 폐쇄다!」",
+          "   (순순히, 따른다)",
+          "   (이 녀석을 날려 버린다)"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4166,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              172,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4503,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              172,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4798,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              172,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -624,7 +753,7 @@
     },
     "020-D1": {
       "japanese": "「悪く思うな、これも仕事なんだ」",
-      "baseline": "「원망 마. 이것도 일이야」",
+      "baseline": "「나쁘게 생각하지 마, 이것도 일이니까」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -634,7 +763,111 @@
         "japanese_hex": "DD FC 8F 4F FC 8D 69 73 3D 53 8D 85 FC 88 FB 2D 73 99 1F DE",
         "patched_hex": "DD FC 8F 4F FC 8D 69 73 3D 53 8D 85 FC 88 FB 2D 73 99 1F DE",
         "rewrite_runs": [
-          "「원망 마. 이것도 일이야」"
+          "「나쁘게 생각하지 마, 이것도 일이니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4193,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              195,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4249,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              195,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4530,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              195,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4586,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              195,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4825,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              195,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4881,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              195,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -648,7 +881,7 @@
     },
     "021-D1": {
       "japanese": "「やめるんだ、子供たちがいるだろ!」",
-      "baseline": "「그만해! 애들이 있잖아!」",
+      "baseline": "「그만둬, 아이들이 있잖아!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -658,7 +891,7 @@
         "japanese_hex": "DD 91 83 8B 99 1F 3D FB 0D FB 0E 5F 61 0B 6D 8B 1F 8F AE DE",
         "patched_hex": "DD 91 83 8B 99 1F 3D FB 0D FB 0E 5F 61 0B 6D 8B 1F 8F AE DE",
         "rewrite_runs": [
-          "「그만해! 애들이 있잖아!」"
+          "「그만둬, 아이들이 있잖아!」"
         ]
       },
       "parts": [
@@ -672,7 +905,7 @@
     },
     "022-D1": {
       "japanese": "「う〜む……\n お前には、関係ないが\n ここよりさらに北で\n 何かが始まるらしいんだ」{NEW}\n「本社から社長もいらっしゃる。\n 混乱をさけるためだ。\n ガマンしてくれんか?」",
-      "baseline": "「으음……\n 너와는 상관없긴 한데,\n 여기서 더 북쪽으로 가면\n 무슨 일이 벌어질 모양이야」{NEW}\n「본사에서 사장님도 오신대.\n 혼란을 막아야 하니까\n 좀 참아 줄래?」",
+      "baseline": "「으~음……\n 너와는, 상관없는 일이지만\n 여기보다 더 북쪽에서\n 뭔가 시작될 모양이야」{NEW}\n「본사에서 사장님도 오셔.\n 혼란을 피하려는 거야.\n 좀 참아 주겠어?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -682,13 +915,13 @@
         "japanese_hex": "DD 69 D1 81 D2 D2 E7 3F 71 FA 83 75 41 3D FC B7 FC C0 73 6D 0B E7 3F 53 53 95 89 55 87 75 FC 83 25 E7 3F FB 27 4B 0B FB 7A 7D 8B 87 57 6D 99 1F DE E8 DD FB AA FC 21 4B 87 FC 21 FB C5 85 6D 87 9D 57 9F 8B 3E E7 3F FB 77 FA 4C 9B 55 51 8B 5F 83 1F 3E E7 3F 0A 7C 98 57 65 4F 8D 99 4B AF DE",
         "patched_hex": "DD 69 D1 81 D2 D2 E7 3F 71 FA 83 75 41 3D FC B7 FC C0 73 6D 0B E7 3F 53 53 95 89 55 87 75 FC 83 25 E7 3F FB 27 4B 0B FB 7A 7D 8B 87 57 6D 99 1F DE E8 DD FB AA FC 21 4B 87 FC 21 FB C5 85 6D 87 9D 57 9F 8B 3E E7 3F FB 77 FA 4C 9B 55 51 8B 5F 83 1F 3E E7 3F 0A 7C 98 57 65 4F 8D 99 4B AF DE",
         "rewrite_runs": [
-          "「으음……",
-          " 너와는 상관없긴 한데,",
-          " 여기서 더 북쪽으로 가면",
-          " 무슨 일이 벌어질 모양이야」",
-          "「본사에서 사장님도 오신대.",
-          " 혼란을 막아야 하니까",
-          " 좀 참아 줄래?」"
+          "「으~음……",
+          " 너와는, 상관없는 일이지만",
+          " 여기보다 더 북쪽에서",
+          " 뭔가 시작될 모양이야」",
+          "「본사에서 사장님도 오셔.",
+          " 혼란을 피하려는 거야.",
+          " 좀 참아 주겠어?」"
         ]
       },
       "parts": [
@@ -714,7 +947,7 @@
     },
     "023-D1": {
       "japanese": "「イッ、イリーナさん!?」",
-      "baseline": "「이, 이리나 씨?!」",
+      "baseline": "「이, 이리나 씨!?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -724,7 +957,7 @@
         "japanese_hex": "DD 6C 9C 3D 6C 88 D0 72 55 99 AE AF DE",
         "patched_hex": "DD 6C 9C 3D 6C 88 D0 72 55 99 AE AF DE",
         "rewrite_runs": [
-          "「이, 이리나 씨?!」"
+          "「이, 이리나 씨!?」"
         ]
       },
       "parts": [
@@ -738,7 +971,7 @@
     },
     "025-D1": {
       "japanese": "「ダメダメ!!\n この先は、すごい下り坂なんだ」",
-      "baseline": "「안 돼!\n 앞은 가파른 내리막이야」",
+      "baseline": "「안 돼 안 돼!!\n 이 앞은, 무척 가파른 내리막이야」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -748,8 +981,27 @@
         "japanese_hex": "DD 1E 82 1E 82 AE AE E7 3F 53 7B FB 0B 41 3D 59 13 6D FB 08 89 FE 40 73 99 1F DE",
         "patched_hex": "DD 1E 82 1E 82 AE AE E7 3F 53 7B FB 0B 41 3D 59 13 6D FB 08 89 FE 40 73 99 1F DE",
         "rewrite_runs": [
-          "「안 돼!",
-          " 앞은 가파른 내리막이야」"
+          "「안 돼 안 돼!!",
+          " 이 앞은, 무척 가파른 내리막이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5150,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              192,
+              41
+            ],
+            "after": [
+              219,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -765,7 +1017,7 @@
     },
     "026-D1": {
       "japanese": "「キケンだから、入らないでくれ!」\n    それでも行く\n    親切に、ありがとう",
-      "baseline": "「위험하니까 들어가지 마!」\n       그래도 간다\n       알려 줘서 고마워",
+      "baseline": "「위험하니까, 들어가지 마!」\n    그래도 간다\n    친절히 알려 줘서, 고마워",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -775,9 +1027,9 @@
         "japanese_hex": "DD 4C 50 98 1F 4B 87 3D FB 0A 87 73 6D 25 4F 8D AE DE E7 3F 3F 3F 3F 5D 8D 25 85 FA 7E 4F E7 3F 3F 3F 3F FB C6 FB E4 75 3D 6B 89 0B 67 69",
         "patched_hex": "DD 4C 50 98 1F 4B 87 3D FB 0A 87 73 6D 25 4F 8D AE DE E7 3F 3F 3F 3F 5D 8D 25 85 FA 7E 4F E7 3F 3F 3F 3F FB C6 FB E4 75 3D 6B 89 0B 67 69",
         "rewrite_runs": [
-          "「위험하니까 들어가지 마!」",
-          "       그래도 간다",
-          "       알려 줘서 고마워"
+          "「위험하니까, 들어가지 마!」",
+          "    그래도 간다",
+          "    친절히 알려 줘서, 고마워"
         ]
       },
       "parts": [
@@ -795,7 +1047,7 @@
     },
     "027-D1": {
       "japanese": "「なんだよ、人が親切に……」{NEW}\n「な、なんだ向こうのヤツらは?\n ヤバそうだぜ!」",
-      "baseline": "「뭐야, 알려 줬는데……」{NEW}\n「뭐, 뭐야? 저 녀석들?\n 위험해 보여!」",
+      "baseline": "「뭐야, 기껏 친절하게 알려 줬더니……」{NEW}\n「뭐, 뭐야 저쪽 녀석들은?\n 심상치 않은데!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -805,9 +1057,28 @@
         "japanese_hex": "DD 73 99 1F 95 3D FB 91 0B FB C6 FB E4 75 D2 D2 DE E8 DD 73 3D 73 99 1F FD 33 53 69 7B 90 62 87 41 AF E7 3F 90 00 5D 69 1F 1B AE DE",
         "patched_hex": "DD 73 99 1F 95 3D FB 91 0B FB C6 FB E4 75 D2 D2 DE E8 DD 73 3D 73 99 1F FD 33 53 69 7B 90 62 87 41 AF E7 3F 90 00 5D 69 1F 1B AE DE",
         "rewrite_runs": [
-          "「뭐야, 알려 줬는데……」",
-          "「뭐, 뭐야? 저 녀석들?",
-          " 위험해 보여!」"
+          "「뭐야, 기껏 친절하게 알려 줬더니……」",
+          "「뭐, 뭐야 저쪽 녀석들은?",
+          " 심상치 않은데!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5205,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              179,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -825,7 +1096,7 @@
     },
     "028-D1": {
       "japanese": "「いやいや。\n 当然のことをしたまでさ」",
-      "baseline": "「별말을.\n 당연히 할 일이었어」",
+      "baseline": "「아니야 아니야.\n 당연히 할 일을 했을 뿐이지」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -835,8 +1106,27 @@
         "japanese_hex": "DD 6D 91 6D 91 3E E7 3F FB 95 FC 92 7B 53 67 9B 57 5F 7D 25 55 DE",
         "patched_hex": "DD 6D 91 6D 91 3E E7 3F FB 95 FC 92 7B 53 67 9B 57 5F 7D 25 55 DE",
         "rewrite_runs": [
-          "「별말을.",
-          " 당연히 할 일이었어」"
+          "「아니야 아니야.",
+          " 당연히 할 일을 했을 뿐이지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5468,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              157,
+              41
+            ],
+            "after": [
+              189,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -852,7 +1142,7 @@
     },
     "029-D1": {
       "japanese": "「よし、ヒマだから\n スノーボードの乗り方を\n 教えてやろうか?」\n   たのもうかな\n   興味ないね",
-      "baseline": "「마침 한가한데\n 스노보드 타는 법을\n 가르쳐 줄까?」\n       부탁할게\n       관심 없어",
+      "baseline": "「좋아, 한가하니까\n 스노보드 타는 법을\n 가르쳐 줄까?」\n   부탁해 볼까\n   관심 없어",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -862,11 +1152,11 @@
         "japanese_hex": "DD 95 57 3D 42 7C 1F 4B 87 E7 3F 58 7A D0 08 D0 26 7B FC 19 89 FA 7D 9B E7 3F FC 76 6F 65 91 8F 69 4B AF DE E7 3F 3F 3F 5F 7B 85 69 4B 73 E7 3F 3F 3F FA 9D FB 88 73 6D 79",
         "patched_hex": "DD 95 57 3D 42 7C 1F 4B 87 E7 3F 58 7A D0 08 D0 26 7B FC 19 89 FA 7D 9B E7 3F FC 76 6F 65 91 8F 69 4B AF DE E7 3F 3F 3F 5F 7B 85 69 4B 73 E7 3F 3F 3F FA 9D FB 88 73 6D 79",
         "rewrite_runs": [
-          "「마침 한가한데",
+          "「좋아, 한가하니까",
           " 스노보드 타는 법을",
           " 가르쳐 줄까?」",
-          "       부탁할게",
-          "       관심 없어"
+          "   부탁해 볼까",
+          "   관심 없어"
         ]
       },
       "parts": [
@@ -888,7 +1178,7 @@
     },
     "030-D1": {
       "japanese": "「もう一度説明しようか?」\n   たのむ\n   えんりょする",
-      "baseline": "「한 번 더 설명해 줄까?」\n       부탁할게\n       사양할게",
+      "baseline": "「한 번 더 설명해 줄까?」\n   부탁할게\n   사양할게",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -899,8 +1189,8 @@
         "patched_hex": "DD 85 69 FA 5D FE 8A FC CA FA 52 57 95 69 4B AF DE E7 3F 3F 3F 5F 7B 81 E7 3F 3F 3F 6F 99 89 A3 59 8B",
         "rewrite_runs": [
           "「한 번 더 설명해 줄까?」",
-          "       부탁할게",
-          "       사양할게"
+          "   부탁할게",
+          "   사양할게"
         ]
       },
       "parts": [
@@ -918,7 +1208,7 @@
     },
     "031-D1": {
       "japanese": "「つまんねぇヤツだな!」",
-      "baseline": "「재미없는 녀석이군!」",
+      "baseline": "「재미없는 녀석이네!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -928,7 +1218,7 @@
         "japanese_hex": "DD 63 7D 99 79 AB 90 62 1F 73 AE DE",
         "patched_hex": "DD 63 7D 99 79 AB 90 62 1F 73 AE DE",
         "rewrite_runs": [
-          "「재미없는 녀석이군!」"
+          "「재미없는 녀석이네!」"
         ]
       },
       "parts": [
@@ -942,7 +1232,7 @@
     },
     "032-D1": {
       "japanese": "「さっきは、逃げ出してしまって……\n 何かヤバそうな感じだったんでな」",
-      "baseline": "「아까는 도망쳤지…….\n 어쩐지 위험해 보여서 말이야」",
+      "baseline": "「아까는, 도망쳐 버렸네……\n 뭔가 심상치 않아 보였거든」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -952,8 +1242,8 @@
         "japanese_hex": "DD 55 9D 4D 41 3D FB 84 11 FA 6F 57 65 57 7D 9D 65 D2 D2 E7 3F FB 27 4B 90 00 5D 69 73 FC 9F 17 1F 9D 5F 99 25 73 DE",
         "patched_hex": "DD 55 9D 4D 41 3D FB 84 11 FA 6F 57 65 57 7D 9D 65 D2 D2 E7 3F FB 27 4B 90 00 5D 69 73 FC 9F 17 1F 9D 5F 99 25 73 DE",
         "rewrite_runs": [
-          "「아까는 도망쳤지…….",
-          " 어쩐지 위험해 보여서 말이야」"
+          "「아까는, 도망쳐 버렸네……",
+          " 뭔가 심상치 않아 보였거든」"
         ]
       },
       "parts": [
@@ -969,7 +1259,7 @@
     },
     "033-D1": {
       "japanese": "「それより、向こうの坂を下るには\n スノーボードでもなければ無理だぜ。\n 乗り方を教えてやろうか?」\n   たのもうかな\n   興味ないね",
-      "baseline": "「저쪽 비탈을 내려가려면\n 스노보드 없이는 안 돼.\n 타는 법을 가르쳐 줄까?」\n       부탁할게\n       관심 없어",
+      "baseline": "「그보다, 저쪽 비탈을 내려가려면\n 스노보드 같은 게 없이는 무리야.\n 타는 법을 가르쳐 줄까?」\n   부탁해 볼까\n   관심 없어",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -979,11 +1269,11 @@
         "japanese_hex": "DD 5D 8D 95 89 3D FD 33 53 69 7B FE 40 9B FB 08 8B 75 41 E7 3F 58 7A D0 08 D0 26 25 85 73 51 8D 01 FB 1E FB 80 1F 1B 3E E7 3F FC 19 89 FA 7D 9B FC 76 6F 65 91 8F 69 4B AF DE E7 3F 3F 3F 5F 7B 85 69 4B 73 E7 3F 3F 3F FA 9D FB 88 73 6D 79",
         "patched_hex": "DD 5D 8D 95 89 3D FD 33 53 69 7B FE 40 9B FB 08 8B 75 41 E7 3F 58 7A D0 08 D0 26 25 85 73 51 8D 01 FB 1E FB 80 1F 1B 3E E7 3F FC 19 89 FA 7D 9B FC 76 6F 65 91 8F 69 4B AF DE E7 3F 3F 3F 5F 7B 85 69 4B 73 E7 3F 3F 3F FA 9D FB 88 73 6D 79",
         "rewrite_runs": [
-          "「저쪽 비탈을 내려가려면",
-          " 스노보드 없이는 안 돼.",
+          "「그보다, 저쪽 비탈을 내려가려면",
+          " 스노보드 같은 게 없이는 무리야.",
           " 타는 법을 가르쳐 줄까?」",
-          "       부탁할게",
-          "       관심 없어"
+          "   부탁해 볼까",
+          "   관심 없어"
         ]
       },
       "parts": [
@@ -1005,7 +1295,7 @@
     },
     "034-D1": {
       "japanese": "「わかんねぇヤツだな……\n ケガしてもしらねぇぜ」",
-      "baseline": "「말이 안 통하네…….\n 다쳐도 난 모른다」",
+      "baseline": "「말이 안 통하네……\n 다쳐도 난 모른다」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1015,7 +1305,7 @@
         "japanese_hex": "DD 97 4B 99 79 AB 90 62 1F 73 D2 D2 E7 3F 50 0A 57 65 85 57 87 79 AB 1B DE",
         "patched_hex": "DD 97 4B 99 79 AB 90 62 1F 73 D2 D2 E7 3F 50 0A 57 65 85 57 87 79 AB 1B DE",
         "rewrite_runs": [
-          "「말이 안 통하네…….",
+          "「말이 안 통하네……",
           " 다쳐도 난 모른다」"
         ]
       },
@@ -1032,7 +1322,7 @@
     },
     "035-D1": {
       "japanese": "「なんだアイツら?\n 神羅なのに弱かったな」",
-      "baseline": "「저 녀석들 뭐야?\n 신라치곤 약하던데」",
+      "baseline": "「뭐야 저 녀석들은?\n 신라치고는 약하던데」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1042,8 +1332,8 @@
         "japanese_hex": "DD 73 99 1F 6A 6C 62 87 AF E7 3F FA 35 FA 62 73 7B 75 FA 76 4B 9D 5F 73 DE",
         "patched_hex": "DD 73 99 1F 6A 6C 62 87 AF E7 3F FA 35 FA 62 73 7B 75 FA 76 4B 9D 5F 73 DE",
         "rewrite_runs": [
-          "「저 녀석들 뭐야?",
-          " 신라치곤 약하던데」"
+          "「뭐야 저 녀석들은?",
+          " 신라치고는 약하던데」"
         ]
       },
       "parts": [
@@ -1083,7 +1373,7 @@
     },
     "037-D1": {
       "japanese": "「スノーボードと地図がなければ\n きっと、この先で行き倒れに\n なってしまうぞ!!」",
-      "baseline": "「스노보드랑 지도 없이는\n 저 앞에서 쓰러져\n 죽을지도 몰라!」",
+      "baseline": "「스노보드와 지도가 없으면\n 분명, 더 가다가는\n 쓰러지고 말 거야!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1093,9 +1383,9 @@
         "japanese_hex": "DD 58 7A D0 08 D0 26 67 FA 03 FB 26 0B 73 51 8D 01 E7 3F 4D 9D 67 3D 53 7B FB 0B 25 FA 7E 4D FC B8 8D 75 E7 3F 73 9D 65 57 7D 69 1D AE AE DE",
         "patched_hex": "DD 58 7A D0 08 D0 26 67 FA 03 FB 26 0B 73 51 8D 01 E7 3F 4D 9D 67 3D 53 7B FB 0B 25 FA 7E 4D FC B8 8D 75 E7 3F 73 9D 65 57 7D 69 1D AE AE DE",
         "rewrite_runs": [
-          "「스노보드랑 지도 없이는",
-          " 저 앞에서 쓰러져",
-          " 죽을지도 몰라!」"
+          "「스노보드와 지도가 없으면",
+          " 분명, 더 가다가는",
+          " 쓰러지고 말 거야!!」"
         ]
       },
       "parts": [
@@ -1137,7 +1427,7 @@
     },
     "039-D1": {
       "japanese": "「この先は、すごい下り坂なんだ。\n 行っちゃダメだよ」",
-      "baseline": "「앞은 가파른 내리막이야.\n 가면 안 돼」",
+      "baseline": "「이 앞은, 무척 가파른 내리막이야.\n 가면 안 돼」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1147,8 +1437,44 @@
         "japanese_hex": "DD 53 7B FB 0B 41 3D 59 13 6D FB 08 89 FE 40 73 99 1F 3E E7 3F FA 7E 9D 61 9F 1E 82 1F 95 DE",
         "patched_hex": "DD 53 7B FB 0B 41 3D 59 13 6D FB 08 89 FE 40 73 99 1F 3E E7 3F FA 7E 9D 61 9F 1E 82 1F 95 DE",
         "rewrite_runs": [
-          "「앞은 가파른 내리막이야.",
+          "「이 앞은, 무척 가파른 내리막이야.",
           " 가면 안 돼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5077,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5671,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1164,7 +1490,7 @@
     },
     "040-D1": {
       "japanese": "「北の果てのクレーターに\n バリアが、はられているんだ!\n この先は、行かないほうがいいぜ」",
-      "baseline": "「북쪽 끝 크레이터에\n 배리어가 생겼어!\n 이 앞으론 안 가는 게 좋아」",
+      "baseline": "「북쪽 끝의 크레이터에\n 배리어가, 펼쳐져 있어!\n 이 앞으로는, 가지 않는 게 좋아」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1174,9 +1500,9 @@
         "japanese_hex": "DD FC 83 7B FA 95 65 7B 4E 8C D0 5E D0 75 E7 3F 00 88 6A 0B 3D 41 87 8D 65 6D 8B 99 1F AE E7 3F 53 7B FB 0B 41 3D FA 7E 4B 73 6D 49 69 0B 6D 6D 1B DE",
         "patched_hex": "DD FC 83 7B FA 95 65 7B 4E 8C D0 5E D0 75 E7 3F 00 88 6A 0B 3D 41 87 8D 65 6D 8B 99 1F AE E7 3F 53 7B FB 0B 41 3D FA 7E 4B 73 6D 49 69 0B 6D 6D 1B DE",
         "rewrite_runs": [
-          "「북쪽 끝 크레이터에",
-          " 배리어가 생겼어!",
-          " 이 앞으론 안 가는 게 좋아」"
+          "「북쪽 끝의 크레이터에",
+          " 배리어가, 펼쳐져 있어!",
+          " 이 앞으로는, 가지 않는 게 좋아」"
         ],
         "references": [
           {
@@ -1187,6 +1513,25 @@
             ],
             "matching_phrase": "배리어",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5100,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              206,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -1205,7 +1550,7 @@
     },
     "041-D1": {
       "japanese": "「とっても、まぶしい光が\n クレーターのバリアを突き破ったんだ!\n いったい、何が起こっているんだ!?」",
-      "baseline": "「눈부신 빛이\n 크레이터의 배리어를 뚫었어!\n 대체 무슨 일이야?!」",
+      "baseline": "「무척, 눈부신 빛이\n 크레이터의 배리어를 뚫어 버렸어!\n 대체, 무슨 일이 벌어지고 있는 거야!?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1215,9 +1560,9 @@
         "japanese_hex": "DD 67 9D 65 85 3D 7D 05 57 6D FA BE 0B E7 3F 4E 8C D0 5E D0 7B 00 88 6A 9B FB 5C 4D FA 2A 9D 5F 99 1F AE E7 3F 6D 9D 5F 6D 3D FB 27 0B FC 2E 53 9D 65 6D 8B 99 1F AE AF DE",
         "patched_hex": "DD 67 9D 65 85 3D 7D 05 57 6D FA BE 0B E7 3F 4E 8C D0 5E D0 7B 00 88 6A 9B FB 5C 4D FA 2A 9D 5F 99 1F AE E7 3F 6D 9D 5F 6D 3D FB 27 0B FC 2E 53 9D 65 6D 8B 99 1F AE AF DE",
         "rewrite_runs": [
-          "「눈부신 빛이",
-          " 크레이터의 배리어를 뚫었어!",
-          " 대체 무슨 일이야?!」"
+          "「무척, 눈부신 빛이",
+          " 크레이터의 배리어를 뚫어 버렸어!",
+          " 대체, 무슨 일이 벌어지고 있는 거야!?」"
         ],
         "references": [
           {
@@ -1228,6 +1573,25 @@
             ],
             "matching_phrase": "배리어",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5115,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              213,
+              57
+            ],
+            "after": [
+              252,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -1246,7 +1610,7 @@
     },
     "042-D1": {
       "japanese": "「この村に引っ越してきて\n いきなり、黒マントの男が\n 北に向かうのを見たんだ」{NEW}\n「なんだか、白い雪の中で\n 黒いマントが動くのが\n 不気味だったな」",
-      "baseline": "「이 마을에 이사 오자마자\n 검은 망토를 두른 남자가\n 북쪽으로 가는 걸 봤어」{NEW}\n「새하얀 눈밭에\n 검은 망토가 움직이는 게\n 영 으스스했어」",
+      "baseline": "「이 마을에 이사 와서\n 바로, 검은 망토를 두른 남자가\n 북쪽으로 가는 걸 봤어」{NEW}\n「왠지, 새하얀 눈밭에서\n 검은 망토가 움직이는 게\n 섬뜩하더라」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1256,12 +1620,31 @@
         "japanese_hex": "DD 53 7B FB 3B 75 FC 33 9D FE 34 57 65 4D 65 E7 3F 6D 4D 73 89 3D FA 18 7C 98 66 7B FC AB 0B E7 3F FC 83 75 FD 33 4B 69 7B 9B FB CF 5F 99 1F DE E8 DD 73 99 1F 4B 3D FE B3 6D FB 2A 7B FB 9F 25 E7 3F FA 18 6D 7C 98 66 0B FA 44 4F 7B 0B E7 3F FB 0C FA 3A FB 88 1F 9D 5F 73 DE",
         "patched_hex": "DD 53 7B FB 3B 75 FC 33 9D FE 34 57 65 4D 65 E7 3F 6D 4D 73 89 3D FA 18 7C 98 66 7B FC AB 0B E7 3F FC 83 75 FD 33 4B 69 7B 9B FB CF 5F 99 1F DE E8 DD 73 99 1F 4B 3D FE B3 6D FB 2A 7B FB 9F 25 E7 3F FA 18 6D 7C 98 66 0B FA 44 4F 7B 0B E7 3F FB 0C FA 3A FB 88 1F 9D 5F 73 DE",
         "rewrite_runs": [
-          "「이 마을에 이사 오자마자",
-          " 검은 망토를 두른 남자가",
+          "「이 마을에 이사 와서",
+          " 바로, 검은 망토를 두른 남자가",
           " 북쪽으로 가는 걸 봤어」",
-          "「새하얀 눈밭에",
+          "「왠지, 새하얀 눈밭에서",
           " 검은 망토가 움직이는 게",
-          " 영 으스스했어」"
+          " 섬뜩하더라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5781,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              164,
+              57
+            ],
+            "after": [
+              197,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1285,7 +1668,7 @@
     },
     "043-D1": {
       "japanese": "「ソリすべりは、たのしいよ」",
-      "baseline": "「눈썰매 정말 재밌어」",
+      "baseline": "「썰매는, 재밌어」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1295,7 +1678,7 @@
         "japanese_hex": "DD 5C 88 59 07 89 41 3D 5F 7B 57 6D 95 DE",
         "patched_hex": "DD 5C 88 59 07 89 41 3D 5F 7B 57 6D 95 DE",
         "rewrite_runs": [
-          "「눈썰매 정말 재밌어」"
+          "「썰매는, 재밌어」"
         ]
       },
       "parts": [
@@ -1309,7 +1692,7 @@
     },
     "044-D1": {
       "japanese": "「あの、おじさんたちだ〜れ?」",
-      "baseline": "「저기, 아저씨들 누구야?」",
+      "baseline": "「저기, 아저씨들은 누~구야?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1319,7 +1702,26 @@
         "japanese_hex": "DD 6B 7B 3D 71 17 55 99 5F 61 1F D1 8D AF DE",
         "patched_hex": "DD 6B 7B 3D 71 17 55 99 5F 61 1F D1 8D AF DE",
         "rewrite_runs": [
-          "「저기, 아저씨들 누구야?」"
+          "「저기, 아저씨들은 누~구야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6009,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              25
+            ],
+            "after": [
+              186,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1360,7 +1762,7 @@
     },
     "046-D1": {
       "japanese": "「次は、もっと大きなのを作るんだ」",
-      "baseline": "「다음엔 더 큰 걸 만들 거야」",
+      "baseline": "「다음에는, 더 큰 걸 만들 거야」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1370,7 +1772,7 @@
         "japanese_hex": "DD FD 38 41 3D 85 9D 67 FA 09 4D 73 7B 9B FB AE 8B 99 1F DE",
         "patched_hex": "DD FD 38 41 3D 85 9D 67 FA 09 4D 73 7B 9B FB AE 8B 99 1F DE",
         "rewrite_runs": [
-          "「다음엔 더 큰 걸 만들 거야」"
+          "「다음에는, 더 큰 걸 만들 거야」"
         ]
       },
       "parts": [
@@ -1384,7 +1786,7 @@
     },
     "047-D1": {
       "japanese": "「バリアってな〜に?\n お山のてっぺんの光のこと?」",
-      "baseline": "「배리어가 뭐야?\n 산꼭대기 빛 말하는 거야?」",
+      "baseline": "「배리어가 뭐~야?\n 산꼭대기의 빛 말이야?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1394,8 +1796,8 @@
         "japanese_hex": "DD 00 88 6A 9D 65 73 D1 75 AF E7 3F 71 FA 56 7B 65 9D 30 99 7B FA BE 7B 53 67 AF DE",
         "patched_hex": "DD 00 88 6A 9D 65 73 D1 75 AF E7 3F 71 FA 56 7B 65 9D 30 99 7B FA BE 7B 53 67 AF DE",
         "rewrite_runs": [
-          "「배리어가 뭐야?",
-          " 산꼭대기 빛 말하는 거야?」"
+          "「배리어가 뭐~야?",
+          " 산꼭대기의 빛 말이야?」"
         ],
         "references": [
           {
@@ -1422,7 +1824,7 @@
     },
     "048-D1": {
       "japanese": "「かわいそうな声が\n だんだん大きくなっていくんだ!」{NEW}\n「お山さんが泣いているんだね、きっと。\n どこか、ケガしてるのかな?」",
-      "baseline": "「불쌍한 목소리가\n 점점 커지고 있어!」{NEW}\n「분명 산이 울고 있는 거야.\n 어디 다치기라도 했나?」",
+      "baseline": "「안쓰러운 목소리가\n 점점 커지고 있어!」{NEW}\n「산님이 울고 있는 거야, 분명.\n 어딘가, 다친 걸까?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1432,10 +1834,10 @@
         "japanese_hex": "DD 4B 97 6D 5D 69 73 FC CB 0B E7 3F 1F 99 1F 99 FA 09 4D 4F 73 9D 65 6D 4F 99 1F AE DE E8 DD 71 FA 56 55 99 0B FD 40 6D 65 6D 8B 99 1F 79 3D 4D 9D 67 3E E7 3F 27 53 4B 3D 50 0A 57 65 8B 7B 4B 73 AF DE",
         "patched_hex": "DD 4B 97 6D 5D 69 73 FC CB 0B E7 3F 1F 99 1F 99 FA 09 4D 4F 73 9D 65 6D 4F 99 1F AE DE E8 DD 71 FA 56 55 99 0B FD 40 6D 65 6D 8B 99 1F 79 3D 4D 9D 67 3E E7 3F 27 53 4B 3D 50 0A 57 65 8B 7B 4B 73 AF DE",
         "rewrite_runs": [
-          "「불쌍한 목소리가",
+          "「안쓰러운 목소리가",
           " 점점 커지고 있어!」",
-          "「분명 산이 울고 있는 거야.",
-          " 어디 다치기라도 했나?」"
+          "「산님이 울고 있는 거야, 분명.",
+          " 어딘가, 다친 걸까?」"
         ]
       },
       "parts": [
@@ -1479,7 +1881,7 @@
     },
     "050-D1": {
       "japanese": "「お山のてっぺんに\n バリアがはられているんだって」",
-      "baseline": "「산꼭대기에\n 배리어가 생겼대」",
+      "baseline": "「산꼭대기에\n 배리어가 펼쳐져 있대」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1490,7 +1892,7 @@
         "patched_hex": "DD 71 FA 56 7B 65 9D 30 99 75 E7 3F 00 88 6A 0B 41 87 8D 65 6D 8B 99 1F 9D 65 DE",
         "rewrite_runs": [
           "「산꼭대기에",
-          " 배리어가 생겼대」"
+          " 배리어가 펼쳐져 있대」"
         ],
         "references": [
           {
@@ -1558,7 +1960,7 @@
     },
     "052-D1": {
       "japanese": "  パンチをかわせ!\n    【方向キーの上】\n【方向キーの左】 【方向キーの右】{RED}",
-      "baseline": "  주먹을 피하라!\n     【방향키 위】\n【왼쪽】  【오른쪽】{RED}",
+      "baseline": "  펀치를 피해라!\n    【방향키 위】\n【방향키 왼쪽】 【방향키 오른쪽】{RED}",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1568,9 +1970,9 @@
         "japanese_hex": "3F 3F 29 98 60 9B 4B 97 5B AE E7 3F 3F 3F 3F D7 FA 7D FD 33 4C D0 7B FB 2B D8 E7 D7 FA 7D FD 33 4C D0 7B FB C2 D8 3F D7 FA 7D FD 33 4C D0 7B FA A8 D8 FE D4",
         "patched_hex": "3F 3F 29 98 60 9B 4B 97 5B AE E7 3F 3F 3F 3F D7 FA 7D FD 33 4C D0 7B FB 2B D8 E7 D7 FA 7D FD 33 4C D0 7B FB C2 D8 3F D7 FA 7D FD 33 4C D0 7B FA A8 D8 FE D4",
         "rewrite_runs": [
-          "  주먹을 피하라!",
-          "     【방향키 위】",
-          "【왼쪽】  【오른쪽】"
+          "  펀치를 피해라!",
+          "    【방향키 위】",
+          "【방향키 왼쪽】 【방향키 오른쪽】"
         ]
       },
       "parts": [
@@ -1588,7 +1990,7 @@
     },
     "053-D1": {
       "japanese": "{YELLOW}【方向キーの上】{WHITE} 止まった時に地面をける\n{YELLOW}【方向キーの左】{WHITE} 左移動\n{YELLOW}【方向キーの右】{WHITE} 右移動",
-      "baseline": "{YELLOW}【방향키 위】{WHITE} 멈췄을 때 지면을 찬다\n{YELLOW}【방향키 왼쪽】{WHITE} 왼쪽으로 이동\n{YELLOW}【방향키 오른쪽】{WHITE} 오른쪽으로 이동",
+      "baseline": "{YELLOW}【방향키 위】{WHITE} 멈췄을 때 땅을 박찬다\n{YELLOW}【방향키 왼쪽】{WHITE} 왼쪽으로 이동\n{YELLOW}【방향키 오른쪽】{WHITE} 오른쪽으로 이동",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1599,7 +2001,7 @@
         "patched_hex": "FE D8 D7 FA 7D FD 33 4C D0 7B FB 2B D8 FE D9 3F FA 54 7D 9D 5F FA AB 75 FA 03 FA 4A 9B 51 8B E7 FE D8 D7 FA 7D FD 33 4C D0 7B FB C2 D8 FE D9 3F FB C2 FC 51 FA 44 E7 FE D8 D7 FA 7D FD 33 4C D0 7B FA A8 D8 FE D9 3F FA A8 FC 51 FA 44",
         "rewrite_runs": [
           "【방향키 위】",
-          " 멈췄을 때 지면을 찬다",
+          " 멈췄을 때 땅을 박찬다",
           "【방향키 왼쪽】",
           " 왼쪽으로 이동",
           "【방향키 오른쪽】",
@@ -1627,7 +2029,7 @@
     },
     "054-D1": {
       "japanese": "{YELLOW}【方向キーの下】{WHITE}  ブレーキ\n☐ボタン  ブレーキ\n✕ボタン  ジャンプ",
-      "baseline": "{YELLOW}【방향키 아래】{WHITE} 제동\n☐ 버튼  제동\n✕ 버튼  점프",
+      "baseline": "{YELLOW}【방향키 아래】{WHITE}  브레이크\n☐버튼  브레이크\n✕버튼  점프",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1638,9 +2040,9 @@
         "patched_hex": "FE D8 D7 FA 7D FD 33 4C D0 7B FB 08 D8 FE D9 3F 3F 04 8C D0 4C E7 F8 08 5E 98 3F 3F 04 8C D0 4C E7 F9 08 5E 98 3F 3F 16 9E 98 2D",
         "rewrite_runs": [
           "【방향키 아래】",
-          " 제동",
-          " 버튼  제동",
-          " 버튼  점프"
+          "  브레이크",
+          "버튼  브레이크",
+          "버튼  점프"
         ]
       },
       "parts": [
@@ -1660,7 +2062,7 @@
     },
     "055-D1": {
       "japanese": "{YELLOW}【方向キーの左+R1ボタン】{WHITE}  エッジをきかせる\n{YELLOW}【方向キーの右+R1ボタン】{WHITE}  エッジをきかせる",
-      "baseline": "{YELLOW}【방향키 왼쪽+R1】{WHITE} 보드 날 세우기\n{YELLOW}【방향키 오른쪽+R1】{WHITE} 보드 날 세우기",
+      "baseline": "{YELLOW}【방향키 왼쪽+R1버튼】{WHITE}  보드의 날을 세운다\n{YELLOW}【방향키 오른쪽+R1버튼】{WHITE}  보드의 날을 세운다",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1670,14 +2072,33 @@
         "japanese_hex": "FE D8 D7 FA 7D FD 33 4C D0 7B FB C2 B3 C5 34 08 5E 98 D8 FE D9 3F 3F 6E 9C 16 9B 4D 4B 5B 8B E7 FE D8 D7 FA 7D FD 33 4C D0 7B FA A8 B3 C5 34 08 5E 98 D8 FE D9 3F 3F 6E 9C 16 9B 4D 4B 5B 8B",
         "patched_hex": "FE D8 D7 FA 7D FD 33 4C D0 7B FB C2 B3 C5 34 08 5E 98 D8 FE D9 3F 3F 6E 9C 16 9B 4D 4B 5B 8B E7 FE D8 D7 FA 7D FD 33 4C D0 7B FA A8 B3 C5 34 08 5E 98 D8 FE D9 3F 3F 6E 9C 16 9B 4D 4B 5B 8B",
         "rewrite_runs": [
-          "【방향키 왼쪽+R1】",
-          " 보드 날 세우기",
-          "【방향키 오른쪽+R1】",
-          " 보드 날 세우기"
+          "【방향키 왼쪽+R1버튼】",
+          "  보드의 날을 세운다",
+          "【방향키 오른쪽+R1버튼】",
+          "  보드의 날을 세운다"
         ],
         "preserve_latin": [
           "R",
           "R"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2911,
+            "id": 3,
+            "before": [
+              190,
+              160,
+              260,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1725,7 +2146,7 @@
     },
     "001-D2-3": {
       "japanese": "{CLOUD}\n「この先に、何があるんだ?」",
-      "baseline": "{CLOUD}\n「이 앞엔 뭐가 있지?」",
+      "baseline": "{CLOUD}\n「이 앞에는, 뭐가 있지?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1736,7 +2157,7 @@
         "japanese_hex": "EA E7 DD 53 7B FB 0B 75 3D FB 27 0B 6B 8B 99 1F AF DE",
         "patched_hex": "EA E7 DD 6C E4 FB 86 FB 98 3D 61 13 E4 91 9B AF DE",
         "rewrite_runs": [
-          "「이 앞엔 뭐가 있지?」"
+          "「이 앞에는, 뭐가 있지?」"
         ]
       },
       "parts": [
@@ -1750,7 +2171,7 @@
     },
     "002-D2-3": {
       "japanese": "{CLOUD}\n「ボス……ツォンのことか?\n あれは俺たちじゃない。\n セフィロスが、やったんだ」",
-      "baseline": "{CLOUD}\n「보스…… 청 말인가?\n 우리 짓이 아니야.\n 세피로스가 한 짓이지」",
+      "baseline": "{CLOUD}\n「보스……청 말이야?\n 그건 우리 짓이 아니야.\n 세피로스가, 한 짓이지」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1761,9 +2182,9 @@
         "japanese_hex": "EA E7 DD 08 58 D2 D2 62 AC 98 7B 53 67 4B AF E7 3F 6B 8D 41 FC B1 5F 61 17 9F 73 6D 3E E7 3F 5A 44 A6 8E 58 0B 3D 91 9D 5F 99 1F DE",
         "patched_hex": "EA E7 DD 67 58 D2 D2 FC 25 8B E4 26 A5 31 E4 19 13 AF E7 3F 24 19 E4 68 88 13 E4 7A FB 3A 3E E7 3F 72 76 8E 58 13 3D A6 E4 18 79 DE",
         "rewrite_runs": [
-          "「보스…… 청 말인가?",
-          " 우리 짓이 아니야.",
-          " 세피로스가 한 짓이지」"
+          "「보스……청 말이야?",
+          " 그건 우리 짓이 아니야.",
+          " 세피로스가, 한 짓이지」"
         ],
         "references": [
           {
@@ -1792,7 +2213,7 @@
     },
     "003-D2-3": {
       "japanese": "{CLOUD}\n「ウソなんかついてない……\n セフィロスなんだ」",
-      "baseline": "{CLOUD}\n「거짓말이 아니야……\n 세피로스였어」",
+      "baseline": "{CLOUD}\n「거짓말을 하는 게 아니야……\n 세피로스라고」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1803,8 +2224,44 @@
         "japanese_hex": "EA E7 DD 68 5C 73 99 4B 63 6D 65 73 6D D2 D2 E7 3F 5A 44 A6 8E 58 73 99 1F DE",
         "patched_hex": "EA E7 DD 18 FC 0E 26 8A E4 A5 9B E4 7C 7A D2 D2 E7 3F 72 76 8E 58 7F DE",
         "rewrite_runs": [
-          "「거짓말이 아니야……",
-          " 세피로스였어」"
+          "「거짓말을 하는 게 아니야……",
+          " 세피로스라고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3384,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              163,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3384,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              163,
+              57
+            ],
+            "after": [
+              181,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1845,7 +2302,7 @@
     },
     "006-D2-3": {
       "japanese": "イリーナ\n「いたわ、いそいで!!」",
-      "baseline": "이리나\n「있다! 서둘러!」",
+      "baseline": "이리나\n「찾았다, 서둘러!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1857,7 +2314,7 @@
         "patched_hex": "6C 88 28 E7 DD 91 79 3D 54 FA 79 50 85 AE AE DE",
         "rewrite_runs": [
           "이리나",
-          "「있다! 서둘러!」"
+          "「찾았다, 서둘러!!」"
         ],
         "references": [
           {
@@ -1884,7 +2341,7 @@
     },
     "007-D2-3": {
       "japanese": "イリーナ\n「{CLOUD}……ハァ、ハァ」{NEW}\n「ここから先へは進ませないわよ!」",
-      "baseline": "이리나\n「{CLOUD}…… 하아, 하아」{NEW}\n「여기서부턴 못 지나가!」",
+      "baseline": "이리나\n「{CLOUD}……하아, 하아」{NEW}\n「여기서 더는 못 지나가!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1897,8 +2354,8 @@
         "rewrite_runs": [
           "이리나",
           "「",
-          "…… 하아, 하아」",
-          "「여기서부턴 못 지나가!」"
+          "……하아, 하아」",
+          "「여기서 더는 못 지나가!」"
         ],
         "references": [
           {
@@ -1929,7 +2386,7 @@
     },
     "008-D2-3": {
       "japanese": "イリーナ\n「ヒ・ミ・ツ」{NEW}\n「そんなことは、どうでもいいの!\n よくも私のボスを\n やってくれたわね!」",
-      "baseline": "이리나\n「비밀이야」{NEW}\n「그런 건 아무래도 좋아!\n 감히 내 보스한테\n 그런 짓을 하다니!」",
+      "baseline": "이리나\n「비·밀·이야」{NEW}\n「그런 건, 아무래도 좋아!\n 감히 내 보스한테\n 그런 짓을 하다니!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1941,8 +2398,8 @@
         "patched_hex": "6C 88 28 E7 DD 43 CE FB 17 DE E8 DD 24 51 E4 19 3D 09 FC CA 47 4A E4 98 7A 85 AE E7 3F FB C9 45 E4 28 7B E4 67 58 0D E7 3F 24 53 1B E4 A5 FB 9F 23 85 AE DE",
         "rewrite_runs": [
           "이리나",
-          "「비밀이야」",
-          "「그런 건 아무래도 좋아!",
+          "「비·밀·이야」",
+          "「그런 건, 아무래도 좋아!",
           " 감히 내 보스한테",
           " 그런 짓을 하다니!」"
         ],
@@ -1977,7 +2434,7 @@
     },
     "009-D2-3": {
       "japanese": "イリーナ\n「いいえ、だまされるもんですか」",
-      "baseline": "이리나\n「그런 말에 속을 줄 알아?」",
+      "baseline": "이리나\n「아니, 속아 넘어갈 줄 알고」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -1989,7 +2446,7 @@
         "patched_hex": "6C 88 28 E7 DD 7A FD 30 3D 74 8B 27 03 85 AF DE",
         "rewrite_runs": [
           "이리나",
-          "「그런 말에 속을 줄 알아?」"
+          "「아니, 속아 넘어갈 줄 알고」"
         ],
         "references": [
           {
@@ -2016,7 +2473,7 @@
     },
     "010-D2-3": {
       "japanese": "イリーナ\n「いくら、しらをきってもムダよ。\n 絶対、許せない!!」",
-      "baseline": "이리나\n「시치미를 떼도 소용없어.\n 절대 용서 못 해!」",
+      "baseline": "이리나\n「아무리, 시치미를 떼도 소용없어.\n 절대로, 용서 못 해!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2028,8 +2485,8 @@
         "patched_hex": "6C 88 28 E7 DD 7A 80 88 3D BC FB 08 01 FD 53 92 FB A2 85 3E E7 3F FB D2 42 8E 3D FB B1 54 E4 FB 0D E4 01 AE AE DE",
         "rewrite_runs": [
           "이리나",
-          "「시치미를 떼도 소용없어.",
-          " 절대 용서 못 해!」"
+          "「아무리, 시치미를 떼도 소용없어.",
+          " 절대로, 용서 못 해!!」"
         ],
         "references": [
           {
@@ -2040,6 +2497,42 @@
             ],
             "matching_phrase": "이리나",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 3881,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              175,
+              57
+            ],
+            "after": [
+              210,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3881,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              175,
+              57
+            ],
+            "after": [
+              210,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -2058,7 +2551,7 @@
     },
     "011-D2-3": {
       "japanese": "イリーナ\n「口で言ってもムダなんだったら\n 体に聞いてもらおうじゃないの!」",
-      "baseline": "이리나\n「말로 해 봐야 소용없다면\n 몸으로 가르쳐 주지!」",
+      "baseline": "이리나\n「말로 해도 소용없다면\n 몸으로 알아듣게 해 주지!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2070,8 +2563,8 @@
         "patched_hex": "6C 88 28 E7 DD 26 01 FD 53 92 E4 FB C2 5C E4 7A A4 32 27 E7 3F FB 0C 0B 8E E4 FD 56 1D 09 85 AE DE",
         "rewrite_runs": [
           "이리나",
-          "「말로 해 봐야 소용없다면",
-          " 몸으로 가르쳐 주지!」"
+          "「말로 해도 소용없다면",
+          " 몸으로 알아듣게 해 주지!」"
         ],
         "references": [
           {
@@ -2100,7 +2593,7 @@
     },
     "012-D2-3": {
       "japanese": "イリーナ\n「いえ、私1人で十分よ!\n 私のパンチをよけられるはずがないわ」",
-      "baseline": "이리나\n「아니, 나 혼자면 충분해!\n 내 주먹은 못 피할걸!」",
+      "baseline": "이리나\n「아니, 나 1명이면 충분해!\n 내 펀치는 피할 수 없을걸」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2112,8 +2605,8 @@
         "patched_hex": "6C 88 28 E7 DD 7A FD 30 3D 94 E4 C1 92 8E 45 E4 FC 32 89 01 85 AE E7 3F 6F E4 9A FA CF 8B E4 76 04 E4 BB E4 30 8B E4 18 FB A2 85 DE",
         "rewrite_runs": [
           "이리나",
-          "「아니, 나 혼자면 충분해!",
-          " 내 주먹은 못 피할걸!」"
+          "「아니, 나 1명이면 충분해!",
+          " 내 펀치는 피할 수 없을걸」"
         ],
         "references": [
           {
@@ -2142,7 +2635,7 @@
     },
     "014-D2-3": {
       "japanese": "イリーナ\n「なぜ?\n わざと、よけなかった……」",
-      "baseline": "이리나\n「왜?\n 일부러 안 피했어……」",
+      "baseline": "이리나\n「왜?\n 일부러, 안 피했어……」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2155,7 +2648,7 @@
         "rewrite_runs": [
           "이리나",
           "「왜?",
-          " 일부러 안 피했어……」"
+          " 일부러, 안 피했어……」"
         ],
         "references": [
           {
@@ -2184,7 +2677,7 @@
     },
     "015-D2-3": {
       "japanese": "イリーナ\n「どうせ、あの大氷河を\n 越えられるはずがないわ」{NEW}\n「どこかの家に\n ほうりこんでおいて!」",
-      "baseline": "이리나\n「어차피 저 대빙하를\n 넘을 수 있을 리 없어」{NEW}\n「아무 집에나\n 넣어 둬!」",
+      "baseline": "이리나\n「어차피, 저 대빙하를\n 넘을 수 있을 리가 없어」{NEW}\n「아무 집에나\n 처넣어 둬!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2196,10 +2689,10 @@
         "patched_hex": "6C 88 28 E7 DD 09 FC 13 76 3D 24 E4 42 FB 43 A5 0D E7 3F FA 4F 8B E4 BB E4 91 8B E4 88 E4 30 09 85 DE E8 DD 7A 80 E4 FC 0D 6E 79 13 E7 3F FD 2B 09 49 72 85 AE DE",
         "rewrite_runs": [
           "이리나",
-          "「어차피 저 대빙하를",
-          " 넘을 수 있을 리 없어」",
+          "「어차피, 저 대빙하를",
+          " 넘을 수 있을 리가 없어」",
           "「아무 집에나",
-          " 넣어 둬!」"
+          " 처넣어 둬!」"
         ],
         "references": [
           {
@@ -2210,6 +2703,42 @@
             ],
             "matching_phrase": "이리나",
             "column": "kr_actor"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 4062,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              162,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4062,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              162,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -2232,7 +2761,7 @@
     },
     "016-D2-3": {
       "japanese": "「ハイッ!!」",
-      "baseline": "「네!」",
+      "baseline": "「네!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2243,7 +2772,7 @@
         "japanese_hex": "DD 40 6C 9C AE AE DE",
         "patched_hex": "DD FE 57 AE AE DE",
         "rewrite_runs": [
-          "「네!」"
+          "「네!!」"
         ]
       },
       "parts": [
@@ -2257,7 +2786,7 @@
     },
     "017-D2-3": {
       "japanese": "「わたしたちが、コイツを!」",
-      "baseline": "「이 녀석은 저희가!」",
+      "baseline": "「저희가, 이 녀석을!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2268,7 +2797,7 @@
         "japanese_hex": "DD 97 5F 57 5F 61 0B 3D 52 6C 62 9B AE DE",
         "patched_hex": "DD 68 88 4B 6C 3D 6C 2F 5B 8B AE DE",
         "rewrite_runs": [
-          "「이 녀석은 저희가!」"
+          "「저희가, 이 녀석을!」"
         ]
       },
       "parts": [
@@ -2307,7 +2836,7 @@
     },
     "019-D2-3": {
       "japanese": "「この村は、しばらく閉鎖だ!」\n   (すなおに、したがう)\n   (こいつをぶっとばす)",
-      "baseline": "「마을은 당분간 통제다!」\n       (순순히 따른다)\n       (날려 버린다)",
+      "baseline": "「이 마을은, 당분간 폐쇄다!」\n   (순순히, 따른다)\n   (이 녀석을 날려 버린다)",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2318,9 +2847,9 @@
         "japanese_hex": "DD 53 7B FB 3B 41 3D 57 01 87 4F FC 01 FB B9 1F AE DE E7 3F 3F 3F DF 59 73 71 75 3D 57 5F 0B 69 E0 E7 3F 3F 3F DF 53 6D 63 9B 05 9D 67 01 59 E0",
         "patched_hex": "DD 6C E4 5A 8B 8A 3D 00 89 15 E4 FC 69 56 79 AE DE E7 3F 3F 3F DF FB 8C 95 AD E4 FA 85 FA B9 79 FC 05 E7 3F 3F 3F DF 6C 2F 5B 8B E4 FC 76 79 FC 05",
         "rewrite_runs": [
-          "「마을은 당분간 통제다!」",
-          "       (순순히 따른다)",
-          "       (날려 버린다)"
+          "「이 마을은, 당분간 폐쇄다!」",
+          "   (순순히, 따른다)",
+          "   (이 녀석을 날려 버린다)"
         ]
       },
       "parts": [
@@ -2338,7 +2867,7 @@
     },
     "020-D2-3": {
       "japanese": "「悪く思うな、これも仕事なんだ」",
-      "baseline": "「원망 마. 이것도 일이야」",
+      "baseline": "「나쁘게 생각하지 마, 이것도 일이니까」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2349,7 +2878,213 @@
         "japanese_hex": "DD FC 8F 4F FC 8D 69 73 3D 53 8D 85 FC 88 FB 2D 73 99 1F DE",
         "patched_hex": "DD 28 FD 67 1B E4 2B 14 E4 5A 3D 6C 1F 45 E4 90 6C A8 1E DE",
         "rewrite_runs": [
-          "「원망 마. 이것도 일이야」"
+          "「나쁘게 생각하지 마, 이것도 일이니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4193,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4193,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4249,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4249,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4530,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4530,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4586,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4586,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4825,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4825,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4881,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4881,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              25
+            ],
+            "after": [
+              239,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2363,7 +3098,7 @@
     },
     "021-D2-3": {
       "japanese": "「やめるんだ、子供たちがいるだろ!」",
-      "baseline": "「그만해! 애들이 있잖아!」",
+      "baseline": "「그만둬, 아이들이 있잖아!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2374,7 +3109,7 @@
         "japanese_hex": "DD 91 83 8B 99 1F 3D FB 0D FB 0E 5F 61 0B 6D 8B 1F 8F AE DE",
         "patched_hex": "DD 24 5C 01 A8 3D FB 87 4B 6C E4 67 1E 91 79 1E AE DE",
         "rewrite_runs": [
-          "「그만해! 애들이 있잖아!」"
+          "「그만둬, 아이들이 있잖아!」"
         ]
       },
       "parts": [
@@ -2388,7 +3123,7 @@
     },
     "022-D2-3": {
       "japanese": "「う〜む……\n お前には、関係ないが\n ここよりさらに北で\n 何かが始まるらしいんだ」{NEW}\n「本社から社長もいらっしゃる。\n 混乱をさけるためだ。\n ガマンしてくれんか?」",
-      "baseline": "「으음……\n 너와는 상관없긴 한데,\n 여기서 더 북쪽으로 가면\n 무슨 일이 벌어질 모양이야」{NEW}\n「본사에서 사장님도 오신대.\n 혼란을 막아야 하니까\n 좀 참아 줄래?」",
+      "baseline": "「으~음……\n 너와는, 상관없는 일이지만\n 여기보다 더 북쪽에서\n 뭔가 시작될 모양이야」{NEW}\n「본사에서 사장님도 오셔.\n 혼란을 피하려는 거야.\n 좀 참아 주겠어?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2399,13 +3134,13 @@
         "japanese_hex": "DD 69 D1 81 D2 D2 E7 3F 71 FA 83 75 41 3D FC B7 FC C0 73 6D 0B E7 3F 53 53 95 89 55 87 75 FC 83 25 E7 3F FB 27 4B 0B FB 7A 7D 8B 87 57 6D 99 1F DE E8 DD FB AA FC 21 4B 87 FC 21 FB C5 85 6D 87 9D 57 9F 8B 3E E7 3F FB 77 FA 4C 9B 55 51 8B 5F 83 1F 3E E7 3F 0A 7C 98 57 65 4F 8D 99 4B AF DE",
         "patched_hex": "DD 0B D1 8C D2 D2 E7 3F 2D 6E FC BF 3D 0A 21 30 1D 9B 5C E7 3F 82 71 67 79 E4 55 E4 FB 39 FC 12 6E E7 3F FB 11 13 E4 B0 FB C6 47 31 E4 1F E4 17 7A DE E8 DD FB 31 6D 6E 54 E4 FC A6 93 FA 63 45 E4 84 FA 17 FB 57 3E E7 3F C1 C2 8B E4 FB CA FB CE 68 71 E4 6A 01 54 9B 3E E7 3F FC 18 7A 9A 9B E4 7C 1D 09 AF DE",
         "rewrite_runs": [
-          "「으음……",
-          " 너와는 상관없긴 한데,",
-          " 여기서 더 북쪽으로 가면",
-          " 무슨 일이 벌어질 모양이야」",
-          "「본사에서 사장님도 오신대.",
-          " 혼란을 막아야 하니까",
-          " 좀 참아 줄래?」"
+          "「으~음……",
+          " 너와는, 상관없는 일이지만",
+          " 여기보다 더 북쪽에서",
+          " 뭔가 시작될 모양이야」",
+          "「본사에서 사장님도 오셔.",
+          " 혼란을 피하려는 거야.",
+          " 좀 참아 주겠어?」"
         ]
       },
       "parts": [
@@ -2431,7 +3166,7 @@
     },
     "023-D2-3": {
       "japanese": "「イッ、イリーナさん!?」",
-      "baseline": "「이, 이리나 씨?!」",
+      "baseline": "「이, 이리나 씨!?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2442,7 +3177,7 @@
         "japanese_hex": "DD 6C 9C 3D 6C 88 D0 72 55 99 AE AF DE",
         "patched_hex": "DD 6C 3D 6C 88 28 FB 7E AE AF DE",
         "rewrite_runs": [
-          "「이, 이리나 씨?!」"
+          "「이, 이리나 씨!?」"
         ]
       },
       "parts": [
@@ -2456,7 +3191,7 @@
     },
     "025-D2-3": {
       "japanese": "「ダメダメ!!\n この先は、すごい下り坂なんだ」",
-      "baseline": "「안 돼!\n 앞은 가파른 내리막이야」",
+      "baseline": "「안 돼 안 돼!!\n 이 앞은, 무척 가파른 내리막이야」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2467,8 +3202,44 @@
         "japanese_hex": "DD 1E 82 1E 82 AE AE E7 3F 53 7B FB 0B 41 3D 59 13 6D FB 08 89 FE 40 73 99 1F DE",
         "patched_hex": "DD 8D E4 FC 7E 3D 8D E4 FC 7E AE AE E7 3F 6C E4 FB 86 8A 3D FC 8D FC 25 29 E4 43 B9 FA 31 6C 7F DE",
         "rewrite_runs": [
-          "「안 돼!",
-          " 앞은 가파른 내리막이야」"
+          "「안 돼 안 돼!!",
+          " 이 앞은, 무척 가파른 내리막이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5150,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              192,
+              41
+            ],
+            "after": [
+              219,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5150,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              192,
+              41
+            ],
+            "after": [
+              219,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2484,7 +3255,7 @@
     },
     "026-D2-3": {
       "japanese": "「キケンだから、入らないでくれ!」\n    それでも行く\n    親切に、ありがとう",
-      "baseline": "「위험하니까 들어가지 마!」\n       그래도 간다\n       알려 줘서 고마워",
+      "baseline": "「위험하니까, 들어가지 마!」\n    그래도 간다\n    친절히 알려 줘서, 고마워",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2495,9 +3266,9 @@
         "japanese_hex": "DD 4C 50 98 1F 4B 87 3D FB 0A 87 73 6D 25 4F 8D AE DE E7 3F 3F 3F 3F 5D 8D 25 85 FA 7E 4F E7 3F 3F 3F 3F FB C6 FB E4 75 3D 6B 89 0B 67 69",
         "patched_hex": "DD 6A FC 96 A5 32 27 3D 4B 09 13 9B E4 26 7A FC 02 AE DE E7 3F 3F 3F 3F 24 4F 45 E4 15 79 E7 3F 3F 3F 3F FC 39 FB D2 A5 23 3D 1E FA A2 79",
         "rewrite_runs": [
-          "「위험하니까 들어가지 마!」",
-          "       그래도 간다",
-          "       알려 줘서 고마워"
+          "「위험하니까, 들어가지 마!」",
+          "    그래도 간다",
+          "    친절히 알려 줘서, 고마워"
         ]
       },
       "parts": [
@@ -2515,7 +3286,7 @@
     },
     "027-D2-3": {
       "japanese": "「なんだよ、人が親切に……」{NEW}\n「な、なんだ向こうのヤツらは?\n ヤバそうだぜ!」",
-      "baseline": "「뭐야, 알려 줬는데……」{NEW}\n「뭐, 뭐야? 저 녀석들?\n 위험해 보여!」",
+      "baseline": "「뭐야, 기껏 친절하게 알려 줬더니……」{NEW}\n「뭐, 뭐야 저쪽 녀석들은?\n 심상치 않은데!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2526,9 +3297,45 @@
         "japanese_hex": "DD 73 99 1F 95 3D FB 91 0B FB C6 FB E4 75 D2 D2 DE E8 DD 73 3D 73 99 1F FD 33 53 69 7B 90 62 87 41 AF E7 3F 90 00 5D 69 1F 1B AE DE",
         "patched_hex": "DD 61 7F 3D 6D A1 6C E4 FC 39 FB D2 A5 1B D2 D2 DE E8 DD 61 3D 61 7F E4 94 E4 2F 5B 4B 8A AF E7 3F 6A FC 96 01 67 6C 31 44 AE DE",
         "rewrite_runs": [
-          "「뭐야, 알려 줬는데……」",
-          "「뭐, 뭐야? 저 녀석들?",
-          " 위험해 보여!」"
+          "「뭐야, 기껏 친절하게 알려 줬더니……」",
+          "「뭐, 뭐야 저쪽 녀석들은?",
+          " 심상치 않은데!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5205,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              179,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5205,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              179,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2546,7 +3353,7 @@
     },
     "028-D2-3": {
       "japanese": "「いやいや。\n 当然のことをしたまでさ」",
-      "baseline": "「별말을.\n 당연히 할 일이었어」",
+      "baseline": "「아니야 아니야.\n 당연히 할 일을 했을 뿐이지」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2557,8 +3364,44 @@
         "japanese_hex": "DD 6D 91 6D 91 3E E7 3F FB 95 FC 92 7B 53 67 9B 57 5F 7D 25 55 DE",
         "patched_hex": "DD 6C 51 6C 51 3E E7 3F 06 26 FD 7A 8B DE",
         "rewrite_runs": [
-          "「별말을.",
-          " 당연히 할 일이었어」"
+          "「아니야 아니야.",
+          " 당연히 할 일을 했을 뿐이지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5468,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              157,
+              41
+            ],
+            "after": [
+              189,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5468,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              157,
+              41
+            ],
+            "after": [
+              189,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2574,7 +3417,7 @@
     },
     "029-D2-3": {
       "japanese": "「よし、ヒマだから\n スノーボードの乗り方を\n 教えてやろうか?」\n   たのもうかな\n   興味ないね",
-      "baseline": "「마침 한가한데\n 스노보드 타는 법을\n 가르쳐 줄까?」\n       부탁할게\n       관심 없어",
+      "baseline": "「좋아, 한가하니까\n 스노보드 타는 법을\n 가르쳐 줄까?」\n   부탁해 볼까\n   관심 없어",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2585,11 +3428,11 @@
         "japanese_hex": "DD 95 57 3D 42 7C 1F 4B 87 E7 3F 58 7A D0 08 D0 26 7B FC 19 89 FA 7D 9B E7 3F FC 76 6F 65 91 8F 69 4B AF DE E7 3F 3F 3F 5F 7B 85 69 4B 73 E7 3F 3F 3F FA 9D FB 88 73 6D 79",
         "patched_hex": "DD 98 7A 3D A6 13 A5 32 E7 3F 67 02 E4 A2 31 E4 FB 28 8B E7 3F 13 97 FC 27 FB E5 27 AF DE E7 3F 3F 3F 69 FC 56 A5 9B E7 3F 3F 3F FC B5 62 30 23",
         "rewrite_runs": [
-          "「마침 한가한데",
+          "「좋아, 한가하니까",
           " 스노보드 타는 법을",
           " 가르쳐 줄까?」",
-          "       부탁할게",
-          "       관심 없어"
+          "   부탁해 볼까",
+          "   관심 없어"
         ]
       },
       "parts": [
@@ -2611,7 +3454,7 @@
     },
     "030-D2-3": {
       "japanese": "「もう一度説明しようか?」\n   たのむ\n   えんりょする",
-      "baseline": "「한 번 더 설명해 줄까?」\n       부탁할게\n       사양할게",
+      "baseline": "「한 번 더 설명해 줄까?」\n   부탁할게\n   사양할게",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2623,8 +3466,8 @@
         "patched_hex": "DD 79 B0 E4 A6 B1 E4 FB 51 FB 08 04 27 AF DE E7 3F 3F 3F 69 FC 56 A5 9B E7 3F 3F 3F 6D FB 8D A6 79",
         "rewrite_runs": [
           "「한 번 더 설명해 줄까?」",
-          "       부탁할게",
-          "       사양할게"
+          "   부탁할게",
+          "   사양할게"
         ]
       },
       "parts": [
@@ -2642,7 +3485,7 @@
     },
     "031-D2-3": {
       "japanese": "「つまんねぇヤツだな!」",
-      "baseline": "「재미없는 녀석이군!」",
+      "baseline": "「재미없는 녀석이네!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2653,7 +3496,7 @@
         "japanese_hex": "DD 63 7D 99 79 AB 90 62 1F 73 AE DE",
         "patched_hex": "DD FB CE 62 30 31 E4 2F 5B 6C 22 5C AE DE",
         "rewrite_runs": [
-          "「재미없는 녀석이군!」"
+          "「재미없는 녀석이네!」"
         ]
       },
       "parts": [
@@ -2667,7 +3510,7 @@
     },
     "032-D2-3": {
       "japanese": "「さっきは、逃げ出してしまって……\n 何かヤバそうな感じだったんでな」",
-      "baseline": "「아까는 도망쳤지…….\n 어쩐지 위험해 보여서 말이야」",
+      "baseline": "「아까는, 도망쳐 버렸네……\n 뭔가 심상치 않아 보였거든」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2678,8 +3521,8 @@
         "japanese_hex": "DD 55 9D 4D 41 3D FB 84 11 FA 6F 57 65 57 7D 9D 65 D2 D2 E7 3F FB 27 4B 90 00 5D 69 73 FC 9F 17 1F 9D 5F 99 25 73 DE",
         "patched_hex": "DD 7A 27 95 FB 98 3D 45 FA C6 FD A1 81 09 D2 D2 E7 3F FB 11 13 E4 6A FC 96 A6 E4 71 89 6C E4 4B 09 54 E4 26 7F DE",
         "rewrite_runs": [
-          "「아까는 도망쳤지…….",
-          " 어쩐지 위험해 보여서 말이야」"
+          "「아까는, 도망쳐 버렸네……",
+          " 뭔가 심상치 않아 보였거든」"
         ]
       },
       "parts": [
@@ -2695,7 +3538,7 @@
     },
     "033-D2-3": {
       "japanese": "「それより、向こうの坂を下るには\n スノーボードでもなければ無理だぜ。\n 乗り方を教えてやろうか?」\n   たのもうかな\n   興味ないね",
-      "baseline": "「저쪽 비탈을 내려가려면\n 스노보드 없이는 안 돼.\n 타는 법을 가르쳐 줄까?」\n       부탁할게\n       관심 없어",
+      "baseline": "「그보다, 저쪽 비탈을 내려가려면\n 스노보드 같은 게 없이는 무리야.\n 타는 법을 가르쳐 줄까?」\n   부탁해 볼까\n   관심 없어",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2706,11 +3549,11 @@
         "japanese_hex": "DD 5D 8D 95 89 3D FD 33 53 69 7B FE 40 9B FB 08 8B 75 41 E7 3F 58 7A D0 08 D0 26 25 85 73 51 8D 01 FB 1E FB 80 1F 1B 3E E7 3F FC 19 89 FA 7D 9B FC 76 6F 65 91 8F 69 4B AF DE E7 3F 3F 3F 5F 7B 85 69 4B 73 E7 3F 3F 3F FA 9D FB 88 73 6D 79",
         "patched_hex": "DD 24 1F 67 79 3D 94 FC 12 E4 43 B9 8B E4 6F 70 13 70 59 E7 3F 58 5F 68 E4 67 02 13 E4 7A 32 59 E4 80 88 A8 1E 3E E7 3F A2 31 E4 FB 28 8B E4 13 97 FC 27 FB E5 27 AF DE E7 3F 3F 3F 69 FC 56 04 27 E7 3F 3F 3F FC B5 62 30 31 1A",
         "rewrite_runs": [
-          "「저쪽 비탈을 내려가려면",
-          " 스노보드 없이는 안 돼.",
+          "「그보다, 저쪽 비탈을 내려가려면",
+          " 스노보드 같은 게 없이는 무리야.",
           " 타는 법을 가르쳐 줄까?」",
-          "       부탁할게",
-          "       관심 없어"
+          "   부탁해 볼까",
+          "   관심 없어"
         ]
       },
       "parts": [
@@ -2732,7 +3575,7 @@
     },
     "034-D2-3": {
       "japanese": "「わかんねぇヤツだな……\n ケガしてもしらねぇぜ」",
-      "baseline": "「말이 안 통하네…….\n 다쳐도 난 모른다」",
+      "baseline": "「말이 안 통하네……\n 다쳐도 난 모른다」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2743,7 +3586,7 @@
         "japanese_hex": "DD 97 4B 99 79 AB 90 62 1F 73 D2 D2 E7 3F 50 0A 57 65 85 57 87 79 AB 1B DE",
         "patched_hex": "DD FB A0 60 E4 5E 0D E4 2F 5B 6C 22 5C D2 D2 E7 3F 79 FC 27 45 E4 5E FA B9 79 1E DE",
         "rewrite_runs": [
-          "「말이 안 통하네…….",
+          "「말이 안 통하네……",
           " 다쳐도 난 모른다」"
         ]
       },
@@ -2760,7 +3603,7 @@
     },
     "035-D2-3": {
       "japanese": "「なんだアイツら?\n 神羅なのに弱かったな」",
-      "baseline": "「저 녀석들 뭐야?\n 신라치곤 약하던데」",
+      "baseline": "「뭐야 저 녀석들은?\n 신라치고는 약하던데」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2771,8 +3614,8 @@
         "japanese_hex": "DD 73 99 1F 6A 6C 62 87 AF E7 3F FA 35 FA 62 73 7B 75 FA 76 4B 9D 5F 73 DE",
         "patched_hex": "DD 61 7F E4 94 2F 5B 4B AF E7 3F 77 A8 8F 44 45 E4 FA 76 A5 22 5C DE",
         "rewrite_runs": [
-          "「저 녀석들 뭐야?",
-          " 신라치곤 약하던데」"
+          "「뭐야 저 녀석들은?",
+          " 신라치고는 약하던데」"
         ]
       },
       "parts": [
@@ -2813,7 +3656,7 @@
     },
     "037-D2-3": {
       "japanese": "「スノーボードと地図がなければ\n きっと、この先で行き倒れに\n なってしまうぞ!!」",
-      "baseline": "「스노보드랑 지도 없이는\n 저 앞에서 쓰러져\n 죽을지도 몰라!」",
+      "baseline": "「스노보드와 지도가 없으면\n 분명, 더 가다가는\n 쓰러지고 말 거야!!」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2824,9 +3667,9 @@
         "japanese_hex": "DD 58 7A D0 08 D0 26 67 FA 03 FB 26 0B 73 51 8D 01 E7 3F 4D 9D 67 3D 53 7B FB 0B 25 FA 7E 4D FC B8 8D 75 E7 3F 73 9D 65 57 7D 69 1D AE AE DE",
         "patched_hex": "DD 58 5F 68 E4 67 02 84 E4 9B 45 30 8F E7 3F 89 FB 08 3D 13 79 13 E4 FB 7B 50 FB D8 40 88 1B E7 3F FA 77 E4 18 A8 1E AE AE DE",
         "rewrite_runs": [
-          "「스노보드랑 지도 없이는",
-          " 저 앞에서 쓰러져",
-          " 죽을지도 몰라!」"
+          "「스노보드와 지도가 없으면",
+          " 분명, 더 가다가는",
+          " 쓰러지고 말 거야!!」"
         ]
       },
       "parts": [
@@ -2869,7 +3712,7 @@
     },
     "039-D2-3": {
       "japanese": "「この先は、すごい下り坂なんだ。\n 行っちゃダメだよ」",
-      "baseline": "「앞은 가파른 내리막이야.\n 가면 안 돼」",
+      "baseline": "「이 앞은, 무척 가파른 내리막이야.\n 가면 안 돼」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2880,8 +3723,78 @@
         "japanese_hex": "DD 53 7B FB 0B 41 3D 59 13 6D FB 08 89 FE 40 73 99 1F 3E E7 3F FA 7E 9D 61 9F 1E 82 1F 95 DE",
         "patched_hex": "DD 6C E4 FB 86 8A 3D FC 8D FC 25 29 E4 43 B9 FA 31 6C 7F 3E E7 3F 13 59 E4 8D E4 FC 7E DE",
         "rewrite_runs": [
-          "「앞은 가파른 내리막이야.",
+          "「이 앞은, 무척 가파른 내리막이야.",
           " 가면 안 돼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5077,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5077,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5671,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5671,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              214,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2897,7 +3810,7 @@
     },
     "040-D2-3": {
       "japanese": "「北の果てのクレーターに\n バリアが、はられているんだ!\n この先は、行かないほうがいいぜ」",
-      "baseline": "「북쪽 끝 크레이터에\n 배리어가 생겼어!\n 이 앞으론 안 가는 게 좋아」",
+      "baseline": "「북쪽 끝의 크레이터에\n 배리어가, 펼쳐져 있어!\n 이 앞으로는, 가지 않는 게 좋아」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2908,9 +3821,9 @@
         "japanese_hex": "DD FC 83 7B FA 95 65 7B 4E 8C D0 5E D0 75 E7 3F 00 88 6A 0B 3D 41 87 8D 65 6D 8B 99 1F AE E7 3F 53 7B FB 0B 41 3D FA 7E 4B 73 6D 49 69 0B 6D 6D 1B DE",
         "patched_hex": "DD FB 39 FC 12 E4 FA 3F E4 4E DC 6C D9 6E E7 3F A7 88 09 13 3D FD B7 FC 27 FB D8 91 09 AE E7 3F 6C E4 FB 86 8A 3D 13 9B 7C 31 E4 1B E4 98 7A DE",
         "rewrite_runs": [
-          "「북쪽 끝 크레이터에",
-          " 배리어가 생겼어!",
-          " 이 앞으론 안 가는 게 좋아」"
+          "「북쪽 끝의 크레이터에",
+          " 배리어가, 펼쳐져 있어!",
+          " 이 앞으로는, 가지 않는 게 좋아」"
         ],
         "references": [
           {
@@ -2921,6 +3834,42 @@
             ],
             "matching_phrase": "배리어",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5100,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              206,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5100,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              206,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -2939,7 +3888,7 @@
     },
     "041-D2-3": {
       "japanese": "「とっても、まぶしい光が\n クレーターのバリアを突き破ったんだ!\n いったい、何が起こっているんだ!?」",
-      "baseline": "「눈부신 빛이\n 크레이터의 배리어를 뚫었어!\n 대체 무슨 일이야?!」",
+      "baseline": "「무척, 눈부신 빛이\n 크레이터의 배리어를 뚫어 버렸어!\n 대체, 무슨 일이 벌어지고 있는 거야!?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2950,9 +3899,9 @@
         "japanese_hex": "DD 67 9D 65 85 3D 7D 05 57 6D FA BE 0B E7 3F 4E 8C D0 5E D0 7B 00 88 6A 9B FB 5C 4D FA 2A 9D 5F 99 1F AE E7 3F 6D 9D 5F 6D 3D FB 27 0B FC 2E 53 9D 65 6D 8B 99 1F AE AF DE",
         "patched_hex": "DD B2 68 3D FA 59 69 77 E4 FB 45 6C E7 3F 4E DC 6C D9 7B E4 A7 88 09 0D E4 30 FE 75 09 AE E7 3F 42 BD 3D 80 FB 6D E4 90 6C E4 90 09 29 E4 18 9B AE AF DE",
         "rewrite_runs": [
-          "「눈부신 빛이",
-          " 크레이터의 배리어를 뚫었어!",
-          " 대체 무슨 일이야?!」"
+          "「무척, 눈부신 빛이",
+          " 크레이터의 배리어를 뚫어 버렸어!",
+          " 대체, 무슨 일이 벌어지고 있는 거야!?」"
         ],
         "references": [
           {
@@ -2963,6 +3912,42 @@
             ],
             "matching_phrase": "배리어",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5115,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              213,
+              57
+            ],
+            "after": [
+              252,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5115,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              213,
+              57
+            ],
+            "after": [
+              252,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -2981,7 +3966,7 @@
     },
     "042-D2-3": {
       "japanese": "「この村に引っ越してきて\n いきなり、黒マントの男が\n 北に向かうのを見たんだ」{NEW}\n「なんだか、白い雪の中で\n 黒いマントが動くのが\n 不気味だったな」",
-      "baseline": "「이 마을에 이사 오자마자\n 검은 망토를 두른 남자가\n 북쪽으로 가는 걸 봤어」{NEW}\n「새하얀 눈밭에\n 검은 망토가 움직이는 게\n 영 으스스했어」",
+      "baseline": "「이 마을에 이사 와서\n 바로, 검은 망토를 두른 남자가\n 북쪽으로 가는 걸 봤어」{NEW}\n「왠지, 새하얀 눈밭에서\n 검은 망토가 움직이는 게\n 섬뜩하더라」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -2992,12 +3977,48 @@
         "japanese_hex": "DD 53 7B FB 3B 75 FC 33 9D FE 34 57 65 4D 65 E7 3F 6D 4D 73 89 3D FA 18 7C 98 66 7B FC AB 0B E7 3F FC 83 75 FD 33 4B 69 7B 9B FB CF 5F 99 1F DE E8 DD 73 99 1F 4B 3D FE B3 6D FB 2A 7B FB 9F 25 E7 3F FA 18 6D 7C 98 66 0B FA 44 4F 7B 0B E7 3F FB 0C FA 3A FB 88 1F 9D 5F 73 DE",
         "patched_hex": "DD 6C E4 5A 8B 6E E4 6C 6D 83 79 13 E7 3F 68 CB AD 3D FA 0B 8A E4 FA C6 0F 7B E4 2A 92 13 E7 3F FB 39 FC 12 6E E4 13 31 E4 1A E4 FD 53 09 DE E8 DD FD 85 9B 3D FC B7 E4 FA 59 74 6E 54 E7 3F FA 0B 8A E4 FA C6 0F 13 E4 FB B4 9C 6C 31 E4 1F 6C E7 3F 71 89 E4 28 FD 5E 31 1A DE",
         "rewrite_runs": [
-          "「이 마을에 이사 오자마자",
-          " 검은 망토를 두른 남자가",
+          "「이 마을에 이사 와서",
+          " 바로, 검은 망토를 두른 남자가",
           " 북쪽으로 가는 걸 봤어」",
-          "「새하얀 눈밭에",
+          "「왠지, 새하얀 눈밭에서",
           " 검은 망토가 움직이는 게",
-          " 영 으스스했어」"
+          " 섬뜩하더라」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5781,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              174,
+              57
+            ],
+            "after": [
+              197,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5781,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              174,
+              57
+            ],
+            "after": [
+              197,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3021,7 +4042,7 @@
     },
     "043-D2-3": {
       "japanese": "「ソリすべりは、たのしいよ」",
-      "baseline": "「눈썰매 정말 재밌어」",
+      "baseline": "「썰매는, 재밌어」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3032,7 +4053,7 @@
         "japanese_hex": "DD 5C 88 59 07 89 41 3D 5F 7B 57 6D 95 DE",
         "patched_hex": "DD FA 59 FE 97 B2 31 3D FB CE FD 57 09 DE",
         "rewrite_runs": [
-          "「눈썰매 정말 재밌어」"
+          "「썰매는, 재밌어」"
         ]
       },
       "parts": [
@@ -3046,7 +4067,7 @@
     },
     "044-D2-3": {
       "japanese": "「あの、おじさんたちだ〜れ?」",
-      "baseline": "「저기, 아저씨들 누구야?」",
+      "baseline": "「저기, 아저씨들은 누~구야?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3057,7 +4078,43 @@
         "japanese_hex": "DD 6B 7B 3D 71 17 55 99 5F 61 1F D1 8D AF DE",
         "patched_hex": "DD 94 71 3D 7A 94 FB 7E 4B E4 FA 58 22 D1 AF DE",
         "rewrite_runs": [
-          "「저기, 아저씨들 누구야?」"
+          "「저기, 아저씨들은 누~구야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6009,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              25
+            ],
+            "after": [
+              186,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6009,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              180,
+              25
+            ],
+            "after": [
+              186,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3099,7 +4156,7 @@
     },
     "046-D2-3": {
       "japanese": "「次は、もっと大きなのを作るんだ」",
-      "baseline": "「다음엔 더 큰 걸 만들 거야」",
+      "baseline": "「다음에는, 더 큰 걸 만들 거야」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3110,7 +4167,7 @@
         "japanese_hex": "DD FD 38 41 3D 85 9D 67 FA 09 4D 73 7B 9B FB AE 8B 99 1F DE",
         "patched_hex": "DD 79 8C FB 98 3D 55 E4 FC 52 E4 1A E4 5C 4B E4 18 7F DE",
         "rewrite_runs": [
-          "「다음엔 더 큰 걸 만들 거야」"
+          "「다음에는, 더 큰 걸 만들 거야」"
         ]
       },
       "parts": [
@@ -3124,7 +4181,7 @@
     },
     "047-D2-3": {
       "japanese": "「バリアってな〜に?\n お山のてっぺんの光のこと?」",
-      "baseline": "「배리어가 뭐야?\n 산꼭대기 빛 말하는 거야?」",
+      "baseline": "「배리어가 뭐~야?\n 산꼭대기의 빛 말이야?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3135,8 +4192,8 @@
         "japanese_hex": "DD 00 88 6A 9D 65 73 D1 75 AF E7 3F 71 FA 56 7B 65 9D 30 99 7B FA BE 7B 53 67 AF DE",
         "patched_hex": "DD A7 88 09 13 E4 61 D1 7F AF E7 3F FB 48 FD 11 42 71 7B E4 FB 45 E4 26 A5 31 E4 18 AF DE",
         "rewrite_runs": [
-          "「배리어가 뭐야?",
-          " 산꼭대기 빛 말하는 거야?」"
+          "「배리어가 뭐~야?",
+          " 산꼭대기의 빛 말이야?」"
         ],
         "references": [
           {
@@ -3163,7 +4220,7 @@
     },
     "048-D2-3": {
       "japanese": "「かわいそうな声が\n だんだん大きくなっていくんだ!」{NEW}\n「お山さんが泣いているんだね、きっと。\n どこか、ケガしてるのかな?」",
-      "baseline": "「불쌍한 목소리가\n 점점 커지고 있어!」{NEW}\n「분명 산이 울고 있는 거야.\n 어디 다치기라도 했나?」",
+      "baseline": "「안쓰러운 목소리가\n 점점 커지고 있어!」{NEW}\n「산님이 울고 있는 거야, 분명.\n 어딘가, 다친 걸까?」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3174,10 +4231,10 @@
         "japanese_hex": "DD 4B 97 6D 5D 69 73 FC CB 0B E7 3F 1F 99 1F 99 FA 09 4D 4F 73 9D 65 6D 4F 99 1F AE DE E8 DD 71 FA 56 55 99 0B FD 40 6D 65 6D 8B 99 1F 79 3D 4D 9D 67 3E E7 3F 27 53 4B 3D 50 0A 57 65 8B 7B 4B 73 AF DE",
         "patched_hex": "DD 8D A2 27 FC AE E4 73 88 13 E7 3F FB D3 FB D3 E4 FC 45 FB D8 E4 13 AE DE E8 DD FB 48 FA 63 6C E4 FB B3 1E E4 91 31 E4 18 7F 3D 89 FB 08 3E E7 3F 09 FA 82 13 3D 0A FC 20 E4 FB C2 8A E4 1A 27 AF DE",
         "rewrite_runs": [
-          "「불쌍한 목소리가",
+          "「안쓰러운 목소리가",
           " 점점 커지고 있어!」",
-          "「분명 산이 울고 있는 거야.",
-          " 어디 다치기라도 했나?」"
+          "「산님이 울고 있는 거야, 분명.",
+          " 어딘가, 다친 걸까?」"
         ]
       },
       "parts": [
@@ -3222,7 +4279,7 @@
     },
     "050-D2-3": {
       "japanese": "「お山のてっぺんに\n バリアがはられているんだって」",
-      "baseline": "「산꼭대기에\n 배리어가 생겼대」",
+      "baseline": "「산꼭대기에\n 배리어가 펼쳐져 있대」",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3234,7 +4291,7 @@
         "patched_hex": "DD FB 48 7B E4 FD 11 42 71 6E E7 3F A7 88 09 13 E4 FD B7 FC 27 FB D8 E4 91 42 DE",
         "rewrite_runs": [
           "「산꼭대기에",
-          " 배리어가 생겼대」"
+          " 배리어가 펼쳐져 있대」"
         ],
         "references": [
           {
@@ -3303,7 +4360,17 @@
     },
     "052-D2-3": {
       "japanese": "  パンチをかわせ!\n    【方向キーの上】\n【方向キーの左】 【方向キーの右】{RED}",
-      "baseline": "  주먹을 피하라!\n     【방향키 위】\n【왼쪽】  【오른쪽】",
+      "baseline": "  펀치를 피해라!\n    【방향키 위】\n【방향키 왼쪽】 【방향키 오른쪽】{RED}",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{RED}"
+      ],
+      "latin": [],
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3314,27 +4381,19 @@
         "japanese_hex": "3F 3F 29 98 60 9B 4B 97 5B AE E7 3F 3F 3F 3F D7 FA 7D FD 33 4C D0 7B FB 2B D8 E7 D7 FA 7D FD 33 4C D0 7B FB C2 D8 3F D7 FA 7D FD 33 4C D0 7B FA A8 D8 FE D4",
         "patched_hex": "3F 3F 3F 9A FA CF 8B E4 76 01 A8 AE E7 3F 3F 3F 3F FD CB FB 20 FC 92 FC 53 D0 0A FD CC E7 FD CB FB 20 FC 92 FC 53 D0 FB E1 FD CC 3F FD CB FB 20 FC 92 FC 53 D0 68 FD CC",
         "rewrite_runs": [
-          "  주먹을 피하라!",
-          "     【방향키 위】",
-          "【왼쪽】  【오른쪽】"
-        ]
+          "  펀치를 피해라!",
+          "    【방향키 위】",
+          "【방향키 왼쪽】 【방향키 오른쪽】"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "053-D2-3": {
       "japanese": "{YELLOW}【方向キーの上】{WHITE} 止まった時に地面をける\n{YELLOW}【方向キーの左】{WHITE} 左移動\n{YELLOW}【方向キーの右】{WHITE} 右移動",
-      "baseline": "{YELLOW}【방향키 위】{WHITE} 멈췄을 때 지면을 찬다\n{YELLOW}【방향키 왼쪽】{WHITE} 왼쪽으로 이동\n{YELLOW}【방향키 오른쪽】{WHITE} 오른쪽으로 이동",
+      "baseline": "{YELLOW}【방향키 위】{WHITE} 멈췄을 때 땅을 박찬다\n{YELLOW}【방향키 왼쪽】{WHITE} 왼쪽으로 이동\n{YELLOW}【방향키 오른쪽】{WHITE} 오른쪽으로 이동",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3346,7 +4405,7 @@
         "patched_hex": "FE D8 FD CB FB 20 FC 92 FC 53 D0 0A FD CC FE D9 3F FB 00 FD A3 8B E4 4D E4 9B 59 8B E4 FC 15 79 E7 FE D8 FD CB FB 20 FC 92 FC 53 D0 FB E1 FD CC FE D9 3F FB AF FC 12 E4 6C FA 74 E7 FE D8 FD CB FB 20 FC 92 FC 53 D0 68 FD CC FE D9 3F 83 FA B9 FC 12 E4 6C FA 74",
         "rewrite_runs": [
           "【방향키 위】",
-          " 멈췄을 때 지면을 찬다",
+          " 멈췄을 때 땅을 박찬다",
           "【방향키 왼쪽】",
           " 왼쪽으로 이동",
           "【방향키 오른쪽】",
@@ -3374,7 +4433,7 @@
     },
     "054-D2-3": {
       "japanese": "{YELLOW}【方向キーの下】{WHITE}  ブレーキ\n☐ボタン  ブレーキ\n✕ボタン  ジャンプ",
-      "baseline": "{YELLOW}【방향키 아래】{WHITE} 제동\n☐ 버튼  제동\n✕ 버튼  점프",
+      "baseline": "{YELLOW}【방향키 아래】{WHITE}  브레이크\n☐버튼  브레이크\n✕버튼  점프",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3386,9 +4445,9 @@
         "patched_hex": "FE D8 FD CB FB 20 FC 92 FC 53 D0 A5 FD CC FE D9 3F 3F 6B DC 6C 4E E7 F8 40 FC 6D E4 6B DC 6C 4E E7 F9 40 FC 6D E4 FB D3 A4",
         "rewrite_runs": [
           "【방향키 아래】",
-          " 제동",
-          " 버튼  제동",
-          " 버튼  점프"
+          "  브레이크",
+          "버튼  브레이크",
+          "버튼  점프"
         ]
       },
       "parts": [
@@ -3408,7 +4467,7 @@
     },
     "055-D2-3": {
       "japanese": "{YELLOW}【方向キーの左+R1ボタン】{WHITE}  エッジをきかせる\n{YELLOW}【方向キーの右+R1ボタン】{WHITE}  エッジをきかせる",
-      "baseline": "{YELLOW}【방향키 왼쪽+R1】{WHITE} 보드 날 세우기\n{YELLOW}【방향키 오른쪽+R1】{WHITE} 보드 날 세우기",
+      "baseline": "{YELLOW}【방향키 왼쪽+R1버튼】{WHITE}  보드의 날을 세운다\n{YELLOW}【방향키 오른쪽+R1버튼】{WHITE}  보드의 날을 세운다",
       "seed": {
         "field": "SNOW.DAT",
         "discs": [
@@ -3419,14 +4478,50 @@
         "japanese_hex": "FE D8 D7 FA 7D FD 33 4C D0 7B FB C2 B3 C5 34 08 5E 98 D8 FE D9 3F 3F 6E 9C 16 9B 4D 4B 5B 8B E7 FE D8 D7 FA 7D FD 33 4C D0 7B FA A8 B3 C5 34 08 5E 98 D8 FE D9 3F 3F 6E 9C 16 9B 4D 4B 5B 8B",
         "patched_hex": "FE D8 FD CB FB 20 FC 92 FC 53 D0 FB E1 B3 FC C1 34 40 FC 6D FD CC FE D9 3F 3F FC 9E 9B 0D E4 FD 2B 31 79 E7 FE D8 FD CB FB 20 FC 92 FC 53 D0 68 B3 FC C1 34 40 FC 6D FD CC FE D9 3F 3F FC 9E 9B 0D E4 FD 2B 31 79",
         "rewrite_runs": [
-          "【방향키 왼쪽+R1】",
-          " 보드 날 세우기",
-          "【방향키 오른쪽+R1】",
-          " 보드 날 세우기"
+          "【방향키 왼쪽+R1버튼】",
+          "  보드의 날을 세운다",
+          "【방향키 오른쪽+R1버튼】",
+          "  보드의 날을 세운다"
         ],
         "preserve_latin": [
           "R",
           "R"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2911,
+            "id": 3,
+            "before": [
+              190,
+              160,
+              260,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2911,
+            "id": 3,
+            "before": [
+              190,
+              160,
+              260,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [

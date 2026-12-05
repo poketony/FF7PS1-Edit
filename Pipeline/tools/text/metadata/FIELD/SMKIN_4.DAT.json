@@ -28,7 +28,7 @@
     },
     "026-D1": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "SMKIN_4.DAT",
         "discs": [
@@ -38,9 +38,9 @@
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
         "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
         "rewrite_runs": [
-          "【세이브 포인트】",
+          "【저장 포인트】",
           "메뉴를 열고 ",
-          "「세이브」",
+          "「저장」",
           "를 선택하면",
           "게임 상태를 저장할 수 있습니다."
         ],
@@ -93,7 +93,7 @@
     },
     "026-D2-3": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "SMKIN_4.DAT",
         "discs": [
@@ -104,9 +104,9 @@
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
         "patched_hex": "FD CB 72 8E 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 70 FE D5 DD 72 8E 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 5C E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
         "rewrite_runs": [
-          "【세이브 포인트】",
+          "【저장 포인트】",
           "메뉴를 열고 ",
-          "「세이브」",
+          "「저장」",
           "를 선택하면",
           "게임 상태를 저장할 수 있습니다."
         ],
@@ -142,7 +142,10 @@
           1
         ],
         "japanese_hex": "38 FC 05 FA 69 FA 2B FB A7",
-        "patched_hex": "38 B1 E4 5A FC A5 8E"
+        "patched_hex": "38 B1 E4 5A FC A5 8E",
+        "rewrite_runs": [
+          "5번 마황로"
+        ]
       },
       "parts": [
         "",
@@ -150,12 +153,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "5番魔晄炉",
-      "baseline": "5적 마황더",
+      "baseline": "5번 마황로",
       "seed": {
         "field": "SMKIN_4.DAT",
         "string_id": 4,
@@ -164,7 +167,10 @@
           3
         ],
         "japanese_hex": "38 FC 05 FA 69 FA 2B FB A7",
-        "patched_hex": "38 65 E4 5A FC A5 55"
+        "patched_hex": "38 65 E4 5A FC A5 55",
+        "rewrite_runs": [
+          "5번 마황로"
+        ]
       },
       "parts": [
         "",
@@ -172,7 +178,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

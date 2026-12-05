@@ -4,7 +4,7 @@
   "rows": {
     "007": {
       "japanese": "民家",
-      "baseline": "민가 ",
+      "baseline": "민가",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 7,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FD 06 FC 18",
-        "patched_hex": "FB 15 13 E4"
+        "patched_hex": "FB 15 13 E4",
+        "rewrite_runs": [
+          "민가"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "B0 29 96 D0 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 08 FB B7 E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 08 FB B7 E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『파워 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "115": {
       "japanese": "「ん〜、何かおもしろいシャレは\n ないかな?」",
-      "baseline": "「음〜, 뭔가 재밌는 개그가\n 없을까?」",
+      "baseline": "「음~, 뭔가 재미있는 말장난은\n 없을까?」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 115,
@@ -60,7 +66,115 @@
           3
         ],
         "japanese_hex": "DD 99 D1 3D FB 27 4B 71 85 57 8F 6D 56 9E 8C 41 E7 3F 73 6D 4B 73 AF DE",
-        "patched_hex": "DD 8C D1 3D E4 FB 11 13 E4 FB CE FD 57 31 E4 FC C0 24 13 E7 3F 30 8B 27 AF DE"
+        "patched_hex": "DD 8C D1 3D E4 FB 11 13 E4 FB CE FD 57 31 E4 FC C0 24 13 E7 3F 30 8B 27 AF DE",
+        "rewrite_runs": [
+          "「음~, 뭔가 재미있는 말장난은",
+          " 없을까?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2426,
+            "id": 3,
+            "before": [
+              33,
+              25,
+              178,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2426,
+            "id": 3,
+            "before": [
+              33,
+              25,
+              178,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2426,
+            "id": 3,
+            "before": [
+              33,
+              25,
+              178,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2500,
+            "id": 3,
+            "before": [
+              112,
+              25,
+              178,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2500,
+            "id": 3,
+            "before": [
+              112,
+              25,
+              178,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2500,
+            "id": 3,
+            "before": [
+              112,
+              25,
+              178,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -70,7 +184,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "116": {
@@ -85,7 +199,11 @@
           3
         ],
         "japanese_hex": "DD FA 58 FC 7A 7B FB 91 FB 74 9B FD 32 97 5B 8B 53 67 3E E7 3F 5D 8D 0B 97 5F 57 7B FA 21 FA 42 D2 D2 DE",
-        "patched_hex": "DD 72 0A E4 6D A1 4B 8B E4 FB B5 71 31 E4 1F 3E E7 3F 24 1F 6C E4 28 7B E4 6D FB 08 D2 D2 DE"
+        "patched_hex": "DD 72 0A E4 6D A1 4B 8B E4 FB B5 71 31 E4 1F 3E E7 3F 24 1F 6C E4 28 7B E4 6D FB 08 D2 D2 DE",
+        "rewrite_runs": [
+          "「세상 사람들을 웃기는 것.",
+          " 그것이 나의 사명……」"
+        ]
       },
       "parts": [
         "",
@@ -95,12 +213,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "117": {
       "japanese": "「おっ、{CID}!\n ついに究極のシャレを考えついたんだ!\n ぜひ聞いてくれよ」",
-      "baseline": "「옷,{CID}!\n 드디어 궁극의 개그가 떠올랐다!\n 부디 꼭 들어줘!」",
+      "baseline": "「오, {CID}!\n 드디어 궁극의 말장난을 생각해 냈어!\n 꼭 한번 들어 봐」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 117,
@@ -110,7 +228,66 @@
           3
         ],
         "japanese_hex": "DD 71 9D 3D F2 AE E7 3F 63 6D 75 FA 33 FA B3 7B 56 9E 8C 9B FC 91 6F 63 6D 5F 99 1F AE E7 3F 1B 43 FC 86 6D 65 4F 8D 95 DE",
-        "patched_hex": "DD FB A8 3D F2 AE E7 3F 02 FA 97 09 E4 FA 27 FA 2B 7B E4 FC C0 24 13 E4 FA 88 FB A5 FD 4B 79 AE E7 3F 69 FA 97 E4 FD 11 E4 4B 09 FC 02 AE DE"
+        "patched_hex": "DD FB A8 3D F2 AE E7 3F 02 FA 97 09 E4 FA 27 FA 2B 7B E4 FC C0 24 13 E4 FA 88 FB A5 FD 4B 79 AE E7 3F 69 FA 97 E4 FD 11 E4 4B 09 FC 02 AE DE",
+        "rewrite_runs": [
+          "「오, ",
+          "!",
+          " 드디어 궁극의 말장난을 생각해 냈어!",
+          " 꼭 한번 들어 봐」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2250,
+            "id": 3,
+            "before": [
+              82,
+              8,
+              222,
+              57
+            ],
+            "after": [
+              232,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2250,
+            "id": 3,
+            "before": [
+              82,
+              8,
+              222,
+              57
+            ],
+            "after": [
+              232,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2250,
+            "id": 3,
+            "before": [
+              82,
+              8,
+              222,
+              57
+            ],
+            "after": [
+              232,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -124,12 +301,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "118": {
       "japanese": "{CID}\n「おまえのダジャレは聞きあきたが\n しかたないから聞いてやる。\n ホレ、言ってみろ」",
-      "baseline": "{CID}\n「너의 서투른 개그는 질려버렸지만\n 별 수 없으니까 들어주지.\n 자,말해 봐라」",
+      "baseline": "{CID}\n「네 말장난은 듣기도 지겹지만\n 별수 없으니 들어는 주마.\n 자, 말해 봐」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 118,
@@ -139,7 +316,12 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 71 7D 6F 7B 1E 16 9E 8C 41 FC 86 4D 6B 4D 5F 0B E7 3F 57 4B 5F 73 6D 4B 87 FC 86 6D 65 91 8B 3E E7 3F 48 8C 3D FC 58 9D 65 7F 8F DE",
-        "patched_hex": "F2 E7 DD 2D 7B E4 54 FC 6A FA B9 E4 FC C0 24 31 E4 FC 0B 70 40 FA A7 9B 5C E7 3F 06 E4 BB E4 30 0B 32 27 E4 4B 09 9A 9B 3E E7 3F 92 3D 26 01 E4 03 A8 DE"
+        "patched_hex": "F2 E7 DD 2D 7B E4 54 FC 6A FA B9 E4 FC C0 24 31 E4 FC 0B 70 40 FA A7 9B 5C E7 3F 06 E4 BB E4 30 0B 32 27 E4 4B 09 9A 9B 3E E7 3F 92 3D 26 01 E4 03 A8 DE",
+        "rewrite_runs": [
+          "「네 말장난은 듣기도 지겹지만",
+          " 별수 없으니 들어는 주마.",
+          " 자, 말해 봐」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -151,12 +333,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "119": {
       "japanese": "「ええと、なんだったっけな……」{NEW}\n「『みんな、のたうち回ってるど』{PAUSE}\n じゃなくて\n 『神羅のタークスのルード』\n って奴がきてるぜ」",
-      "baseline": "「에 그러니까,뭐였더라……」{NEW}\n「『턱수염 물범』{PAUSE}\n 이 아니라\n 「턱스의 루드」\n 란 녀석이 왔다구」",
+      "baseline": "「그러니까, 뭐였더라……」{NEW}\n「『신라의 턱수염, 루드』{PAUSE}\n 가 아니라\n 『신라의 턱스 루드』\n 라는 녀석이 왔더라고」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 119,
@@ -166,7 +348,14 @@
           3
         ],
         "japanese_hex": "DD 6F 6F 67 3D 73 99 1F 9D 5F 9D 51 73 D2 D2 DE E8 DD B0 7F 99 73 3D 7B 5F 69 61 FA 8E 9D 65 8B 27 B1 FE DC E7 3F 17 9F 73 4F 65 E7 3F B0 FA 35 FA 62 7B 5E D0 4E 58 7B 8A D0 26 B1 E7 3F 9D 65 FE 46 0B 4D 65 8B 1B DE",
-        "patched_hex": "DD 6E E4 24 50 32 27 3D 61 FB 9F 55 A8 D2 D2 DE E8 DD FD C8 FB 79 BB FA 06 E4 FB 10 FB 27 FD C9 FE DC E7 3F 6C E4 7A 32 A8 E7 3F DD FB 79 58 7B E4 FA B3 02 DE E7 3F C2 E4 2F 5B 6C E4 FB AB 79 22 DE"
+        "patched_hex": "DD 6E E4 24 50 32 27 3D 61 FB 9F 55 A8 D2 D2 DE E8 DD FD C8 FB 79 BB FA 06 E4 FB 10 FB 27 FD C9 FE DC E7 3F 6C E4 7A 32 A8 E7 3F DD FB 79 58 7B E4 FA B3 02 DE E7 3F C2 E4 2F 5B 6C E4 FB AB 79 22 DE",
+        "rewrite_runs": [
+          "「그러니까, 뭐였더라……」",
+          "「『신라의 턱수염, 루드』",
+          " 가 아니라",
+          " 『신라의 턱스 루드』",
+          " 라는 녀석이 왔더라고」"
+        ]
       },
       "parts": [
         "",
@@ -182,12 +371,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "120": {
       "japanese": "「『ルーファウスの若社長は目がみっつ』{PAUSE}\n じゃなくて\n ルーファウスの若社長はメカニックを集めて」{NEW}\n「『あんたのブランケットにまったりとしたハム』{PAUSE}\n じゃなくて\n あんたのボロロケットにマテリアボムを積んで\n 打ち上げるつもりらしいぜ」",
-      "baseline": "「 『루퍼스 신회장은 기자들을 모함』{PAUSE}\n 이 아니라\n 루퍼스 신회장은 기술자들을 모아」{NEW}\n「 『네 로켓에 카페테리아를 탑재』{PAUSE}\n 가 아니라\n 네 로켓에 마테리아를 탑재해\n 발사할 생각인 것 같아」",
+      "baseline": "「『젊은 사장 루퍼스가 기자들을 모함해』{PAUSE}\n 가 아니라\n 젊은 사장 루퍼스가 기술자들을 모아서」{NEW}\n「『네 담요에 카페테리아의 느끼한 햄』{PAUSE}\n 이 아니라\n 네 고물 로켓에 마테리아 폭탄을 실어서\n 쏘아 올릴 생각이라더군」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 120,
@@ -197,7 +386,16 @@
           3
         ],
         "japanese_hex": "DD B0 8A D0 44 A4 68 58 7B FD 0A FC 21 FB C5 41 FA C2 0B 7F 9D 63 B1 FE DC E7 3F 17 9F 73 4F 65 E7 3F 8A D0 44 A4 68 58 7B FD 0A FC 21 FB C5 41 82 4A 74 9C 4E 9B FC 8A 83 65 DE E8 DD B0 6B 99 5F 7B 04 86 98 50 9C 66 75 7D 9D 5F 89 67 57 5F 40 80 B1 FE DC E7 3F 17 9F 73 4F 65 E7 3F 6B 99 5F 7B 08 8E 8E 50 9C 66 75 7C 64 88 6A 08 80 9B FE CE 99 25 E7 3F FA 48 61 FB 2B 11 8B 63 85 89 87 57 6D 1B DE",
-        "patched_hex": "DD E4 FD C8 FA B3 FC 77 58 E4 77 FC A6 93 8A E4 71 92 4B 8B E4 5E E3 FD C9 FE DC E7 3F 6C E4 7A 32 A8 E7 3F FA B3 FC 77 58 E4 77 FC A6 93 8A E4 71 FB 61 92 4B 8B E4 5E 7A DE E8 DD E4 FD C8 AA E4 8E FC 49 6E E4 A0 FC 78 A3 88 7A 0D E4 FC 59 FB CE FD C9 FE DC E7 3F 13 E4 7A 32 A8 E7 3F AA E4 8E FC 49 6E E4 5A A3 88 7A 0D E4 FC 59 FB CE 01 E7 3F 63 6D 04 E4 2B 14 8F E4 1F E4 17 7A DE"
+        "patched_hex": "DD E4 FD C8 FA B3 FC 77 58 E4 77 FC A6 93 8A E4 71 92 4B 8B E4 5E E3 FD C9 FE DC E7 3F 6C E4 7A 32 A8 E7 3F FA B3 FC 77 58 E4 77 FC A6 93 8A E4 71 FB 61 92 4B 8B E4 5E 7A DE E8 DD E4 FD C8 AA E4 8E FC 49 6E E4 A0 FC 78 A3 88 7A 0D E4 FC 59 FB CE FD C9 FE DC E7 3F 13 E4 7A 32 A8 E7 3F AA E4 8E FC 49 6E E4 5A A3 88 7A 0D E4 FC 59 FB CE 01 E7 3F 63 6D 04 E4 2B 14 8F E4 1F E4 17 7A DE",
+        "rewrite_runs": [
+          "「『젊은 사장 루퍼스가 기자들을 모함해』",
+          " 가 아니라",
+          " 젊은 사장 루퍼스가 기술자들을 모아서」",
+          "「『네 담요에 카페테리아의 느끼한 햄』",
+          " 이 아니라",
+          " 네 고물 로켓에 마테리아 폭탄을 실어서",
+          " 쏘아 올릴 생각이라더군」"
+        ]
       },
       "parts": [
         "",
@@ -217,12 +415,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "121": {
       "japanese": "{CID}\n「……久しぶりに会って\n おめえのくだらねぇダジャレも\n なつかしいと思ったが……」",
-      "baseline": "{CID}\n「……오랫만에 만나서\n 네놈의 시시하고 서투른 개그도\n 그립다고 생각했지만……」",
+      "baseline": "{CID}\n「……오랜만에 만나서\n 네놈의 시시한 말장난도\n 그립게 느껴졌는데……」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 121,
@@ -232,7 +430,12 @@
           3
         ],
         "japanese_hex": "F2 E7 DD D2 D2 FC 22 57 05 89 75 FB 03 9D 65 E7 3F 71 83 6F 7B 4F 1F 87 79 AB 1E 16 9E 8C 85 E7 3F 73 63 4B 57 6D 67 FC 8D 9D 5F 0B D2 D2 DE",
-        "patched_hex": "F2 E7 DD D2 D2 83 FD 4C 5C 6E E4 5C 28 54 E7 3F AA FA 55 7B E4 B0 B0 A5 1E E4 54 FC 6A FA B9 E4 FC C0 24 45 E7 3F 24 FA BF 79 1E E4 2B 14 0E 9B 5C D2 D2 DE"
+        "patched_hex": "F2 E7 DD D2 D2 83 FD 4C 5C 6E E4 5C 28 54 E7 3F AA FA 55 7B E4 B0 B0 A5 1E E4 54 FC 6A FA B9 E4 FC C0 24 45 E7 3F 24 FA BF 79 1E E4 2B 14 0E 9B 5C D2 D2 DE",
+        "rewrite_runs": [
+          "「……오랜만에 만나서",
+          " 네놈의 시시한 말장난도",
+          " 그립게 느껴졌는데……」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -244,12 +447,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "122": {
       "japanese": "「いやいや\n そんなていちょう(艇長)にほめるなよ〜」",
-      "baseline": "「에구에구,\n 그렇게까지 칭찬하지 마〜」",
+      "baseline": "「아니 아니\n 그렇게 과장(함장)해서 칭찬하지 마~」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 122,
@@ -259,7 +462,64 @@
           3
         ],
         "japanese_hex": "DD 6D 91 6D 91 E7 3F 5D 99 73 65 6D 61 A3 69 DF FC 0B FB C5 E0 75 49 83 8B 73 95 D1 DE",
-        "patched_hex": "DD 6E 22 6E 22 3D E7 3F 24 53 1B 27 9B E4 FC 3C FC 15 A5 9B E4 5A D1 DE"
+        "patched_hex": "DD 6E 22 6E 22 3D E7 3F 24 53 1B 27 9B E4 FC 3C FC 15 A5 9B E4 5A D1 DE",
+        "rewrite_runs": [
+          "「아니 아니",
+          " 그렇게 과장(함장)해서 칭찬하지 마~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2360,
+            "id": 3,
+            "before": [
+              47,
+              8,
+              243,
+              41
+            ],
+            "after": [
+              247,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2360,
+            "id": 3,
+            "before": [
+              47,
+              8,
+              243,
+              41
+            ],
+            "after": [
+              247,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2360,
+            "id": 3,
+            "before": [
+              47,
+              8,
+              243,
+              41
+            ],
+            "after": [
+              247,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -269,7 +529,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "123": {
@@ -284,7 +544,10 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 91 9D 2A 80 4A 63 4F 1B AE DE",
-        "patched_hex": "F2 E7 DD FB 9A B0 E4 FB 9C FB 1C AA AE DE"
+        "patched_hex": "F2 E7 DD FB 9A B0 E4 FB 9C FB 1C AA AE DE",
+        "rewrite_runs": [
+          "「역시 열받네!」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -292,12 +555,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "124": {
       "japanese": "「ひ、ひどい……」",
-      "baseline": "「너,너무해……」",
+      "baseline": "「너, 너무해……」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 124,
@@ -307,7 +570,10 @@
           3
         ],
         "japanese_hex": "DD 43 3D 43 27 6D D2 D2 DE",
-        "patched_hex": "DD 2D 3D 2D 80 01 D2 D2 DE"
+        "patched_hex": "DD 2D 3D 2D 80 01 D2 D2 DE",
+        "rewrite_runs": [
+          "「너, 너무해……」"
+        ]
       },
       "parts": [
         "",
@@ -315,12 +581,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "125": {
       "japanese": "{CID}\n「けっ!\n おめえがつまらねぇこと言うからだ」",
-      "baseline": "{CID}\n「쳇!\n 네놈이 재미없는 걸 말해서 그런 거야」",
+      "baseline": "{CID}\n「쳇!\n 네놈이 시답잖은 소리를 하니까 그렇지」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 125,
@@ -330,7 +596,64 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 51 9D AE E7 3F 71 83 6F 0B 63 7D 87 79 AB 53 67 FC 58 69 4B 87 1F DE",
-        "patched_hex": "F2 E7 DD FD A0 AE E7 3F AA FA 55 6C E4 FB CE 62 30 31 E4 1A E4 26 01 54 E4 24 51 E4 18 7F DE"
+        "patched_hex": "F2 E7 DD FD A0 AE E7 3F AA FA 55 6C E4 FB CE 62 30 31 E4 1A E4 26 01 54 E4 24 51 E4 18 7F DE",
+        "rewrite_runs": [
+          "「쳇!",
+          " 네놈이 시답잖은 소리를 하니까 그렇지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2036,
+            "id": 0,
+            "before": [
+              8,
+              18,
+              240,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2036,
+            "id": 0,
+            "before": [
+              8,
+              18,
+              240,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2036,
+            "id": 0,
+            "before": [
+              8,
+              18,
+              240,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -340,12 +663,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "126": {
       "japanese": "{CID}\n「いらん邪魔が入ったが……」{NEW}\n「ルーファウスのボンボン野郎が\n オレさまのロケットを使って\n 何かやらかすつもりらしいな」{NEW}\n「ロケットの発射台の方に\n 行ってみるとすっか!」",
-      "baseline": "{CID}\n「쓸데없는 방해가 들어왔지만……」{NEW}\n「루퍼스의 도련님 자식이\n 이몸의 로켓을 사용해\n 뭔가 저지를 작정인것 같은데」{NEW}\n「로켓의 발사대쪽에\n 한번 가보실까!」",
+      "baseline": "{CID}\n「쓸데없는 방해를 받긴 했지만……」{NEW}\n「루퍼스 그 도련님 자식이\n 이 몸의 로켓으로\n 무슨 짓을 벌일 작정인가 보군」{NEW}\n「로켓 발사대 쪽으로\n 한번 가 볼까!」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 126,
@@ -355,7 +678,68 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 6D 87 99 FA 39 FA 69 0B FB 0A 9D 5F 0B D2 D2 DE E8 DD 8A D0 44 A4 68 58 7B 08 98 08 98 FA C9 FD BD 0B E7 3F 70 8C 55 7D 7B 8E 50 9C 66 9B FA 21 9D 65 E7 3F FB 27 4B 91 87 4B 59 63 85 89 87 57 6D 73 DE E8 DD 8E 50 9C 66 7B FA 8D FA 23 FE 89 7B FA 7D 75 E7 3F FA 7E 9D 65 7F 8B 67 59 9D 4B AE DE",
-        "patched_hex": "F2 E7 DD FB 7D 44 30 31 E4 FB 20 01 13 E4 4B 09 FB AB 9B 5C D2 D2 DE E8 DD FA B3 FC 77 58 7B E4 45 FA A4 FA 63 E4 92 FB 71 6C E7 3F 6C FB 0C 7B E4 8E FC 49 8B E4 6D FB B1 01 E7 3F FB 11 13 E4 94 9B 0D E4 FB C6 96 8F 1F E4 17 8A 44 DE E8 DD 8E FC 49 7B E4 63 6D 42 FC 12 6E E7 3F A6 B1 E4 13 67 78 27 AE DE"
+        "patched_hex": "F2 E7 DD FB 7D 44 30 31 E4 FB 20 01 13 E4 4B 09 FB AB 9B 5C D2 D2 DE E8 DD FA B3 FC 77 58 7B E4 45 FA A4 FA 63 E4 92 FB 71 6C E7 3F 6C FB 0C 7B E4 8E FC 49 8B E4 6D FB B1 01 E7 3F FB 11 13 E4 94 9B 0D E4 FB C6 96 8F 1F E4 17 8A 44 DE E8 DD 8E FC 49 7B E4 63 6D 42 FC 12 6E E7 3F A6 B1 E4 13 67 78 27 AE DE",
+        "rewrite_runs": [
+          "「쓸데없는 방해를 받긴 했지만……」",
+          "「루퍼스 그 도련님 자식이",
+          " 이 몸의 로켓으로",
+          " 무슨 짓을 벌일 작정인가 보군」",
+          "「로켓 발사대 쪽으로",
+          " 한번 가 볼까!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2065,
+            "id": 0,
+            "before": [
+              8,
+              18,
+              211,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2065,
+            "id": 0,
+            "before": [
+              8,
+              18,
+              211,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2065,
+            "id": 0,
+            "before": [
+              8,
+              18,
+              211,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -373,12 +757,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "127": {
       "japanese": "{PARTY #2}\n「(お、恐るべしギャグセンス……)」",
-      "baseline": "{PARTY #2}\n「(무,무서운 개그 센스……)」",
+      "baseline": "{PARTY #2}\n「(무, 무서운 개그 센스……)」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 127,
@@ -388,7 +772,10 @@
           3
         ],
         "japanese_hex": "F4 E7 DD DF 71 3D FD 15 8B 07 57 0C 9E 0E 5A 98 58 D2 D2 E0 DE",
-        "patched_hex": "F4 E7 DD DF 80 3D 80 54 FC AE E4 FC C0 24 E4 11 58 D2 D2 FC 05 DE"
+        "patched_hex": "F4 E7 DD DF 80 3D 80 54 FC AE E4 FC C0 24 E4 11 58 D2 D2 FC 05 DE",
+        "rewrite_runs": [
+          "「(무, 무서운 개그 센스……)」"
+        ]
       },
       "parts": [
         "{PARTY #2}\n",
@@ -396,12 +783,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "128": {
       "japanese": "{PARTY #3}\n「(お、恐るべしギャグセンス……)」",
-      "baseline": "{PARTY #3}\n「(무,무서운 개그 센스……)」",
+      "baseline": "{PARTY #3}\n「(무, 무서운 개그 센스……)」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 128,
@@ -411,7 +798,10 @@
           3
         ],
         "japanese_hex": "F5 E7 DD DF 71 3D FD 15 8B 07 57 0C 9E 0E 5A 98 58 D2 D2 E0 DE",
-        "patched_hex": "F5 E7 DD DF 80 3D 80 54 FC AE E4 FC C0 24 E4 11 58 D2 D2 FC 05 DE"
+        "patched_hex": "F5 E7 DD DF 80 3D 80 54 FC AE E4 FC C0 24 E4 11 58 D2 D2 FC 05 DE",
+        "rewrite_runs": [
+          "「(무, 무서운 개그 센스……)」"
+        ]
       },
       "parts": [
         "{PARTY #3}\n",
@@ -419,7 +809,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "130": {
@@ -434,7 +824,11 @@
           3
         ],
         "japanese_hex": "DD 0F A9 D2 D2 E7 3F 72 6C 58 4C 9C 4E DE",
-        "patched_hex": "DD 4E FB BC D2 D2 E7 3F 28 6C 58 E4 FB DF DE"
+        "patched_hex": "DD 4E FB BC D2 D2 E7 3F 28 6C 58 E4 FB DF DE",
+        "rewrite_runs": [
+          "「크윽……",
+          " 나이스 킥」"
+        ]
       },
       "parts": [
         "",
@@ -444,12 +838,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "131": {
       "japanese": "「もっと、修行せねば……\n 精進、精進」",
-      "baseline": "「 좀 더,수행해야겠어……\n 정진,정진」",
+      "baseline": "「좀 더, 수련을 해야겠어……\n 정진, 정진」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 131,
@@ -459,7 +853,64 @@
           3
         ],
         "japanese_hex": "DD 85 9D 67 3D FD 87 FA 7E 5B 79 01 D2 D2 E7 3F FC B3 FB 2C 3D FC B3 FB 2C DE",
-        "patched_hex": "DD E4 FB DE E4 55 3D BB 2E 01 7F 1D 09 D2 D2 E7 3F 96 9D 3D 96 9D DE"
+        "patched_hex": "DD E4 FB DE E4 55 3D BB 2E 01 7F 1D 09 D2 D2 E7 3F 96 9D 3D 96 9D DE",
+        "rewrite_runs": [
+          "「좀 더, 수련을 해야겠어……",
+          " 정진, 정진」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2182,
+            "id": 3,
+            "before": [
+              119,
+              18,
+              171,
+              41
+            ],
+            "after": [
+              176,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2182,
+            "id": 3,
+            "before": [
+              119,
+              18,
+              171,
+              41
+            ],
+            "after": [
+              176,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2182,
+            "id": 3,
+            "before": [
+              119,
+              18,
+              171,
+              41
+            ],
+            "after": [
+              176,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -469,12 +920,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "132": {
       "japanese": "{CID}\n「けっ!\n おめぇのダジャレなんぞ、聞きたくもねぇ」",
-      "baseline": "{CID}\n「쳇!\n 네놈의 서투른 개그따윈,듣고 싶지 않아」",
+      "baseline": "{CID}\n「쳇!\n 네놈의 말장난 따위는, 듣고 싶지도 않아」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 132,
@@ -484,7 +935,64 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 51 9D AE E7 3F 71 83 AB 7B 1E 16 9E 8C 73 99 1D 3D FC 86 4D 5F 4F 85 79 AB DE",
-        "patched_hex": "F2 E7 DD FD A0 AE E7 3F AA FA 55 7B E4 54 FC 6A FA B9 E4 FC C0 24 FA 85 FC D1 3D FA 7F 1E E4 FA AF 9B E4 7C 7A DE"
+        "patched_hex": "F2 E7 DD FD A0 AE E7 3F AA FA 55 7B E4 54 FC 6A FA B9 E4 FC C0 24 FA 85 FC D1 3D FA 7F 1E E4 FA AF 9B E4 7C 7A DE",
+        "rewrite_runs": [
+          "「쳇!",
+          " 네놈의 말장난 따위는, 듣고 싶지도 않아」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2445,
+            "id": 0,
+            "before": [
+              8,
+              143,
+              256,
+              57
+            ],
+            "after": [
+              259,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2445,
+            "id": 0,
+            "before": [
+              8,
+              143,
+              256,
+              57
+            ],
+            "after": [
+              259,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2445,
+            "id": 0,
+            "before": [
+              8,
+              143,
+              256,
+              57
+            ],
+            "after": [
+              259,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -494,7 +1002,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "133": {
@@ -509,7 +1017,10 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 25 AF DE",
-        "patched_hex": "F2 E7 DD 24 4F 54 AF DE"
+        "patched_hex": "F2 E7 DD 24 4F 54 AF DE",
+        "rewrite_runs": [
+          "「그래서?」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -517,12 +1028,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "134": {
       "japanese": "{CLOUD}\n「(センス以前の問題さ……)」",
-      "baseline": "{CLOUD}\n「(센스 이전의 문제라고 보는데……)」",
+      "baseline": "{CLOUD}\n「(센스 이전의 문제야……)」",
       "seed": {
         "field": "RKTMIN2.DAT",
         "string_id": 134,
@@ -532,7 +1043,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD DF 5A 98 58 FB 99 FA 83 7B FC BF FD 3B 55 D2 D2 E0 DE",
-        "patched_hex": "EA E7 DD DF 11 58 E4 6C 95 7B E4 60 56 A8 1E E4 67 31 44 D2 D2 FC 05 DE"
+        "patched_hex": "EA E7 DD DF 11 58 E4 6C 95 7B E4 60 56 A8 1E E4 67 31 44 D2 D2 FC 05 DE",
+        "rewrite_runs": [
+          "「(센스 이전의 문제야……)」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -540,7 +1054,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

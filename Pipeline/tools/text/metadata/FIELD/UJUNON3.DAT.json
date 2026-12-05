@@ -4,7 +4,7 @@
   "rows": {
     "001": {
       "japanese": "「海から出ますか?」\n   はい\n   いいえ",
-      "baseline": "「바다에서 나갑니까?」\n   네\n   아니오 ",
+      "baseline": "「바다에서 나올까요?」\n   네\n   아니오",
       "seed": {
         "field": "UJUNON3.DAT",
         "string_id": 1,
@@ -14,7 +14,65 @@
           3
         ],
         "japanese_hex": "DD FA 0F 4B 87 FA 6F 7D 59 4B AF DE E7 3F 3F 3F 41 6D E7 3F 3F 3F 6D 6D 6F",
-        "patched_hex": "DD A7 79 6E 54 E4 28 FA 02 32 27 AF DE E7 3F 3F 3F AA E7 3F 3F 3F 7A 32 83 E4"
+        "patched_hex": "DD A7 79 6E 54 E4 28 FA 02 32 27 AF DE E7 3F 3F 3F AA E7 3F 3F 3F 7A 32 83 E4",
+        "rewrite_runs": [
+          "「바다에서 나올까요?」",
+          "   네",
+          "   아니오"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2520,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              132,
+              57
+            ],
+            "after": [
+              144,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2520,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              132,
+              57
+            ],
+            "after": [
+              144,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2520,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              132,
+              57
+            ],
+            "after": [
+              144,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -26,7 +84,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

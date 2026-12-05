@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "NVDUN1.DAT",
         "string_id": 0,
@@ -14,7 +14,115 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 4853,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4853,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4853,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5034,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5034,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5034,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -24,7 +132,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -39,7 +147,10 @@
           3
         ],
         "japanese_hex": "74 04 8A FA 56",
-        "patched_hex": "32 52 FB 48"
+        "patched_hex": "32 52 FB 48",
+        "rewrite_runs": [
+          "니블산"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +158,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "『カウンター』のマテリアを手にいれた!",
-      "baseline": "『카운터』마테리아를 손에 넣었다!",
+      "baseline": "『카운터』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "NVDUN1.DAT",
         "string_id": 13,
@@ -62,7 +173,10 @@
           3
         ],
         "japanese_hex": "B0 4A 68 98 5E D0 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 A0 FC AE D9 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 A0 FC AE D9 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『카운터』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +184,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "『オーバーソウル』を手にいれた!",
-      "baseline": "『오버ー소울』을 손에 넣었다!",
+      "baseline": "『오버 소울』을 손에 넣었다!",
       "seed": {
         "field": "NVDUN1.DAT",
         "string_id": 14,
@@ -85,7 +199,10 @@
           3
         ],
         "japanese_hex": "B0 70 D0 00 D0 5C 68 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 83 40 D0 73 FB B3 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 83 40 D0 73 FB B3 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『오버 소울』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -93,12 +210,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "『ぜんたいか』のマテリアを手にいれた!",
-      "baseline": "『전체화』의 마테리아를 손에 넣었다!",
+      "baseline": "『전체화』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "NVDUN1.DAT",
         "string_id": 15,
@@ -108,7 +225,10 @@
           3
         ],
         "japanese_hex": "B0 1B 99 5F 6D 4B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 95 BD AC FD C9 7B E4 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 95 BD AC FD C9 7B E4 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『전체화』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -116,12 +236,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브포인트】  \n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "NVDUN1.DAT",
         "string_id": 21,
@@ -131,7 +251,67 @@
           3
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 6C 6B 48 8F 66 FD CC E4 E4 E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 6C 6B 48 8F 66 FD CC E4 E4 E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
+          "를 선택하면",
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 5170,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5170,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5170,
+            "id": 0,
+            "before": [
+              52,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -147,7 +327,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

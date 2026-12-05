@@ -4,7 +4,7 @@
   "rows": {
     "024-D1": {
       "japanese": "ビッグス\n「{CLOUD}……\n やっぱり……星の命なんて……\n どうなろうと……興味ないか?」",
-      "baseline": "빅스\n「{CLOUD}……\n 역시…… 별의 생명이야\n 어떻게 되든…… 관심 없냐?」",
+      "baseline": "빅스\n「{CLOUD}……\n 역시…… 별이 살든 죽든……\n 관심 없는 거야?」",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -24,8 +24,8 @@
           "빅스",
           "「",
           "……",
-          " 역시…… 별의 생명이야",
-          " 어떻게 되든…… 관심 없냐?」"
+          " 역시…… 별이 살든 죽든……",
+          " 관심 없는 거야?」"
         ]
       },
       "parts": [
@@ -47,7 +47,7 @@
     },
     "025-D1": {
       "japanese": "     悪いけど興味ない\n     それよりケガが……",
-      "baseline": "    미안, 관심 없어\n    그보다 상처가……",
+      "baseline": "     안됐지만, 관심 없는데\n     그보다 상처가……",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -57,8 +57,27 @@
         "japanese_hex": "3F 3F 3F 3F 3F FC 8F 6D 51 27 FA 9D FB 88 73 6D E7 3F 3F 3F 3F 3F 5D 8D 95 89 50 0A 0B D2 D2",
         "patched_hex": "3F 3F 3F E4 62 8D A5 9B 5C E4 FC B5 62 30 09 E7 3F 3F 3F E4 24 1F 67 79 E4 0A FC 20 13 D2 D2",
         "rewrite_runs": [
-          "    미안, 관심 없어",
-          "    그보다 상처가……"
+          "     안됐지만, 관심 없는데",
+          "     그보다 상처가……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 437,
+            "id": 0,
+            "before": [
+              10,
+              60,
+              158,
+              41
+            ],
+            "after": [
+              169,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -74,7 +93,7 @@
     },
     "026-D1": {
       "japanese": "ビッグス\n「へっ……変わんねえな。\n まあ……いいや」",
-      "baseline": "빅스\n「헤…… 여전하네.\n 뭐…… 됐어」",
+      "baseline": "빅스\n「헷…… 여전하네.\n 뭐…… 됐어」",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -85,7 +104,7 @@
         "patched_hex": "FB 40 58 E7 DD FE 0A D2 D2 82 95 A5 22 5C 3E E7 3F 61 D2 D2 98 7A DE",
         "rewrite_runs": [
           "빅스",
-          "「헤…… 여전하네.",
+          "「헷…… 여전하네.",
           " 뭐…… 됐어」"
         ]
       },
@@ -104,7 +123,7 @@
     },
     "027-D1": {
       "japanese": "ビッグス\n「ありがとよ、{CLOUD}」{NEW}\n「でも……おれはいいから……\n {BARRET}が……上で戦っている。\n 手をかしてやってくれ……」",
-      "baseline": "빅스\n「고맙다, {CLOUD}」{NEW}\n「하지만…… 난 됐어……\n {BARRET}가…… 위에서 싸우고 있어.\n 어서 가서 도와줘……」",
+      "baseline": "빅스\n「고마워, {CLOUD}」{NEW}\n「그런데…… 나는 됐으니까……\n {BARRET}가…… 위에서 싸우고 있어.\n 가서 좀 도와줘……」",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -124,12 +143,31 @@
         },
         "rewrite_runs": [
           "빅스",
-          "「고맙다, ",
+          "「고마워, ",
           "」",
-          "「하지만…… 난 됐어……",
+          "「그런데…… 나는 됐으니까……",
           " ",
           "가…… 위에서 싸우고 있어.",
-          " 어서 가서 도와줘……」"
+          " 가서 좀 도와줘……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 475,
+            "id": 1,
+            "before": [
+              100,
+              30,
+              229,
+              57
+            ],
+            "after": [
+              261,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -155,7 +193,7 @@
     },
     "024-D2-3": {
       "japanese": "ビッグス\n「{CLOUD}……\n やっぱり……星の命なんて……\n どうなろうと……興味ないか?」",
-      "baseline": "빅스\n「{CLOUD}……\n 역시…… 별의 생명이야\n 어떻게 되든…… 관심 없냐?」",
+      "baseline": "빅스\n「{CLOUD}……\n 역시…… 별이 살든 죽든……\n 관심 없는 거야?」",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -176,8 +214,8 @@
           "빅스",
           "「",
           "……",
-          " 역시…… 별의 생명이야",
-          " 어떻게 되든…… 관심 없냐?」"
+          " 역시…… 별이 살든 죽든……",
+          " 관심 없는 거야?」"
         ]
       },
       "parts": [
@@ -199,7 +237,7 @@
     },
     "025-D2-3": {
       "japanese": "     悪いけど興味ない\n     それよりケガが……",
-      "baseline": "    미안, 관심 없어\n    그보다 상처가……",
+      "baseline": "     안됐지만, 관심 없는데\n     그보다 상처가……",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -210,8 +248,44 @@
         "japanese_hex": "3F 3F 3F 3F 3F FC 8F 6D 51 27 FA 9D FB 88 73 6D E7 3F 3F 3F 3F 3F 5D 8D 95 89 50 0A 0B D2 D2",
         "patched_hex": "3F 3F 3F E4 62 8D A5 9B 59 E4 FC B5 62 80 09 E7 3F 3F 3F E4 24 1F 67 79 E4 0A FC 20 13 D2 D2",
         "rewrite_runs": [
-          "    미안, 관심 없어",
-          "    그보다 상처가……"
+          "     안됐지만, 관심 없는데",
+          "     그보다 상처가……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 437,
+            "id": 0,
+            "before": [
+              10,
+              60,
+              158,
+              41
+            ],
+            "after": [
+              169,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 437,
+            "id": 0,
+            "before": [
+              10,
+              60,
+              158,
+              41
+            ],
+            "after": [
+              169,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -227,7 +301,7 @@
     },
     "026-D2-3": {
       "japanese": "ビッグス\n「へっ……変わんねえな。\n まあ……いいや」",
-      "baseline": "빅스\n「헤…… 여전하네.\n 뭐…… 됐어」",
+      "baseline": "빅스\n「헷…… 여전하네.\n 뭐…… 됐어」",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -239,7 +313,7 @@
         "patched_hex": "FB 40 58 E7 DD FE 0A D2 D2 82 95 A5 22 59 3E E7 3F 61 D2 D2 98 7A DE",
         "rewrite_runs": [
           "빅스",
-          "「헤…… 여전하네.",
+          "「헷…… 여전하네.",
           " 뭐…… 됐어」"
         ]
       },
@@ -258,7 +332,7 @@
     },
     "027-D2-3": {
       "japanese": "ビッグス\n「ありがとよ、{CLOUD}」{NEW}\n「でも……おれはいいから……\n {BARRET}が……上で戦っている。\n 手をかしてやってくれ……」",
-      "baseline": "빅스\n「고맙다, {CLOUD}」{NEW}\n「하지만…… 난 됐어……\n {BARRET}가…… 위에서 싸우고 있어.\n 어서 가서 도와줘……」",
+      "baseline": "빅스\n「고마워, {CLOUD}」{NEW}\n「그런데…… 나는 됐으니까……\n {BARRET}가…… 위에서 싸우고 있어.\n 가서 좀 도와줘……」",
       "seed": {
         "field": "PILLAR_1.DAT",
         "discs": [
@@ -279,12 +353,48 @@
         },
         "rewrite_runs": [
           "빅스",
-          "「고맙다, ",
+          "「고마워, ",
           "」",
-          "「하지만…… 난 됐어……",
+          "「그런데…… 나는 됐으니까……",
           " ",
           "가…… 위에서 싸우고 있어.",
-          " 어서 가서 도와줘……」"
+          " 가서 좀 도와줘……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 475,
+            "id": 1,
+            "before": [
+              100,
+              30,
+              229,
+              57
+            ],
+            "after": [
+              261,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 475,
+            "id": 1,
+            "before": [
+              100,
+              30,
+              229,
+              57
+            ],
+            "after": [
+              261,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -318,7 +428,10 @@
           1
         ],
         "japanese_hex": "2D 8C D0 66 FC 20 FC CD",
-        "patched_hex": "7D DC 6C 66 E4 71 FA 7A"
+        "patched_hex": "7D DC 6C 66 E4 71 FA 7A",
+        "rewrite_runs": [
+          "플레이트 기둥"
+        ]
       },
       "parts": [
         "",
@@ -326,12 +439,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "プレート支柱",
-      "baseline": "알레로트 기둥",
+      "baseline": "플레이트 기둥",
       "seed": {
         "field": "PILLAR_1.DAT",
         "string_id": 2,
@@ -340,7 +453,10 @@
           3
         ],
         "japanese_hex": "2D 8C D0 66 FC 20 FC CD",
-        "patched_hex": "E1 DC 8E 66 E4 71 FA 7A"
+        "patched_hex": "E1 DC 8E 66 E4 71 FA 7A",
+        "rewrite_runs": [
+          "플레이트 기둥"
+        ]
       },
       "parts": [
         "",
@@ -348,7 +464,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

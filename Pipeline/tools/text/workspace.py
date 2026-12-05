@@ -13,12 +13,30 @@ from tempfile import NamedTemporaryFile
 from unicodedata import normalize
 
 COLUMNS = {"일본어", "번역문"}
+SHARED = "공유"
+_FIELD_ID = re.compile(r"(?P<number>[0-9]{3})(?:-D[123](?:-[123])*)?")
 TAG = re.compile(r"(?<!\\)\{[^{}]*\}")
 UNMAPPED = re.compile(r"<[0-9A-F]{2,}>")
 KINDS = {"BATTLE/SCENE.BIN.json": "scene", "INIT/KERNEL.BIN.json": "kernel",
          "WORLD/WORLD.BIN.json": "world", "MINI/CHOCOBO.BIN.json": "chocobo"}
 VARIABLES = {"STR": "문자열", "CHAR": "인물", "ITEM": "아이템", "NUM": "수치",
              "TARGET": "대상", "ATTACK": "기술", "ID": "식별값", "ELEMENT": "속성", "COLOR": "색상"}
+
+
+def field_path(directory, name):
+    """Resolve an existing field view, defaulting to TOML for new fields."""
+    json_path = directory / f"{name}.json"
+    toml_path = json_path.with_suffix(".toml")
+    if toml_path.is_file():
+        if json_path.is_file():
+            raise ValueError(f"{name}: JSON과 TOML 중 편집 파일 하나만 남겨 주세요")
+        return toml_path
+    return json_path if json_path.is_file() else toml_path
+
+
+def field_paths(directory):
+    names = {path.stem for pattern in ("*.DAT.json", "*.DAT.toml") for path in directory.glob(pattern)}
+    return [field_path(directory, name) for name in sorted(names)]
 
 
 def metadata_path(path):
@@ -29,6 +47,8 @@ def metadata_path(path):
                 relative = path.relative_to(parent / "편집할 파일")
             except ValueError:
                 return None
+            if relative.parts[0] == "FIELD" and relative.suffix == ".toml":
+                relative = relative.with_suffix(".json")
             return parent / "tools" / "text" / "metadata" / relative
     return None
 
@@ -49,16 +69,33 @@ def _visible(text, aliases):
     return TAG.sub(lambda match: aliases.get(match.group(), match.group()), text)
 
 
-def _split_runs(text, parts, label):
-    pattern = "^" + "".join(re.escape(part) if isinstance(part, str) else "(.*?)" for part in parts) + "$"
+def _split_runs(text, parts, label, flexible_layout=False, *, line_reflow=False):
+    run_pattern = "(.*?)" if flexible_layout or line_reflow else r"([^\r\n]*?)"
+    pattern = "^" + "".join(re.escape(part) if isinstance(part, str) else run_pattern for part in parts) + "$"
     match = re.fullmatch(pattern, text, re.S)
     if match is None:
         raise ValueError(f"{label}: 줄바꿈·페이지·이름·색상 태그와 고정 문자는 유지하세요")
     runs = list(match.groups())
     if (not any(run.strip() for run in runs)
-            or any("\n" in run or "\r" in run or TAG.search(run) for run in runs)):
+            or any((not (flexible_layout or line_reflow) and "\n" in run) or "\r" in run
+                   or TAG.search(run.replace("{NEW}", "") if flexible_layout else run) for run in runs)):
         raise ValueError(f"{label}: 원래 구분자 사이의 번역문만 수정하세요")
     return [normalize("NFC", run) for run in runs]
+
+
+def _line_parts(parts):
+    """Make native line breaks editable while leaving the display newline after {NEW} fixed."""
+    result = []
+    for part in parts:
+        pieces = [None] if part is None else re.split(r"(?<!\{NEW\})(\n)", part)
+        for piece in pieces:
+            if piece == "\n":
+                piece = None
+            if piece == "":
+                continue
+            if not result or piece is not None or result[-1] is not None:
+                result.append(piece)
+    return result
 
 
 def _latin_words(text):
@@ -104,9 +141,16 @@ def compile_view(view, metadata, label="text"):
             continue
         if not info["editable"]:
             raise ValueError(f"{row_label}: 원래 영문 또는 대응이 미확인인 문구는 보호됩니다")
-        if metadata["kind"] == "field":
-            runs = _split_runs(translated, info["parts"], row_label)
-            if review.LATIN.findall("\n".join(runs)) != info["latin"]:
+        if metadata["kind"] == "field" and "tutorial_block" not in seed:
+            try:
+                runs = _split_runs(translated, info["parts"], row_label, seed.get("flexible_layout", False))
+            except ValueError:
+                if seed.get("flexible_layout"):
+                    raise
+                runs = _split_runs(translated, _line_parts(info["parts"]), row_label, line_reflow=True)
+                seed["line_reflow"] = True
+            remaining = iter(review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", translated))))
+            if any(not any(word == candidate for candidate in remaining) for word in info["latin"]):
                 raise ValueError(f"{row_label}: 원래 영문은 유지하세요")
             seed.pop("replace", None)
             seed.pop("replace_runs", None)
@@ -115,7 +159,7 @@ def compile_view(view, metadata, label="text"):
                 seed["preserve_latin"] = info["latin"]
             else:
                 seed.pop("preserve_latin", None)
-        elif metadata["kind"] == "chocobo":
+        elif metadata["kind"] == "chocobo" and seed.get("kind") != "special_name":
             _check_latin(translated, info["latin"], row_label)
             if translated.count("｜") != 1:
                 raise ValueError(f"{row_label}: 앞뒤 이름을 조합하는 경계 ｜를 유지하세요")
@@ -137,9 +181,40 @@ def compile_view(view, metadata, label="text"):
     return result
 
 
+def _expand_field_rows(rows, label):
+    result = dict(rows)
+    for key, row in rows.items():
+        if not isinstance(row, dict) or SHARED not in row:
+            continue
+        target = row[SHARED]
+        source = rows.get(target) if isinstance(target, str) else None
+        own_id = _FIELD_ID.fullmatch(key)
+        target_id = _FIELD_ID.fullmatch(target) if isinstance(target, str) else None
+        if (row.keys() != {SHARED} or own_id is None or target_id is None
+                or own_id["number"] != target_id["number"]
+                or not isinstance(source, dict) or source.keys() != COLUMNS):
+            raise ValueError(f"{label} [{key}]: 같은 대사 번호의 일본어·번역문 본문을 직접 참조하세요")
+        result[key] = source.copy()
+    return result
+
+
+def parse_view(path, raw, *, expand_shared=True):
+    text = raw.decode("utf-8-sig")
+    if Path(path).suffix == ".toml":
+        import tomllib
+
+        rows = tomllib.loads(text)
+        return _expand_field_rows(rows, Path(path).name) if expand_shared else rows
+    return json.loads(text)
+
+
+def read_view(path):
+    return parse_view(path, path.read_bytes())
+
+
 def read_manifest(path):
     path = Path(path)
-    value = json.loads(path.read_text(encoding="utf-8-sig"))
+    value = read_view(path)
     if isinstance(value, list):
         return value
     meta = metadata_path(path)
@@ -151,14 +226,144 @@ def read_manifest(path):
     return compile_view(value, metadata, path.name)
 
 
+def _toml_string(value):
+    def quoted(line):
+        return json.dumps(line, ensure_ascii=False).replace("\x7f", r"\u007f")
+
+    if "\n" not in value:
+        return quoted(value)
+    lines = "\n".join(quoted(line)[1:-1] for line in value.split("\n"))
+    return '"""\n' + lines + '"""'
+
+
+def format_field_view(view):
+    return "\n".join(
+        f'[{_toml_string(key)}]\n'
+        f'"일본어" = {_toml_string(row["일본어"])}\n'
+        f'"번역문" = {_toml_string(row["번역문"])}\n'
+        for key, row in view.items()
+    )
+
+
+# Only FIELD's flat text and shared rows are handled here. Consume each
+# complete quoted value before looking for headings or comments.
+_FIELD_LINES = re.compile(r"""(?mx)
+^\ufeff?[ \t]*\[(?P<key>"(?:[^"\\\r\n]|\\.)*"|'[^'\r\n]*'|[0-9A-Za-z_-]+)\][ \t]*(?=\#|\r?$)
+| ^[ \t]*(?P<column>"(?:일본어|번역문|공유)"|'(?:일본어|번역문|공유)')[ \t]*=[ \t]*
+  (?P<value>
+      \"\"\"(?:\\[\s\S]|"(?!"")|[^"\\])*\"\"\"{1,3}
+    | '''(?:'(?!'')|[^'])*''[']{1,3}
+    | "(?:\\[^\r\n]|[^"\\\r\n])*"
+    | '[^'\r\n]*'
+  )
+| ^\ufeff?[ \t]*\#\ 창\ 자동\ 조정\ \|\ [^\r\n]*(?:\r?\n|$)
+""")
+_FIELD_NOTE = "# 창 자동 조정 | "
+
+
+def _field_positions(text):
+    import tomllib
+
+    headers, columns, notes = {}, {}, []
+    key = None
+    for match in _FIELD_LINES.finditer(text):
+        header, column, _ = match.groups()
+        start = match.start() + (text[match.start()] == "\ufeff")
+        if header is not None:
+            key = next(iter(tomllib.loads(f"[{header}]")))
+            headers[key] = start
+        elif column is not None and key is not None:
+            columns[key, column[1:-1]] = match.span("value")
+        elif column is None:
+            notes.append((start, match.end()))
+    return headers, columns, notes
+
+
+def _field_assignment(text, columns, key, column):
+    start, stop = columns[key, column]
+    return text.rfind("\n", 0, start) + 1, stop
+
+
+def _replace_spans(text, edits):
+    # Build once so a large FIELD file with many notes does not grow quadratically.
+    parts, end = [], 0
+    for start, stop, replacement in sorted(edits):
+        parts.extend((text[end:start], replacement))
+        end = stop
+    parts.append(text[end:])
+    return "".join(parts)
+
+
+def render_window_notes(text, notes):
+    headers, _, existing = _field_positions(text)
+    newline = "\r\n" if "\r\n" in text else "\n"
+    edits = [(start, end, "") for start, end in existing]
+    for key, note in notes.items():
+        if key not in headers:
+            raise ValueError(f"[{key}]: 창 주석을 붙일 TOML 제목을 찾지 못했습니다")
+        at = headers[key]
+        edits.append((at, at, _FIELD_NOTE + note + newline))
+    return _replace_spans(text, edits)
+
+
+def write_view(path, value, *, window_notes=None):
+    if path.suffix != ".toml":
+        _write_json(path, value)
+        return
+
+    raw = path.read_bytes() if path.is_file() else None
+    if raw is None:
+        text = format_field_view(value)
+    else:
+        stored = parse_view(path, raw, expand_shared=False)
+        previous = _expand_field_rows(stored, path.name)
+        text = raw.decode("utf-8")
+        headers, columns, _ = _field_positions(text)
+        if headers.keys() != previous.keys() or previous.keys() - value.keys():
+            raise ValueError(f"{path.name}: 기존 TOML 대사 제목과 주석을 보존할 수 없습니다")
+        newline = "\r\n" if "\r\n" in text else "\n"
+        edits = []
+        for key, row in previous.items():
+            if SHARED in stored[key]:
+                if value[key] != value[stored[key][SHARED]]:
+                    start, stop = _field_assignment(text, columns, key, SHARED)
+                    body = format_field_view({key: value[key]}).split("\n", 1)[1].rstrip("\n")
+                    edits.append((start, stop, body.replace("\n", newline)))
+                continue
+            for column in ("일본어", "번역문"):
+                if row[column] != value[key][column]:
+                    if (key, column) not in columns:
+                        raise ValueError(f"{path.name} [{key}]: 수정할 {column} 값을 찾지 못했습니다")
+                    start, end = columns[key, column]
+                    edits.append((start, end, _toml_string(value[key][column]).replace("\n", newline)))
+        text = _replace_spans(text, edits)
+        added = {key: row for key, row in value.items() if key not in previous}
+        if added:
+            text += ("" if text.endswith(newline * 2) else newline if text.endswith(newline) else newline * 2)
+            text += format_field_view(added).replace("\n", newline)
+
+    if window_notes is not None:
+        text = render_window_notes(text, window_notes)
+    updated = text.encode("utf-8")
+    if parse_view(path, updated) != value:
+        raise ValueError(f"{path.name}: 저장 후 TOML 본문을 대조할 수 없습니다")
+    if raw != updated:
+        if (path.read_bytes() if path.is_file() else None) != raw:
+            raise ValueError(f"{path.name}: 저장 중 바뀐 편집 파일을 보존합니다")
+        _write_text(path, text, newline="")
+
+
 def _write_json(path, value):
+    _write_text(path, json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+
+
+def _write_text(path, text, *, newline=None):
     path.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, prefix="." + path.name,
+    with NamedTemporaryFile("w", encoding="utf-8", newline=newline, dir=path.parent, prefix="." + path.name,
                             suffix=".tmp", delete=False) as stream:
         pending = Path(stream.name)
         try:
-            json.dump(value, stream, ensure_ascii=False, indent=2)
-            stream.write("\n")
+            stream.write(text)
             stream.close()
             replace(pending, path)
         finally:
@@ -276,6 +481,8 @@ class Sources:
 def _field_info(seed, sources, emit=True):
     from text import field_edits, review
 
+    if "tutorial_block" in seed:
+        return _scalar_info(seed, "tutorial", sources)
     number, name, index = seed["discs"][0], seed["field"], seed["string_id"]
     original, base, current, reading, current_reading = sources.field(number, name)
     if (review.join_bytes(original.strings[index]) != seed["japanese_hex"].upper()
@@ -285,7 +492,7 @@ def _field_info(seed, sources, emit=True):
     target = [] if seed.get("duplicate_of") is not None else base.strings[index]
     template, spans, _ = field_edits.rewrite_template(
         source, target, reading, seed.get("japanese_layout", False), seed.get("japanese_parentheses", False),
-        seed.get("allow_empty_runs", False))
+        seed.get("allow_empty_runs", False), seed.get("flexible_layout", False))
     japanese = review.render(source)
     translated = review.render(current.strings[index], current_reading)
     if japanese is None or translated is None or UNMAPPED.search(translated):
@@ -298,7 +505,7 @@ def _field_info(seed, sources, emit=True):
         at = span.stop
     parts.append(_visible(review.render(template[at:], reading), aliases))
     translated = _visible(translated, aliases)
-    _split_runs(translated, parts, f"{name} #{index}")
+    _split_runs(translated, parts, f"{name} #{index}", seed.get("flexible_layout", False))
     literal = normalize("NFKC", review.CONTROL.sub("", japanese))
     return {"japanese": _visible(japanese, aliases), "baseline": translated, "seed": seed,
             "parts": parts, "latin": review.LATIN.findall(literal), "emit": emit,
@@ -316,6 +523,10 @@ def _scalar_info(seed, kind, sources):
     from text import chocobo, review
     from text.ff7tools import ff7text
 
+    if kind == "chocobo" and seed.get("kind") == "special_name":
+        japanese = chocobo.render(bytes.fromhex(seed["japanese_hex"]))
+        return {"japanese": japanese, "baseline": seed["text"], "seed": seed,
+                "controls": [], "latin": [], "editable": True}
     if kind == "chocobo":
         number, index = 1, seed["index"]
         jp, ko, _, native, reading, _, _ = sources.disc(number)
@@ -332,16 +543,20 @@ def _scalar_info(seed, kind, sources):
                 "parts": parts, "seed": seed, "latin": _preserved_latin("｜".join(original_parts), "｜".join(parts)),
                 "editable": True}
     raw = bytes.fromhex(seed["japanese_hex"])
+    translated = seed["text"]
     if kind == "world":
+        from text import world
+
         japanese = review.render(review.read_string(raw + b"\xff", 0, len(raw) + 1))
+        editable = world.editable_text(japanese, translated)
     else:
         japanese = ff7text.decodeKernel(raw, japanese=True)
-    translated = seed["text"]
+        editable = bool(review.JAPANESE.search(review.CONTROL.sub("", japanese)))
     aliases = _aliases(japanese, translated)
     controls = [(aliases.get(tag, tag), tag) for tag in TAG.findall(translated)]
     return {"japanese": _visible(japanese, aliases), "baseline": _visible(translated, aliases),
             "seed": seed, "controls": controls, "latin": _preserved_latin(japanese, translated),
-            "editable": bool(review.JAPANESE.search(review.CONTROL.sub("", japanese)))}
+            "editable": editable}
 
 
 def _keys(rows, kind):
@@ -360,7 +575,8 @@ def _keys(rows, kind):
         return [f"{row['scene']:03d}-{labels[row['kind']]}-" + (
             f"{row['slot']:02d}" if row['actor'] is None else
             f"{row['actor']:02d}-{row['script']:02d}-{row['slot']:02d}") for row in rows]
-    return [f"{row['index']:03d}" for row in rows]
+    return ["특별 출전자" if kind == "chocobo" and row.get("kind") == "special_name" else
+            f"{row['index']:03d}" for row in rows]
 
 
 def _view(metadata):
@@ -370,13 +586,13 @@ def _view(metadata):
 
 def migrate(project):
     edited = project / "Pipeline" / "편집할 파일"
-    paths = sorted((edited / "FIELD").glob("*.DAT.json"))
+    paths = field_paths(edited / "FIELD")
     paths.extend(edited / relative for relative in KINDS)
     pending = []
     with Sources(project) as sources:
         for path in paths:
             raw = path.read_bytes()
-            seeds = json.loads(raw.decode("utf-8-sig"))
+            seeds = parse_view(path, raw)
             if isinstance(seeds, dict):
                 read_manifest(path)
                 continue
@@ -418,7 +634,7 @@ def add_field(project, name, sources=None):
     name = Path(name.upper()).name
     if not re.fullmatch(r"[A-Z0-9_]+\.DAT", name):
         raise ValueError("FIELD의 원본 DAT 파일명을 지정하세요")
-    path = project / "Pipeline" / "편집할 파일" / "FIELD" / f"{name}.json"
+    path = field_path(project / "Pipeline" / "편집할 파일" / "FIELD", name)
     meta_path = metadata_path(path)
     before = path.read_bytes() if path.exists() else None
     meta_before = meta_path.read_bytes() if meta_path.exists() else None
@@ -426,13 +642,13 @@ def add_field(project, name, sources=None):
         if meta_before is None:
             raise ValueError(f"{path.name}: 먼저 기존 텍스트 편집 파일을 준비하세요")
         metadata = json.loads(meta_before.decode("utf-8"))
-        view = json.loads(before.decode("utf-8-sig"))
+        view = parse_view(path, before)
         compile_view(view, metadata, path.name)
     else:
         if meta_before is not None:
             raise ValueError(f"{path.name}: 기존 내부 정보와 사용자 파일의 대응을 확인하세요")
         metadata, view = {"version": 1, "kind": "field", "rows": {}}, {}
-    covered = {(disc, info["seed"]["string_id"]) for info in metadata["rows"].values()
+    covered = {(disc, info["seed"]["string_id"]) for info in metadata["rows"].values() if "string_id" in info["seed"]
                for disc in info["seed"]["discs"]}
     pending = []
     skipped = Counter()
@@ -510,8 +726,11 @@ def add_field(project, name, sources=None):
         if ((path.read_bytes() if path.exists() else None) != before
                 or (meta_path.read_bytes() if meta_path.exists() else None) != meta_before):
             raise ValueError(f"{path.name}: 준비 중 바뀐 편집 파일을 보존합니다")
+        from text.field_notes import window_notes
+
+        notes = window_notes(sources, name, metadata, view) if path.suffix == ".toml" else None
         _write_json(meta_path, metadata)
-        _write_json(path, view)
+        write_view(path, view, window_notes=notes)
     return {"field": name, "added_rows": len(pending), "view_rows": len(metadata["rows"]),
             "disc_rows": sum(len(info["seed"]["discs"]) for _, info in pending), "skipped": dict(skipped)}
 
@@ -548,11 +767,28 @@ def main():
     cli.add_argument("--project", type=Path, default=Path(__file__).resolve().parents[3])
     selection = cli.add_mutually_exclusive_group()
     selection.add_argument("--field", help="원문 대응이 확인된 미수정 대사를 추가할 FIELD 파일명")
+    selection.add_argument("--share-field-duplicates", action="store_true",
+                           help="내용이 같은 디스크별 동일 대사 번호를 공통 본문으로 연결")
     selection.add_argument("--all-fields", action="store_true", help="디스크 전체의 안전한 미수정 대사를 준비합니다")
+    selection.add_argument("--annotate-windows", action="store_true", help="FIELD TOML의 창 자동 조정 주석을 갱신합니다")
+    selection.add_argument("--missing-text", action="store_true",
+                           help="편집 목록에 빠진 커널·전투·월드맵·초코보 문구를 추가합니다")
     args = cli.parse_args()
     try:
         if args.all_fields:
             result = all_fields(args.project)
+        elif args.missing_text:
+            from text.recover_missing import prepare
+
+            result = prepare(args.project)
+        elif args.share_field_duplicates:
+            from text.field_shared import share_duplicates
+
+            result = share_duplicates(args.project)
+        elif args.annotate_windows:
+            from text.field_notes import annotate_fields
+
+            result = annotate_fields(args.project)
         elif args.field:
             migrate(args.project)
             result = add_field(args.project, args.field)

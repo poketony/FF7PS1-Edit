@@ -56,7 +56,7 @@
     },
     "004": {
       "japanese": "   〇ボタン\n右の敵を攻撃する",
-      "baseline": "   〇버튼\n오른쪽 적을 공격",
+      "baseline": "   〇 버튼\n오른쪽의 적을 공격",
       "seed": {
         "field": "BLACKBGB.DAT",
         "string_id": 4,
@@ -66,7 +66,65 @@
           3
         ],
         "japanese_hex": "3F 3F 3F F6 08 5E 98 E7 FA A8 7B FA 91 9B FA 68 FA 2C 59 8B",
-        "patched_hex": "3F 3F 3F F6 40 FC 6D E7 83 FA B9 FC 12 E4 65 8B E4 FA 1E CA"
+        "patched_hex": "3F 3F 3F F6 40 FC 6D E7 83 FA B9 FC 12 E4 65 8B E4 FA 1E CA",
+        "rewrite_runs": [
+          "   ",
+          " 버튼",
+          "오른쪽의 적을 공격"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1458,
+            "id": 1,
+            "before": [
+              206,
+              100,
+              114,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1458,
+            "id": 1,
+            "before": [
+              206,
+              100,
+              114,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1458,
+            "id": 1,
+            "before": [
+              206,
+              100,
+              114,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -78,12 +136,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "   ☐ボタン\n左の敵を攻撃する",
-      "baseline": "   ☐버튼\n 왼쪽 적을 공격",
+      "baseline": "   ☐ 버튼\n왼쪽의 적을 공격",
       "seed": {
         "field": "BLACKBGB.DAT",
         "string_id": 5,
@@ -91,7 +149,12 @@
           1
         ],
         "japanese_hex": "3F 3F 3F F8 08 5E 98 E7 FB C2 7B FA 91 9B FA 68 FA 2C 59 8B",
-        "patched_hex": "3F 3F 3F F8 40 FC 6D E7 3F FB AF FC 12 E4 65 8B E4 FA 1E CA"
+        "patched_hex": "3F 3F 3F F8 40 FC 6D E7 3F FB AF FC 12 E4 65 8B E4 FA 1E CA",
+        "rewrite_runs": [
+          "   ",
+          " 버튼",
+          "왼쪽의 적을 공격"
+        ]
       },
       "parts": [
         "",
@@ -103,12 +166,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D1": {
       "japanese": " △ボタン   メニュー\n ✕ボタン   パーティ編成\nスタートボタン  ゲーム開始",
-      "baseline": " △버튼     메뉴\n ✕버튼     파티 편성\n스타트 버튼   게임 개시",
+      "baseline": " △ 버튼   메뉴\n ✕ 버튼   파티 편성\n스타트 버튼  게임 시작",
       "seed": {
         "field": "BLACKBGB.DAT",
         "string_id": 6,
@@ -116,7 +179,14 @@
           1
         ],
         "japanese_hex": "3F F7 08 5E 98 3F 3F 3F 82 74 A0 D0 E7 3F F9 08 5E 98 3F 3F 3F 29 D0 64 A6 FE 15 FB E1 E7 58 5E D0 66 08 5E 98 3F 3F 10 D0 80 FB 79 FB 7A",
-        "patched_hex": "3F F7 40 FC 6D 3F E4 3F 3F 3F 5D FA 5C E7 3F F9 40 FC 6D 3F 3F E4 3F 3F 08 07 E4 FC 7B FA 11 E7 58 A2 66 E4 40 FC 6D 3F E4 3F 1B FB C1 E4 FC C0 B0"
+        "patched_hex": "3F F7 40 FC 6D 3F E4 3F 3F 3F 5D FA 5C E7 3F F9 40 FC 6D 3F 3F E4 3F 3F 08 07 E4 FC 7B FA 11 E7 58 A2 66 E4 40 FC 6D 3F E4 3F 1B FB C1 E4 FC C0 B0",
+        "rewrite_runs": [
+          " ",
+          " 버튼   메뉴",
+          " ",
+          " 버튼   파티 편성",
+          "스타트 버튼  게임 시작"
+        ]
       },
       "parts": [
         "",
@@ -132,12 +202,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "ミッドガル・ハイウェイ",
-      "baseline": "미드갈ㆍ하이웨이",
+      "baseline": "미드가르 고속 도로",
       "seed": {
         "field": "BLACKBGB.DAT",
         "string_id": 7,
@@ -147,7 +217,10 @@
           3
         ],
         "japanese_hex": "7E 9C 26 0A 8A CE 40 6C 68 AA 6C",
-        "patched_hex": "62 02 16 CE A5 6C FB B9 6C"
+        "patched_hex": "62 02 16 CE A5 6C FB B9 6C",
+        "rewrite_runs": [
+          "미드가르 고속 도로"
+        ]
       },
       "parts": [
         "",
@@ -155,7 +228,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -184,7 +257,7 @@
     },
     "005-D2-3": {
       "japanese": "   ☐ボタン\n左の敵を攻撃する",
-      "baseline": "   ☐버튼\n왼쪽 적을 공격",
+      "baseline": "   ☐ 버튼\n왼쪽의 적을 공격",
       "seed": {
         "field": "BLACKBGB.DAT",
         "string_id": 5,
@@ -193,7 +266,12 @@
           3
         ],
         "japanese_hex": "3F 3F 3F F8 08 5E 98 E7 FB C2 7B FA 91 9B FA 68 FA 2C 59 8B",
-        "patched_hex": "3F 3F 3F F8 40 FC 6D E7 FB AF FC 12 E4 65 8B E4 FA 1E CA"
+        "patched_hex": "3F 3F 3F F8 40 FC 6D E7 FB AF FC 12 E4 65 8B E4 FA 1E CA",
+        "rewrite_runs": [
+          "   ",
+          " 버튼",
+          "왼쪽의 적을 공격"
+        ]
       },
       "parts": [
         "",
@@ -205,12 +283,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": " △ボタン   メニュー\n ✕ボタン   パーティ編成\nスタートボタン  ゲーム開始",
-      "baseline": " △버튼   메뉴\n ✕버튼   파티 편성\n스타트 버튼   게임 개시",
+      "baseline": " △ 버튼   메뉴\n ✕ 버튼   파티 편성\n스타트 버튼  게임 시작",
       "seed": {
         "field": "BLACKBGB.DAT",
         "string_id": 6,
@@ -219,7 +297,14 @@
           3
         ],
         "japanese_hex": "3F F7 08 5E 98 3F 3F 3F 82 74 A0 D0 E7 3F F9 08 5E 98 3F 3F 3F 29 D0 64 A6 FE 15 FB E1 E7 58 5E D0 66 08 5E 98 3F 3F 10 D0 80 FB 79 FB 7A",
-        "patched_hex": "3F F7 40 FC 6D 3F 3F 3F 5D FA 5C E7 3F F9 40 FC 6D 3F 3F 3F 08 07 E4 FC 7B FA 11 E7 58 A2 66 E4 40 FC 6D 3F E4 3F 1B FB C1 E4 FC C0 B0"
+        "patched_hex": "3F F7 40 FC 6D 3F 3F 3F 5D FA 5C E7 3F F9 40 FC 6D 3F 3F 3F 08 07 E4 FC 7B FA 11 E7 58 A2 66 E4 40 FC 6D 3F E4 3F 1B FB C1 E4 FC C0 B0",
+        "rewrite_runs": [
+          " ",
+          " 버튼   메뉴",
+          " ",
+          " 버튼   파티 편성",
+          "스타트 버튼  게임 시작"
+        ]
       },
       "parts": [
         "",
@@ -235,8 +320,179 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "003-D1": {
+      "japanese": "バイクを{GREEN}【方向キー】{WHITE}で操作して\n    神羅の追撃隊から\n仲間の乗るトラックを守って下さい",
+      "baseline": "바이크를 {GREEN}【방향키】{WHITE}로 조작하여\n    신라 추격대의 공격으로부터\n동료들이 탄 트럭을 지켜 주세요",
+      "parts": [
+        "",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGB.DAT",
+        "string_id": 3,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "00 6C 4E 9B FE D6 D7 FA 7D FD 33 4C D0 D8 FE D9 25 FB E0 FB AE 57 65 E7 3F 3F 3F 3F FA 35 FA 62 7B FC C9 FA 2C FB B5 4B 87 E7 FB 1C FB 1D 7B FC 19 8B 66 86 9C 4E 9B FA 40 9D 65 FB 08 55 6D",
+        "patched_hex": "A7 6C 4E 0D E4 FE D6 FD CB FB 20 FC 92 FC 53 FD CC FE D9 8E E4 C4 FB C6 A5 82 E7 FA 74 FA B1 13 E4 FC 57 E4 66 FA 9B 8B E4 9B FC 4A 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "바이크를 ",
+          "【방향키】",
+          "로 조작하여",
+          "    신라 추격대의 공격으로부터",
+          "동료들이 탄 트럭을 지켜 주세요"
+        ],
+        "window_sizes": [
+          {
+            "offset": 944,
+            "id": 0,
+            "before": [
+              65,
+              8,
+              190,
+              57
+            ],
+            "after": [
+              193,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D2": {
+      "japanese": "バイクを{GREEN}【方向キー】{WHITE}で操作して\n    神羅の追撃隊から\n仲間の乗るトラックを守って下さい",
+      "baseline": "바이크를 {GREEN}【방향키】{WHITE}로 조작하여\n    신라 추격대의 공격으로부터\n동료들이 탄 트럭을 지켜 주세요",
+      "parts": [
+        "",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGB.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "00 6C 4E 9B FE D6 D7 FA 7D FD 33 4C D0 D8 FE D9 25 FB E0 FB AE 57 65 E7 3F 3F 3F 3F FA 35 FA 62 7B FC C9 FA 2C FB B5 4B 87 E7 FB 1C FB 1D 7B FC 19 8B 66 86 9C 4E 9B FA 40 9D 65 FB 08 55 6D",
+        "patched_hex": "A7 6C 4E 0D FE D6 FD CB FB 20 FC 92 FC 53 FD CC FE D9 8E E4 C4 FB C6 A5 82 E7 FA 74 FA B1 13 E4 FC 57 E4 66 FA 9B 8B E4 9B FC 4A 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "바이크를 ",
+          "【방향키】",
+          "로 조작하여",
+          "    신라 추격대의 공격으로부터",
+          "동료들이 탄 트럭을 지켜 주세요"
+        ],
+        "window_sizes": [
+          {
+            "offset": 944,
+            "id": 0,
+            "before": [
+              65,
+              8,
+              190,
+              57
+            ],
+            "after": [
+              193,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "バイクを{GREEN}【方向キー】{WHITE}で操作して\n    神羅の追撃隊から\n仲間の乗るトラックを守って下さい",
+      "baseline": "바이크를 {GREEN}【방향키】{WHITE}로 조작하여\n    신라 추격대의 공격으로부터\n동료들이 탄 트럭을 지켜 주세요",
+      "parts": [
+        "",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLACKBGB.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "00 6C 4E 9B FE D6 D7 FA 7D FD 33 4C D0 D8 FE D9 25 FB E0 FB AE 57 65 E7 3F 3F 3F 3F FA 35 FA 62 7B FC C9 FA 2C FB B5 4B 87 E7 FB 1C FB 1D 7B FC 19 8B 66 86 9C 4E 9B FA 40 9D 65 FB 08 55 6D",
+        "patched_hex": "A7 6C 4E 0D FE D6 FD CB FB 20 FC 92 FC 53 FD CC FE D9 8E E4 C4 FB C6 A5 82 E7 FA 74 FA B1 13 E4 FC 57 E4 66 FA 9B 8B E4 9B FC 4A 9A 72 85",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "바이크를 ",
+          "【방향키】",
+          "로 조작하여",
+          "    신라 추격대의 공격으로부터",
+          "동료들이 탄 트럭을 지켜 주세요"
+        ],
+        "window_sizes": [
+          {
+            "offset": 944,
+            "id": 0,
+            "before": [
+              65,
+              8,
+              190,
+              57
+            ],
+            "after": [
+              193,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -5,10 +5,12 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from build import stage
-from common.disc import Disc, PatchedDisc, image_path
+from build.cache import BuildCache, file_keys, inputs_snapshot, key, movie_tool_key
+from common.disc import DATA_SECTOR, Disc, PatchedDisc, image_path
 from common.paths import EDITED
 from font.psx_pages import dialogue_source
 from graphics.workspace import changed_manifests
+from text.workspace import field_paths
 
 
 RELEASE = "빌드 결과"
@@ -17,7 +19,7 @@ RELEASE = "빌드 결과"
 def inputs(project):
     pipeline = project / "Pipeline"
     edited = pipeline / EDITED
-    fields = sorted((edited / "FIELD").glob("*.DAT.json"))
+    fields = field_paths(edited / "FIELD")
     if not fields:
         raise ValueError(f"missing field dialogue inputs in {edited / 'FIELD'}")
     graphics = sorted(edited.rglob("edits.json"))
@@ -72,7 +74,9 @@ def publish(prepared, output):
     files[m3u] = ("\n".join(playlist) + "\n").encode("utf-8")
     output.mkdir(parents=True, exist_ok=True)
     for filename, data in files.items():
-        replace_file(output / filename, data)
+        path = output / filename
+        if not path.is_file() or path.read_bytes() != data:
+            replace_file(path, data)
     stage.verify(prepared, output, ppf=True)
     if getattr(prepared, "name_metadata", []):
         project = next(iter(prepared.values()))[0].parent.parent
@@ -82,8 +86,8 @@ def publish(prepared, output):
     return output / m3u
 
 
-def prepare(project):
-    prepared = stage.prepare(project, **inputs(project))
+def prepare(project, settings=None, *, cache=None):
+    prepared = stage.prepare(project, **(settings if settings is not None else inputs(project)), cache=cache)
     pipeline = project / "Pipeline"
     movies = sorted((pipeline / EDITED / "MOVIE").rglob("movie.json"))
     for path in movies:
@@ -95,26 +99,71 @@ def prepare(project):
         manifest = json.loads(path.read_text(encoding="utf-8"))
         disc = manifest["disc"]
         source, records = prepared[disc]
-        delta, frames = prepare_patch(source, work, DEFAULT_JPSXDEC, stage.PPF_HEADER + records, manifest)
+        sources = [path, work / "source.idx", *(work / "Edits").glob("*.png")]
+        delta, frames = movie_records(cache, path, source, records, manifest, sources,
+                                      prepare_patch, source, work, DEFAULT_JPSXDEC,
+                                      stage.PPF_HEADER + records, manifest)
         records.extend(delta)
         print(f"Disc {disc} {manifest['asset']}: {frames} edited frames")
     from video import media
 
     for path in sorted((pipeline / EDITED / "MOVIE").rglob(media.MANIFEST)):
         work = path.parent
-        if not any(media.inputs(work)):
+        edits = tuple(p for p in media.inputs(work) if p)
+        if not edits:
             continue
         manifest = json.loads(path.read_text(encoding="utf-8"))
         disc = manifest["disc"]
         source, records = prepared[disc]
-        delta, frames = media.patch(source, work, stage.PPF_HEADER + records, manifest)
+        sources = [path, work / media.REFERENCE, *edits]
+        delta, frames = movie_records(cache, path, source, records, manifest, sources,
+                                      media.patch, source, work, stage.PPF_HEADER + records, manifest)
         records.extend(delta)
         print(f"Disc {disc} {manifest['asset']}: {frames} edited frames")
     return prepared
 
 
-def build(project):
-    return publish(prepare(project), project / RELEASE)
+def movie_records(cache, path, source, records, manifest, sources, build, *args):
+    if cache is None:
+        return build(*args)
+    from video import media
+    from video import stage as video_stage
+
+    # Even a cached movie must not overlap a patch already queued for its extent.
+    asset, number = manifest["asset"], manifest["disc"]
+    with source.open("rb") as stream:
+        start, size = video_stage.movie_entries(Disc(stream))[asset]
+        occupied = PatchedDisc(stream, stage.PPF_HEADER + records).changes
+    if start != manifest["lba"] or any(start <= lba < start + size // DATA_SECTOR for lba in occupied):
+        raise ValueError(f"{asset}: the original movie extent changed or is already patched")
+    version = key(cache.sources[number - 1], movie_tool_key(media, video_stage), file_keys(sources))
+    return cache.remember("영상", str(path), version, build, *args)
+
+
+def build(project, *, full=False):
+    output = project / RELEASE
+    settings = inputs(project)
+    with BuildCache(project) as cache:
+        stamp = inputs_snapshot(project, settings)
+        if not full and cache.is_current(stamp, output):
+            print("변경된 빌드 입력이 없습니다. 기존 실행판을 사용합니다.")
+            return output / f"{stage.STEM}.m3u"
+        if full:
+            # Start all stages fresh and retain the resulting cache for the next build.
+            cache.db.execute("DELETE FROM assets")
+        prepared = prepare(project, settings, cache=cache)
+        if stamp != inputs_snapshot(project, inputs(project)):
+            raise ValueError("빌드 중 편집 파일이 바뀌었습니다. 저장을 마친 뒤 다시 빌드하세요.")
+        result = publish(prepared, output)
+        from font.name_build import FONT_FILE
+
+        names = [FONT_FILE, result.name]
+        names.extend(f"{stage.STEM}-Disc{number}.{extension}"
+                     for number in prepared for extension in ("cue", "ppf"))
+        cache.published(stamp, output, names)
+        for kind in sorted(cache.hits.keys() | cache.misses.keys()):
+            print(f"{kind}: 새로 처리 {cache.misses[kind]}, 재사용 {cache.hits[kind]}")
+        return result
 
 
 def extract_original(project, number, name, japanese):

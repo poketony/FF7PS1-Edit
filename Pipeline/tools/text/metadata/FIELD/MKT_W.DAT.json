@@ -4,7 +4,7 @@
   "rows": {
     "002-D1": {
       "japanese": "「なにか用か?\n 資材置き場のもんくは聞かねえぞ」",
-      "baseline": "「무슨 일이야?\n 자재 보관소 불평은 사절이야」",
+      "baseline": "「무슨 볼일이냐?\n 자재 쌓아 둔 게 불만이라면 말도 꺼내지 마」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -14,8 +14,27 @@
         "japanese_hex": "DD 73 75 4B FC 8C 4B AF E7 3F FD 9F FB 28 FA 8A 4D FB 1A 7B 85 99 4F 41 FC 86 4B 79 6F 1D DE",
         "patched_hex": "DD 80 FB 6D E4 90 8F 13 AF E4 92 FB CE E4 67 21 73 7B E7 3F FD 54 71 A8 59 E4 8D 4B 8B E4 18 7F DE",
         "rewrite_runs": [
-          "「무슨 일이야?",
-          " 자재 보관소 불평은 사절이야」"
+          "「무슨 볼일이냐?",
+          " 자재 쌓아 둔 게 불만이라면 말도 꺼내지 마」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1609,
+            "id": 1,
+            "before": [
+              30,
+              20,
+              211,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -82,7 +101,7 @@
     },
     "006-D1": {
       "japanese": "「お、よく知ってるな。\n 修理してあるから、大丈夫さ」",
-      "baseline": "「오, 잘 아네.\n 고쳐 뒀으니 걱정 마」",
+      "baseline": "「오, 잘 아는군.\n 고쳐 뒀으니 걱정 마」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -92,7 +111,7 @@
         "japanese_hex": "DD 71 3D 95 4F FC 85 9D 65 8B 73 3E E7 3F FD 87 FB 80 57 65 6B 8B 4B 87 3D FA 09 FE 47 FD 21 55 DE",
         "patched_hex": "DD 83 3D FB C9 E4 7A 31 23 3E E7 3F BB 88 0E 0B 32 27 E4 FA 21 FD 0E 7A DE",
         "rewrite_runs": [
-          "「오, 잘 아네.",
+          "「오, 잘 아는군.",
           " 고쳐 뒀으니 걱정 마」"
         ]
       },
@@ -136,7 +155,7 @@
     },
     "008-D1": {
       "japanese": "「登ってみりゃわかるよ。\n 3つで300ギルだ。\n 買うかい?」",
-      "baseline": "「올라가 보면 알아.\n 세 개에 300길이야.\n 살래?」",
+      "baseline": "「올라가 보면 알지.\n 세 개에 300길이다.\n 살 거냐?」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -146,9 +165,9 @@
         "japanese_hex": "DD FC 45 9D 65 7F 89 9F 97 4B 8B 95 3E E7 3F 36 63 25 36 33 33 0C 8A 1F 3E E7 3F FD 45 69 4B 6D AF DE",
         "patched_hex": "DD FB A5 A8 13 67 59 E4 E1 7A 3E E7 3F 36 FC C0 6E E4 36 33 33 FA 31 6C 79 3E E7 3F FB 49 FC 63 13 AF DE",
         "rewrite_runs": [
-          "「올라가 보면 알아.",
-          " 세 개에 300길이야.",
-          " 살래?」"
+          "「올라가 보면 알지.",
+          " 세 개에 300길이다.",
+          " 살 거냐?」"
         ]
       },
       "parts": [
@@ -166,7 +185,7 @@
     },
     "009-D1": {
       "japanese": "{CLOUD}\n「……」\n    わかった、買おう\n    信じられないな",
-      "baseline": "{CLOUD}\n「……」\n    좋아, 사지\n    못 믿겠어",
+      "baseline": "{CLOUD}\n「……」\n    그래, 살게\n    믿을 수 없어",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -177,8 +196,8 @@
         "patched_hex": "EA E7 DD D2 D2 DE E7 3F 3F 3F 3F 98 7A 3D 6D 9A 9B E7 3F 3F 3F 3F FB 16 8B E4 BB E4 30 23",
         "rewrite_runs": [
           "「……」",
-          "    좋아, 사지",
-          "    못 믿겠어"
+          "    그래, 살게",
+          "    믿을 수 없어"
         ]
       },
       "parts": [
@@ -273,7 +292,7 @@
     },
     "016": {
       "japanese": "「残念だな、お金が足りないよ\n また、こいや」",
-      "baseline": "「아쉽지만 돈이 모자라네.\n 또 와」",
+      "baseline": "「안됐지만 돈이 모자라네.\n 다음에 와」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -285,8 +304,8 @@
         "japanese_hex": "DD FC B0 FD B0 1F 73 3D 71 FA 99 0B FB BA 89 73 6D 95 E7 3F 7D 5F 3D 53 6D 91 DE",
         "patched_hex": "DD 62 8D A5 9B 5C 3D BE 6C E4 69 FB DC A5 23 E7 3F FA 8E E4 83 1B 28 DE",
         "rewrite_runs": [
-          "「아쉽지만 돈이 모자라네.",
-          " 또 와」"
+          "「안됐지만 돈이 모자라네.",
+          " 다음에 와」"
         ]
       },
       "parts": [
@@ -497,7 +516,7 @@
     },
     "024-D1": {
       "japanese": "『盗族の小手』を手にいれた!",
-      "baseline": "도적의 장갑을 손에 넣었다!",
+      "baseline": "『도적의 장갑』을 손에 넣었다!",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -507,7 +526,43 @@
         "japanese_hex": "B0 FB 7D FB B6 7B FB 7E FA 72 B1 9B FA 72 75 6D 8D 5F AE",
         "patched_hex": "B0 FB 7D FB B6 7B FB 7E FA 72 65 9B FA 72 75 6D 8D 80 AE",
         "rewrite_runs": [
-          "도적의 장갑을 손에 넣었다!"
+          "『도적의 장갑』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 925,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              179,
+              25
+            ],
+            "after": [
+              187,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 998,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              179,
+              25
+            ],
+            "after": [
+              187,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -521,7 +576,7 @@
     },
     "002-D2-3": {
       "japanese": "「なにか用か?\n 資材置き場のもんくは聞かねえぞ」",
-      "baseline": "「무슨 일이야?\n 자재 보관소 불평은 사절이야」",
+      "baseline": "「무슨 볼일이냐?\n 자재 쌓아 둔 게 불만이라면 말도 꺼내지 마」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -532,8 +587,44 @@
         "japanese_hex": "DD 73 75 4B FC 8C 4B AF E7 3F FD 9F FB 28 FA 8A 4D FB 1A 7B 85 99 4F 41 FC 86 4B 79 6F 1D DE",
         "patched_hex": "DD 80 FB 6D E4 90 8F 13 AF E4 92 FB CE E4 67 21 73 7B E7 3F FD 54 71 A8 59 E4 8D E4 4B 8B E4 18 7F DE",
         "rewrite_runs": [
-          "「무슨 일이야?",
-          " 자재 보관소 불평은 사절이야」"
+          "「무슨 볼일이냐?",
+          " 자재 쌓아 둔 게 불만이라면 말도 꺼내지 마」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1609,
+            "id": 1,
+            "before": [
+              30,
+              20,
+              211,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1609,
+            "id": 1,
+            "before": [
+              30,
+              20,
+              211,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -602,7 +693,7 @@
     },
     "006-D2-3": {
       "japanese": "「お、よく知ってるな。\n 修理してあるから、大丈夫さ」",
-      "baseline": "「오, 잘 아네.\n 고쳐 뒀으니 걱정 마」",
+      "baseline": "「오, 잘 아는군.\n 고쳐 뒀으니 걱정 마」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -613,7 +704,7 @@
         "japanese_hex": "DD 71 3D 95 4F FC 85 9D 65 8B 73 3E E7 3F FD 87 FB 80 57 65 6B 8B 4B 87 3D FA 09 FE 47 FD 21 55 DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「오, 잘 아네.",
+          "「오, 잘 아는군.",
           " 고쳐 뒀으니 걱정 마」"
         ]
       },
@@ -658,7 +749,7 @@
     },
     "008-D2-3": {
       "japanese": "「登ってみりゃわかるよ。\n 3つで300ギルだ。\n 買うかい?」",
-      "baseline": "「올라가 보면 알아.\n 세 개에 300길이야.\n 살래?」",
+      "baseline": "「올라가 보면 알지.\n 세 개에 300길이다.\n 살 거냐?」",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -669,9 +760,9 @@
         "japanese_hex": "DD FC 45 9D 65 7F 89 9F 97 4B 8B 95 3E E7 3F 36 63 25 36 33 33 0C 8A 1F 3E E7 3F FD 45 69 4B 6D AF DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「올라가 보면 알아.",
-          " 세 개에 300길이야.",
-          " 살래?」"
+          "「올라가 보면 알지.",
+          " 세 개에 300길이다.",
+          " 살 거냐?」"
         ]
       },
       "parts": [
@@ -689,7 +780,7 @@
     },
     "009-D2-3": {
       "japanese": "{CLOUD}\n「……」\n    わかった、買おう\n    信じられないな",
-      "baseline": "{CLOUD}\n「……」\n    좋아, 사지\n    못 믿겠어",
+      "baseline": "{CLOUD}\n「……」\n    그래, 살게\n    믿을 수 없어",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -701,8 +792,8 @@
         "patched_hex": "",
         "rewrite_runs": [
           "「……」",
-          "    좋아, 사지",
-          "    못 믿겠어"
+          "    그래, 살게",
+          "    믿을 수 없어"
         ]
       },
       "parts": [
@@ -975,7 +1066,7 @@
     },
     "024-D2-3": {
       "japanese": "『盗族の小手』を手にいれた!",
-      "baseline": "도적의 장갑을 손에 넣었다!",
+      "baseline": "『도적의 장갑』을 손에 넣었다!",
       "seed": {
         "field": "MKT_W.DAT",
         "discs": [
@@ -986,7 +1077,43 @@
         "japanese_hex": "B0 FB 7D FB B6 7B FB 7E FA 72 B1 9B FA 72 75 6D 8D 5F AE",
         "patched_hex": "FD C8 45 65 7B E4 93 FA 02 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
         "rewrite_runs": [
-          "도적의 장갑을 손에 넣었다!"
+          "『도적의 장갑』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 998,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              179,
+              25
+            ],
+            "after": [
+              187,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 998,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              179,
+              25
+            ],
+            "after": [
+              187,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1000,7 +1127,7 @@
     },
     "000-D1": {
       "japanese": "武器屋",
-      "baseline": "무기점   ",
+      "baseline": "무기 상점",
       "seed": {
         "field": "MKT_W.DAT",
         "string_id": 0,
@@ -1008,7 +1135,10 @@
           1
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F",
-        "patched_hex": "80 71 FB D3 E4 E4 E4"
+        "patched_hex": "80 71 FB D3 E4 E4 E4",
+        "rewrite_runs": [
+          "무기 상점"
+        ]
       },
       "parts": [
         "",
@@ -1016,12 +1146,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "武器屋",
-      "baseline": "무기점",
+      "baseline": "무기 상점",
       "seed": {
         "field": "MKT_W.DAT",
         "string_id": 0,
@@ -1030,7 +1160,10 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F",
-        "patched_hex": "80 71 FB D3"
+        "patched_hex": "80 71 FB D3",
+        "rewrite_runs": [
+          "무기 상점"
+        ]
       },
       "parts": [
         "",
@@ -1038,7 +1171,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

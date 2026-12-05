@@ -28,7 +28,7 @@
     },
     "001-D1": {
       "japanese": "ビデオを再生しますか?\n   はい\n   いいえ",
-      "baseline": "영상을 재생할까요?\n       예\n       아니요",
+      "baseline": "비디오를 재생할까요?\n   예\n   아니오",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -38,9 +38,9 @@
         "japanese_hex": "02 24 70 9B FD 1B FA 15 57 7D 59 4B AF E7 3F 3F 3F 41 6D E7 3F 3F 3F 6D 6D 6F",
         "patched_hex": "02 24 70 9B FD 1B FA 15 57 7D 59 4B AF E7 3F 3F 3F 41 6D E7 3F 3F 3F 6D 6D 6F",
         "rewrite_runs": [
-          "영상을 재생할까요?",
-          "       예",
-          "       아니요"
+          "비디오를 재생할까요?",
+          "   예",
+          "   아니오"
         ]
       },
       "parts": [
@@ -58,7 +58,7 @@
     },
     "002-D1": {
       "japanese": "   (昔の)星の危機について\n   ウェポンとは?\n   プライベート\n   見ない",
-      "baseline": "       오래전 별의 위기\n       웨폰이란?\n       사적인 기록\n       보지 않는다",
+      "baseline": "   (과거의)별의 위기에 대해\n   웨폰이란?\n   사적인 기록\n   보지 않는다",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -68,10 +68,10 @@
         "japanese_hex": "3F 3F 3F DF FE 2C 7B E0 FA 3F 7B FC 52 FB A4 75 63 6D 65 E7 3F 3F 3F 68 AA 31 98 67 41 AF E7 3F 3F 3F 2D 86 6C 06 D0 66 E7 3F 3F 3F FB CF 73 6D",
         "patched_hex": "3F 3F 3F DF FE 2C 7B E0 FA 3F 7B FC 52 FB A4 75 63 6D 65 E7 3F 3F 3F 68 AA 31 98 67 41 AF E7 3F 3F 3F 2D 86 6C 06 D0 66 E7 3F 3F 3F FB CF 73 6D",
         "rewrite_runs": [
-          "       오래전 별의 위기",
-          "       웨폰이란?",
-          "       사적인 기록",
-          "       보지 않는다"
+          "   (과거의)별의 위기에 대해",
+          "   웨폰이란?",
+          "   사적인 기록",
+          "   보지 않는다"
         ],
         "references": [
           {
@@ -82,6 +82,25 @@
             ],
             "matching_phrase": "웨폰",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2885,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              180,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -102,7 +121,7 @@
     },
     "003-D1": {
       "japanese": "   娘の記録・生後10日め\n   娘の記録・生後20日め\n   見ない",
-      "baseline": "       딸 · 생후 10일\n       딸 · 생후 20일\n       보지 않는다",
+      "baseline": "   딸의 기록·생후 10일째\n   딸의 기록·생후 20일째\n   보지 않는다",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -112,9 +131,9 @@
         "japanese_hex": "3F 3F 3F FB 32 7B FC 02 FD 92 CE FA 15 FA 88 34 33 FC 30 83 E7 3F 3F 3F FB 32 7B FC 02 FD 92 CE FA 15 FA 88 35 33 FC 30 83 E7 3F 3F 3F FB CF 73 6D",
         "patched_hex": "3F 3F 3F FB 32 7B FC 02 FD 92 CE FA 15 FA 88 34 33 FC 30 83 E7 3F 3F 3F FB 32 7B FC 02 FD 92 CE FA 15 FA 88 35 33 FC 30 83 E7 3F 3F 3F FB CF 73 6D",
         "rewrite_runs": [
-          "       딸 · 생후 10일",
-          "       딸 · 생후 20일",
-          "       보지 않는다"
+          "   딸의 기록·생후 10일째",
+          "   딸의 기록·생후 20일째",
+          "   보지 않는다"
         ]
       },
       "parts": [
@@ -132,7 +151,7 @@
     },
     "004-D1": {
       "japanese": "「では、イファルナさん\n セトラの話をおねがいします」",
-      "baseline": "「그럼, 이파르나 씨.\n 세트라 얘길 들려주세요」",
+      "baseline": "「그럼, 이파르나 씨\n 세트라 이야기를 들려주세요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -142,8 +161,8 @@
         "japanese_hex": "DD 25 41 3D 6C 44 A4 8A 72 55 99 E7 3F 5A 66 86 7B FC 9B 9B 71 79 0B 6D 57 7D 59 DE",
         "patched_hex": "DD 25 41 3D 6C 44 A4 8A 72 55 99 E7 3F 5A 66 86 7B FC 9B 9B 71 79 0B 6D 57 7D 59 DE",
         "rewrite_runs": [
-          "「그럼, 이파르나 씨.",
-          " 세트라 얘길 들려주세요」"
+          "「그럼, 이파르나 씨",
+          " 세트라 이야기를 들려주세요」"
         ],
         "references": [
           {
@@ -164,6 +183,25 @@
             "matching_phrase": "세트라",
             "column": "kr_text"
           }
+        ],
+        "window_sizes": [
+          {
+            "offset": 4251,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              178,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -179,7 +217,7 @@
     },
     "005-D1": {
       "japanese": "「イファルナさん……\n ノルズポルという土地はどこにあるのです?」",
-      "baseline": "「이파르나 씨……\n 노르즈폴이라는 곳은 어디죠?」",
+      "baseline": "「이파르나 씨……\n 노르즈폴이라는 곳은 어디에 있나요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -190,7 +228,7 @@
         "patched_hex": "DD 6C 44 A4 8A 72 55 99 D2 D2 E7 3F 7A 8A 18 31 8A 67 6D 69 FB 6A FA 03 41 27 53 75 6B 8B 7B 25 59 AF DE",
         "rewrite_runs": [
           "「이파르나 씨……",
-          " 노르즈폴이라는 곳은 어디죠?」"
+          " 노르즈폴이라는 곳은 어디에 있나요?」"
         ],
         "references": [
           {
@@ -217,7 +255,7 @@
     },
     "006-D1": {
       "japanese": "「イファルナさん\n 星読みとは、どういうことなのですか?」",
-      "baseline": "「이파르나 씨.\n 별을 읽는다는 건 무슨 뜻입니까?」",
+      "baseline": "「이파르나 씨\n 별을 읽는다는 건, 무슨 뜻인가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -227,8 +265,8 @@
         "japanese_hex": "DD 6C 44 A4 8A 72 55 99 E7 3F FA 3F FD 07 7F 67 41 3D 27 69 6D 69 53 67 73 7B 25 59 4B AF DE",
         "patched_hex": "DD 6C 44 A4 8A 72 55 99 E7 3F FA 3F FD 07 7F 67 41 3D 27 69 6D 69 53 67 73 7B 25 59 4B AF DE",
         "rewrite_runs": [
-          "「이파르나 씨.",
-          " 별을 읽는다는 건 무슨 뜻입니까?」"
+          "「이파르나 씨",
+          " 별을 읽는다는 건, 무슨 뜻인가요?」"
         ]
       },
       "parts": [
@@ -244,7 +282,7 @@
     },
     "007-D1": {
       "japanese": "「古代種、いやセトラは\n 星を治す特別な力を持っているのですか?」",
-      "baseline": "「고대종, 아니 세트라에게는\n 별을 치유하는 특별한 힘이 있습니까?」",
+      "baseline": "「고대종, 아니 세트라는\n 별을 치료하는 특별한 힘을 가지고 있나요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -254,8 +292,8 @@
         "japanese_hex": "DD FB 2E FB 2F FB 30 3D 6D 91 5A 66 86 41 E7 3F FA 3F 9B FB 7F 59 FB B0 FC 89 73 FA C5 9B FA 70 9D 65 6D 8B 7B 25 59 4B AF DE",
         "patched_hex": "DD FB 2E FB 2F FB 30 3D 6D 91 5A 66 86 41 E7 3F FA 3F 9B FB 7F 59 FB B0 FC 89 73 FA C5 9B FA 70 9D 65 6D 8B 7B 25 59 4B AF DE",
         "rewrite_runs": [
-          "「고대종, 아니 세트라에게는",
-          " 별을 치유하는 특별한 힘이 있습니까?」"
+          "「고대종, 아니 세트라는",
+          " 별을 치료하는 특별한 힘을 가지고 있나요?」"
         ],
         "references": [
           {
@@ -266,6 +304,25 @@
             ],
             "matching_phrase": "세트라",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 4324,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              254,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -282,7 +339,7 @@
     },
     "008-D1": {
       "japanese": "「ふむ、北の大空洞に近いこの地に\n 雪どけの時期がこないのは星の傷に\n エネルギーが集中しているからなのか」",
-      "baseline": "「흠, 북쪽 대공동에 가까운 이곳에\n 눈이 녹을 철이 없는 건\n 에너지가 별의 상처로 쏠려서죠?」",
+      "baseline": "「흠, 북쪽 대공동에 가까운 이 땅에\n 눈이 녹을 철이 오지 않는 건 별의 상처에\n 에너지가 집중되기 때문인가」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -292,9 +349,28 @@
         "japanese_hex": "DD 45 81 3D FC 83 7B FA 09 FA C7 FB AC 75 FD 22 6D 53 7B FA 03 75 E7 3F FB 2A 27 51 7B FA AB FD 29 0B 53 73 6D 7B 41 FA 3F 7B FD 91 75 E7 3F 6E 78 8A 0C D0 0B FC 8A FB 9F 57 65 6D 8B 4B 87 73 7B 4B DE",
         "patched_hex": "DD 45 81 3D FC 83 7B FA 09 FA C7 FB AC 75 FD 22 6D 53 7B FA 03 75 E7 3F FB 2A 27 51 7B FA AB FD 29 0B 53 73 6D 7B 41 FA 3F 7B FD 91 75 E7 3F 6E 78 8A 0C D0 0B FC 8A FB 9F 57 65 6D 8B 4B 87 73 7B 4B DE",
         "rewrite_runs": [
-          "「흠, 북쪽 대공동에 가까운 이곳에",
-          " 눈이 녹을 철이 없는 건",
-          " 에너지가 별의 상처로 쏠려서죠?」"
+          "「흠, 북쪽 대공동에 가까운 이 땅에",
+          " 눈이 녹을 철이 오지 않는 건 별의 상처에",
+          " 에너지가 집중되기 때문인가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4343,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              57
+            ],
+            "after": [
+              249,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -339,7 +415,7 @@
     },
     "010-D1": {
       "japanese": "「北の大空洞に現れた、その者とは\n いったい何者なのですか?\n まるで見当がつかないのですが」",
-      "baseline": "「북쪽 대공동에 나타난 그 존재는\n 대체 무엇입니까?\n 도무지 짐작이 안 되는군요」",
+      "baseline": "「북쪽 대공동에 나타난, 그 존재는\n 대체 정체가 뭔가요?\n 도무지 짐작이 가지 않는데요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -349,9 +425,28 @@
         "japanese_hex": "DD FC 83 7B FA 09 FA C7 FB AC 75 FC 34 8D 5F 3D 5D 7B FA 5F 67 41 E7 3F 6D 9D 5F 6D FB 27 FA 5F 73 7B 25 59 4B AF E7 3F 7D 8B 25 FB CF FB 95 0B 63 4B 73 6D 7B 25 59 0B DE",
         "patched_hex": "DD FC 83 7B FA 09 FA C7 FB AC 75 FC 34 8D 5F 3D 5D 7B FA 5F 67 41 E7 3F 6D 9D 5F 6D FB 27 FA 5F 73 7B 25 59 4B AF E7 3F 7D 8B 25 FB CF FB 95 0B 63 4B 73 6D 7B 25 59 0B DE",
         "rewrite_runs": [
-          "「북쪽 대공동에 나타난 그 존재는",
-          " 대체 무엇입니까?",
-          " 도무지 짐작이 안 되는군요」"
+          "「북쪽 대공동에 나타난, 그 존재는",
+          " 대체 정체가 뭔가요?",
+          " 도무지 짐작이 가지 않는데요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4382,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              202,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -369,7 +464,7 @@
     },
     "011-D1": {
       "japanese": "「顔色があまりよくない……\n 今日はこれで終わりにしましょう」",
-      "baseline": "「안색이 좋지 않군요……\n 오늘은 여기까지 하죠」",
+      "baseline": "「안색이 그리 좋지 않군요……\n 오늘은 여기서 마치죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -379,8 +474,8 @@
         "japanese_hex": "DD FC D0 FA D0 0B 6B 7D 89 95 4F 73 6D D2 D2 E7 3F FB 92 FC 30 41 53 8D 25 FB DA 97 89 75 57 7D 57 A3 69 DE",
         "patched_hex": "DD FC D0 FA D0 0B 6B 7D 89 95 4F 73 6D D2 D2 E7 3F FB 92 FC 30 41 53 8D 25 FB DA 97 89 75 57 7D 57 A3 69 DE",
         "rewrite_runs": [
-          "「안색이 좋지 않군요……",
-          " 오늘은 여기까지 하죠」"
+          "「안색이 그리 좋지 않군요……",
+          " 오늘은 여기서 마치죠」"
         ]
       },
       "parts": [
@@ -396,7 +491,7 @@
     },
     "012-D1": {
       "japanese": "「カメラは、これでよし!」",
-      "baseline": "「카메라 준비 끝!」",
+      "baseline": "「카메라는, 이러면 됐어!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -406,7 +501,26 @@
         "japanese_hex": "DD 4A 82 86 41 3D 53 8D 25 95 57 AE DE",
         "patched_hex": "DD 4A 82 86 41 3D 53 8D 25 95 57 AE DE",
         "rewrite_runs": [
-          "「카메라 준비 끝!」"
+          "「카메라는, 이러면 됐어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4222,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              147,
+              25
+            ],
+            "after": [
+              165,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -420,7 +534,7 @@
     },
     "013-D1": {
       "japanese": "「およそ2000年前\n わたしたちセトラの祖先は\n この星の悲鳴を聞いたそうです」{NEW}\n「最初に星の大きな傷口を見つけたのは\n ノルズポルにいたセトラたちでした」",
-      "baseline": "「약 2000년 전,\n 우리 세트라의 선조들은\n 이 별의 비명을 들었다고 합니다」{NEW}\n「별의 큰 상처를 처음 발견한 건\n 노르즈폴에 있던 세트라였어요」",
+      "baseline": "「약 2000년 전\n 우리 세트라의 선조들은\n 이 별의 비명을 들었다고 해요」{NEW}\n「처음으로 별의 큰 상처를 찾아낸 건\n 노르즈폴에 있던 세트라들이었죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -430,11 +544,11 @@
         "japanese_hex": "DD 71 95 5D 35 33 33 33 FC AC FA 83 E7 3F 97 5F 57 5F 61 5A 66 86 7B FE A0 FB 0B 41 E7 3F 53 7B FA 3F 7B FB DE FE 5D 9B FC 86 6D 5F 5D 69 25 59 DE E8 DD FB 39 FB 3A 75 FA 3F 7B FA 09 4D 73 FD 91 FC 39 9B FB CF 63 51 5F 7B 41 E7 3F 7A 8A 18 31 8A 75 6D 5F 5A 66 86 5F 61 25 57 5F DE",
         "patched_hex": "DD 71 95 5D 35 33 33 33 FC AC FA 83 E7 3F 97 5F 57 5F 61 5A 66 86 7B FE A0 FB 0B 41 E7 3F 53 7B FA 3F 7B FB DE FE 5D 9B FC 86 6D 5F 5D 69 25 59 DE E8 DD FB 39 FB 3A 75 FA 3F 7B FA 09 4D 73 FD 91 FC 39 9B FB CF 63 51 5F 7B 41 E7 3F 7A 8A 18 31 8A 75 6D 5F 5A 66 86 5F 61 25 57 5F DE",
         "rewrite_runs": [
-          "「약 2000년 전,",
+          "「약 2000년 전",
           " 우리 세트라의 선조들은",
-          " 이 별의 비명을 들었다고 합니다」",
-          "「별의 큰 상처를 처음 발견한 건",
-          " 노르즈폴에 있던 세트라였어요」"
+          " 이 별의 비명을 들었다고 해요」",
+          "「처음으로 별의 큰 상처를 찾아낸 건",
+          " 노르즈폴에 있던 세트라들이었죠」"
         ],
         "references": [
           {
@@ -476,7 +590,7 @@
     },
     "014-D1": {
       "japanese": "「ノルズボルとは、このあたりのことです。\n そしてセトラたちは、星読みを始めました」",
-      "baseline": "「노르즈폴은 이 일대예요.\n 그때 세트라는 별을 읽기 시작했죠」",
+      "baseline": "「노르즈폴이란, 이 일대를 말해요.\n 그리고 세트라들은, 별 읽기를 시작했죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -486,8 +600,27 @@
         "japanese_hex": "DD 7A 8A 18 08 8A 67 41 3D 53 7B 6B 5F 89 7B 53 67 25 59 3E E7 3F 5D 57 65 5A 66 86 5F 61 41 3D FA 3F FD 07 7F 9B FB 7A 83 7D 57 5F DE",
         "patched_hex": "DD 7A 8A 18 08 8A 67 41 3D 53 7B 6B 5F 89 7B 53 67 25 59 3E E7 3F 5D 57 65 5A 66 86 5F 61 41 3D FA 3F FD 07 7F 9B FB 7A 83 7D 57 5F DE",
         "rewrite_runs": [
-          "「노르즈폴은 이 일대예요.",
-          " 그때 세트라는 별을 읽기 시작했죠」"
+          "「노르즈폴이란, 이 일대를 말해요.",
+          " 그리고 세트라들은, 별 읽기를 시작했죠」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5135,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              238,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -503,7 +636,7 @@
     },
     "015-D1": {
       "japanese": "「……うまく表現できませんけど\n 星と対話することなのです……」{NEW}\n「星は空から降ってきた何かと\n 衝突して傷ついたと語ったそうです」",
-      "baseline": "「……말로 설명하기는 어렵지만\n 별과 대화하는 거예요……」{NEW}\n「별은 하늘에서 떨어진 무언가와\n 부딪혀 상처를 입었다고 했대요」",
+      "baseline": "「……말로 잘 설명하기는 어렵지만\n 별과 대화하는 거예요……」{NEW}\n「별은 하늘에서 내려온 무언가와\n 부딪혀 상처를 입었다고 말했대요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -513,10 +646,29 @@
         "japanese_hex": "DD D2 D2 69 7D 4F FE 5E FC 34 25 4D 7D 5B 99 51 27 E7 3F FA 3F 67 FD 04 FC 9B 59 8B 53 67 73 7B 25 59 D2 D2 DE E8 DD FA 3F 41 FA C7 4B 87 FC 4D 9D 65 4D 5F FB 27 4B 67 E7 3F FA 10 FB 5C 57 65 FD 91 63 6D 5F 67 FD 58 9D 5F 5D 69 25 59 DE",
         "patched_hex": "DD D2 D2 69 7D 4F FE 5E FC 34 25 4D 7D 5B 99 51 27 E7 3F FA 3F 67 FD 04 FC 9B 59 8B 53 67 73 7B 25 59 D2 D2 DE E8 DD FA 3F 41 FA C7 4B 87 FC 4D 9D 65 4D 5F FB 27 4B 67 E7 3F FA 10 FB 5C 57 65 FD 91 63 6D 5F 67 FD 58 9D 5F 5D 69 25 59 DE",
         "rewrite_runs": [
-          "「……말로 설명하기는 어렵지만",
+          "「……말로 잘 설명하기는 어렵지만",
           " 별과 대화하는 거예요……」",
-          "「별은 하늘에서 떨어진 무언가와",
-          " 부딪혀 상처를 입었다고 했대요」"
+          "「별은 하늘에서 내려온 무언가와",
+          " 부딪혀 상처를 입었다고 말했대요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5158,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              213,
+              41
+            ],
+            "after": [
+              221,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -536,7 +688,7 @@
     },
     "016-D1": {
       "japanese": "「何千人ものセトラが力を合わせました。\n 星の傷をいやそうとしたのです……」{NEW}\n「でも、その傷はあまりにも深く星自身が\n 長い年月をかけて治す他はなかったのです」",
-      "baseline": "「수천 명의 세트라가 힘을 합쳐\n 별의 상처를 아물게 하려 했어요……」{NEW}\n「하지만 상처가 너무 깊어서, 별이 직접\n 오랜 세월에 걸쳐 치유할 수밖에 없었죠」",
+      "baseline": "「수천 명의 세트라가 힘을 합쳤어요.\n 별의 상처를 치유하려 했던 거죠……」{NEW}\n「하지만, 그 상처는 너무도 깊어서 별이 스스로\n 오랜 세월에 걸쳐 치유하는 수밖에 없었어요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -546,10 +698,29 @@
         "japanese_hex": "DD FB 27 FE 55 FB 91 85 7B 5A 66 86 0B FA C5 9B FA 4E 97 5B 7D 57 5F 3E E7 3F FA 3F 7B FD 91 9B 6D 91 5D 69 67 57 5F 7B 25 59 D2 D2 DE E8 DD 25 85 3D 5D 7B FD 91 41 6B 7D 89 75 85 FD 5A 4F FA 3F FA 1F FB 9E 0B E7 3F FB C5 6D FC AC FA BF 9B 4B 51 65 FB 7F 59 FD 1A 41 73 4B 9D 5F 7B 25 59 DE",
         "patched_hex": "DD FB 27 FE 55 FB 91 85 7B 5A 66 86 0B FA C5 9B FA 4E 97 5B 7D 57 5F 3E E7 3F FA 3F 7B FD 91 9B 6D 91 5D 69 67 57 5F 7B 25 59 D2 D2 DE E8 DD 25 85 3D 5D 7B FD 91 41 6B 7D 89 75 85 FD 5A 4F FA 3F FA 1F FB 9E 0B E7 3F FB C5 6D FC AC FA BF 9B 4B 51 65 FB 7F 59 FD 1A 41 73 4B 9D 5F 7B 25 59 DE",
         "rewrite_runs": [
-          "「수천 명의 세트라가 힘을 합쳐",
-          " 별의 상처를 아물게 하려 했어요……」",
-          "「하지만 상처가 너무 깊어서, 별이 직접",
-          " 오랜 세월에 걸쳐 치유할 수밖에 없었죠」"
+          "「수천 명의 세트라가 힘을 합쳤어요.",
+          " 별의 상처를 치유하려 했던 거죠……」",
+          "「하지만, 그 상처는 너무도 깊어서 별이 스스로",
+          " 오랜 세월에 걸쳐 치유하는 수밖에 없었어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5190,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              256,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -569,7 +740,7 @@
     },
     "017-D1": {
       "japanese": "「いえ、そういう力ではありません。\n 星の上にあるもの全ての生命力が\n エネルギーになるのです」{NEW}\n「セトラたちは必要とされる\n エネルギーを絶やさぬために必死で\n 土地を育てようとしたのですが……」",
-      "baseline": "「아뇨, 그런 힘은 아니에요.\n 이 별에 사는 모든 것의 생명력이\n 에너지가 됩니다」{NEW}\n「세트라는 별에게 필요한\n 에너지가 끊기지 않도록 애써\n 땅을 가꾸려 했어요. 하지만……」",
+      "baseline": "「아니요, 그런 힘은 아니에요.\n 별 위에 있는 모든 것의 생명력이\n 에너지가 되는 거죠」{NEW}\n「세트라들은 필요한\n 에너지가 끊이지 않도록 필사적으로\n 땅을 가꾸려 했지만……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -579,12 +750,31 @@
         "japanese_hex": "DD 6D 6F 3D 5D 69 6D 69 FA C5 25 41 6B 89 7D 5B 99 3E E7 3F FA 3F 7B FB 2B 75 6B 8B 85 7B FA 92 65 7B FA 15 FA 42 FA C5 0B E7 3F 6E 78 8A 0C D0 75 73 8B 7B 25 59 DE E8 DD 5A 66 86 5F 61 41 FA 00 FC BE 67 55 8D 8B E7 3F 6E 78 8A 0C D0 9B FC 1E 91 55 77 5F 83 75 FA 00 FA 26 25 E7 3F FB 6A FA 03 9B FB A3 65 95 69 67 57 5F 7B 25 59 0B D2 D2 DE",
         "patched_hex": "DD 6D 6F 3D 5D 69 6D 69 FA C5 25 41 6B 89 7D 5B 99 3E E7 3F FA 3F 7B FB 2B 75 6B 8B 85 7B FA 92 65 7B FA 15 FA 42 FA C5 0B E7 3F 6E 78 8A 0C D0 75 73 8B 7B 25 59 DE E8 DD 5A 66 86 5F 61 41 FA 00 FC BE 67 55 8D 8B E7 3F 6E 78 8A 0C D0 9B FC 1E 91 55 77 5F 83 75 FA 00 FA 26 25 E7 3F FB 6A FA 03 9B FB A3 65 95 69 67 57 5F 7B 25 59 0B D2 D2 DE",
         "rewrite_runs": [
-          "「아뇨, 그런 힘은 아니에요.",
-          " 이 별에 사는 모든 것의 생명력이",
-          " 에너지가 됩니다」",
-          "「세트라는 별에게 필요한",
-          " 에너지가 끊기지 않도록 애써",
-          " 땅을 가꾸려 했어요. 하지만……」"
+          "「아니요, 그런 힘은 아니에요.",
+          " 별 위에 있는 모든 것의 생명력이",
+          " 에너지가 되는 거죠」",
+          "「세트라들은 필요한",
+          " 에너지가 끊이지 않도록 필사적으로",
+          " 땅을 가꾸려 했지만……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5211,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              216,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -608,7 +798,7 @@
     },
     "018-D1": {
       "japanese": "「ええ、傷の回復に費やすエネルギーは\n 急速に土地を枯れさせ…そして星は…」{NEW}\n「星はセトラにノルズポルから\n 離れるようにすすめたそうです…でも」",
-      "baseline": "「네, 상처를 치유하는 에너지가\n 땅을 금세 말렸고…… 별은……」{NEW}\n「별은 세트라에게 노르즈폴을\n 떠나라고 권했대요…… 하지만」",
+      "baseline": "「네, 상처를 회복하는 데 에너지가 쓰이자\n 땅이 빠르게 메말랐고…그리고 별은…」{NEW}\n「별은 세트라들에게 노르즈폴을\n 떠나라고 권했대요…하지만」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -618,10 +808,29 @@
         "japanese_hex": "DD 6F 6F 3D FD 91 7B FA 8E FB 7C 75 FB E2 91 59 6E 78 8A 0C D0 41 E7 3F FC 4C FB 82 75 FB 6A FA 03 9B FC 90 8D 55 5B D2 5D 57 65 FA 3F 41 D2 DE E8 DD FA 3F 41 5A 66 86 75 7A 8A 18 31 8A 4B 87 E7 3F FB 19 8D 8B 95 69 75 59 59 83 5F 5D 69 25 59 D2 25 85 DE",
         "patched_hex": "DD 6F 6F 3D FD 91 7B FA 8E FB 7C 75 FB E2 91 59 6E 78 8A 0C D0 41 E7 3F FC 4C FB 82 75 FB 6A FA 03 9B FC 90 8D 55 5B D2 5D 57 65 FA 3F 41 D2 DE E8 DD FA 3F 41 5A 66 86 75 7A 8A 18 31 8A 4B 87 E7 3F FB 19 8D 8B 95 69 75 59 59 83 5F 5D 69 25 59 D2 25 85 DE",
         "rewrite_runs": [
-          "「네, 상처를 치유하는 에너지가",
-          " 땅을 금세 말렸고…… 별은……」",
-          "「별은 세트라에게 노르즈폴을",
-          " 떠나라고 권했대요…… 하지만」"
+          "「네, 상처를 회복하는 데 에너지가 쓰이자",
+          " 땅이 빠르게 메말랐고…그리고 별은…」",
+          "「별은 세트라들에게 노르즈폴을",
+          " 떠나라고 권했대요…하지만」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5231,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              232,
+              41
+            ],
+            "after": [
+              245,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -641,7 +850,7 @@
     },
     "019-D1": {
       "japanese": "「だいじょうぶです…\n セトラたちが…長年親しんだ土地から\n 旅立ちの準備をしていたとき……」",
-      "baseline": "「괜찮아요……\n 세트라가 오랫동안 정든 땅을\n 떠날 채비를 하던 때였어요……」",
+      "baseline": "「괜찮아요…\n 세트라들이…오랜 세월 정든 땅에서\n 떠날 준비를 하고 있었을 때……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -651,9 +860,28 @@
         "japanese_hex": "DD 1F 6D 17 A3 69 05 25 59 D2 E7 3F 5A 66 86 5F 61 0B D2 FB C5 FC AC FB C6 57 99 1F FB 6A FA 03 4B 87 E7 3F FC D1 FC AF 61 7B FD 14 FA 66 9B 57 65 6D 5F 67 4D D2 D2 DE",
         "patched_hex": "DD 1F 6D 17 A3 69 05 25 59 D2 E7 3F 5A 66 86 5F 61 0B D2 FB C5 FC AC FB C6 57 99 1F FB 6A FA 03 4B 87 E7 3F FC D1 FC AF 61 7B FD 14 FA 66 9B 57 65 6D 5F 67 4D D2 D2 DE",
         "rewrite_runs": [
-          "「괜찮아요……",
-          " 세트라가 오랫동안 정든 땅을",
-          " 떠날 채비를 하던 때였어요……」"
+          "「괜찮아요…",
+          " 세트라들이…오랜 세월 정든 땅에서",
+          " 떠날 준비를 하고 있었을 때……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5255,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              218,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -671,7 +899,7 @@
     },
     "020-D1": {
       "japanese": "「それが星を傷つけた者です……\n 空から来た厄災!\n わたしたちは、そう呼んでいます」",
-      "baseline": "「그게 별에 상처를 냈어요……\n 하늘에서 온 재앙!\n 우린 그렇게 부릅니다」",
+      "baseline": "「그자가 별에 상처를 입혔어요……\n 하늘에서 내려온 재앙!\n 우리는, 그렇게 부르고 있어요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -681,9 +909,28 @@
         "japanese_hex": "DD 5D 8D 0B FA 3F 9B FD 91 63 51 5F FA 5F 25 59 D2 D2 E7 3F FA C7 4B 87 FC 87 5F FE AC FD 8D AE E7 3F 97 5F 57 5F 61 41 3D 5D 69 FA 6E 99 25 6D 7D 59 DE",
         "patched_hex": "DD 5D 8D 0B FA 3F 9B FD 91 63 51 5F FA 5F 25 59 D2 D2 E7 3F FA C7 4B 87 FC 87 5F FE AC FD 8D AE E7 3F 97 5F 57 5F 61 41 3D 5D 69 FA 6E 99 25 6D 7D 59 DE",
         "rewrite_runs": [
-          "「그게 별에 상처를 냈어요……",
-          " 하늘에서 온 재앙!",
-          " 우린 그렇게 부릅니다」"
+          "「그자가 별에 상처를 입혔어요……",
+          " 하늘에서 내려온 재앙!",
+          " 우리는, 그렇게 부르고 있어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5297,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              200,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -701,7 +948,7 @@
     },
     "021-D1": {
       "japanese": "「ウィルスに侵されたセトラたちは\n 心を失い……\n そしてモンスターと化しました」",
-      "baseline": "「바이러스에 감염된 세트라는\n 마음을 잃고……\n 괴물로 변했습니다」",
+      "baseline": "「바이러스에 감염된 세트라들은\n 마음을 잃고……\n 그리고 괴물로 변했어요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -711,9 +958,28 @@
         "japanese_hex": "DD 68 A6 8A 58 75 FE 6A 55 8D 5F 5A 66 86 5F 61 41 E7 3F FC 11 9B FC 60 6D D2 D2 E7 3F 5D 57 65 84 98 58 5E D0 67 FA 7B 57 7D 57 5F DE",
         "patched_hex": "DD 68 A6 8A 58 75 FE 6A 55 8D 5F 5A 66 86 5F 61 41 E7 3F FC 11 9B FC 60 6D D2 D2 E7 3F 5D 57 65 84 98 58 5E D0 67 FA 7B 57 7D 57 5F DE",
         "rewrite_runs": [
-          "「바이러스에 감염된 세트라는",
+          "「바이러스에 감염된 세트라들은",
           " 마음을 잃고……",
-          " 괴물로 변했습니다」"
+          " 그리고 괴물로 변했어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5335,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              183,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -731,7 +997,7 @@
     },
     "022-D1": {
       "japanese": "「その時、そのものは現れたのです!\n その姿は、亡き母の…亡き兄のものでした。\n それぞれに過去の幻影を見せるのです」",
-      "baseline": "「그때 그 존재가 나타났어요!\n 죽은 어머니…… 죽은 형의 모습으로요.\n 저마다 과거의 환영을 보여 줬죠」",
+      "baseline": "「그때, 그 존재가 나타난 거예요!\n 그 모습은, 죽은 어머니의…죽은 형제의\n 모습이었죠.\n 저마다에게 과거의 환영을 보여주는 거예요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -741,18 +1007,34 @@
         "japanese_hex": "DD 5D 7B FA AB 3D 5D 7B 85 7B 41 FC 34 8D 5F 7B 25 59 AE E7 3F 5D 7B FD 81 41 3D FB B7 4D FC AA 7B D2 FB B7 4D FD 6A 7B 85 7B 25 57 5F 3E E7 3F 5D 8D 1D 8D 75 FC 0A FB 85 7B FE 2A FD CB 9B FB CF 5B 8B 7B 25 59 DE",
         "patched_hex": "DD 5D 7B FA AB 3D 5D 7B 85 7B 41 FC 34 8D 5F 7B 25 59 AE E7 3F 5D 7B FD 81 41 3D FB B7 4D FC AA 7B D2 FB B7 4D FD 6A 7B 85 7B 25 57 5F 3E E7 3F 5D 8D 1D 8D 75 FC 0A FB 85 7B FE 2A FD CB 9B FB CF 5B 8B 7B 25 59 DE",
         "rewrite_runs": [
-          "「그때 그 존재가 나타났어요!",
-          " 죽은 어머니…… 죽은 형의 모습으로요.",
-          " 저마다 과거의 환영을 보여 줬죠」"
+          "「그때, 그 존재가 나타난 거예요!\n 그 모습은, 죽은 어머니의…죽은 형제의\n 모습이었죠.\n 저마다에게 과거의 환영을 보여주는 거예요」"
         ],
-        "japanese_layout": true
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 5280,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              250,
+              57
+            ],
+            "after": [
+              271,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
-        null,
-        "\n",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -762,7 +1044,7 @@
     },
     "023-D1": {
       "japanese": "「その者は親しげな顔でセトラたちに\n 近づき…あざむき…そして……\n ウィルスを…ウィルスを与えたのです」",
-      "baseline": "「그 존재는 친근한 얼굴로\n 세트라에게 다가와 속이고……\n 바이러스를…… 퍼뜨렸습니다」",
+      "baseline": "「그 존재는 친근한 얼굴로 세트라들에게\n 다가가…속이고…그리고……\n 바이러스를…바이러스를 퍼뜨린 거예요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -772,9 +1054,28 @@
         "japanese_hex": "DD 5D 7B FA 5F 41 FB C6 57 11 73 FC D0 25 5A 66 86 5F 61 75 E7 3F FD 22 23 4D D2 6B 15 81 4D D2 5D 57 65 D2 D2 E7 3F 68 A6 8A 58 9B D2 68 A6 8A 58 9B FA 79 6F 5F 7B 25 59 DE",
         "patched_hex": "DD 5D 7B FA 5F 41 FB C6 57 11 73 FC D0 25 5A 66 86 5F 61 75 E7 3F FD 22 23 4D D2 6B 15 81 4D D2 5D 57 65 D2 D2 E7 3F 68 A6 8A 58 9B D2 68 A6 8A 58 9B FA 79 6F 5F 7B 25 59 DE",
         "rewrite_runs": [
-          "「그 존재는 친근한 얼굴로",
-          " 세트라에게 다가와 속이고……",
-          " 바이러스를…… 퍼뜨렸습니다」"
+          "「그 존재는 친근한 얼굴로 세트라들에게",
+          " 다가가…속이고…그리고……",
+          " 바이러스를…바이러스를 퍼뜨린 거예요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5316,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              217,
+              57
+            ],
+            "after": [
+              251,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -792,7 +1093,7 @@
     },
     "024-D1": {
       "japanese": "「その者は、ノルズポルと同じように\n 別のセトラの部族に近づき………\n そしてまた…ウィルスを……」",
-      "baseline": "「노르즈폴 때와 마찬가지로\n 다른 부족에도 다가가……\n 또…… 바이러스를……」",
+      "baseline": "「그 존재는, 노르즈폴에서와 마찬가지로\n 다른 세트라 부족에게도 다가가………\n 그리고 또…바이러스를……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -802,9 +1103,28 @@
         "japanese_hex": "DD 5D 7B FA 5F 41 3D 7A 8A 18 31 8A 67 FB 81 17 95 69 75 E7 3F FC 89 7B 5A 66 86 7B FB 18 FB B6 75 FD 22 23 4D D2 D2 D2 E7 3F 5D 57 65 7D 5F D2 68 A6 8A 58 9B D2 D2 DE",
         "patched_hex": "DD 5D 7B FA 5F 41 3D 7A 8A 18 31 8A 67 FB 81 17 95 69 75 E7 3F FC 89 7B 5A 66 86 7B FB 18 FB B6 75 FD 22 23 4D D2 D2 D2 E7 3F 5D 57 65 7D 5F D2 68 A6 8A 58 9B D2 D2 DE",
         "rewrite_runs": [
-          "「노르즈폴 때와 마찬가지로",
-          " 다른 부족에도 다가가……",
-          " 또…… 바이러스를……」"
+          "「그 존재는, 노르즈폴에서와 마찬가지로",
+          " 다른 세트라 부족에게도 다가가………",
+          " 그리고 또…바이러스를……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5361,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              198,
+              57
+            ],
+            "after": [
+              236,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -822,7 +1142,7 @@
     },
     "025-D1": {
       "japanese": "「では、イファルナさん\n ウェポンという名の者の存在について\n 語っていただけますか?」",
-      "baseline": "「그럼, 이파르나 씨.\n 웨폰이라 불리는 존재에 대해서도\n 말씀해 주시겠어요?」",
+      "baseline": "「그럼, 이파르나 씨\n 웨폰이라 불리는 존재에 대해\n 이야기해 주시겠어요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -832,9 +1152,9 @@
         "japanese_hex": "DD 25 41 3D 6C 44 A4 8A 72 55 99 E7 3F 68 AA 31 98 67 6D 69 FB DD 7B FA 5F 7B FE 0D FD 72 75 63 6D 65 E7 3F FD 58 9D 65 6D 5F 1F 51 7D 59 4B AF DE",
         "patched_hex": "DD 25 41 3D 6C 44 A4 8A 72 55 99 E7 3F 68 AA 31 98 67 6D 69 FB DD 7B FA 5F 7B FE 0D FD 72 75 63 6D 65 E7 3F FD 58 9D 65 6D 5F 1F 51 7D 59 4B AF DE",
         "rewrite_runs": [
-          "「그럼, 이파르나 씨.",
-          " 웨폰이라 불리는 존재에 대해서도",
-          " 말씀해 주시겠어요?」"
+          "「그럼, 이파르나 씨",
+          " 웨폰이라 불리는 존재에 대해",
+          " 이야기해 주시겠어요?」"
         ],
         "references": [
           {
@@ -872,7 +1192,7 @@
     },
     "026-D1": {
       "japanese": "「では、ウェポンとは\n 星の意志が生みだした\n 兵器ということですか?」",
-      "baseline": "「그럼 웨폰은\n 별의 의지가 만들어 낸\n 병기라는 겁니까?」",
+      "baseline": "「그럼, 웨폰이란\n 별의 의지가 만들어 낸\n 병기라는 건가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -882,9 +1202,9 @@
         "japanese_hex": "DD 25 41 3D 68 AA 31 98 67 41 E7 3F FA 3F 7B FC 81 FD D1 0B FA 15 7F 1F 57 5F E7 3F FA CC FA 67 67 6D 69 53 67 25 59 4B AF DE",
         "patched_hex": "DD 25 41 3D 68 AA 31 98 67 41 E7 3F FA 3F 7B FC 81 FD D1 0B FA 15 7F 1F 57 5F E7 3F FA CC FA 67 67 6D 69 53 67 25 59 4B AF DE",
         "rewrite_runs": [
-          "「그럼 웨폰은",
+          "「그럼, 웨폰이란",
           " 별의 의지가 만들어 낸",
-          " 병기라는 겁니까?」"
+          " 병기라는 건가요?」"
         ],
         "references": [
           {
@@ -913,7 +1233,7 @@
     },
     "027-D1": {
       "japanese": "「もう、この星にウェポンは\n 存在していないのですか?」",
-      "baseline": "「이제 이 별에는\n 웨폰이 없습니까?」",
+      "baseline": "「이제, 이 별에는 웨폰이\n 없는 건가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -923,8 +1243,8 @@
         "japanese_hex": "DD 85 69 3D 53 7B FA 3F 75 68 AA 31 98 41 E7 3F FE 0D FD 72 57 65 6D 73 6D 7B 25 59 4B AF DE",
         "patched_hex": "DD 85 69 3D 53 7B FA 3F 75 68 AA 31 98 41 E7 3F FE 0D FD 72 57 65 6D 73 6D 7B 25 59 4B AF DE",
         "rewrite_runs": [
-          "「이제 이 별에는",
-          " 웨폰이 없습니까?」"
+          "「이제, 이 별에는 웨폰이",
+          " 없는 건가요?」"
         ]
       },
       "parts": [
@@ -940,7 +1260,7 @@
     },
     "028-D1": {
       "japanese": "「ウェポンが眠っている場所は\n どこなのですか?」",
-      "baseline": "「웨폰은\n 어디서 잠들어 있죠?」",
+      "baseline": "「웨폰이 잠들어 있는 곳은\n 어디인가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -950,8 +1270,8 @@
         "japanese_hex": "DD 68 AA 31 98 0B FB 37 9D 65 6D 8B FB 1A FB 1B 41 E7 3F 27 53 73 7B 25 59 4B AF DE",
         "patched_hex": "DD 68 AA 31 98 0B FB 37 9D 65 6D 8B FB 1A FB 1B 41 E7 3F 27 53 73 7B 25 59 4B AF DE",
         "rewrite_runs": [
-          "「웨폰은",
-          " 어디서 잠들어 있죠?」"
+          "「웨폰이 잠들어 있는 곳은",
+          " 어디인가요?」"
         ]
       },
       "parts": [
@@ -967,7 +1287,7 @@
     },
     "029-D1": {
       "japanese": "「……ありがとう、イファルナさん\n 今日は、このくらいで……」",
-      "baseline": "「고마워요, 이파르나 씨.\n 오늘은 여기까지……」",
+      "baseline": "「……고마워요, 이파르나 씨\n 오늘은, 이 정도로……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -977,8 +1297,8 @@
         "japanese_hex": "DD D2 D2 6B 89 0B 67 69 3D 6C 44 A4 8A 72 55 99 E7 3F FB 92 FC 30 41 3D 53 7B 4F 87 6D 25 D2 D2 DE",
         "patched_hex": "DD D2 D2 6B 89 0B 67 69 3D 6C 44 A4 8A 72 55 99 E7 3F FB 92 FC 30 41 3D 53 7B 4F 87 6D 25 D2 D2 DE",
         "rewrite_runs": [
-          "「고마워요, 이파르나 씨.",
-          " 오늘은 여기까지……」"
+          "「……고마워요, 이파르나 씨",
+          " 오늘은, 이 정도로……」"
         ]
       },
       "parts": [
@@ -1018,7 +1338,7 @@
     },
     "031-D1": {
       "japanese": "「ええ、でも…\n 実際にウェポンが使われた歴史がないのです」{NEW}\n「少数の生き残ったセトラたちが\n ジェノバに討ち勝ち、そして封印したのです」{NEW}\n「星はウェポンを生みだしました……\n しかし、使う必要がなくなったのです」",
-      "baseline": "「네. 하지만……\n 실제로 웨폰을 쓴 적은 한 번도 없어요」{NEW}\n「살아남은 소수의 세트라가\n 제노바를 물리치고 봉인했거든요」{NEW}\n「별은 웨폰을 만들어 냈지만……\n 쓸 필요가 없어진 거죠」",
+      "baseline": "「네, 하지만…\n 역사상 실제로 웨폰이 쓰인 적은 없어요」{NEW}\n「살아남은 소수의 세트라들이\n 제노바를 물리치고, 봉인했거든요」{NEW}\n「별은 웨폰을 만들어 냈어요……\n 하지만, 쓸 필요가 없어진 거죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1028,12 +1348,12 @@
         "japanese_hex": "DD 6F 6F 3D 25 85 D2 E7 3F FA CB FE 73 75 68 AA 31 98 0B FA 21 97 8D 5F FE 56 FE 57 0B 73 6D 7B 25 59 DE E8 DD FC B2 FB 8D 7B FA 15 4D FC B0 9D 5F 5A 66 86 5F 61 0B E7 3F 16 AA 7A 00 75 FE 2F 61 FC 31 61 3D 5D 57 65 FA 3B FA 3C 57 5F 7B 25 59 DE E8 DD FA 3F 41 68 AA 31 98 9B FA 15 7F 1F 57 7D 57 5F D2 D2 E7 3F 57 4B 57 3D FA 21 69 FA 00 FC BE 0B 73 4F 73 9D 5F 7B 25 59 DE",
         "patched_hex": "DD 6F 6F 3D 25 85 D2 E7 3F FA CB FE 73 75 68 AA 31 98 0B FA 21 97 8D 5F FE 56 FE 57 0B 73 6D 7B 25 59 DE E8 DD FC B2 FB 8D 7B FA 15 4D FC B0 9D 5F 5A 66 86 5F 61 0B E7 3F 16 AA 7A 00 75 FE 2F 61 FC 31 61 3D 5D 57 65 FA 3B FA 3C 57 5F 7B 25 59 DE E8 DD FA 3F 41 68 AA 31 98 9B FA 15 7F 1F 57 7D 57 5F D2 D2 E7 3F 57 4B 57 3D FA 21 69 FA 00 FC BE 0B 73 4F 73 9D 5F 7B 25 59 DE",
         "rewrite_runs": [
-          "「네. 하지만……",
-          " 실제로 웨폰을 쓴 적은 한 번도 없어요」",
-          "「살아남은 소수의 세트라가",
-          " 제노바를 물리치고 봉인했거든요」",
-          "「별은 웨폰을 만들어 냈지만……",
-          " 쓸 필요가 없어진 거죠」"
+          "「네, 하지만…",
+          " 역사상 실제로 웨폰이 쓰인 적은 없어요」",
+          "「살아남은 소수의 세트라들이",
+          " 제노바를 물리치고, 봉인했거든요」",
+          "「별은 웨폰을 만들어 냈어요……",
+          " 하지만, 쓸 필요가 없어진 거죠」"
         ],
         "references": [
           {
@@ -1077,7 +1397,7 @@
     },
     "032-D1": {
       "japanese": "「ウェポンが消えることはありません。\n …この星のどこかで眠っているのです」",
-      "baseline": "「웨폰은 사라지지 않아요.\n ……이 별 어딘가에서 잠들어 있죠」",
+      "baseline": "「웨폰이 사라질 일은 없어요.\n …이 별 어딘가에서 잠들어 있죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1087,8 +1407,8 @@
         "japanese_hex": "DD 68 AA 31 98 0B FA 98 6F 8B 53 67 41 6B 89 7D 5B 99 3E E7 3F D2 53 7B FA 3F 7B 27 53 4B 25 FB 37 9D 65 6D 8B 7B 25 59 DE",
         "patched_hex": "DD 68 AA 31 98 0B FA 98 6F 8B 53 67 41 6B 89 7D 5B 99 3E E7 3F D2 53 7B FA 3F 7B 27 53 4B 25 FB 37 9D 65 6D 8B 7B 25 59 DE",
         "rewrite_runs": [
-          "「웨폰은 사라지지 않아요.",
-          " ……이 별 어딘가에서 잠들어 있죠」"
+          "「웨폰이 사라질 일은 없어요.",
+          " …이 별 어딘가에서 잠들어 있죠」"
         ]
       },
       "parts": [
@@ -1104,7 +1424,7 @@
     },
     "033-D1": {
       "japanese": "「わたしには、わかりません……\n 星の声は……もう、あまり聞こえないのです」{NEW}\n「時代は……変わりました。\n 星は……きっと様子を見ているのだと思います」",
-      "baseline": "「저는 모르겠어요……\n 이젠 별의 목소리가 잘 들리지 않거든요」{NEW}\n「시대가…… 바뀌었어요.\n 별은…… 지금도 지켜보고 있을 거예요」",
+      "baseline": "「저는, 모르겠어요……\n 별의 목소리는……이제, 잘 들리지 않아요」{NEW}\n「시대는……바뀌었어요.\n 별은……분명 상황을 지켜보고 있을 거라고\n 생각해요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1114,10 +1434,7 @@
         "japanese_hex": "DD 97 5F 57 75 41 3D 97 4B 89 7D 5B 99 D2 D2 E7 3F FA 3F 7B FC CB 41 D2 D2 85 69 3D 6B 7D 89 FC 86 53 6F 73 6D 7B 25 59 DE E8 DD FA AB FB 2F 41 D2 D2 FA 7A 97 89 7D 57 5F 3E E7 3F FA 3F 41 D2 D2 4D 9D 67 FB 22 FB 0D 9B FB CF 65 6D 8B 7B 1F 67 FC 8D 6D 7D 59 DE",
         "patched_hex": "DD 97 5F 57 75 41 3D 97 4B 89 7D 5B 99 D2 D2 E7 3F FA 3F 7B FC CB 41 D2 D2 85 69 3D 6B 7D 89 FC 86 53 6F 73 6D 7B 25 59 DE E8 DD FA AB FB 2F 41 D2 D2 FA 7A 97 89 7D 57 5F 3E E7 3F FA 3F 41 D2 D2 4D 9D 67 FB 22 FB 0D 9B FB CF 65 6D 8B 7B 1F 67 FC 8D 6D 7D 59 DE",
         "rewrite_runs": [
-          "「저는 모르겠어요……",
-          " 이젠 별의 목소리가 잘 들리지 않거든요」",
-          "「시대가…… 바뀌었어요.",
-          " 별은…… 지금도 지켜보고 있을 거예요」"
+          "「저는, 모르겠어요……\n 별의 목소리는……이제, 잘 들리지 않아요」{NEW}\n「시대는……바뀌었어요.\n 별은……분명 상황을 지켜보고 있을 거라고\n 생각해요」"
         ],
         "references": [
           {
@@ -1129,16 +1446,33 @@
             "matching_phrase": "별의 목소리",
             "column": "kr_text"
           }
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 5506,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              272,
+              41
+            ],
+            "after": [
+              272,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
         "",
-        null,
-        "\n",
-        null,
-        "{NEW}\n",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -1148,7 +1482,7 @@
     },
     "034-D1": {
       "japanese": "「博士がセトラだと誤解した者……\n ジェノバと名づけた者こそが……\n 空から来た厄災なのです」{NEW}\n「その空から来た厄災を滅ぼすことを\n 星が意識しはじめました……」{NEW}\n「ジェノバが存在するかぎり\n 星が自身の力で傷を完全に\n 治すことができないからなのです」",
-      "baseline": "「박사님이 세트라로 오해하고……\n 제노바라 명명한 그 존재가……\n 하늘에서 온 재앙이에요」{NEW}\n「별은 그 재앙을 없애야겠다고\n 생각하기 시작했어요……」{NEW}\n「제노바가 존재하는 한\n 별이 자기 힘으로는 상처를\n 완전히 치유할 수 없으니까요」",
+      "baseline": "「박사님이 세트라로 잘못 아셨던 존재……\n 제노바라고 이름 붙인 그 존재가 바로……\n 하늘에서 내려온 재앙이에요」{NEW}\n「별은 그 하늘에서 내려온 재앙을 없애야겠다고\n 생각하기 시작했어요……」{NEW}\n「제노바가 존재하는 한\n 별이 스스로의 힘으로 상처를 완전히\n 치유할 수 없기 때문이에요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1158,14 +1492,14 @@
         "japanese_hex": "DD FE 29 FC B4 0B 5A 66 86 1F 67 FE 7B FC 35 57 5F FA 5F D2 D2 E7 3F 16 AA 7A 00 67 FB DD 23 51 5F FA 5F 53 5D 0B D2 D2 E7 3F FA C7 4B 87 FC 87 5F FE AC FD 8D 73 7B 25 59 DE E8 DD 5D 7B FA C7 4B 87 FC 87 5F FE AC FD 8D 9B FA 60 09 59 53 67 9B E7 3F FA 3F 0B FC 81 FD 0C 57 41 17 83 7D 57 5F D2 D2 DE E8 DD 16 AA 7A 00 0B FE 0D FD 72 59 8B 4B 0D 89 E7 3F FA 3F 0B FA 1F FB 9E 7B FA C5 25 FD 91 9B FB D3 FA 92 75 E7 3F FB 7F 59 53 67 0B 25 4D 73 6D 4B 87 73 7B 25 59 DE",
         "patched_hex": "DD FE 29 FC B4 0B 5A 66 86 1F 67 FE 7B FC 35 57 5F FA 5F D2 D2 E7 3F 16 AA 7A 00 67 FB DD 23 51 5F FA 5F 53 5D 0B D2 D2 E7 3F FA C7 4B 87 FC 87 5F FE AC FD 8D 73 7B 25 59 DE E8 DD 5D 7B FA C7 4B 87 FC 87 5F FE AC FD 8D 9B FA 60 09 59 53 67 9B E7 3F FA 3F 0B FC 81 FD 0C 57 41 17 83 7D 57 5F D2 D2 DE E8 DD 16 AA 7A 00 0B FE 0D FD 72 59 8B 4B 0D 89 E7 3F FA 3F 0B FA 1F FB 9E 7B FA C5 25 FD 91 9B FB D3 FA 92 75 E7 3F FB 7F 59 53 67 0B 25 4D 73 6D 4B 87 73 7B 25 59 DE",
         "rewrite_runs": [
-          "「박사님이 세트라로 오해하고……",
-          " 제노바라 명명한 그 존재가……",
-          " 하늘에서 온 재앙이에요」",
-          "「별은 그 재앙을 없애야겠다고",
+          "「박사님이 세트라로 잘못 아셨던 존재……",
+          " 제노바라고 이름 붙인 그 존재가 바로……",
+          " 하늘에서 내려온 재앙이에요」",
+          "「별은 그 하늘에서 내려온 재앙을 없애야겠다고",
           " 생각하기 시작했어요……」",
           "「제노바가 존재하는 한",
-          " 별이 자기 힘으로는 상처를",
-          " 완전히 치유할 수 없으니까요」"
+          " 별이 스스로의 힘으로 상처를 완전히",
+          " 치유할 수 없기 때문이에요」"
         ],
         "references": [
           {
@@ -1176,6 +1510,25 @@
             ],
             "matching_phrase": "제노바라 명명",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5421,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              210,
+              57
+            ],
+            "after": [
+              273,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -1204,7 +1557,7 @@
     },
     "035-D1": {
       "japanese": "「ジェノバを封印したといっても\n いつ、よみがえらないともかぎりません……」{NEW}\n「星の傷は完全に治ってはいないのです。\n 星はまだ、ジェノバを警戒しています」",
-      "baseline": "「제노바를 봉인했다고 해도\n 언제 다시 깨어날지 몰라요……」{NEW}\n「별의 상처는 아직 다 아물지 않았어요.\n 별은 여전히 제노바를 경계하고 있죠」",
+      "baseline": "「제노바를 봉인했다고 해도,\n 언제 되살아날지 모르니까요……」{NEW}\n「별의 상처는 완전히 아물지 않았어요.\n 별은 아직, 제노바를 경계하고 있죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1214,10 +1567,10 @@
         "japanese_hex": "DD 16 AA 7A 00 9B FA 3B FA 3C 57 5F 67 6D 9D 65 85 E7 3F 6D 63 3D 95 7F 0B 6F 87 73 6D 67 85 4B 0D 89 7D 5B 99 D2 D2 DE E8 DD FA 3F 7B FD 91 41 FB D3 FA 92 75 FB 7F 9D 65 41 6D 73 6D 7B 25 59 3E E7 3F FA 3F 41 7D 1F 3D 16 AA 7A 00 9B FB AF FE 94 57 65 6D 7D 59 DE",
         "patched_hex": "DD 16 AA 7A 00 9B FA 3B FA 3C 57 5F 67 6D 9D 65 85 E7 3F 6D 63 3D 95 7F 0B 6F 87 73 6D 67 85 4B 0D 89 7D 5B 99 D2 D2 DE E8 DD FA 3F 7B FD 91 41 FB D3 FA 92 75 FB 7F 9D 65 41 6D 73 6D 7B 25 59 3E E7 3F FA 3F 41 7D 1F 3D 16 AA 7A 00 9B FB AF FE 94 57 65 6D 7D 59 DE",
         "rewrite_runs": [
-          "「제노바를 봉인했다고 해도",
-          " 언제 다시 깨어날지 몰라요……」",
-          "「별의 상처는 아직 다 아물지 않았어요.",
-          " 별은 여전히 제노바를 경계하고 있죠」"
+          "「제노바를 봉인했다고 해도,",
+          " 언제 되살아날지 모르니까요……」",
+          "「별의 상처는 완전히 아물지 않았어요.",
+          " 별은 아직, 제노바를 경계하고 있죠」"
         ]
       },
       "parts": [
@@ -1237,7 +1590,7 @@
     },
     "036-D1": {
       "japanese": "「………\n そう言わないでくださいよ」",
-      "baseline": "「…………\n 그런 말 하지 말아요」",
+      "baseline": "「………\n 그런 말은 하지 말아요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1247,8 +1600,8 @@
         "japanese_hex": "DD D2 D2 D2 E7 3F 5D 69 FC 58 97 73 6D 25 4F 1F 55 6D 95 DE",
         "patched_hex": "DD D2 D2 D2 E7 3F 5D 69 FC 58 97 73 6D 25 4F 1F 55 6D 95 DE",
         "rewrite_runs": [
-          "「…………",
-          " 그런 말 하지 말아요」"
+          "「………",
+          " 그런 말은 하지 말아요」"
         ]
       },
       "parts": [
@@ -1264,7 +1617,7 @@
     },
     "037-D1": {
       "japanese": "「ワ、ワタシと……ア、アナタの\n とってもカワイイ娘なんですよ!」{NEW}\n「彼女のすくすくと育っていく姿を\n 残しておきたいと思いませんか?」",
-      "baseline": "「나, 나와…… 다, 당신의\n 이렇게 귀여운 딸이잖아요!」{NEW}\n「건강하게 자라는 모습을\n 남겨 두고 싶지 않아요?」",
+      "baseline": "「나, 나와……다, 당신의\n 정말 귀여운 딸이잖아요!」{NEW}\n「무럭무럭 자라는 모습을\n 남겨 두고 싶지 않아요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1274,9 +1627,9 @@
         "japanese_hex": "DD 96 3D 96 5E 56 67 D2 D2 6A 3D 6A 72 5E 7B E7 3F 67 9D 65 85 4A 96 6C 6C FB 32 73 99 25 59 95 AE DE E8 DD FD 51 FA 9C 7B 59 4F 59 4F 67 FB A3 9D 65 6D 4F FD 81 9B E7 3F FC B0 57 65 71 4D 5F 6D 67 FC 8D 6D 7D 5B 99 4B AF DE",
         "patched_hex": "DD 96 3D 96 5E 56 67 D2 D2 6A 3D 6A 72 5E 7B E7 3F 67 9D 65 85 4A 96 6C 6C FB 32 73 99 25 59 95 AE DE E8 DD FD 51 FA 9C 7B 59 4F 59 4F 67 FB A3 9D 65 6D 4F FD 81 9B E7 3F FC B0 57 65 71 4D 5F 6D 67 FC 8D 6D 7D 5B 99 4B AF DE",
         "rewrite_runs": [
-          "「나, 나와…… 다, 당신의",
-          " 이렇게 귀여운 딸이잖아요!」",
-          "「건강하게 자라는 모습을",
+          "「나, 나와……다, 당신의",
+          " 정말 귀여운 딸이잖아요!」",
+          "「무럭무럭 자라는 모습을",
           " 남겨 두고 싶지 않아요?」"
         ]
       },
@@ -1297,7 +1650,7 @@
     },
     "038-D1": {
       "japanese": "「そんなこと言っちゃダメです!\n ワタシが、アナタと{AERITH}を\n どんなことをしても守ります!!」",
-      "baseline": "「그런 말 하면 안 돼요!\n 내가 당신과 {AERITH}를\n 무슨 일이 있어도 지킬 테니까!」",
+      "baseline": "「그런 말 하면 안 돼요!\n 내가, 당신과 {AERITH}를\n 무슨 수를 써서든 지키겠어요!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1308,9 +1661,28 @@
         "patched_hex": "DD 5D 99 73 53 67 FC 58 9D 61 9F 1E 82 25 59 AE E7 3F 96 5E 56 0B 3D 6A 72 5E 67 ED 9B E7 3F 27 99 73 53 67 9B 57 65 85 FA 40 89 7D 59 AE AE DE",
         "rewrite_runs": [
           "「그런 말 하면 안 돼요!",
-          " 내가 당신과 ",
+          " 내가, 당신과 ",
           "를",
-          " 무슨 일이 있어도 지킬 테니까!」"
+          " 무슨 수를 써서든 지키겠어요!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4639,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              207,
+              57
+            ],
+            "after": [
+              209,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1330,7 +1702,7 @@
     },
     "039-D1": {
       "japanese": "「ア、アナタと{AERITH}は\n ワタシの宝なんです。\n 何があってもはなしません!!」",
-      "baseline": "「다, 당신과 {AERITH}는\n 내 보물이에요.\n 절대 놓지 않을 거예요!」",
+      "baseline": "「다, 당신과 {AERITH}는\n 내 보물이에요.\n 무슨 일이 있어도 놓지 않을 거예요!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1343,7 +1715,26 @@
           "「다, 당신과 ",
           "는",
           " 내 보물이에요.",
-          " 절대 놓지 않을 거예요!」"
+          " 무슨 일이 있어도 놓지 않을 거예요!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4659,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              183,
+              57
+            ],
+            "after": [
+              241,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1363,7 +1754,7 @@
     },
     "040-D1": {
       "japanese": "「もう、いったいダレなんですか!?\n イイところで……」",
-      "baseline": "「아니, 대체 누구죠?!\n 좋던 참인데……」",
+      "baseline": "「정말, 대체 누구죠!?\n 한창 좋을 때……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1373,8 +1764,8 @@
         "japanese_hex": "DD 85 69 3D 6D 9D 5F 6D 1E 8C 73 99 25 59 4B AE AF E7 3F 6C 6C 67 53 8F 25 D2 D2 DE",
         "patched_hex": "DD 85 69 3D 6D 9D 5F 6D 1E 8C 73 99 25 59 4B AE AF E7 3F 6C 6C 67 53 8F 25 D2 D2 DE",
         "rewrite_runs": [
-          "「아니, 대체 누구죠?!",
-          " 좋던 참인데……」"
+          "「정말, 대체 누구죠!?",
+          " 한창 좋을 때……」"
         ]
       },
       "parts": [
@@ -1390,7 +1781,7 @@
     },
     "041-D1": {
       "japanese": "「!!! あわわ……」",
-      "baseline": "「!!! 어어……」",
+      "baseline": "「!!! 어버버……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1400,7 +1791,7 @@
         "japanese_hex": "DD AE AE AE 3F 6B 97 97 D2 D2 DE",
         "patched_hex": "DD AE AE AE 3F 6B 97 97 D2 D2 DE",
         "rewrite_runs": [
-          "「!!! 어어……」"
+          "「!!! 어버버……」"
         ]
       },
       "parts": [
@@ -1468,7 +1859,7 @@
     },
     "044-D1": {
       "japanese": "「……新しいサンプル?\n まさか、{AERITH}を!?」",
-      "baseline": "「……새로운 표본?\n 설마 {AERITH}를?!」",
+      "baseline": "「……새로운 샘플?\n 설마, {AERITH}를!?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1478,9 +1869,9 @@
         "japanese_hex": "DD D2 D2 FB A8 57 6D 54 98 2D 8A AF E7 3F 7D 55 4B 3D ED 9B AE AF DE",
         "patched_hex": "DD D2 D2 FB A8 57 6D 54 98 2D 8A AF E7 3F 7D 55 4B 3D ED 9B AE AF DE",
         "rewrite_runs": [
-          "「……새로운 표본?",
-          " 설마 ",
-          "를?!」"
+          "「……새로운 샘플?",
+          " 설마, ",
+          "를!?」"
         ]
       },
       "parts": [
@@ -1498,7 +1889,7 @@
     },
     "045-D1": {
       "japanese": "「くっ……私は神羅とは\n 手を切ったのだ」{NEW}\n「宝条くん、帰ってくれたまえ」",
-      "baseline": "「윽…… 난 신라와\n 인연을 끊었네」{NEW}\n「호조 군, 돌아가 주게」",
+      "baseline": "「큭……나는 신라와\n 연을 끊었네」{NEW}\n「호조 군, 돌아가 주게」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1508,8 +1899,8 @@
         "japanese_hex": "DD 4F 9D D2 D2 FC B5 41 FA 35 FA 62 67 41 E7 3F FA 72 9B FB E4 9D 5F 7B 1F DE E8 DD FB C9 FB CA 4F 99 3D FC 9C 9D 65 4F 8D 5F 7D 6F DE",
         "patched_hex": "DD 4F 9D D2 D2 FC B5 41 FA 35 FA 62 67 41 E7 3F FA 72 9B FB E4 9D 5F 7B 1F DE E8 DD FB C9 FB CA 4F 99 3D FC 9C 9D 65 4F 8D 5F 7D 6F DE",
         "rewrite_runs": [
-          "「윽…… 난 신라와",
-          " 인연을 끊었네」",
+          "「큭……나는 신라와",
+          " 연을 끊었네」",
           "「호조 군, 돌아가 주게」"
         ]
       },
@@ -1552,7 +1943,7 @@
     },
     "047-D1": {
       "japanese": "「だいじょうぶだイファルナ!\n ワタシは、こんなヤツらには負けない!」",
-      "baseline": "「괜찮아, 이파르나!\n 이런 녀석들에게 질 순 없어!」",
+      "baseline": "「괜찮아 이파르나!\n 나는, 이런 녀석들한테는 지지 않아!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1562,8 +1953,27 @@
         "japanese_hex": "DD 1F 6D 17 A3 69 05 1F 6C 44 A4 8A 72 AE E7 3F 96 5E 56 41 3D 53 99 73 90 62 87 75 41 FE 2E 51 73 6D AE DE",
         "patched_hex": "DD 1F 6D 17 A3 69 05 1F 6C 44 A4 8A 72 AE E7 3F 96 5E 56 41 3D 53 99 73 90 62 87 75 41 FE 2E 51 73 6D AE DE",
         "rewrite_runs": [
-          "「괜찮아, 이파르나!",
-          " 이런 녀석들에게 질 순 없어!」"
+          "「괜찮아 이파르나!",
+          " 나는, 이런 녀석들한테는 지지 않아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4995,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              225,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1579,7 +1989,7 @@
     },
     "048-D1": {
       "japanese": "「イファルナ!\n {AERITH}をつれて逃げるんだ!!」",
-      "baseline": "「이파르나!\n {AERITH}를 데리고 도망쳐!」",
+      "baseline": "「이파르나!\n {AERITH}를 데리고 도망쳐!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1591,7 +2001,7 @@
         "rewrite_runs": [
           "「이파르나!",
           " ",
-          "를 데리고 도망쳐!」"
+          "를 데리고 도망쳐!!」"
         ],
         "references": [
           {
@@ -1620,7 +2030,7 @@
     },
     "049-D1": {
       "japanese": "「あなた、またビデオ?\n この前とったばかりじゃないの!」",
-      "baseline": "「여보, 또 찍는 거야?\n 얼마 전에도 찍었잖아!」",
+      "baseline": "「여보, 또 비디오 찍어?\n 찍은 지 얼마 안 됐잖아!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1630,8 +2040,8 @@
         "japanese_hex": "DD 6B 73 5F 3D 7D 5F 02 24 70 AF E7 3F 53 7B FA 83 67 9D 5F 01 4B 89 17 9F 73 6D 7B AE DE",
         "patched_hex": "DD 6B 73 5F 3D 7D 5F 02 24 70 AF E7 3F 53 7B FA 83 67 9D 5F 01 4B 89 17 9F 73 6D 7B AE DE",
         "rewrite_runs": [
-          "「여보, 또 찍는 거야?",
-          " 얼마 전에도 찍었잖아!」"
+          "「여보, 또 비디오 찍어?",
+          " 찍은 지 얼마 안 됐잖아!」"
         ]
       },
       "parts": [
@@ -1647,7 +2057,7 @@
     },
     "050-D1": {
       "japanese": "「そんなにカワイがってばかりじゃ\n 強い子に育たないかもしれない……」",
-      "baseline": "「그렇게 예뻐하기만 하면\n 씩씩하게 못 자랄지도 몰라……」",
+      "baseline": "「그렇게 예뻐하기만 하면\n 씩씩한 아이로 자라지 못할지도 몰라……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1658,7 +2068,26 @@
         "patched_hex": "DD 5D 99 73 75 4A 96 6C 0B 9D 65 01 4B 89 17 9F E7 3F FB B3 6D FB 0D 75 FB A3 5F 73 6D 4B 85 57 8D 73 6D D2 D2 DE",
         "rewrite_runs": [
           "「그렇게 예뻐하기만 하면",
-          " 씩씩하게 못 자랄지도 몰라……」"
+          " 씩씩한 아이로 자라지 못할지도 몰라……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5578,
+            "id": 0,
+            "before": [
+              190,
+              160,
+              221,
+              41
+            ],
+            "after": [
+              261,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1674,7 +2103,7 @@
     },
     "051-D1": {
       "japanese": "「{AERITH}は、普通の子とは違うんだから\n これから、どんな人生が待っているか……」",
-      "baseline": "「{AERITH}는 보통 아이들과 다르잖아.\n 앞으로 어떤 삶이 기다리고 있을지……」",
+      "baseline": "「{AERITH}는, 보통 아이와는 다르니까\n 앞으로, 어떤 인생이 기다리고 있을지……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1685,8 +2114,27 @@
         "patched_hex": "DD ED 41 3D FD 3C FB 46 7B FB 0D 67 41 FE 05 69 99 1F 4B 87 E7 3F 53 8D 4B 87 3D 27 99 73 FB 91 FA 15 0B FC AD 9D 65 6D 8B 4B D2 D2 DE",
         "rewrite_runs": [
           "「",
-          "는 보통 아이들과 다르잖아.",
-          " 앞으로 어떤 삶이 기다리고 있을지……」"
+          "는, 보통 아이와는 다르니까",
+          " 앞으로, 어떤 인생이 기다리고 있을지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5597,
+            "id": 0,
+            "before": [
+              190,
+              160,
+              264,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1704,7 +2152,7 @@
     },
     "052-D1": {
       "japanese": "「あなた……\n わたし、今とっても幸せよ」{NEW}\n「あなたに会わなければ\n わたし……」",
-      "baseline": "「여보……\n 나 지금 정말 행복해」{NEW}\n「당신을 만나지 못했다면\n 난……」",
+      "baseline": "「여보……\n 나, 지금 정말 행복해」{NEW}\n「당신을 만나지 못했다면\n 난……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1715,7 +2163,7 @@
         "patched_hex": "DD 6B 73 5F D2 D2 E7 3F 97 5F 57 3D FB 92 67 9D 65 85 FD 1C 5B 95 DE E8 DD 6B 73 5F 75 FB 03 97 73 51 8D 01 E7 3F 97 5F 57 D2 D2 DE",
         "rewrite_runs": [
           "「여보……",
-          " 나 지금 정말 행복해」",
+          " 나, 지금 정말 행복해」",
           "「당신을 만나지 못했다면",
           " 난……」"
         ]
@@ -1764,7 +2212,7 @@
     },
     "054-D1": {
       "japanese": "「は〜い、いますぐ!!」",
-      "baseline": "「네, 바로 나가요!」",
+      "baseline": "「네~, 바로 나가요!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1774,7 +2222,26 @@
         "japanese_hex": "DD 41 D1 6D 3D 6D 7D 59 0F AE AE DE",
         "patched_hex": "DD 41 D1 6D 3D 6D 7D 59 0F AE AE DE",
         "rewrite_runs": [
-          "「네, 바로 나가요!」"
+          "「네~, 바로 나가요!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5696,
+            "id": 0,
+            "before": [
+              190,
+              160,
+              141,
+              25
+            ],
+            "after": [
+              142,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1836,7 +2303,7 @@
     },
     "057-D1": {
       "japanese": "「おねがい{AERITH}は、関係ないわ!\n わたしさえいれば、いいんでしょ?」",
-      "baseline": "「제발, {AERITH}는 상관없어!\n 나만 있으면 되잖아?」",
+      "baseline": "「제발 {AERITH}는, 관계없어!\n 나만 있으면, 되는 거잖아?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1846,9 +2313,9 @@
         "japanese_hex": "DD 71 79 0B 6D ED 41 3D FC B7 FC C0 73 6D 97 AE E7 3F 97 5F 57 55 6F 6D 8D 01 3D 6D 6D 99 25 57 A3 AF DE",
         "patched_hex": "DD 71 79 0B 6D ED 41 3D FC B7 FC C0 73 6D 97 AE E7 3F 97 5F 57 55 6F 6D 8D 01 3D 6D 6D 99 25 57 A3 AF DE",
         "rewrite_runs": [
-          "「제발, ",
-          "는 상관없어!",
-          " 나만 있으면 되잖아?」"
+          "「제발 ",
+          "는, 관계없어!",
+          " 나만 있으면, 되는 거잖아?」"
         ]
       },
       "parts": [
@@ -1866,7 +2333,7 @@
     },
     "058-D1": {
       "japanese": "「キャー\n あなた〜!!」",
-      "baseline": "「안 돼!\n 여보!」",
+      "baseline": "「꺄ー\n 여보~!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1876,8 +2343,8 @@
         "japanese_hex": "DD 4C 9E D0 E7 3F 6B 73 5F D1 AE AE DE",
         "patched_hex": "DD 4C 9E D0 E7 3F 6B 73 5F D1 AE AE DE",
         "rewrite_runs": [
-          "「안 돼!",
-          " 여보!」"
+          "「꺄ー",
+          " 여보~!!」"
         ]
       },
       "parts": [
@@ -1893,7 +2360,7 @@
     },
     "059-D1": {
       "japanese": "「クックックッ……探しましたよ\n イファルナ……いや、セトラ!」{NEW}\n「それから、本当に久しぶりですね\n ガスト博士!」",
-      "baseline": "「크크크…… 찾아다녔습니다.\n 이파르나…… 아니, 세트라!」{NEW}\n「그리고 정말 오랜만입니다.\n 가스트 박사님!」",
+      "baseline": "「크크크……찾아다녔습니다\n 이파르나……아니, 세트라!」{NEW}\n「그리고, 정말 오랜만이군요\n 가스트 박사님!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1903,9 +2370,9 @@
         "japanese_hex": "DD 4E 9C 4E 9C 4E 9C D2 D2 FD 03 57 7D 57 5F 95 E7 3F 6C 44 A4 8A 72 D2 D2 6D 91 3D 5A 66 86 AE DE E8 DD 5D 8D 4B 87 3D FB AA FB 95 75 FC 22 57 05 89 25 59 79 E7 3F 0A 58 66 FE 29 FC B4 AE DE",
         "patched_hex": "DD 4E 9C 4E 9C 4E 9C D2 D2 FD 03 57 7D 57 5F 95 E7 3F 6C 44 A4 8A 72 D2 D2 6D 91 3D 5A 66 86 AE DE E8 DD 5D 8D 4B 87 3D FB AA FB 95 75 FC 22 57 05 89 25 59 79 E7 3F 0A 58 66 FE 29 FC B4 AE DE",
         "rewrite_runs": [
-          "「크크크…… 찾아다녔습니다.",
-          " 이파르나…… 아니, 세트라!」",
-          "「그리고 정말 오랜만입니다.",
+          "「크크크……찾아다녔습니다",
+          " 이파르나……아니, 세트라!」",
+          "「그리고, 정말 오랜만이군요",
           " 가스트 박사님!」"
         ],
         "references": [
@@ -1955,7 +2422,7 @@
     },
     "060-D1": {
       "japanese": "「いやぁ、骨をおりました。\n あなたたちが、ここにいることぐらい\n とうにわかってたんですよ」",
-      "baseline": "「아이고, 애 좀 먹었죠.\n 두 분이 여기 계시다는 건\n 진작에 알았습니다만」",
+      "baseline": "「이야, 애를 좀 먹었습니다.\n 당신들이, 여기에 있다는 것쯤은\n 진작에 알고 있었지요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1965,9 +2432,28 @@
         "japanese_hex": "DD 6D 91 A5 3D FC 57 9B 71 89 7D 57 5F 3E E7 3F 6B 73 5F 5F 61 0B 3D 53 53 75 6D 8B 53 67 0F 87 6D E7 3F 67 69 75 97 4B 9D 65 5F 99 25 59 95 DE",
         "patched_hex": "DD 6D 91 A5 3D FC 57 9B 71 89 7D 57 5F 3E E7 3F 6B 73 5F 5F 61 0B 3D 53 53 75 6D 8B 53 67 0F 87 6D E7 3F 67 69 75 97 4B 9D 65 5F 99 25 59 95 DE",
         "rewrite_runs": [
-          "「아이고, 애 좀 먹었죠.",
-          " 두 분이 여기 계시다는 건",
-          " 진작에 알았습니다만」"
+          "「이야, 애를 좀 먹었습니다.",
+          " 당신들이, 여기에 있다는 것쯤은",
+          " 진작에 알고 있었지요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5992,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              201,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1985,7 +2471,7 @@
     },
     "061-D1": {
       "japanese": "「でもね……2年間待ちました。\n 私は新しいサンプルが\n ほしかったんですよ……クックックッ」",
-      "baseline": "「하지만…… 2년을 기다렸어요.\n 새로운 표본이\n 필요했거든요…… 크크크」",
+      "baseline": "「하지만 말이죠……2년을 기다렸습니다.\n 저는 새로운 샘플이\n 갖고 싶었거든요……크크크」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -1995,9 +2481,28 @@
         "japanese_hex": "DD 25 85 79 D2 D2 35 FC AC FB 1D FC AD 61 7D 57 5F 3E E7 3F FC B5 41 FB A8 57 6D 54 98 2D 8A 0B E7 3F 49 57 4B 9D 5F 99 25 59 95 D2 D2 4E 9C 4E 9C 4E 9C DE",
         "patched_hex": "DD 25 85 79 D2 D2 35 FC AC FB 1D FC AD 61 7D 57 5F 3E E7 3F FC B5 41 FB A8 57 6D 54 98 2D 8A 0B E7 3F 49 57 4B 9D 5F 99 25 59 95 D2 D2 4E 9C 4E 9C 4E 9C DE",
         "rewrite_runs": [
-          "「하지만…… 2년을 기다렸어요.",
-          " 새로운 표본이",
-          " 필요했거든요…… 크크크」"
+          "「하지만 말이죠……2년을 기다렸습니다.",
+          " 저는 새로운 샘플이",
+          " 갖고 싶었거든요……크크크」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6014,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              243,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2015,7 +2520,7 @@
     },
     "062-D1": {
       "japanese": "「ほう、{AERITH}ちゃんですか?\n いい名前だ……クックックッ」",
-      "baseline": "「호오, {AERITH}라고요?\n 좋은 이름이군…… 크크크」",
+      "baseline": "「호오, {AERITH}라고요?\n 좋은 이름이군……크크크」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2027,7 +2532,7 @@
         "rewrite_runs": [
           "「호오, ",
           "라고요?",
-          " 좋은 이름이군…… 크크크」"
+          " 좋은 이름이군……크크크」"
         ]
       },
       "parts": [
@@ -2045,7 +2550,7 @@
     },
     "063-D1": {
       "japanese": "「私の実験には\n あなたたち、みんなが必要なんですよ」",
-      "baseline": "「제 실험에는\n 여러분 모두가 필요하답니다」",
+      "baseline": "「제 실험에는\n 당신들, 모두가 필요하거든요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2056,7 +2561,7 @@
         "patched_hex": "DD FC B5 7B FA CB FB D8 75 41 E7 3F 6B 73 5F 5F 61 3D 7F 99 73 0B FA 00 FC BE 73 99 25 59 95 DE",
         "rewrite_runs": [
           "「제 실험에는",
-          " 여러분 모두가 필요하답니다」"
+          " 당신들, 모두가 필요하거든요」"
         ]
       },
       "parts": [
@@ -2072,7 +2577,7 @@
     },
     "065-D1": {
       "japanese": "「ムダな抵抗はしないで下さいよ。\n 大事なサンプルに\n 傷をつけたくないですからね」",
-      "baseline": "「쓸데없는 저항은 하지 마시죠.\n 귀중한 표본에\n 상처를 내고 싶진 않거든요」",
+      "baseline": "「쓸데없는 저항은 하지 마세요.\n 귀중한 샘플에\n 상처를 입히고 싶지는 않거든요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2082,9 +2587,28 @@
         "japanese_hex": "DD 80 1E 73 FE AD FE 04 41 57 73 6D 25 FB 08 55 6D 95 3E E7 3F FA 09 FB 2D 73 54 98 2D 8A 75 E7 3F FD 91 9B 63 51 5F 4F 73 6D 25 59 4B 87 79 DE",
         "patched_hex": "DD 80 1E 73 FE AD FE 04 41 57 73 6D 25 FB 08 55 6D 95 3E E7 3F FA 09 FB 2D 73 54 98 2D 8A 75 E7 3F FD 91 9B 63 51 5F 4F 73 6D 25 59 4B 87 79 DE",
         "rewrite_runs": [
-          "「쓸데없는 저항은 하지 마시죠.",
-          " 귀중한 표본에",
-          " 상처를 내고 싶진 않거든요」"
+          "「쓸데없는 저항은 하지 마세요.",
+          " 귀중한 샘플에",
+          " 상처를 입히고 싶지는 않거든요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6120,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              200,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2129,7 +2653,7 @@
     },
     "067-D1": {
       "japanese": "「ていねいに運ぶんだぞ!!\n クックックッ……」",
-      "baseline": "「조심해서 옮겨라!\n 크크크……」",
+      "baseline": "「조심해서 옮겨라!!\n 크크크……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2139,7 +2663,7 @@
         "japanese_hex": "DD 65 6D 79 6D 75 FC 0D 05 99 1F 1D AE AE E7 3F 4E 9C 4E 9C 4E 9C D2 D2 DE",
         "patched_hex": "DD 65 6D 79 6D 75 FC 0D 05 99 1F 1D AE AE E7 3F 4E 9C 4E 9C 4E 9C D2 D2 DE",
         "rewrite_runs": [
-          "「조심해서 옮겨라!",
+          "「조심해서 옮겨라!!",
           " 크크크……」"
         ]
       },
@@ -2156,7 +2680,7 @@
     },
     "068-D1": {
       "japanese": "「な、なにをするんだ博士!?」",
-      "baseline": "「박사님, 무슨 짓이죠?!」",
+      "baseline": "「뭐, 뭘 하는 겁니까 박사님!?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2166,7 +2690,26 @@
         "japanese_hex": "DD 73 3D 73 75 9B 59 8B 99 1F FE 29 FC B4 AE AF DE",
         "patched_hex": "DD 73 3D 73 75 9B 59 8B 99 1F FE 29 FC B4 AE AF DE",
         "rewrite_runs": [
-          "「박사님, 무슨 짓이죠?!」"
+          "「뭐, 뭘 하는 겁니까 박사님!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3668,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              179,
+              25
+            ],
+            "after": [
+              196,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2180,7 +2723,7 @@
     },
     "069-D1": {
       "japanese": "「まあいい……\n 子供を忘れるんじゃないぞ!」",
-      "baseline": "「뭐, 됐어……\n 아이도 잊지 말고 데려가!」",
+      "baseline": "「뭐 됐다……\n 아이도 잊지 마라!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2190,8 +2733,8 @@
         "japanese_hex": "DD 7D 6B 6D 6D D2 D2 E7 3F FB 0D FB 0E 9B FC 08 8D 8B 99 17 9F 73 6D 1D AE DE",
         "patched_hex": "DD 7D 6B 6D 6D D2 D2 E7 3F FB 0D FB 0E 9B FC 08 8D 8B 99 17 9F 73 6D 1D AE DE",
         "rewrite_runs": [
-          "「뭐, 됐어……",
-          " 아이도 잊지 말고 데려가!」"
+          "「뭐 됐다……",
+          " 아이도 잊지 마라!」"
         ]
       },
       "parts": [
@@ -2207,7 +2750,7 @@
     },
     "070-D1": {
       "japanese": "「ほう、ビデオか?\n 古代種…ウェポン!?」{NEW}\n「クックックッ……宝の山だな!\n ありがとう博士……クックックッ」",
-      "baseline": "「호오, 영상인가?\n 고대종…… 웨폰?!」{NEW}\n「크크크…… 보물 창고군!\n 감사해요, 박사님…… 크크크」",
+      "baseline": "「호오, 비디오인가?\n 고대종…웨폰!?」{NEW}\n「크크크……노다지로군!\n 감사합니다 박사님……크크크」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2217,10 +2760,29 @@
         "japanese_hex": "DD 49 69 3D 02 24 70 4B AF E7 3F FB 2E FB 2F FB 30 D2 68 AA 31 98 AE AF DE E8 DD 4E 9C 4E 9C 4E 9C D2 D2 FB C9 7B FA 56 1F 73 AE E7 3F 6B 89 0B 67 69 FE 29 FC B4 D2 D2 4E 9C 4E 9C 4E 9C DE",
         "patched_hex": "DD 49 69 3D 02 24 70 4B AF E7 3F FB 2E FB 2F FB 30 D2 68 AA 31 98 AE AF DE E8 DD 4E 9C 4E 9C 4E 9C D2 D2 FB C9 7B FA 56 1F 73 AE E7 3F 6B 89 0B 67 69 FE 29 FC B4 D2 D2 4E 9C 4E 9C 4E 9C DE",
         "rewrite_runs": [
-          "「호오, 영상인가?",
-          " 고대종…… 웨폰?!」",
-          "「크크크…… 보물 창고군!",
-          " 감사해요, 박사님…… 크크크」"
+          "「호오, 비디오인가?",
+          " 고대종…웨폰!?」",
+          "「크크크……노다지로군!",
+          " 감사합니다 박사님……크크크」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3739,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              196,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2240,7 +2802,7 @@
     },
     "071-D1": {
       "japanese": "「ガスト博士、わかってくれますよね。\n この星の運命を\n 変えることができるんですよ!」",
-      "baseline": "「가스트 박사님, 아시겠습니까?\n 이 별의 운명을\n 바꿀 수 있단 말입니다!」",
+      "baseline": "「가스트 박사님, 이해해 주시겠죠.\n 이 별의 운명을\n 바꿀 수 있단 말입니다!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2250,7 +2812,7 @@
         "japanese_hex": "DD 0A 58 66 FE 29 FC B4 3D 97 4B 9D 65 4F 8D 7D 59 95 79 3E E7 3F 53 7B FA 3F 7B FC 0D FA 42 9B E7 3F FA 7A 6F 8B 53 67 0B 25 4D 8B 99 25 59 95 AE DE",
         "patched_hex": "DD 0A 58 66 FE 29 FC B4 3D 97 4B 9D 65 4F 8D 7D 59 95 79 3E E7 3F 53 7B FA 3F 7B FC 0D FA 42 9B E7 3F FA 7A 6F 8B 53 67 0B 25 4D 8B 99 25 59 95 AE DE",
         "rewrite_runs": [
-          "「가스트 박사님, 아시겠습니까?",
+          "「가스트 박사님, 이해해 주시겠죠.",
           " 이 별의 운명을",
           " 바꿀 수 있단 말입니다!」"
         ],
@@ -2263,6 +2825,25 @@
             ],
             "matching_phrase": "가스트 박사",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 6101,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              208,
+              57
+            ],
+            "after": [
+              210,
+              57
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -2281,7 +2862,7 @@
     },
     "072-D1": {
       "japanese": "「あっ、ビデオをとろうと\n 思っているんですよ」{NEW}\n「でも、なんだかビデオの\n 調子が悪くて……」",
-      "baseline": "「아, 영상을 하나\n 찍으려고요」{NEW}\n「그런데 카메라가\n 좀 이상해서요……」",
+      "baseline": "「아, 비디오를 찍으려고\n 하는데요」{NEW}\n「그런데, 어쩐지 비디오가\n 좀 이상해서……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2291,10 +2872,29 @@
         "japanese_hex": "DD 6B 9D 3D 02 24 70 9B 67 8F 69 67 E7 3F FC 8D 9D 65 6D 8B 99 25 59 95 DE E8 DD 25 85 3D 73 99 1F 4B 02 24 70 7B E7 3F FD 05 FB 0D 0B FC 8F 4F 65 D2 D2 DE",
         "patched_hex": "DD 6B 9D 3D 02 24 70 9B 67 8F 69 67 E7 3F FC 8D 9D 65 6D 8B 99 25 59 95 DE E8 DD 25 85 3D 73 99 1F 4B 02 24 70 7B E7 3F FD 05 FB 0D 0B FC 8F 4F 65 D2 D2 DE",
         "rewrite_runs": [
-          "「아, 영상을 하나",
-          " 찍으려고요」",
-          "「그런데 카메라가",
-          " 좀 이상해서요……」"
+          "「아, 비디오를 찍으려고",
+          " 하는데요」",
+          "「그런데, 어쩐지 비디오가",
+          " 좀 이상해서……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3344,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              152,
+              41
+            ],
+            "after": [
+              160,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2314,7 +2914,7 @@
     },
     "073-D1": {
       "japanese": "「いえ、そんなことではないです。\n カワイイわが子をとるんですよ」",
-      "baseline": "「아뇨, 그런 게 아니에요.\n 우리 예쁜 아이를 찍으려고요」",
+      "baseline": "「아니요, 그런 건 아니에요.\n 귀여운 우리 아이를 찍는 거예요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2324,8 +2924,27 @@
         "japanese_hex": "DD 6D 6F 3D 5D 99 73 53 67 25 41 73 6D 25 59 3E E7 3F 4A 96 6C 6C 97 0B FB 0D 9B 67 8B 99 25 59 95 DE",
         "patched_hex": "DD 6D 6F 3D 5D 99 73 53 67 25 41 73 6D 25 59 3E E7 3F 4A 96 6C 6C 97 0B FB 0D 9B 67 8B 99 25 59 95 DE",
         "rewrite_runs": [
-          "「아뇨, 그런 게 아니에요.",
-          " 우리 예쁜 아이를 찍으려고요」"
+          "「아니요, 그런 건 아니에요.",
+          " 귀여운 우리 아이를 찍는 거예요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3370,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              190,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2341,7 +2960,7 @@
     },
     "074-D1": {
       "japanese": "「ワタシはもう決めてますよ!\n 女の子だったら{AERITH}\n これしかありません!」",
-      "baseline": "「난 벌써 정해 뒀어요!\n 여자아이면 {AERITH}\n 이 이름밖에 없어요!」",
+      "baseline": "「난 벌써 정해 뒀어요!\n 여자아이라면 {AERITH}\n 이 이름밖에 없죠!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2352,8 +2971,8 @@
         "patched_hex": "DD 96 5E 56 41 85 69 FA 7F 83 65 7D 59 95 AE E7 3F FA 9C 7B FB 0D 1F 9D 5F 87 ED E7 3F 53 8D 57 4B 6B 89 7D 5B 99 AE DE",
         "rewrite_runs": [
           "「난 벌써 정해 뒀어요!",
-          " 여자아이면 ",
-          " 이 이름밖에 없어요!」"
+          " 여자아이라면 ",
+          " 이 이름밖에 없죠!」"
         ],
         "japanese_layout": true
       },
@@ -2372,7 +2991,7 @@
     },
     "075-D1": {
       "japanese": "「でしょ!?\n あっ、ビデオのテープがっ…………」",
-      "baseline": "「그렇죠?!\n 아, 비디오테이프가…………」",
+      "baseline": "「그렇죠!?\n 앗, 비디오테이프가…………」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2382,8 +3001,8 @@
         "japanese_hex": "DD 25 57 A3 AE AF E7 3F 6B 9D 3D 02 24 70 7B 64 D0 2D 0B 9D D2 D2 D2 D2 DE",
         "patched_hex": "DD 25 57 A3 AE AF E7 3F 6B 9D 3D 02 24 70 7B 64 D0 2D 0B 9D D2 D2 D2 D2 DE",
         "rewrite_runs": [
-          "「그렇죠?!",
-          " 아, 비디오테이프가…………」"
+          "「그렇죠!?",
+          " 앗, 비디오테이프가…………」"
         ]
       },
       "parts": [
@@ -2399,7 +3018,7 @@
     },
     "076-D1": {
       "japanese": "「この、眠っている顔が\n また、とてもカワイイ〜んです」",
-      "baseline": "「이렇게 잠든 얼굴이\n 또 어찌나 귀여운지요」",
+      "baseline": "「이, 잠든 얼굴이\n 또, 얼마나 귀여~운지요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2409,8 +3028,8 @@
         "japanese_hex": "DD 53 7B 3D FB 37 9D 65 6D 8B FC D0 0B E7 3F 7D 5F 3D 67 65 85 4A 96 6C 6C D1 99 25 59 DE",
         "patched_hex": "DD 53 7B 3D FB 37 9D 65 6D 8B FC D0 0B E7 3F 7D 5F 3D 67 65 85 4A 96 6C 6C D1 99 25 59 DE",
         "rewrite_runs": [
-          "「이렇게 잠든 얼굴이",
-          " 또 어찌나 귀여운지요」"
+          "「이, 잠든 얼굴이",
+          " 또, 얼마나 귀여~운지요」"
         ]
       },
       "parts": [
@@ -2426,7 +3045,7 @@
     },
     "077-D1": {
       "japanese": "「博士……いえ、あなた\n 何をしてるの?」",
-      "baseline": "「박사님…… 여보.\n 뭐 해?」",
+      "baseline": "「박사님……아니, 여보\n 뭘 하고 있어?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2436,8 +3055,8 @@
         "japanese_hex": "DD FE 29 FC B4 D2 D2 6D 6F 3D 6B 73 5F E7 3F FB 27 9B 57 65 8B 7B AF DE",
         "patched_hex": "DD FE 29 FC B4 D2 D2 6D 6F 3D 6B 73 5F E7 3F FB 27 9B 57 65 8B 7B AF DE",
         "rewrite_runs": [
-          "「박사님…… 여보.",
-          " 뭐 해?」"
+          "「박사님……아니, 여보",
+          " 뭘 하고 있어?」"
         ]
       },
       "parts": [
@@ -2453,7 +3072,7 @@
     },
     "078-D1": {
       "japanese": "「何をとるの?\n まだ、話していないことが\n あったかしら?」",
-      "baseline": "「뭘 찍으려고?\n 아직 이야기 안 한 게\n 더 있었나?」",
+      "baseline": "「뭘 찍으려고?\n 아직, 이야기 안 한 게\n 더 있었나?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2464,7 +3083,7 @@
         "patched_hex": "DD FB 27 9B 67 8B 7B AF E7 3F 7D 1F 3D FC 9B 57 65 6D 73 6D 53 67 0B E7 3F 6B 9D 5F 4B 57 87 AF DE",
         "rewrite_runs": [
           "「뭘 찍으려고?",
-          " 아직 이야기 안 한 게",
+          " 아직, 이야기 안 한 게",
           " 더 있었나?」"
         ]
       },
@@ -2483,7 +3102,7 @@
     },
     "079-D1": {
       "japanese": "「もう、それならビデオより先に\n この子の名前を決めなくちゃ!」",
-      "baseline": "「그럼 찍기 전에\n 이 아이 이름부터 지어야지!」",
+      "baseline": "「정말, 그러면 비디오를 찍기 전에\n 이 아이 이름부터 정해야지!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2493,8 +3112,27 @@
         "japanese_hex": "DD 85 69 3D 5D 8D 73 87 02 24 70 95 89 FB 0B 75 E7 3F 53 7B FB 0D 7B FB DD FA 83 9B FA 7F 83 73 4F 61 9F AE DE",
         "patched_hex": "DD 85 69 3D 5D 8D 73 87 02 24 70 95 89 FB 0B 75 E7 3F 53 7B FB 0D 7B FB DD FA 83 9B FA 7F 83 73 4F 61 9F AE DE",
         "rewrite_runs": [
-          "「그럼 찍기 전에",
-          " 이 아이 이름부터 지어야지!」"
+          "「정말, 그러면 비디오를 찍기 전에",
+          " 이 아이 이름부터 정해야지!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3399,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              188,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2510,7 +3148,7 @@
     },
     "080-D1": {
       "japanese": "「もう、勝手な人ね……\n でも、{AERITH}ってイイ名前ね!」{NEW}\n「ウフフ……あなたのカタイ頭で\n 考えたにしては上出来じゃないかしら」",
-      "baseline": "「정말, 자기 마음대로라니까……\n 그래도 {AERITH}, 좋은 이름이야!」{NEW}\n「후후…… 당신의 딱딱한 머리로\n 생각해 낸 것치곤 아주 잘 지었네」",
+      "baseline": "「정말, 제멋대로라니까……\n 그래도, {AERITH}라니 좋은 이름이네!」{NEW}\n「후후……당신의 고지식한 머리로\n 생각해 낸 것치고는 제법 잘 지었는걸」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2520,11 +3158,30 @@
         "japanese_hex": "DD 85 69 3D FC 31 FA 72 73 FB 91 79 D2 D2 E7 3F 25 85 3D ED 9D 65 6C 6C FB DD FA 83 79 AE DE E8 DD 68 44 44 D2 D2 6B 73 5F 7B 4A 5E 6C FB BC 25 E7 3F FC 91 6F 5F 75 57 65 41 FB 2B FA 6F FC 87 17 9F 73 6D 4B 57 87 DE",
         "patched_hex": "DD 85 69 3D FC 31 FA 72 73 FB 91 79 D2 D2 E7 3F 25 85 3D ED 9D 65 6C 6C FB DD FA 83 79 AE DE E8 DD 68 44 44 D2 D2 6B 73 5F 7B 4A 5E 6C FB BC 25 E7 3F FC 91 6F 5F 75 57 65 41 FB 2B FA 6F FC 87 17 9F 73 6D 4B 57 87 DE",
         "rewrite_runs": [
-          "「정말, 자기 마음대로라니까……",
-          " 그래도 ",
-          ", 좋은 이름이야!」",
-          "「후후…… 당신의 딱딱한 머리로",
-          " 생각해 낸 것치곤 아주 잘 지었네」"
+          "「정말, 제멋대로라니까……",
+          " 그래도, ",
+          "라니 좋은 이름이네!」",
+          "「후후……당신의 고지식한 머리로",
+          " 생각해 낸 것치고는 제법 잘 지었는걸」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3428,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              229,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -2606,7 +3263,7 @@
     },
     "001-D2-3": {
       "japanese": "ビデオを再生しますか?\n   はい\n   いいえ",
-      "baseline": "영상을 재생할까요?\n       예\n       아니요",
+      "baseline": "비디오를 재생할까요?\n   예\n   아니오",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2617,9 +3274,9 @@
         "japanese_hex": "02 24 70 9B FD 1B FA 15 57 7D 59 4B AF E7 3F 3F 3F 41 6D E7 3F 3F 3F 6D 6D 6F",
         "patched_hex": "43 FA 97 83 0D E4 FB CE 2B FC 8E 32 27 AF E7 3F 3F 3F AA E7 3F 3F 3F 7A 32 83",
         "rewrite_runs": [
-          "영상을 재생할까요?",
-          "       예",
-          "       아니요"
+          "비디오를 재생할까요?",
+          "   예",
+          "   아니오"
         ]
       },
       "parts": [
@@ -2637,7 +3294,7 @@
     },
     "002-D2-3": {
       "japanese": "   (昔の)星の危機について\n   ウェポンとは?\n   プライベート\n   見ない",
-      "baseline": "       오래전 별의 위기\n       웨폰이란?\n       사적인 기록\n       보지 않는다",
+      "baseline": "   (과거의)별의 위기에 대해\n   웨폰이란?\n   사적인 기록\n   보지 않는다",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2648,10 +3305,10 @@
         "japanese_hex": "3F 3F 3F DF FE 2C 7B E0 FA 3F 7B FC 52 FB A4 75 63 6D 65 E7 3F 3F 3F 68 AA 31 98 67 41 AF E7 3F 3F 3F 2D 86 6C 06 D0 66 E7 3F 3F 3F FB CF 73 6D",
         "patched_hex": "3F 3F 3F DF FD 84 FA 42 7B FC 05 E4 06 7B E4 6A 71 6E E4 42 01 E7 3F 3F 3F FB B9 FC 80 6C C2 AF E7 3F 3F 3F A4 A8 6C 40 B0 E7 3F 3F 3F 8D FB 31 79",
         "rewrite_runs": [
-          "       오래전 별의 위기",
-          "       웨폰이란?",
-          "       사적인 기록",
-          "       보지 않는다"
+          "   (과거의)별의 위기에 대해",
+          "   웨폰이란?",
+          "   사적인 기록",
+          "   보지 않는다"
         ],
         "references": [
           {
@@ -2682,7 +3339,7 @@
     },
     "003-D2-3": {
       "japanese": "   娘の記録・生後10日め\n   娘の記録・生後20日め\n   見ない",
-      "baseline": "       딸 · 생후 10일\n       딸 · 생후 20일\n       보지 않는다",
+      "baseline": "   딸의 기록·생후 10일째\n   딸의 기록·생후 20일째\n   보지 않는다",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2693,9 +3350,9 @@
         "japanese_hex": "3F 3F 3F FB 32 7B FC 02 FD 92 CE FA 15 FA 88 34 33 FC 30 83 E7 3F 3F 3F FB 32 7B FC 02 FD 92 CE FA 15 FA 88 35 33 FC 30 83 E7 3F 3F 3F FB CF 73 6D",
         "patched_hex": "3F 3F 3F FC 50 7B E4 71 FA AA CE 2B FC A9 E4 34 33 90 FC 11 E7 3F 3F 3F FC 50 7B E4 71 FA AA CE 2B FC A9 E4 35 33 90 FC 11 E7 3F 3F 3F 8D FB 31 79",
         "rewrite_runs": [
-          "       딸 · 생후 10일",
-          "       딸 · 생후 20일",
-          "       보지 않는다"
+          "   딸의 기록·생후 10일째",
+          "   딸의 기록·생후 20일째",
+          "   보지 않는다"
         ]
       },
       "parts": [
@@ -2713,7 +3370,7 @@
     },
     "004-D2-3": {
       "japanese": "「では、イファルナさん\n セトラの話をおねがいします」",
-      "baseline": "「그럼, 이파르나 씨.\n 세트라 얘길 들려주세요」",
+      "baseline": "「그럼, 이파르나 씨\n 세트라 이야기를 들려주세요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2724,8 +3381,8 @@
         "japanese_hex": "DD 25 41 3D 6C 44 A4 8A 72 55 99 E7 3F 5A 66 86 7B FC 9B 9B 71 79 0B 6D 57 7D 59 DE",
         "patched_hex": "DD 24 FB 3F 3D 6C 08 97 28 FB 7E E7 3F 72 66 A8 6E E4 42 01 E4 69 FC 56 FC 8E 32 79 DE",
         "rewrite_runs": [
-          "「그럼, 이파르나 씨.",
-          " 세트라 얘길 들려주세요」"
+          "「그럼, 이파르나 씨",
+          " 세트라 이야기를 들려주세요」"
         ],
         "references": [
           {
@@ -2746,6 +3403,42 @@
             "matching_phrase": "세트라",
             "column": "kr_text"
           }
+        ],
+        "window_sizes": [
+          {
+            "offset": 4251,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              178,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4251,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              178,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2761,7 +3454,7 @@
     },
     "005-D2-3": {
       "japanese": "「イファルナさん……\n ノルズポルという土地はどこにあるのです?」",
-      "baseline": "「이파르나 씨……\n 노르즈폴이라는 곳은 어디죠?」",
+      "baseline": "「이파르나 씨……\n 노르즈폴이라는 곳은 어디에 있나요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2773,7 +3466,7 @@
         "patched_hex": "DD 6C 08 97 28 FB 7E D2 D2 E7 3F 5F 58 E4 FA 89 6C A8 1E E4 A5 31 E4 FA 86 8A E4 09 FA 97 6E E4 91 28 85 AF DE",
         "rewrite_runs": [
           "「이파르나 씨……",
-          " 노르즈폴이라는 곳은 어디죠?」"
+          " 노르즈폴이라는 곳은 어디에 있나요?」"
         ],
         "references": [
           {
@@ -2800,7 +3493,7 @@
     },
     "006-D2-3": {
       "japanese": "「イファルナさん\n 星読みとは、どういうことなのですか?」",
-      "baseline": "「이파르나 씨.\n 별을 읽는다는 건 무슨 뜻입니까?」",
+      "baseline": "「이파르나 씨\n 별을 읽는다는 건, 무슨 뜻인가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2811,8 +3504,8 @@
         "japanese_hex": "DD 6C 44 A4 8A 72 55 99 E7 3F FA 3F FD 07 7F 67 41 3D 27 69 6D 69 53 67 73 7B 25 59 4B AF DE",
         "patched_hex": "DD 6C 08 97 28 FB 7E E7 3F 06 FB C0 71 C2 3D 09 FA 8A E4 19 13 85 AF DE",
         "rewrite_runs": [
-          "「이파르나 씨.",
-          " 별을 읽는다는 건 무슨 뜻입니까?」"
+          "「이파르나 씨",
+          " 별을 읽는다는 건, 무슨 뜻인가요?」"
         ]
       },
       "parts": [
@@ -2828,7 +3521,7 @@
     },
     "007-D2-3": {
       "japanese": "「古代種、いやセトラは\n 星を治す特別な力を持っているのですか?」",
-      "baseline": "「고대종, 아니 세트라에게는\n 별을 치유하는 특별한 힘이 있습니까?」",
+      "baseline": "「고대종, 아니 세트라는\n 별을 치료하는 특별한 힘을 가지고 있나요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2839,8 +3532,8 @@
         "japanese_hex": "DD FB 2E FB 2F FB 30 3D 6D 91 5A 66 86 41 E7 3F FA 3F 9B FB 7F 59 FB B0 FC 89 73 FA C5 9B FA 70 9D 65 6D 8B 7B 25 59 4B AF DE",
         "patched_hex": "DD 1E 42 CC 3D 7A 32 E4 72 66 A8 31 E4 06 8B E4 9E A9 A5 31 E7 3F FC 6C 06 A6 E4 FC BB 8B E4 13 9B 1E E4 91 28 85 AF DE",
         "rewrite_runs": [
-          "「고대종, 아니 세트라에게는",
-          " 별을 치유하는 특별한 힘이 있습니까?」"
+          "「고대종, 아니 세트라는",
+          " 별을 치료하는 특별한 힘을 가지고 있나요?」"
         ],
         "references": [
           {
@@ -2851,6 +3544,42 @@
             ],
             "matching_phrase": "세트라",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 4324,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              254,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4324,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              254,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -2867,7 +3596,7 @@
     },
     "008-D2-3": {
       "japanese": "「ふむ、北の大空洞に近いこの地に\n 雪どけの時期がこないのは星の傷に\n エネルギーが集中しているからなのか」",
-      "baseline": "「흠, 북쪽 대공동에 가까운 이곳에\n 눈이 녹을 철이 없는 건\n 에너지가 별의 상처로 쏠려서죠?」",
+      "baseline": "「흠, 북쪽 대공동에 가까운 이 땅에\n 눈이 녹을 철이 오지 않는 건 별의 상처에\n 에너지가 집중되기 때문인가」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2878,9 +3607,45 @@
         "japanese_hex": "DD 45 81 3D FC 83 7B FA 09 FA C7 FB AC 75 FD 22 6D 53 7B FA 03 75 E7 3F FB 2A 27 51 7B FA AB FD 29 0B 53 73 6D 7B 41 FA 3F 7B FD 91 75 E7 3F 6E 78 8A 0C D0 0B FC 8A FB 9F 57 65 6D 8B 4B 87 73 7B 4B DE",
         "patched_hex": "DD FC B3 3D FB 39 FC 12 E4 42 FA 1E FA 74 6E E4 13 27 FC AE E4 6C E4 FA 86 6E E7 3F FA 59 6C E4 FA 52 9B E4 7C 31 E4 19 E4 06 7B E4 0A FC 20 6E E7 3F 6E 2D 9B 13 E4 FC 0D FA C4 A5 1E E4 91 71 E4 4D 60 8F 13 DE",
         "rewrite_runs": [
-          "「흠, 북쪽 대공동에 가까운 이곳에",
-          " 눈이 녹을 철이 없는 건",
-          " 에너지가 별의 상처로 쏠려서죠?」"
+          "「흠, 북쪽 대공동에 가까운 이 땅에",
+          " 눈이 녹을 철이 오지 않는 건 별의 상처에",
+          " 에너지가 집중되기 때문인가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4343,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              57
+            ],
+            "after": [
+              249,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4343,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              225,
+              57
+            ],
+            "after": [
+              249,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2926,7 +3691,7 @@
     },
     "010-D2-3": {
       "japanese": "「北の大空洞に現れた、その者とは\n いったい何者なのですか?\n まるで見当がつかないのですが」",
-      "baseline": "「북쪽 대공동에 나타난 그 존재는\n 대체 무엇입니까?\n 도무지 짐작이 안 되는군요」",
+      "baseline": "「북쪽 대공동에 나타난, 그 존재는\n 대체 정체가 뭔가요?\n 도무지 짐작이 가지 않는데요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2937,9 +3702,45 @@
         "japanese_hex": "DD FC 83 7B FA 09 FA C7 FB AC 75 FC 34 8D 5F 3D 5D 7B FA 5F 67 41 E7 3F 6D 9D 5F 6D FB 27 FA 5F 73 7B 25 59 4B AF E7 3F 7D 8B 25 FB CF FB 95 0B 63 4B 73 6D 7B 25 59 0B DE",
         "patched_hex": "DD FB 39 FC 12 E4 42 FA 1E FA 74 6E E4 28 A2 29 3D E7 3F 24 E4 6D A1 6C C2 E4 45 42 BD E4 FA 58 22 99 AF E7 3F 00 FC 2B E4 FC 0C FB C6 6C E4 13 9B 7C FC 66 32 79 5C DE",
         "rewrite_runs": [
-          "「북쪽 대공동에 나타난 그 존재는",
-          " 대체 무엇입니까?",
-          " 도무지 짐작이 안 되는군요」"
+          "「북쪽 대공동에 나타난, 그 존재는",
+          " 대체 정체가 뭔가요?",
+          " 도무지 짐작이 가지 않는데요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4382,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              202,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4382,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              202,
+              57
+            ],
+            "after": [
+              204,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2957,7 +3758,7 @@
     },
     "011-D2-3": {
       "japanese": "「顔色があまりよくない……\n 今日はこれで終わりにしましょう」",
-      "baseline": "「안색이 좋지 않군요……\n 오늘은 여기까지 하죠」",
+      "baseline": "「안색이 그리 좋지 않군요……\n 오늘은 여기서 마치죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2968,8 +3769,8 @@
         "japanese_hex": "DD FC D0 FA D0 0B 6B 7D 89 95 4F 73 6D D2 D2 E7 3F FB 92 FC 30 41 53 8D 25 FB DA 97 89 75 57 7D 57 A3 69 DE",
         "patched_hex": "DD 8D FB 4C 6C E4 98 9B E4 7C 23 85 D2 D2 E7 3F 83 FA 5E 8A E4 6C 5C E4 5A FE 91 B0 79 DE",
         "rewrite_runs": [
-          "「안색이 좋지 않군요……",
-          " 오늘은 여기까지 하죠」"
+          "「안색이 그리 좋지 않군요……",
+          " 오늘은 여기서 마치죠」"
         ]
       },
       "parts": [
@@ -2985,7 +3786,7 @@
     },
     "012-D2-3": {
       "japanese": "「カメラは、これでよし!」",
-      "baseline": "「카메라 준비 끝!」",
+      "baseline": "「카메라는, 이러면 됐어!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -2996,7 +3797,7 @@
         "japanese_hex": "DD 4A 82 86 41 3D 53 8D 25 95 57 AE DE",
         "patched_hex": "DD A0 5D A8 31 E4 6C 1A 8E E4 FA 75 23 AE DE",
         "rewrite_runs": [
-          "「카메라 준비 끝!」"
+          "「카메라는, 이러면 됐어!」"
         ]
       },
       "parts": [
@@ -3010,7 +3811,7 @@
     },
     "013-D2-3": {
       "japanese": "「およそ2000年前\n わたしたちセトラの祖先は\n この星の悲鳴を聞いたそうです」{NEW}\n「最初に星の大きな傷口を見つけたのは\n ノルズポルにいたセトラたちでした」",
-      "baseline": "「약 2000년 전,\n 우리 세트라의 선조들은\n 이 별의 비명을 들었다고 합니다」{NEW}\n「별의 큰 상처를 처음 발견한 건\n 노르즈폴에 있던 세트라였어요」",
+      "baseline": "「약 2000년 전\n 우리 세트라의 선조들은\n 이 별의 비명을 들었다고 해요」{NEW}\n「처음으로 별의 큰 상처를 찾아낸 건\n 노르즈폴에 있던 세트라들이었죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3021,11 +3822,11 @@
         "japanese_hex": "DD 71 95 5D 35 33 33 33 FC AC FA 83 E7 3F 97 5F 57 5F 61 5A 66 86 7B FE A0 FB 0B 41 E7 3F 53 7B FA 3F 7B FB DE FE 5D 9B FC 86 6D 5F 5D 69 25 59 DE E8 DD FB 39 FB 3A 75 FA 3F 7B FA 09 4D 73 FD 91 FC 39 9B FB CF 63 51 5F 7B 41 E7 3F 7A 8A 18 31 8A 75 6D 5F 5A 66 86 5F 61 25 57 5F DE",
         "patched_hex": "DD FA 76 E4 35 33 33 33 FA 50 E4 95 E7 3F 68 88 E4 72 66 A8 7B E4 C4 0A 8A E7 3F 6C E4 06 7B E4 43 FB 08 8B E4 4B 81 79 1E E4 FC 8E 32 79 DE E8 DD FC 20 8C 3D 06 7B E4 FC 52 E4 0A FC 20 0D E4 FC 1B 7A FA 47 E4 1F 8A E7 3F 5F 58 E4 FA 89 6E E4 91 75 E4 72 66 A8 4B 6C 81 FC 66 32 79 DE",
         "rewrite_runs": [
-          "「약 2000년 전,",
+          "「약 2000년 전",
           " 우리 세트라의 선조들은",
-          " 이 별의 비명을 들었다고 합니다」",
-          "「별의 큰 상처를 처음 발견한 건",
-          " 노르즈폴에 있던 세트라였어요」"
+          " 이 별의 비명을 들었다고 해요」",
+          "「처음으로 별의 큰 상처를 찾아낸 건",
+          " 노르즈폴에 있던 세트라들이었죠」"
         ],
         "references": [
           {
@@ -3067,7 +3868,7 @@
     },
     "014-D2-3": {
       "japanese": "「ノルズボルとは、このあたりのことです。\n そしてセトラたちは、星読みを始めました」",
-      "baseline": "「노르즈폴은 이 일대예요.\n 그때 세트라는 별을 읽기 시작했죠」",
+      "baseline": "「노르즈폴이란, 이 일대를 말해요.\n 그리고 세트라들은, 별 읽기를 시작했죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3078,8 +3879,8 @@
         "japanese_hex": "DD 7A 8A 18 08 8A 67 41 3D 53 7B 6B 5F 89 7B 53 67 25 59 3E E7 3F 5D 57 65 5A 66 86 5F 61 41 3D FA 3F FD 07 7F 9B FB 7A 83 7D 57 5F DE",
         "patched_hex": "DD 5F 58 E4 FA 89 6C C2 3D 6C E4 FA 2C FC 20 0D E4 26 FC 8E 32 79 3E E7 3F 24 88 1E E4 72 66 A8 4B 8A 3D 06 FB C0 71 0D E4 B0 FB C6 0E FC 66 32 79 DE",
         "rewrite_runs": [
-          "「노르즈폴은 이 일대예요.",
-          " 그때 세트라는 별을 읽기 시작했죠」"
+          "「노르즈폴이란, 이 일대를 말해요.",
+          " 그리고 세트라들은, 별 읽기를 시작했죠」"
         ]
       },
       "parts": [
@@ -3095,7 +3896,7 @@
     },
     "015-D2-3": {
       "japanese": "「……うまく表現できませんけど\n 星と対話することなのです……」{NEW}\n「星は空から降ってきた何かと\n 衝突して傷ついたと語ったそうです」",
-      "baseline": "「……말로 설명하기는 어렵지만\n 별과 대화하는 거예요……」{NEW}\n「별은 하늘에서 떨어진 무언가와\n 부딪혀 상처를 입었다고 했대요」",
+      "baseline": "「……말로 잘 설명하기는 어렵지만\n 별과 대화하는 거예요……」{NEW}\n「별은 하늘에서 내려온 무언가와\n 부딪혀 상처를 입었다고 말했대요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3106,10 +3907,46 @@
         "japanese_hex": "DD D2 D2 69 7D 4F FE 5E FC 34 25 4D 7D 5B 99 51 27 E7 3F FA 3F 67 FD 04 FC 9B 59 8B 53 67 73 7B 25 59 D2 D2 DE E8 DD FA 3F 41 FA C7 4B 87 FC 4D 9D 65 4D 5F FB 27 4B 67 E7 3F FA 10 FB 5C 57 65 FD 91 63 6D 5F 67 FD 58 9D 5F 5D 69 25 59 DE",
         "patched_hex": "DD D2 D2 FB C9 E4 FC 82 FC 9B 04 E4 BB E4 30 9B 5C E7 3F 06 20 E4 42 AC A5 31 E4 1F FB C2 32 79 D2 D2 DE E8 DD 06 8A E4 A5 FA 5E 6E 54 E4 FA 8B 09 9D E4 FB 11 13 6E E7 3F 0A FC 20 E4 FB C2 81 79 E4 A8 1E E4 26 0E FA 69 32 79 DE",
         "rewrite_runs": [
-          "「……말로 설명하기는 어렵지만",
+          "「……말로 잘 설명하기는 어렵지만",
           " 별과 대화하는 거예요……」",
-          "「별은 하늘에서 떨어진 무언가와",
-          " 부딪혀 상처를 입었다고 했대요」"
+          "「별은 하늘에서 내려온 무언가와",
+          " 부딪혀 상처를 입었다고 말했대요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5158,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              213,
+              41
+            ],
+            "after": [
+              221,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5158,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              213,
+              41
+            ],
+            "after": [
+              221,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3129,7 +3966,7 @@
     },
     "016-D2-3": {
       "japanese": "「何千人ものセトラが力を合わせました。\n 星の傷をいやそうとしたのです……」{NEW}\n「でも、その傷はあまりにも深く星自身が\n 長い年月をかけて治す他はなかったのです」",
-      "baseline": "「수천 명의 세트라가 힘을 합쳐\n 별의 상처를 아물게 하려 했어요……」{NEW}\n「하지만 상처가 너무 깊어서, 별이 직접\n 오랜 세월에 걸쳐 치유할 수밖에 없었죠」",
+      "baseline": "「수천 명의 세트라가 힘을 합쳤어요.\n 별의 상처를 치유하려 했던 거죠……」{NEW}\n「하지만, 그 상처는 너무도 깊어서 별이 스스로\n 오랜 세월에 걸쳐 치유하는 수밖에 없었어요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3140,10 +3977,46 @@
         "japanese_hex": "DD FB 27 FE 55 FB 91 85 7B 5A 66 86 0B FA C5 9B FA 4E 97 5B 7D 57 5F 3E E7 3F FA 3F 7B FD 91 9B 6D 91 5D 69 67 57 5F 7B 25 59 D2 D2 DE E8 DD 25 85 3D 5D 7B FD 91 41 6B 7D 89 75 85 FD 5A 4F FA 3F FA 1F FB 9E 0B E7 3F FB C5 6D FC AC FA BF 9B 4B 51 65 FB 7F 59 FD 1A 41 73 4B 9D 5F 7B 25 59 DE",
         "patched_hex": "DD BB FC 22 FB 08 7B E4 72 66 A8 13 E4 FC BB 8B E4 FC 8E FC 27 3D E7 3F 06 7B E4 0A FC 20 0D E4 9E A9 A5 70 E4 0E FC 66 32 79 D2 D2 DE E8 DD A5 9B 5C 3D 24 E4 0A FC 20 31 E4 2D 80 E4 FD 09 09 E4 06 92 77 6C E7 3F FA 30 E4 72 FB B8 8B E4 4B 82 E4 1E FC 3A E4 BB E4 FB 1A 6E E4 30 81 FC 66 32 79 DE",
         "rewrite_runs": [
-          "「수천 명의 세트라가 힘을 합쳐",
-          " 별의 상처를 아물게 하려 했어요……」",
-          "「하지만 상처가 너무 깊어서, 별이 직접",
-          " 오랜 세월에 걸쳐 치유할 수밖에 없었죠」"
+          "「수천 명의 세트라가 힘을 합쳤어요.",
+          " 별의 상처를 치유하려 했던 거죠……」",
+          "「하지만, 그 상처는 너무도 깊어서 별이 스스로",
+          " 오랜 세월에 걸쳐 치유하는 수밖에 없었어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5190,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              271,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5190,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              271,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3163,7 +4036,7 @@
     },
     "017-D2-3": {
       "japanese": "「いえ、そういう力ではありません。\n 星の上にあるもの全ての生命力が\n エネルギーになるのです」{NEW}\n「セトラたちは必要とされる\n エネルギーを絶やさぬために必死で\n 土地を育てようとしたのですが……」",
-      "baseline": "「아뇨, 그런 힘은 아니에요.\n 이 별에 사는 모든 것의 생명력이\n 에너지가 됩니다」{NEW}\n「세트라는 별에게 필요한\n 에너지가 끊기지 않도록 애써\n 땅을 가꾸려 했어요. 하지만……」",
+      "baseline": "「아니요, 그런 힘은 아니에요.\n 별 위에 있는 모든 것의 생명력이\n 에너지가 되는 거죠」{NEW}\n「세트라들은 필요한\n 에너지가 끊이지 않도록 필사적으로\n 땅을 가꾸려 했지만……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3174,12 +4047,48 @@
         "japanese_hex": "DD 6D 6F 3D 5D 69 6D 69 FA C5 25 41 6B 89 7D 5B 99 3E E7 3F FA 3F 7B FB 2B 75 6B 8B 85 7B FA 92 65 7B FA 15 FA 42 FA C5 0B E7 3F 6E 78 8A 0C D0 75 73 8B 7B 25 59 DE E8 DD 5A 66 86 5F 61 41 FA 00 FC BE 67 55 8D 8B E7 3F 6E 78 8A 0C D0 9B FC 1E 91 55 77 5F 83 75 FA 00 FA 26 25 E7 3F FB 6A FA 03 9B FB A3 65 95 69 67 57 5F 7B 25 59 0B D2 D2 DE",
         "patched_hex": "DD 7A 32 85 3D 24 51 E4 FC BB 6C E4 7A FD 36 32 79 3E E7 3F 06 E4 6A 6E E4 91 31 E4 1F E4 5E 4A E4 2B FB 08 FA A3 6C E7 3F 6E 2D 9B 13 E4 FC CE 32 79 DE E8 DD 72 66 A8 4B 8A E4 FC 8A 85 A6 E7 3F 6E 2D 9B 0D E4 FD 89 9B E4 7C 71 E4 6A 01 E4 FC 8A 6D 65 0B 8E E7 3F FA 86 8B E4 71 97 70 1E E4 0E FC 66 32 79 5C D2 D2 DE",
         "rewrite_runs": [
-          "「아뇨, 그런 힘은 아니에요.",
-          " 이 별에 사는 모든 것의 생명력이",
-          " 에너지가 됩니다」",
-          "「세트라는 별에게 필요한",
-          " 에너지가 끊기지 않도록 애써",
-          " 땅을 가꾸려 했어요. 하지만……」"
+          "「아니요, 그런 힘은 아니에요.",
+          " 별 위에 있는 모든 것의 생명력이",
+          " 에너지가 되는 거죠」",
+          "「세트라들은 필요한",
+          " 에너지가 끊이지 않도록 필사적으로",
+          " 땅을 가꾸려 했지만……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5211,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              216,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5211,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              216,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3203,7 +4112,7 @@
     },
     "018-D2-3": {
       "japanese": "「ええ、傷の回復に費やすエネルギーは\n 急速に土地を枯れさせ…そして星は…」{NEW}\n「星はセトラにノルズポルから\n 離れるようにすすめたそうです…でも」",
-      "baseline": "「네, 상처를 치유하는 에너지가\n 땅을 금세 말렸고…… 별은……」{NEW}\n「별은 세트라에게 노르즈폴을\n 떠나라고 권했대요…… 하지만」",
+      "baseline": "「네, 상처를 회복하는 데 에너지가 쓰이자\n 땅이 빠르게 메말랐고…그리고 별은…」{NEW}\n「별은 세트라들에게 노르즈폴을\n 떠나라고 권했대요…하지만」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3214,10 +4123,10 @@
         "japanese_hex": "DD 6F 6F 3D FD 91 7B FA 8E FB 7C 75 FB E2 91 59 6E 78 8A 0C D0 41 E7 3F FC 4C FB 82 75 FB 6A FA 03 9B FC 90 8D 55 5B D2 5D 57 65 FA 3F 41 D2 DE E8 DD FA 3F 41 5A 66 86 75 7A 8A 18 31 8A 4B 87 E7 3F FB 19 8D 8B 95 69 75 59 59 83 5F 5D 69 25 59 D2 25 85 DE",
         "patched_hex": "DD FB A2 3D FC A6 FB 30 6E E4 73 43 FB 8B E4 6E 2D 9B 31 E7 3F FA 2F 74 AD E4 FA 86 8B E4 B0 4B 1B E4 A5 82 D2 24 88 1E E4 06 8A D2 DE E8 DD 06 8A E4 72 66 A8 4B 8B E4 5F 58 E4 FA 89 8E 69 D9 E7 3F FA 8B 09 9B 1B FD 1D E4 A5 FB 9F 79 1E E4 FC 8E 32 79 D2 A5 9B 5C DE",
         "rewrite_runs": [
-          "「네, 상처를 치유하는 에너지가",
-          " 땅을 금세 말렸고…… 별은……」",
-          "「별은 세트라에게 노르즈폴을",
-          " 떠나라고 권했대요…… 하지만」"
+          "「네, 상처를 회복하는 데 에너지가 쓰이자",
+          " 땅이 빠르게 메말랐고…그리고 별은…」",
+          "「별은 세트라들에게 노르즈폴을",
+          " 떠나라고 권했대요…하지만」"
         ]
       },
       "parts": [
@@ -3237,7 +4146,7 @@
     },
     "019-D2-3": {
       "japanese": "「だいじょうぶです…\n セトラたちが…長年親しんだ土地から\n 旅立ちの準備をしていたとき……」",
-      "baseline": "「괜찮아요……\n 세트라가 오랫동안 정든 땅을\n 떠날 채비를 하던 때였어요……」",
+      "baseline": "「괜찮아요…\n 세트라들이…오랜 세월 정든 땅에서\n 떠날 준비를 하고 있었을 때……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3248,9 +4157,9 @@
         "japanese_hex": "DD 1F 6D 17 A3 69 05 25 59 D2 E7 3F 5A 66 86 5F 61 0B D2 FB C5 FC AC FB C6 57 99 1F FB 6A FA 03 4B 87 E7 3F FC D1 FC AF 61 7B FD 14 FA 66 9B 57 65 6D 5F 67 4D D2 D2 DE",
         "patched_hex": "DD FA 21 FD 0E FC 66 32 79 D2 E7 3F 72 66 A8 4B 6C D2 83 FA 71 E4 72 FB B8 E4 96 4A E4 FA 86 6E 54 E7 3F 82 2E 7B E4 FB E4 43 0D E4 A5 1E E4 91 81 8B E4 4D D2 D2 DE",
         "rewrite_runs": [
-          "「괜찮아요……",
-          " 세트라가 오랫동안 정든 땅을",
-          " 떠날 채비를 하던 때였어요……」"
+          "「괜찮아요…",
+          " 세트라들이…오랜 세월 정든 땅에서",
+          " 떠날 준비를 하고 있었을 때……」"
         ]
       },
       "parts": [
@@ -3268,7 +4177,7 @@
     },
     "020-D2-3": {
       "japanese": "「それが星を傷つけた者です……\n 空から来た厄災!\n わたしたちは、そう呼んでいます」",
-      "baseline": "「그게 별에 상처를 냈어요……\n 하늘에서 온 재앙!\n 우린 그렇게 부릅니다」",
+      "baseline": "「그자가 별에 상처를 입혔어요……\n 하늘에서 내려온 재앙!\n 우리는, 그렇게 부르고 있어요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3279,9 +4188,9 @@
         "japanese_hex": "DD 5D 8D 0B FA 3F 9B FD 91 63 51 5F FA 5F 25 59 D2 D2 E7 3F FA C7 4B 87 FC 87 5F FE AC FD 8D AE E7 3F 97 5F 57 5F 61 41 3D 5D 69 FA 6E 99 25 6D 7D 59 DE",
         "patched_hex": "DD 24 1F 6C E4 06 8B E4 0A FC 20 FB C2 FC B9 E4 6D A1 FB C2 32 79 D2 D2 E7 3F A5 FA 5E 6E 54 E4 FB A4 E4 FB CE FB 85 AE E7 3F 68 88 31 3D 24 53 1B E4 69 97 1E E4 91 FC 66 32 79 DE",
         "rewrite_runs": [
-          "「그게 별에 상처를 냈어요……",
-          " 하늘에서 온 재앙!",
-          " 우린 그렇게 부릅니다」"
+          "「그자가 별에 상처를 입혔어요……",
+          " 하늘에서 내려온 재앙!",
+          " 우리는, 그렇게 부르고 있어요」"
         ]
       },
       "parts": [
@@ -3299,7 +4208,7 @@
     },
     "021-D2-3": {
       "japanese": "「ウィルスに侵されたセトラたちは\n 心を失い……\n そしてモンスターと化しました」",
-      "baseline": "「바이러스에 감염된 세트라는\n 마음을 잃고……\n 괴물로 변했습니다」",
+      "baseline": "「바이러스에 감염된 세트라들은\n 마음을 잃고……\n 그리고 괴물로 변했어요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3310,9 +4219,9 @@
         "japanese_hex": "DD 68 A6 8A 58 75 FE 6A 55 8D 5F 5A 66 86 5F 61 41 E7 3F FC 11 9B FC 60 6D D2 D2 E7 3F 5D 57 65 84 98 58 5E D0 67 FA 7B 57 7D 57 5F DE",
         "patched_hex": "DD A7 6C 50 58 6E E4 C9 FB 27 FB 8B E4 72 66 A8 4B 8A E7 3F 5A 8C 8B E4 FD 89 09 D2 D2 E7 3F 24 88 1E E4 FB 0A 58 D9 AC 0E FC 66 32 79 DE",
         "rewrite_runs": [
-          "「바이러스에 감염된 세트라는",
+          "「바이러스에 감염된 세트라들은",
           " 마음을 잃고……",
-          " 괴물로 변했습니다」"
+          " 그리고 괴물로 변했어요」"
         ]
       },
       "parts": [
@@ -3330,7 +4239,7 @@
     },
     "022-D2-3": {
       "japanese": "「その時、そのものは現れたのです!\n その姿は、亡き母の…亡き兄のものでした。\n それぞれに過去の幻影を見せるのです」",
-      "baseline": "「그때 그 존재가 나타났어요!\n 죽은 어머니…… 죽은 형의 모습으로요.\n 저마다 과거의 환영을 보여 줬죠」",
+      "baseline": "「그때, 그 존재가 나타난 거예요!\n 그 모습은, 죽은 어머니의…죽은 형제의\n 모습이었죠.\n 저마다에게 과거의 환영을 보여주는 거예요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3341,18 +4250,51 @@
         "japanese_hex": "DD 5D 7B FA AB 3D 5D 7B 85 7B 41 FC 34 8D 5F 7B 25 59 AE E7 3F 5D 7B FD 81 41 3D FB B7 4D FC AA 7B D2 FB B7 4D FD 6A 7B 85 7B 25 57 5F 3E E7 3F 5D 8D 1D 8D 75 FC 0A FB 85 7B FE 2A FD CB 9B FB CF 5B 8B 7B 25 59 DE",
         "patched_hex": "DD 24 4D 3D 24 1F 6C E4 28 A2 FA 45 FC 66 32 79 AE E7 3F 24 E4 5E FC 66 8A 3D FD 89 09 40 0C E4 09 FA CE 32 7B D2 E7 3F FD 89 09 40 0C E4 FC 9D 56 92 B2 FB 9F FC 66 32 79 3E E7 3F 14 71 E4 20 18 7B E4 FC A3 FB A0 8B E4 67 82 FB E4 E4 FA 0C 32 79 DE",
         "rewrite_runs": [
-          "「그때 그 존재가 나타났어요!",
-          " 죽은 어머니…… 죽은 형의 모습으로요.",
-          " 저마다 과거의 환영을 보여 줬죠」"
+          "「그때, 그 존재가 나타난 거예요!\n 그 모습은, 죽은 어머니의…죽은 형제의\n 모습이었죠.\n 저마다에게 과거의 환영을 보여주는 거예요」"
         ],
-        "japanese_layout": true
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 5280,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              250,
+              73
+            ],
+            "after": [
+              271,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5280,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              250,
+              73
+            ],
+            "after": [
+              271,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
-        null,
-        "\n",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -3362,7 +4304,7 @@
     },
     "023-D2-3": {
       "japanese": "「その者は親しげな顔でセトラたちに\n 近づき…あざむき…そして……\n ウィルスを…ウィルスを与えたのです」",
-      "baseline": "「그 존재는 친근한 얼굴로\n 세트라에게 다가와 속이고……\n 바이러스를…… 퍼뜨렸습니다」",
+      "baseline": "「그 존재는 친근한 얼굴로 세트라들에게\n 다가가…속이고…그리고……\n 바이러스를…바이러스를 퍼뜨린 거예요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3373,9 +4315,45 @@
         "japanese_hex": "DD 5D 7B FA 5F 41 FB C6 57 11 73 FC D0 25 5A 66 86 5F 61 75 E7 3F FD 22 23 4D D2 6B 15 81 4D D2 5D 57 65 D2 D2 E7 3F 68 A6 8A 58 9B D2 68 A6 8A 58 9B FA 79 6F 5F 7B 25 59 DE",
         "patched_hex": "DD 24 E4 92 31 E4 FC 39 FA 2C A6 E4 FB 92 FA 26 8E E4 72 66 A8 4B 6E 1B E7 3F 13 27 FB B7 FB D8 D2 74 6C FB 06 D2 24 88 1E D2 D2 E7 3F A7 6C 50 58 0D D2 A7 6C 50 58 0D E4 FC 77 66 FA A7 FC 66 32 79 DE",
         "rewrite_runs": [
-          "「그 존재는 친근한 얼굴로",
-          " 세트라에게 다가와 속이고……",
-          " 바이러스를…… 퍼뜨렸습니다」"
+          "「그 존재는 친근한 얼굴로 세트라들에게",
+          " 다가가…속이고…그리고……",
+          " 바이러스를…바이러스를 퍼뜨린 거예요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5316,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              242,
+              57
+            ],
+            "after": [
+              251,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5316,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              242,
+              57
+            ],
+            "after": [
+              251,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3393,7 +4371,7 @@
     },
     "024-D2-3": {
       "japanese": "「その者は、ノルズポルと同じように\n 別のセトラの部族に近づき………\n そしてまた…ウィルスを……」",
-      "baseline": "「노르즈폴 때와 마찬가지로\n 다른 부족에도 다가가……\n 또…… 바이러스를……」",
+      "baseline": "「그 존재는, 노르즈폴에서와 마찬가지로\n 다른 세트라 부족에게도 다가가………\n 그리고 또…바이러스를……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3404,9 +4382,45 @@
         "japanese_hex": "DD 5D 7B FA 5F 41 3D 7A 8A 18 31 8A 67 FB 81 17 95 69 75 E7 3F FC 89 7B 5A 66 86 7B FB 18 FB B6 75 FD 22 23 4D D2 D2 D2 E7 3F 5D 57 65 7D 5F D2 68 A6 8A 58 9B D2 D2 DE",
         "patched_hex": "DD 24 E4 92 31 3D 5F 58 E4 FA 89 20 E4 17 6C E7 3F 79 FA B9 E4 69 FB DC 6E 1B E4 79 13 13 D2 D2 E7 3F 24 88 1E E4 FA 8E D2 A7 6C 50 58 0D D2 D2 DE",
         "rewrite_runs": [
-          "「노르즈폴 때와 마찬가지로",
-          " 다른 부족에도 다가가……",
-          " 또…… 바이러스를……」"
+          "「그 존재는, 노르즈폴에서와 마찬가지로",
+          " 다른 세트라 부족에게도 다가가………",
+          " 그리고 또…바이러스를……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5361,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              233,
+              57
+            ],
+            "after": [
+              236,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5361,
+            "id": 0,
+            "before": [
+              100,
+              160,
+              233,
+              57
+            ],
+            "after": [
+              236,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3424,7 +4438,7 @@
     },
     "025-D2-3": {
       "japanese": "「では、イファルナさん\n ウェポンという名の者の存在について\n 語っていただけますか?」",
-      "baseline": "「그럼, 이파르나 씨.\n 웨폰이라 불리는 존재에 대해서도\n 말씀해 주시겠어요?」",
+      "baseline": "「그럼, 이파르나 씨\n 웨폰이라 불리는 존재에 대해\n 이야기해 주시겠어요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3435,9 +4449,9 @@
         "japanese_hex": "DD 25 41 3D 6C 44 A4 8A 72 55 99 E7 3F 68 AA 31 98 67 6D 69 FB DD 7B FA 5F 7B FE 0D FD 72 75 63 6D 65 E7 3F FD 58 9D 65 6D 5F 1F 51 7D 59 4B AF DE",
         "patched_hex": "DD 24 FB 3F 3D 6C 08 97 28 FB 7E E7 3F FB B9 FC 80 6C A8 1E E4 A5 31 E4 6C FA BA 7B E4 FB DD FB CE 6E E4 42 01 E7 3F 26 FD 7A 01 9A B0 1D 09 85 AF DE",
         "rewrite_runs": [
-          "「그럼, 이파르나 씨.",
-          " 웨폰이라 불리는 존재에 대해서도",
-          " 말씀해 주시겠어요?」"
+          "「그럼, 이파르나 씨",
+          " 웨폰이라 불리는 존재에 대해",
+          " 이야기해 주시겠어요?」"
         ],
         "references": [
           {
@@ -3475,7 +4489,7 @@
     },
     "026-D2-3": {
       "japanese": "「では、ウェポンとは\n 星の意志が生みだした\n 兵器ということですか?」",
-      "baseline": "「그럼 웨폰은\n 별의 의지가 만들어 낸\n 병기라는 겁니까?」",
+      "baseline": "「그럼, 웨폰이란\n 별의 의지가 만들어 낸\n 병기라는 건가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3486,9 +4500,9 @@
         "japanese_hex": "DD 25 41 3D 68 AA 31 98 67 41 E7 3F FA 3F 7B FC 81 FD D1 0B FA 15 7F 1F 57 5F E7 3F FA CC FA 67 67 6D 69 53 67 25 59 4B AF DE",
         "patched_hex": "DD 24 FB 3F 3D FB B9 FC 80 6C C2 E4 19 E7 3F 06 7B E4 7B 9B 13 E4 FD 25 8A E7 3F FB 2F 71 A8 1E E4 A5 31 E4 19 13 85 AF DE",
         "rewrite_runs": [
-          "「그럼 웨폰은",
+          "「그럼, 웨폰이란",
           " 별의 의지가 만들어 낸",
-          " 병기라는 겁니까?」"
+          " 병기라는 건가요?」"
         ],
         "references": [
           {
@@ -3517,7 +4531,7 @@
     },
     "027-D2-3": {
       "japanese": "「もう、この星にウェポンは\n 存在していないのですか?」",
-      "baseline": "「이제 이 별에는\n 웨폰이 없습니까?」",
+      "baseline": "「이제, 이 별에는 웨폰이\n 없는 건가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3528,8 +4542,8 @@
         "japanese_hex": "DD 85 69 3D 53 7B FA 3F 75 68 AA 31 98 41 E7 3F FE 0D FD 72 57 65 6D 73 6D 7B 25 59 4B AF DE",
         "patched_hex": "DD 6C 56 3D 6C E4 06 6E E4 FB B9 FC 80 8A E7 3F FB DD FB CE A5 9B E4 7C 28 85 AF DE",
         "rewrite_runs": [
-          "「이제 이 별에는",
-          " 웨폰이 없습니까?」"
+          "「이제, 이 별에는 웨폰이",
+          " 없는 건가요?」"
         ]
       },
       "parts": [
@@ -3545,7 +4559,7 @@
     },
     "028-D2-3": {
       "japanese": "「ウェポンが眠っている場所は\n どこなのですか?」",
-      "baseline": "「웨폰은\n 어디서 잠들어 있죠?」",
+      "baseline": "「웨폰이 잠들어 있는 곳은\n 어디인가요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3556,8 +4570,8 @@
         "japanese_hex": "DD 68 AA 31 98 0B FB 37 9D 65 6D 8B FB 1A FB 1B 41 E7 3F 27 53 73 7B 25 59 4B AF DE",
         "patched_hex": "DD FB B9 FC 80 6C E4 FB CA 4B 09 E4 91 31 E4 93 73 31 E7 3F 09 FA 97 99 AF DE",
         "rewrite_runs": [
-          "「웨폰은",
-          " 어디서 잠들어 있죠?」"
+          "「웨폰이 잠들어 있는 곳은",
+          " 어디인가요?」"
         ]
       },
       "parts": [
@@ -3573,7 +4587,7 @@
     },
     "029-D2-3": {
       "japanese": "「……ありがとう、イファルナさん\n 今日は、このくらいで……」",
-      "baseline": "「고마워요, 이파르나 씨.\n 오늘은 여기까지……」",
+      "baseline": "「……고마워요, 이파르나 씨\n 오늘은, 이 정도로……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3584,8 +4598,8 @@
         "japanese_hex": "DD D2 D2 6B 89 0B 67 69 3D 6C 44 A4 8A 72 55 99 E7 3F FB 92 FC 30 41 3D 53 7B 4F 87 6D 25 D2 D2 DE",
         "patched_hex": "DD D2 D2 1E FA A2 FC 66 32 79 3D 6C 08 97 28 FB 7E E7 3F 83 FA 5E 8A 3D 6C E4 96 45 8E D2 D2 DE",
         "rewrite_runs": [
-          "「고마워요, 이파르나 씨.",
-          " 오늘은 여기까지……」"
+          "「……고마워요, 이파르나 씨",
+          " 오늘은, 이 정도로……」"
         ]
       },
       "parts": [
@@ -3626,7 +4640,7 @@
     },
     "031-D2-3": {
       "japanese": "「ええ、でも…\n 実際にウェポンが使われた歴史がないのです」{NEW}\n「少数の生き残ったセトラたちが\n ジェノバに討ち勝ち、そして封印したのです」{NEW}\n「星はウェポンを生みだしました……\n しかし、使う必要がなくなったのです」",
-      "baseline": "「네. 하지만……\n 실제로 웨폰을 쓴 적은 한 번도 없어요」{NEW}\n「살아남은 소수의 세트라가\n 제노바를 물리치고 봉인했거든요」{NEW}\n「별은 웨폰을 만들어 냈지만……\n 쓸 필요가 없어진 거죠」",
+      "baseline": "「네, 하지만…\n 역사상 실제로 웨폰이 쓰인 적은 없어요」{NEW}\n「살아남은 소수의 세트라들이\n 제노바를 물리치고, 봉인했거든요」{NEW}\n「별은 웨폰을 만들어 냈어요……\n 하지만, 쓸 필요가 없어진 거죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3637,12 +4651,12 @@
         "japanese_hex": "DD 6F 6F 3D 25 85 D2 E7 3F FA CB FE 73 75 68 AA 31 98 0B FA 21 97 8D 5F FE 56 FE 57 0B 73 6D 7B 25 59 DE E8 DD FC B2 FB 8D 7B FA 15 4D FC B0 9D 5F 5A 66 86 5F 61 0B E7 3F 16 AA 7A 00 75 FE 2F 61 FC 31 61 3D 5D 57 65 FA 3B FA 3C 57 5F 7B 25 59 DE E8 DD FA 3F 41 68 AA 31 98 9B FA 15 7F 1F 57 7D 57 5F D2 D2 E7 3F 57 4B 57 3D FA 21 69 FA 00 FC BE 0B 73 4F 73 9D 5F 7B 25 59 DE",
         "patched_hex": "DD FB A2 3D 24 53 9B 5C D2 E7 3F 78 56 8E E4 FB B9 FC 80 6C E4 6D FB B1 FB 8B E4 FB 9A 6D 31 E4 30 FC 66 32 79 DE E8 DD 73 BB E4 FB 49 7A E4 2A 8A E4 72 66 A8 4B 6C E7 3F 56 5F A7 7B E4 0F FB 26 6E E4 FB 70 88 01 3D 24 88 1E E4 FB 36 8F 0E FC 66 32 79 DE E8 DD 06 8A E4 FB B9 FC 80 8B E4 FD 25 7E 9B 5C D2 D2 E7 3F A5 9B 5C 3D 6D FB B1 04 E4 FC 8A 85 13 E4 30 09 FB DA FC 66 32 79 DE",
         "rewrite_runs": [
-          "「네. 하지만……",
-          " 실제로 웨폰을 쓴 적은 한 번도 없어요」",
-          "「살아남은 소수의 세트라가",
-          " 제노바를 물리치고 봉인했거든요」",
-          "「별은 웨폰을 만들어 냈지만……",
-          " 쓸 필요가 없어진 거죠」"
+          "「네, 하지만…",
+          " 역사상 실제로 웨폰이 쓰인 적은 없어요」",
+          "「살아남은 소수의 세트라들이",
+          " 제노바를 물리치고, 봉인했거든요」",
+          "「별은 웨폰을 만들어 냈어요……",
+          " 하지만, 쓸 필요가 없어진 거죠」"
         ],
         "references": [
           {
@@ -3686,7 +4700,7 @@
     },
     "032-D2-3": {
       "japanese": "「ウェポンが消えることはありません。\n …この星のどこかで眠っているのです」",
-      "baseline": "「웨폰은 사라지지 않아요.\n ……이 별 어딘가에서 잠들어 있죠」",
+      "baseline": "「웨폰이 사라질 일은 없어요.\n …이 별 어딘가에서 잠들어 있죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3697,8 +4711,8 @@
         "japanese_hex": "DD 68 AA 31 98 0B FA 98 6F 8B 53 67 41 6B 89 7D 5B 99 3E E7 3F D2 53 7B FA 3F 7B 27 53 4B 25 FB 37 9D 65 6D 8B 7B 25 59 DE",
         "patched_hex": "DD FB B9 FC 80 6C E4 6D A8 FC 0B E4 88 31 E4 30 FC 66 32 79 3E E7 3F D2 6C E4 06 E4 09 FA 97 FB 50 13 E4 FB CA 4B 09 E4 91 31 E4 FA 0C 32 79 DE",
         "rewrite_runs": [
-          "「웨폰은 사라지지 않아요.",
-          " ……이 별 어딘가에서 잠들어 있죠」"
+          "「웨폰이 사라질 일은 없어요.",
+          " …이 별 어딘가에서 잠들어 있죠」"
         ]
       },
       "parts": [
@@ -3714,7 +4728,7 @@
     },
     "033-D2-3": {
       "japanese": "「わたしには、わかりません……\n 星の声は……もう、あまり聞こえないのです」{NEW}\n「時代は……変わりました。\n 星は……きっと様子を見ているのだと思います」",
-      "baseline": "「저는 모르겠어요……\n 이젠 별의 목소리가 잘 들리지 않거든요」{NEW}\n「시대가…… 바뀌었어요.\n 별은…… 지금도 지켜보고 있을 거예요」",
+      "baseline": "「저는, 모르겠어요……\n 별의 목소리는……이제, 잘 들리지 않아요」{NEW}\n「시대는……바뀌었어요.\n 별은……분명 상황을 지켜보고 있을 거라고\n 생각해요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3725,10 +4739,7 @@
         "japanese_hex": "DD 97 5F 57 75 41 3D 97 4B 89 7D 5B 99 D2 D2 E7 3F FA 3F 7B FC CB 41 D2 D2 85 69 3D 6B 7D 89 FC 86 53 6F 73 6D 7B 25 59 DE E8 DD FA AB FB 2F 41 D2 D2 FA 7A 97 89 7D 57 5F 3E E7 3F FA 3F 41 D2 D2 4D 9D 67 FB 22 FB 0D 9B FB CF 65 6D 8B 7B 1F 67 FC 8D 6D 7D 59 DE",
         "patched_hex": "DD 94 6E FC BF 3D 5E FA BB 32 79 D2 D2 E7 3F 06 7B E4 73 88 31 D2 D2 6C 56 3D FB C9 E4 4B 88 9B E4 7C FC 66 32 79 DE E8 DD B0 42 31 D2 D2 A7 FD 1B 81 FC 66 32 79 3E E7 3F 06 8A D2 D2 89 FB 08 E4 0A FC A5 0D E4 67 1E E4 91 31 E4 18 A8 E4 2B 14 FC 8E 32 79 DE",
         "rewrite_runs": [
-          "「저는 모르겠어요……",
-          " 이젠 별의 목소리가 잘 들리지 않거든요」",
-          "「시대가…… 바뀌었어요.",
-          " 별은…… 지금도 지켜보고 있을 거예요」"
+          "「저는, 모르겠어요……\n 별의 목소리는……이제, 잘 들리지 않아요」{NEW}\n「시대는……바뀌었어요.\n 별은……분명 상황을 지켜보고 있을 거라고\n 생각해요」"
         ],
         "references": [
           {
@@ -3740,16 +4751,50 @@
             "matching_phrase": "별의 목소리",
             "column": "kr_text"
           }
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 5506,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              307,
+              41
+            ],
+            "after": [
+              307,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5506,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              307,
+              41
+            ],
+            "after": [
+              307,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
         "",
-        null,
-        "\n",
-        null,
-        "{NEW}\n",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -3759,7 +4804,7 @@
     },
     "034-D2-3": {
       "japanese": "「博士がセトラだと誤解した者……\n ジェノバと名づけた者こそが……\n 空から来た厄災なのです」{NEW}\n「その空から来た厄災を滅ぼすことを\n 星が意識しはじめました……」{NEW}\n「ジェノバが存在するかぎり\n 星が自身の力で傷を完全に\n 治すことができないからなのです」",
-      "baseline": "「박사님이 세트라로 오해하고……\n 제노바라 명명한 그 존재가……\n 하늘에서 온 재앙이에요」{NEW}\n「별은 그 재앙을 없애야겠다고\n 생각하기 시작했어요……」{NEW}\n「제노바가 존재하는 한\n 별이 자기 힘으로는 상처를\n 완전히 치유할 수 없으니까요」",
+      "baseline": "「박사님이 세트라로 잘못 아셨던 존재……\n 제노바라고 이름 붙인 그 존재가 바로……\n 하늘에서 내려온 재앙이에요」{NEW}\n「별은 그 하늘에서 내려온 재앙을 없애야겠다고\n 생각하기 시작했어요……」{NEW}\n「제노바가 존재하는 한\n 별이 스스로의 힘으로 상처를 완전히\n 치유할 수 없기 때문이에요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3770,14 +4815,14 @@
         "japanese_hex": "DD FE 29 FC B4 0B 5A 66 86 1F 67 FE 7B FC 35 57 5F FA 5F D2 D2 E7 3F 16 AA 7A 00 67 FB DD 23 51 5F FA 5F 53 5D 0B D2 D2 E7 3F FA C7 4B 87 FC 87 5F FE AC FD 8D 73 7B 25 59 DE E8 DD 5D 7B FA C7 4B 87 FC 87 5F FE AC FD 8D 9B FA 60 09 59 53 67 9B E7 3F FA 3F 0B FC 81 FD 0C 57 41 17 83 7D 57 5F D2 D2 DE E8 DD 16 AA 7A 00 0B FE 0D FD 72 59 8B 4B 0D 89 E7 3F FA 3F 0B FA 1F FB 9E 7B FA C5 25 FD 91 9B FB D3 FA 92 75 E7 3F FB 7F 59 53 67 0B 25 4D 73 6D 4B 87 73 7B 25 59 DE",
         "patched_hex": "DD FB 19 6D FA 63 FA 37 54 E4 72 66 A8 A8 1E E4 83 01 A6 E4 6D A1 D2 D2 E7 3F 56 5F A7 A8 1E E4 FB 08 FB 08 A6 E4 6D A1 6C D2 D2 E7 3F A5 FA 5E 6E 54 E4 FB A4 E4 FB CE FB 85 8F E4 1F FB C2 32 79 DE E8 DD 24 E4 A5 FA 5E 6E 54 E4 FB A4 E4 FB CE FB 85 8B E4 FB 07 A5 31 E4 1A E7 3F 06 6C E4 7B FB 71 A5 71 E4 B0 FB C6 0E FC 66 32 79 D2 D2 DE E8 DD 56 5F A7 13 E4 FB DD FB CE A5 31 E4 A6 E7 3F 06 8A E4 92 77 7B E4 FC BB 0B 8E E4 0A FC 20 0D E4 FB A9 95 AD E7 3F 1E FC 3A E4 BB E4 30 71 6E DE",
         "rewrite_runs": [
-          "「박사님이 세트라로 오해하고……",
-          " 제노바라 명명한 그 존재가……",
-          " 하늘에서 온 재앙이에요」",
-          "「별은 그 재앙을 없애야겠다고",
+          "「박사님이 세트라로 잘못 아셨던 존재……",
+          " 제노바라고 이름 붙인 그 존재가 바로……",
+          " 하늘에서 내려온 재앙이에요」",
+          "「별은 그 하늘에서 내려온 재앙을 없애야겠다고",
           " 생각하기 시작했어요……」",
           "「제노바가 존재하는 한",
-          " 별이 자기 힘으로는 상처를",
-          " 완전히 치유할 수 없으니까요」"
+          " 별이 스스로의 힘으로 상처를 완전히",
+          " 치유할 수 없기 때문이에요」"
         ],
         "references": [
           {
@@ -3788,6 +4833,42 @@
             ],
             "matching_phrase": "제노바라 명명",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 5421,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              245,
+              57
+            ],
+            "after": [
+              273,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5421,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              245,
+              57
+            ],
+            "after": [
+              273,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -3816,7 +4897,7 @@
     },
     "035-D2-3": {
       "japanese": "「ジェノバを封印したといっても\n いつ、よみがえらないともかぎりません……」{NEW}\n「星の傷は完全に治ってはいないのです。\n 星はまだ、ジェノバを警戒しています」",
-      "baseline": "「제노바를 봉인했다고 해도\n 언제 다시 깨어날지 몰라요……」{NEW}\n「별의 상처는 아직 다 아물지 않았어요.\n 별은 여전히 제노바를 경계하고 있죠」",
+      "baseline": "「제노바를 봉인했다고 해도,\n 언제 되살아날지 모르니까요……」{NEW}\n「별의 상처는 완전히 아물지 않았어요.\n 별은 아직, 제노바를 경계하고 있죠」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3827,10 +4908,10 @@
         "japanese_hex": "DD 16 AA 7A 00 9B FA 3B FA 3C 57 5F 67 6D 9D 65 85 E7 3F 6D 63 3D 95 7F 0B 6F 87 73 6D 67 85 4B 0D 89 7D 5B 99 D2 D2 DE E8 DD FA 3F 7B FD 91 41 FB D3 FA 92 75 FB 7F 9D 65 41 6D 73 6D 7B 25 59 3E E7 3F FA 3F 41 7D 1F 3D 16 AA 7A 00 9B FB AF FE 94 57 65 6D 7D 59 DE",
         "patched_hex": "DD 56 5F A7 0D E4 FB 36 8F 0E 79 E4 01 45 E7 3F FB 90 FB D6 15 3D 47 FB 49 7A FA 42 E4 BB 45 E4 91 31 E4 5F FD 52 D2 D2 DE E8 DD 06 7B E4 0A FC 20 31 E4 FB A9 95 AD E4 FB 6A 9B E4 7C FC 66 32 79 3E E7 3F 06 8A E4 7A 9C 3D 56 5F A7 0D E4 FA 15 FA 17 A5 1E E4 91 FC 66 32 79 DE",
         "rewrite_runs": [
-          "「제노바를 봉인했다고 해도",
-          " 언제 다시 깨어날지 몰라요……」",
-          "「별의 상처는 아직 다 아물지 않았어요.",
-          " 별은 여전히 제노바를 경계하고 있죠」"
+          "「제노바를 봉인했다고 해도,",
+          " 언제 되살아날지 모르니까요……」",
+          "「별의 상처는 완전히 아물지 않았어요.",
+          " 별은 아직, 제노바를 경계하고 있죠」"
         ]
       },
       "parts": [
@@ -3850,7 +4931,7 @@
     },
     "036-D2-3": {
       "japanese": "「………\n そう言わないでくださいよ」",
-      "baseline": "「…………\n 그런 말 하지 말아요」",
+      "baseline": "「………\n 그런 말은 하지 말아요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3861,8 +4942,8 @@
         "japanese_hex": "DD D2 D2 D2 E7 3F 5D 69 FC 58 97 73 6D 25 4F 1F 55 6D 95 DE",
         "patched_hex": "DD D2 D2 D2 E7 3F 24 53 1B E4 26 A5 9B E4 26 7A FC 02 85 DE",
         "rewrite_runs": [
-          "「…………",
-          " 그런 말 하지 말아요」"
+          "「………",
+          " 그런 말은 하지 말아요」"
         ]
       },
       "parts": [
@@ -3878,7 +4959,7 @@
     },
     "037-D2-3": {
       "japanese": "「ワ、ワタシと……ア、アナタの\n とってもカワイイ娘なんですよ!」{NEW}\n「彼女のすくすくと育っていく姿を\n 残しておきたいと思いませんか?」",
-      "baseline": "「나, 나와…… 다, 당신의\n 이렇게 귀여운 딸이잖아요!」{NEW}\n「건강하게 자라는 모습을\n 남겨 두고 싶지 않아요?」",
+      "baseline": "「나, 나와……다, 당신의\n 정말 귀여운 딸이잖아요!」{NEW}\n「무럭무럭 자라는 모습을\n 남겨 두고 싶지 않아요?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3889,9 +4970,9 @@
         "japanese_hex": "DD 96 3D 96 5E 56 67 D2 D2 6A 3D 6A 72 5E 7B E7 3F 67 9D 65 85 4A 96 6C 6C FB 32 73 99 25 59 95 AE DE E8 DD FD 51 FA 9C 7B 59 4F 59 4F 67 FB A3 9D 65 6D 4F FD 81 9B E7 3F FC B0 57 65 71 4D 5F 6D 67 FC 8D 6D 7D 5B 99 4B AF DE",
         "patched_hex": "DD 28 3D 28 84 D2 D2 79 3D 00 77 7B E7 3F 96 26 E4 FB A2 FA 00 E4 FC 50 6C A8 22 85 AE DE E8 DD 7A 6C 13 E4 80 FA 9B 80 FA 9B E4 92 A8 28 31 E4 5E FC 66 8B E7 3F 2A FA 0F 49 1E E4 FA AF 79 1E E4 2B 14 A5 9B E4 7C 7A 85 AF DE",
         "rewrite_runs": [
-          "「나, 나와…… 다, 당신의",
-          " 이렇게 귀여운 딸이잖아요!」",
-          "「건강하게 자라는 모습을",
+          "「나, 나와……다, 당신의",
+          " 정말 귀여운 딸이잖아요!」",
+          "「무럭무럭 자라는 모습을",
           " 남겨 두고 싶지 않아요?」"
         ]
       },
@@ -3912,7 +4993,7 @@
     },
     "038-D2-3": {
       "japanese": "「そんなこと言っちゃダメです!\n ワタシが、アナタと{AERITH}を\n どんなことをしても守ります!!」",
-      "baseline": "「그런 말 하면 안 돼요!\n 내가 당신과 {AERITH}를\n 무슨 일이 있어도 지킬 테니까!」",
+      "baseline": "「그런 말 하면 안 돼요!\n 내가, 당신과 {AERITH}를\n 무슨 수를 써서든 지키겠어요!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3924,9 +5005,9 @@
         "patched_hex": "DD 24 51 E4 26 E4 A5 9B E4 26 7A 85 AE E7 3F 6F 13 3D 00 77 20 E4 ED 0D E7 3F 09 FA 8A E4 90 6C E4 91 09 45 E4 9B FE 62 32 79 AE AE DE",
         "rewrite_runs": [
           "「그런 말 하면 안 돼요!",
-          " 내가 당신과 ",
+          " 내가, 당신과 ",
           "를",
-          " 무슨 일이 있어도 지킬 테니까!」"
+          " 무슨 수를 써서든 지키겠어요!!」"
         ]
       },
       "parts": [
@@ -3946,7 +5027,7 @@
     },
     "039-D2-3": {
       "japanese": "「ア、アナタと{AERITH}は\n ワタシの宝なんです。\n 何があってもはなしません!!」",
-      "baseline": "「다, 당신과 {AERITH}는\n 내 보물이에요.\n 절대 놓지 않을 거예요!」",
+      "baseline": "「다, 당신과 {AERITH}는\n 내 보물이에요.\n 무슨 일이 있어도 놓지 않을 거예요!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3960,7 +5041,43 @@
           "「다, 당신과 ",
           "는",
           " 내 보물이에요.",
-          " 절대 놓지 않을 거예요!」"
+          " 무슨 일이 있어도 놓지 않을 거예요!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4659,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              183,
+              57
+            ],
+            "after": [
+              241,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4659,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              183,
+              57
+            ],
+            "after": [
+              241,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3980,7 +5097,7 @@
     },
     "040-D2-3": {
       "japanese": "「もう、いったいダレなんですか!?\n イイところで……」",
-      "baseline": "「아니, 대체 누구죠?!\n 좋던 참인데……」",
+      "baseline": "「정말, 대체 누구죠!?\n 한창 좋을 때……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -3991,8 +5108,8 @@
         "japanese_hex": "DD 85 69 3D 6D 9D 5F 6D 1E 8C 73 99 25 59 4B AE AF E7 3F 6C 6C 67 53 8F 25 D2 D2 DE",
         "patched_hex": "DD 96 26 3D 42 BD E4 FA 58 22 7F AE AF E7 3F 98 8A E4 4D 6E D2 D2 DE",
         "rewrite_runs": [
-          "「아니, 대체 누구죠?!",
-          " 좋던 참인데……」"
+          "「정말, 대체 누구죠!?",
+          " 한창 좋을 때……」"
         ]
       },
       "parts": [
@@ -4008,7 +5125,7 @@
     },
     "041-D2-3": {
       "japanese": "「!!! あわわ……」",
-      "baseline": "「!!! 어어……」",
+      "baseline": "「!!! 어버버……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4019,7 +5136,7 @@
         "japanese_hex": "DD AE AE AE 3F 6B 97 97 D2 D2 DE",
         "patched_hex": "DD AE AE AE E4 09 6C 57 D2 D2 DE",
         "rewrite_runs": [
-          "「!!! 어어……」"
+          "「!!! 어버버……」"
         ]
       },
       "parts": [
@@ -4089,7 +5206,7 @@
     },
     "044-D2-3": {
       "japanese": "「……新しいサンプル?\n まさか、{AERITH}を!?」",
-      "baseline": "「……새로운 표본?\n 설마 {AERITH}를?!」",
+      "baseline": "「……새로운 샘플?\n 설마, {AERITH}를!?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4100,9 +5217,9 @@
         "japanese_hex": "DD D2 D2 FB A8 57 6D 54 98 2D 8A AF E7 3F 7D 55 4B 3D ED 9B AE AF DE",
         "patched_hex": "DD D2 D2 FB 4B 8E FC AE E4 FB 4E 7D AF E7 3F FB 51 5A 3D ED 0D AE AF DE",
         "rewrite_runs": [
-          "「……새로운 표본?",
-          " 설마 ",
-          "를?!」"
+          "「……새로운 샘플?",
+          " 설마, ",
+          "를!?」"
         ]
       },
       "parts": [
@@ -4120,7 +5237,7 @@
     },
     "045-D2-3": {
       "japanese": "「くっ……私は神羅とは\n 手を切ったのだ」{NEW}\n「宝条くん、帰ってくれたまえ」",
-      "baseline": "「윽…… 난 신라와\n 인연을 끊었네」{NEW}\n「호조 군, 돌아가 주게」",
+      "baseline": "「큭……나는 신라와\n 연을 끊었네」{NEW}\n「호조 군, 돌아가 주게」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4131,8 +5248,8 @@
         "japanese_hex": "DD 4F 9D D2 D2 FC B5 41 FA 35 FA 62 67 41 E7 3F FA 72 9B FB E4 9D 5F 7B 1F DE E8 DD FB C9 FB CA 4F 99 3D FC 9C 9D 65 4F 8D 5F 7D 6F DE",
         "patched_hex": "DD 4E FB BC D2 D2 28 31 E4 77 A8 FB A9 E7 3F CB 8B E4 FE 4A 81 79 DE E8 DD AB C4 23 3D E5 7A 13 9A 1B DE",
         "rewrite_runs": [
-          "「윽…… 난 신라와",
-          " 인연을 끊었네」",
+          "「큭……나는 신라와",
+          " 연을 끊었네」",
           "「호조 군, 돌아가 주게」"
         ]
       },
@@ -4176,7 +5293,7 @@
     },
     "047-D2-3": {
       "japanese": "「だいじょうぶだイファルナ!\n ワタシは、こんなヤツらには負けない!」",
-      "baseline": "「괜찮아, 이파르나!\n 이런 녀석들에게 질 순 없어!」",
+      "baseline": "「괜찮아 이파르나!\n 나는, 이런 녀석들한테는 지지 않아!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4187,8 +5304,44 @@
         "japanese_hex": "DD 1F 6D 17 A3 69 05 1F 6C 44 A4 8A 72 AE E7 3F 96 5E 56 41 3D 53 99 73 90 62 87 75 41 FE 2E 51 73 6D AE DE",
         "patched_hex": "DD FA 21 FD 0E 7A 3D 6C 08 97 28 AE E7 3F 29 3D 6C 51 E4 2F 5B 4B 6E FC BF E4 9B 9B 7C 7A AE DE",
         "rewrite_runs": [
-          "「괜찮아, 이파르나!",
-          " 이런 녀석들에게 질 순 없어!」"
+          "「괜찮아 이파르나!",
+          " 나는, 이런 녀석들한테는 지지 않아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4995,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              225,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4995,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              225,
+              41
+            ],
+            "after": [
+              239,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4204,7 +5357,7 @@
     },
     "048-D2-3": {
       "japanese": "「イファルナ!\n {AERITH}をつれて逃げるんだ!!」",
-      "baseline": "「이파르나!\n {AERITH}를 데리고 도망쳐!」",
+      "baseline": "「이파르나!\n {AERITH}를 데리고 도망쳐!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4217,7 +5370,7 @@
         "rewrite_runs": [
           "「이파르나!",
           " ",
-          "를 데리고 도망쳐!」"
+          "를 데리고 도망쳐!!」"
         ],
         "references": [
           {
@@ -4246,7 +5399,7 @@
     },
     "049-D2-3": {
       "japanese": "「あなた、またビデオ?\n この前とったばかりじゃないの!」",
-      "baseline": "「여보, 또 찍는 거야?\n 얼마 전에도 찍었잖아!」",
+      "baseline": "「여보, 또 비디오 찍어?\n 찍은 지 얼마 안 됐잖아!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4257,8 +5410,8 @@
         "japanese_hex": "DD 6B 73 5F 3D 7D 5F 02 24 70 AF E7 3F 53 7B FA 83 67 9D 5F 01 4B 89 17 9F 73 6D 7B AE DE",
         "patched_hex": "DD 00 77 3D FA 8E E4 43 FA 97 83 FB A2 85 AF E7 3F 90 95 6E E4 FD 9E 1E E4 29 E4 A7 8E E4 9C FC A9 E4 FB C8 7A 85 AE DE",
         "rewrite_runs": [
-          "「여보, 또 찍는 거야?",
-          " 얼마 전에도 찍었잖아!」"
+          "「여보, 또 비디오 찍어?",
+          " 찍은 지 얼마 안 됐잖아!」"
         ]
       },
       "parts": [
@@ -4274,7 +5427,7 @@
     },
     "050-D2-3": {
       "japanese": "「そんなにカワイがってばかりじゃ\n 強い子に育たないかもしれない……」",
-      "baseline": "「그렇게 예뻐하기만 하면\n 씩씩하게 못 자랄지도 몰라……」",
+      "baseline": "「그렇게 예뻐하기만 하면\n 씩씩한 아이로 자라지 못할지도 몰라……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4286,7 +5439,43 @@
         "patched_hex": "DD 24 53 1B E4 FA 29 82 FB B7 5C E4 01 FB 50 E4 BA A6 E4 7A 6C 8E E7 3F 92 A8 9B E4 7C 8B 9B 45 E4 FB 0B A8 85 D2 D2 DE",
         "rewrite_runs": [
           "「그렇게 예뻐하기만 하면",
-          " 씩씩하게 못 자랄지도 몰라……」"
+          " 씩씩한 아이로 자라지 못할지도 몰라……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5578,
+            "id": 0,
+            "before": [
+              190,
+              160,
+              246,
+              41
+            ],
+            "after": [
+              261,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5578,
+            "id": 0,
+            "before": [
+              190,
+              160,
+              246,
+              41
+            ],
+            "after": [
+              261,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4302,7 +5491,7 @@
     },
     "051-D2-3": {
       "japanese": "「{AERITH}は、普通の子とは違うんだから\n これから、どんな人生が待っているか……」",
-      "baseline": "「{AERITH}는 보통 아이들과 다르잖아.\n 앞으로 어떤 삶이 기다리고 있을지……」",
+      "baseline": "「{AERITH}는, 보통 아이와는 다르니까\n 앞으로, 어떤 인생이 기다리고 있을지……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4314,8 +5503,8 @@
         "patched_hex": "DD ED 31 3D 67 FC 69 E4 7A 6C 84 31 E4 79 97 32 27 E7 3F 9B 25 69 D9 3D 09 FA 8A E4 FD 6B 6C E4 71 79 88 1E E4 91 8B 9B D2 D2 DE",
         "rewrite_runs": [
           "「",
-          "는 보통 아이들과 다르잖아.",
-          " 앞으로 어떤 삶이 기다리고 있을지……」"
+          "는, 보통 아이와는 다르니까",
+          " 앞으로, 어떤 인생이 기다리고 있을지……」"
         ]
       },
       "parts": [
@@ -4333,7 +5522,7 @@
     },
     "052-D2-3": {
       "japanese": "「あなた……\n わたし、今とっても幸せよ」{NEW}\n「あなたに会わなければ\n わたし……」",
-      "baseline": "「여보……\n 나 지금 정말 행복해」{NEW}\n「당신을 만나지 못했다면\n 난……」",
+      "baseline": "「여보……\n 나, 지금 정말 행복해」{NEW}\n「당신을 만나지 못했다면\n 난……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4345,7 +5534,7 @@
         "patched_hex": "DD 00 77 D2 D2 E7 3F 94 3D 9B 25 E4 96 26 E4 2E FB 30 01 85 DE E8 DD 00 77 8B E4 5C 28 9B E4 7C 7E 55 A8 59 E7 3F 95 D2 D2 DE",
         "rewrite_runs": [
           "「여보……",
-          " 나 지금 정말 행복해」",
+          " 나, 지금 정말 행복해」",
           "「당신을 만나지 못했다면",
           " 난……」"
         ]
@@ -4395,7 +5584,7 @@
     },
     "054-D2-3": {
       "japanese": "「は〜い、いますぐ!!」",
-      "baseline": "「네, 바로 나가요!」",
+      "baseline": "「네~, 바로 나가요!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4406,7 +5595,7 @@
         "japanese_hex": "DD 41 D1 6D 3D 6D 7D 59 0F AE AE DE",
         "patched_hex": "DD AA D1 6E 3D 9B 25 E4 13 85 AE AE DE",
         "rewrite_runs": [
-          "「네, 바로 나가요!」"
+          "「네~, 바로 나가요!!」"
         ]
       },
       "parts": [
@@ -4470,7 +5659,7 @@
     },
     "057-D2-3": {
       "japanese": "「おねがい{AERITH}は、関係ないわ!\n わたしさえいれば、いいんでしょ?」",
-      "baseline": "「제발, {AERITH}는 상관없어!\n 나만 있으면 되잖아?」",
+      "baseline": "「제발 {AERITH}는, 관계없어!\n 나만 있으면, 되는 거잖아?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4481,9 +5670,9 @@
         "japanese_hex": "DD 71 79 0B 6D ED 41 3D FC B7 FC C0 73 6D 97 AE E7 3F 97 5F 57 55 6F 6D 8D 01 3D 6D 6D 99 25 57 A3 AF DE",
         "patched_hex": "DD 69 FC 56 01 85 3D ED 31 E4 21 FA 17 30 09 85 AE E7 3F 94 5C E4 91 0B 59 3D 47 FB C8 7A 85 AF DE",
         "rewrite_runs": [
-          "「제발, ",
-          "는 상관없어!",
-          " 나만 있으면 되잖아?」"
+          "「제발 ",
+          "는, 관계없어!",
+          " 나만 있으면, 되는 거잖아?」"
         ]
       },
       "parts": [
@@ -4501,7 +5690,7 @@
     },
     "058-D2-3": {
       "japanese": "「キャー\n あなた〜!!」",
-      "baseline": "「안 돼!\n 여보!」",
+      "baseline": "「꺄ー\n 여보~!!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4512,8 +5701,8 @@
         "japanese_hex": "DD 4C 9E D0 E7 3F 6B 73 5F D1 AE AE DE",
         "patched_hex": "DD FC 16 FB 80 D0 E7 3F 82 67 D1 AE AE DE",
         "rewrite_runs": [
-          "「안 돼!",
-          " 여보!」"
+          "「꺄ー",
+          " 여보~!!」"
         ]
       },
       "parts": [
@@ -4529,7 +5718,7 @@
     },
     "059-D2-3": {
       "japanese": "「クックックッ……探しましたよ\n イファルナ……いや、セトラ!」{NEW}\n「それから、本当に久しぶりですね\n ガスト博士!」",
-      "baseline": "「크크크…… 찾아다녔습니다.\n 이파르나…… 아니, 세트라!」{NEW}\n「그리고 정말 오랜만입니다.\n 가스트 박사님!」",
+      "baseline": "「크크크……찾아다녔습니다\n 이파르나……아니, 세트라!」{NEW}\n「그리고, 정말 오랜만이군요\n 가스트 박사님!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4540,9 +5729,9 @@
         "japanese_hex": "DD 4E 9C 4E 9C 4E 9C D2 D2 FD 03 57 7D 57 5F 95 E7 3F 6C 44 A4 8A 72 D2 D2 6D 91 3D 5A 66 86 AE DE E8 DD 5D 8D 4B 87 3D FB AA FB 95 75 FC 22 57 05 89 25 59 79 E7 3F 0A 58 66 FE 29 FC B4 AE DE",
         "patched_hex": "DD FD AB FD AB FD AB D2 D2 FC 1B 7E 79 1E E7 3F 6C 08 97 28 D2 D2 7A 32 3D 72 66 A8 AE DE E8 DD 24 88 1E 3D 96 26 E4 83 FA 71 5C 6C 23 85 3E E7 3F 13 58 66 E4 FB 19 6D AE DE",
         "rewrite_runs": [
-          "「크크크…… 찾아다녔습니다.",
-          " 이파르나…… 아니, 세트라!」",
-          "「그리고 정말 오랜만입니다.",
+          "「크크크……찾아다녔습니다",
+          " 이파르나……아니, 세트라!」",
+          "「그리고, 정말 오랜만이군요",
           " 가스트 박사님!」"
         ],
         "references": [
@@ -4592,7 +5781,7 @@
     },
     "060-D2-3": {
       "japanese": "「いやぁ、骨をおりました。\n あなたたちが、ここにいることぐらい\n とうにわかってたんですよ」",
-      "baseline": "「아이고, 애 좀 먹었죠.\n 두 분이 여기 계시다는 건\n 진작에 알았습니다만」",
+      "baseline": "「이야, 애를 좀 먹었습니다.\n 당신들이, 여기에 있다는 것쯤은\n 진작에 알고 있었지요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4603,9 +5792,45 @@
         "japanese_hex": "DD 6D 91 A5 3D FC 57 9B 71 89 7D 57 5F 3E E7 3F 6B 73 5F 5F 61 0B 3D 53 53 75 6D 8B 53 67 0F 87 6D E7 3F 67 69 75 97 4B 9D 65 5F 99 25 59 95 DE",
         "patched_hex": "DD 96 26 3D 1E 2B 0E FC 66 32 79 3E E7 3F 00 77 4B 6C 3D 82 71 6E E4 91 31 E4 1F E4 96 BE E7 3F FB A2 95 6E E4 E1 7E 9B 5C DE",
         "rewrite_runs": [
-          "「아이고, 애 좀 먹었죠.",
-          " 두 분이 여기 계시다는 건",
-          " 진작에 알았습니다만」"
+          "「이야, 애를 좀 먹었습니다.",
+          " 당신들이, 여기에 있다는 것쯤은",
+          " 진작에 알고 있었지요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5992,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              201,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5992,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              201,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4623,7 +5848,7 @@
     },
     "061-D2-3": {
       "japanese": "「でもね……2年間待ちました。\n 私は新しいサンプルが\n ほしかったんですよ……クックックッ」",
-      "baseline": "「하지만…… 2년을 기다렸어요.\n 새로운 표본이\n 필요했거든요…… 크크크」",
+      "baseline": "「하지만 말이죠……2년을 기다렸습니다.\n 저는 새로운 샘플이\n 갖고 싶었거든요……크크크」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4634,9 +5859,45 @@
         "japanese_hex": "DD 25 85 79 D2 D2 35 FC AC FB 1D FC AD 61 7D 57 5F 3E E7 3F FC B5 41 FB A8 57 6D 54 98 2D 8A 0B E7 3F 49 57 4B 9D 5F 99 25 59 95 D2 D2 4E 9C 4E 9C 4E 9C DE",
         "patched_hex": "DD A5 9B 5C D2 D2 35 FA 50 15 E4 71 79 FA A7 FC 66 32 79 3E E7 3F 28 31 E4 FB 4B 8E FC AE E4 FB 4E 7D 6C E7 3F FC C6 1E E4 FA AF 81 18 4A 85 D2 D2 FD AB FD AB FD AB DE",
         "rewrite_runs": [
-          "「하지만…… 2년을 기다렸어요.",
-          " 새로운 표본이",
-          " 필요했거든요…… 크크크」"
+          "「하지만 말이죠……2년을 기다렸습니다.",
+          " 저는 새로운 샘플이",
+          " 갖고 싶었거든요……크크크」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6014,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              243,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6014,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              243,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4654,7 +5915,7 @@
     },
     "062-D2-3": {
       "japanese": "「ほう、{AERITH}ちゃんですか?\n いい名前だ……クックックッ」",
-      "baseline": "「호오, {AERITH}라고요?\n 좋은 이름이군…… 크크크」",
+      "baseline": "「호오, {AERITH}라고요?\n 좋은 이름이군……크크크」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4667,7 +5928,7 @@
         "rewrite_runs": [
           "「호오, ",
           "라고요?",
-          " 좋은 이름이군…… 크크크」"
+          " 좋은 이름이군……크크크」"
         ]
       },
       "parts": [
@@ -4685,7 +5946,7 @@
     },
     "063-D2-3": {
       "japanese": "「私の実験には\n あなたたち、みんなが必要なんですよ」",
-      "baseline": "「제 실험에는\n 여러분 모두가 필요하답니다」",
+      "baseline": "「제 실험에는\n 당신들, 모두가 필요하거든요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4697,7 +5958,7 @@
         "patched_hex": "DD 28 7B E4 78 FC 96 6E 31 E7 3F 00 77 4B 3D 5E 49 13 E4 FC 8A 85 FC 8E 32 79 DE",
         "rewrite_runs": [
           "「제 실험에는",
-          " 여러분 모두가 필요하답니다」"
+          " 당신들, 모두가 필요하거든요」"
         ]
       },
       "parts": [
@@ -4713,7 +5974,7 @@
     },
     "065-D2-3": {
       "japanese": "「ムダな抵抗はしないで下さいよ。\n 大事なサンプルに\n 傷をつけたくないですからね」",
-      "baseline": "「쓸데없는 저항은 하지 마시죠.\n 귀중한 표본에\n 상처를 내고 싶진 않거든요」",
+      "baseline": "「쓸데없는 저항은 하지 마세요.\n 귀중한 샘플에\n 상처를 입히고 싶지는 않거든요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4724,9 +5985,45 @@
         "japanese_hex": "DD 80 1E 73 FE AD FE 04 41 57 73 6D 25 FB 08 55 6D 95 3E E7 3F FA 09 FB 2D 73 54 98 2D 8A 75 E7 3F FD 91 9B 63 51 5F 4F 73 6D 25 59 4B 87 79 DE",
         "patched_hex": "DD FB 7D 44 30 31 E4 94 FC 90 8A E4 24 5C 49 B0 99 3E E7 3F 73 FA C4 A6 E4 FB 4E 7D 6E E7 3F 0A FC 20 E4 FB C2 AD 1E E4 FA AF 9B E4 7C 0B 32 27 DE",
         "rewrite_runs": [
-          "「쓸데없는 저항은 하지 마시죠.",
-          " 귀중한 표본에",
-          " 상처를 내고 싶진 않거든요」"
+          "「쓸데없는 저항은 하지 마세요.",
+          " 귀중한 샘플에",
+          " 상처를 입히고 싶지는 않거든요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6120,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              200,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6120,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              200,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4772,7 +6069,7 @@
     },
     "067-D2-3": {
       "japanese": "「ていねいに運ぶんだぞ!!\n クックックッ……」",
-      "baseline": "「조심해서 옮겨라!\n 크크크……」",
+      "baseline": "「조심해서 옮겨라!!\n 크크크……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4783,7 +6080,7 @@
         "japanese_hex": "DD 65 6D 79 6D 75 FC 0D 05 99 1F 1D AE AE E7 3F 4E 9C 4E 9C 4E 9C D2 D2 DE",
         "patched_hex": "DD 96 FA C4 A5 1B E4 5E FB 57 A8 AE AE E7 3F FD AB FD AB FD AB D2 D2 DE",
         "rewrite_runs": [
-          "「조심해서 옮겨라!",
+          "「조심해서 옮겨라!!",
           " 크크크……」"
         ]
       },
@@ -4800,7 +6097,7 @@
     },
     "068-D2-3": {
       "japanese": "「な、なにをするんだ博士!?」",
-      "baseline": "「박사님, 무슨 짓이죠?!」",
+      "baseline": "「뭐, 뭘 하는 겁니까 박사님!?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4811,7 +6108,43 @@
         "japanese_hex": "DD 73 3D 73 75 9B 59 8B 99 1F FE 29 FC B4 AE AF DE",
         "patched_hex": "DD 80 3D 80 FB 6D E4 FC 0E 8B 3D FB 19 6D AE AF DE",
         "rewrite_runs": [
-          "「박사님, 무슨 짓이죠?!」"
+          "「뭐, 뭘 하는 겁니까 박사님!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3668,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              179,
+              25
+            ],
+            "after": [
+              196,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3668,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              179,
+              25
+            ],
+            "after": [
+              196,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4825,7 +6158,7 @@
     },
     "069-D2-3": {
       "japanese": "「まあいい……\n 子供を忘れるんじゃないぞ!」",
-      "baseline": "「뭐, 됐어……\n 아이도 잊지 말고 데려가!」",
+      "baseline": "「뭐 됐다……\n 아이도 잊지 마라!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4836,8 +6169,8 @@
         "japanese_hex": "DD 7D 6B 6D 6D D2 D2 E7 3F FB 0D FB 0E 9B FC 08 8D 8B 99 17 9F 73 6D 1D AE DE",
         "patched_hex": "DD 61 3D 98 7A D2 D2 E7 3F 7A 6C 0D E4 FB C5 9B E4 5A A8 AE DE",
         "rewrite_runs": [
-          "「뭐, 됐어……",
-          " 아이도 잊지 말고 데려가!」"
+          "「뭐 됐다……",
+          " 아이도 잊지 마라!」"
         ]
       },
       "parts": [
@@ -4853,7 +6186,7 @@
     },
     "070-D2-3": {
       "japanese": "「ほう、ビデオか?\n 古代種…ウェポン!?」{NEW}\n「クックックッ……宝の山だな!\n ありがとう博士……クックックッ」",
-      "baseline": "「호오, 영상인가?\n 고대종…… 웨폰?!」{NEW}\n「크크크…… 보물 창고군!\n 감사해요, 박사님…… 크크크」",
+      "baseline": "「호오, 비디오인가?\n 고대종…웨폰!?」{NEW}\n「크크크……노다지로군!\n 감사합니다 박사님……크크크」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4864,10 +6197,46 @@
         "japanese_hex": "DD 49 69 3D 02 24 70 4B AF E7 3F FB 2E FB 2F FB 30 D2 68 AA 31 98 AE AF DE E8 DD 4E 9C 4E 9C 4E 9C D2 D2 FB C9 7B FA 56 1F 73 AE E7 3F 6B 89 0B 67 69 FE 29 FC B4 D2 D2 4E 9C 4E 9C 4E 9C DE",
         "patched_hex": "DD AB 83 3D 43 FA 97 83 8F 13 AF E7 3F 1E 42 CC D2 FB B9 FC 80 AE AF DE E8 DD FD AB FD AB FD AB D2 D2 67 FB 10 7B E4 FB 48 6C 23 AE E7 3F 1E FA A2 23 3D FB 19 6D D2 D2 FD AB FD AB FD AB DE",
         "rewrite_runs": [
-          "「호오, 영상인가?",
-          " 고대종…… 웨폰?!」",
-          "「크크크…… 보물 창고군!",
-          " 감사해요, 박사님…… 크크크」"
+          "「호오, 비디오인가?",
+          " 고대종…웨폰!?」",
+          "「크크크……노다지로군!",
+          " 감사합니다 박사님……크크크」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3739,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              196,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3739,
+            "id": 0,
+            "before": [
+              100,
+              100,
+              196,
+              41
+            ],
+            "after": [
+              200,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4887,7 +6256,7 @@
     },
     "071-D2-3": {
       "japanese": "「ガスト博士、わかってくれますよね。\n この星の運命を\n 変えることができるんですよ!」",
-      "baseline": "「가스트 박사님, 아시겠습니까?\n 이 별의 운명을\n 바꿀 수 있단 말입니다!」",
+      "baseline": "「가스트 박사님, 이해해 주시겠죠.\n 이 별의 운명을\n 바꿀 수 있단 말입니다!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4898,7 +6267,7 @@
         "japanese_hex": "DD 0A 58 66 FE 29 FC B4 3D 97 4B 9D 65 4F 8D 7D 59 95 79 3E E7 3F 53 7B FA 3F 7B FC 0D FA 42 9B E7 3F FA 7A 6F 8B 53 67 0B 25 4D 8B 99 25 59 95 AE DE",
         "patched_hex": "DD 13 58 66 E4 FB 19 6D 3D E1 7A 9A 1D 9B 85 3E E7 3F 6C E4 06 7B E4 FC AE FB 08 8B E7 3F A7 FA 3B E4 BB E4 91 79 1E 85 AE DE",
         "rewrite_runs": [
-          "「가스트 박사님, 아시겠습니까?",
+          "「가스트 박사님, 이해해 주시겠죠.",
           " 이 별의 운명을",
           " 바꿀 수 있단 말입니다!」"
         ],
@@ -4911,6 +6280,42 @@
             ],
             "matching_phrase": "가스트 박사",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 6101,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              208,
+              57
+            ],
+            "after": [
+              210,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6101,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              208,
+              57
+            ],
+            "after": [
+              210,
+              57
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -4929,7 +6334,7 @@
     },
     "072-D2-3": {
       "japanese": "「あっ、ビデオをとろうと\n 思っているんですよ」{NEW}\n「でも、なんだかビデオの\n 調子が悪くて……」",
-      "baseline": "「아, 영상을 하나\n 찍으려고요」{NEW}\n「그런데 카메라가\n 좀 이상해서요……」",
+      "baseline": "「아, 비디오를 찍으려고\n 하는데요」{NEW}\n「그런데, 어쩐지 비디오가\n 좀 이상해서……」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4940,10 +6345,46 @@
         "japanese_hex": "DD 6B 9D 3D 02 24 70 9B 67 8F 69 67 E7 3F FC 8D 9D 65 6D 8B 99 25 59 95 DE E8 DD 25 85 3D 73 99 1F 4B 02 24 70 7B E7 3F FD 05 FB 0D 0B FC 8F 4F 65 D2 D2 DE",
         "patched_hex": "DD 7A 3D 43 FA 97 83 0D E4 FD 9E 0B 70 1E E7 3F 2B 14 A5 1E E4 91 09 85 DE E8 DD A5 9B 5C 3D FD 85 9B E4 0A FC 5B 13 E4 E7 3F 28 FB 46 54 D2 D2 DE",
         "rewrite_runs": [
-          "「아, 영상을 하나",
-          " 찍으려고요」",
-          "「그런데 카메라가",
-          " 좀 이상해서요……」"
+          "「아, 비디오를 찍으려고",
+          " 하는데요」",
+          "「그런데, 어쩐지 비디오가",
+          " 좀 이상해서……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3344,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              152,
+              41
+            ],
+            "after": [
+              160,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3344,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              152,
+              41
+            ],
+            "after": [
+              160,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4963,7 +6404,7 @@
     },
     "073-D2-3": {
       "japanese": "「いえ、そんなことではないです。\n カワイイわが子をとるんですよ」",
-      "baseline": "「아뇨, 그런 게 아니에요.\n 우리 예쁜 아이를 찍으려고요」",
+      "baseline": "「아니요, 그런 건 아니에요.\n 귀여운 우리 아이를 찍는 거예요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -4974,8 +6415,44 @@
         "japanese_hex": "DD 6D 6F 3D 5D 99 73 53 67 25 41 73 6D 25 59 3E E7 3F 4A 96 6C 6C 97 0B FB 0D 9B 67 8B 99 25 59 95 DE",
         "patched_hex": "DD 7A FD 30 3D 24 51 E4 1B E4 7A 32 6E 85 3E E7 3F FB A2 FA 00 E4 68 88 E4 7A 6C 0D E4 FD 9E 0B 70 1E 85 DE",
         "rewrite_runs": [
-          "「아뇨, 그런 게 아니에요.",
-          " 우리 예쁜 아이를 찍으려고요」"
+          "「아니요, 그런 건 아니에요.",
+          " 귀여운 우리 아이를 찍는 거예요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3370,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              190,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3370,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              190,
+              41
+            ],
+            "after": [
+              211,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -4991,7 +6468,7 @@
     },
     "074-D2-3": {
       "japanese": "「ワタシはもう決めてますよ!\n 女の子だったら{AERITH}\n これしかありません!」",
-      "baseline": "「난 벌써 정해 뒀어요!\n 여자아이면 {AERITH}\n 이 이름밖에 없어요!」",
+      "baseline": "「난 벌써 정해 뒀어요!\n 여자아이라면 {AERITH}\n 이 이름밖에 없죠!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5003,8 +6480,8 @@
         "patched_hex": "DD 29 E4 FB 26 FB 78 E4 FA 13 96 0E 09 85 AE E7 3F 82 92 7A 6C A8 59 E4 ED 3D E7 3F 6C 1F E4 FB 1A FB 98 E4 30 09 85 AE DE",
         "rewrite_runs": [
           "「난 벌써 정해 뒀어요!",
-          " 여자아이면 ",
-          " 이 이름밖에 없어요!」"
+          " 여자아이라면 ",
+          " 이 이름밖에 없죠!」"
         ],
         "japanese_layout": true
       },
@@ -5023,7 +6500,7 @@
     },
     "075-D2-3": {
       "japanese": "「でしょ!?\n あっ、ビデオのテープがっ…………」",
-      "baseline": "「그렇죠?!\n 아, 비디오테이프가…………」",
+      "baseline": "「그렇죠!?\n 앗, 비디오테이프가…………」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5034,8 +6511,8 @@
         "japanese_hex": "DD 25 57 A3 AE AF E7 3F 6B 9D 3D 02 24 70 7B 64 D0 2D 0B 9D D2 D2 D2 D2 DE",
         "patched_hex": "DD 24 53 99 AE AF E7 3F 7A 3D 43 FA 97 83 E4 A3 6C A4 13 E4 D2 D2 D2 D2 DE",
         "rewrite_runs": [
-          "「그렇죠?!",
-          " 아, 비디오테이프가…………」"
+          "「그렇죠!?",
+          " 앗, 비디오테이프가…………」"
         ]
       },
       "parts": [
@@ -5051,7 +6528,7 @@
     },
     "076-D2-3": {
       "japanese": "「この、眠っている顔が\n また、とてもカワイイ〜んです」",
-      "baseline": "「이렇게 잠든 얼굴이\n 또 어찌나 귀여운지요」",
+      "baseline": "「이, 잠든 얼굴이\n 또, 얼마나 귀여~운지요」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5062,8 +6539,8 @@
         "japanese_hex": "DD 53 7B 3D FB 37 9D 65 6D 8B FC D0 0B E7 3F 7D 5F 3D 67 65 85 4A 96 6C 6C D1 99 25 59 DE",
         "patched_hex": "DD 6C 3D FB CA 92 1E E4 91 31 E4 FB 92 FA 26 6C E7 3F FA 8E 79 B0 3D FC 8D FC 25 E4 FB A2 D1 FA 00 E4 18 FB A2 85 DE",
         "rewrite_runs": [
-          "「이렇게 잠든 얼굴이",
-          " 또 어찌나 귀여운지요」"
+          "「이, 잠든 얼굴이",
+          " 또, 얼마나 귀여~운지요」"
         ]
       },
       "parts": [
@@ -5079,7 +6556,7 @@
     },
     "077-D2-3": {
       "japanese": "「博士……いえ、あなた\n 何をしてるの?」",
-      "baseline": "「박사님…… 여보.\n 뭐 해?」",
+      "baseline": "「박사님……아니, 여보\n 뭘 하고 있어?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5090,8 +6567,8 @@
         "japanese_hex": "DD FE 29 FC B4 D2 D2 6D 6F 3D 6B 73 5F E7 3F FB 27 9B 57 65 8B 7B AF DE",
         "patched_hex": "DD FB 19 6D D2 D2 7A 32 3D 82 67 E7 3F 61 A5 31 E4 18 FB A2 85 AF DE",
         "rewrite_runs": [
-          "「박사님…… 여보.",
-          " 뭐 해?」"
+          "「박사님……아니, 여보",
+          " 뭘 하고 있어?」"
         ]
       },
       "parts": [
@@ -5107,7 +6584,7 @@
     },
     "078-D2-3": {
       "japanese": "「何をとるの?\n まだ、話していないことが\n あったかしら?」",
-      "baseline": "「뭘 찍으려고?\n 아직 이야기 안 한 게\n 더 있었나?」",
+      "baseline": "「뭘 찍으려고?\n 아직, 이야기 안 한 게\n 더 있었나?」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5119,7 +6596,7 @@
         "patched_hex": "DD FB 12 E4 FD 9E 31 E4 18 FB A2 85 AF E7 3F 7A 9C 3D 26 A5 9B E4 7C 8A E4 1B E7 3F 91 81 28 85 AF DE",
         "rewrite_runs": [
           "「뭘 찍으려고?",
-          " 아직 이야기 안 한 게",
+          " 아직, 이야기 안 한 게",
           " 더 있었나?」"
         ]
       },
@@ -5138,7 +6615,7 @@
     },
     "079-D2-3": {
       "japanese": "「もう、それならビデオより先に\n この子の名前を決めなくちゃ!」",
-      "baseline": "「그럼 찍기 전에\n 이 아이 이름부터 지어야지!」",
+      "baseline": "「정말, 그러면 비디오를 찍기 전에\n 이 아이 이름부터 정해야지!」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5149,8 +6626,44 @@
         "japanese_hex": "DD 85 69 3D 5D 8D 73 87 02 24 70 95 89 FB 0B 75 E7 3F 53 7B FB 0D 7B FB DD FA 83 9B FA 7F 83 73 4F 61 9F AE DE",
         "patched_hex": "DD 96 26 3D 24 53 79 59 E4 43 FA 97 83 67 79 E4 FA D0 94 E7 3F 6C E4 7A 6C 7B E4 6C FA BA 8B E4 9B 09 FC 02 7F 99 AE DE",
         "rewrite_runs": [
-          "「그럼 찍기 전에",
-          " 이 아이 이름부터 지어야지!」"
+          "「정말, 그러면 비디오를 찍기 전에",
+          " 이 아이 이름부터 정해야지!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3399,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              203,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3399,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              203,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -5166,7 +6679,7 @@
     },
     "080-D2-3": {
       "japanese": "「もう、勝手な人ね……\n でも、{AERITH}ってイイ名前ね!」{NEW}\n「ウフフ……あなたのカタイ頭で\n 考えたにしては上出来じゃないかしら」",
-      "baseline": "「정말, 자기 마음대로라니까……\n 그래도 {AERITH}, 좋은 이름이야!」{NEW}\n「후후…… 당신의 딱딱한 머리로\n 생각해 낸 것치곤 아주 잘 지었네」",
+      "baseline": "「정말, 제멋대로라니까……\n 그래도, {AERITH}라니 좋은 이름이네!」{NEW}\n「후후……당신의 고지식한 머리로\n 생각해 낸 것치고는 제법 잘 지었는걸」",
       "seed": {
         "field": "SNMAYOR.DAT",
         "discs": [
@@ -5177,11 +6690,47 @@
         "japanese_hex": "DD 85 69 3D FC 31 FA 72 73 FB 91 79 D2 D2 E7 3F 25 85 3D ED 9D 65 6C 6C FB DD FA 83 79 AE DE E8 DD 68 44 44 D2 D2 6B 73 5F 7B 4A 5E 6C FB BC 25 E7 3F FC 91 6F 5F 75 57 65 41 FB 2B FA 6F FC 87 17 9F 73 6D 4B 57 87 DE",
         "patched_hex": "DD 96 26 3D 56 FD 00 42 8E 8F E4 6D A1 D2 D2 E7 3F 24 53 9B 5C 3D ED 31 E4 98 8A E4 6C FA BA 6C AA 85 AE DE E8 DD 68 FC A9 FC A9 D2 D2 00 77 7B E4 FD 3F FD 3F A6 E4 FA CE 88 8E E7 3F 2B 14 A6 E4 1F 9E FA 19 E4 98 AA 85 DE",
         "rewrite_runs": [
-          "「정말, 자기 마음대로라니까……",
-          " 그래도 ",
-          ", 좋은 이름이야!」",
-          "「후후…… 당신의 딱딱한 머리로",
-          " 생각해 낸 것치곤 아주 잘 지었네」"
+          "「정말, 제멋대로라니까……",
+          " 그래도, ",
+          "라니 좋은 이름이네!」",
+          "「후후……당신의 고지식한 머리로",
+          " 생각해 낸 것치고는 제법 잘 지었는걸」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3428,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              249,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3428,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              249,
+              41
+            ],
+            "after": [
+              276,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [

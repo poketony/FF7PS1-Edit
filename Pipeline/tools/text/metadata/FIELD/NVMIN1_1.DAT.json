@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "小さな姉弟がいた家",
-      "baseline": "어린 오누이가 살던 집   ",
+      "baseline": "어린 남매가 살던 집",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FB 7E 55 73 FD 77 FE 95 0B 6D 5F FC 18",
-        "patched_hex": "09 0C E4 83 FA 58 6C 13 E4 FB 49 75 E4 FC 0D E4 E4 E4"
+        "patched_hex": "09 0C E4 83 FA 58 6C 13 E4 FB 49 75 E4 FC 0D E4 E4 E4",
+        "rewrite_runs": [
+          "어린 남매가 살던 집"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「……ああ、神羅の方ですね。\n ごくろうさまです」",
-      "baseline": "「……아아,신라의 분이시군요.\n 수고많으십니다」",
+      "baseline": "「……아, 신라에서 오신 분이군요.\n 수고 많으세요」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 1,
@@ -37,7 +40,64 @@
           3
         ],
         "japanese_hex": "DD D2 D2 6B 6B 3D FA 35 FA 62 7B FA 7D 25 59 79 3E E7 3F 13 4F 8F 69 55 7D 25 59 DE",
-        "patched_hex": "DD D2 D2 7A 7A 3D 77 A8 7B E4 89 6C B0 23 85 3E E7 3F BB 1E FA C3 0B FB 74 32 79 DE"
+        "patched_hex": "DD D2 D2 7A 7A 3D 77 A8 7B E4 89 6C B0 23 85 3E E7 3F BB 1E FA C3 0B FB 74 32 79 DE",
+        "rewrite_runs": [
+          "「……아, 신라에서 오신 분이군요.",
+          " 수고 많으세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2326,
+            "id": 1,
+            "before": [
+              111,
+              150,
+              190,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2326,
+            "id": 1,
+            "before": [
+              111,
+              150,
+              190,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2326,
+            "id": 1,
+            "before": [
+              111,
+              150,
+              190,
+              41
+            ],
+            "after": [
+              210,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -47,12 +107,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「あら、ごめんなさい!\n {CLOUD}くんだったのね。\n 気づかなくって」",
-      "baseline": "「어머,미안해!\n {CLOUD}였구나.\n 못 알아봤어」",
+      "baseline": "「어머, 미안해!\n {CLOUD}였구나.\n 몰라봤네」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 3,
@@ -62,7 +122,13 @@
           3
         ],
         "japanese_hex": "DD 6B 87 3D 13 83 99 73 55 6D AE E7 3F EA 4F 99 1F 9D 5F 7B 79 3E E7 3F FA 3A 23 4B 73 4F 9D 65 DE",
-        "patched_hex": "DD 09 FA CE 3D 62 8D 01 AE E7 3F EA FB 9F 22 28 3E E7 3F FB 0D E4 E1 7A FD 53 09 DE"
+        "patched_hex": "DD 09 FA CE 3D 62 8D 01 AE E7 3F EA FB 9F 22 28 3E E7 3F FB 0D E4 E1 7A FD 53 09 DE",
+        "rewrite_runs": [
+          "「어머, 미안해!",
+          " ",
+          "였구나.",
+          " 몰라봤네」"
+        ]
       },
       "parts": [
         "",
@@ -76,12 +142,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「しんら〜?」",
-      "baseline": "「신라〜?」",
+      "baseline": "「신라~?」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 4,
@@ -91,7 +157,10 @@
           3
         ],
         "japanese_hex": "DD 57 99 87 D1 AF DE",
-        "patched_hex": "DD 77 A8 D1 AF DE"
+        "patched_hex": "DD 77 A8 D1 AF DE",
+        "rewrite_runs": [
+          "「신라~?」"
+        ]
       },
       "parts": [
         "",
@@ -99,12 +168,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「ちんら〜?」",
-      "baseline": "「친라〜?」",
+      "baseline": "「친라~?」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 5,
@@ -114,7 +183,10 @@
           3
         ],
         "japanese_hex": "DD 61 99 87 D1 AF DE",
-        "patched_hex": "DD FC 39 A8 D1 AF DE"
+        "patched_hex": "DD FC 39 A8 D1 AF DE",
+        "rewrite_runs": [
+          "「친라~?」"
+        ]
       },
       "parts": [
         "",
@@ -122,12 +194,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「ソルジャ?」",
-      "baseline": "「솔져?」",
+      "baseline": "「솔저?」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 6,
@@ -137,7 +209,10 @@
           3
         ],
         "japanese_hex": "DD 5C 8A 16 9E AF DE",
-        "patched_hex": "DD FB 5B FB D8 AF DE"
+        "patched_hex": "DD FB 5B FB D8 AF DE",
+        "rewrite_runs": [
+          "「솔저?」"
+        ]
       },
       "parts": [
         "",
@@ -145,12 +220,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
       "japanese": "「そるざ?」",
-      "baseline": "「솔저?」",
+      "baseline": "「솔자?」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 7,
@@ -158,7 +233,10 @@
           1
         ],
         "japanese_hex": "DD 5D 8B 15 AF DE",
-        "patched_hex": "DD FB 5B 94 AF DE"
+        "patched_hex": "DD FB 5B 94 AF DE",
+        "rewrite_runs": [
+          "「솔자?」"
+        ]
       },
       "parts": [
         "",
@@ -166,12 +244,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「モンスターやっつけるの?」",
-      "baseline": "「몬스터를 혼내주는 거야?」",
+      "baseline": "「몬스터를 혼내 주는 거야?」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 8,
@@ -181,7 +259,63 @@
           3
         ],
         "japanese_hex": "DD 84 98 58 5E D0 91 9D 63 51 8B 7B AF DE",
-        "patched_hex": "DD FB 0A 58 D9 0D E4 C1 6F 9A 31 E4 18 7F AF DE"
+        "patched_hex": "DD FB 0A 58 D9 0D E4 C1 6F 9A 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「몬스터를 혼내 주는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1979,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              171,
+              25
+            ],
+            "after": [
+              176,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1979,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              171,
+              25
+            ],
+            "after": [
+              176,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1979,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              171,
+              25
+            ],
+            "after": [
+              176,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -189,7 +323,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
@@ -204,7 +338,63 @@
           3
         ],
         "japanese_hex": "DD D2 D2 D2 D2 63 51 8B 7B AF DE",
-        "patched_hex": "DD D2 D2 D2 D2 9A 31 E4 18 7F AF DE"
+        "patched_hex": "DD D2 D2 D2 D2 9A 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「…………주는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2157,
+            "id": 1,
+            "before": [
+              10,
+              50,
+              141,
+              25
+            ],
+            "after": [
+              144,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2157,
+            "id": 1,
+            "before": [
+              10,
+              50,
+              141,
+              25
+            ],
+            "after": [
+              144,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2157,
+            "id": 1,
+            "before": [
+              10,
+              50,
+              141,
+              25
+            ],
+            "after": [
+              144,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -212,12 +402,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "「カッコイ〜!!」",
-      "baseline": "「멋지다〜!!」",
+      "baseline": "「멋지다~!!」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 12,
@@ -227,7 +417,10 @@
           3
         ],
         "japanese_hex": "DD 4A 9C 52 6C D1 AE AE DE",
-        "patched_hex": "DD FD 00 9B 79 D1 AE AE DE"
+        "patched_hex": "DD FD 00 9B 79 D1 AE AE DE",
+        "rewrite_runs": [
+          "「멋지다~!!」"
+        ]
       },
       "parts": [
         "",
@@ -235,12 +428,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "「カッキー!!」",
-      "baseline": "「머쪄ー!!」",
+      "baseline": "「머쪄!!」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 13,
@@ -250,7 +443,10 @@
           3
         ],
         "japanese_hex": "DD 4A 9C 4C D0 AE AE DE",
-        "patched_hex": "DD FA CE FD 97 D0 AE AE DE"
+        "patched_hex": "DD FA CE FD 97 D0 AE AE DE",
+        "rewrite_runs": [
+          "「머쪄!!」"
+        ]
       },
       "parts": [
         "",
@@ -258,12 +454,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "「{CLOUD}くん、なかなか\n たくましくなったわね」",
-      "baseline": "「{CLOUD},상당히\n 듬직해졌네」",
+      "baseline": "「{CLOUD}야, 제법\n 듬직해졌구나」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 14,
@@ -273,7 +469,12 @@
           3
         ],
         "japanese_hex": "DD EA 4F 99 3D 73 4B 73 4B E7 3F 5F 4F 7D 57 4F 73 9D 5F 97 79 DE",
-        "patched_hex": "DD EA 3D 0A 00 AD E7 3F FE 31 9C 01 FB DA AA DE"
+        "patched_hex": "DD EA 3D 0A 00 AD E7 3F FE 31 9C 01 FB DA AA DE",
+        "rewrite_runs": [
+          "「",
+          "야, 제법",
+          " 듬직해졌구나」"
+        ]
       },
       "parts": [
         "",
@@ -285,12 +486,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「いってらっしゃい」",
-      "baseline": "「다녀 와」",
+      "baseline": "「다녀와」",
       "seed": {
         "field": "NVMIN1_1.DAT",
         "string_id": 15,
@@ -300,7 +501,10 @@
           3
         ],
         "japanese_hex": "DD 6D 9D 65 87 9D 57 9F 6D DE",
-        "patched_hex": "DD 79 2F E4 84 DE"
+        "patched_hex": "DD 79 2F E4 84 DE",
+        "rewrite_runs": [
+          "「다녀와」"
+        ]
       },
       "parts": [
         "",
@@ -308,7 +512,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
@@ -322,7 +526,10 @@
           3
         ],
         "japanese_hex": "DD 5D 8B 15 AF DE",
-        "patched_hex": "DD FB 5B 92 AF DE"
+        "patched_hex": "DD FB 5B 92 AF DE",
+        "rewrite_runs": [
+          "「솔자?」"
+        ]
       },
       "parts": [
         "",
@@ -330,8 +537,164 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "016-D1": {
+      "japanese": "「がんばれ〜」",
+      "baseline": "「힘내~」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NVMIN1_1.DAT",
+        "string_id": 16,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 0B 99 01 8D D1 DE",
+        "patched_hex": "DD FC BB 6F D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「힘내~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D2": {
+      "japanese": "「がんばれ〜」",
+      "baseline": "「힘내~」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NVMIN1_1.DAT",
+        "string_id": 16,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 0B 99 01 8D D1 DE",
+        "patched_hex": "DD FC BB 6F D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「힘내~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D3": {
+      "japanese": "「がんばれ〜」",
+      "baseline": "「힘내~」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NVMIN1_1.DAT",
+        "string_id": 16,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 0B 99 01 8D D1 DE",
+        "patched_hex": "DD FC BB 6F D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「힘내~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D1": {
+      "japanese": "「ガバレ〜」",
+      "baseline": "「히내~」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NVMIN1_1.DAT",
+        "string_id": 17,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 0A 00 8C D1 DE",
+        "patched_hex": "DD FC BB 6F D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「히내~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D2": {
+      "japanese": "「ガバレ〜」",
+      "baseline": "「히내~」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NVMIN1_1.DAT",
+        "string_id": 17,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 0A 00 8C D1 DE",
+        "patched_hex": "DD FC BB 6F D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「히내~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D3": {
+      "japanese": "「ガバレ〜」",
+      "baseline": "「히내~」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "NVMIN1_1.DAT",
+        "string_id": 17,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 0A 00 8C D1 DE",
+        "patched_hex": "DD FC BB 6F D1 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「히내~」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

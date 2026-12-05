@@ -1,9 +1,9 @@
 {
   "measure": "Unique field map/string IDs having original script references, all three discs union. Reprises deduplicated; unreferenced held candidates excluded.",
   "source_unique_ids": 13118,
-  "translated_unique_ids": 11497,
-  "percent": 87.64,
-  "published_field_row_counter": 11508,
+  "translated_unique_ids": 13113,
+  "percent": 99.96,
+  "published_field_row_counter": 13124,
   "battle_reviewed_rows": 968,
   "tutorial_reviewed_commands": 360,
   "world_translated": 62,
@@ -192,13 +192,33 @@
     "181-미딜-상점의-농담과-분출-직후의-탈출.md": 169,
     "182-잊혀진-도시의-기도와-니블산의-회고.md": 97,
     "183-주논의-막힌-길과-해저마황로-회수전.md": 90,
-    "184-해저마황로-초안의-분신-교차-검토.md": 0
+    "184-해저마황로-초안의-분신-교차-검토.md": 0,
+    "185-잠수함의-항복과-동료들의-약점.md": 142,
+    "186-무너지는-신라와-호조의-욕망.md": 195,
+    "187-자신의-기억을-되찾는-두-사람과-선택-방문.md": 185,
+    "188-결전-전-두-사람과-크레이터의-상처.md": 74,
+    "189-결전-전-두-사람-초안의-독립-문학-감수.md": 0,
+    "190-대공동의-갈림길과-살아-돌아갈-약속.md": 155,
+    "191-별이-결정할-일과-마지막-결의.md": 172,
+    "192-고대의-숲과-게르니카의-흔적.md": 46,
+    "193-주논-독-표기와-조사의-회고-정렬.md": 0,
+    "194-미해독-85개-DAT의-원본-구조-확인.md": 0,
+    "195-민가의-뉴스와-아이의-꿈-떠나는-가족.md": 51,
+    "196-고대의-숲과-게르니카-초안의-독립-감수.md": 0,
+    "197-민가-방송과-가족-대사의-독립-감수.md": 0,
+    "198-에텔-터보-정식-표기와-현재열-재대조.md": 0,
+    "199-7번가의-또-다른-대화와-초보자의-집.md": 170,
+    "200-벽화의-메모와-산악인의-회고-돌아온-트럭.md": 220,
+    "201-검은-배경-속의-회상과-개발용-메뉴.md": 206,
+    "202-종장의-미참조-대사와-표지-보조안.md": 0,
+    "203-미해독-파일의-기존-대사-조각과-남은-검증.md": 0,
+    "204-레노의-말버릇과-정식판-대조-교정.md": 0
   },
   "world_held": 3,
   "world_direct_reference_proposals": 39,
   "world_region_labels": 20,
-  "per_output_display_row_sum": 11513,
-  "legacy_row_counter_note": "표시행11513/기존누적11508/고유11497구별.",
+  "per_output_display_row_sum": 13129,
+  "legacy_row_counter_note": "표시행13129/기존누적13124/고유13113 구별.",
   "known_marked_unused_scene_references": {
     "MTCRL_3.DAT": [
       2,
@@ -222,7 +242,7 @@
       15
     ]
   },
-  "coverage_note": "원본MES/ASK/지도명 참조가 있는 고유 텍스트ID 대조율. 비활성·미사용 장면은 개별 참고상태로 식별하며 일반진행노출·게임플레이시간·구동검수완료율과 구별. RCKTIN4/71·RCKTIN5/71의 빈 동적 시계창2개는 같은 분모의 원본 참조ID지만 비대사 검토 항목으로 따로 관리하며 번역 초안 수에는 더하지 않는다.",
+  "coverage_note": "원본MES/ASK/지도명 참조13,118개의 고유ID 대조율. 번역 초안13,113개(99.96%)와 비문장5개를 분리한다. RCKTIN4/71·RCKTIN5/71의 동적시계창,FSHIP4/61의 빈 전환문,BLACKBG5/9·10의 문자시험표는 번역수에 더하지 않는다. 201 독립 재집계에서 그 밖 미초안 참조ID는0. 인덱스에 없는 미참조 대사·미해독85개 필드·전투·전역메뉴의 완료율이나 일반진행 노출/구동검수 완료율은 아니다.",
   "observed_controller_uncalled_reference_ids": {
     "CHORACE.DAT": [
       13,
@@ -411,6 +431,38 @@
       "classification": "empty_transition_window_no_prose_to_translate",
       "evidence": "work/parallel-177-empty-transition-evidence.json",
       "new_translation_coverage": 0
+    },
+    {
+      "field": "BLACKBG5.DAT",
+      "string_id": 9,
+      "classification": "nonempty_JP_character_font_test_grid",
+      "evidence": "work/parallel-201-special-remainders-evidence.json",
+      "new_translation_coverage": 0
+    },
+    {
+      "field": "BLACKBG5.DAT",
+      "string_id": 10,
+      "classification": "nonempty_JP_character_font_test_grid",
+      "evidence": "work/parallel-201-special-remainders-evidence.json",
+      "new_translation_coverage": 0
     }
-  ]
+  ],
+  "final_indexed_field_inventory_201": {
+    "file": "work/whole-field-remaining-inventory-201.json",
+    "drafts": 13113,
+    "reviewed_nontext": 5,
+    "other_remaining_indexed_ids": 0,
+    "unread_fields": 85,
+    "independently_recounted": true
+  },
+  "unread_structure_classification_203": {
+    "original_parser_failed_names": 85,
+    "world_transition_selector_names": 64,
+    "nonstandard_field_names": 21,
+    "old_complete_JP_fragments": 27,
+    "boundary_fragments": 2,
+    "new_translation_rows": 0,
+    "own_event_or_string_tables_recovered": 0,
+    "output": "203-미해독-파일의-기존-대사-조각과-남은-검증.md"
+  }
 }

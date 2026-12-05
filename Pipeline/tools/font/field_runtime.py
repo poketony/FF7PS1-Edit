@@ -36,13 +36,19 @@ FE_WIDTH_START = 1092
 NATIVE_INK = bytes(value | ((value & 0xAA) >> 1) for value in range(256))
 
 
-def glyph_records(field, font, sample):
+def glyph_records(field, font, sample, *, event_end=None):
     chars, data, widths = font
     variable_widths = 13 in widths
     unique = list(dict.fromkeys(sample))
     available = [slot for slot in SLOTS if bytes((0xFE, slot)) not in field]
+    if len(unique) > len(available) and event_end is not None:
+        # Dialogue and tutorial text live in the event section. Walkmesh,
+        # tilemap and other asset data may contain the same byte pairs.
+        event = field[:event_end]
+        available.extend(slot for slot in SLOTS
+                         if slot not in available and bytes((0xFE, slot)) not in event)
     if len(unique) > len(available):
-        raise ValueError("the field does not have enough unused native glyph slots")
+        raise ValueError(f"map requires {len(unique)} extra glyphs but only {len(available)} native slots are free")
     indices = {char: index for index, char in enumerate(chars)}
     codes = {}
     payload = bytearray((WIDTH_MAGIC if variable_widths else MAGIC) + pack("<I", len(unique)))

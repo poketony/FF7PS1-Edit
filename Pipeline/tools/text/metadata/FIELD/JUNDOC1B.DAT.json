@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "ジュノン港",
-      "baseline": "갈카아좋쪽",
+      "baseline": "주논 항구",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "16 A0 7A 98 FC 12",
-        "patched_hex": "16 A0 7A 98 FC 12"
+        "patched_hex": "16 A0 7A 98 FC 12",
+        "rewrite_runs": [
+          "주논 항구"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D1": {
       "japanese": "「船が港にない日にはいつもここで\n 海に沈む太陽を見てるんだ」",
-      "baseline": "「징으쪽던소사출던클사발요렇렇금\n 겨던닝었페펠지잭적을죠것」",
+      "baseline": "「배가 항구에 없는 날에는 늘 여기서\n 바다로 지는 해를 바라보지」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 1,
@@ -33,7 +36,30 @@
           1
         ],
         "japanese_hex": "DD FC 0F 0B FC 12 75 73 6D FC 30 75 41 6D 63 85 53 53 25 E7 3F FA 0F 75 FB 89 81 FC 78 FC 79 9B FB CF 65 8B 99 1F DE",
-        "patched_hex": "DD FC 0F 0B FC 12 75 73 6D FC 30 75 41 6D 63 85 53 53 25 E7 3F FA 0F 75 FB 89 81 FC 78 FC 79 9B FB CF 65 8B 99 1F DE"
+        "patched_hex": "DD FC 0F 0B FC 12 75 73 6D FC 30 75 41 6D 63 85 53 53 25 E7 3F FA 0F 75 FB 89 81 FC 78 FC 79 9B FB CF 65 8B 99 1F DE",
+        "rewrite_runs": [
+          "「배가 항구에 없는 날에는 늘 여기서",
+          " 바다로 지는 해를 바라보지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1060,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              213,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -43,12 +69,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "「大きな海原につつまれるように\n 消えていく太陽」{NEW}\n「その先に広がる未知の大陸。\n そして、そこにもまた港街さ」{NEW}\n「こんなたそがれ時には\n しみじみ思っちゃうわけよ」{NEW}\n「海の男になってよかったなあ、と」",
-      "baseline": "「객때소겨랬던발발플안을전부던\n 램내적사래페펠」{NEW}\n「메의몰던셈으을빼품의객븐.\n 메쿠적,메렇던요플노쪽즉더」{NEW}\n「렇죠소노메으안론던클\n 쿠야같야엄진뭐코부르런전」{NEW}\n「겨의률던소진적전들진노소브,보」",
+      "baseline": "「넓은 바다의 품에 안기듯\n 사라져 가는 태양」{NEW}\n「그 너머로 펼쳐진 미지의 대륙.\n 그리고, 거기에도 항구 도시가 있어」{NEW}\n「이런 황혼 녘이면\n 문득 가슴 깊이 느끼는 거야」{NEW}\n「바다 사나이가 되길 잘했구나, 하고」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 2,
@@ -56,7 +82,35 @@
           1
         ],
         "japanese_hex": "DD FA 09 4D 73 FA 0F FD 4D 75 63 63 7D 8D 8B 95 69 75 E7 3F FA 98 6F 65 6D 4F FC 78 FC 79 DE E8 DD 5D 7B FB 0B 75 FD 6D 0B 8B FC CF FC 85 7B FA 09 FB 3E 3E E7 3F 5D 57 65 3D 5D 53 75 85 7D 5F FC 12 FC 06 55 DE E8 DD 53 99 73 5F 5D 0B 8D FA AB 75 41 E7 3F 57 7F 17 7F FC 8D 9D 61 9F 69 97 51 95 DE E8 DD FA 0F 7B FC AB 75 73 9D 65 95 4B 9D 5F 73 6B 3D 67 DE",
-        "patched_hex": "DD FA 09 4D 73 FA 0F FD 4D 75 63 63 7D 8D 8B 95 69 75 E7 3F FA 98 6F 65 6D 4F FC 78 FC 79 DE E8 DD 5D 7B FB 0B 75 FD 6D 0B 8B FC CF FC 85 7B FA 09 FB 3E 3E E7 3F 5D 57 65 3D 5D 53 75 85 7D 5F FC 12 FC 06 55 DE E8 DD 53 99 73 5F 5D 0B 8D FA AB 75 41 E7 3F 57 7F 17 7F FC 8D 9D 61 9F 69 97 51 95 DE E8 DD FA 0F 7B FC AB 75 73 9D 65 95 4B 9D 5F 73 6B 3D 67 DE"
+        "patched_hex": "DD FA 09 4D 73 FA 0F FD 4D 75 63 63 7D 8D 8B 95 69 75 E7 3F FA 98 6F 65 6D 4F FC 78 FC 79 DE E8 DD 5D 7B FB 0B 75 FD 6D 0B 8B FC CF FC 85 7B FA 09 FB 3E 3E E7 3F 5D 57 65 3D 5D 53 75 85 7D 5F FC 12 FC 06 55 DE E8 DD 53 99 73 5F 5D 0B 8D FA AB 75 41 E7 3F 57 7F 17 7F FC 8D 9D 61 9F 69 97 51 95 DE E8 DD FA 0F 7B FC AB 75 73 9D 65 95 4B 9D 5F 73 6B 3D 67 DE",
+        "rewrite_runs": [
+          "「넓은 바다의 품에 안기듯",
+          " 사라져 가는 태양」",
+          "「그 너머로 펼쳐진 미지의 대륙.",
+          " 그리고, 거기에도 항구 도시가 있어」",
+          "「이런 황혼 녘이면",
+          " 문득 가슴 깊이 느끼는 거야」",
+          "「바다 사나이가 되길 잘했구나, 하고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1060,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              194,
+              41
+            ],
+            "after": [
+              232,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -76,12 +130,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "「ロマンチストのこの俺も\n 今年で彼女いない歴18年。\n ……ふぅ」",
-      "baseline": "「로않좋문스트의렇의퀵요\n 얼휘금륭럴사소사햐18휘.\n ……도유」",
+      "baseline": "「낭만파인 나도\n 올해로 여자 친구 없이 지낸 지18년.\n ……후우」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 3,
@@ -89,7 +143,31 @@
           1
         ],
         "japanese_hex": "DD 8E 7C 98 60 58 66 7B 53 7B FC B1 85 E7 3F FB 92 FC AC 25 FD 51 FA 9C 6D 73 6D FE 56 34 3B FC AC 3E E7 3F D2 D2 45 A9 DE",
-        "patched_hex": "DD 8E 7C 98 60 58 66 7B 53 7B FC B1 85 E7 3F FB 92 FC AC 25 FD 51 FA 9C 6D 73 6D FE 56 34 3B FC AC 3E E7 3F D2 D2 45 A9 DE"
+        "patched_hex": "DD 8E 7C 98 60 58 66 7B 53 7B FC B1 85 E7 3F FB 92 FC AC 25 FD 51 FA 9C 6D 73 6D FE 56 34 3B FC AC 3E E7 3F D2 D2 45 A9 DE",
+        "rewrite_runs": [
+          "「낭만파인 나도",
+          " 올해로 여자 친구 없이 지낸 지18년.",
+          " ……후우」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1036,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              178,
+              57
+            ],
+            "after": [
+              231,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -101,12 +179,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
       "japanese": "「あっ! いまはウェポン騒動で\n それどころじゃないんだけどね」",
-      "baseline": "「브진! 사플클우네는좋뭉솥금\n 메안까렇인같코소사죠것런까다」",
+      "baseline": "「아! 지금은 웨폰 소동 때문에\n 그럴 때가 아니지만 말이야」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 4,
@@ -114,7 +192,11 @@
           1
         ],
         "japanese_hex": "DD 6B 9D AE 3F 6D 7D 41 68 AA 31 98 FE 45 FA 44 25 E7 3F 5D 8D 27 53 8F 17 9F 73 6D 99 1F 51 27 79 DE",
-        "patched_hex": "DD 6B 9D AE 3F 6D 7D 41 68 AA 31 98 FE 45 FA 44 25 E7 3F 5D 8D 27 53 8F 17 9F 73 6D 99 1F 51 27 79 DE"
+        "patched_hex": "DD 6B 9D AE 3F 6D 7D 41 68 AA 31 98 FE 45 FA 44 25 E7 3F 5D 8D 27 53 8F 17 9F 73 6D 99 1F 51 27 79 DE",
+        "rewrite_runs": [
+          "「아! 지금은 웨폰 소동 때문에",
+          " 그럴 때가 아니지만 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -124,12 +206,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "ジュノン港",
-      "baseline": "항구   ",
+      "baseline": "주논 항구",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 0,
@@ -138,7 +220,10 @@
           3
         ],
         "japanese_hex": "16 A0 7A 98 FC 12",
-        "patched_hex": "FC 90 22 E4 E4 E4"
+        "patched_hex": "FC 90 22 E4 E4 E4",
+        "rewrite_runs": [
+          "주논 항구"
+        ]
       },
       "parts": [
         "",
@@ -146,12 +231,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "「船が港にない日にはいつもここで\n 海に沈む太陽を見てるんだ」",
-      "baseline": "「배가 항구에 없는 날엔 언제나 여기서\n 바다에 가라앉는 태양을 보고 있어」",
+      "baseline": "「배가 항구에 없는 날에는 늘 여기서\n 바다로 지는 해를 바라보지」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 1,
@@ -160,7 +245,11 @@
           3
         ],
         "japanese_hex": "DD FC 0F 0B FC 12 75 73 6D FC 30 75 41 6D 63 85 53 53 25 E7 3F FA 0F 75 FB 89 81 FC 78 FC 79 9B FB CF 65 8B 99 1F DE",
-        "patched_hex": "DD FB 21 13 E4 FC 90 22 6E E4 30 31 E4 FA 42 FB 98 E4 FB 90 56 28 E4 82 71 54 E7 3F A7 79 6E E4 13 A8 FB 81 31 E4 FC 5B FB 8D 8B E4 67 1E E4 91 09 DE"
+        "patched_hex": "DD FB 21 13 E4 FC 90 22 6E E4 30 31 E4 FA 42 FB 98 E4 FB 90 56 28 E4 82 71 54 E7 3F A7 79 6E E4 13 A8 FB 81 31 E4 FC 5B FB 8D 8B E4 67 1E E4 91 09 DE",
+        "rewrite_runs": [
+          "「배가 항구에 없는 날에는 늘 여기서",
+          " 바다로 지는 해를 바라보지」"
+        ]
       },
       "parts": [
         "",
@@ -170,12 +259,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "「大きな海原につつまれるように\n 消えていく太陽」{NEW}\n「その先に広がる未知の大陸。\n そして、そこにもまた港街さ」{NEW}\n「こんなたそがれ時には\n しみじみ思っちゃうわけよ」{NEW}\n「海の男になってよかったなあ、と」",
-      "baseline": "「큰 해양에 둘러싸이듯이\n 사라져가는 태양」{NEW}\n「그 앞에 펼쳐지는 미지의 대륙.\n 그리고,그곳 또한 항구」{NEW}\n「이런 황혼에\n 절실히 느끼는 거지」{NEW}\n「바다 남자가 돼서 좋았다,라고」",
+      "baseline": "「넓은 바다의 품에 안기듯\n 사라져 가는 태양」{NEW}\n「그 너머로 펼쳐진 미지의 대륙.\n 그리고, 거기에도 항구 도시가 있어」{NEW}\n「이런 황혼 녘이면\n 문득 가슴 깊이 느끼는 거야」{NEW}\n「바다 사나이가 되길 잘했구나, 하고」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 2,
@@ -184,7 +273,52 @@
           3
         ],
         "japanese_hex": "DD FA 09 4D 73 FA 0F FD 4D 75 63 63 7D 8D 8B 95 69 75 E7 3F FA 98 6F 65 6D 4F FC 78 FC 79 DE E8 DD 5D 7B FB 0B 75 FD 6D 0B 8B FC CF FC 85 7B FA 09 FB 3E 3E E7 3F 5D 57 65 3D 5D 53 75 85 7D 5F FC 12 FC 06 55 DE E8 DD 53 99 73 5F 5D 0B 8D FA AB 75 41 E7 3F 57 7F 17 7F FC 8D 9D 61 9F 69 97 51 95 DE E8 DD FA 0F 7B FC AB 75 73 9D 65 95 4B 9D 5F 73 6B 3D 67 DE",
-        "patched_hex": "DD FC 52 E4 01 FB 8D 6E E4 FA 79 50 FB 76 6C FD 3E 6C E7 3F 6D A8 FB D8 13 31 E4 FC 5B FB 8D DE E8 DD 24 E4 FB 86 6E E4 FD B7 FC 27 9B 31 E4 62 9B 7B E4 42 FD 50 3E E7 3F 24 88 1E 3D 24 FA 1D E4 FA 8E A6 E4 FC 90 22 DE E8 DD 6C 51 E4 FC A5 C1 6E E7 3F FB D2 78 AD E4 FA 5D FA 40 31 E4 18 9B DE E8 DD A7 79 E4 2A 92 13 E4 FC 7E 54 E4 98 7E 79 3D A8 1E DE"
+        "patched_hex": "DD FC 52 E4 01 FB 8D 6E E4 FA 79 50 FB 76 6C FD 3E 6C E7 3F 6D A8 FB D8 13 31 E4 FC 5B FB 8D DE E8 DD 24 E4 FB 86 6E E4 FD B7 FC 27 9B 31 E4 62 9B 7B E4 42 FD 50 3E E7 3F 24 88 1E 3D 24 FA 1D E4 FA 8E A6 E4 FC 90 22 DE E8 DD 6C 51 E4 FC A5 C1 6E E7 3F FB D2 78 AD E4 FA 5D FA 40 31 E4 18 9B DE E8 DD A7 79 E4 2A 92 13 E4 FC 7E 54 E4 98 7E 79 3D A8 1E DE",
+        "rewrite_runs": [
+          "「넓은 바다의 품에 안기듯",
+          " 사라져 가는 태양」",
+          "「그 너머로 펼쳐진 미지의 대륙.",
+          " 그리고, 거기에도 항구 도시가 있어」",
+          "「이런 황혼 녘이면",
+          " 문득 가슴 깊이 느끼는 거야」",
+          "「바다 사나이가 되길 잘했구나, 하고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1060,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              224,
+              41
+            ],
+            "after": [
+              232,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1060,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              224,
+              41
+            ],
+            "after": [
+              232,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -204,12 +338,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "「ロマンチストのこの俺も\n 今年で彼女いない歴18年。\n ……ふぅ」",
-      "baseline": "「로맨티스트인 나도\n 올해로 그녀 없이 18년.\n ……후우」",
+      "baseline": "「낭만파인 나도\n 올해로 여자 친구 없이 지낸 지18년.\n ……후우」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 3,
@@ -218,7 +352,48 @@
           3
         ],
         "japanese_hex": "DD 8E 7C 98 60 58 66 7B 53 7B FC B1 85 E7 3F FB 92 FC AC 25 FD 51 FA 9C 6D 73 6D FE 56 34 3B FC AC 3E E7 3F D2 D2 45 A9 DE",
-        "patched_hex": "DD 8E FA CC 07 58 66 8F E4 28 45 E7 3F FB A5 01 8E E4 24 2F E4 30 6C E4 34 3B FA 50 3E E7 3F D2 D2 FC A9 68 DE"
+        "patched_hex": "DD 8E FA CC 07 58 66 8F E4 28 45 E7 3F FB A5 01 8E E4 24 2F E4 30 6C E4 34 3B FA 50 3E E7 3F D2 D2 FC A9 68 DE",
+        "rewrite_runs": [
+          "「낭만파인 나도",
+          " 올해로 여자 친구 없이 지낸 지18년.",
+          " ……후우」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1036,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              178,
+              57
+            ],
+            "after": [
+              231,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1036,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              178,
+              57
+            ],
+            "after": [
+              231,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -230,12 +405,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "「あっ! いまはウェポン騒動で\n それどころじゃないんだけどね」",
-      "baseline": "「앗! 지금은 웨폰 소동으로\n 그럴때가 아니지만 말이야」",
+      "baseline": "「아! 지금은 웨폰 소동 때문에\n 그럴 때가 아니지만 말이야」",
       "seed": {
         "field": "JUNDOC1B.DAT",
         "string_id": 4,
@@ -244,7 +419,11 @@
           3
         ],
         "japanese_hex": "DD 6B 9D AE 3F 6D 7D 41 68 AA 31 98 FE 45 FA 44 25 E7 3F 5D 8D 27 53 8F 17 9F 73 6D 99 1F 51 27 79 DE",
-        "patched_hex": "DD FB 84 AE E4 9B 25 8A E4 FB B9 FC 80 E4 73 FA 74 0B 8E E7 3F 24 FA 9C 4D 13 E4 7A 32 9B 5C E4 26 6C 7F DE"
+        "patched_hex": "DD FB 84 AE E4 9B 25 8A E4 FB B9 FC 80 E4 73 FA 74 0B 8E E7 3F 24 FA 9C 4D 13 E4 7A 32 9B 5C E4 26 6C 7F DE",
+        "rewrite_runs": [
+          "「아! 지금은 웨폰 소동 때문에",
+          " 그럴 때가 아니지만 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -254,7 +433,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

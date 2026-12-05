@@ -7,7 +7,7 @@ from hashlib import sha256
 from struct import unpack_from
 from unicodedata import normalize
 
-from text.workspace import read_manifest
+from text.workspace import UNMAPPED, read_manifest
 
 from common import scene_data
 from common.disc import Disc, PatchedDisc, image_path, open_base
@@ -253,7 +253,49 @@ def formation_members(data, formations):
     return enemies, abilities
 
 
+def referenced_text(data, index, formations):
+    """Conservative AI consumers in formations present in an active encounter table."""
+    slots = {n % 4 for n in formations if n // 4 == index}
+    if not slots:
+        return set()
+    enemies, _ = formation_members(data, (index * 4 + slot for slot in slots))
+    enemy_ids = unpack_from("<3H", data)
+    result, attacks = set(), set()
+    for kind, (start, end, actors) in BANKS.items():
+        scripts, _ = scene_data.script_bank(data[start:end], actors)
+        for script in scripts:
+            if not any((actor in slots if kind == "formation_message" else enemy_ids[actor] in enemies)
+                       for actor, _ in script.entries):
+                continue
+            actor, entry = script.entries[0]
+            messages = sum(code[0] == scene_data.MESSAGE for code in script.body.values())
+            result.update((kind, slot, actor, entry) for slot in range(messages))
+            ops = tuple(script.body.items())
+            branch_targets = {script.start + int.from_bytes(code[1:], "little")
+                              for code in script.body.values() if code[0] in scene_data.JUMPS}
+            for (_, command), (at, attack), (call, opcode) in zip(ops, ops[1:], ops[2:]):
+                if (command == b"\x60\x20" and attack[0] in (0x60, 0x61) and opcode == b"\x92"
+                        and not branch_targets.intersection((at, call))):
+                    attacks.add(int.from_bytes(attack[1:], "little"))
+    ids = unpack_from("<32H", data, 0x840)
+    result.update(("ability", slot, None, None) for slot, attack in enumerate(ids)
+                  if attack in attacks and ids.count(attack) == 1)
+    return result
+
+
+def developer_scene(entries):
+    names = {kernel.original_text(line.display_entry()) or ""
+             for key, line in entries.items() if key[0] == "enemy"}
+    return (any(name.startswith("テスト") for name in names)
+            or {"ふせや かずまさクン", "まつむら やすしクン"} <= names)
+
+
+def editable_text(state, korean):
+    return bool(korean) and not UNMAPPED.search(korean) and state in ("editable", "editable_with_variables")
+
+
 def export(project, output, font, formations=(), revision=None):
+    from text import world
     if output.exists():
         raise ValueError(f"choose a new output folder: {output}")
     if revision is not None:
@@ -272,14 +314,17 @@ def export(project, output, font, formations=(), revision=None):
             ko = (PatchedDisc(target, (revision / f"{STEM}-Disc{number}.ppf").read_bytes())
                   if revision is not None else base)
             assets = (jp.file(*ASSET)[1], jp.file("INIT", "WINDOW.BIN")[1],
-                      ko.file(*ASSET)[1], base.file("INIT", "WINDOW.BIN")[1])
+                      ko.file(*ASSET)[1], base.file("INIT", "WINDOW.BIN")[1],
+                      frozenset(world.encounter_formations(jp.file(*world.ASSET)[1])
+                                & world.encounter_formations(base.file(*world.ASSET)[1]))
+                      if revision is None else frozenset())
         variants.setdefault(assets, []).append(number)
 
     output.mkdir(parents=True, exist_ok=False)
     draft, counts = [], Counter()
     transcript = output / "scene-lines.jsonl"
     with transcript.open("w", encoding="utf-8", newline="\n") as stream:
-        for (jp_data, jp_window, ko_data, ko_window), discs in variants.items():
+        for (jp_data, jp_window, ko_data, ko_window, encounters), discs in variants.items():
             sources = [scene_data.archive(data)[2] for data in (jp_data, ko_data)]
             from text.legacy_codebook import large_reading
             codes, _ = battle_codes(ko_window, jp_window, font)
@@ -289,6 +334,9 @@ def export(project, output, font, formations=(), revision=None):
                 if selected and index not in selected:
                     continue
                 jp, ko = map(lines, (japanese, korean))
+                developer = developer_scene(jp)
+                referenced = (referenced_text(japanese, index, encounters)
+                              & referenced_text(korean, index, encounters))
                 if selected:
                     group = selected[index]
                     enemies, abilities = formation_members(japanese, group)
@@ -321,10 +369,12 @@ def export(project, output, font, formations=(), revision=None):
                                                  for c in candidates]}
                     if selected:
                         row["formations"] = sorted(appearances)
+                    if key in referenced:
+                        row["world_encounter_reference"] = True
                     stream.write(json.dumps(row, ensure_ascii=False) + "\n")
                     counts[kind, status] += 1
-                    if (revision is None and status in ("editable", "editable_with_variables")
-                            and (candidates or kind in BANKS)):
+                    if (revision is None and not developer and editable_text(status, current)
+                            and first.entity_id != 0xFFFF):
                         draft.append({**row, "text": ""})
     summary = {
         "entries": sum(counts.values()), "draft_entries": len(draft),

@@ -79,7 +79,7 @@
     },
     "003-D1": {
       "japanese": "ブーゲンハーゲン\n「死してなお……\n ギ族の亡霊が……\n よどんだ大気のように……」{NEW}\n「これは……いかん!!」",
-      "baseline": "부겐하겐\n「죽고 나서도……\n 기족의 망령이……\n 고인 공기처럼……」{NEW}\n「이건…… 안 돼!!」",
+      "baseline": "부겐하겐\n「죽어서도 여전히……\n 기족의 망령이……\n 탁하게 고인 공기처럼……」{NEW}\n「이건…… 안 돼!!」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -90,10 +90,29 @@
         "patched_hex": "69 FC BF A5 FC BF E7 DD FB E3 09 40 0C D2 D2 E7 3F 71 FB DC 7B E4 FA C6 FA A8 6C D2 D2 E7 3F 1E 82 40 0C E4 FA 1E 71 84 E4 17 6C D2 D2 DE E8 DD 6C 19 D2 D2 8D E4 FC 7E AE AE DE",
         "rewrite_runs": [
           "부겐하겐",
-          "「죽고 나서도……",
+          "「죽어서도 여전히……",
           " 기족의 망령이……",
-          " 고인 공기처럼……」",
+          " 탁하게 고인 공기처럼……」",
           "「이건…… 안 돼!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2068,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              173,
+              73
+            ],
+            "after": [
+              180,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -115,7 +134,7 @@
     },
     "004-D1": {
       "japanese": "ブーゲンハーゲン\n「……ありがとう、{CLOUD}。\n あんたたちのおかげで\n なんとか助かったよ」{NEW}\n「ナナキもいつのまにか、\n ずいぶん強くなっていたんじゃな」",
-      "baseline": "부겐하겐\n「……고맙네, {CLOUD}.\n 자네들 덕분에\n 가까스로 살았어」{NEW}\n「나나키도 어느새\n 많이 강해졌구나」",
+      "baseline": "부겐하겐\n「……고맙네, {CLOUD}.\n 자네들 덕분에\n 가까스로 살았어」{NEW}\n「나나키도 어느새,\n 많이 강해졌구나」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -130,7 +149,7 @@
           ".",
           " 자네들 덕분에",
           " 가까스로 살았어」",
-          "「나나키도 어느새",
+          "「나나키도 어느새,",
           " 많이 강해졌구나」"
         ]
       },
@@ -157,7 +176,7 @@
     },
     "005-D1": {
       "japanese": "{RED XIII}\n「へへへ……そうかな?」",
-      "baseline": "{RED XIII}\n「헤헤…… 그런가?」",
+      "baseline": "{RED XIII}\n「헤헤헤…… 그런가?」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -167,7 +186,7 @@
         "japanese_hex": "EE E7 DD 47 47 47 D2 D2 5D 69 4B 73 AF DE",
         "patched_hex": "EE E7 DD 46 46 FE 0A D2 D2 24 51 13 AF DE",
         "rewrite_runs": [
-          "「헤헤…… 그런가?」"
+          "「헤헤헤…… 그런가?」"
         ]
       },
       "parts": [
@@ -181,7 +200,7 @@
     },
     "006-D1": {
       "japanese": "ブーゲンハーゲン\n「やはりお前を連れてきたのは\n 間違いではなかったようじゃ……」{NEW}\n「さ、お前に見せたいものは\n すぐそこじゃよ」",
-      "baseline": "부겐하겐\n「역시 널 데려오길\n 잘했어……」{NEW}\n「자, 네게 보여 주고 싶은 건\n 바로 이 앞이야」",
+      "baseline": "부겐하겐\n「역시 너를 데려오길\n 잘한 것 같구나……」{NEW}\n「자, 네게 보여 주고 싶은 건\n 바로 이 앞이야」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -192,8 +211,8 @@
         "patched_hex": "69 FC BF A5 FC BF E7 DD FB 9A B0 E4 FA 4E E4 44 70 83 FA 31 E7 3F FB C9 0E 09 D2 D2 DE E8 DD 92 3D 2D 6E 1B E4 67 82 9A 1E E4 FA AF 8A E4 19 E7 3F A7 8E E4 6C E4 FB 86 6C 7F DE",
         "rewrite_runs": [
           "부겐하겐",
-          "「역시 널 데려오길",
-          " 잘했어……」",
+          "「역시 너를 데려오길",
+          " 잘한 것 같구나……」",
           "「자, 네게 보여 주고 싶은 건",
           " 바로 이 앞이야」"
         ]
@@ -217,7 +236,15 @@
     },
     "007-D1": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아가 가득 찼습니다.\n하나를 버려 주세요.\n",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -227,24 +254,37 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E E4 E4 E7",
         "rewrite_runs": [
-          "마테리아가 가득 찼습니다.",
-          "하나를 버려 주세요."
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 2408,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n"
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "008": {
       "japanese": "『じゅうりょく』のマテリアを手にいれた!",
-      "baseline": "『중력』 마테리아를 얻었다!",
+      "baseline": "『중력』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -256,7 +296,7 @@
         "japanese_hex": "B0 17 A1 69 89 A3 4F B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
         "patched_hex": "FD C8 FA C4 FA A3 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
         "rewrite_runs": [
-          "『중력』 마테리아를 얻었다!"
+          "『중력』 마테리아를 손에 넣었다!"
         ]
       },
       "parts": [
@@ -349,7 +389,7 @@
     },
     "003-D2-3": {
       "japanese": "ブーゲンハーゲン\n「死してなお……\n ギ族の亡霊が……\n よどんだ大気のように……」{NEW}\n「これは……いかん!!」",
-      "baseline": "부겐하겐\n「죽고 나서도……\n 기족의 망령이……\n 고인 공기처럼……」{NEW}\n「이건…… 안 돼!!」",
+      "baseline": "부겐하겐\n「죽어서도 여전히……\n 기족의 망령이……\n 탁하게 고인 공기처럼……」{NEW}\n「이건…… 안 돼!!」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -361,10 +401,46 @@
         "patched_hex": "69 1C A5 1C E7 DD FB E3 09 64 0C D2 D2 E7 3F 71 FB DC 7B E4 FA C6 FA A8 8E D2 D2 E7 3F 1E 82 64 0C E4 FA 1E 71 84 E4 17 8E D2 D2 DE E8 DD 8E 1F 8A D2 D2 8D FC 7E AE AE DE",
         "rewrite_runs": [
           "부겐하겐",
-          "「죽고 나서도……",
+          "「죽어서도 여전히……",
           " 기족의 망령이……",
-          " 고인 공기처럼……」",
+          " 탁하게 고인 공기처럼……」",
           "「이건…… 안 돼!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2068,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              173,
+              73
+            ],
+            "after": [
+              180,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2068,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              173,
+              73
+            ],
+            "after": [
+              180,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -386,7 +462,7 @@
     },
     "004-D2-3": {
       "japanese": "ブーゲンハーゲン\n「……ありがとう、{CLOUD}。\n あんたたちのおかげで\n なんとか助かったよ」{NEW}\n「ナナキもいつのまにか、\n ずいぶん強くなっていたんじゃな」",
-      "baseline": "부겐하겐\n「……고맙네, {CLOUD}.\n 자네들 덕분에\n 가까스로 살았어」{NEW}\n「나나키도 어느새\n 많이 강해졌구나」",
+      "baseline": "부겐하겐\n「……고맙네, {CLOUD}.\n 자네들 덕분에\n 가까스로 살았어」{NEW}\n「나나키도 어느새,\n 많이 강해졌구나」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -402,7 +478,7 @@
           ".",
           " 자네들 덕분에",
           " 가까스로 살았어」",
-          "「나나키도 어느새",
+          "「나나키도 어느새,",
           " 많이 강해졌구나」"
         ]
       },
@@ -429,7 +505,7 @@
     },
     "005-D2-3": {
       "japanese": "{RED XIII}\n「へへへ……そうかな?」",
-      "baseline": "{RED XIII}\n「헤헤…… 그런가?」",
+      "baseline": "{RED XIII}\n「헤헤헤…… 그런가?」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -440,7 +516,7 @@
         "japanese_hex": "EE E7 DD 47 47 47 D2 D2 5D 69 4B 73 AF DE",
         "patched_hex": "EE E7 DD E5 E5 FE 0A D2 D2 24 51 13 AF DE",
         "rewrite_runs": [
-          "「헤헤…… 그런가?」"
+          "「헤헤헤…… 그런가?」"
         ]
       },
       "parts": [
@@ -454,7 +530,7 @@
     },
     "006-D2-3": {
       "japanese": "ブーゲンハーゲン\n「やはりお前を連れてきたのは\n 間違いではなかったようじゃ……」{NEW}\n「さ、お前に見せたいものは\n すぐそこじゃよ」",
-      "baseline": "부겐하겐\n「역시 널 데려오길\n 잘했어……」{NEW}\n「자, 네게 보여 주고 싶은 건\n 바로 이 앞이야」",
+      "baseline": "부겐하겐\n「역시 너를 데려오길\n 잘한 것 같구나……」{NEW}\n「자, 네게 보여 주고 싶은 건\n 바로 이 앞이야」",
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -466,8 +542,8 @@
         "patched_hex": "69 1C A5 1C E7 DD FB 9A B0 E4 FA 4E E4 44 54 E4 83 FA 31 E7 3F FB C9 0E 09 D2 D2 DE E8 DD 92 3D 2D 6E 1B E4 67 82 9A 1E E4 FA AF 8A E4 1F 8A E7 3F A7 55 E4 8E E4 FB 86 8E 7F DE",
         "rewrite_runs": [
           "부겐하겐",
-          "「역시 널 데려오길",
-          " 잘했어……」",
+          "「역시 너를 데려오길",
+          " 잘한 것 같구나……」",
           "「자, 네게 보여 주고 싶은 건",
           " 바로 이 앞이야」"
         ]
@@ -491,7 +567,15 @@
     },
     "007-D2-3": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아가 가득 찼습니다.\n하나를 버려 주세요.\n",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "GIDUN_3.DAT",
         "discs": [
@@ -502,20 +586,50 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E E4 E4 E7",
         "rewrite_runs": [
-          "마테리아가 가득 찼습니다.",
-          "하나를 버려 주세요."
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 2408,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2408,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n"
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     }
   }
 }

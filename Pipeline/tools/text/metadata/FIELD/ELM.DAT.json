@@ -4,7 +4,7 @@
   "rows": {
     "116": {
       "japanese": "「あっ、聞いてくれよ!\n 神羅軍の動きが活発になってきたんだ」{NEW}\n「テレビによると、ルーファスは\n 2つの作戦を打ち立てたらしいね。\n なんでもその1つはヒュージマテリアを\n 集めて、ロケットで宇宙に飛ばすとか……」{NEW}\n「ヒュージマテリアの破壊力ってのは\n そんなにすごいのかなぁ?」",
-      "baseline": "「아, 내 얘기 좀 들어 봐!\n 신라군이 부쩍 분주해졌어」{NEW}\n「텔레비전에서 루퍼스가\n 작전을 두 개 세웠다고 하더군.\n 하나는 휴지 마테리아를 모아서\n 로켓으로 우주에 쏜다나……」{NEW}\n「휴지 마테리아의 파괴력이\n 그렇게 대단한가?」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!\n 신라군의 움직임이 부쩍 활발해졌어」{NEW}\n「텔레비전에서 그러는데 루퍼스가\n 두 가지 작전을 세웠대.\n 하나는 휴지 마테리아를 모아서\n 로켓으로 우주에 쏘는 거라던가……」{NEW}\n「휴지 마테리아의 파괴력이\n 그렇게 대단한가?」",
       "seed": {
         "field": "ELM.DAT",
         "discs": [
@@ -17,11 +17,11 @@
         "patched_hex": "DD FB 84 3D 4B 09 FC 02 AE E7 3F 77 A8 23 7B E4 FB B4 9C FB C1 6C E4 FC A4 63 A5 1B E4 47 81 09 DE E8 DD FC 64 DC 43 FB D9 6E E4 7B A5 59 3D FA B3 FC 77 58 31 E7 3F 35 FC C0 7B E4 FB C6 95 8B E4 72 FC AE E4 1F E4 17 7A 3E E7 3F 61 A8 75 13 E4 24 FA C4 E4 A5 29 E4 FC AD E0 D0 5A A3 88 7A 0D E7 3F 5E 7A 3D 8E FC 49 0B 8E E4 68 9A 6E E4 FA 42 0C 79 75 13 D2 D2 DE E8 DD FC AD E0 D0 5A A3 88 7A 7B E4 08 FA 22 FA A3 6C A8 31 E4 19 E7 3F 24 53 1B E4 42 FA 65 A6 E4 18 70 28 AF DE",
         "rewrite_runs": [
           "「아, 내 얘기 좀 들어 봐!",
-          " 신라군이 부쩍 분주해졌어」",
-          "「텔레비전에서 루퍼스가",
-          " 작전을 두 개 세웠다고 하더군.",
+          " 신라군의 움직임이 부쩍 활발해졌어」",
+          "「텔레비전에서 그러는데 루퍼스가",
+          " 두 가지 작전을 세웠대.",
           " 하나는 휴지 마테리아를 모아서",
-          " 로켓으로 우주에 쏜다나……」",
+          " 로켓으로 우주에 쏘는 거라던가……」",
           "「휴지 마테리아의 파괴력이",
           " 그렇게 대단한가?」"
         ]
@@ -51,7 +51,7 @@
     },
     "000": {
       "japanese": "カーム",
-      "baseline": "캄 마을",
+      "baseline": "캄",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 0,
@@ -61,7 +61,10 @@
           3
         ],
         "japanese_hex": "4A D0 80",
-        "patched_hex": "FC 40 E4 5A 8B"
+        "patched_hex": "FC 40 E4 5A 8B",
+        "rewrite_runs": [
+          "캄"
+        ]
       },
       "parts": [
         "",
@@ -69,12 +72,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "{BARRET}\n「ここが、カームだ」",
-      "baseline": "{BARRET}\n「여기가 캄이다」",
+      "baseline": "{BARRET}\n「여기가 캄이야」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 21,
@@ -84,7 +87,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 53 53 0B 3D 4A D0 80 1F DE",
-        "patched_hex": "EB E7 DD 82 71 13 E4 FC 40 6C 79 DE"
+        "patched_hex": "EB E7 DD 82 71 13 E4 FC 40 6C 79 DE",
+        "rewrite_runs": [
+          "「여기가 캄이야」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -92,7 +98,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -107,7 +113,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 4A D0 80 75 FB 09 6D 5F 79 DE",
-        "patched_hex": "ED E7 DD FC 40 6E E4 45 FC 14 0E AA DE"
+        "patched_hex": "ED E7 DD FC 40 6E E4 45 FC 14 0E AA DE",
+        "rewrite_runs": [
+          "「캄에 도착했네」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -115,12 +124,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "{TIFA}\n「ここが、カームね」",
-      "baseline": "{TIFA}\n「여기가 캄이네」",
+      "baseline": "{TIFA}\n「여기가 캄이구나」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 23,
@@ -130,7 +139,63 @@
           3
         ],
         "japanese_hex": "EC E7 DD 53 53 0B 3D 4A D0 80 79 DE",
-        "patched_hex": "EC E7 DD 82 71 13 E4 FC 40 6C AA DE"
+        "patched_hex": "EC E7 DD 82 71 13 E4 FC 40 6C AA DE",
+        "rewrite_runs": [
+          "「여기가 캄이구나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2361,
+            "id": 1,
+            "before": [
+              118,
+              68,
+              120,
+              41
+            ],
+            "after": [
+              122,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2361,
+            "id": 1,
+            "before": [
+              118,
+              68,
+              120,
+              41
+            ],
+            "after": [
+              122,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2361,
+            "id": 1,
+            "before": [
+              118,
+              68,
+              120,
+              41
+            ],
+            "after": [
+              122,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -138,7 +203,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
@@ -153,7 +218,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD D2 D2 4A D0 80 75 FB 09 6D 5F 73 DE",
-        "patched_hex": "EE E7 DD D2 D2 FC 40 6E E4 45 FC 14 0E 23 DE"
+        "patched_hex": "EE E7 DD D2 D2 FC 40 6E E4 45 FC 14 0E 23 DE",
+        "rewrite_runs": [
+          "「……캄에 도착했군」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -161,12 +229,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "{BARRET}\n「おい、先に宿屋で待ってるぜ。\n チンタラせずに、早くこいよ!」",
-      "baseline": "{BARRET}\n「어이,먼저 여관에 가있겠어.\n 어물쩡 거리지 말고 얼른 오라고!」",
+      "baseline": "{BARRET}\n「이봐, 먼저 여관에서 기다린다.\n 꾸물대지 말고 얼른 와!」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 25,
@@ -176,7 +244,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 6D 3D FB 0B 75 FC 14 FB 0F 25 FC AD 9D 65 8B 1B 3E E7 3F 60 98 5E 86 5B 19 75 3D FC 96 4F 53 6D 95 AE DE",
-        "patched_hex": "EB E7 DD 09 6C 3D FA D0 94 E4 82 21 6E E4 13 91 1D 09 3E E7 3F 09 FB 10 FD 96 E4 18 88 9B E4 26 1E E4 FB 92 FA B9 E4 83 A8 1E AE DE"
+        "patched_hex": "EB E7 DD 09 6C 3D FA D0 94 E4 82 21 6E E4 13 91 1D 09 3E E7 3F 09 FB 10 FD 96 E4 18 88 9B E4 26 1E E4 FB 92 FA B9 E4 83 A8 1E AE DE",
+        "rewrite_runs": [
+          "「이봐, 먼저 여관에서 기다린다.",
+          " 꾸물대지 말고 얼른 와!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -186,12 +258,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "{AERITH}\n「みんな、もう着いてるかな。\n はやく宿屋に行きましょ!」",
-      "baseline": "{AERITH}\n「모두,다 도착했으려나.\n 얼른 여관에 가보자!」",
+      "baseline": "{AERITH}\n「다들 벌써 도착했으려나.\n 얼른 여관으로 가자!」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 26,
@@ -201,7 +273,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 7F 99 73 3D 85 69 FB 09 6D 65 8B 4B 73 3E E7 3F 41 91 4F FC 14 FB 0F 75 FA 7E 4D 7D 57 A3 AE DE",
-        "patched_hex": "ED E7 DD 5E 49 3D 79 E4 45 FC 14 0E 0B 70 28 3E E7 3F FB 92 FA B9 E4 82 21 6E E4 13 67 92 AE DE"
+        "patched_hex": "ED E7 DD 5E 49 3D 79 E4 45 FC 14 0E 0B 70 28 3E E7 3F FB 92 FA B9 E4 82 21 6E E4 13 67 92 AE DE",
+        "rewrite_runs": [
+          "「다들 벌써 도착했으려나.",
+          " 얼른 여관으로 가자!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -211,12 +287,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "{TIFA}\n「宿屋でみんなが待ってるわ。\n 行きましょう、{CLOUD}」",
-      "baseline": "{TIFA}\n「여관에서 모두 기다리고 있어.\n 가자,{CLOUD}」",
+      "baseline": "{TIFA}\n「여관에서 다들 기다리고 있어.\n 가자, {CLOUD}」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 27,
@@ -226,7 +302,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD FC 14 FB 0F 25 7F 99 73 0B FC AD 9D 65 8B 97 3E E7 3F FA 7E 4D 7D 57 A3 69 3D EA DE",
-        "patched_hex": "EC E7 DD 82 21 6E 54 E4 5E 49 E4 71 79 88 1E E4 91 09 3E E7 3F 13 92 3D EA DE"
+        "patched_hex": "EC E7 DD 82 21 6E 54 E4 5E 49 E4 71 79 88 1E E4 91 09 3E E7 3F 13 92 3D EA DE",
+        "rewrite_runs": [
+          "「여관에서 다들 기다리고 있어.",
+          " 가자, ",
+          "」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -238,12 +319,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "{RED XIII}\n「宿屋でおちあう手はずだったな。\n ……行くか」",
-      "baseline": "{RED XIII}\n「여관에서 합류하기로 하였으니\n ……가보지」",
+      "baseline": "{RED XIII}\n「여관에서 만나기로 했었지.\n ……갈까」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 28,
@@ -253,7 +334,11 @@
           3
         ],
         "japanese_hex": "EE E7 DD FC 14 FB 0F 25 71 61 6B 69 FA 72 41 19 1F 9D 5F 73 3E E7 3F D2 D2 FA 7E 4F 4B DE",
-        "patched_hex": "EE E7 DD 82 21 6E 54 E4 FC 8E FA B8 A5 71 8E E4 A5 FB 9F 0B 32 E7 3F D2 D2 13 67 9B DE"
+        "patched_hex": "EE E7 DD 82 21 6E 54 E4 FC 8E FA B8 A5 71 8E E4 A5 FB 9F 0B 32 E7 3F D2 D2 13 67 9B DE",
+        "rewrite_runs": [
+          "「여관에서 만나기로 했었지.",
+          " ……갈까」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -263,12 +348,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{BARRET}\n「とっとと来いよ」",
-      "baseline": "{BARRET}\n「얼른 오라고」",
+      "baseline": "{BARRET}\n「얼른 따라와」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 29,
@@ -278,7 +363,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 67 9D 67 67 FC 87 6D 95 DE",
-        "patched_hex": "EB E7 DD FB 92 FA B9 E4 83 A8 1E DE"
+        "patched_hex": "EB E7 DD FB 92 FA B9 E4 83 A8 1E DE",
+        "rewrite_runs": [
+          "「얼른 따라와」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -286,12 +374,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "{AERITH}\n「じゃあ、先、行ってるね」",
-      "baseline": "{AERITH}\n「자,그럼 먼저 갈게」",
+      "baseline": "{AERITH}\n「그럼 먼저 가 있을게」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 30,
@@ -301,7 +389,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 17 9F 6B 3D FB 0B 3D FA 7E 9D 65 8B 79 DE",
-        "patched_hex": "ED E7 DD 92 3D 24 FB 3F E4 FA D0 94 E4 16 1B DE"
+        "patched_hex": "ED E7 DD 92 3D 24 FB 3F E4 FA D0 94 E4 16 1B DE",
+        "rewrite_runs": [
+          "「그럼 먼저 가 있을게」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -309,12 +400,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "{TIFA}\n「行きましょう、{CLOUD}」",
-      "baseline": "{TIFA}\n「어서 가자,{CLOUD}」",
+      "baseline": "{TIFA}\n「가자, {CLOUD}」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 31,
@@ -324,7 +415,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD FA 7E 4D 7D 57 A3 69 3D EA DE",
-        "patched_hex": "EC E7 DD 09 54 E4 13 92 3D EA DE"
+        "patched_hex": "EC E7 DD 09 54 E4 13 92 3D EA DE",
+        "rewrite_runs": [
+          "「가자, ",
+          "」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -334,12 +429,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "{RED XIII}\n「行こう、{CLOUD}」",
-      "baseline": "{RED XIII}\n「가지,{CLOUD}」",
+      "baseline": "{RED XIII}\n「가자, {CLOUD}」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 32,
@@ -349,7 +444,11 @@
           3
         ],
         "japanese_hex": "EE E7 DD FA 7E 53 69 3D EA DE",
-        "patched_hex": "EE E7 DD 13 9B 3D EA DE"
+        "patched_hex": "EE E7 DD 13 9B 3D EA DE",
+        "rewrite_runs": [
+          "「가자, ",
+          "」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -359,12 +458,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "「神羅カンパニーが魔晄エネルギーを\n 実用化してくれたおかげで\n わしらの生活も便利になったもんじゃ」",
-      "baseline": "「신라 컴퍼니가 마황 에너지를\n 실용화해준 덕에 \n 우리들의 생활도 편리해졌구만」",
+      "baseline": "「신라 컴퍼니가 마황 에너지를\n 실용화해 준 덕분에\n 우리 생활도 참 편리해졌지」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 33,
@@ -374,7 +473,12 @@
           3
         ],
         "japanese_hex": "DD FA 35 FA 62 4A 98 29 74 D0 0B FA 69 FA 2B 6E 78 8A 0C D0 9B E7 3F FA CB FC 8C FA 7B 57 65 4F 8D 5F 71 4B 11 25 E7 3F 97 57 87 7B FA 15 FC 3F 85 FE 6D FD 4A 75 73 9D 5F 85 99 17 9F DE",
-        "patched_hex": "DD 77 A8 E4 FC 47 FC 77 32 13 E4 5A FC A5 E4 6E 2D 9B 0D E7 3F 78 FB B1 AC 01 FB E4 E4 FA 6B 6E E4 E7 3F 68 88 4B 7B E4 2B FC A4 45 E4 FC 7B 88 01 FB DA 22 5C DE"
+        "patched_hex": "DD 77 A8 E4 FC 47 FC 77 32 13 E4 5A FC A5 E4 6E 2D 9B 0D E7 3F 78 FB B1 AC 01 FB E4 E4 FA 6B 6E E4 E7 3F 68 88 4B 7B E4 2B FC A4 45 E4 FC 7B 88 01 FB DA 22 5C DE",
+        "rewrite_runs": [
+          "「신라 컴퍼니가 마황 에너지를",
+          " 실용화해 준 덕분에",
+          " 우리 생활도 참 편리해졌지」"
+        ]
       },
       "parts": [
         "",
@@ -386,12 +490,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "「ちと、便利になりすぎたかも\n しれんがの」",
-      "baseline": "「조금 너무 편해지지 않았나\n 싶기도 하지만 말이지」",
+      "baseline": "「조금은 너무 편해졌는지도\n 모르겠지만 말이야」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 34,
@@ -401,7 +505,11 @@
           3
         ],
         "japanese_hex": "DD 61 67 3D FE 6D FD 4A 75 73 89 59 0D 5F 4B 85 E7 3F 57 8D 99 0B 7B DE",
-        "patched_hex": "DD C4 25 E4 2D 80 E4 FC 7B 01 9B 9B E4 7C 7E 28 E7 3F FA AF 71 45 E4 A5 9B 5C E4 26 6C 9B DE"
+        "patched_hex": "DD C4 25 E4 2D 80 E4 FC 7B 01 9B 9B E4 7C 7E 28 E7 3F FA AF 71 45 E4 A5 9B 5C E4 26 6C 9B DE",
+        "rewrite_runs": [
+          "「조금은 너무 편해졌는지도",
+          " 모르겠지만 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -411,12 +519,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "「魔晄炉のある場所の土地は\n どんどんやせていってしまうという話だ」{NEW}\n「この町みたいに\n 魔晄エネルギーは供給してもらうだけ\n ってのが一番いい方法なのさ」",
-      "baseline": "「마황로가 있는 곳의 토지는\n 점점 죽어간다는 것 같아」{NEW}\n「이런 마을처럼\n 마황 에너지를 공급받는 게\n 제일 좋다는 거지」",
+      "baseline": "「마황로가 있는 땅은\n 점점 척박해진다더군」{NEW}\n「이 마을처럼\n 마황 에너지는 공급받기만 하는 게\n 가장 좋은 방법이라는 거지」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 35,
@@ -426,7 +534,14 @@
           3
         ],
         "japanese_hex": "DD FA 69 FA 2B FB A7 7B 6B 8B FB 1A FB 1B 7B FB 6A FA 03 41 E7 3F 27 99 27 99 91 5B 65 6D 9D 65 57 7D 69 67 6D 69 FC 9B 1F DE E8 DD 53 7B FB 34 7F 5F 6D 75 E7 3F FA 69 FA 2B 6E 78 8A 0C D0 41 FB 0E FE 03 57 65 85 87 69 1F 51 E7 3F 9D 65 7B 0B FA 5D FC 05 6D 6D FA 7D FA 6A 73 7B 55 DE",
-        "patched_hex": "DD 5A FC A5 8E 13 E4 91 31 E4 FA 1D 7B E4 0F 9B 31 E7 3F FB D3 FB D3 E4 FB E3 09 15 79 31 E4 1F E4 17 7A DE E8 DD 6C 51 E4 5A 8B FC 20 FB 3F E7 3F 5A FC A5 E4 6E 2D 9B 0D E4 FA 1E FA 2F FB 1C 31 E4 1B E7 3F 56 90 E4 98 79 31 E4 18 9B DE"
+        "patched_hex": "DD 5A FC A5 8E 13 E4 91 31 E4 FA 1D 7B E4 0F 9B 31 E7 3F FB D3 FB D3 E4 FB E3 09 15 79 31 E4 1F E4 17 7A DE E8 DD 6C 51 E4 5A 8B FC 20 FB 3F E7 3F 5A FC A5 E4 6E 2D 9B 0D E4 FA 1E FA 2F FB 1C 31 E4 1B E7 3F 56 90 E4 98 79 31 E4 18 9B DE",
+        "rewrite_runs": [
+          "「마황로가 있는 땅은",
+          " 점점 척박해진다더군」",
+          "「이 마을처럼",
+          " 마황 에너지는 공급받기만 하는 게",
+          " 가장 좋은 방법이라는 거지」"
+        ]
       },
       "parts": [
         "",
@@ -442,12 +557,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "「空中に浮かぶ都市と言われるミッドガル。\n 一度、この目で見てみたいものだわ」",
-      "baseline": "「공중에 떠있는 도시라고 하는 미드갈.\n 한번쯤은 직접 보고 싶어」",
+      "baseline": "「공중에 떠 있는 도시라는 미드가르.\n 한 번은 내 눈으로 보고 싶어」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 36,
@@ -457,7 +572,11 @@
           3
         ],
         "japanese_hex": "DD FA C7 FB 9F 75 FC A2 4B 05 FC 09 FC A3 67 FC 58 97 8D 8B 7E 9C 26 0A 8A 3E E7 3F FA 5D FE 8A 3D 53 7B FA C2 25 FB CF 65 7F 5F 6D 85 7B 1F 97 DE",
-        "patched_hex": "DD FA 1E FA C4 6E E4 FA 88 91 31 E4 45 B0 A8 1E E4 A5 31 E4 62 02 16 3E E7 3F A6 B1 FD 9C 8A E4 9C FB D4 E4 67 1E E4 FA AF 09 DE"
+        "patched_hex": "DD FA 1E FA C4 6E E4 FA 88 91 31 E4 45 B0 A8 1E E4 A5 31 E4 62 02 16 3E E7 3F A6 B1 FD 9C 8A E4 9C FB D4 E4 67 1E E4 FA AF 09 DE",
+        "rewrite_runs": [
+          "「공중에 떠 있는 도시라는 미드가르.",
+          " 한 번은 내 눈으로 보고 싶어」"
+        ]
       },
       "parts": [
         "",
@@ -467,12 +586,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
       "japanese": "「何をしているのかって?\n ミッドガルから送られてくる\n 魔晄エネルギーの圧力を\n チェックしてるのさ」",
-      "baseline": "「뭘하고 있냐고?\n 미드갈에서 전송하여주는\n 마황 에너지의 압력을\n 체크하고 있다고」",
+      "baseline": "「뭘 하고 있느냐고?\n 미드가르에서 보내오는\n 마황 에너지의 압력을\n 확인하고 있어」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 37,
@@ -482,7 +601,13 @@
           3
         ],
         "japanese_hex": "DD FB 27 9B 57 65 6D 8B 7B 4B 9D 65 AF E7 3F 7E 9C 26 0A 8A 4B 87 FE 82 87 8D 65 4F 8B E7 3F FA 69 FA 2B 6E 78 8A 0C D0 7B FD B4 FA C5 9B E7 3F 60 AA 9C 4E 57 65 8B 7B 55 DE",
-        "patched_hex": "DD FB 12 A5 1E E4 91 FB 3A 1E AF E7 3F 62 02 16 6E 54 E4 95 FB 5C A5 82 9A 31 E7 3F 5A FC A5 E4 6E 2D 9B 7B E4 FB 83 FA A3 8B E7 3F BD 4E A5 1E E4 91 79 1E DE"
+        "patched_hex": "DD FB 12 A5 1E E4 91 FB 3A 1E AF E7 3F 62 02 16 6E 54 E4 95 FB 5C A5 82 9A 31 E7 3F 5A FC A5 E4 6E 2D 9B 7B E4 FB 83 FA A3 8B E7 3F BD 4E A5 1E E4 91 79 1E DE",
+        "rewrite_runs": [
+          "「뭘 하고 있느냐고?",
+          " 미드가르에서 보내오는",
+          " 마황 에너지의 압력을",
+          " 확인하고 있어」"
+        ]
       },
       "parts": [
         "",
@@ -496,12 +621,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "「プレジデント神羅が殺されたそうだな。\n それに息子のルーファウス新社長も\n 大ケガしたっていうじゃないか」{NEW}\n「どうだ、初耳だろ?」\n    おっ、事情通!\n    興味ないね",
-      "baseline": "「신라회장이 암살당했다는 것 같아.\n 그리고 아들인 루퍼스 신회장도\n 크게 다쳤다고 하지않나」{NEW}\n「어때,처음 들어보지?」\n    옷,정보통!\n    흥미없어",
+      "baseline": "「프레지던트 신라가 살해됐다더군.\n 아들인 새 사장 루퍼스도\n 크게 다쳤다던데」{NEW}\n「어때, 처음 듣는 얘기지?」\n    오, 소식에 밝은데!\n    관심 없어",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 45,
@@ -511,7 +636,15 @@
           3
         ],
         "japanese_hex": "DD 2D 8C 16 24 98 66 FA 35 FA 62 0B FA 01 55 8D 5F 5D 69 1F 73 3E E7 3F 5D 8D 75 FA 25 FB 0D 7B 8A D0 44 A4 68 58 FB A8 FC 21 FB C5 85 E7 3F FA 09 50 0A 57 5F 9D 65 6D 69 17 9F 73 6D 4B DE E8 DD 27 69 1F 3D FB 3A FD C1 1F 8F AF DE E7 3F 3F 3F 3F 71 9D 3D FB 2D FD 1F FB 46 AE E7 3F 3F 3F 3F FA 9D FB 88 73 6D 79",
-        "patched_hex": "DD 77 A8 FC A6 93 6C E4 C7 FB 49 00 0E 79 31 E4 1F E4 17 7A 3E E7 3F 24 88 1E E4 7A 4B 8F E4 FA B3 FC 77 58 E4 77 FC A6 93 45 E7 3F 4E 1B E4 79 FD A1 79 1E E4 A5 9B 7C 28 DE E8 DD 09 4D 3D FC 20 8C E4 4B 09 67 9B AF DE E7 3F 3F 3F 3F FB A8 3D 96 67 FC 69 AE E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD 77 A8 FC A6 93 6C E4 C7 FB 49 00 0E 79 31 E4 1F E4 17 7A 3E E7 3F 24 88 1E E4 7A 4B 8F E4 FA B3 FC 77 58 E4 77 FC A6 93 45 E7 3F 4E 1B E4 79 FD A1 79 1E E4 A5 9B 7C 28 DE E8 DD 09 4D 3D FC 20 8C E4 4B 09 67 9B AF DE E7 3F 3F 3F 3F FB A8 3D 96 67 FC 69 AE E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「프레지던트 신라가 살해됐다더군.",
+          " 아들인 새 사장 루퍼스도",
+          " 크게 다쳤다던데」",
+          "「어때, 처음 듣는 얘기지?」",
+          "    오, 소식에 밝은데!",
+          "    관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -529,12 +662,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046": {
       "japanese": "「ふふふ……ここだけの話だが\n 神羅親子を襲ったのは\n アバラなんとかいう組織だって話だぜ」",
-      "baseline": "「후후후……여기서만 말하는 건데\n 신라부자를 습격한 건\n 아발뭐시기라는 조직이란 소문이야」",
+      "baseline": "「후후후…… 여기서만 하는 얘긴데\n 신라 부자를 덮친 건\n 아발 뭐시기라는 조직이라더군」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 46,
@@ -544,7 +677,12 @@
           3
         ],
         "japanese_hex": "DD 45 45 45 D2 D2 53 53 1F 51 7B FC 9B 1F 0B E7 3F FA 35 FA 62 FB C6 FB 0D 9B FD 36 9D 5F 7B 41 E7 3F 6A 00 86 73 99 67 4B 6D 69 FC 2A FD 11 1F 9D 65 FC 9B 1F 1B DE",
-        "patched_hex": "DD FC A9 FC A9 FC A9 D2 D2 82 71 54 5C E4 26 A5 31 E4 19 44 E7 3F 77 A8 69 92 0D E4 FC 66 CA A6 E4 19 E7 3F 7A 63 61 B0 71 A8 31 E4 C4 9C 6C C2 E4 73 60 6C 7F DE"
+        "patched_hex": "DD FC A9 FC A9 FC A9 D2 D2 82 71 54 5C E4 26 A5 31 E4 19 44 E7 3F 77 A8 69 92 0D E4 FC 66 CA A6 E4 19 E7 3F 7A 63 61 B0 71 A8 31 E4 C4 9C 6C C2 E4 73 60 6C 7F DE",
+        "rewrite_runs": [
+          "「후후후…… 여기서만 하는 얘긴데",
+          " 신라 부자를 덮친 건",
+          " 아발 뭐시기라는 조직이라더군」"
+        ]
       },
       "parts": [
         "",
@@ -556,12 +694,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "047": {
       "japanese": "「関心なしか?\n 旅をするなら神羅カンパニーの\n 動きには注目したほうがいいぜ」",
-      "baseline": "「관심 없나?\n 여행을 한다면 신라 컴퍼니의\n 동향을 주목하는게 좋다고」",
+      "baseline": "「관심 없나?\n 여행하려면 신라 컴퍼니의\n 움직임을 잘 살피는 게 좋을 텐데」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 47,
@@ -571,7 +709,65 @@
           3
         ],
         "japanese_hex": "DD FC B7 FC 11 73 57 4B AF E7 3F FC D1 9B 59 8B 73 87 FA 35 FA 62 4A 98 29 74 D0 7B E7 3F FA 44 4D 75 41 FD 55 FA C2 57 5F 49 69 0B 6D 6D 1B DE",
-        "patched_hex": "DD 21 FB 73 E4 30 28 AF E7 3F 82 2E 8B E4 A6 79 59 E4 77 A8 E4 FC 47 FC 77 32 7B E7 3F FA 74 FC 92 8B E4 9A FB 09 A5 31 1B E4 98 79 1E DE"
+        "patched_hex": "DD 21 FB 73 E4 30 28 AF E7 3F 82 2E 8B E4 A6 79 59 E4 77 A8 E4 FC 47 FC 77 32 7B E7 3F FA 74 FC 92 8B E4 9A FB 09 A5 31 1B E4 98 79 1E DE",
+        "rewrite_runs": [
+          "「관심 없나?",
+          " 여행하려면 신라 컴퍼니의",
+          " 움직임을 잘 살피는 게 좋을 텐데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3442,
+            "id": 0,
+            "before": [
+              77,
+              38,
+              193,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3442,
+            "id": 0,
+            "before": [
+              77,
+              38,
+              193,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3442,
+            "id": 0,
+            "before": [
+              77,
+              38,
+              193,
+              57
+            ],
+            "after": [
+              215,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -583,12 +779,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "061": {
       "japanese": "「あっ、聞いてくれよ!\n なんかミッドガルにでっかい大砲が\n ついちゃって、すごい事になっているよ」{NEW}\n「テレビによると、ルーファウスの\n 2つめの作戦だとか……」{NEW}\n「あの大砲は真北に向いてるけど……\n 目標は……セフィロス??」",
-      "baseline": "「앗,들어줘!\n 뭔 미드갈에 아주 큰 대포가\n 달아져서,대단한 일이 나버렸다구」{NEW}\n「텔레비젼에 의하면,루퍼스의\n 2번째 작전이라고……」{NEW}\n「그 대포는 정확히 북을 향하고 있지만……\n 목표는……세피로스??」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!\n 미드가르에 엄청나게 큰 대포가 달려서\n 지금 난리가 났다니까」{NEW}\n「텔레비전에서는 루퍼스의\n 두 번째 작전이라고 하던데……」{NEW}\n「대포가 정북쪽을 향하고 있더라……\n 목표는…… 세피로스??」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 61,
@@ -598,7 +794,69 @@
           3
         ],
         "japanese_hex": "DD 6B 9D 3D FC 86 6D 65 4F 8D 95 AE E7 3F 73 99 4B 7E 9C 26 0A 8A 75 25 9D 4B 6D FA 09 FA C3 0B E7 3F 63 6D 61 9F 9D 65 3D 59 13 6D FB 2D 75 73 9D 65 6D 8B 95 DE E8 DD 64 8C 02 75 95 8B 67 3D 8A D0 44 A4 68 58 7B E7 3F 35 63 83 7B FB AE FA AE 1F 67 4B D2 D2 DE E8 DD 6B 7B FA 09 FA C3 41 FA 84 FC 83 75 FD 33 6D 65 8B 51 27 D2 D2 E7 3F FA C2 FC 2D 41 D2 D2 5A 44 A6 8E 58 AF AF DE",
-        "patched_hex": "DD FB 84 3D 4B 09 FC 02 AE E7 3F FB 11 E4 62 02 16 6E E4 7A 9A E4 FC 52 E4 42 48 13 E7 3F FA 66 7A FB D8 54 3D 42 FA 65 A6 E4 90 6C E4 28 40 FA A7 79 22 DE E8 DD FC 64 DC 43 FB D9 6E E4 7B A5 59 3D FA B3 FC 77 58 7B E7 3F 35 B1 FC 11 E4 FB C6 95 6C A8 1E D2 D2 DE E8 DD 24 E4 42 48 31 E4 96 FC A2 AD E4 FB 39 8B E4 FC 92 A5 1E E4 91 9B 5C D2 D2 E7 3F FB 09 FC 82 31 D2 D2 72 76 8E 58 AF AF DE"
+        "patched_hex": "DD FB 84 3D 4B 09 FC 02 AE E7 3F FB 11 E4 62 02 16 6E E4 7A 9A E4 FC 52 E4 42 48 13 E7 3F FA 66 7A FB D8 54 3D 42 FA 65 A6 E4 90 6C E4 28 40 FA A7 79 22 DE E8 DD FC 64 DC 43 FB D9 6E E4 7B A5 59 3D FA B3 FC 77 58 7B E7 3F 35 B1 FC 11 E4 FB C6 95 6C A8 1E D2 D2 DE E8 DD 24 E4 42 48 31 E4 96 FC A2 AD E4 FB 39 8B E4 FC 92 A5 1E E4 91 9B 5C D2 D2 E7 3F FB 09 FC 82 31 D2 D2 72 76 8E 58 AF AF DE",
+        "rewrite_runs": [
+          "「아, 내 얘기 좀 들어 봐!",
+          " 미드가르에 엄청나게 큰 대포가 달려서",
+          " 지금 난리가 났다니까」",
+          "「텔레비전에서는 루퍼스의",
+          " 두 번째 작전이라고 하던데……」",
+          "「대포가 정북쪽을 향하고 있더라……",
+          " 목표는…… 세피로스??」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3805,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              232,
+              57
+            ],
+            "after": [
+              237,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3805,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              232,
+              57
+            ],
+            "after": [
+              237,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3805,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              232,
+              57
+            ],
+            "after": [
+              237,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -618,12 +876,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "071": {
       "japanese": "「この世界は、神羅カンパニーの動きに\n ふりまわされているのさ。\n あんたたちも、それを受け入れる事だな」",
-      "baseline": "「이 세상은 신라 컴퍼니의 움직임에\n 좌지우지되고 있다고.\n 당신들도 영향을 받는다란 거야」",
+      "baseline": "「이 세상은 신라 컴퍼니의 움직임에\n 휘둘리고 있어.\n 너희도 그걸 받아들이는 게 좋을 거야」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 71,
@@ -633,7 +891,65 @@
           3
         ],
         "japanese_hex": "DD 53 7B FA 58 FC 7A 41 3D FA 35 FA 62 4A 98 29 74 D0 7B FA 44 4D 75 E7 3F 45 89 7D 97 55 8D 65 6D 8B 7B 55 3E E7 3F 6B 99 5F 5F 61 85 3D 5D 8D 9B FC 29 51 FB 0A 8D 8B FB 2D 1F 73 DE",
-        "patched_hex": "DD 6C E4 72 0A 8A E4 77 A8 E4 FC 47 FC 77 32 7B E4 FB B4 9C FB C1 6E E7 3F FB E1 9B 68 9B 47 1E E4 91 79 1E 3E E7 3F 00 77 4B 45 E4 FB A0 FC 92 8B E4 FB 1C 31 79 C2 E4 18 7F DE"
+        "patched_hex": "DD 6C E4 72 0A 8A E4 77 A8 E4 FC 47 FC 77 32 7B E4 FB B4 9C FB C1 6E E7 3F FB E1 9B 68 9B 47 1E E4 91 79 1E 3E E7 3F 00 77 4B 45 E4 FB A0 FC 92 8B E4 FB 1C 31 79 C2 E4 18 7F DE",
+        "rewrite_runs": [
+          "「이 세상은 신라 컴퍼니의 움직임에",
+          " 휘둘리고 있어.",
+          " 너희도 그걸 받아들이는 게 좋을 거야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3457,
+            "id": 0,
+            "before": [
+              67,
+              38,
+              237,
+              57
+            ],
+            "after": [
+              239,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3457,
+            "id": 0,
+            "before": [
+              67,
+              38,
+              237,
+              57
+            ],
+            "after": [
+              239,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3457,
+            "id": 0,
+            "before": [
+              67,
+              38,
+              237,
+              57
+            ],
+            "after": [
+              239,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -645,12 +961,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "077": {
       "japanese": "「あっ、聞いてくれよ!」{NEW}\n「何か、おもしろいことでも\n ないかなぁ……?」",
-      "baseline": "「앗,좀 들어봐!」{NEW}\n「뭔가 재밌는 일이라도\n 없으려나……?」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!」{NEW}\n「뭐 재미있는 일이라도\n 없으려나……?」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 77,
@@ -660,7 +976,116 @@
           3
         ],
         "japanese_hex": "DD 6B 9D 3D FC 86 6D 65 4F 8D 95 AE DE E8 DD FB 27 4B 3D 71 85 57 8F 6D 53 67 25 85 E7 3F 73 6D 4B 73 A5 D2 D2 AF DE",
-        "patched_hex": "DD FB 84 3D FB DE E4 4B 09 03 AE DE E8 DD FB 11 13 E4 FB CE FD 57 31 E4 90 6C A8 45 E7 3F 30 0B 70 28 D2 D2 AF DE"
+        "patched_hex": "DD FB 84 3D FB DE E4 4B 09 03 AE DE E8 DD FB 11 13 E4 FB CE FD 57 31 E4 90 6C A8 45 E7 3F 30 0B 70 28 D2 D2 AF DE",
+        "rewrite_runs": [
+          "「아, 내 얘기 좀 들어 봐!」",
+          "「뭐 재미있는 일이라도",
+          " 없으려나……?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3863,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              155,
+              41
+            ],
+            "after": [
+              165,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3863,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              155,
+              41
+            ],
+            "after": [
+              165,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3863,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              155,
+              41
+            ],
+            "after": [
+              165,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3921,
+            "id": 1,
+            "before": [
+              8,
+              70,
+              155,
+              41
+            ],
+            "after": [
+              165,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3921,
+            "id": 1,
+            "before": [
+              8,
+              70,
+              155,
+              41
+            ],
+            "after": [
+              165,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3921,
+            "id": 1,
+            "before": [
+              8,
+              70,
+              155,
+              41
+            ],
+            "after": [
+              165,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -672,12 +1097,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "082": {
       "japanese": "「メテオが落ちてくるだって!?\n やめてほしいぜ、そーゆーことはよ」",
-      "baseline": "「메테오가 떨어진다고!?\n 그만뒀으면 좋겠는데,그런 건 말이야」",
+      "baseline": "「메테오가 떨어진다고!?\n 제발 그런 일만은 없었으면 좋겠어」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 82,
@@ -687,7 +1112,64 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 0B FC 28 61 65 4F 8B 1F 9D 65 AE AF E7 3F 91 83 65 49 57 6D 1B 3D 5D D0 93 D0 53 67 41 95 DE",
-        "patched_hex": "DD 5D A3 83 13 E4 FA 8B 09 9D 79 1E AE AF E7 3F 24 5C FD 3C 0B 59 E4 98 1D 31 44 3D 24 51 E4 19 E4 26 6C 7F DE"
+        "patched_hex": "DD 5D A3 83 13 E4 FA 8B 09 9D 79 1E AE AF E7 3F 24 5C FD 3C 0B 59 E4 98 1D 31 44 3D 24 51 E4 19 E4 26 6C 7F DE",
+        "rewrite_runs": [
+          "「메테오가 떨어진다고!?",
+          " 제발 그런 일만은 없었으면 좋겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3376,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              215,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3376,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              215,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3376,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              215,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -697,12 +1179,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "090": {
       "japanese": "「ミッドガルに行けば、あのメテオが落ちても\n 大丈夫なんじゃないかしら?」{NEW}\n「『魔晄都市』って言うくらいだから\n なんとかなりそうな気がするんだけど……」",
-      "baseline": "「미드갈에 가면,저 메테오가 떨어져도\n 괜찮지 않을까?」{NEW}\n「『마황도시』라고 말할 정도이니까\n 어떻게든 될 것 같은 생각이 드는데……」",
+      "baseline": "「미드가르로 가면 저 메테오가 떨어져도\n 괜찮지 않을까?」{NEW}\n「『마황 도시』라고 하니까\n 어떻게든 될 것 같은데……」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 90,
@@ -712,7 +1194,13 @@
           3
         ],
         "japanese_hex": "DD 7E 9C 26 0A 8A 75 FA 7E 51 01 3D 6B 7B 82 64 70 0B FC 28 61 65 85 E7 3F FA 09 FE 47 FD 21 73 99 17 9F 73 6D 4B 57 87 AF DE E8 DD B0 FA 69 FA 2B FC 09 FC A3 B1 9D 65 FC 58 69 4F 87 6D 1F 4B 87 E7 3F 73 99 67 4B 73 89 5D 69 73 FA 3A 0B 59 8B 99 1F 51 27 D2 D2 DE",
-        "patched_hex": "DD 62 02 16 6E E4 13 59 3D 94 E4 5D A3 83 13 E4 FA 8B 09 FB D8 45 E7 3F FA 21 FD 0E 9B E4 7C 8B 27 AF DE E8 DD FD C8 5A FC A5 45 B0 FD C9 A8 1E E4 26 04 E4 96 45 6C 32 27 E7 3F 09 FA 8C 1B 4A E4 FA 77 E4 1F E4 17 8A E4 2B 14 6C E4 02 31 44 D2 D2 DE"
+        "patched_hex": "DD 62 02 16 6E E4 13 59 3D 94 E4 5D A3 83 13 E4 FA 8B 09 FB D8 45 E7 3F FA 21 FD 0E 9B E4 7C 8B 27 AF DE E8 DD FD C8 5A FC A5 45 B0 FD C9 A8 1E E4 26 04 E4 96 45 6C 32 27 E7 3F 09 FA 8C 1B 4A E4 FA 77 E4 1F E4 17 8A E4 2B 14 6C E4 02 31 44 D2 D2 DE",
+        "rewrite_runs": [
+          "「미드가르로 가면 저 메테오가 떨어져도",
+          " 괜찮지 않을까?」",
+          "「『마황 도시』라고 하니까",
+          " 어떻게든 될 것 같은데……」"
+        ]
       },
       "parts": [
         "",
@@ -726,12 +1214,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "091": {
       "japanese": "「お若いの、空いっぱいに見えとる\n あのメテオが落ちてくるなんて\n 信じられるかの?」",
-      "baseline": "「젊은이여,하늘을 가득 메운\n 저 메테오가 떨어진다니\n 믿겨지겠는가?」",
+      "baseline": "「젊은이, 하늘을 가득 채운\n 저 메테오가 떨어진다니\n 믿을 수 있겠나?」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 91,
@@ -741,7 +1229,12 @@
           3
         ],
         "japanese_hex": "DD 71 FD 0A 6D 7B 3D FA C7 6D 9D 2A 6D 75 FB CF 6F 67 8B E7 3F 6B 7B 82 64 70 0B FC 28 61 65 4F 8B 73 99 65 E7 3F FC 8B 17 87 8D 8B 4B 7B AF DE",
-        "patched_hex": "DD FD 8A 8A 6C 82 3D A5 FA 5E 8B E4 13 FA 7E E4 5D FC AE E7 3F 94 E4 5D A3 83 13 E4 FA 8B 09 9D 79 32 E7 3F FB 16 FA 0F 9B 1D 31 13 AF DE"
+        "patched_hex": "DD FD 8A 8A 6C 82 3D A5 FA 5E 8B E4 13 FA 7E E4 5D FC AE E7 3F 94 E4 5D A3 83 13 E4 FA 8B 09 9D 79 32 E7 3F FB 16 FA 0F 9B 1D 31 13 AF DE",
+        "rewrite_runs": [
+          "「젊은이, 하늘을 가득 채운",
+          " 저 메테오가 떨어진다니",
+          " 믿을 수 있겠나?」"
+        ]
       },
       "parts": [
         "",
@@ -753,12 +1246,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "092": {
       "japanese": "「こうなってしもうては\n 神羅カンパニーだけが\n わしらの頼りじゃて」",
-      "baseline": "「이리 되어버리면\n 신라 컴퍼니만이\n 의지할 수 있구먼」",
+      "baseline": "「이렇게 된 마당에는\n 신라 컴퍼니만이\n 우리 기댈 곳이구먼」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 92,
@@ -768,7 +1261,65 @@
           3
         ],
         "japanese_hex": "DD 53 69 73 9D 65 57 85 69 65 41 E7 3F FA 35 FA 62 4A 98 29 74 D0 1F 51 0B E7 3F 97 57 87 7B FD 09 89 17 9F 65 DE",
-        "patched_hex": "DD 6C 88 E4 47 09 40 88 59 E7 3F 77 A8 E4 FC 47 FC 77 32 5C 6C E7 3F 7B 9B 04 E4 BB E4 91 22 FA D0 DE"
+        "patched_hex": "DD 6C 88 E4 47 09 40 88 59 E7 3F 77 A8 E4 FC 47 FC 77 32 5C 6C E7 3F 7B 9B 04 E4 BB E4 91 22 FA D0 DE",
+        "rewrite_runs": [
+          "「이렇게 된 마당에는",
+          " 신라 컴퍼니만이",
+          " 우리 기댈 곳이구먼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3183,
+            "id": 0,
+            "before": [
+              80,
+              28,
+              142,
+              57
+            ],
+            "after": [
+              143,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3183,
+            "id": 0,
+            "before": [
+              80,
+              28,
+              142,
+              57
+            ],
+            "after": [
+              143,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3183,
+            "id": 0,
+            "before": [
+              80,
+              28,
+              142,
+              57
+            ],
+            "after": [
+              143,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -780,12 +1331,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "093": {
       "japanese": "「最後の頼みの神羅カンパニーも\n テロリストにやられてしもうて……\n わしらはこのまま死ぬのかのぉ?」",
-      "baseline": "「최후의 보루인 신라 컴퍼니도\n 테러리스트에게 당해버리다니……\n 우리들은 이대로 죽는 겐가?」",
+      "baseline": "「마지막으로 믿던 신라 컴퍼니마저\n 테러리스트에게 당해 버렸으니……\n 우린 이대로 죽는 겐가?」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 93,
@@ -795,7 +1346,65 @@
           3
         ],
         "japanese_hex": "DD FB 39 FA 88 7B FD 09 7F 7B FA 35 FA 62 4A 98 29 74 D0 85 E7 3F 64 8E 88 58 66 75 91 87 8D 65 57 85 69 65 D2 D2 E7 3F 97 57 87 41 53 7B 7D 7D FA 26 77 7B 4B 7B AD AF DE",
-        "patched_hex": "DD FC 2B FC A9 7B E4 67 FA B3 8F E4 77 A8 E4 FC 47 FC 77 32 45 E7 3F A3 50 88 58 66 6E 1B E4 00 01 40 88 79 32 D2 D2 E7 3F 68 88 4B 8A E4 6C 42 8E E4 FB E3 31 E4 FC BF 13 AF DE"
+        "patched_hex": "DD FC 2B FC A9 7B E4 67 FA B3 8F E4 77 A8 E4 FC 47 FC 77 32 45 E7 3F A3 50 88 58 66 6E 1B E4 00 01 40 88 79 32 D2 D2 E7 3F 68 88 4B 8A E4 6C 42 8E E4 FB E3 31 E4 FC BF 13 AF DE",
+        "rewrite_runs": [
+          "「마지막으로 믿던 신라 컴퍼니마저",
+          " 테러리스트에게 당해 버렸으니……",
+          " 우린 이대로 죽는 겐가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3168,
+            "id": 0,
+            "before": [
+              80,
+              28,
+              202,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3168,
+            "id": 0,
+            "before": [
+              80,
+              28,
+              202,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3168,
+            "id": 0,
+            "before": [
+              80,
+              28,
+              202,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -807,12 +1416,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "094": {
       "japanese": "「メテオが落ちてくるんだろ?\n 神羅カンパニーがなんとかしてくれないと\n みんな死んでしまうことになるな」",
-      "baseline": "「메테오는 떨어지겠지?\n 신라 컴퍼니가 어떻게든 해주지 않으면\n 모두 죽어 버리겠구만」",
+      "baseline": "「메테오가 떨어진다며?\n 신라 컴퍼니가 어떻게든 해 주지 않으면\n 모두 죽고 말겠지」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 94,
@@ -822,7 +1431,65 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 0B FC 28 61 65 4F 8B 99 1F 8F AF E7 3F FA 35 FA 62 4A 98 29 74 D0 0B 73 99 67 4B 57 65 4F 8D 73 6D 67 E7 3F 7F 99 73 FA 26 99 25 57 7D 69 53 67 75 73 8B 73 DE",
-        "patched_hex": "DD 5D A3 83 31 E4 FA 8B 09 9B 1D 9B AF E7 3F 77 A8 E4 FC 47 FC 77 32 13 E4 09 FA 8C 1B 4A E4 01 9A 9B E4 7C 0B 59 E7 3F 5E 49 E4 FB E3 09 E4 40 88 1D 22 5C DE"
+        "patched_hex": "DD 5D A3 83 31 E4 FA 8B 09 9B 1D 9B AF E7 3F 77 A8 E4 FC 47 FC 77 32 13 E4 09 FA 8C 1B 4A E4 01 9A 9B E4 7C 0B 59 E7 3F 5E 49 E4 FB E3 09 E4 40 88 1D 22 5C DE",
+        "rewrite_runs": [
+          "「메테오가 떨어진다며?",
+          " 신라 컴퍼니가 어떻게든 해 주지 않으면",
+          " 모두 죽고 말겠지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2930,
+            "id": 0,
+            "before": [
+              71,
+              18,
+              233,
+              57
+            ],
+            "after": [
+              241,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2930,
+            "id": 0,
+            "before": [
+              71,
+              18,
+              233,
+              57
+            ],
+            "after": [
+              241,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2930,
+            "id": 0,
+            "before": [
+              71,
+              18,
+              233,
+              57
+            ],
+            "after": [
+              241,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -834,12 +1501,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "095": {
       "japanese": "「いまさら魔晄エネルギーの圧力を\n チェックなんてしても\n しかたがないのだろうけど……」{NEW}\n「こんな時だからこそ、ヤケにならずに\n 今までどおりキチンと生活して\n いかなきゃいけない、そう思うんだ」",
-      "baseline": "「이제와서 마황 에너지의 압력을\n 체크 해봤자\n 별 수 없겠지지만……」{NEW}\n「이런 때이니 만큼,더욱\n 지금까지대로 똑바로 생활해 나아\n 가지 않으면 안된다라고,그렇게 생각해」",
+      "baseline": "「이제 와서 마황 에너지의 압력을\n 확인해 봤자\n 소용없을지도 모르지만……」{NEW}\n「이럴 때일수록 자포자기하지 말고\n 평소처럼 성실하게 살아야 한다고\n 난 그렇게 생각해」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 95,
@@ -849,7 +1516,15 @@
           3
         ],
         "japanese_hex": "DD 6D 7D 55 87 FA 69 FA 2B 6E 78 8A 0C D0 7B FD B4 FA C5 9B E7 3F 60 AA 9C 4E 73 99 65 57 65 85 E7 3F 57 4B 5F 0B 73 6D 7B 1F 8F 69 51 27 D2 D2 DE E8 DD 53 99 73 FA AB 1F 4B 87 53 5D 3D 90 50 75 73 87 19 75 E7 3F FB 92 7D 25 27 71 89 4C 60 98 67 FA 15 FC 3F 57 65 E7 3F 6D 4B 73 4D 9F 6D 51 73 6D 3D 5D 69 FC 8D 69 99 1F DE",
-        "patched_hex": "DD 6C 56 84 54 E4 5A FC A5 E4 6E 2D 9B 7B E4 FB 83 FA A3 8B E7 3F BD 4E E4 01 FD 53 92 E7 3F 06 E4 BB E4 30 1D 9B 9B 5C D2 D2 DE E8 DD 6C 51 E4 4D 6C 32 E4 5C FD AC 3D 55 FB B2 E7 3F 9B 25 27 9B 42 8E E4 FD 43 A7 8E E4 2B FC A4 01 E4 28 7A E7 3F 13 9B E4 7C 0B 59 E4 8D FB 8B 79 A8 1E 3D 24 53 1B E4 2B 14 01 DE"
+        "patched_hex": "DD 6C 56 84 54 E4 5A FC A5 E4 6E 2D 9B 7B E4 FB 83 FA A3 8B E7 3F BD 4E E4 01 FD 53 92 E7 3F 06 E4 BB E4 30 1D 9B 9B 5C D2 D2 DE E8 DD 6C 51 E4 4D 6C 32 E4 5C FD AC 3D 55 FB B2 E7 3F 9B 25 27 9B 42 8E E4 FD 43 A7 8E E4 2B FC A4 01 E4 28 7A E7 3F 13 9B E4 7C 0B 59 E4 8D FB 8B 79 A8 1E 3D 24 53 1B E4 2B 14 01 DE",
+        "rewrite_runs": [
+          "「이제 와서 마황 에너지의 압력을",
+          " 확인해 봤자",
+          " 소용없을지도 모르지만……」",
+          "「이럴 때일수록 자포자기하지 말고",
+          " 평소처럼 성실하게 살아야 한다고",
+          " 난 그렇게 생각해」"
+        ]
       },
       "parts": [
         "",
@@ -867,12 +1542,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "102": {
       "japanese": "「ん? あんた、旅行者だね。{PAUSE}\n 世界を旅する時に知っておくと\n 役立つことがあるのだけれど……」{NEW}\n「教えて欲しいかい?」\n    はい\n    いいえ",
-      "baseline": "「응? 당신 여행자시군요.{PAUSE}\n 세상을 여행할 때 알아두면\n 쓸모가 있을법한 게 있는데……」{NEW}\n「알고 싶나요?」\n    예\n    아니오",
+      "baseline": "「응? 여행 중인가 보네.{PAUSE}\n 세상을 여행할 때 알아 두면\n 도움이 될 게 있는데……」{NEW}\n「알려 줄까?」\n    예\n    아니요",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 102,
@@ -882,7 +1557,15 @@
           3
         ],
         "japanese_hex": "DD 99 AF 3F 6B 99 5F 3D FC D1 FA 7E FA 5F 1F 79 3E FE DC E7 3F FA 58 FC 7A 9B FC D1 59 8B FA AB 75 FC 85 9D 65 71 4F 67 E7 3F FD 1D FC AF 63 53 67 0B 6B 8B 7B 1F 51 8D 27 D2 D2 DE E8 DD FC 76 6F 65 FD 60 57 6D 4B 6D AF DE E7 3F 3F 3F 3F 41 6D E7 3F 3F 3F 3F 6D 6D 6F",
-        "patched_hex": "DD FB BE AF E4 00 77 E4 82 2E 92 B0 23 85 3E FE DC E7 3F 72 0A 8B E4 82 2E 04 E4 4D E4 E1 7A 49 59 E7 3F FB 7D 5E 13 E4 91 8B FB 28 A6 E4 1B E4 91 31 44 D2 D2 DE E8 DD E1 1E E4 FA AF 28 85 AF DE E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83"
+        "patched_hex": "DD FB BE AF E4 00 77 E4 82 2E 92 B0 23 85 3E FE DC E7 3F 72 0A 8B E4 82 2E 04 E4 4D E4 E1 7A 49 59 E7 3F FB 7D 5E 13 E4 91 8B FB 28 A6 E4 1B E4 91 31 44 D2 D2 DE E8 DD E1 1E E4 FA AF 28 85 AF DE E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83",
+        "rewrite_runs": [
+          "「응? 여행 중인가 보네.",
+          " 세상을 여행할 때 알아 두면",
+          " 도움이 될 게 있는데……」",
+          "「알려 줄까?」",
+          "    예",
+          "    아니요"
+        ]
       },
       "parts": [
         "",
@@ -900,12 +1583,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "103": {
       "japanese": "「それじゃ、ワールドマップでの\n コントローラ操作について\n 説明してあげるとしよう」{NEW}\n「さて、何を教えてあげようか?」\n    視点の切替について\n    地図の表示について\n    ボタン操作について",
-      "baseline": "「자,그럼 월드맵에서\n 컨트롤러 조작에 대해\n 설명해드리죠」{NEW}\n「자아,어떤게 궁금한가요?」\n    시점 변환에 대하여\n    지도의 표시에 대하여\n    버튼 조작에 대하여",
+      "baseline": "「그럼 월드 맵에서의\n 컨트롤러 조작 방법을\n 설명해 줄게」{NEW}\n「자, 뭘 알려 줄까?」\n    시점 바꾸기\n    지도 표시하기\n    버튼 조작",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 103,
@@ -915,7 +1598,16 @@
           3
         ],
         "japanese_hex": "DD 5D 8D 17 9F 3D 96 D0 8A 26 7C 9C 2D 25 7B E7 3F 52 98 66 8E D0 86 FB E0 FB AE 75 63 6D 65 E7 3F FC CA FA 52 57 65 6B 11 8B 67 57 95 69 DE E8 DD 55 65 3D FB 27 9B FC 76 6F 65 6B 11 95 69 4B AF DE E7 3F 3F 3F 3F FB 86 FA 30 7B FB E4 FB E5 75 63 6D 65 E7 3F 3F 3F 3F FA 03 FB 26 7B FE 5E FD 86 75 63 6D 65 E7 3F 3F 3F 3F 08 5E 98 FB E0 FB AE 75 63 6D 65",
-        "patched_hex": "DD 92 3D 24 FB 3F E4 FB B8 02 FA CD 6E 54 E7 3F FC 46 66 FA AC 50 E4 C4 FB C6 6E E4 42 01 E7 3F FB 51 FB 08 01 02 88 99 DE E8 DD 92 7A 3D 09 FA 8A 1B E4 FA 27 25 A6 13 85 AF DE E7 3F 3F 3F 3F B0 FB D3 E4 BC FC A3 6E E4 42 A5 82 E7 3F 3F 3F 3F 9B 45 7B E4 FC 82 B0 6E E4 42 A5 82 E7 3F 3F 3F 3F 40 FC 6D E4 C4 FB C6 6E E4 42 A5 82"
+        "patched_hex": "DD 92 3D 24 FB 3F E4 FB B8 02 FA CD 6E 54 E7 3F FC 46 66 FA AC 50 E4 C4 FB C6 6E E4 42 01 E7 3F FB 51 FB 08 01 02 88 99 DE E8 DD 92 7A 3D 09 FA 8A 1B E4 FA 27 25 A6 13 85 AF DE E7 3F 3F 3F 3F B0 FB D3 E4 BC FC A3 6E E4 42 A5 82 E7 3F 3F 3F 3F 9B 45 7B E4 FC 82 B0 6E E4 42 A5 82 E7 3F 3F 3F 3F 40 FC 6D E4 C4 FB C6 6E E4 42 A5 82",
+        "rewrite_runs": [
+          "「그럼 월드 맵에서의",
+          " 컨트롤러 조작 방법을",
+          " 설명해 줄게」",
+          "「자, 뭘 알려 줄까?」",
+          "    시점 바꾸기",
+          "    지도 표시하기",
+          "    버튼 조작"
+        ]
       },
       "parts": [
         "",
@@ -935,12 +1627,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "104": {
       "japanese": "「他に何か、ききたいことがあるかい?」\n    地図の表示について\n    ボタン操作について\n    もう、いいです",
-      "baseline": "「더 듣고 싶은게 있나요?」\n    지도의 표시에 대하여\n    버튼 조작에 대하여\n    충분합니다",
+      "baseline": "「더 궁금한 게 있어?」\n    지도 표시하기\n    버튼 조작\n    이제 괜찮아요",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 104,
@@ -950,7 +1642,13 @@
           3
         ],
         "japanese_hex": "DD FD 1A 75 FB 27 4B 3D 4D 4D 5F 6D 53 67 0B 6B 8B 4B 6D AF DE E7 3F 3F 3F 3F FA 03 FB 26 7B FE 5E FD 86 75 63 6D 65 E7 3F 3F 3F 3F 08 5E 98 FB E0 FB AE 75 63 6D 65 E7 3F 3F 3F 3F 85 69 3D 6D 6D 25 59",
-        "patched_hex": "DD 55 E4 FA 7F 1E E4 FA AF 8A 1B E4 91 28 85 AF DE E7 3F 3F 3F 3F 9B 45 7B E4 FC 82 B0 6E E4 42 A5 82 E7 3F 3F 3F 3F 40 FC 6D E4 C4 FB C6 6E E4 42 A5 82 E7 3F 3F 3F 3F FC 32 89 FC 8E 32 79"
+        "patched_hex": "DD 55 E4 FA 7F 1E E4 FA AF 8A 1B E4 91 28 85 AF DE E7 3F 3F 3F 3F 9B 45 7B E4 FC 82 B0 6E E4 42 A5 82 E7 3F 3F 3F 3F 40 FC 6D E4 C4 FB C6 6E E4 42 A5 82 E7 3F 3F 3F 3F FC 32 89 FC 8E 32 79",
+        "rewrite_runs": [
+          "「더 궁금한 게 있어?」",
+          "    지도 표시하기",
+          "    버튼 조작",
+          "    이제 괜찮아요"
+        ]
       },
       "parts": [
         "",
@@ -964,12 +1662,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "105": {
       "japanese": "「他に何か、ききたいことがあるかい?」\n    視点の切替について\n    ボタン操作について\n    もう、いいです",
-      "baseline": "「더 듣고 싶은게 있나요?」\n    시점 변환에 대하여\n    버튼 조작에 대하여\n    충분합니다",
+      "baseline": "「더 궁금한 게 있어?」\n    시점 바꾸기\n    버튼 조작\n    이제 괜찮아요",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 105,
@@ -979,7 +1677,13 @@
           3
         ],
         "japanese_hex": "DD FD 1A 75 FB 27 4B 3D 4D 4D 5F 6D 53 67 0B 6B 8B 4B 6D AF DE E7 3F 3F 3F 3F FB 86 FA 30 7B FB E4 FB E5 75 63 6D 65 E7 3F 3F 3F 3F 08 5E 98 FB E0 FB AE 75 63 6D 65 E7 3F 3F 3F 3F 85 69 3D 6D 6D 25 59",
-        "patched_hex": "DD 55 E4 FA 7F 1E E4 FA AF 8A 1B E4 91 28 85 AF DE E7 3F 3F 3F 3F B0 FB D3 E4 BC FC A3 6E E4 42 A5 82 E7 3F 3F 3F 3F 40 FC 6D E4 C4 FB C6 6E E4 42 A5 82 E7 3F 3F 3F 3F FC 32 89 FC 8E 32 79"
+        "patched_hex": "DD 55 E4 FA 7F 1E E4 FA AF 8A 1B E4 91 28 85 AF DE E7 3F 3F 3F 3F B0 FB D3 E4 BC FC A3 6E E4 42 A5 82 E7 3F 3F 3F 3F 40 FC 6D E4 C4 FB C6 6E E4 42 A5 82 E7 3F 3F 3F 3F FC 32 89 FC 8E 32 79",
+        "rewrite_runs": [
+          "「더 궁금한 게 있어?」",
+          "    시점 바꾸기",
+          "    버튼 조작",
+          "    이제 괜찮아요"
+        ]
       },
       "parts": [
         "",
@@ -993,12 +1697,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "106": {
       "japanese": "「他に何か、ききたいことがあるかい?」\n    視点の切替について\n    地図の表示について\n    もう、いいです",
-      "baseline": "「더 듣고 싶은게 있나요?」\n    시점 변환에 대하여\n    지도의 표시에 대하여\n    충분합니다",
+      "baseline": "「더 궁금한 게 있어?」\n    시점 바꾸기\n    지도 표시하기\n    이제 괜찮아요",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 106,
@@ -1008,7 +1712,13 @@
           3
         ],
         "japanese_hex": "DD FD 1A 75 FB 27 4B 3D 4D 4D 5F 6D 53 67 0B 6B 8B 4B 6D AF DE E7 3F 3F 3F 3F FB 86 FA 30 7B FB E4 FB E5 75 63 6D 65 E7 3F 3F 3F 3F FA 03 FB 26 7B FE 5E FD 86 75 63 6D 65 E7 3F 3F 3F 3F 85 69 3D 6D 6D 25 59",
-        "patched_hex": "DD 55 E4 FA 7F 1E E4 FA AF 8A 1B E4 91 28 85 AF DE E7 3F 3F 3F 3F B0 FB D3 E4 BC FC A3 6E E4 42 A5 82 E7 3F 3F 3F 3F 9B 45 7B E4 FC 82 B0 6E E4 42 A5 82 E7 3F 3F 3F 3F FC 32 89 FC 8E 32 79"
+        "patched_hex": "DD 55 E4 FA 7F 1E E4 FA AF 8A 1B E4 91 28 85 AF DE E7 3F 3F 3F 3F B0 FB D3 E4 BC FC A3 6E E4 42 A5 82 E7 3F 3F 3F 3F 9B 45 7B E4 FC 82 B0 6E E4 42 A5 82 E7 3F 3F 3F 3F FC 32 89 FC 8E 32 79",
+        "rewrite_runs": [
+          "「더 궁금한 게 있어?」",
+          "    시점 바꾸기",
+          "    지도 표시하기",
+          "    이제 괜찮아요"
+        ]
       },
       "parts": [
         "",
@@ -1022,12 +1732,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "108": {
       "japanese": "「この世界の地図は{PURPLE}【スタートボタン】{WHITE}を\n 押してやると、見ることができる」{NEW}\n「地図には、大きいものと小さいものがあるから\n 場合によって使い分けてやれば\n 道に迷うことも少なくなると思うよ」{NEW}\n「{PURPLE}【スタートボタン】{WHITE}を何回か押してやれば\n 地図を切り替えたり、消すことができるんだ。\n 便利だろ?」",
-      "baseline": "「이 세계의 지도는 {PURPLE}【스타트 버튼】{WHITE}을\n 누르면 볼 수 있습니다」{NEW}\n「지도에는 큰 것과 작은 것이 있으니\n 상황에 따라서 사용한다면\n 길을 잃는 일이 줄어들 거라 생각해요」{NEW}\n「{PURPLE}【스타트 버튼】{WHITE}을 계속 누르면\n 지도를 전환하거나,없애는 게 가능합니다.\n 편리하죠?」",
+      "baseline": "「이 세계의 지도는 {PURPLE}【스타트 버튼】{WHITE}을\n 누르면 볼 수 있어」{NEW}\n「큰 지도와 작은 지도가 있으니까\n 상황에 맞게 골라 쓰면\n 길을 헤맬 일도 줄어들 거야」{NEW}\n「{PURPLE}【스타트 버튼】{WHITE}을 몇 번 누르면\n 지도를 바꾸거나 없앨 수 있지.\n 편리하지?」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 108,
@@ -1037,7 +1747,21 @@
           3
         ],
         "japanese_hex": "DD 53 7B FA 58 FC 7A 7B FA 03 FB 26 41 FE D5 D7 58 5E D0 66 08 5E 98 D8 FE D9 9B E7 3F FC 72 57 65 91 8B 67 3D FB CF 8B 53 67 0B 25 4D 8B DE E8 DD FA 03 FB 26 75 41 3D FA 09 4D 6D 85 7B 67 FB 7E 55 6D 85 7B 0B 6B 8B 4B 87 E7 3F FB 1A FA 4E 75 95 9D 65 FA 21 6D FA 81 51 65 91 8D 01 E7 3F FC 16 75 FC 1C 69 53 67 85 FC B2 73 4F 73 8B 67 FC 8D 69 95 DE E8 DD FE D5 D7 58 5E D0 66 08 5E 98 D8 FE D9 9B FB 27 FA 8E 4B FC 72 57 65 91 8D 01 E7 3F FA 03 FB 26 9B FB E4 89 FB E5 6F 5F 89 3D FA 98 59 53 67 0B 25 4D 8B 99 1F 3E E7 3F FE 6D FD 4A 1F 8F AF DE",
-        "patched_hex": "DD 6C E4 72 FA 17 7B E4 9B 45 31 E4 FE D5 FD CB 58 A2 66 E4 40 FC 6D FD CC FE D9 8B E7 3F FA 58 97 59 E4 FB 32 E4 BB E4 91 FC 66 32 79 DE E8 DD 9B 45 6E 31 E4 FC 52 E4 1F 20 E4 FB C6 8A E4 1F 6C E4 91 0B 32 E7 3F 0A FC A5 6E E4 FA 85 A8 54 E4 6D FB B1 A6 79 59 E7 3F FA 31 8B E4 FD 89 31 E4 90 6C E4 FB E5 09 4B E4 18 A8 E4 2B 14 01 85 DE E8 DD FE D5 FD CB 58 A2 66 E4 40 FC 6D FD CC FE D9 8B E4 FA 17 74 E4 FA 58 97 59 E7 3F 9B 45 0D E4 95 FC A3 A5 18 28 3D 30 FB 87 31 E4 1B E4 13 FA 5F FC 8E 32 79 3E E7 3F FC 7B 88 A5 99 AF DE"
+        "patched_hex": "DD 6C E4 72 FA 17 7B E4 9B 45 31 E4 FE D5 FD CB 58 A2 66 E4 40 FC 6D FD CC FE D9 8B E7 3F FA 58 97 59 E4 FB 32 E4 BB E4 91 FC 66 32 79 DE E8 DD 9B 45 6E 31 E4 FC 52 E4 1F 20 E4 FB C6 8A E4 1F 6C E4 91 0B 32 E7 3F 0A FC A5 6E E4 FA 85 A8 54 E4 6D FB B1 A6 79 59 E7 3F FA 31 8B E4 FD 89 31 E4 90 6C E4 FB E5 09 4B E4 18 A8 E4 2B 14 01 85 DE E8 DD FE D5 FD CB 58 A2 66 E4 40 FC 6D FD CC FE D9 8B E4 FA 17 74 E4 FA 58 97 59 E7 3F 9B 45 0D E4 95 FC A3 A5 18 28 3D 30 FB 87 31 E4 1B E4 13 FA 5F FC 8E 32 79 3E E7 3F FC 7B 88 A5 99 AF DE",
+        "rewrite_runs": [
+          "「이 세계의 지도는 ",
+          "【스타트 버튼】",
+          "을",
+          " 누르면 볼 수 있어」",
+          "「큰 지도와 작은 지도가 있으니까",
+          " 상황에 맞게 골라 쓰면",
+          " 길을 헤맬 일도 줄어들 거야」",
+          "「",
+          "【스타트 버튼】",
+          "을 몇 번 누르면",
+          " 지도를 바꾸거나 없앨 수 있지.",
+          " 편리하지?」"
+        ]
       },
       "parts": [
         "",
@@ -1067,12 +1791,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "110": {
       "japanese": "「ワールドマップではメニューを開けば\n どこでもセーブできるから\n セーブはこまめにとったほうがいいよ」{NEW}\n「それじゃ、よい旅を」",
-      "baseline": "「월드맵에서는 메뉴를 열면\n 어디에서든 세이브가 가능하니\n 세이브는 틈틈히 하는게 좋아요」{NEW}\n「그럼 즐거운 여행이 되시길」",
+      "baseline": "「월드 맵에서는 메뉴를 열면\n 어디서나 저장할 수 있으니까\n 틈틈이 저장하는 게 좋아」{NEW}\n「그럼 좋은 여행 되길」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 110,
@@ -1082,7 +1806,13 @@
           3
         ],
         "japanese_hex": "DD 96 D0 8A 26 7C 9C 2D 25 41 82 74 A0 D0 9B FB 79 51 01 E7 3F 27 53 25 85 5A D0 04 25 4D 8B 4B 87 E7 3F 5A D0 04 41 53 7D 83 75 67 9D 5F 49 69 0B 6D 6D 95 DE E8 DD 5D 8D 17 9F 3D 95 6D FC D1 9B DE",
-        "patched_hex": "DD FB B8 02 FA CD 6E 54 31 E4 5D FA 5C 0D E4 FB 9C 59 E7 3F 09 FA 97 6E 54 4A E4 72 6C 6B 13 E4 13 FA 5F A5 32 E7 3F 72 6C 6B 31 E4 FC 6F FC 6F AD E4 A5 31 1B E4 98 7A 85 DE E8 DD 24 FB 3F E4 FC 08 18 FC AE E4 82 2E 6C E4 47 B0 FA 31 DE"
+        "patched_hex": "DD FB B8 02 FA CD 6E 54 31 E4 5D FA 5C 0D E4 FB 9C 59 E7 3F 09 FA 97 6E 54 4A E4 72 6C 6B 13 E4 13 FA 5F A5 32 E7 3F 72 6C 6B 31 E4 FC 6F FC 6F AD E4 A5 31 1B E4 98 7A 85 DE E8 DD 24 FB 3F E4 FC 08 18 FC AE E4 82 2E 6C E4 47 B0 FA 31 DE",
+        "rewrite_runs": [
+          "「월드 맵에서는 메뉴를 열면",
+          " 어디서나 저장할 수 있으니까",
+          " 틈틈이 저장하는 게 좋아」",
+          "「그럼 좋은 여행 되길」"
+        ]
       },
       "parts": [
         "",
@@ -1096,12 +1826,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "111": {
       "japanese": "「そうかい? それは残念。\n それじゃ、よい旅を」",
-      "baseline": "「그런가요? 아쉽군요.\n 그럼 즐거운 여행이 되시길」",
+      "baseline": "「그래? 그건 아쉽네.\n 그럼 좋은 여행 되길」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 111,
@@ -1111,7 +1841,11 @@
           3
         ],
         "japanese_hex": "DD 5D 69 4B 6D AF 3F 5D 8D 41 FC B0 FD B0 3E E7 3F 5D 8D 17 9F 3D 95 6D FC D1 9B DE",
-        "patched_hex": "DD 24 51 13 85 AF E4 7A FD 5D 23 85 3E E7 3F 24 FB 3F E4 FC 08 18 FC AE E4 82 2E 6C E4 47 B0 FA 31 DE"
+        "patched_hex": "DD 24 51 13 85 AF E4 7A FD 5D 23 85 3E E7 3F 24 FB 3F E4 FC 08 18 FC AE E4 82 2E 6C E4 47 B0 FA 31 DE",
+        "rewrite_runs": [
+          "「그래? 그건 아쉽네.",
+          " 그럼 좋은 여행 되길」"
+        ]
       },
       "parts": [
         "",
@@ -1121,12 +1855,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "115-D1": {
       "japanese": "「え? 友人をさがしてる?\n ライフストリームはどこかって?」{NEW}\n「ん〜、君の友人の事はしらないけど\n ライフストリームについては\n 聞いたことあるよ」{NEW}\n「{CYAN}【南の島】{WHITE}に旅行に言った時\n ある医者に世話になったんだけど\n その時に医者からそんな言葉を\n 聞いたような覚えがあるけど……」",
-      "baseline": "「에? 친구를 찾고 있다고?\n 라이프 스트림은 어디냐고?」{NEW}\n「음,네 친구는 모르겠지만\n 라이프 스트림에 대해서는\n 들은 적이 있어」{NEW}\n「{CYAN}【남쪽 섬】{WHITE}에 여행 갔을 때\n 어느 의사에게 신세를 졌었는데\n 그때 그런 말을\n 들은 것 같은 기억이……」",
+      "baseline": "「응? 친구를 찾고 있다고?\n 라이프 스트림이 어디 있느냐고?」{NEW}\n「음~, 네 친구는 모르겠지만\n 라이프 스트림에 관해서는\n 들은 적이 있어」{NEW}\n「{CYAN}【남쪽 섬】{WHITE}으로 여행 갔을 때\n 어떤 의사에게 신세를 졌는데\n 그때 그 의사가 그런 말을 했던\n 기억이 나는 것 같아……」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 115,
@@ -1134,7 +1868,39 @@
           1
         ],
         "japanese_hex": "DD 6F AF 3F FD 00 FB 91 9B 55 0B 57 65 8B AF E7 3F 86 6C 44 58 66 88 D0 80 41 27 53 4B 9D 65 AF DE E8 DD 99 D1 3D FB AB 7B FD 00 FB 91 7B FB 2D 41 57 87 73 6D 51 27 E7 3F 86 6C 44 58 66 88 D0 80 75 63 6D 65 41 E7 3F FC 86 6D 5F 53 67 6B 8B 95 DE E8 DD FE D7 D7 FA B2 7B FE 08 D8 FE D9 75 FC D1 FA 7E 75 FC 58 9D 5F FA AB E7 3F 6B 8B FD 9A FA 5F 75 FA 58 FC 9B 75 73 9D 5F 99 1F 51 27 E7 3F 5D 7B FA AB 75 FD 9A FA 5F 4B 87 5D 99 73 FC 58 FC 59 9B E7 3F FC 86 6D 5F 95 69 73 FA 86 6F 0B 6B 8B 51 27 D2 D2 DE",
-        "patched_hex": "DD 6E AF E4 FC 39 22 0D E4 FC 1B 1E E4 91 79 1E AF E7 3F A8 6C A4 E4 58 66 FA BE 8A E4 09 FA 97 FB 3A 1E AF DE E8 DD 8C 3D AA E4 FC 39 22 31 E4 5E 97 1D 9B 5C E7 3F A8 6C A4 E4 58 66 FA BE 6E E4 42 01 54 31 E7 3F 4B 8A E4 65 6C E4 91 09 DE E8 DD FE D7 FD CB 2A FC 12 E4 CD FD CC FE D9 6E E4 82 2E E4 FA 05 8B E4 4D E7 3F 09 FA 5D E4 7B 6D 6E 1B E4 77 72 0D E4 FB DA 81 31 44 E7 3F 24 4D E4 24 51 E4 26 8B E7 3F 4B 8A E4 1F E4 17 8A E4 71 FB 8F 6C D2 D2 DE"
+        "patched_hex": "DD 6E AF E4 FC 39 22 0D E4 FC 1B 1E E4 91 79 1E AF E7 3F A8 6C A4 E4 58 66 FA BE 8A E4 09 FA 97 FB 3A 1E AF DE E8 DD 8C 3D AA E4 FC 39 22 31 E4 5E 97 1D 9B 5C E7 3F A8 6C A4 E4 58 66 FA BE 6E E4 42 01 54 31 E7 3F 4B 8A E4 65 6C E4 91 09 DE E8 DD FE D7 FD CB 2A FC 12 E4 CD FD CC FE D9 6E E4 82 2E E4 FA 05 8B E4 4D E7 3F 09 FA 5D E4 7B 6D 6E 1B E4 77 72 0D E4 FB DA 81 31 44 E7 3F 24 4D E4 24 51 E4 26 8B E7 3F 4B 8A E4 1F E4 17 8A E4 71 FB 8F 6C D2 D2 DE",
+        "rewrite_runs": [
+          "「응? 친구를 찾고 있다고?",
+          " 라이프 스트림이 어디 있느냐고?」",
+          "「음~, 네 친구는 모르겠지만",
+          " 라이프 스트림에 관해서는",
+          " 들은 적이 있어」",
+          "「",
+          "【남쪽 섬】",
+          "으로 여행 갔을 때",
+          " 어떤 의사에게 신세를 졌는데",
+          " 그때 그 의사가 그런 말을 했던",
+          " 기억이 나는 것 같아……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3739,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              210,
+              73
+            ],
+            "after": [
+              217,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1162,12 +1928,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "117": {
       "japanese": "「北のクレーターにセフィロスは\n 巨大なバリアをはったんだ」{NEW}\n「ルーファスは、あの大砲で\n それをぶち壊す計画なんだ」{NEW}\n「バリアがなくなったスキに\n 神羅軍でセフィロスを\n 直接攻撃するつもりなのさ」",
-      "baseline": "「북쪽 크레이터에 세피로스는\n 거대한 바리어를 펼쳤어」{NEW}\n「루퍼스는,그 대포로\n 그걸 박살 낼 계획이래」{NEW}\n「바리어가 없어진 틈에\n 신라군으로 세피로스를\n 직접 공격할 생각인 거지」",
+      "baseline": "「북쪽 크레이터에 세피로스가\n 거대한 방어막을 쳤어」{NEW}\n「루퍼스는 그 대포로\n 방어막을 박살 낼 계획이야」{NEW}\n「방어막이 사라진 틈을 타서\n 신라군으로 세피로스를\n 직접 공격하겠다는 거지」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 117,
@@ -1177,7 +1943,69 @@
           3
         ],
         "japanese_hex": "DD FC 83 7B 4E 8C D0 5E D0 75 5A 44 A6 8E 58 41 E7 3F FA C1 FA 09 73 00 88 6A 9B 41 9D 5F 99 1F DE E8 DD 8A D0 44 A4 58 41 3D 6B 7B FA 09 FA C3 25 E7 3F 5D 8D 9B 05 61 FA 1C 59 FA AC FA 2D 73 99 1F DE E8 DD 00 88 6A 0B 73 4F 73 9D 5F 58 4C 75 E7 3F FA 35 FA 62 FB 43 25 5A 44 A6 8E 58 9B E7 3F FA 82 FD 8B FA 68 FA 2C 59 8B 63 85 89 73 7B 55 DE",
-        "patched_hex": "DD FB 39 FC 12 E4 4E DC 6C D9 6E E4 72 76 8E 58 31 E7 3F 18 42 A6 E4 A7 88 09 0D E4 FD B7 FD A1 09 DE E8 DD FA B3 FC 77 58 31 3D 24 E4 42 48 8E E7 3F 24 1A E4 FB 19 FB 49 E4 FA 48 E4 FA 17 FC A7 6C 4F DE E8 DD A7 88 09 13 E4 30 09 9D E4 FC 6F 6E E7 3F 77 A8 23 0B 8E E4 72 76 8E 58 0D E7 3F 9C FB D4 E4 FA 1E CA 04 E4 2B 14 8F E4 18 9B DE"
+        "patched_hex": "DD FB 39 FC 12 E4 4E DC 6C D9 6E E4 72 76 8E 58 31 E7 3F 18 42 A6 E4 A7 88 09 0D E4 FD B7 FD A1 09 DE E8 DD FA B3 FC 77 58 31 3D 24 E4 42 48 8E E7 3F 24 1A E4 FB 19 FB 49 E4 FA 48 E4 FA 17 FC A7 6C 4F DE E8 DD A7 88 09 13 E4 30 09 9D E4 FC 6F 6E E7 3F 77 A8 23 0B 8E E4 72 76 8E 58 0D E7 3F 9C FB D4 E4 FA 1E CA 04 E4 2B 14 8F E4 18 9B DE",
+        "rewrite_runs": [
+          "「북쪽 크레이터에 세피로스가",
+          " 거대한 방어막을 쳤어」",
+          "「루퍼스는 그 대포로",
+          " 방어막을 박살 낼 계획이야」",
+          "「방어막이 사라진 틈을 타서",
+          " 신라군으로 세피로스를",
+          " 직접 공격하겠다는 거지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3361,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              177,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3361,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              177,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3361,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              177,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1197,12 +2025,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "118": {
       "japanese": "「北のクレーターのバリアが\n ブッこわれたんだって!?」{NEW}\n「じゃあ今こそが、セフィロスを\n 倒す好機なわけだ」",
-      "baseline": "「북쪽 크레이터의 바리어가\n 부서졌다고!?」{NEW}\n「그럼 지금에야말로,세피로스를\n 쓰러트리기 좋은 때란 거구만」",
+      "baseline": "「북쪽 크레이터의 방어막이\n 부서졌다고!?」{NEW}\n「그럼 지금이야말로 세피로스를\n 쓰러뜨릴 기회로군」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 118,
@@ -1212,7 +2040,66 @@
           3
         ],
         "japanese_hex": "DD FC 83 7B 4E 8C D0 5E D0 7B 00 88 6A 0B E7 3F 04 9C 53 97 8D 5F 99 1F 9D 65 AE AF DE E8 DD 17 9F 6B FB 92 53 5D 0B 3D 5A 44 A6 8E 58 9B E7 3F FC B8 59 FC 94 FB A4 73 97 51 1F DE",
-        "patched_hex": "DD FB 39 FC 12 E4 4E DC 6C D9 7B E4 A7 88 09 13 E7 3F 69 54 FB DA 79 1E AE AF DE E8 DD 24 FB 3F E4 9B 25 6E 7F 26 8E 3D 72 76 8E 58 0D E7 3F FB 7B 50 66 88 71 E4 98 8A E4 4D C2 E4 18 22 5C DE"
+        "patched_hex": "DD FB 39 FC 12 E4 4E DC 6C D9 7B E4 A7 88 09 13 E7 3F 69 54 FB DA 79 1E AE AF DE E8 DD 24 FB 3F E4 9B 25 6E 7F 26 8E 3D 72 76 8E 58 0D E7 3F FB 7B 50 66 88 71 E4 98 8A E4 4D C2 E4 18 22 5C DE",
+        "rewrite_runs": [
+          "「북쪽 크레이터의 방어막이",
+          " 부서졌다고!?」",
+          "「그럼 지금이야말로 세피로스를",
+          " 쓰러뜨릴 기회로군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3338,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              180,
+              41
+            ],
+            "after": [
+              188,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3338,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              180,
+              41
+            ],
+            "after": [
+              188,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3338,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              180,
+              41
+            ],
+            "after": [
+              188,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1226,12 +2113,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "119": {
       "japanese": "「あっ、聞いてくれよ!\n セフィロスを守っていたバリアは\n なくなったんだって!」{NEW}\n「でも、ルーファスが死んでしまったから\n 神羅軍は右往左往するばかり。\n ハイデッカーやスカーレットじゃ\n 神羅をまとめるには力不足だし……」{NEW}\n「せっかくなんとかなると思ったのに\n これじゃ、何も変わってないのと\n 同じじゃないか〜!」",
-      "baseline": "「앗,들어줘!\n 세피로스를 지키고 있던 바리어가\n 없어졌다고!」{NEW}\n「하지만,루퍼스가 죽어버렸기 때문에\n 신라군은 우왕좌왕 할 뿐.\n 하이데커나 스칼렛은\n 신라를 정리하기엔 역부족이고……」{NEW}\n「모처럼 어떻게든 될 거라 생각했는데\n 이래서야,아무것도 변한 게 없는거나\n 마찬가지잖아〜!」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!\n 세피로스를 지키던 방어막이\n 사라졌다더라!」{NEW}\n「그런데 루퍼스가 죽는 바람에\n 신라군은 우왕좌왕할 뿐이야.\n 하이데커나 스칼렛으로는\n 신라를 이끌기 힘들 테고……」{NEW}\n「이제 좀 어떻게든 되나 싶었는데\n 이래서야 달라진 게 없는 거나\n 마찬가지잖아~!」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 119,
@@ -1241,7 +2128,19 @@
           3
         ],
         "japanese_hex": "DD 6B 9D 3D FC 86 6D 65 4F 8D 95 AE E7 3F 5A 44 A6 8E 58 9B FA 40 9D 65 6D 5F 00 88 6A 41 E7 3F 73 4F 73 9D 5F 99 1F 9D 65 AE DE E8 DD 25 85 3D 8A D0 44 A4 58 0B FA 26 99 25 57 7D 9D 5F 4B 87 E7 3F FA 35 FA 62 FB 43 41 FA A8 FC 7F FB C2 FC 7F 59 8B 01 4B 89 3E E7 3F 40 6C 24 9C 4A D0 91 58 4A D0 8C 9C 66 17 9F E7 3F FA 35 FA 62 9B 7D 67 83 8B 75 41 FA C5 FB 0C FB BA 1F 57 D2 D2 DE E8 DD 5B 9D 4B 4F 73 99 67 4B 73 8B 67 FC 8D 9D 5F 7B 75 E7 3F 53 8D 17 9F 3D FB 27 85 FA 7A 97 9D 65 73 6D 7B 67 E7 3F FB 81 17 17 9F 73 6D 4B D1 AE DE",
-        "patched_hex": "DD FB 84 3D 4B 09 FC 02 AE E7 3F 72 76 8E 58 0D E4 9B FC 53 1E E4 91 75 E4 A7 88 09 13 E7 3F 30 09 FB DA 79 1E AE DE E8 DD A5 9B 5C 3D FA B3 FC 77 58 13 E4 FB E3 09 40 FA A7 71 E4 4D 60 6E E7 3F 77 A8 23 8A E4 68 FB AC FB E1 FB AC E4 04 E4 FD 66 3E E7 3F A5 6C 44 FC 45 28 E4 58 FC 3F 05 8A E7 3F 77 A8 0D E4 96 88 A5 71 FB 98 E4 FB 9A 69 FB DC 6C 1E D2 D2 DE E8 DD 5E FC 20 FB 3F E4 09 FA 8C 1B 4A E4 FA 77 E4 18 A8 E4 2B 14 0E 31 44 E7 3F 6C 4F 54 7F 3D 7A 80 1F 45 E4 BC A6 E4 1B E4 30 31 18 28 E7 3F 5A FC 15 13 9B FB C8 7A D1 AE DE"
+        "patched_hex": "DD FB 84 3D 4B 09 FC 02 AE E7 3F 72 76 8E 58 0D E4 9B FC 53 1E E4 91 75 E4 A7 88 09 13 E7 3F 30 09 FB DA 79 1E AE DE E8 DD A5 9B 5C 3D FA B3 FC 77 58 13 E4 FB E3 09 40 FA A7 71 E4 4D 60 6E E7 3F 77 A8 23 8A E4 68 FB AC FB E1 FB AC E4 04 E4 FD 66 3E E7 3F A5 6C 44 FC 45 28 E4 58 FC 3F 05 8A E7 3F 77 A8 0D E4 96 88 A5 71 FB 98 E4 FB 9A 69 FB DC 6C 1E D2 D2 DE E8 DD 5E FC 20 FB 3F E4 09 FA 8C 1B 4A E4 FA 77 E4 18 A8 E4 2B 14 0E 31 44 E7 3F 6C 4F 54 7F 3D 7A 80 1F 45 E4 BC A6 E4 1B E4 30 31 18 28 E7 3F 5A FC 15 13 9B FB C8 7A D1 AE DE",
+        "rewrite_runs": [
+          "「아, 내 얘기 좀 들어 봐!",
+          " 세피로스를 지키던 방어막이",
+          " 사라졌다더라!」",
+          "「그런데 루퍼스가 죽는 바람에",
+          " 신라군은 우왕좌왕할 뿐이야.",
+          " 하이데커나 스칼렛으로는",
+          " 신라를 이끌기 힘들 테고……」",
+          "「이제 좀 어떻게든 되나 싶었는데",
+          " 이래서야 달라진 게 없는 거나",
+          " 마찬가지잖아~!」"
+        ]
       },
       "parts": [
         "",
@@ -1267,12 +2166,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "120": {
       "japanese": "「ボクのお父さん、炭鉱夫なんだけど\n ミスリルの鉱山にモンスターがでてきて\n 仕事ができなくなっちゃったんだ」{NEW}\n「今じゃ、この奥の酒場でお酒ばっかり\n 飲んで酔っぱらっているよ」",
-      "baseline": "「내 아버지는 광부지만\n 미스릴 산에 몬스터가 나와서\n 일을 하실 수 없게 됐어」{NEW}\n「지금은,이 안의 술집에서\n 술만 마셔서 취해있어」",
+      "baseline": "「우리 아빠는 광부인데\n 미스릴 광산에 몬스터가 나타나서\n 일을 못 하게 됐어」{NEW}\n「요즘은 이 안쪽 술집에서\n 술만 마시면서 취해 있어」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 120,
@@ -1282,7 +2181,14 @@
           3
         ],
         "japanese_hex": "DD 08 4E 7B 71 FB 48 55 99 3D FD 50 FE 9B FD 21 73 99 1F 51 27 E7 3F 7E 58 88 8A 7B FE 9B FA 56 75 84 98 58 5E D0 0B 25 65 4D 65 E7 3F FC 88 FB 2D 0B 25 4D 73 4F 73 9D 61 9F 9D 5F 99 1F DE E8 DD FB 92 17 9F 3D 53 7B FB 36 7B FD CA FB 1A 25 71 FD CA 01 9D 4B 89 E7 3F FE 32 99 25 FE 97 9D 2A 87 9D 65 6D 8B 95 DE",
-        "patched_hex": "DD 6F E4 7A 40 9B 31 E4 FA 1F 69 9B 5C E7 3F 62 58 FA BD E4 FB 48 6E E4 FB 0A 58 D9 13 E4 28 84 54 E7 3F 90 8B E4 A5 78 E4 BB E4 30 1B E4 FA 75 09 DE E8 DD 9B 25 8A 3D 6C E4 8D 7B E4 FB 61 FC 0D 6E 54 E7 3F FB 61 5C E4 5A FB 57 54 E4 FC 34 01 91 09 DE"
+        "patched_hex": "DD 6F E4 7A 40 9B 31 E4 FA 1F 69 9B 5C E7 3F 62 58 FA BD E4 FB 48 6E E4 FB 0A 58 D9 13 E4 28 84 54 E7 3F 90 8B E4 A5 78 E4 BB E4 30 1B E4 FA 75 09 DE E8 DD 9B 25 8A 3D 6C E4 8D 7B E4 FB 61 FC 0D 6E 54 E7 3F FB 61 5C E4 5A FB 57 54 E4 FC 34 01 91 09 DE",
+        "rewrite_runs": [
+          "「우리 아빠는 광부인데",
+          " 미스릴 광산에 몬스터가 나타나서",
+          " 일을 못 하게 됐어」",
+          "「요즘은 이 안쪽 술집에서",
+          " 술만 마시면서 취해 있어」"
+        ]
       },
       "parts": [
         "",
@@ -1298,12 +2204,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "182": {
       "japanese": "{CLOUD}\n「{BARRET}たちが\n 宿屋で待っている」",
-      "baseline": "{CLOUD}\n「{BARRET} 일행들이\n 여관에서 기다리고 있다」",
+      "baseline": "{CLOUD}\n「{BARRET} 일행이\n 여관에서 기다리고 있어」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 182,
@@ -1313,7 +2219,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD EB 5F 61 0B E7 3F FC 14 FB 0F 25 FC AD 9D 65 6D 8B DE",
-        "patched_hex": "EA E7 DD EB E4 90 2E 4B 6C E7 3F 82 21 6E 54 E4 71 79 88 1E E4 91 79 DE"
+        "patched_hex": "EA E7 DD EB E4 90 2E 4B 6C E7 3F 82 21 6E 54 E4 71 79 88 1E E4 91 79 DE",
+        "rewrite_runs": [
+          "「",
+          " 일행이",
+          " 여관에서 기다리고 있어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2148,
+            "id": 3,
+            "before": [
+              38,
+              88,
+              161,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2148,
+            "id": 3,
+            "before": [
+              38,
+              88,
+              161,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2148,
+            "id": 3,
+            "before": [
+              38,
+              88,
+              161,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1325,12 +2289,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "115-D2-3": {
       "japanese": "「え? 友人をさがしてる?\n ライフストリームはどこかって?」{NEW}\n「ん〜、君の友人の事はしらないけど\n ライフストリームについては\n 聞いたことあるよ」{NEW}\n「{CYAN}【南の島】{WHITE}に旅行に言った時\n ある医者に世話になったんだけど\n その時に医者からそんな言葉を\n 聞いたような覚えがあるけど……」",
-      "baseline": "「에? 친구를 찾고 있다고?\n 라이프 스트림은 어디냐고?」{NEW}\n「음,네 친구는 모르겠지만\n 라이프 스트림에 대해서는\n 들은 적이 있어」{NEW}\n「{CYAN}【남쪽 섬】{WHITE}에 여행 갔을 때\n 어느 의사에게 신세를 졌었는데\n 그때 그런 말을\n 들은 것 같은 기억이 있는데……」",
+      "baseline": "「응? 친구를 찾고 있다고?\n 라이프 스트림이 어디 있느냐고?」{NEW}\n「음~, 네 친구는 모르겠지만\n 라이프 스트림에 관해서는\n 들은 적이 있어」{NEW}\n「{CYAN}【남쪽 섬】{WHITE}으로 여행 갔을 때\n 어떤 의사에게 신세를 졌는데\n 그때 그 의사가 그런 말을 했던\n 기억이 나는 것 같아……」",
       "seed": {
         "field": "ELM.DAT",
         "string_id": 115,
@@ -1339,7 +2303,56 @@
           3
         ],
         "japanese_hex": "DD 6F AF 3F FD 00 FB 91 9B 55 0B 57 65 8B AF E7 3F 86 6C 44 58 66 88 D0 80 41 27 53 4B 9D 65 AF DE E8 DD 99 D1 3D FB AB 7B FD 00 FB 91 7B FB 2D 41 57 87 73 6D 51 27 E7 3F 86 6C 44 58 66 88 D0 80 75 63 6D 65 41 E7 3F FC 86 6D 5F 53 67 6B 8B 95 DE E8 DD FE D7 D7 FA B2 7B FE 08 D8 FE D9 75 FC D1 FA 7E 75 FC 58 9D 5F FA AB E7 3F 6B 8B FD 9A FA 5F 75 FA 58 FC 9B 75 73 9D 5F 99 1F 51 27 E7 3F 5D 7B FA AB 75 FD 9A FA 5F 4B 87 5D 99 73 FC 58 FC 59 9B E7 3F FC 86 6D 5F 95 69 73 FA 86 6F 0B 6B 8B 51 27 D2 D2 DE",
-        "patched_hex": "DD 6E AF E4 FC 39 22 0D E4 FC 1B 1E E4 91 79 1E AF E7 3F A8 6C A4 E4 58 66 FA BE 8A E4 09 FA 97 FB 3A 1E AF DE E8 DD 8C 3D AA E4 FC 39 22 31 E4 5E 97 1D 9B 5C E7 3F A8 6C A4 E4 58 66 FA BE 6E E4 42 01 54 31 E7 3F 4B 8A E4 65 6C E4 91 09 DE E8 DD FE D7 FD CB 2A FC 12 E4 CD FD CC FE D9 6E E4 82 2E E4 FA 05 8B E4 4D E7 3F 09 FA 5D E4 7B 6D 6E 1B E4 77 72 0D E4 FB DA 81 31 44 E7 3F 24 4D E4 24 51 E4 26 8B E7 3F 4B 8A E4 1F E4 17 8A E4 71 FB 8F 6C E4 91 31 44 D2 D2 DE"
+        "patched_hex": "DD 6E AF E4 FC 39 22 0D E4 FC 1B 1E E4 91 79 1E AF E7 3F A8 6C A4 E4 58 66 FA BE 8A E4 09 FA 97 FB 3A 1E AF DE E8 DD 8C 3D AA E4 FC 39 22 31 E4 5E 97 1D 9B 5C E7 3F A8 6C A4 E4 58 66 FA BE 6E E4 42 01 54 31 E7 3F 4B 8A E4 65 6C E4 91 09 DE E8 DD FE D7 FD CB 2A FC 12 E4 CD FD CC FE D9 6E E4 82 2E E4 FA 05 8B E4 4D E7 3F 09 FA 5D E4 7B 6D 6E 1B E4 77 72 0D E4 FB DA 81 31 44 E7 3F 24 4D E4 24 51 E4 26 8B E7 3F 4B 8A E4 1F E4 17 8A E4 71 FB 8F 6C E4 91 31 44 D2 D2 DE",
+        "rewrite_runs": [
+          "「응? 친구를 찾고 있다고?",
+          " 라이프 스트림이 어디 있느냐고?」",
+          "「음~, 네 친구는 모르겠지만",
+          " 라이프 스트림에 관해서는",
+          " 들은 적이 있어」",
+          "「",
+          "【남쪽 섬】",
+          "으로 여행 갔을 때",
+          " 어떤 의사에게 신세를 졌는데",
+          " 그때 그 의사가 그런 말을 했던",
+          " 기억이 나는 것 같아……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3739,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              210,
+              73
+            ],
+            "after": [
+              217,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3739,
+            "id": 1,
+            "before": [
+              28,
+              40,
+              210,
+              73
+            ],
+            "after": [
+              217,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1367,8 +2380,932 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "076-D1": {
+      "japanese": "「あっ、聞いてくれよ!{PAUSE}\n たった今、黒マントの男が\n 東の草原に向かって歩いていったんだ」{NEW}\n「ぶっそうな刀なんか持ち歩いてさ。\n なんか、おっかないヤツだったよ……」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!{PAUSE}\n 바로 방금 검은 망토 남자가\n 동쪽 초원으로 걸어갔어」{NEW}\n「무시무시한 칼을 들고 말이야.\n 좀 무서운 녀석이더라고……」",
+      "parts": [
+        "",
+        null,
+        "{PAUSE}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 76,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 6B 9D 3D FC 86 6D 65 4F 8D 95 AE FE DC E7 3F 5F 9D 5F FB 92 3D FA 18 7C 98 66 7B FC AB 0B E7 3F FC 82 7B FA B0 FD 4D 75 FD 33 4B 9D 65 FB 7B 6D 65 6D 9D 5F 99 1F DE E8 DD 05 9D 5D 69 73 FB 4D 73 99 4B FA 70 61 FB 7B 6D 65 55 3E E7 3F 73 99 4B 3D 71 9D 4B 73 6D 90 62 1F 9D 5F 95 D2 D2 DE",
+        "patched_hex": "DD FB 84 3D FB DE E4 4B 09 03 AE FE DC E7 3F FB 20 25 E4 95 6E 3D FA 0B 8A E4 FA C6 0F 7B E4 2A 92 13 E7 3F FA 74 FC 12 7B E4 FC 28 87 8B E4 FC 92 01 E4 1A 09 FA 05 09 DE E8 DD 80 B0 80 B0 A6 E4 FC 3F 8B E4 4B 1E E4 26 6C 9B 3E E7 3F FB 11 13 E4 6A FC 96 A6 E4 2F 5B E4 17 7A 67 FB 9F 79 1E D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아, 내 얘기 좀 들어 봐!",
+          " 바로 방금 검은 망토 남자가",
+          " 동쪽 초원으로 걸어갔어」",
+          "「무시무시한 칼을 들고 말이야.",
+          " 좀 무서운 녀석이더라고……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "076-D2": {
+      "japanese": "「あっ、聞いてくれよ!{PAUSE}\n たった今、黒マントの男が\n 東の草原に向かって歩いていったんだ」{NEW}\n「ぶっそうな刀なんか持ち歩いてさ。\n なんか、おっかないヤツだったよ……」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!{PAUSE}\n 바로 방금 검은 망토 남자가\n 동쪽 초원으로 걸어갔어」{NEW}\n「무시무시한 칼을 들고 말이야.\n 좀 무서운 녀석이더라고……」",
+      "parts": [
+        "",
+        null,
+        "{PAUSE}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 76,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 6B 9D 3D FC 86 6D 65 4F 8D 95 AE FE DC E7 3F 5F 9D 5F FB 92 3D FA 18 7C 98 66 7B FC AB 0B E7 3F FC 82 7B FA B0 FD 4D 75 FD 33 4B 9D 65 FB 7B 6D 65 6D 9D 5F 99 1F DE E8 DD 05 9D 5D 69 73 FB 4D 73 99 4B FA 70 61 FB 7B 6D 65 55 3E E7 3F 73 99 4B 3D 71 9D 4B 73 6D 90 62 1F 9D 5F 95 D2 D2 DE",
+        "patched_hex": "DD FB 84 3D FB DE E4 4B 09 03 AE FE DC E7 3F FB 20 25 E4 95 6E 3D FA 0B 8A E4 FA C6 0F 7B E4 2A 92 13 E7 3F FA 74 FC 12 7B E4 FC 28 87 8B E4 FC 92 01 E4 1A 09 FA 05 09 DE E8 DD 80 B0 80 B0 A6 E4 FC 3F 8B E4 4B 1E E4 26 6C 9B 3E E7 3F FB 11 13 E4 6A FC 96 A6 E4 2F 5B E4 17 7A 67 FB 9F 79 1E D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아, 내 얘기 좀 들어 봐!",
+          " 바로 방금 검은 망토 남자가",
+          " 동쪽 초원으로 걸어갔어」",
+          "「무시무시한 칼을 들고 말이야.",
+          " 좀 무서운 녀석이더라고……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "076-D3": {
+      "japanese": "「あっ、聞いてくれよ!{PAUSE}\n たった今、黒マントの男が\n 東の草原に向かって歩いていったんだ」{NEW}\n「ぶっそうな刀なんか持ち歩いてさ。\n なんか、おっかないヤツだったよ……」",
+      "baseline": "「아, 내 얘기 좀 들어 봐!{PAUSE}\n 바로 방금 검은 망토 남자가\n 동쪽 초원으로 걸어갔어」{NEW}\n「무시무시한 칼을 들고 말이야.\n 좀 무서운 녀석이더라고……」",
+      "parts": [
+        "",
+        null,
+        "{PAUSE}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 76,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 6B 9D 3D FC 86 6D 65 4F 8D 95 AE FE DC E7 3F 5F 9D 5F FB 92 3D FA 18 7C 98 66 7B FC AB 0B E7 3F FC 82 7B FA B0 FD 4D 75 FD 33 4B 9D 65 FB 7B 6D 65 6D 9D 5F 99 1F DE E8 DD 05 9D 5D 69 73 FB 4D 73 99 4B FA 70 61 FB 7B 6D 65 55 3E E7 3F 73 99 4B 3D 71 9D 4B 73 6D 90 62 1F 9D 5F 95 D2 D2 DE",
+        "patched_hex": "DD FB 84 3D FB DE E4 4B 09 03 AE FE DC E7 3F FB 20 25 E4 95 6E 3D FA 0B 8A E4 FA C6 0F 7B E4 2A 92 13 E7 3F FA 74 FC 12 7B E4 FC 28 87 8B E4 FC 92 01 E4 1A 09 FA 05 09 DE E8 DD 80 B0 80 B0 A6 E4 FC 3F 8B E4 4B 1E E4 26 6C 9B 3E E7 3F FB 11 13 E4 6A FC 96 A6 E4 2F 5B E4 17 7A 67 FB 9F 79 1E D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아, 내 얘기 좀 들어 봐!",
+          " 바로 방금 검은 망토 남자가",
+          " 동쪽 초원으로 걸어갔어」",
+          "「무시무시한 칼을 들고 말이야.",
+          " 좀 무서운 녀석이더라고……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "107-D1": {
+      "japanese": "「まず、ワールドマップでは\n コントローラの{CYAN}【L2ボタン】{WHITE}を押すと\n 視点を変えることができる」{NEW}\n「選べる視点は2種類あるから\n 自分の好きな方を選ぶといいね」{NEW}\n「そして{CYAN}【L1ボタン】{WHITE}や{CYAN}【R1ボタン】{WHITE}を\n 押してやれば、視点を左右に\n 回してやることができるんだ」{NEW}\n「いろいろ試してみて\n 自分にあった視点をさがしてやれば\n 旅は、もっと楽しくなると思うよ」",
+      "baseline": "「우선 월드 맵에서는\n 컨트롤러의 {CYAN}【L2 버튼】{WHITE}을 누르면\n 시점을 바꿀 수 있어」{NEW}\n「시점은 두 가지가 있으니까\n 마음에 드는 걸 고르면 돼」{NEW}\n「그리고 {CYAN}【L1 버튼】{WHITE}이나 {CYAN}【R1 버튼】{WHITE}을\n 누르면 시점을 왼쪽이나 오른쪽으로\n 돌릴 수도 있지」{NEW}\n「이것저것 시험해 보고\n 자기한테 맞는 시점을 찾으면\n 여행이 더 즐거워질 거야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "L",
+        "L",
+        "R"
+      ],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 107,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 7D 19 3D 96 D0 8A 26 7C 9C 2D 25 41 E7 3F 52 98 66 8E D0 86 7B FE D7 D7 BF 35 08 5E 98 D8 FE D9 9B FC 72 59 67 E7 3F FB 86 FA 30 9B FA 7A 6F 8B 53 67 0B 25 4D 8B DE E8 DD FC 04 07 8B FB 86 FA 30 41 35 FB 30 FE D1 6B 8B 4B 87 E7 3F FA 1F FA 81 7B FC 94 4D 73 FA 7D 9B FC 04 05 67 6D 6D 79 DE E8 DD 5D 57 65 FE D7 D7 BF 34 08 5E 98 D8 FE D9 91 FE D7 D7 C5 34 08 5E 98 D8 FE D9 9B E7 3F FC 72 57 65 91 8D 01 3D FB 86 FA 30 9B FB C2 FA A8 75 E7 3F FA 8E 57 65 91 8B 53 67 0B 25 4D 8B 99 1F DE E8 DD 6D 8F 6D 8F FE 98 57 65 7F 65 E7 3F FA 1F FA 81 75 6B 9D 5F FB 86 FA 30 9B 55 0B 57 65 91 8D 01 E7 3F FC D1 41 3D 85 9D 67 FB 38 57 4F 73 8B 67 FC 8D 69 95 DE",
+        "patched_hex": "DD 90 FA 65 3D FB B8 02 FA CD 6E 54 31 E7 3F FC 46 66 FA AC 50 7B FE D7 E4 FD CB FB 6E 35 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 E7 3F B0 FB D3 7B E4 95 FC A3 6C E4 13 FA 5F FC 8E 32 79 DE E8 DD FB 50 FC 5C 04 E4 BB E4 91 31 E4 B0 FB D3 8A E4 35 CC FA B8 13 E7 3F 91 0B 32 E4 5A 8C 6E E4 02 31 E4 1F 0B 8E E7 3F A5 59 E4 FB 8B FA 69 32 79 DE E8 DD 24 88 1E FE D7 E4 FD CB FB 6E 34 40 FC 6D FD CC FE D9 3D FE D7 FD CB FC C1 34 40 FC 6D FD CC FE D9 8B E7 3F FA 58 97 59 3D B0 FB D3 8B E4 FB E1 68 8E E7 3F FC A6 95 A5 31 1B E4 13 FA 5F A5 99 DE E8 DD 82 50 E4 13 9B E4 B0 FC 96 01 03 54 3D 92 77 6E 1B E7 3F FA C7 31 E4 B0 FB D3 8B E4 FC 1B 31 79 59 E4 82 2E 6C E7 3F 55 FB B2 E4 55 E4 FC 08 18 FB B7 9D 79 1E E4 2B 14 01 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우선 월드 맵에서는",
+          " 컨트롤러의 ",
+          "【L2 버튼】",
+          "을 누르면",
+          " 시점을 바꿀 수 있어」",
+          "「시점은 두 가지가 있으니까",
+          " 마음에 드는 걸 고르면 돼」",
+          "「그리고 ",
+          "【L1 버튼】",
+          "이나 ",
+          "【R1 버튼】",
+          "을",
+          " 누르면 시점을 왼쪽이나 오른쪽으로",
+          " 돌릴 수도 있지」",
+          "「이것저것 시험해 보고",
+          " 자기한테 맞는 시점을 찾으면",
+          " 여행이 더 즐거워질 거야」"
+        ],
+        "preserve_latin": [
+          "L",
+          "L",
+          "R"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4043,
+            "id": 0,
+            "before": [
+              50,
+              18,
+              204,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "107-D2": {
+      "japanese": "「まず、ワールドマップでは\n コントローラの{CYAN}【L2ボタン】{WHITE}を押すと\n 視点を変えることができる」{NEW}\n「選べる視点は2種類あるから\n 自分の好きな方を選ぶといいね」{NEW}\n「そして{CYAN}【L1ボタン】{WHITE}や{CYAN}【R1ボタン】{WHITE}を\n 押してやれば、視点を左右に\n 回してやることができるんだ」{NEW}\n「いろいろ試してみて\n 自分にあった視点をさがしてやれば\n 旅は、もっと楽しくなると思うよ」",
+      "baseline": "「우선 월드 맵에서는\n 컨트롤러의 {CYAN}【L2 버튼】{WHITE}을 누르면\n 시점을 바꿀 수 있어」{NEW}\n「시점은 두 가지가 있으니까\n 마음에 드는 걸 고르면 돼」{NEW}\n「그리고 {CYAN}【L1 버튼】{WHITE}이나 {CYAN}【R1 버튼】{WHITE}을\n 누르면 시점을 왼쪽이나 오른쪽으로\n 돌릴 수도 있지」{NEW}\n「이것저것 시험해 보고\n 자기한테 맞는 시점을 찾으면\n 여행이 더 즐거워질 거야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "L",
+        "L",
+        "R"
+      ],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 107,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 7D 19 3D 96 D0 8A 26 7C 9C 2D 25 41 E7 3F 52 98 66 8E D0 86 7B FE D7 D7 BF 35 08 5E 98 D8 FE D9 9B FC 72 59 67 E7 3F FB 86 FA 30 9B FA 7A 6F 8B 53 67 0B 25 4D 8B DE E8 DD FC 04 07 8B FB 86 FA 30 41 35 FB 30 FE D1 6B 8B 4B 87 E7 3F FA 1F FA 81 7B FC 94 4D 73 FA 7D 9B FC 04 05 67 6D 6D 79 DE E8 DD 5D 57 65 FE D7 D7 BF 34 08 5E 98 D8 FE D9 91 FE D7 D7 C5 34 08 5E 98 D8 FE D9 9B E7 3F FC 72 57 65 91 8D 01 3D FB 86 FA 30 9B FB C2 FA A8 75 E7 3F FA 8E 57 65 91 8B 53 67 0B 25 4D 8B 99 1F DE E8 DD 6D 8F 6D 8F FE 98 57 65 7F 65 E7 3F FA 1F FA 81 75 6B 9D 5F FB 86 FA 30 9B 55 0B 57 65 91 8D 01 E7 3F FC D1 41 3D 85 9D 67 FB 38 57 4F 73 8B 67 FC 8D 69 95 DE",
+        "patched_hex": "DD 90 FA 65 3D FB B8 02 FA CD 6E 54 31 E7 3F FC 46 66 FA AC 50 7B FE D7 E4 FD CB FB 6E 35 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 E7 3F B0 FB D3 7B E4 95 FC A3 6C E4 13 FA 5F FC 8E 32 79 DE E8 DD FB 50 FC 5C 04 E4 BB E4 91 31 E4 B0 FB D3 8A E4 35 CC FA B8 13 E7 3F 91 0B 32 E4 5A 8C 6E E4 02 31 E4 1F 0B 8E E7 3F A5 59 E4 FB 8B FA 69 32 79 DE E8 DD 24 88 1E FE D7 E4 FD CB FB 6E 34 40 FC 6D FD CC FE D9 3D FE D7 FD CB FC C1 34 40 FC 6D FD CC FE D9 8B E7 3F FA 58 97 59 3D B0 FB D3 8B E4 FB E1 68 8E E7 3F FC A6 95 A5 31 1B E4 13 FA 5F A5 99 DE E8 DD 82 50 E4 13 9B E4 B0 FC 96 01 03 54 3D 92 77 6E 1B E7 3F FA C7 31 E4 B0 FB D3 8B E4 FC 1B 31 79 59 E4 82 2E 6C E7 3F 55 FB B2 E4 55 E4 FC 08 18 FB B7 9D 79 1E E4 2B 14 01 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우선 월드 맵에서는",
+          " 컨트롤러의 ",
+          "【L2 버튼】",
+          "을 누르면",
+          " 시점을 바꿀 수 있어」",
+          "「시점은 두 가지가 있으니까",
+          " 마음에 드는 걸 고르면 돼」",
+          "「그리고 ",
+          "【L1 버튼】",
+          "이나 ",
+          "【R1 버튼】",
+          "을",
+          " 누르면 시점을 왼쪽이나 오른쪽으로",
+          " 돌릴 수도 있지」",
+          "「이것저것 시험해 보고",
+          " 자기한테 맞는 시점을 찾으면",
+          " 여행이 더 즐거워질 거야」"
+        ],
+        "preserve_latin": [
+          "L",
+          "L",
+          "R"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4043,
+            "id": 0,
+            "before": [
+              50,
+              18,
+              204,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "107-D3": {
+      "japanese": "「まず、ワールドマップでは\n コントローラの{CYAN}【L2ボタン】{WHITE}を押すと\n 視点を変えることができる」{NEW}\n「選べる視点は2種類あるから\n 自分の好きな方を選ぶといいね」{NEW}\n「そして{CYAN}【L1ボタン】{WHITE}や{CYAN}【R1ボタン】{WHITE}を\n 押してやれば、視点を左右に\n 回してやることができるんだ」{NEW}\n「いろいろ試してみて\n 自分にあった視点をさがしてやれば\n 旅は、もっと楽しくなると思うよ」",
+      "baseline": "「우선 월드 맵에서는\n 컨트롤러의 {CYAN}【L2 버튼】{WHITE}을 누르면\n 시점을 바꿀 수 있어」{NEW}\n「시점은 두 가지가 있으니까\n 마음에 드는 걸 고르면 돼」{NEW}\n「그리고 {CYAN}【L1 버튼】{WHITE}이나 {CYAN}【R1 버튼】{WHITE}을\n 누르면 시점을 왼쪽이나 오른쪽으로\n 돌릴 수도 있지」{NEW}\n「이것저것 시험해 보고\n 자기한테 맞는 시점을 찾으면\n 여행이 더 즐거워질 거야」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "L",
+        "L",
+        "R"
+      ],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 107,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 7D 19 3D 96 D0 8A 26 7C 9C 2D 25 41 E7 3F 52 98 66 8E D0 86 7B FE D7 D7 BF 35 08 5E 98 D8 FE D9 9B FC 72 59 67 E7 3F FB 86 FA 30 9B FA 7A 6F 8B 53 67 0B 25 4D 8B DE E8 DD FC 04 07 8B FB 86 FA 30 41 35 FB 30 FE D1 6B 8B 4B 87 E7 3F FA 1F FA 81 7B FC 94 4D 73 FA 7D 9B FC 04 05 67 6D 6D 79 DE E8 DD 5D 57 65 FE D7 D7 BF 34 08 5E 98 D8 FE D9 91 FE D7 D7 C5 34 08 5E 98 D8 FE D9 9B E7 3F FC 72 57 65 91 8D 01 3D FB 86 FA 30 9B FB C2 FA A8 75 E7 3F FA 8E 57 65 91 8B 53 67 0B 25 4D 8B 99 1F DE E8 DD 6D 8F 6D 8F FE 98 57 65 7F 65 E7 3F FA 1F FA 81 75 6B 9D 5F FB 86 FA 30 9B 55 0B 57 65 91 8D 01 E7 3F FC D1 41 3D 85 9D 67 FB 38 57 4F 73 8B 67 FC 8D 69 95 DE",
+        "patched_hex": "DD 90 FA 65 3D FB B8 02 FA CD 6E 54 31 E7 3F FC 46 66 FA AC 50 7B FE D7 E4 FD CB FB 6E 35 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 E7 3F B0 FB D3 7B E4 95 FC A3 6C E4 13 FA 5F FC 8E 32 79 DE E8 DD FB 50 FC 5C 04 E4 BB E4 91 31 E4 B0 FB D3 8A E4 35 CC FA B8 13 E7 3F 91 0B 32 E4 5A 8C 6E E4 02 31 E4 1F 0B 8E E7 3F A5 59 E4 FB 8B FA 69 32 79 DE E8 DD 24 88 1E FE D7 E4 FD CB FB 6E 34 40 FC 6D FD CC FE D9 3D FE D7 FD CB FC C1 34 40 FC 6D FD CC FE D9 8B E7 3F FA 58 97 59 3D B0 FB D3 8B E4 FB E1 68 8E E7 3F FC A6 95 A5 31 1B E4 13 FA 5F A5 99 DE E8 DD 82 50 E4 13 9B E4 B0 FC 96 01 03 54 3D 92 77 6E 1B E7 3F FA C7 31 E4 B0 FB D3 8B E4 FC 1B 31 79 59 E4 82 2E 6C E7 3F 55 FB B2 E4 55 E4 FC 08 18 FB B7 9D 79 1E E4 2B 14 01 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우선 월드 맵에서는",
+          " 컨트롤러의 ",
+          "【L2 버튼】",
+          "을 누르면",
+          " 시점을 바꿀 수 있어」",
+          "「시점은 두 가지가 있으니까",
+          " 마음에 드는 걸 고르면 돼」",
+          "「그리고 ",
+          "【L1 버튼】",
+          "이나 ",
+          "【R1 버튼】",
+          "을",
+          " 누르면 시점을 왼쪽이나 오른쪽으로",
+          " 돌릴 수도 있지」",
+          "「이것저것 시험해 보고",
+          " 자기한테 맞는 시점을 찾으면",
+          " 여행이 더 즐거워질 거야」"
+        ],
+        "preserve_latin": [
+          "L",
+          "L",
+          "R"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4043,
+            "id": 0,
+            "before": [
+              50,
+              18,
+              204,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "109-D1": {
+      "japanese": "「{GREEN}【決定ボタン】{WHITE}を押せば、乗り物に乗り\n {GREEN}【キャンセルボタン】{WHITE}を押せば\n 乗りものから下りる。{PAUSE}\n このへんは、そんなに難しくないね」{NEW}\n「あ、そうそう。ワールドマップでは\n ダッシュができないから\n {GREEN}【キャンセルボタン】{WHITE}は、乗り物から\n 下りるときにしか押さない方がいいね」{NEW}\n「特にチョコボは\n 下りると逃げちゃうからね。\n 気をつけた方がいいよ」",
+      "baseline": "「{GREEN}【확인 버튼】{WHITE}을 누르면 탈것에 타고\n {GREEN}【취소 버튼】{WHITE}을 누르면\n 탈것에서 내려.{PAUSE}\n 이 정도는 어렵지 않겠지」{NEW}\n「아, 맞다. 월드 맵에서는\n 달릴 수 없으니까\n {GREEN}【취소 버튼】{WHITE}은 탈것에서\n 내릴 때만 누르는 게 좋아」{NEW}\n「특히 초코보는\n 내리면 도망가 버리거든.\n 조심하는 게 좋을 거야」",
+      "parts": [
+        "",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{PAUSE}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 109,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FE D6 D7 FA 7F FA 80 08 5E 98 D8 FE D9 9B FC 72 5B 01 3D FC 19 89 FA 73 75 FC 19 89 E7 3F FE D6 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 9B FC 72 5B 01 E7 3F FC 19 89 85 7B 4B 87 FB 08 89 8B 3E FE DC E7 3F 53 7B 47 99 41 3D 5D 99 73 75 FD 2D 57 4F 73 6D 79 DE E8 DD 6B 3D 5D 69 5D 69 3E 96 D0 8A 26 7C 9C 2D 25 41 E7 3F 1E 9C 56 A0 0B 25 4D 73 6D 4B 87 E7 3F FE D6 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 41 3D FC 19 89 FA 73 4B 87 E7 3F FB 08 89 8B 67 4D 75 57 4B FC 72 55 73 6D FA 7D 0B 6D 6D 79 DE E8 DD FB B0 75 60 A2 52 08 41 E7 3F FB 08 89 8B 67 FB 84 11 61 9F 69 4B 87 79 3E E7 3F FA 3A 9B 63 51 5F FA 7D 0B 6D 6D 95 DE",
+        "patched_hex": "DD FE D6 FD CB FC A2 8F 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 3D B9 1F 6E E4 A2 1E E7 3F FE D6 FD CB FC 34 73 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 E7 3F B9 1F 6E 54 E4 6F FA BF 32 79 3E FE DC E7 3F 82 71 27 9D E4 06 FA 66 88 E4 09 FA A6 9B E4 7C 9B 85 DE E8 DD 7A 3D FA C7 7A 3E FB B8 02 FA CD 6E FB 50 E7 3F FA 66 FA BD E4 BB E4 30 0B 32 E4 FE D6 FD CB FC 34 73 40 FC 6D FD CC FE D9 8A E7 3F B9 1F 6E 54 E4 6F FA BD E4 4D 0D E4 FC CF FA 19 E7 3F FA 58 97 9B E4 7C 31 1B E4 98 1D AA 85 DE E8 DD FC 6C AD E4 DB 9F 67 31 E7 3F FE 55 79 E4 45 FA C6 9E 32 E4 26 6C 99 3E E7 3F 9A 7B A5 31 1B E4 98 8B E4 18 FB A2 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「",
+          "【확인 버튼】",
+          "을 누르면 탈것에 타고",
+          " ",
+          "【취소 버튼】",
+          "을 누르면",
+          " 탈것에서 내려.",
+          " 이 정도는 어렵지 않겠지」",
+          "「아, 맞다. 월드 맵에서는",
+          " 달릴 수 없으니까",
+          " ",
+          "【취소 버튼】",
+          "은 탈것에서",
+          " 내릴 때만 누르는 게 좋아」",
+          "「특히 초코보는",
+          " 내리면 도망가 버리거든.",
+          " 조심하는 게 좋을 거야」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "109-D2": {
+      "japanese": "「{GREEN}【決定ボタン】{WHITE}を押せば、乗り物に乗り\n {GREEN}【キャンセルボタン】{WHITE}を押せば\n 乗りものから下りる。{PAUSE}\n このへんは、そんなに難しくないね」{NEW}\n「あ、そうそう。ワールドマップでは\n ダッシュができないから\n {GREEN}【キャンセルボタン】{WHITE}は、乗り物から\n 下りるときにしか押さない方がいいね」{NEW}\n「特にチョコボは\n 下りると逃げちゃうからね。\n 気をつけた方がいいよ」",
+      "baseline": "「{GREEN}【확인 버튼】{WHITE}을 누르면 탈것에 타고\n {GREEN}【취소 버튼】{WHITE}을 누르면\n 탈것에서 내려.{PAUSE}\n 이 정도는 어렵지 않겠지」{NEW}\n「아, 맞다. 월드 맵에서는\n 달릴 수 없으니까\n {GREEN}【취소 버튼】{WHITE}은 탈것에서\n 내릴 때만 누르는 게 좋아」{NEW}\n「특히 초코보는\n 내리면 도망가 버리거든.\n 조심하는 게 좋을 거야」",
+      "parts": [
+        "",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{PAUSE}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 109,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FE D6 D7 FA 7F FA 80 08 5E 98 D8 FE D9 9B FC 72 5B 01 3D FC 19 89 FA 73 75 FC 19 89 E7 3F FE D6 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 9B FC 72 5B 01 E7 3F FC 19 89 85 7B 4B 87 FB 08 89 8B 3E FE DC E7 3F 53 7B 47 99 41 3D 5D 99 73 75 FD 2D 57 4F 73 6D 79 DE E8 DD 6B 3D 5D 69 5D 69 3E 96 D0 8A 26 7C 9C 2D 25 41 E7 3F 1E 9C 56 A0 0B 25 4D 73 6D 4B 87 E7 3F FE D6 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 41 3D FC 19 89 FA 73 4B 87 E7 3F FB 08 89 8B 67 4D 75 57 4B FC 72 55 73 6D FA 7D 0B 6D 6D 79 DE E8 DD FB B0 75 60 A2 52 08 41 E7 3F FB 08 89 8B 67 FB 84 11 61 9F 69 4B 87 79 3E E7 3F FA 3A 9B 63 51 5F FA 7D 0B 6D 6D 95 DE",
+        "patched_hex": "DD FE D6 FD CB FC A2 8F 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 3D B9 1F 6E E4 A2 1E E7 3F FE D6 FD CB FC 34 73 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 E7 3F B9 1F 6E 54 E4 6F FA BF 32 79 3E FE DC E7 3F 82 71 27 9D E4 06 FA 66 88 E4 09 FA A6 9B E4 7C 9B 85 DE E8 DD 7A 3D FA C7 7A 3E FB B8 02 FA CD 6E FB 50 E7 3F FA 66 FA BD E4 BB E4 30 0B 32 E4 FE D6 FD CB FC 34 73 40 FC 6D FD CC FE D9 8A E7 3F B9 1F 6E 54 E4 6F FA BD E4 4D 0D E4 FC CF FA 19 E7 3F FA 58 97 9B E4 7C 31 1B E4 98 1D AA 85 DE E8 DD FC 6C AD E4 DB 9F 67 31 E7 3F FE 55 79 E4 45 FA C6 9E 32 E4 26 6C 99 3E E7 3F 9A 7B A5 31 1B E4 98 8B E4 18 FB A2 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「",
+          "【확인 버튼】",
+          "을 누르면 탈것에 타고",
+          " ",
+          "【취소 버튼】",
+          "을 누르면",
+          " 탈것에서 내려.",
+          " 이 정도는 어렵지 않겠지」",
+          "「아, 맞다. 월드 맵에서는",
+          " 달릴 수 없으니까",
+          " ",
+          "【취소 버튼】",
+          "은 탈것에서",
+          " 내릴 때만 누르는 게 좋아」",
+          "「특히 초코보는",
+          " 내리면 도망가 버리거든.",
+          " 조심하는 게 좋을 거야」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "109-D3": {
+      "japanese": "「{GREEN}【決定ボタン】{WHITE}を押せば、乗り物に乗り\n {GREEN}【キャンセルボタン】{WHITE}を押せば\n 乗りものから下りる。{PAUSE}\n このへんは、そんなに難しくないね」{NEW}\n「あ、そうそう。ワールドマップでは\n ダッシュができないから\n {GREEN}【キャンセルボタン】{WHITE}は、乗り物から\n 下りるときにしか押さない方がいいね」{NEW}\n「特にチョコボは\n 下りると逃げちゃうからね。\n 気をつけた方がいいよ」",
+      "baseline": "「{GREEN}【확인 버튼】{WHITE}을 누르면 탈것에 타고\n {GREEN}【취소 버튼】{WHITE}을 누르면\n 탈것에서 내려.{PAUSE}\n 이 정도는 어렵지 않겠지」{NEW}\n「아, 맞다. 월드 맵에서는\n 달릴 수 없으니까\n {GREEN}【취소 버튼】{WHITE}은 탈것에서\n 내릴 때만 누르는 게 좋아」{NEW}\n「특히 초코보는\n 내리면 도망가 버리거든.\n 조심하는 게 좋을 거야」",
+      "parts": [
+        "",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{PAUSE}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 109,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FE D6 D7 FA 7F FA 80 08 5E 98 D8 FE D9 9B FC 72 5B 01 3D FC 19 89 FA 73 75 FC 19 89 E7 3F FE D6 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 9B FC 72 5B 01 E7 3F FC 19 89 85 7B 4B 87 FB 08 89 8B 3E FE DC E7 3F 53 7B 47 99 41 3D 5D 99 73 75 FD 2D 57 4F 73 6D 79 DE E8 DD 6B 3D 5D 69 5D 69 3E 96 D0 8A 26 7C 9C 2D 25 41 E7 3F 1E 9C 56 A0 0B 25 4D 73 6D 4B 87 E7 3F FE D6 D7 4C 9E 98 5A 8A 08 5E 98 D8 FE D9 41 3D FC 19 89 FA 73 4B 87 E7 3F FB 08 89 8B 67 4D 75 57 4B FC 72 55 73 6D FA 7D 0B 6D 6D 79 DE E8 DD FB B0 75 60 A2 52 08 41 E7 3F FB 08 89 8B 67 FB 84 11 61 9F 69 4B 87 79 3E E7 3F FA 3A 9B 63 51 5F FA 7D 0B 6D 6D 95 DE",
+        "patched_hex": "DD FE D6 FD CB FC A2 8F 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 3D B9 1F 6E E4 A2 1E E7 3F FE D6 FD CB FC 34 73 40 FC 6D FD CC FE D9 8B E4 FA 58 97 59 E7 3F B9 1F 6E 54 E4 6F FA BF 32 79 3E FE DC E7 3F 82 71 27 9D E4 06 FA 66 88 E4 09 FA A6 9B E4 7C 9B 85 DE E8 DD 7A 3D FA C7 7A 3E FB B8 02 FA CD 6E FB 50 E7 3F FA 66 FA BD E4 BB E4 30 0B 32 E4 FE D6 FD CB FC 34 73 40 FC 6D FD CC FE D9 8A E7 3F B9 1F 6E 54 E4 6F FA BD E4 4D 0D E4 FC CF FA 19 E7 3F FA 58 97 9B E4 7C 31 1B E4 98 1D AA 85 DE E8 DD FC 6C AD E4 DB 9F 67 31 E7 3F FE 55 79 E4 45 FA C6 9E 32 E4 26 6C 99 3E E7 3F 9A 7B A5 31 1B E4 98 8B E4 18 FB A2 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「",
+          "【확인 버튼】",
+          "을 누르면 탈것에 타고",
+          " ",
+          "【취소 버튼】",
+          "을 누르면",
+          " 탈것에서 내려.",
+          " 이 정도는 어렵지 않겠지」",
+          "「아, 맞다. 월드 맵에서는",
+          " 달릴 수 없으니까",
+          " ",
+          "【취소 버튼】",
+          "은 탈것에서",
+          " 내릴 때만 누르는 게 좋아」",
+          "「특히 초코보는",
+          " 내리면 도망가 버리거든.",
+          " 조심하는 게 좋을 거야」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "121-D1": {
+      "japanese": "「ボクのお父さん、もうすぐメテオが\n 落ちてくるというのに\n この奥の酒場でお酒ばっかり……」{NEW}\n「いい大人のクセに、現実見えていない\n ってのは、情けないよね。\n まいっちゃうなぁ、もう」",
+      "baseline": "「우리 아빠는 메테오가 곧\n 떨어진다는데도\n 이 안쪽 술집에서 술만 마셔……」{NEW}\n「다 큰 어른이 현실도 못 본다니\n 참 한심하지 않아?\n 정말 못 말린다니까」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 121,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 08 4E 7B 71 FB 48 55 99 3D 85 69 59 0F 82 64 70 0B E7 3F FC 28 61 65 4F 8B 67 6D 69 7B 75 E7 3F 53 7B FB 36 7B FD CA FB 1A 25 71 FD CA 01 9D 4B 89 D2 D2 DE E8 DD 6D 6D FA 09 FB 91 7B 4E 5A 75 3D FC 34 FA CB FB CF 6F 65 6D 73 6D E7 3F 9D 65 7B 41 3D FD 1F 51 73 6D 95 79 3E E7 3F 7D 6D 9D 61 9F 69 73 A5 3D 85 69 DE",
+        "patched_hex": "DD 6F E4 7A 40 9B 31 3D 6C 56 E4 FD 13 E4 5D A3 83 13 E7 3F FA 8B 09 9D 79 1E E4 01 54 E7 3F 6C E4 8D FC 12 7B E4 FB 61 FC 0D 6E 54 E4 FB 61 5C D2 D2 DE E8 DD 09 FA B9 8F E4 9A 56 6E 3D FC 9B 78 8B E4 67 9B E7 3F 7C 31 E4 19 3D A6 FB 73 A5 AA 85 3E E7 3F FA 19 C2 A6 1A 85 3D 96 26 6C 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리 아빠는 메테오가 곧",
+          " 떨어진다는데도",
+          " 이 안쪽 술집에서 술만 마셔……」",
+          "「다 큰 어른이 현실도 못 본다니",
+          " 참 한심하지 않아?",
+          " 정말 못 말린다니까」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "121-D2": {
+      "japanese": "「ボクのお父さん、もうすぐメテオが\n 落ちてくるというのに\n この奥の酒場でお酒ばっかり……」{NEW}\n「いい大人のクセに、現実見えていない\n ってのは、情けないよね。\n まいっちゃうなぁ、もう」",
+      "baseline": "「우리 아빠는 메테오가 곧\n 떨어진다는데도\n 이 안쪽 술집에서 술만 마셔……」{NEW}\n「다 큰 어른이 현실도 못 본다니\n 참 한심하지 않아?\n 정말 못 말린다니까」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 121,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 08 4E 7B 71 FB 48 55 99 3D 85 69 59 0F 82 64 70 0B E7 3F FC 28 61 65 4F 8B 67 6D 69 7B 75 E7 3F 53 7B FB 36 7B FD CA FB 1A 25 71 FD CA 01 9D 4B 89 D2 D2 DE E8 DD 6D 6D FA 09 FB 91 7B 4E 5A 75 3D FC 34 FA CB FB CF 6F 65 6D 73 6D E7 3F 9D 65 7B 41 3D FD 1F 51 73 6D 95 79 3E E7 3F 7D 6D 9D 61 9F 69 73 A5 3D 85 69 DE",
+        "patched_hex": "DD 6F E4 7A 40 9B 31 3D 6C 56 E4 FD 13 E4 5D A3 83 13 E7 3F FA 8B 09 9D 79 1E E4 01 54 E7 3F 6C E4 8D FC 12 7B E4 FB 61 FC 0D 6E 54 E4 FB 61 5C D2 D2 DE E8 DD 09 FA B9 8F E4 9A 56 6E 3D FC 9B 78 8B E4 67 9B E7 3F 7C 31 E4 19 3D A6 FB 73 A5 AA 85 3E E7 3F FA 19 C2 A6 1A 85 3D 96 26 6C 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리 아빠는 메테오가 곧",
+          " 떨어진다는데도",
+          " 이 안쪽 술집에서 술만 마셔……」",
+          "「다 큰 어른이 현실도 못 본다니",
+          " 참 한심하지 않아?",
+          " 정말 못 말린다니까」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "121-D3": {
+      "japanese": "「ボクのお父さん、もうすぐメテオが\n 落ちてくるというのに\n この奥の酒場でお酒ばっかり……」{NEW}\n「いい大人のクセに、現実見えていない\n ってのは、情けないよね。\n まいっちゃうなぁ、もう」",
+      "baseline": "「우리 아빠는 메테오가 곧\n 떨어진다는데도\n 이 안쪽 술집에서 술만 마셔……」{NEW}\n「다 큰 어른이 현실도 못 본다니\n 참 한심하지 않아?\n 정말 못 말린다니까」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 121,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 08 4E 7B 71 FB 48 55 99 3D 85 69 59 0F 82 64 70 0B E7 3F FC 28 61 65 4F 8B 67 6D 69 7B 75 E7 3F 53 7B FB 36 7B FD CA FB 1A 25 71 FD CA 01 9D 4B 89 D2 D2 DE E8 DD 6D 6D FA 09 FB 91 7B 4E 5A 75 3D FC 34 FA CB FB CF 6F 65 6D 73 6D E7 3F 9D 65 7B 41 3D FD 1F 51 73 6D 95 79 3E E7 3F 7D 6D 9D 61 9F 69 73 A5 3D 85 69 DE",
+        "patched_hex": "DD 6F E4 7A 40 9B 31 3D 6C 56 E4 FD 13 E4 5D A3 83 13 E7 3F FA 8B 09 9D 79 1E E4 01 54 E7 3F 6C E4 8D FC 12 7B E4 FB 61 FC 0D 6E 54 E4 FB 61 5C D2 D2 DE E8 DD 09 FA B9 8F E4 9A 56 6E 3D FC 9B 78 8B E4 67 9B E7 3F 7C 31 E4 19 3D A6 FB 73 A5 AA 85 3E E7 3F FA 19 C2 A6 1A 85 3D 96 26 6C 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리 아빠는 메테오가 곧",
+          " 떨어진다는데도",
+          " 이 안쪽 술집에서 술만 마셔……」",
+          "「다 큰 어른이 현실도 못 본다니",
+          " 참 한심하지 않아?",
+          " 정말 못 말린다니까」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "201-D1": {
+      "japanese": "「この町の南にある{CYAN}【ミスリルマイン】{WHITE}を抜けて\n さらに西へ行くと{CYAN}【ジュノン】{WHITE}という\n 神羅カンパニーの港があるの」{NEW}\n「そこにも魔晄炉があって\n 大きな建物がたくさん建っているそうよ。\n ああ、行ってみたいわぁ」",
+      "baseline": "「이 마을 남쪽의 {CYAN}【미스릴 광산】{WHITE}을 지나\n 서쪽으로 더 가면 {CYAN}【주논】{WHITE}이라는\n 신라 컴퍼니의 항구가 있어」{NEW}\n「거기도 마황로가 있고\n 커다란 건물이 많이 들어서 있대.\n 아, 꼭 가 보고 싶어」",
+      "parts": [
+        "",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 201,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 7B FB 34 7B FA B2 75 6B 8B FE D7 D7 7E 58 88 8A 7C 6C 98 D8 FE D9 9B FA 55 51 65 E7 3F 55 87 75 FC 15 47 FA 7E 4F 67 FE D7 D7 16 A0 7A 98 D8 FE D9 67 6D 69 E7 3F FA 35 FA 62 4A 98 29 74 D0 7B FC 12 0B 6B 8B 7B DE E8 DD 5D 53 75 85 FA 69 FA 2B FB A7 0B 6B 9D 65 E7 3F FA 09 4D 73 FD 25 FA 73 0B 5F 4F 55 99 FD 25 9D 65 6D 8B 5D 69 95 3E E7 3F 6B 6B 3D FA 7E 9D 65 7F 5F 6D 97 A5 DE",
+        "patched_hex": "DD 6C E4 5A 8B 6E 54 E4 2A FC 12 6E E4 91 31 E7 3F FE D7 FD CB 62 58 FA BD E4 FA 1F FB 48 FD CC FE D9 8B E4 FB 46 FB D8 28 13 54 E7 3F 24 FA 1D 6E 54 E4 54 FC 12 6E E4 13 59 E4 FE D7 FD CB FC 04 FB 23 FD CC FE D9 6C C2 E7 3F 77 A8 E4 FC 47 FC 77 32 7B E4 FC 90 22 13 E4 91 09 DE E8 DD 24 FA 1D 6E 45 E4 5A FC A5 8E 13 E4 91 09 54 E7 3F FC 45 79 C2 E4 19 FB 10 6C E4 FC 8D FC 25 E4 FA C3 6C E4 91 42 3E E7 3F 7A 7A 3D 13 67 1E E4 08 A8 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이 마을 남쪽의 ",
+          "【미스릴 광산】",
+          "을 지나",
+          " 서쪽으로 더 가면 ",
+          "【주논】",
+          "이라는",
+          " 신라 컴퍼니의 항구가 있어」",
+          "「거기도 마황로가 있고",
+          " 커다란 건물이 많이 들어서 있대.",
+          " 아, 꼭 가 보고 싶어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "201-D2": {
+      "japanese": "「この町の南にある{CYAN}【ミスリルマイン】{WHITE}を抜けて\n さらに西へ行くと{CYAN}【ジュノン】{WHITE}という\n 神羅カンパニーの港があるの」{NEW}\n「そこにも魔晄炉があって\n 大きな建物がたくさん建っているそうよ。\n ああ、行ってみたいわぁ」",
+      "baseline": "「이 마을 남쪽의 {CYAN}【미스릴 광산】{WHITE}을 지나\n 서쪽으로 더 가면 {CYAN}【주논】{WHITE}이라는\n 신라 컴퍼니의 항구가 있어」{NEW}\n「거기도 마황로가 있고\n 커다란 건물이 많이 들어서 있대.\n 아, 꼭 가 보고 싶어」",
+      "parts": [
+        "",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 201,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 7B FB 34 7B FA B2 75 6B 8B FE D7 D7 7E 58 88 8A 7C 6C 98 D8 FE D9 9B FA 55 51 65 E7 3F 55 87 75 FC 15 47 FA 7E 4F 67 FE D7 D7 16 A0 7A 98 D8 FE D9 67 6D 69 E7 3F FA 35 FA 62 4A 98 29 74 D0 7B FC 12 0B 6B 8B 7B DE E8 DD 5D 53 75 85 FA 69 FA 2B FB A7 0B 6B 9D 65 E7 3F FA 09 4D 73 FD 25 FA 73 0B 5F 4F 55 99 FD 25 9D 65 6D 8B 5D 69 95 3E E7 3F 6B 6B 3D FA 7E 9D 65 7F 5F 6D 97 A5 DE",
+        "patched_hex": "DD 6C E4 5A 8B 6E 54 E4 2A FC 12 6E E4 91 31 E7 3F FE D7 FD CB 62 58 FA BD E4 FA 1F FB 48 FD CC FE D9 8B E4 FB 46 FB D8 28 13 54 E7 3F 24 FA 1D 6E 54 E4 54 FC 12 6E E4 13 59 E4 FE D7 FD CB FC 04 FB 23 FD CC FE D9 6C C2 E7 3F 77 A8 E4 FC 47 FC 77 32 7B E4 FC 90 22 13 E4 91 09 DE E8 DD 24 FA 1D 6E 45 E4 5A FC A5 8E 13 E4 91 09 54 E7 3F FC 45 79 C2 E4 19 FB 10 6C E4 FC 8D FC 25 E4 FA C3 6C E4 91 42 3E E7 3F 7A 7A 3D 13 67 1E E4 08 A8 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이 마을 남쪽의 ",
+          "【미스릴 광산】",
+          "을 지나",
+          " 서쪽으로 더 가면 ",
+          "【주논】",
+          "이라는",
+          " 신라 컴퍼니의 항구가 있어」",
+          "「거기도 마황로가 있고",
+          " 커다란 건물이 많이 들어서 있대.",
+          " 아, 꼭 가 보고 싶어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "201-D3": {
+      "japanese": "「この町の南にある{CYAN}【ミスリルマイン】{WHITE}を抜けて\n さらに西へ行くと{CYAN}【ジュノン】{WHITE}という\n 神羅カンパニーの港があるの」{NEW}\n「そこにも魔晄炉があって\n 大きな建物がたくさん建っているそうよ。\n ああ、行ってみたいわぁ」",
+      "baseline": "「이 마을 남쪽의 {CYAN}【미스릴 광산】{WHITE}을 지나\n 서쪽으로 더 가면 {CYAN}【주논】{WHITE}이라는\n 신라 컴퍼니의 항구가 있어」{NEW}\n「거기도 마황로가 있고\n 커다란 건물이 많이 들어서 있대.\n 아, 꼭 가 보고 싶어」",
+      "parts": [
+        "",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ELM.DAT",
+        "string_id": 201,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 7B FB 34 7B FA B2 75 6B 8B FE D7 D7 7E 58 88 8A 7C 6C 98 D8 FE D9 9B FA 55 51 65 E7 3F 55 87 75 FC 15 47 FA 7E 4F 67 FE D7 D7 16 A0 7A 98 D8 FE D9 67 6D 69 E7 3F FA 35 FA 62 4A 98 29 74 D0 7B FC 12 0B 6B 8B 7B DE E8 DD 5D 53 75 85 FA 69 FA 2B FB A7 0B 6B 9D 65 E7 3F FA 09 4D 73 FD 25 FA 73 0B 5F 4F 55 99 FD 25 9D 65 6D 8B 5D 69 95 3E E7 3F 6B 6B 3D FA 7E 9D 65 7F 5F 6D 97 A5 DE",
+        "patched_hex": "DD 6C E4 5A 8B 6E 54 E4 2A FC 12 6E E4 91 31 E7 3F FE D7 FD CB 62 58 FA BD E4 FA 1F FB 48 FD CC FE D9 8B E4 FB 46 FB D8 28 13 54 E7 3F 24 FA 1D 6E 54 E4 54 FC 12 6E E4 13 59 E4 FE D7 FD CB FC 04 FB 23 FD CC FE D9 6C C2 E7 3F 77 A8 E4 FC 47 FC 77 32 7B E4 FC 90 22 13 E4 91 09 DE E8 DD 24 FA 1D 6E 45 E4 5A FC A5 8E 13 E4 91 09 54 E7 3F FC 45 79 C2 E4 19 FB 10 6C E4 FC 8D FC 25 E4 FA C3 6C E4 91 42 3E E7 3F 7A 7A 3D 13 67 1E E4 08 A8 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이 마을 남쪽의 ",
+          "【미스릴 광산】",
+          "을 지나",
+          " 서쪽으로 더 가면 ",
+          "【주논】",
+          "이라는",
+          " 신라 컴퍼니의 항구가 있어」",
+          "「거기도 마황로가 있고",
+          " 커다란 건물이 많이 들어서 있대.",
+          " 아, 꼭 가 보고 싶어」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

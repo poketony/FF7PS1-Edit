@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ゴンガガ",
-      "baseline": "공가가 ",
+      "baseline": "곤가가",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "12 98 0A 0A",
-        "patched_hex": "FA 1E 13 13 E4"
+        "patched_hex": "FA 1E 13 13 E4",
+        "rewrite_runs": [
+          "곤가가"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "{AERITH}\n「……この村にザックスの家が\n あるなんて知らなかったから\n びっくりしちゃった」",
-      "baseline": "{AERITH}\n「……이 마을에 잭스의 집이\n 있을 줄은 몰랐는걸\n 깜짝 놀랬어」",
+      "baseline": "{AERITH}\n「……이 마을에 잭스네 집이\n 있을 줄은 몰라서\n 깜짝 놀랐어」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 27,
@@ -37,7 +40,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD D2 D2 53 7B FB 3B 75 14 9C 4E 58 7B FC 18 0B E7 3F 6B 8B 73 99 65 FC 85 87 73 4B 9D 5F 4B 87 E7 3F 03 9D 4F 89 57 61 9F 9D 5F DE",
-        "patched_hex": "ED E7 DD D2 D2 6C E4 5A 8B 6E E4 FB CF 58 7B E4 FC 0D 6C E7 3F 91 8B E4 FB E5 8A E4 FB 0B FD 4B 31 1A E7 3F FD 0B FC 10 E4 FA 54 FD 4D 09 DE"
+        "patched_hex": "ED E7 DD D2 D2 6C E4 5A 8B 6E E4 FB CF 58 7B E4 FC 0D 6C E7 3F 91 8B E4 FB E5 8A E4 FB 0B FD 4B 31 1A E7 3F FD 0B FC 10 E4 FA 54 FD 4D 09 DE",
+        "rewrite_runs": [
+          "「……이 마을에 잭스네 집이",
+          " 있을 줄은 몰라서",
+          " 깜짝 놀랐어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -49,12 +57,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "{CLOUD}\n「知ってるヤツか?」",
-      "baseline": "{CLOUD}\n「아는 녀석인가?」",
+      "baseline": "{CLOUD}\n「아는 녀석이야?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 28,
@@ -64,7 +72,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 85 9D 65 8B 90 62 4B AF DE",
-        "patched_hex": "EA E7 DD 7A 31 E4 2F 5B 8F 13 AF DE"
+        "patched_hex": "EA E7 DD 7A 31 E4 2F 5B 8F 13 AF DE",
+        "rewrite_runs": [
+          "「아는 녀석이야?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -72,12 +83,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{AERITH}\n「いつか話さなかった?\n わたし、初めて好きになった人」",
-      "baseline": "{AERITH}\n「언젠가 이야기 하지 않았어?\n 내가,처음 좋아했던 사람」",
+      "baseline": "{AERITH}\n「전에 얘기하지 않았어?\n 내가, 처음으로 좋아하게 된 사람」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 29,
@@ -87,7 +98,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6D 63 4B FC 9B 55 73 4B 9D 5F AF E7 3F 97 5F 57 3D FB 3A 83 65 FC 94 4D 75 73 9D 5F FB 91 DE",
-        "patched_hex": "ED E7 DD FB 90 FB D6 13 E4 6C 7F 71 E4 A5 9B E4 7C 7E 09 AF E7 3F 6F 13 3D FC 20 8C E4 98 7A 0E 75 E4 6D A1 DE"
+        "patched_hex": "ED E7 DD FB 90 FB D6 13 E4 6C 7F 71 E4 A5 9B E4 7C 7E 09 AF E7 3F 6F 13 3D FC 20 8C E4 98 7A 0E 75 E4 6D A1 DE",
+        "rewrite_runs": [
+          "「전에 얘기하지 않았어?",
+          " 내가, 처음으로 좋아하게 된 사람」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2146,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2146,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2146,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -97,12 +165,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "{AERITH}\n「ザックス……\n ソルジャー・クラス1ST。\n {CLOUD}と同じ」",
-      "baseline": "{AERITH}\n「잭스……\n 솔져ㆍ클래스 퍼스트.\n {CLOUD}와 같아」",
+      "baseline": "{AERITH}\n「잭스……\n 솔저·클래스1ST.\n {CLOUD}와 같아」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 31,
@@ -112,7 +180,69 @@
           3
         ],
         "japanese_hex": "ED E7 DD 14 9C 4E 58 D2 D2 E7 3F 5C 8A 16 9E D0 CE 4E 86 58 34 C6 C7 3E E7 3F EA 67 FB 81 17 DE",
-        "patched_hex": "ED E7 DD FB CF 58 D2 D2 E7 3F FB 5B FB D8 CE 41 4F 58 E4 FC 77 58 66 3E E7 3F EA 84 E4 17 7A DE"
+        "patched_hex": "ED E7 DD FB CF 58 D2 D2 E7 3F FB 5B FB D8 CE 41 4F 58 E4 FC 77 58 66 3E E7 3F EA 84 E4 17 7A DE",
+        "rewrite_runs": [
+          "「잭스……",
+          " 솔저·클래스1ST.",
+          " ",
+          "와 같아」"
+        ],
+        "preserve_latin": [
+          "ST"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2178,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              154,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2178,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              154,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2178,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              154,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -128,12 +258,12 @@
       "latin": [
         "ST"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "{CLOUD}\n「クラス1STなんて何人も\n いないはずだ。\n でも俺は知らないな」",
-      "baseline": "{CLOUD}\n「클래스 퍼스트는\n 몇명밖에 없었다.\n 하지만 누군지 모르겠군」",
+      "baseline": "{CLOUD}\n「클래스1ST는 그리 많지\n 않을 텐데.\n 그래도 난 모르겠어」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 32,
@@ -143,7 +273,15 @@
           3
         ],
         "japanese_hex": "EA E7 DD 4E 86 58 34 C6 C7 73 99 65 FB 27 FB 91 85 E7 3F 6D 73 6D 41 19 1F 3E E7 3F 25 85 FC B1 41 FC 85 87 73 6D 73 DE",
-        "patched_hex": "EA E7 DD 41 4F 58 E4 FC 77 58 66 31 E7 3F FC C4 FB 08 FB 1A 6E E4 30 81 79 3E E7 3F A5 9B 5C E4 FA 58 23 9B E4 5E 97 1D 23 DE"
+        "patched_hex": "EA E7 DD 41 4F 58 E4 FC 77 58 66 31 E7 3F FC C4 FB 08 FB 1A 6E E4 30 81 79 3E E7 3F A5 9B 5C E4 FA 58 23 9B E4 5E 97 1D 23 DE",
+        "rewrite_runs": [
+          "「클래스1ST는 그리 많지",
+          " 않을 텐데.",
+          " 그래도 난 모르겠어」"
+        ],
+        "preserve_latin": [
+          "ST"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -157,12 +295,12 @@
       "latin": [
         "ST"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "{AERITH}\n「別にかまわないの。\n むかしのことだしね。\n ただ、行方不明だから心配なだけ」",
-      "baseline": "{AERITH}\n「별로 상관없어.\n 지난 일인걸.\n 단지,행방불명이니까 걱정될 뿐」",
+      "baseline": "{AERITH}\n「몰라도 괜찮아.\n 옛날 일이기도 하고.\n 그냥, 행방불명이라 걱정될 뿐이야」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 33,
@@ -172,7 +310,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD FC 89 75 4B 7D 97 73 6D 7B 3E E7 3F 81 4B 57 7B 53 67 1F 57 79 3E E7 3F 5F 1F 3D FA 7E FA 7D FB 0C FA 52 1F 4B 87 FC 11 FC 99 73 1F 51 DE",
-        "patched_hex": "ED E7 DD 06 8E E4 0A 21 30 09 3E E7 3F 9B 29 E4 90 8F 1A 3E E7 3F FA 65 9B 3D 2E FB 20 2C FB 08 6C 32 27 E4 FA 0A 96 FA 77 E4 FD 66 DE"
+        "patched_hex": "ED E7 DD 06 8E E4 0A 21 30 09 3E E7 3F 9B 29 E4 90 8F 1A 3E E7 3F FA 65 9B 3D 2E FB 20 2C FB 08 6C 32 27 E4 FA 0A 96 FA 77 E4 FD 66 DE",
+        "rewrite_runs": [
+          "「몰라도 괜찮아.",
+          " 옛날 일이기도 하고.",
+          " 그냥, 행방불명이라 걱정될 뿐이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2210,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              215,
+              73
+            ],
+            "after": [
+              228,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2210,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              215,
+              73
+            ],
+            "after": [
+              228,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2210,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              215,
+              73
+            ],
+            "after": [
+              228,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -184,7 +380,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
@@ -199,7 +395,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 7E FA 7D FB 0C FA 52 AF DE",
-        "patched_hex": "EA E7 DD 2E FB 20 2C FB 08 AF DE"
+        "patched_hex": "EA E7 DD 2E FB 20 2C FB 08 AF DE",
+        "rewrite_runs": [
+          "「행방불명?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -207,12 +406,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "{AERITH}\n「5年前かな。\n 仕事で出かけてそれっきり」",
-      "baseline": "{AERITH}\n「5년 전이려나.\n 임무에 나가서 그 후로 쭉〜」",
+      "baseline": "{AERITH}\n「5년 전쯤이었나.\n 일하러 나간 뒤로 돌아오지 않았어」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 35,
@@ -222,7 +421,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD 38 FC AC FA 83 4B 73 3E E7 3F FC 88 FB 2D 25 FA 6F 4B 51 65 5D 8D 9D 4D 89 DE",
-        "patched_hex": "ED E7 DD 38 FA 50 E4 95 6C 70 28 3E E7 3F FB C1 80 6E E4 28 13 54 E4 24 E4 FC A9 8E E4 FE 33 D1 DE"
+        "patched_hex": "ED E7 DD 38 FA 50 E4 95 6C 70 28 3E E7 3F FB C1 80 6E E4 28 13 54 E4 24 E4 FC A9 8E E4 FE 33 D1 DE",
+        "rewrite_runs": [
+          "「5년 전쯤이었나.",
+          " 일하러 나간 뒤로 돌아오지 않았어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2242,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              169,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2242,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              169,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2242,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              169,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -232,12 +488,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "{AERITH}\n「女の子が大好きなヤツだったからね。\n どこかで知り合った子と\n 仲良くなっちゃったのよ、きっと」",
-      "baseline": "{AERITH}\n「여자애를 엄청 좋아했던 사람이니까.\n 돌아다니면서 알게된 애랑\n 사이좋게 된 걸 거야,분명」",
+      "baseline": "{AERITH}\n「여자애들을 정말 좋아하던 녀석이었거든.\n 어디선가 알게 된 애랑\n 가까워진 걸 거야, 분명」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 36,
@@ -247,7 +503,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD FA 9C 7B FB 0D 0B FA 09 FC 94 4D 73 90 62 1F 9D 5F 4B 87 79 3E E7 3F 27 53 4B 25 FC 85 89 FA 4E 9D 5F FB 0D 67 E7 3F FB 1C FC C5 4F 73 9D 61 9F 9D 5F 7B 95 3D 4D 9D 67 DE",
-        "patched_hex": "ED E7 DD 82 92 FB 87 0D E4 FC 8D FC 25 E4 98 7A 0E 75 E4 6D A1 6C 32 27 3E E7 3F E5 7A 79 32 59 54 E4 E1 1B FB 8B E4 FB 87 FA 96 E7 3F 6D 6C 98 1B E4 FB 8B E4 1A E4 18 7F 3D 89 FB 08 DE"
+        "patched_hex": "ED E7 DD 82 92 FB 87 0D E4 FC 8D FC 25 E4 98 7A 0E 75 E4 6D A1 6C 32 27 3E E7 3F E5 7A 79 32 59 54 E4 E1 1B FB 8B E4 FB 87 FA 96 E7 3F 6D 6C 98 1B E4 FB 8B E4 1A E4 18 7F 3D 89 FB 08 DE",
+        "rewrite_runs": [
+          "「여자애들을 정말 좋아하던 녀석이었거든.",
+          " 어디선가 알게 된 애랑",
+          " 가까워진 걸 거야, 분명」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2258,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              234,
+              73
+            ],
+            "after": [
+              251,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2258,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              234,
+              73
+            ],
+            "after": [
+              251,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2258,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              234,
+              73
+            ],
+            "after": [
+              251,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -259,12 +573,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
       "japanese": "{AERITH}\n「あれ? どうしたの?」\n    それは心配だな\n   (やきもち……しっと……)",
-      "baseline": "{AERITH}\n「어라? 왜 그래?」\n    그건 걱정이겠군\n   (질투…………)",
+      "baseline": "{AERITH}\n「어라? 왜 그래?」\n    그건 걱정되겠네\n   (질투……시샘……)",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 37,
@@ -274,7 +588,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 8D AF 3F 27 69 57 5F 7B AF DE E7 3F 3F 3F 3F 5D 8D 41 FC 11 FC 99 1F 73 E7 3F 3F 3F DF 91 4D 85 61 D2 D2 57 9D 67 D2 D2 E0",
-        "patched_hex": "ED E7 DD 09 A8 AF E4 FB AD E4 24 4F AF DE E7 3F 3F 3F 3F 24 19 E4 FA 0A 96 6C 1D 23 E7 3F 3F 3F DF FC 0B FC 6A D2 D2 D2 D2 FC 05"
+        "patched_hex": "ED E7 DD 09 A8 AF E4 FB AD E4 24 4F AF DE E7 3F 3F 3F 3F 24 19 E4 FA 0A 96 6C 1D 23 E7 3F 3F 3F DF FC 0B FC 6A D2 D2 D2 D2 FC 05",
+        "rewrite_runs": [
+          "「어라? 왜 그래?」",
+          "    그건 걱정되겠네",
+          "   (질투……시샘……)"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -286,12 +605,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "{AERITH}\n「いいんだけど、べつに。\n でも、ご両親にくらい連絡すれば\n いいのにね」",
-      "baseline": "{AERITH}\n「뭐 됐어,별로.\n 하지만,부모님껜 연락정돈  \n 했으면 좋았을 텐데」",
+      "baseline": "{AERITH}\n「나야 괜찮지만, 뭐.\n 그래도, 부모님께만큼은 연락을\n 해드리면 좋을 텐데」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 38,
@@ -301,7 +620,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6D 6D 99 1F 51 27 3D 07 63 75 3E E7 3F 25 85 3D 13 FB A9 FB C6 75 4F 87 6D FA 8F FD 71 59 8D 01 E7 3F 6D 6D 7B 75 79 DE",
-        "patched_hex": "ED E7 DD 61 E4 FA 75 09 3D 06 8E 3E E7 3F A5 9B 5C 3D 69 5E FA 63 FE 7C E4 CB FA 91 96 BE E4 E4 E7 3F 0E 0B 59 E4 98 7E 8B E4 FC 63 44 DE"
+        "patched_hex": "ED E7 DD 61 E4 FA 75 09 3D 06 8E 3E E7 3F A5 9B 5C 3D 69 5E FA 63 FE 7C E4 CB FA 91 96 BE E4 E4 E7 3F 0E 0B 59 E4 98 7E 8B E4 FC 63 44 DE",
+        "rewrite_runs": [
+          "「나야 괜찮지만, 뭐.",
+          " 그래도, 부모님께만큼은 연락을",
+          " 해드리면 좋을 텐데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1908,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              194,
+              73
+            ],
+            "after": [
+              201,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1908,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              194,
+              73
+            ],
+            "after": [
+              201,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1908,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              194,
+              73
+            ],
+            "after": [
+              201,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -313,12 +690,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039": {
       "japanese": "{AERITH}\n「もしかして……やきもちやいてる?\n ん? んん?\n どうなのかな、{CLOUD}くん?」",
-      "baseline": "{AERITH}\n「설마……질투 했어?\n 응? 응응?\n 그런 거야,{CLOUD}씨?」",
+      "baseline": "{AERITH}\n「혹시……질투하는 거야?\n 응? 응응?\n 그런 걸까, {CLOUD} 군?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 39,
@@ -328,7 +705,13 @@
           3
         ],
         "japanese_hex": "ED E7 DD 85 57 4B 57 65 D2 D2 91 4D 85 61 91 6D 65 8B AF E7 3F 99 AF 3F 99 99 AF E7 3F 27 69 73 7B 4B 73 3D EA 4F 99 AF DE",
-        "patched_hex": "ED E7 DD FB 51 5A D2 D2 FC 0B FC 6A E4 0E 09 AF E7 3F FB BE AF E4 FB BE FB BE AF E7 3F 24 51 E4 18 7F 3D EA FB 7E AF DE"
+        "patched_hex": "ED E7 DD FB 51 5A D2 D2 FC 0B FC 6A E4 0E 09 AF E7 3F FB BE AF E4 FB BE FB BE AF E7 3F 24 51 E4 18 7F 3D EA FB 7E AF DE",
+        "rewrite_runs": [
+          "「혹시……질투하는 거야?",
+          " 응? 응응?",
+          " 그런 걸까, ",
+          " 군?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -342,12 +725,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
       "japanese": "{AERITH}\n「な〜んて、ごめんね」",
-      "baseline": "{AERITH}\n「라〜고,미안」",
+      "baseline": "{AERITH}\n「농담이야~, 미안해」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 40,
@@ -357,7 +740,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 73 D1 99 65 3D 13 83 99 79 DE",
-        "patched_hex": "ED E7 DD A8 D1 1E 3D 62 8D DE"
+        "patched_hex": "ED E7 DD A8 D1 1E 3D 62 8D DE",
+        "rewrite_runs": [
+          "「농담이야~, 미안해」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -365,12 +751,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
       "japanese": "{AERITH}\n「そうだったら\n うれしい……かな」",
-      "baseline": "{AERITH}\n「그랬다면\n 기쁘……려나」",
+      "baseline": "{AERITH}\n「그런 거라면\n 기쁘……려나」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 41,
@@ -380,7 +766,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 69 1F 9D 5F 87 E7 3F 69 8D 57 6D D2 D2 4B 73 DE",
-        "patched_hex": "ED E7 DD 24 FD 4D 79 59 E7 3F 71 FD 67 D2 D2 70 28 DE"
+        "patched_hex": "ED E7 DD 24 FD 4D 79 59 E7 3F 71 FD 67 D2 D2 70 28 DE",
+        "rewrite_runs": [
+          "「그런 거라면",
+          " 기쁘……려나」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -390,12 +780,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
       "japanese": "{AERITH}\n「行きましょ、{CLOUD}」",
-      "baseline": "{AERITH}\n「가자,{CLOUD}」",
+      "baseline": "{AERITH}\n「가자, {CLOUD}」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 43,
@@ -405,7 +795,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD FA 7E 4D 7D 57 A3 3D EA DE",
-        "patched_hex": "ED E7 DD 13 92 3D EA DE"
+        "patched_hex": "ED E7 DD 13 92 3D EA DE",
+        "rewrite_runs": [
+          "「가자, ",
+          "」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -415,7 +809,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
@@ -430,7 +824,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 14 9C 4E 58 D2 D2 DE",
-        "patched_hex": "EC E7 DD FB CF 58 D2 D2 DE"
+        "patched_hex": "EC E7 DD FB CF 58 D2 D2 DE",
+        "rewrite_runs": [
+          "「잭스……」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -438,12 +835,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "{CLOUD}\n「知ってるのか?」",
-      "baseline": "{CLOUD}\n「아는 사람인가?」",
+      "baseline": "{CLOUD}\n「아는 사람이야?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 45,
@@ -453,7 +850,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 85 9D 65 8B 7B 4B AF DE",
-        "patched_hex": "EA E7 DD 7A 31 E4 6D A1 8F 13 AF DE"
+        "patched_hex": "EA E7 DD 7A 31 E4 6D A1 8F 13 AF DE",
+        "rewrite_runs": [
+          "「아는 사람이야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2021,
+            "id": 0,
+            "before": [
+              30,
+              153,
+              114,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2021,
+            "id": 0,
+            "before": [
+              30,
+              153,
+              114,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2021,
+            "id": 0,
+            "before": [
+              30,
+              153,
+              114,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -461,12 +914,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046": {
       "japanese": "{TIFA}\n「い、いいえ、知らないわ!」",
-      "baseline": "{TIFA}\n「아,아니,모른다구!」",
+      "baseline": "{TIFA}\n「아, 아니, 몰라!」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 46,
@@ -476,7 +929,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6D 3D 6D 6D 6F 3D FC 85 87 73 6D 97 AE DE",
-        "patched_hex": "EC E7 DD 7A 3D 7A 32 3D 5E FA B9 79 22 AE DE"
+        "patched_hex": "EC E7 DD 7A 3D 7A 32 3D 5E FA B9 79 22 AE DE",
+        "rewrite_runs": [
+          "「아, 아니, 몰라!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -484,12 +940,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "047": {
       "japanese": "{CLOUD}\n「いかにも知ってるって顔してるぞ」",
-      "baseline": "{CLOUD}\n「확실히 알고 있다는 얼굴인데」",
+      "baseline": "{CLOUD}\n「딱 봐도 알고 있다는 표정인데」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 47,
@@ -499,7 +955,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6D 4B 75 85 FC 85 9D 65 8B 9D 65 FC D0 57 65 8B 1D DE",
-        "patched_hex": "EA E7 DD FC A2 78 AD E4 E1 1E E4 91 79 31 E4 FB 92 FA 26 8F 44 DE"
+        "patched_hex": "EA E7 DD FC A2 78 AD E4 E1 1E E4 91 79 31 E4 FB 92 FA 26 8F 44 DE",
+        "rewrite_runs": [
+          "「딱 봐도 알고 있다는 표정인데」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -507,12 +966,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "048": {
       "japanese": "{TIFA}\n「知らないんだってば!」",
-      "baseline": "{TIFA}\n「모른다니깐!」",
+      "baseline": "{TIFA}\n「모른다니까!」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 48,
@@ -522,7 +981,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FC 85 87 73 6D 99 1F 9D 65 01 AE DE",
-        "patched_hex": "EC E7 DD 5E FA B9 79 32 FA 33 AE DE"
+        "patched_hex": "EC E7 DD 5E FA B9 79 32 FA 33 AE DE",
+        "rewrite_runs": [
+          "「모른다니까!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -530,12 +992,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "049": {
       "japanese": "{CLOUD}\n「わ、わかったよ」",
-      "baseline": "{CLOUD}\n「아,알았다고」",
+      "baseline": "{CLOUD}\n「아, 알았어」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 49,
@@ -545,7 +1007,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 97 3D 97 4B 9D 5F 95 DE",
-        "patched_hex": "EA E7 DD 7A 3D E1 7E 79 1E DE"
+        "patched_hex": "EA E7 DD 7A 3D E1 7E 79 1E DE",
+        "rewrite_runs": [
+          "「아, 알았어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -553,12 +1018,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "051": {
       "japanese": "{TIFA}\n「でもさ、ソルジャーになるっ!\n なんて言い残して村を出たなんて\n まるで{CLOUD}みたいね」",
-      "baseline": "{TIFA}\n「그래도,솔져가 되겠어!\n 란 말을 남기고 마을을 나오다니\n 꼭 {CLOUD} 같네」",
+      "baseline": "{TIFA}\n「그런데 말이야, 솔저가 되겠어!\n 라는 말을 남기고 마을을 떠났다니\n 꼭 {CLOUD} 같네」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 51,
@@ -568,7 +1033,66 @@
           3
         ],
         "japanese_hex": "EC E7 DD 25 85 55 3D 5C 8A 16 9E D0 75 73 8B 9D AE E7 3F 73 99 65 FC 58 6D FC B0 57 65 FB 3B 9B FA 6F 5F 73 99 65 E7 3F 7D 8B 25 EA 7F 5F 6D 79 DE",
-        "patched_hex": "EC E7 DD 24 4F 45 3D FB 5B FB D8 13 E4 47 1D 09 AE E7 3F C2 E4 26 8B E4 2A 71 1E E4 5A 8B 8B E4 28 83 79 32 E7 3F FD 11 E4 EA E4 17 AA DE"
+        "patched_hex": "EC E7 DD 24 4F 45 3D FB 5B FB D8 13 E4 47 1D 09 AE E7 3F C2 E4 26 8B E4 2A 71 1E E4 5A 8B 8B E4 28 83 79 32 E7 3F FD 11 E4 EA E4 17 AA DE",
+        "rewrite_runs": [
+          "「그런데 말이야, 솔저가 되겠어!",
+          " 라는 말을 남기고 마을을 떠났다니",
+          " 꼭 ",
+          " 같네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2976,
+            "id": 1,
+            "before": [
+              103,
+              8,
+              197,
+              73
+            ],
+            "after": [
+              213,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2976,
+            "id": 1,
+            "before": [
+              103,
+              8,
+              197,
+              73
+            ],
+            "after": [
+              213,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2976,
+            "id": 1,
+            "before": [
+              103,
+              8,
+              197,
+              73
+            ],
+            "after": [
+              213,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -582,12 +1106,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "052": {
       "japanese": "{CLOUD}\n「あのころは、そういうヤツが\n たくさんいたんだろうな」",
-      "baseline": "{CLOUD}\n「그 당시엔 그런 녀석들이\n 꽤나 많았었으니까」",
+      "baseline": "{CLOUD}\n「그때는, 그런 녀석들이\n 많았을 거야」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 52,
@@ -597,7 +1121,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 7B 53 8F 41 3D 5D 69 6D 69 90 62 0B E7 3F 5F 4F 55 99 6D 5F 99 1F 8F 69 73 DE",
-        "patched_hex": "EA E7 DD 24 E4 00 B0 FB 98 E4 24 51 E4 2F 5B 4B 6C E7 3F FD 15 28 E4 FA C3 7E 81 0B 32 27 DE"
+        "patched_hex": "EA E7 DD 24 E4 00 B0 FB 98 E4 24 51 E4 2F 5B 4B 6C E7 3F FD 15 28 E4 FA C3 7E 81 0B 32 27 DE",
+        "rewrite_runs": [
+          "「그때는, 그런 녀석들이",
+          " 많았을 거야」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -607,12 +1135,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "053": {
       "japanese": "{TIFA}\n「そんなたくさんのなかから\n ソルジャーになるなんて\n {CLOUD}、えらいえらい」{NEW}\n「そんけいしちゃうなぁ……」\n    運が良かっただけさ\n    がんばったからな",
-      "baseline": "{TIFA}\n「그 많고많은 사람중에\n 솔져가 되다니\n {CLOUD},정말 장하네」{NEW}\n「존경스러운걸……」\n    운이 좋았을 뿐야\n    노력했으니까",
+      "baseline": "{TIFA}\n「그 많은 사람들 중에서\n 솔저가 되다니\n {CLOUD}, 장하다 장해」{NEW}\n「존경스러운걸……」\n    운이 좋았을 뿐이야\n    노력했으니까",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 53,
@@ -622,7 +1150,69 @@
           3
         ],
         "japanese_hex": "EC E7 DD 5D 99 73 5F 4F 55 99 7B 73 4B 4B 87 E7 3F 5C 8A 16 9E D0 75 73 8B 73 99 65 E7 3F EA 3D 6F 87 6D 6F 87 6D DE E8 DD 5D 99 51 6D 57 61 9F 69 73 A5 D2 D2 DE E7 3F 3F 3F 3F FC 0D 0B FC C5 4B 9D 5F 1F 51 55 E7 3F 3F 3F 3F 0B 99 01 9D 5F 4B 87 73",
-        "patched_hex": "EC E7 DD 24 E4 FA C3 1E FA C3 8A E4 6D A1 FA C4 6E E7 3F FB 5B FB D8 13 E4 47 79 32 E7 3F EA 3D 96 26 E4 93 A5 AA DE E8 DD FB DD FA 15 58 50 FC AE 1A D2 D2 DE E7 3F 3F 3F 3F FC AE 6C E4 98 7E 8B E4 FD 66 7F E7 3F 3F 3F 3F 5F FA A3 0E 0B 32 27"
+        "patched_hex": "EC E7 DD 24 E4 FA C3 1E FA C3 8A E4 6D A1 FA C4 6E E7 3F FB 5B FB D8 13 E4 47 79 32 E7 3F EA 3D 96 26 E4 93 A5 AA DE E8 DD FB DD FA 15 58 50 FC AE 1A D2 D2 DE E7 3F 3F 3F 3F FC AE 6C E4 98 7E 8B E4 FD 66 7F E7 3F 3F 3F 3F 5F FA A3 0E 0B 32 27",
+        "rewrite_runs": [
+          "「그 많은 사람들 중에서",
+          " 솔저가 되다니",
+          " ",
+          ", 장하다 장해」",
+          "「존경스러운걸……」",
+          "    운이 좋았을 뿐이야",
+          "    노력했으니까"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3000,
+            "id": 1,
+            "before": [
+              103,
+              8,
+              186,
+              73
+            ],
+            "after": [
+              194,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3000,
+            "id": 1,
+            "before": [
+              103,
+              8,
+              186,
+              73
+            ],
+            "after": [
+              194,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3000,
+            "id": 1,
+            "before": [
+              103,
+              8,
+              186,
+              73
+            ],
+            "after": [
+              194,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -642,7 +1232,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "054": {
@@ -657,7 +1247,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 51 99 5D 99 57 61 9F 9D 65 AB AE DE",
-        "patched_hex": "EC E7 DD FA 14 FB 5A 45 E4 A5 FB 57 A8 AE DE"
+        "patched_hex": "EC E7 DD FA 14 FB 5A 45 E4 A5 FB 57 A8 AE DE",
+        "rewrite_runs": [
+          "「겸손도 하셔라!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -665,12 +1258,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "055": {
       "japanese": "{TIFA}\n「努力はむくわれるってわけね」",
-      "baseline": "{TIFA}\n「노력은 배신하지 않는다란 거네」",
+      "baseline": "{TIFA}\n「노력한 보람이 있다는 거네」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 55,
@@ -680,7 +1273,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FE 17 FA C5 41 81 4F 97 8D 8B 9D 65 97 51 79 DE",
-        "patched_hex": "EC E7 DD 5F FA A3 8A E4 FB 21 77 A5 9B E4 7C 31 79 C2 E4 18 AA DE"
+        "patched_hex": "EC E7 DD 5F FA A3 8A E4 FB 21 77 A5 9B E4 7C 31 79 C2 E4 18 AA DE",
+        "rewrite_runs": [
+          "「노력한 보람이 있다는 거네」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -688,12 +1284,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "056": {
       "japanese": "{TIFA}\n「あのね……」{NEW}\n「{CLOUD}がソルジャーになったの\n 私、自分のことみたいに\n ほこらしいのよ」",
-      "baseline": "{TIFA}\n「저기……」{NEW}\n「{CLOUD}가 솔져가 된 것이\n 내자신의 일인 것마냥\n 자랑스러운걸」",
+      "baseline": "{TIFA}\n「저기……」{NEW}\n「{CLOUD}가 솔저가 된 게\n 난, 내 일처럼\n 자랑스러운걸」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 56,
@@ -703,7 +1299,14 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6B 7B 79 D2 D2 DE E8 DD EA 0B 5C 8A 16 9E D0 75 73 9D 5F 7B E7 3F FC B5 3D FA 1F FA 81 7B 53 67 7F 5F 6D 75 E7 3F 49 53 87 57 6D 7B 95 DE",
-        "patched_hex": "EC E7 DD 94 71 D2 D2 DE E8 DD EA 13 E4 FB 5B FB D8 13 E4 FB 8B E4 1F 6C E7 3F 6F 92 77 7B E4 90 8F E4 1F 5A FA 4C E7 3F 92 FA 96 58 50 FC AE 1A DE"
+        "patched_hex": "EC E7 DD 94 71 D2 D2 DE E8 DD EA 13 E4 FB 5B FB D8 13 E4 FB 8B E4 1F 6C E7 3F 6F 92 77 7B E4 90 8F E4 1F 5A FA 4C E7 3F 92 FA 96 58 50 FC AE 1A DE",
+        "rewrite_runs": [
+          "「저기……」",
+          "「",
+          "가 솔저가 된 게",
+          " 난, 내 일처럼",
+          " 자랑스러운걸」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -719,12 +1322,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "057": {
       "japanese": "{TIFA}\n「{CLOUD}\n 心配してくれてありがとう。」",
-      "baseline": "{TIFA}\n「{CLOUD}\n 걱정해줘서 고마워.」",
+      "baseline": "{TIFA}\n「{CLOUD}\n 걱정해 줘서 고마워.」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 57,
@@ -734,7 +1337,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA E7 3F FC 11 FC 99 57 65 4F 8D 65 6B 89 0B 67 69 3E DE",
-        "patched_hex": "EC E7 DD EA E7 3F FA 0A 96 01 FC 02 54 E4 1E 5A FB B7 3E DE"
+        "patched_hex": "EC E7 DD EA E7 3F FA 0A 96 01 FC 02 54 E4 1E 5A FB B7 3E DE",
+        "rewrite_runs": [
+          "「",
+          " 걱정해 줘서 고마워.」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -744,12 +1351,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "058": {
       "japanese": "「3年前の魔晄炉爆発事故で\n 夫は……」",
-      "baseline": "「3년 전 마황로 폭발사건에서\n 제 남편은……」",
+      "baseline": "「3년 전 마황로 폭발 사고로\n 제 남편은……」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 58,
@@ -759,7 +1366,11 @@
           3
         ],
         "japanese_hex": "DD 36 FC AC FA 83 7B FA 69 FA 2B FB A7 FA 20 FA 8D FB 2D FC A0 25 E7 3F FD 21 41 D2 D2 DE",
-        "patched_hex": "DD 36 FA 50 E4 95 E4 5A FC A5 8E E4 FC 7F 63 6D 19 6E 54 E7 3F 56 E4 2A FC 7B 8A D2 D2 DE"
+        "patched_hex": "DD 36 FA 50 E4 95 E4 5A FC A5 8E E4 FC 7F 63 6D 19 6E 54 E7 3F 56 E4 2A FC 7B 8A D2 D2 DE",
+        "rewrite_runs": [
+          "「3년 전 마황로 폭발 사고로",
+          " 제 남편은……」"
+        ]
       },
       "parts": [
         "",
@@ -769,12 +1380,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "059": {
       "japanese": "「はたして、人が生きていくのに\n 魔晄炉が必要なのでしょうか?」{NEW}\n「もっと大切なことがあるのでは\n ないでしょうか……?」",
-      "baseline": "「과연,사람이 살아가기 위해\n 마황로가 필요한 것인지…」{NEW}\n「더 중요한 것이 있는 게\n 아닌 건지……?」",
+      "baseline": "「과연, 사람이 살아가는 데\n 마황로가 필요한 걸까요?」{NEW}\n「더 소중한 것이 있는 건\n 아닐까요……?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 59,
@@ -784,7 +1395,13 @@
           3
         ],
         "japanese_hex": "DD 41 5F 57 65 3D FB 91 0B FA 15 4D 65 6D 4F 7B 75 E7 3F FA 69 FA 2B FB A7 0B FA 00 FC BE 73 7B 25 57 A3 69 4B AF DE E8 DD 85 9D 67 FA 09 FB E4 73 53 67 0B 6B 8B 7B 25 41 E7 3F 73 6D 25 57 A3 69 4B D2 D2 AF DE",
-        "patched_hex": "DD 20 CB 3D 6D A1 6C E4 FB 49 7A 13 71 E4 6A 01 E7 3F 5A FC A5 8E 13 E4 FC 8A 85 A6 E4 1F 8F 9B D2 DE E8 DD 55 E4 FA C4 85 A6 E4 1F 6C E4 91 31 E4 1B E7 3F 7A FA 61 E4 19 9B D2 D2 AF DE"
+        "patched_hex": "DD 20 CB 3D 6D A1 6C E4 FB 49 7A 13 71 E4 6A 01 E7 3F 5A FC A5 8E 13 E4 FC 8A 85 A6 E4 1F 8F 9B D2 DE E8 DD 55 E4 FA C4 85 A6 E4 1F 6C E4 91 31 E4 1B E7 3F 7A FA 61 E4 19 9B D2 D2 AF DE",
+        "rewrite_runs": [
+          "「과연, 사람이 살아가는 데",
+          " 마황로가 필요한 걸까요?」",
+          "「더 소중한 것이 있는 건",
+          " 아닐까요……?」"
+        ]
       },
       "parts": [
         "",
@@ -798,12 +1415,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "072": {
       "japanese": "「いくら いのっても\n 死んだマゴはかえってこん……」",
-      "baseline": "「아무리 기도해봤자\n 죽은 손자는 돌아오지않는구려……」",
+      "baseline": "「아무리 기도해도\n 죽은 손주는 돌아오지 않는구나……」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 72,
@@ -813,7 +1430,11 @@
           3
         ],
         "japanese_hex": "DD 6D 4F 87 3F 6D 7B 9D 65 85 E7 3F FA 26 99 1F 7C 12 41 4B 6F 9D 65 53 99 D2 D2 DE",
-        "patched_hex": "DD 7A 80 88 E4 71 45 01 FD 53 92 E7 3F FB E3 8A E4 FB 5A 92 31 E4 E5 7A 83 9B 7C 31 22 70 D2 D2 DE"
+        "patched_hex": "DD 7A 80 88 E4 71 45 01 FD 53 92 E7 3F FB E3 8A E4 FB 5A 92 31 E4 E5 7A 83 9B 7C 31 22 70 D2 D2 DE",
+        "rewrite_runs": [
+          "「아무리 기도해도",
+          " 죽은 손주는 돌아오지 않는구나……」"
+        ]
       },
       "parts": [
         "",
@@ -823,12 +1444,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "089": {
       "japanese": "「ライフストリーム?\n そんなもの、聞いた事ないわ」{NEW}\n「星のしくみ?\n ……どうでもいいわ、そんなこと」{NEW}\n「そういうこむずかしい事は\n コスモキャニオンのブーゲンハーゲン\n という人に聞けば?」",
-      "baseline": "「라이프 스트림?\n 그런 거,들어본 적 없는걸요」{NEW}\n「별의 구조?\n ……어떻든 좋아요,그런 거」{NEW}\n「그런 복잡한 일은\n 코스모 캐년의 부겐하겐이란\n 사람에게 물어보시라구요」",
+      "baseline": "「라이프 스트림?\n 그런 건, 들어본 적 없어요」{NEW}\n「별의 원리?\n ……관심 없어요, 그런 건」{NEW}\n「그런 골치 아픈 이야기는\n 코스모 캐니언의 부겐하겐이라는\n 사람에게 물어보시지 그래요?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 89,
@@ -838,7 +1459,16 @@
           3
         ],
         "japanese_hex": "DD 86 6C 44 58 66 88 D0 80 AF E7 3F 5D 99 73 85 7B 3D FC 86 6D 5F FB 2D 73 6D 97 DE E8 DD FA 3F 7B 57 4F 7F AF E7 3F D2 D2 27 69 25 85 6D 6D 97 3D 5D 99 73 53 67 DE E8 DD 5D 69 6D 69 53 81 19 4B 57 6D FB 2D 41 E7 3F 52 58 84 4C 9E 74 70 98 7B 04 D0 10 98 40 D0 10 98 E7 3F 67 6D 69 FB 91 75 FC 86 51 01 AF DE",
-        "patched_hex": "DD A8 6C A4 E4 58 66 FA BE AF E7 3F 24 51 E4 18 3D 4B 09 FB 31 E4 65 E4 30 31 1A 85 DE E8 DD 06 7B E4 22 C4 AF E7 3F D2 D2 09 FA 8C 4A E4 98 7A 85 3D 24 51 E4 18 DE E8 DD 24 51 E4 FB 30 FB CB A6 E4 90 8A E7 3F 9F 58 5E E4 FC 41 FA 50 7B E4 69 FC BF A5 FC BF 6C C2 E7 3F 6D A1 6E 1B E4 FB 10 09 67 B0 A8 22 85 DE"
+        "patched_hex": "DD A8 6C A4 E4 58 66 FA BE AF E7 3F 24 51 E4 18 3D 4B 09 FB 31 E4 65 E4 30 31 1A 85 DE E8 DD 06 7B E4 22 C4 AF E7 3F D2 D2 09 FA 8C 4A E4 98 7A 85 3D 24 51 E4 18 DE E8 DD 24 51 E4 FB 30 FB CB A6 E4 90 8A E7 3F 9F 58 5E E4 FC 41 FA 50 7B E4 69 FC BF A5 FC BF 6C C2 E7 3F 6D A1 6E 1B E4 FB 10 09 67 B0 A8 22 85 DE",
+        "rewrite_runs": [
+          "「라이프 스트림?",
+          " 그런 건, 들어본 적 없어요」",
+          "「별의 원리?",
+          " ……관심 없어요, 그런 건」",
+          "「그런 골치 아픈 이야기는",
+          " 코스모 캐니언의 부겐하겐이라는",
+          " 사람에게 물어보시지 그래요?」"
+        ]
       },
       "parts": [
         "",
@@ -858,12 +1488,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "090": {
       "japanese": "「あのメテオをこわすために\n 神羅が大きな計画を立てているそうね……」{NEW}\n「大きなマテリアを集めて\n なにかをするつもりらしいけど……」{NEW}\n「魔晄炉のこともあるし\n 神羅のすることは信用できないわ」",
-      "baseline": "「저 메테오를 부수기 위해\n 신라가 거대한 계획을 세우고 있다던데……」{NEW}\n「커다란 마테리아를 모아서\n 무언가 할 셈인 것 같지만……」{NEW}\n「마황로의 일도 있고 해서\n 신라가 하는 일은 못 믿겠어요」",
+      "baseline": "「저 메테오를 부수기 위해\n 신라가 큰 계획을 세우고 있다던데요……」{NEW}\n「커다란 마테리아를 모아서\n 뭔가 하려는 모양인데……」{NEW}\n「마황로 사고도 있었으니\n 신라가 하는 일은 믿을 수가 없어요」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 90,
@@ -873,7 +1503,15 @@
           3
         ],
         "japanese_hex": "DD 6B 7B 82 64 70 9B 53 97 59 5F 83 75 E7 3F FA 35 FA 62 0B FA 09 4D 73 FA AC FA 2D 9B FC AF 65 65 6D 8B 5D 69 79 D2 D2 DE E8 DD FA 09 4D 73 7C 64 88 6A 9B FC 8A 83 65 E7 3F 73 75 4B 9B 59 8B 63 85 89 87 57 6D 51 27 D2 D2 DE E8 DD FA 69 FA 2B FB A7 7B 53 67 85 6B 8B 57 E7 3F FA 35 FA 62 7B 59 8B 53 67 41 FC 8B FC 8C 25 4D 73 6D 97 DE",
-        "patched_hex": "DD 94 E4 5D A3 83 0D E4 69 BB 71 E4 6A 01 E7 3F 77 A8 13 E4 18 42 A6 E4 FA 17 FC A7 8B E4 72 68 1E E4 91 79 75 44 D2 D2 DE E8 DD FC 45 79 C2 E4 5A A3 88 7A 0D E4 5E 7A 54 E7 3F 80 FB 90 13 E4 04 E4 FD 6D 8F E4 1F E4 17 9B 5C D2 D2 DE E8 DD 5A FC A5 8E 7B E4 90 45 E4 91 1E E4 01 54 E7 3F 77 A8 13 E4 A5 31 E4 90 8A E4 FB 0D E4 FB 16 1D 09 85 DE"
+        "patched_hex": "DD 94 E4 5D A3 83 0D E4 69 BB 71 E4 6A 01 E7 3F 77 A8 13 E4 18 42 A6 E4 FA 17 FC A7 8B E4 72 68 1E E4 91 79 75 44 D2 D2 DE E8 DD FC 45 79 C2 E4 5A A3 88 7A 0D E4 5E 7A 54 E7 3F 80 FB 90 13 E4 04 E4 FD 6D 8F E4 1F E4 17 9B 5C D2 D2 DE E8 DD 5A FC A5 8E 7B E4 90 45 E4 91 1E E4 01 54 E7 3F 77 A8 13 E4 A5 31 E4 90 8A E4 FB 0D E4 FB 16 1D 09 85 DE",
+        "rewrite_runs": [
+          "「저 메테오를 부수기 위해",
+          " 신라가 큰 계획을 세우고 있다던데요……」",
+          "「커다란 마테리아를 모아서",
+          " 뭔가 하려는 모양인데……」",
+          "「마황로 사고도 있었으니",
+          " 신라가 하는 일은 믿을 수가 없어요」"
+        ]
       },
       "parts": [
         "",
@@ -891,12 +1529,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "091": {
       "japanese": "「……みんな、死ぬのよ。\n 何もかもが、終わるのよ」",
-      "baseline": "「……모두,죽는 거야.\n 이러든 저러든,끝나버린다고」",
+      "baseline": "「……모두, 죽을 거예요.\n 모든 게, 끝나 버릴 거라고요」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 91,
@@ -906,7 +1544,11 @@
           3
         ],
         "japanese_hex": "DD D2 D2 7F 99 73 3D FA 26 77 7B 95 3E E7 3F FB 27 85 4B 85 0B 3D FB DA 97 8B 7B 95 DE",
-        "patched_hex": "DD D2 D2 5E 49 3D FB E3 31 E4 18 7F 3E E7 3F 6C 50 4A E4 94 50 4A 3D FA 3F 28 40 0C 79 1E DE"
+        "patched_hex": "DD D2 D2 5E 49 3D FB E3 31 E4 18 7F 3E E7 3F 6C 50 4A E4 94 50 4A 3D FA 3F 28 40 0C 79 1E DE",
+        "rewrite_runs": [
+          "「……모두, 죽을 거예요.",
+          " 모든 게, 끝나 버릴 거라고요」"
+        ]
       },
       "parts": [
         "",
@@ -916,12 +1558,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "092": {
       "japanese": "「道にまよったのじゃな?\n そういう時に一番たよりに\n なるのは友、じゃよ」{NEW}\n「もっとも大切な友を探すこと。\n それが先決じゃて」",
-      "baseline": "「길을 잃어버렸구만?\n 그런 땐 제일 의지가\n 되는 건 친구,이지」{NEW}\n「그 전에 소중한 친구를 찾는 게\n 더 먼저이겠지만 말야」",
+      "baseline": "「길을 잃었구나?\n 그럴 때 가장 의지가\n 되는 건 친구라네」{NEW}\n「가장 소중한 친구를 찾는 일.\n 그게 먼저지」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 92,
@@ -931,7 +1573,14 @@
           3
         ],
         "japanese_hex": "DD FC 16 75 7D 95 9D 5F 7B 17 9F 73 AF E7 3F 5D 69 6D 69 FA AB 75 FA 5D FC 05 5F 95 89 75 E7 3F 73 8B 7B 41 FD 00 3D 17 9F 95 DE E8 DD 85 9D 67 85 FA 09 FB E4 73 FD 00 9B FD 03 59 53 67 3E E7 3F 5D 8D 0B FB 0B FA 7F 17 9F 65 DE",
-        "patched_hex": "DD FA 31 8B E4 FD 89 09 40 FA A7 22 5C AF E7 3F 24 51 E4 FE 2D E4 56 90 E4 7B 9B 13 E7 3F 47 31 E4 19 E4 FC 39 22 3D 6C 9B DE E8 DD 24 E4 95 6E E4 73 FA C4 A6 E4 FC 39 22 0D E4 FC 1B 31 E4 1B E7 3F 55 E4 FA D0 94 6C 1D 9B 5C E4 26 7F DE"
+        "patched_hex": "DD FA 31 8B E4 FD 89 09 40 FA A7 22 5C AF E7 3F 24 51 E4 FE 2D E4 56 90 E4 7B 9B 13 E7 3F 47 31 E4 19 E4 FC 39 22 3D 6C 9B DE E8 DD 24 E4 95 6E E4 73 FA C4 A6 E4 FC 39 22 0D E4 FC 1B 31 E4 1B E7 3F 55 E4 FA D0 94 6C 1D 9B 5C E4 26 7F DE",
+        "rewrite_runs": [
+          "「길을 잃었구나?",
+          " 그럴 때 가장 의지가",
+          " 되는 건 친구라네」",
+          "「가장 소중한 친구를 찾는 일.",
+          " 그게 먼저지」"
+        ]
       },
       "parts": [
         "",
@@ -947,12 +1596,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "094": {
       "japanese": "「神羅もいろんな手をつくしたが\n しょせん、ちっぽけな人間のやること。\n メテオによって人が滅びるのは\n 運命なのじゃよ」",
-      "baseline": "「신라도 여러 가지 시도했지만 \n 어차피,작은 인간의 짓이였을 뿐.\n 메테오로 인하여 사람이 멸망하는 건\n 운명이구만」",
+      "baseline": "「신라도 여러 방법을 써 봤지만\n 결국, 보잘것없는 인간이 하는 일.\n 메테오로 인간이 멸망하는 건\n 운명이라네」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 94,
@@ -962,7 +1611,13 @@
           3
         ],
         "japanese_hex": "DD FA 35 FA 62 85 6D 8F 99 73 FA 72 9B 63 4F 57 5F 0B E7 3F 57 A3 5B 99 3D 61 9D 32 51 73 FB 91 FB 1D 7B 91 8B 53 67 3E E7 3F 82 64 70 75 95 9D 65 FB 91 0B FA 60 03 8B 7B 41 E7 3F FC 0D FA 42 73 7B 17 9F 95 DE",
-        "patched_hex": "DD 77 A8 45 E4 82 50 E4 13 9B E4 B0 45 0E 9B 5C E4 E7 3F 09 FC 13 76 3D FB C6 8A E4 8F 15 7B E4 FC 0E 6C FB 9F 8B E4 FD 66 3E E7 3F 5D A3 83 8E E4 8F A5 82 E4 6D A1 6C E4 FB 07 FA C6 A5 31 E4 19 E7 3F FC AE FB 08 6C 22 5C DE"
+        "patched_hex": "DD 77 A8 45 E4 82 50 E4 13 9B E4 B0 45 0E 9B 5C E4 E7 3F 09 FC 13 76 3D FB C6 8A E4 8F 15 7B E4 FC 0E 6C FB 9F 8B E4 FD 66 3E E7 3F 5D A3 83 8E E4 8F A5 82 E4 6D A1 6C E4 FB 07 FA C6 A5 31 E4 19 E7 3F FC AE FB 08 6C 22 5C DE",
+        "rewrite_runs": [
+          "「신라도 여러 방법을 써 봤지만",
+          " 결국, 보잘것없는 인간이 하는 일.",
+          " 메테오로 인간이 멸망하는 건",
+          " 운명이라네」"
+        ]
       },
       "parts": [
         "",
@@ -976,12 +1631,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "189": {
       "japanese": "{BARRET}\n「よう、どうだ?」",
-      "baseline": "{BARRET}\n「여어,어때?」",
+      "baseline": "{BARRET}\n「어이, 어때?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 189,
@@ -991,7 +1646,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 95 69 3D 27 69 1F AF DE",
-        "patched_hex": "EB E7 DD 82 09 3D 09 4D AF DE"
+        "patched_hex": "EB E7 DD 82 09 3D 09 4D AF DE",
+        "rewrite_runs": [
+          "「어이, 어때?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -999,12 +1657,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "191": {
       "japanese": "{BARRET}\n「ちょっと、聞いときたいんだけどよ\n おまえはどっちなんだ?」{NEW}\n「自分のこと、もっと知りたいのか?\n それとも、知るのが怖いのか?」{NEW}\n「ま、どっちにしても、ここにいたって\n なやんで頭かかえてるしかねえぞ」{NEW}\n「もし、セフィロスと会ってよ\n また、おまえがおかしくなっちまったら\n そん時はそん時だぜ」{NEW}\n「オレがぶんなぐって\n 正気にもどしてやるからよ!」",
-      "baseline": "{BARRET}\n「조금 묻고 싶은데,\n 너는 어떤 거야?」{NEW}\n「네 자신의 일을,좀 더 알고 싶은 거야?\n 아니면,아는게 두려운 거냐?」{NEW}\n「뭐,어쨌든 간에,여기서 고민만 하면서\n 머리를 감싸쥐고 있을 순 없어」{NEW}\n「만약,세피로스를 만나서\n 또 네가 이상해지면\n 그땐 그때라고」{NEW}\n「내가 실컷 패줘서\n 제정신으로 돌려놓을 테니까!」",
+      "baseline": "{BARRET}\n「잠깐, 묻고 싶은 게 있는데\n 너는 어느 쪽이냐?」{NEW}\n「네 자신을, 더 알고 싶냐?\n 아니면, 알게 되는 게 두려운 거야?」{NEW}\n「뭐, 어느 쪽이든, 여기 있어 봤자\n 머리를 싸매고 고민만 할 뿐이야」{NEW}\n「만약, 세피로스를 만나서\n 또, 네가 이상해져 버리면\n 그건 그때 가서 생각하자고」{NEW}\n「내가 쥐어패서\n 제정신으로 돌려놓을 테니까!」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 191,
@@ -1014,7 +1672,20 @@
           3
         ],
         "japanese_hex": "EB E7 DD 61 A3 9D 67 3D FC 86 6D 67 4D 5F 6D 99 1F 51 27 95 E7 3F 71 7D 6F 41 27 9D 61 73 99 1F AF DE E8 DD FA 1F FA 81 7B 53 67 3D 85 9D 67 FC 85 89 5F 6D 7B 4B AF E7 3F 5D 8D 67 85 3D FC 85 8B 7B 0B FD 9B 6D 7B 4B AF DE E8 DD 7D 3D 27 9D 61 75 57 65 85 3D 53 53 75 6D 5F 9D 65 E7 3F 73 91 99 25 FB BC 4B 4B 6F 65 8B 57 4B 79 6F 1D DE E8 DD 85 57 3D 5A 44 A6 8E 58 67 FB 03 9D 65 95 E7 3F 7D 5F 3D 71 7D 6F 0B 71 4B 57 4F 73 9D 61 7D 9D 5F 87 E7 3F 5D 99 FA AB 41 5D 99 FA AB 1F 1B DE E8 DD 70 8C 0B 05 99 73 0F 9D 65 E7 3F FB 5F FA 3A 75 85 27 57 65 91 8B 4B 87 95 AE DE",
-        "patched_hex": "EB E7 DD C4 25 E4 FD 56 1E E4 FA AF 8A 44 3D E7 3F 2D 31 E4 09 FA 8A E4 18 7F AF DE E8 DD AA E4 92 77 7B E4 90 8B 3D FB DE E4 55 E4 E1 1E E4 FA AF 8A E4 18 7F AF E7 3F 7A 32 59 3D 7A 31 1B E4 49 70 FC AE E4 18 FB 3A AF DE E8 DD 61 3D 09 FD 90 4A E4 15 6E 3D 82 71 54 E4 1E FB 15 5C E4 A5 59 54 E7 3F FA CE 88 0D E4 FA 01 FB 76 FC 03 1E E4 91 8B E4 FB 60 E4 30 09 DE E8 DD 5C FA 76 3D 72 76 8E 58 0D E4 5C 28 54 E7 3F FA 8E E4 AA 13 E4 6C 0A 01 9B 59 E7 3F 24 FE 2D E4 24 4D A8 1E DE E8 DD 6F 13 E4 78 FC 48 E4 FC 75 FC 02 54 E7 3F 56 96 77 0B 8E E4 E5 70 FD 2F 8B E4 A3 32 27 AE DE"
+        "patched_hex": "EB E7 DD C4 25 E4 FD 56 1E E4 FA AF 8A 44 3D E7 3F 2D 31 E4 09 FA 8A E4 18 7F AF DE E8 DD AA E4 92 77 7B E4 90 8B 3D FB DE E4 55 E4 E1 1E E4 FA AF 8A E4 18 7F AF E7 3F 7A 32 59 3D 7A 31 1B E4 49 70 FC AE E4 18 FB 3A AF DE E8 DD 61 3D 09 FD 90 4A E4 15 6E 3D 82 71 54 E4 1E FB 15 5C E4 A5 59 54 E7 3F FA CE 88 0D E4 FA 01 FB 76 FC 03 1E E4 91 8B E4 FB 60 E4 30 09 DE E8 DD 5C FA 76 3D 72 76 8E 58 0D E4 5C 28 54 E7 3F FA 8E E4 AA 13 E4 6C 0A 01 9B 59 E7 3F 24 FE 2D E4 24 4D A8 1E DE E8 DD 6F 13 E4 78 FC 48 E4 FC 75 FC 02 54 E7 3F 56 96 77 0B 8E E4 E5 70 FD 2F 8B E4 A3 32 27 AE DE",
+        "rewrite_runs": [
+          "「잠깐, 묻고 싶은 게 있는데",
+          " 너는 어느 쪽이냐?」",
+          "「네 자신을, 더 알고 싶냐?",
+          " 아니면, 알게 되는 게 두려운 거야?」",
+          "「뭐, 어느 쪽이든, 여기 있어 봤자",
+          " 머리를 싸매고 고민만 할 뿐이야」",
+          "「만약, 세피로스를 만나서",
+          " 또, 네가 이상해져 버리면",
+          " 그건 그때 가서 생각하자고」",
+          "「내가 쥐어패서",
+          " 제정신으로 돌려놓을 테니까!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1042,12 +1713,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "192": {
       "japanese": "{TIFA}\n「{CLOUD}、大丈夫よ。\n みんながついてるじゃない」",
-      "baseline": "{TIFA}\n「{CLOUD},괜찮아.\n 모두 함께인걸」",
+      "baseline": "{TIFA}\n「{CLOUD}, 괜찮아.\n 다들 네 곁에 있잖아」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 192,
@@ -1057,7 +1728,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA 3D FA 09 FE 47 FD 21 95 3E E7 3F 7F 99 73 0B 63 6D 65 8B 17 9F 73 6D DE",
-        "patched_hex": "EC E7 DD EA 3D FA 21 FD 0E 7A 3E E7 3F 5E 49 E4 E3 FA 37 8F 1A DE"
+        "patched_hex": "EC E7 DD EA 3D FA 21 FD 0E 7A 3E E7 3F 5E 49 E4 E3 FA 37 8F 1A DE",
+        "rewrite_runs": [
+          "「",
+          ", 괜찮아.",
+          " 다들 네 곁에 있잖아」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1069,7 +1745,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "193": {
@@ -1084,7 +1760,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 25 85 DE",
-        "patched_hex": "EA E7 DD D2 D2 A5 9B 5C DE"
+        "patched_hex": "EA E7 DD D2 D2 A5 9B 5C DE",
+        "rewrite_runs": [
+          "「……하지만」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1092,12 +1771,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "194": {
       "japanese": "{BARRET}\n「ま、なるようにしかならねえぜ。\n ウジウジなやむな」",
-      "baseline": "{BARRET}\n「뭐,될 대로 되겠지.\n 우물쭈물 고민하지 마라」",
+      "baseline": "{BARRET}\n「뭐, 될 대로 되겠지.\n 그렇게 끙끙 앓지 마」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 194,
@@ -1107,7 +1786,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 7D 3D 73 8B 95 69 75 57 4B 73 87 79 6F 1B 3E E7 3F 68 16 68 16 73 91 81 73 DE",
-        "patched_hex": "EB E7 DD 61 3D FA 77 E4 42 8E E4 47 1D 9B 3E E7 3F 68 FB 10 FD 9B FB 10 E4 1E FB 15 A5 9B E4 5A A8 DE"
+        "patched_hex": "EB E7 DD 61 3D FA 77 E4 42 8E E4 47 1D 9B 3E E7 3F 68 FB 10 FD 9B FB 10 E4 1E FB 15 A5 9B E4 5A A8 DE",
+        "rewrite_runs": [
+          "「뭐, 될 대로 되겠지.",
+          " 그렇게 끙끙 앓지 마」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1117,12 +1800,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "195": {
       "japanese": "{CLOUD}\n「……そう……だな。\n ……そう……だよな?」",
-      "baseline": "{CLOUD}\n「……그……렇군.\n ……그렇……겠지?」",
+      "baseline": "{CLOUD}\n「……그런……거구나.\n ……그런……거지?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 195,
@@ -1132,7 +1815,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 5D 69 D2 D2 1F 73 3E E7 3F D2 D2 5D 69 D2 D2 1F 95 73 AF DE",
-        "patched_hex": "EA E7 DD D2 D2 24 D2 D2 53 23 3E E7 3F D2 D2 24 53 D2 D2 1D 9B AF DE"
+        "patched_hex": "EA E7 DD D2 D2 24 D2 D2 53 23 3E E7 3F D2 D2 24 53 D2 D2 1D 9B AF DE",
+        "rewrite_runs": [
+          "「……그런……거구나.",
+          " ……그런……거지?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1142,12 +1829,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "196": {
       "japanese": "{TIFA}\n「さあ、{AERITH}を\n 探しに行きましょう?」",
-      "baseline": "{TIFA}\n「자아,{AERITH}를\n 찾으러 가자」",
+      "baseline": "{TIFA}\n「자, {AERITH}를\n 찾으러 가볼까?」",
       "seed": {
         "field": "GONGAGA.DAT",
         "string_id": 196,
@@ -1157,7 +1844,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD 55 6B 3D ED 9B E7 3F FD 03 57 75 FA 7E 4D 7D 57 A3 69 AF DE",
-        "patched_hex": "EC E7 DD 92 7A 3D ED 0D E7 3F FC 1B 0B 50 E4 13 92 DE"
+        "patched_hex": "EC E7 DD 92 7A 3D ED 0D E7 3F FC 1B 0B 50 E4 13 92 DE",
+        "rewrite_runs": [
+          "「자, ",
+          "를",
+          " 찾으러 가볼까?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1169,8 +1861,263 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "076-D1": {
+      "japanese": "{PARTY #1}\n「壊れた魔晄炉……」",
+      "baseline": "{PARTY #1}\n「부서진 마황로……」",
+      "parts": [
+        "{PARTY #1}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GONGAGA.DAT",
+        "string_id": 76,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "F3 E7 DD FA 1C 8D 5F FA 69 FA 2B FB A7 D2 D2 DE",
+        "patched_hex": "F3 E7 DD 5A FC A5 8E 7B E4 FC 7D FC 93 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「부서진 마황로……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "076-D2": {
+      "japanese": "{PARTY #1}\n「壊れた魔晄炉……」",
+      "baseline": "{PARTY #1}\n「부서진 마황로……」",
+      "parts": [
+        "{PARTY #1}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GONGAGA.DAT",
+        "string_id": 76,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "F3 E7 DD FA 1C 8D 5F FA 69 FA 2B FB A7 D2 D2 DE",
+        "patched_hex": "F3 E7 DD 5A FC A5 8E 7B E4 FC 7D FC 93 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「부서진 마황로……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "076-D3": {
+      "japanese": "{PARTY #1}\n「壊れた魔晄炉……」",
+      "baseline": "{PARTY #1}\n「부서진 마황로……」",
+      "parts": [
+        "{PARTY #1}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GONGAGA.DAT",
+        "string_id": 76,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "F3 E7 DD FA 1C 8D 5F FA 69 FA 2B FB A7 D2 D2 DE",
+        "patched_hex": "F3 E7 DD 5A FC A5 8E 7B E4 FC 7D FC 93 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「부서진 마황로……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "093-D1": {
+      "japanese": "「ここの魔晄炉はもう使い物にならんが\n {CYAN}【コレル】{WHITE}、{CYAN}【コンドルフォート】{WHITE}、{CYAN}【ジュノン】の\n 魔晄炉の中には、大きなマテリアが\n 残っているそうじゃ」{NEW}\n「いま神羅はそれの回収に\n かかっているそうだが……\n いったいなんのために」",
+      "baseline": "「이곳의 마황로는 이제 못 쓰게 됐지만\n {CYAN}【코렐】{WHITE}, {CYAN}【콘도르 포트】{WHITE}, {CYAN}【주논】의\n 마황로 안에는, 커다란 마테리아가\n 남아 있다더구나」{NEW}\n「지금 신라는 그걸 회수하고\n 있다던데……\n 도대체 무엇 때문인지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GONGAGA.DAT",
+        "string_id": 93,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 53 7B FA 69 FA 2B FB A7 41 85 69 FA 21 6D FA 73 75 73 87 99 0B E7 3F FE D7 D7 52 8C 8A D8 FE D9 3D FE D7 D7 52 98 26 8A 44 AC D0 66 D8 FE D9 3D FE D7 D7 16 A0 7A 98 D8 7B E7 3F FA 69 FA 2B FB A7 7B FB 9F 75 41 3D FA 09 4D 73 7C 64 88 6A 0B E7 3F FC B0 9D 65 6D 8B 5D 69 17 9F DE E8 DD 6D 7D FA 35 FA 62 41 5D 8D 7B FA 8E FB 67 75 E7 3F 4B 4B 9D 65 6D 8B 5D 69 1F 0B D2 D2 E7 3F 6D 9D 5F 6D 73 99 7B 5F 83 75 DE",
+        "patched_hex": "DD 6C FA 1D 7B E4 5A FC A5 8E 31 E4 55 6C 0A E4 FB 7D E4 BB E4 30 9B 5C E7 3F FE D7 FD CB 9F FA A1 FD CC FE D9 3D FE D7 FD CB FC 4C E5 E4 48 66 FD CC FE D9 3D FE D7 FD CB FC 04 FB 23 FD CC FE D9 7B E7 3F 5A FC A5 8E 7B E4 8D 6E 31 3D FC 45 79 C2 E4 5A A3 88 7A 13 E7 3F 91 79 1E E4 A5 55 23 DE E8 DD 9B 25 E4 77 A8 31 E4 24 1F 8B E4 FC A6 BB A5 71 E7 3F 6A 01 E4 FC BB FB 7B 1E E4 91 31 E4 1F E4 17 9B 5C D2 D2 E7 3F 45 42 BD E4 80 FD 81 4D 60 90 31 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이곳의 마황로는 이제 못 쓰게 됐지만",
+          " ",
+          "【코렐】",
+          ", ",
+          "【콘도르 포트】",
+          ", ",
+          "【주논】의",
+          " 마황로 안에는, 커다란 마테리아가",
+          " 남아 있다더구나」",
+          "「지금 신라는 그걸 회수하고",
+          " 있다던데……",
+          " 도대체 무엇 때문인지」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "093-D2": {
+      "japanese": "「ここの魔晄炉はもう使い物にならんが\n {CYAN}【コレル】{WHITE}、{CYAN}【コンドルフォート】{WHITE}、{CYAN}【ジュノン】の\n 魔晄炉の中には、大きなマテリアが\n 残っているそうじゃ」{NEW}\n「いま神羅はそれの回収に\n かかっているそうだが……\n いったいなんのために」",
+      "baseline": "「이곳의 마황로는 이제 못 쓰게 됐지만\n {CYAN}【코렐】{WHITE}, {CYAN}【콘도르 포트】{WHITE}, {CYAN}【주논】의\n 마황로 안에는, 커다란 마테리아가\n 남아 있다더구나」{NEW}\n「지금 신라는 그걸 회수하고\n 있다던데……\n 도대체 무엇 때문인지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GONGAGA.DAT",
+        "string_id": 93,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 53 7B FA 69 FA 2B FB A7 41 85 69 FA 21 6D FA 73 75 73 87 99 0B E7 3F FE D7 D7 52 8C 8A D8 FE D9 3D FE D7 D7 52 98 26 8A 44 AC D0 66 D8 FE D9 3D FE D7 D7 16 A0 7A 98 D8 7B E7 3F FA 69 FA 2B FB A7 7B FB 9F 75 41 3D FA 09 4D 73 7C 64 88 6A 0B E7 3F FC B0 9D 65 6D 8B 5D 69 17 9F DE E8 DD 6D 7D FA 35 FA 62 41 5D 8D 7B FA 8E FB 67 75 E7 3F 4B 4B 9D 65 6D 8B 5D 69 1F 0B D2 D2 E7 3F 6D 9D 5F 6D 73 99 7B 5F 83 75 DE",
+        "patched_hex": "DD 6C FA 1D 7B E4 5A FC A5 8E 31 E4 55 6C 0A E4 FB 7D E4 BB E4 30 9B 5C E7 3F FE D7 FD CB 9F FA A1 FD CC FE D9 3D FE D7 FD CB FC 4C E5 E4 48 66 FD CC FE D9 3D FE D7 FD CB FC 04 FB 23 FD CC FE D9 7B E7 3F 5A FC A5 8E 7B E4 8D 6E 31 3D FC 45 79 C2 E4 5A A3 88 7A 13 E7 3F 91 79 1E E4 A5 55 23 DE E8 DD 9B 25 E4 77 A8 31 E4 24 1F 8B E4 FC A6 BB A5 71 E7 3F 6A 01 E4 FC BB FB 7B 1E E4 91 31 E4 1F E4 17 9B 5C D2 D2 E7 3F 45 42 BD E4 80 FD 81 4D 60 90 31 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이곳의 마황로는 이제 못 쓰게 됐지만",
+          " ",
+          "【코렐】",
+          ", ",
+          "【콘도르 포트】",
+          ", ",
+          "【주논】의",
+          " 마황로 안에는, 커다란 마테리아가",
+          " 남아 있다더구나」",
+          "「지금 신라는 그걸 회수하고",
+          " 있다던데……",
+          " 도대체 무엇 때문인지」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "093-D3": {
+      "japanese": "「ここの魔晄炉はもう使い物にならんが\n {CYAN}【コレル】{WHITE}、{CYAN}【コンドルフォート】{WHITE}、{CYAN}【ジュノン】の\n 魔晄炉の中には、大きなマテリアが\n 残っているそうじゃ」{NEW}\n「いま神羅はそれの回収に\n かかっているそうだが……\n いったいなんのために」",
+      "baseline": "「이곳의 마황로는 이제 못 쓰게 됐지만\n {CYAN}【코렐】{WHITE}, {CYAN}【콘도르 포트】{WHITE}, {CYAN}【주논】의\n 마황로 안에는, 커다란 마테리아가\n 남아 있다더구나」{NEW}\n「지금 신라는 그걸 회수하고\n 있다던데……\n 도대체 무엇 때문인지」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GONGAGA.DAT",
+        "string_id": 93,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 53 7B FA 69 FA 2B FB A7 41 85 69 FA 21 6D FA 73 75 73 87 99 0B E7 3F FE D7 D7 52 8C 8A D8 FE D9 3D FE D7 D7 52 98 26 8A 44 AC D0 66 D8 FE D9 3D FE D7 D7 16 A0 7A 98 D8 7B E7 3F FA 69 FA 2B FB A7 7B FB 9F 75 41 3D FA 09 4D 73 7C 64 88 6A 0B E7 3F FC B0 9D 65 6D 8B 5D 69 17 9F DE E8 DD 6D 7D FA 35 FA 62 41 5D 8D 7B FA 8E FB 67 75 E7 3F 4B 4B 9D 65 6D 8B 5D 69 1F 0B D2 D2 E7 3F 6D 9D 5F 6D 73 99 7B 5F 83 75 DE",
+        "patched_hex": "DD 6C FA 1D 7B E4 5A FC A5 8E 31 E4 55 6C 0A E4 FB 7D E4 BB E4 30 9B 5C E7 3F FE D7 FD CB 9F FA A1 FD CC FE D9 3D FE D7 FD CB FC 4C E5 E4 48 66 FD CC FE D9 3D FE D7 FD CB FC 04 FB 23 FD CC FE D9 7B E7 3F 5A FC A5 8E 7B E4 8D 6E 31 3D FC 45 79 C2 E4 5A A3 88 7A 13 E7 3F 91 79 1E E4 A5 55 23 DE E8 DD 9B 25 E4 77 A8 31 E4 24 1F 8B E4 FC A6 BB A5 71 E7 3F 6A 01 E4 FC BB FB 7B 1E E4 91 31 E4 1F E4 17 9B 5C D2 D2 E7 3F 45 42 BD E4 80 FD 81 4D 60 90 31 9B DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이곳의 마황로는 이제 못 쓰게 됐지만",
+          " ",
+          "【코렐】",
+          ", ",
+          "【콘도르 포트】",
+          ", ",
+          "【주논】의",
+          " 마황로 안에는, 커다란 마테리아가",
+          " 남아 있다더구나」",
+          "「지금 신라는 그걸 회수하고",
+          " 있다던데……",
+          " 도대체 무엇 때문인지」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -4,7 +4,7 @@
   "rows": {
     "068-D1": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아가 가득 찼습니다.\n 하나를 버려 주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "HYOU12.DAT",
         "discs": [
@@ -14,8 +14,27 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "rewrite_runs": [
-          "마테리아가 가득 찼습니다.",
-          " 하나를 버려 주세요."
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1258,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -55,7 +74,7 @@
     },
     "068-D2-3": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "마테리아가 가득 찼습니다.\n 하나를 버려 주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "HYOU12.DAT",
         "discs": [
@@ -66,8 +85,44 @@
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
         "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
         "rewrite_runs": [
-          "마테리아가 가득 찼습니다.",
-          " 하나를 버려 주세요."
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1258,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1258,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -108,7 +163,7 @@
     },
     "024-D1": {
       "japanese": "ほら穴",
-      "baseline": "두원움",
+      "baseline": "동굴",
       "seed": {
         "field": "HYOU12.DAT",
         "string_id": 24,
@@ -116,7 +171,10 @@
           1
         ],
         "japanese_hex": "49 87 FB B4",
-        "patched_hex": "49 87 FB B4"
+        "patched_hex": "49 87 FB B4",
+        "rewrite_runs": [
+          "동굴"
+        ]
       },
       "parts": [
         "",
@@ -124,7 +182,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D2-3": {
@@ -138,7 +196,10 @@
           3
         ],
         "japanese_hex": "49 87 FB B4",
-        "patched_hex": "FA 74 FA 26"
+        "patched_hex": "FA 74 FA 26",
+        "rewrite_runs": [
+          "동굴"
+        ]
       },
       "parts": [
         "",
@@ -146,7 +207,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

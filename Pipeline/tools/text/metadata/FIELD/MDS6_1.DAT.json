@@ -4,7 +4,7 @@
   "rows": {
     "001-D1": {
       "japanese": "{BARRET}\n「マリンのところへ連れてってくれ!」",
-      "baseline": "{BARRET}\n「마린에게 데려다줘!」",
+      "baseline": "{BARRET}\n「마린한테 데려다줘!」",
       "seed": {
         "field": "MDS6_1.DAT",
         "discs": [
@@ -14,7 +14,7 @@
         "japanese_hex": "EB E7 DD 7C 88 98 7B 67 53 8F 47 FA 8F 8D 65 9D 65 4F 8D AE DE",
         "patched_hex": "EB E7 DD 5A 0C 6C E4 91 31 E4 FA 1D 6E E4 44 70 79 9A A8 1E AE DE",
         "rewrite_runs": [
-          "「마린에게 데려다줘!」"
+          "「마린한테 데려다줘!」"
         ]
       },
       "parts": [
@@ -42,6 +42,59 @@
         "rewrite_runs": [
           "「",
           "를 구하러 갈 거지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1713,
+            "id": 0,
+            "before": [
+              8,
+              124,
+              204,
+              41
+            ],
+            "after": [
+              219,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1713,
+            "id": 0,
+            "before": [
+              8,
+              124,
+              204,
+              41
+            ],
+            "after": [
+              219,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1713,
+            "id": 0,
+            "before": [
+              8,
+              124,
+              204,
+              41
+            ],
+            "after": [
+              219,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -137,7 +190,7 @@
     },
     "001-D2-3": {
       "japanese": "{BARRET}\n「マリンのところへ連れてってくれ!」",
-      "baseline": "{BARRET}\n「마린에게 데려다줘!」",
+      "baseline": "{BARRET}\n「마린한테 데려다줘!」",
       "seed": {
         "field": "MDS6_1.DAT",
         "discs": [
@@ -148,7 +201,7 @@
         "japanese_hex": "EB E7 DD 7C 88 98 7B 67 53 8F 47 FA 8F 8D 65 9D 65 4F 8D AE DE",
         "patched_hex": "EB E7 DD 5A 0C 8E E4 91 31 E4 FA 1D 6E E4 44 54 79 E4 9A A8 1E AE DE",
         "rewrite_runs": [
-          "「마린에게 데려다줘!」"
+          "「마린한테 데려다줘!」"
         ]
       },
       "parts": [
@@ -228,7 +281,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 FB 2E FB 2F FB 30 DE",
-        "patched_hex": "EA E7 DD D2 D2 1E 42 CC DE"
+        "patched_hex": "EA E7 DD D2 D2 1E 42 CC DE",
+        "rewrite_runs": [
+          "「……고대종」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -236,7 +292,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
@@ -249,7 +305,10 @@
           1
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 D2 D2 AF DE",
-        "patched_hex": "EA E7 DD 72 76 8E 58 D2 D2 AF DE"
+        "patched_hex": "EA E7 DD 72 76 8E 58 D2 D2 AF DE",
+        "rewrite_runs": [
+          "「세피로스……?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -257,7 +316,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
@@ -272,7 +331,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 1F 6D 17 A3 69 05 AF DE",
-        "patched_hex": "EC E7 DD FA 21 FD 0E 7A AF DE"
+        "patched_hex": "EC E7 DD FA 21 FD 0E 7A AF DE",
+        "rewrite_runs": [
+          "「괜찮아?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -280,7 +342,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
@@ -295,7 +357,10 @@
           3
         ],
         "japanese_hex": "39 FC 05 FC 06",
-        "patched_hex": "39 B1 13"
+        "patched_hex": "39 B1 13",
+        "rewrite_runs": [
+          "6번가"
+        ]
       },
       "parts": [
         "",
@@ -303,12 +368,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
       "japanese": "{CLOUD}\n「セフィロス……?」",
-      "baseline": "{CLOUD}\n「세피더스……?」",
+      "baseline": "{CLOUD}\n「세피로스……?」",
       "seed": {
         "field": "MDS6_1.DAT",
         "string_id": 7,
@@ -317,7 +382,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 D2 D2 AF DE",
-        "patched_hex": "EA E7 DD 72 76 55 58 D2 D2 AF DE"
+        "patched_hex": "EA E7 DD 72 76 55 58 D2 D2 AF DE",
+        "rewrite_runs": [
+          "「세피로스……?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -325,7 +393,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

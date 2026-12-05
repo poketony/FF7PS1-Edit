@@ -4,7 +4,7 @@
   "rows": {
     "006": {
       "japanese": "民家",
-      "baseline": "민가 ",
+      "baseline": "민가",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 6,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FD 06 FC 18",
-        "patched_hex": "FB 15 13 E4"
+        "patched_hex": "FB 15 13 E4",
+        "rewrite_runs": [
+          "민가"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "14 9C 4E 58 7B FA CB FC 18",
-        "patched_hex": "FB CF 58 7B E4 FC 0D"
+        "patched_hex": "FB CF 58 7B E4 FC 0D",
+        "rewrite_runs": [
+          "잭스의 집"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "おじいさん\n「旅の人かい……おんや?\n あんたのその目の輝きは……\n ソルジャーさんだね?」",
-      "baseline": "할아버지\n「여행객인가……응?\n 자네,그 눈빛은……\n 솔져씨구먼?」",
+      "baseline": "할아버지\n「여행객인가……어라?\n 자네의 그 눈빛은……\n 솔저 양반이구먼?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 15,
@@ -60,7 +66,13 @@
           3
         ],
         "japanese_hex": "71 17 6D 55 99 E7 DD FC D1 7B FB 91 4B 6D D2 D2 71 99 91 AF E7 3F 6B 99 5F 7B 5D 7B FA C2 7B FD 44 4D 41 D2 D2 E7 3F 5C 8A 16 9E D0 55 99 1F 79 AF DE",
-        "patched_hex": "04 7A 40 9B E7 DD 82 2E FA 09 8F 13 D2 D2 FB BE AF E7 3F 92 AA 3D 24 E4 FA 59 FB 45 8A D2 D2 E7 3F FB 5B FB D8 FB 7E 22 FA D0 AF DE"
+        "patched_hex": "04 7A 40 9B E7 DD 82 2E FA 09 8F 13 D2 D2 FB BE AF E7 3F 92 AA 3D 24 E4 FA 59 FB 45 8A D2 D2 E7 3F FB 5B FB D8 FB 7E 22 FA D0 AF DE",
+        "rewrite_runs": [
+          "할아버지",
+          "「여행객인가……어라?",
+          " 자네의 그 눈빛은……",
+          " 솔저 양반이구먼?」"
+        ]
       },
       "parts": [
         "",
@@ -74,12 +86,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "おばあさん\n「あらあらホントだよ!\n あんたウチの息子を知らないかい?」",
-      "baseline": "할머니\n「에구에구,정말이네!\n 자네 혹시 우리 아들을 모르는감?」",
+      "baseline": "할머니\n「어머어머 정말이네!\n 자네 혹시 우리 아들을 알고 있나?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 16,
@@ -89,7 +101,65 @@
           3
         ],
         "japanese_hex": "71 01 6B 55 99 E7 DD 6B 87 6B 87 48 98 66 1F 95 AE E7 3F 6B 99 5F 68 60 7B FA 25 FB 0D 9B FC 85 87 73 6D 4B 6D AF DE",
-        "patched_hex": "04 FA CE 32 E7 DD 6E 22 6E 22 3D 96 26 6C AA AE E7 3F 92 AA E4 FC 9F B0 E4 68 88 E4 7A 4B 8B E4 5E 97 31 FA 01 AF DE"
+        "patched_hex": "04 FA CE 32 E7 DD 6E 22 6E 22 3D 96 26 6C AA AE E7 3F 92 AA E4 FC 9F B0 E4 68 88 E4 7A 4B 8B E4 5E 97 31 FA 01 AF DE",
+        "rewrite_runs": [
+          "할머니",
+          "「어머어머 정말이네!",
+          " 자네 혹시 우리 아들을 알고 있나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1995,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              218,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1995,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              218,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1995,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              218,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -101,12 +171,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "おじいさん\n「ザックスっちゅう名前なんだが」",
-      "baseline": "할아버지\n「잭스라는 이름인데 말야」",
+      "baseline": "할아버지\n「잭스라는 이름인데 말이야」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 17,
@@ -116,7 +186,11 @@
           3
         ],
         "japanese_hex": "71 17 6D 55 99 E7 DD 14 9C 4E 58 9D 61 A1 69 FB DD FA 83 73 99 1F 0B DE",
-        "patched_hex": "04 7A 40 9B E7 DD FB CF 58 A8 31 E4 6C FA BA 8F 44 E4 26 7F DE"
+        "patched_hex": "04 7A 40 9B E7 DD FB CF 58 A8 31 E4 6C FA BA 8F 44 E4 26 7F DE",
+        "rewrite_runs": [
+          "할아버지",
+          "「잭스라는 이름인데 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -126,12 +200,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "おばあさん\n「こんなイナカじゃくらせないとか\n 言い残して都会へいったまま\n もう、かれこれ10年近く……」",
-      "baseline": "할머니\n「이런 시골에선 살 수 없단\n 말을 남기곤 도시에 간 지\n 벌써,이래저래 10년 이구만……」",
+      "baseline": "할머니\n「이런 시골에서는 살 수 없다는\n 말을 남기고 도시로 떠난 지\n 벌써, 10년 가까이……」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 18,
@@ -141,7 +215,13 @@
           3
         ],
         "japanese_hex": "71 01 6B 55 99 E7 DD 53 99 73 6C 72 4A 17 9F 4F 87 5B 73 6D 67 4B E7 3F FC 58 6D FC B0 57 65 FC 09 FB 03 47 6D 9D 5F 7D 7D E7 3F 85 69 3D 4B 8D 53 8D 34 33 FC AC FD 22 4F D2 D2 DE",
-        "patched_hex": "04 FA CE 32 E7 DD 6C 51 E4 B0 FA 1B 6E FB 50 E4 FB 49 E4 BB E4 30 FA 65 E7 3F 26 8B E4 2A 71 FA 19 E4 45 B0 6E E4 15 E4 9B E7 3F FB 26 FB 78 3D 6C 4F 94 4F E4 34 33 FA 50 E4 6C 22 5C D2 D2 DE"
+        "patched_hex": "04 FA CE 32 E7 DD 6C 51 E4 B0 FA 1B 6E FB 50 E4 FB 49 E4 BB E4 30 FA 65 E7 3F 26 8B E4 2A 71 FA 19 E4 45 B0 6E E4 15 E4 9B E7 3F FB 26 FB 78 3D 6C 4F 94 4F E4 34 33 FA 50 E4 6C 22 5C D2 D2 DE",
+        "rewrite_runs": [
+          "할머니",
+          "「이런 시골에서는 살 수 없다는",
+          " 말을 남기고 도시로 떠난 지",
+          " 벌써, 10년 가까이……」"
+        ]
       },
       "parts": [
         "",
@@ -155,12 +235,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "おじいさん\n「ソルジャーになるっちゅうて\n 村を飛び出したんだ」{NEW}\n「あんた、知らないかい?\n ソルジャーのザックス」",
-      "baseline": "할아버지\n「솔져가 된다면서\n 마을을 뛰쳐나가버렸지」{NEW}\n「모르겠나?\n 솔져의 잭스라고」",
+      "baseline": "할아버지\n「솔저가 되겠다며\n 마을을 뛰쳐나갔지」{NEW}\n「자네, 모르겠나?\n 솔저 잭스 말이야」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 19,
@@ -170,7 +250,14 @@
           3
         ],
         "japanese_hex": "71 17 6D 55 99 E7 DD 5C 8A 16 9E D0 75 73 8B 9D 61 A1 69 65 E7 3F FB 3B 9B FB 98 03 FA 6F 57 5F 99 1F DE E8 DD 6B 99 5F 3D FC 85 87 73 6D 4B 6D AF E7 3F 5C 8A 16 9E D0 7B 14 9C 4E 58 DE",
-        "patched_hex": "04 7A 40 9B E7 DD FB 5B FB D8 13 E4 FB 8B 79 59 54 E7 3F 5A 8B 8B E4 FD 47 FC 27 28 13 40 FA A7 9B DE E8 DD 5E 97 1D 28 AF E7 3F FB 5B FB D8 7B E4 FB CF 58 A8 1E DE"
+        "patched_hex": "04 7A 40 9B E7 DD FB 5B FB D8 13 E4 FB 8B 79 59 54 E7 3F 5A 8B 8B E4 FD 47 FC 27 28 13 40 FA A7 9B DE E8 DD 5E 97 1D 28 AF E7 3F FB 5B FB D8 7B E4 FB CF 58 A8 1E DE",
+        "rewrite_runs": [
+          "할아버지",
+          "「솔저가 되겠다며",
+          " 마을을 뛰쳐나갔지」",
+          "「자네, 모르겠나?",
+          " 솔저 잭스 말이야」"
+        ]
       },
       "parts": [
         "",
@@ -186,12 +273,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{CLOUD}\n「さあ……知らないな」",
-      "baseline": "{CLOUD}\n「글쎄……모르겠는걸」",
+      "baseline": "{CLOUD}\n「글쎄……모르겠어」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 20,
@@ -201,7 +288,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 55 6B D2 D2 FC 85 87 73 6D 73 DE",
-        "patched_hex": "EA E7 DD FA 2D FD 75 D2 D2 5E 97 1D 31 1A DE"
+        "patched_hex": "EA E7 DD FA 2D FD 75 D2 D2 5E 97 1D 31 1A DE",
+        "rewrite_runs": [
+          "「글쎄……모르겠어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -209,12 +299,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "{TIFA}\n「……ソルジャーのザックス……」",
-      "baseline": "{TIFA}\n「……솔져 잭스……」",
+      "baseline": "{TIFA}\n「……솔저 잭스……」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 21,
@@ -224,7 +314,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 5C 8A 16 9E D0 7B 14 9C 4E 58 D2 D2 DE",
-        "patched_hex": "EC E7 DD D2 D2 FB 5B FB D8 E4 FB CF 58 D2 D2 DE"
+        "patched_hex": "EC E7 DD D2 D2 FB 5B FB D8 E4 FB CF 58 D2 D2 DE",
+        "rewrite_runs": [
+          "「……솔저 잭스……」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -232,12 +325,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "おじいさん\n「娘さん、知ってるのかい?」",
-      "baseline": "할아버지\n「아가씨,알고 있나?」",
+      "baseline": "할아버지\n「아가씨, 알고 있나?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 22,
@@ -247,7 +340,11 @@
           3
         ],
         "japanese_hex": "71 17 6D 55 99 E7 DD FB 32 55 99 3D FC 85 9D 65 8B 7B 4B 6D AF DE",
-        "patched_hex": "04 7A 40 9B E7 DD 7A 13 FB 7E 3D E1 1E E4 91 28 AF DE"
+        "patched_hex": "04 7A 40 9B E7 DD 7A 13 FB 7E 3D E1 1E E4 91 28 AF DE",
+        "rewrite_runs": [
+          "할아버지",
+          "「아가씨, 알고 있나?」"
+        ]
       },
       "parts": [
         "",
@@ -257,12 +354,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "おばあさん\n「そういえば6、7年前に手紙がきて\n ガールフレンドができましたって\n 書いてあったけど、あんたかい?」",
-      "baseline": "할머니\n「그러고 보니 6,7년전에 편지로\n 여자친구가 생겼다고\n 써붙이긴 했는데,혹시?」",
+      "baseline": "할머니\n「그러고 보니 6,7년 전에 편지가 와서\n 여자 친구가 생겼다고\n 써 있던데, 자네인가?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 23,
@@ -272,7 +369,66 @@
           3
         ],
         "japanese_hex": "71 01 6B 55 99 E7 DD 5D 69 6D 6F 01 39 3D 3A FC AC FA 83 75 FA 72 FB 33 0B 4D 65 E7 3F 0A D0 8A 44 8C 98 26 0B 25 4D 7D 57 5F 9D 65 E7 3F FD 68 6D 65 6B 9D 5F 51 27 3D 6B 99 5F 4B 6D AF DE",
-        "patched_hex": "04 FA CE 32 E7 DD 24 50 1E E4 67 32 E4 39 3D 3A FA 50 95 6E E4 FC 7B 9B 8E E7 3F 82 92 FC 39 22 13 E4 2B FC C8 79 1E E7 3F FB 78 FB 3D 6C FA 30 E4 0E 31 44 3D FC 9F B0 AF DE"
+        "patched_hex": "04 FA CE 32 E7 DD 24 50 1E E4 67 32 E4 39 3D 3A FA 50 95 6E E4 FC 7B 9B 8E E7 3F 82 92 FC 39 22 13 E4 2B FC C8 79 1E E7 3F FB 78 FB 3D 6C FA 30 E4 0E 31 44 3D FC 9F B0 AF DE",
+        "rewrite_runs": [
+          "할머니",
+          "「그러고 보니 6,7년 전에 편지가 와서",
+          " 여자 친구가 생겼다고",
+          " 써 있던데, 자네인가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2029,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              202,
+              73
+            ],
+            "after": [
+              223,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2029,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              202,
+              73
+            ],
+            "after": [
+              223,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2029,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              202,
+              73
+            ],
+            "after": [
+              223,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -286,7 +442,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
@@ -301,7 +457,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 61 0B 6D 7D 59 DE",
-        "patched_hex": "EC E7 DD D2 D2 7A 32 6E 85 DE"
+        "patched_hex": "EC E7 DD D2 D2 7A 32 6E 85 DE",
+        "rewrite_runs": [
+          "「……아니에요」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -309,7 +468,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
@@ -324,7 +483,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 14 9C 4E 58 D2 D2 DE",
-        "patched_hex": "ED E7 DD FB CF 58 D2 D2 DE"
+        "patched_hex": "ED E7 DD FB CF 58 D2 D2 DE",
+        "rewrite_runs": [
+          "「잭스……」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -332,12 +494,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "078": {
       "japanese": "{CLOUD}\n「{TIFA}……\n いったい、どうしたんだ?」",
-      "baseline": "{CLOUD}\n「{TIFA}……\n 갑자기 왜그러지?」",
+      "baseline": "{CLOUD}\n「{TIFA}……\n 대체, 왜 그래?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 78,
@@ -347,7 +509,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD EC D2 D2 E7 3F 6D 9D 5F 6D 3D 27 69 57 5F 99 1F AF DE",
-        "patched_hex": "EA E7 DD EC D2 D2 E7 3F FA 02 92 71 E4 FB AD 24 50 9B AF DE"
+        "patched_hex": "EA E7 DD EC D2 D2 E7 3F FA 02 92 71 E4 FB AD 24 50 9B AF DE",
+        "rewrite_runs": [
+          "「",
+          "……",
+          " 대체, 왜 그래?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -359,12 +526,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "079": {
       "japanese": "{CLOUD}\n「ふたりとも、どうしたんだ?」",
-      "baseline": "{CLOUD}\n「둘다 무슨 일이지?」",
+      "baseline": "{CLOUD}\n「둘 다, 왜 그래?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 79,
@@ -374,7 +541,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 45 5F 89 67 85 3D 27 69 57 5F 99 1F AF DE",
-        "patched_hex": "EA E7 DD FA 79 79 E4 80 FB 6D E4 90 6C 9B AF DE"
+        "patched_hex": "EA E7 DD FA 79 79 E4 80 FB 6D E4 90 6C 9B AF DE",
+        "rewrite_runs": [
+          "「둘 다, 왜 그래?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -382,12 +552,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "080": {
       "japanese": "{CLOUD}\n「……ザックス」{NEW}\n「ソルジャーのザックス。\n おれは、そんな男、知らない」{NEW}\n「しかし……\n その名前には、聞き覚えがある……」{NEW}\n「なぜだ……!?」",
-      "baseline": "{CLOUD}\n「……잭스」{NEW}\n「솔져의 잭스.\n 나는,그런 남잔 모른다」{NEW}\n「하지만……\n 그 이름은,들어본 적이 있어……」{NEW}\n「왜지……!?」",
+      "baseline": "{CLOUD}\n「……잭스」{NEW}\n「솔저 잭스.\n 나는, 그런 남자는, 몰라」{NEW}\n「하지만……\n 그 이름은, 들어본 기억이 있어……」{NEW}\n「왜지……!?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 80,
@@ -397,7 +567,68 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 14 9C 4E 58 DE E8 DD 5C 8A 16 9E D0 7B 14 9C 4E 58 3E E7 3F 71 8D 41 3D 5D 99 73 FC AB 3D FC 85 87 73 6D DE E8 DD 57 4B 57 D2 D2 E7 3F 5D 7B FB DD FA 83 75 41 3D FC 86 4D FA 86 6F 0B 6B 8B D2 D2 DE E8 DD 73 1B 1F D2 D2 AE AF DE",
-        "patched_hex": "EA E7 DD D2 D2 FB CF 58 DE E8 DD FB 5B FB D8 7B E4 FB CF 58 3E E7 3F 28 31 3D 24 51 E4 2A FB C7 E4 5E FA B9 79 DE E8 DD A5 9B 5C D2 D2 E7 3F 24 E4 6C FA BA 8A 3D 4B 09 FB 31 E4 65 6C E4 91 09 D2 D2 DE E8 DD FB AD 9B D2 D2 AE AF DE"
+        "patched_hex": "EA E7 DD D2 D2 FB CF 58 DE E8 DD FB 5B FB D8 7B E4 FB CF 58 3E E7 3F 28 31 3D 24 51 E4 2A FB C7 E4 5E FA B9 79 DE E8 DD A5 9B 5C D2 D2 E7 3F 24 E4 6C FA BA 8A 3D 4B 09 FB 31 E4 65 6C E4 91 09 D2 D2 DE E8 DD FB AD 9B D2 D2 AE AF DE",
+        "rewrite_runs": [
+          "「……잭스」",
+          "「솔저 잭스.",
+          " 나는, 그런 남자는, 몰라」",
+          "「하지만……",
+          " 그 이름은, 들어본 기억이 있어……」",
+          "「왜지……!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1207,
+            "id": 0,
+            "before": [
+              128,
+              10,
+              219,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1207,
+            "id": 0,
+            "before": [
+              128,
+              10,
+              219,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1207,
+            "id": 0,
+            "before": [
+              128,
+              10,
+              219,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -415,7 +646,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "081": {
@@ -430,7 +661,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 99 73 D2 D2 DE",
-        "patched_hex": "ED E7 DD 24 51 D2 D2 DE"
+        "patched_hex": "ED E7 DD 24 51 D2 D2 DE",
+        "rewrite_runs": [
+          "「그런……」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -438,12 +672,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "082": {
       "japanese": "おじいさん\n「なあ、あんた\n ザックスっちゅうソルジャーに\n 会ったことはないかの?」",
-      "baseline": "할아버지\n「이봐,자네\n 잭스라는 솔져를\n 만난 적이 없나?」",
+      "baseline": "할아버지\n「이봐, 자네\n 잭스라는 솔저를\n 만나 본 적은 없나?」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 82,
@@ -453,7 +687,13 @@
           3
         ],
         "japanese_hex": "71 17 6D 55 99 E7 DD 73 6B 3D 6B 99 5F E7 3F 14 9C 4E 58 9D 61 A1 69 5C 8A 16 9E D0 75 E7 3F FB 03 9D 5F 53 67 41 73 6D 4B 7B AF DE",
-        "patched_hex": "04 7A 40 9B E7 DD 6C 03 3D 92 AA E7 3F FB CF 58 A8 31 E4 FB 5B FB D8 0D E7 3F 5C 29 E4 65 6C E4 30 28 AF DE"
+        "patched_hex": "04 7A 40 9B E7 DD 6C 03 3D 92 AA E7 3F FB CF 58 A8 31 E4 FB 5B FB D8 0D E7 3F 5C 29 E4 65 6C E4 30 28 AF DE",
+        "rewrite_runs": [
+          "할아버지",
+          "「이봐, 자네",
+          " 잭스라는 솔저를",
+          " 만나 본 적은 없나?」"
+        ]
       },
       "parts": [
         "",
@@ -467,12 +707,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "083": {
       "japanese": "おばあさん\n「10年も連絡もよこさんとは……\n なんちゅう息子じゃ」",
-      "baseline": "할머니\n「10년이나 연락을 안하다니……\n 어떻게 되먹은 아인지」",
+      "baseline": "할머니\n「10년이나 연락도 없다니……\n 아들 녀석도 참 너무하구나」",
       "seed": {
         "field": "GOMIN.DAT",
         "string_id": 83,
@@ -482,7 +722,12 @@
           3
         ],
         "japanese_hex": "71 01 6B 55 99 E7 DD 34 33 FC AC 85 FA 8F FD 71 85 95 53 55 99 67 41 D2 D2 E7 3F 73 99 61 A1 69 FA 25 FB 0D 17 9F DE",
-        "patched_hex": "04 FA CE 32 E7 DD 34 33 FA 50 6C 28 E4 CB FA 91 8B E4 8D A5 79 32 D2 D2 E7 3F 09 FA 8C 1B E4 47 FA CF 8A E4 7A 8F 9B DE"
+        "patched_hex": "04 FA CE 32 E7 DD 34 33 FA 50 6C 28 E4 CB FA 91 8B E4 8D A5 79 32 D2 D2 E7 3F 09 FA 8C 1B E4 47 FA CF 8A E4 7A 8F 9B DE",
+        "rewrite_runs": [
+          "할머니",
+          "「10년이나 연락도 없다니……",
+          " 아들 녀석도 참 너무하구나」"
+        ]
       },
       "parts": [
         "",
@@ -494,7 +739,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

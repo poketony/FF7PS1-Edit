@@ -28,7 +28,7 @@
     },
     "044-D1": {
       "japanese": "{CLOUD}\n「え、ええと……\n そうだった!\n マテリアができるんだな」",
-      "baseline": "{CLOUD}\n「어, 그러니까……\n 맞아!\n 마테리아가 생기는 거구나」",
+      "baseline": "{CLOUD}\n「어, 그러니까……\n 아, 맞다!\n 마테리아가 만들어지는 거지」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -39,12 +39,27 @@
         "patched_hex": "EA E7 DD 6F 3D 6F 6F 67 D2 D2 E7 3F 5D 69 1F 9D 5F AE E7 3F 7C 64 88 6A 0B 25 4D 8B 99 1F 73 DE",
         "rewrite_runs": [
           "「어, 그러니까……",
-          " 맞아!",
-          " 마테리아가 생기는 거구나」"
+          " 아, 맞다!",
+          " 마테리아가 만들어지는 거지」"
         ],
-        "window_width": [
-          157,
-          208
+        "window_sizes": [
+          {
+            "offset": 2406,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              157,
+              73
+            ],
+            "after": [
+              208,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -110,7 +125,7 @@
     },
     "051-D1": {
       "japanese": "{CLOUD}\n「普通のソルジャーって?\n あんたは違うのか?」",
-      "baseline": "{CLOUD}\n「평범한 솔저라니?\n 넌 다른 거야?」",
+      "baseline": "{CLOUD}\n「보통 솔저라니?\n 당신은 다르다는 거야?」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -120,8 +135,27 @@
         "japanese_hex": "EA E7 DD FD 3C FB 46 7B 5C 8A 16 9E D0 9D 65 AF E7 3F 6B 99 5F 41 FE 05 69 7B 4B AF DE",
         "patched_hex": "EA E7 DD FD 3C FB 46 7B 5C 8A 16 9E D0 9D 65 AF E7 3F 6B 99 5F 41 FE 05 69 7B 4B AF DE",
         "rewrite_runs": [
-          "「평범한 솔저라니?",
-          " 넌 다른 거야?」"
+          "「보통 솔저라니?",
+          " 당신은 다르다는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2493,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              145,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -149,9 +183,24 @@
         "rewrite_runs": [
           "「이, 이봐, 세피로스!」"
         ],
-        "window_width": [
-          146,
-          160
+        "window_sizes": [
+          {
+            "offset": 2528,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              146,
+              41
+            ],
+            "after": [
+              160,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -240,7 +289,7 @@
     },
     "066-D1": {
       "japanese": "{CLOUD}\n「ザッ……クス……ザック……ス。\n ザックス……」",
-      "baseline": "{CLOUD}\n「잭…… 스…… 잭…… 스.\n 잭스……」",
+      "baseline": "{CLOUD}\n「잭……스……잭……스.\n 잭스……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -250,7 +299,7 @@
         "japanese_hex": "EA E7 DD 14 9C D2 D2 4E 58 D2 D2 14 9C 4E D2 D2 58 3E E7 3F 14 9C 4E 58 D2 D2 DE",
         "patched_hex": "EA E7 DD 14 9C D2 D2 4E 58 D2 D2 14 9C 4E D2 D2 58 3E E7 3F 14 9C 4E 58 D2 D2 DE",
         "rewrite_runs": [
-          "「잭…… 스…… 잭…… 스.",
+          "「잭……스……잭……스.",
           " 잭스……」"
         ]
       },
@@ -321,7 +370,7 @@
     },
     "069-D1": {
       "japanese": "{TIFA}\n「それじゃ、{CLOUD}はどこにいたの?」",
-      "baseline": "{TIFA}\n「그럼 {CLOUD}는 어디 있었어?」",
+      "baseline": "{TIFA}\n「그럼, {CLOUD}는 어디 있었어?」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -331,7 +380,7 @@
         "japanese_hex": "EC E7 DD 5D 8D 17 9F 3D EA 41 27 53 75 6D 5F 7B AF DE",
         "patched_hex": "EC E7 DD 5D 8D 17 9F 3D EA 41 27 53 75 6D 5F 7B AF DE",
         "rewrite_runs": [
-          "「그럼 ",
+          "「그럼, ",
           "는 어디 있었어?」"
         ]
       },
@@ -348,7 +397,7 @@
     },
     "070-D1": {
       "japanese": "{TIFA}\n「ねえ、{CLOUD}。\n あなたは……これを見ていた?」",
-      "baseline": "{TIFA}\n「있잖아, {CLOUD}.\n 넌…… 이걸 보고 있었어?」",
+      "baseline": "{TIFA}\n「있잖아, {CLOUD}.\n 너는……이걸 보고 있었어?」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -360,7 +409,7 @@
         "rewrite_runs": [
           "「있잖아, ",
           ".",
-          " 넌…… 이걸 보고 있었어?」"
+          " 너는……이걸 보고 있었어?」"
         ]
       },
       "parts": [
@@ -378,7 +427,7 @@
     },
     "071-D1": {
       "japanese": "{CLOUD}\n「見て……いた……」",
-      "baseline": "{CLOUD}\n「보고…… 있었어……」",
+      "baseline": "{CLOUD}\n「보고……있었어……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -388,11 +437,26 @@
         "japanese_hex": "EA E7 DD FB CF 65 D2 D2 6D 5F D2 D2 DE",
         "patched_hex": "EA E7 DD FB CF 65 D2 D2 6D 5F D2 D2 DE",
         "rewrite_runs": [
-          "「보고…… 있었어……」"
+          "「보고……있었어……」"
         ],
-        "window_width": [
-          133,
-          156
+        "window_sizes": [
+          {
+            "offset": 1993,
+            "id": 3,
+            "before": [
+              85,
+              30,
+              133,
+              41
+            ],
+            "after": [
+              156,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -406,7 +470,7 @@
     },
     "079-D1": {
       "japanese": "{TIFA}\n「……来てくれたのね。\n ……約束、守ってくれたのね」",
-      "baseline": "{TIFA}\n「……와 줬구나.\n ……약속을 지켜 줬구나」",
+      "baseline": "{TIFA}\n「……와 줬구나.\n ……약속, 지켜 줬네」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -417,7 +481,7 @@
         "patched_hex": "EC E7 DD D2 D2 FC 87 65 4F 8D 5F 7B 79 3E E7 3F D2 D2 FC A6 FC A9 3D FA 40 9D 65 4F 8D 5F 7B 79 DE",
         "rewrite_runs": [
           "「……와 줬구나.",
-          " ……약속을 지켜 줬구나」"
+          " ……약속, 지켜 줬네」"
         ]
       },
       "parts": [
@@ -446,9 +510,24 @@
           "「위기의 순간에",
           " 정말 구하러 와 준 거야!」"
         ],
-        "window_width": [
-          160,
-          174
+        "window_sizes": [
+          {
+            "offset": 2035,
+            "id": 3,
+            "before": [
+              72,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -464,7 +543,7 @@
     },
     "081-D1": {
       "japanese": "{CLOUD}\n「ごめん……\n 行くのが……少し遅れた……」",
-      "baseline": "{CLOUD}\n「미안……\n 오는 게…… 조금 늦었어……」",
+      "baseline": "{CLOUD}\n「미안……\n 오는 게……조금 늦었어……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -475,11 +554,26 @@
         "patched_hex": "EA E7 DD 13 83 99 D2 D2 E7 3F FA 7E 4F 7B 0B D2 D2 FC B2 57 FB 83 8D 5F D2 D2 DE",
         "rewrite_runs": [
           "「미안……",
-          " 오는 게…… 조금 늦었어……」"
+          " 오는 게……조금 늦었어……」"
         ],
-        "window_width": [
-          187,
-          199
+        "window_sizes": [
+          {
+            "offset": 2007,
+            "id": 3,
+            "before": [
+              58,
+              10,
+              187,
+              57
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -495,7 +589,7 @@
     },
     "082-D1": {
       "japanese": "{TIFA}\n「いいのよ……{CLOUD}」",
-      "baseline": "{TIFA}\n「괜찮아……, {CLOUD}」",
+      "baseline": "{TIFA}\n「괜찮아……{CLOUD}」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -505,7 +599,7 @@
         "japanese_hex": "EC E7 DD 6D 6D 7B 95 D2 D2 EA DE",
         "patched_hex": "EC E7 DD 6D 6D 7B 95 D2 D2 EA DE",
         "rewrite_runs": [
-          "「괜찮아……, ",
+          "「괜찮아……",
           "」"
         ]
       },
@@ -564,9 +658,24 @@
           "……",
           " 세피로스에게 마지막 일격을……」"
         ],
-        "window_width": [
-          161,
-          220
+        "window_sizes": [
+          {
+            "offset": 2063,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              161,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -586,7 +695,7 @@
     },
     "127-D1": {
       "japanese": "{TIFA}\n「……ピンチの……時には\n ……来てくれるって\n 約束したのに……」",
-      "baseline": "{TIFA}\n「위기의 순간에\n 구하러 와준다고\n 약속했으면서……」",
+      "baseline": "{TIFA}\n「……위기의…… 순간에\n ……구하러 와준다고\n 약속했으면서……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -596,8 +705,8 @@
         "japanese_hex": "EC E7 DD D2 D2 2B 98 60 7B D2 D2 FA AB 75 41 E7 3F D2 D2 FC 87 65 4F 8D 8B 9D 65 E7 3F FC A6 FC A9 57 5F 7B 75 D2 D2 DE",
         "patched_hex": "EC E7 DD D2 D2 2B 98 60 7B D2 D2 FA AB 75 41 E7 3F D2 D2 FC 87 65 4F 8D 8B 9D 65 E7 3F FC A6 FC A9 57 5F 7B 75 D2 D2 DE",
         "rewrite_runs": [
-          "「위기의 순간에",
-          " 구하러 와준다고",
+          "「……위기의…… 순간에",
+          " ……구하러 와준다고",
           " 약속했으면서……」"
         ],
         "references": [
@@ -650,7 +759,7 @@
     },
     "044-D2-3": {
       "japanese": "{CLOUD}\n「え、ええと……\n そうだった!\n マテリアができるんだな」",
-      "baseline": "{CLOUD}\n「어, 그러니까……\n 맞아!\n 마테리아가 생기는 거구나」",
+      "baseline": "{CLOUD}\n「어, 그러니까……\n 아, 맞다!\n 마테리아가 만들어지는 거지」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -662,12 +771,44 @@
         "patched_hex": "",
         "rewrite_runs": [
           "「어, 그러니까……",
-          " 맞아!",
-          " 마테리아가 생기는 거구나」"
+          " 아, 맞다!",
+          " 마테리아가 만들어지는 거지」"
         ],
-        "window_width": [
-          157,
-          208
+        "window_sizes": [
+          {
+            "offset": 2406,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              157,
+              73
+            ],
+            "after": [
+              208,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2406,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              157,
+              73
+            ],
+            "after": [
+              208,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -735,7 +876,7 @@
     },
     "051-D2-3": {
       "japanese": "{CLOUD}\n「普通のソルジャーって?\n あんたは違うのか?」",
-      "baseline": "{CLOUD}\n「평범한 솔저라니?\n 넌 다른 거야?」",
+      "baseline": "{CLOUD}\n「보통 솔저라니?\n 당신은 다르다는 거야?」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -746,8 +887,44 @@
         "japanese_hex": "EA E7 DD FD 3C FB 46 7B 5C 8A 16 9E D0 9D 65 AF E7 3F 6B 99 5F 41 FE 05 69 7B 4B AF DE",
         "patched_hex": "",
         "rewrite_runs": [
-          "「평범한 솔저라니?",
-          " 넌 다른 거야?」"
+          "「보통 솔저라니?",
+          " 당신은 다르다는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2493,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              145,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2493,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              145,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -776,9 +953,41 @@
         "rewrite_runs": [
           "「이, 이봐, 세피로스!」"
         ],
-        "window_width": [
-          146,
-          160
+        "window_sizes": [
+          {
+            "offset": 2528,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              146,
+              41
+            ],
+            "after": [
+              160,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2528,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              146,
+              41
+            ],
+            "after": [
+              160,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -870,7 +1079,7 @@
     },
     "066-D2-3": {
       "japanese": "{CLOUD}\n「ザッ……クス……ザック……ス。\n ザックス……」",
-      "baseline": "{CLOUD}\n「잭…… 스…… 잭…… 스.\n 잭스……」",
+      "baseline": "{CLOUD}\n「잭……스……잭……스.\n 잭스……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -881,7 +1090,7 @@
         "japanese_hex": "EA E7 DD 14 9C D2 D2 4E 58 D2 D2 14 9C 4E D2 D2 58 3E E7 3F 14 9C 4E 58 D2 D2 DE",
         "patched_hex": "EA E7 DD FB CF D2 D2 58 D2 D2 FB CF D2 D2 58 3E E7 3F FB CF 58 D2 D2 DE",
         "rewrite_runs": [
-          "「잭…… 스…… 잭…… 스.",
+          "「잭……스……잭……스.",
           " 잭스……」"
         ]
       },
@@ -954,7 +1163,7 @@
     },
     "069-D2-3": {
       "japanese": "{TIFA}\n「それじゃ、{CLOUD}はどこにいたの?」",
-      "baseline": "{TIFA}\n「그럼 {CLOUD}는 어디 있었어?」",
+      "baseline": "{TIFA}\n「그럼, {CLOUD}는 어디 있었어?」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -965,7 +1174,7 @@
         "japanese_hex": "EC E7 DD 5D 8D 17 9F 3D EA 41 27 53 75 6D 5F 7B AF DE",
         "patched_hex": "EC E7 DD 24 FB 3F 3D EA 31 E4 09 FA 97 6E E4 91 81 09 AF DE",
         "rewrite_runs": [
-          "「그럼 ",
+          "「그럼, ",
           "는 어디 있었어?」"
         ]
       },
@@ -982,7 +1191,7 @@
     },
     "070-D2-3": {
       "japanese": "{TIFA}\n「ねえ、{CLOUD}。\n あなたは……これを見ていた?」",
-      "baseline": "{TIFA}\n「있잖아, {CLOUD}.\n 넌…… 이걸 보고 있었어?」",
+      "baseline": "{TIFA}\n「있잖아, {CLOUD}.\n 너는……이걸 보고 있었어?」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -995,7 +1204,7 @@
         "rewrite_runs": [
           "「있잖아, ",
           ".",
-          " 넌…… 이걸 보고 있었어?」"
+          " 너는……이걸 보고 있었어?」"
         ]
       },
       "parts": [
@@ -1013,7 +1222,7 @@
     },
     "071-D2-3": {
       "japanese": "{CLOUD}\n「見て……いた……」",
-      "baseline": "{CLOUD}\n「보고…… 있었어……」",
+      "baseline": "{CLOUD}\n「보고……있었어……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -1024,7 +1233,7 @@
         "japanese_hex": "EA E7 DD FB CF 65 D2 D2 6D 5F D2 D2 DE",
         "patched_hex": "EA E7 DD 67 1E D2 D2 91 81 09 D2 D2 DE",
         "rewrite_runs": [
-          "「보고…… 있었어……」"
+          "「보고……있었어……」"
         ]
       },
       "parts": [
@@ -1038,7 +1247,7 @@
     },
     "079-D2-3": {
       "japanese": "{TIFA}\n「……来てくれたのね。\n ……約束、守ってくれたのね」",
-      "baseline": "{TIFA}\n「……와 줬구나.\n ……약속을 지켜 줬구나」",
+      "baseline": "{TIFA}\n「……와 줬구나.\n ……약속, 지켜 줬네」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -1050,7 +1259,7 @@
         "patched_hex": "EC E7 DD D2 D2 84 FD 8C 22 28 3E E7 3F D2 D2 FA 76 74 3D 9B FC 4A FB E4 E4 18 AA DE",
         "rewrite_runs": [
           "「……와 줬구나.",
-          " ……약속을 지켜 줬구나」"
+          " ……약속, 지켜 줬네」"
         ]
       },
       "parts": [
@@ -1080,9 +1289,41 @@
           "「위기의 순간에",
           " 정말 구하러 와 준 거야!」"
         ],
-        "window_width": [
-          160,
-          174
+        "window_sizes": [
+          {
+            "offset": 2035,
+            "id": 3,
+            "before": [
+              72,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2035,
+            "id": 3,
+            "before": [
+              72,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1098,7 +1339,7 @@
     },
     "081-D2-3": {
       "japanese": "{CLOUD}\n「ごめん……\n 行くのが……少し遅れた……」",
-      "baseline": "{CLOUD}\n「미안……\n 오는 게…… 조금 늦었어……」",
+      "baseline": "{CLOUD}\n「미안……\n 오는 게……조금 늦었어……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -1110,11 +1351,43 @@
         "patched_hex": "EA E7 DD 62 8D D2 D2 E7 3F 83 31 E4 1B D2 D2 FB DE E4 FD 34 81 09 D2 D2 DE",
         "rewrite_runs": [
           "「미안……",
-          " 오는 게…… 조금 늦었어……」"
+          " 오는 게……조금 늦었어……」"
         ],
-        "window_width": [
-          187,
-          199
+        "window_sizes": [
+          {
+            "offset": 2007,
+            "id": 3,
+            "before": [
+              58,
+              10,
+              187,
+              57
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2007,
+            "id": 3,
+            "before": [
+              58,
+              10,
+              187,
+              57
+            ],
+            "after": [
+              199,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1130,7 +1403,7 @@
     },
     "082-D2-3": {
       "japanese": "{TIFA}\n「いいのよ……{CLOUD}」",
-      "baseline": "{TIFA}\n「괜찮아……, {CLOUD}」",
+      "baseline": "{TIFA}\n「괜찮아……{CLOUD}」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -1141,7 +1414,7 @@
         "japanese_hex": "EC E7 DD 6D 6D 7B 95 D2 D2 EA DE",
         "patched_hex": "EC E7 DD FA 21 FD 0E 7A D2 D2 EA DE",
         "rewrite_runs": [
-          "「괜찮아……, ",
+          "「괜찮아……",
           "」"
         ]
       },
@@ -1202,9 +1475,41 @@
           "……",
           " 세피로스에게 마지막 일격을……」"
         ],
-        "window_width": [
-          181,
-          220
+        "window_sizes": [
+          {
+            "offset": 2063,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              181,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2063,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              181,
+              57
+            ],
+            "after": [
+              220,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1224,7 +1529,7 @@
     },
     "127-D2-3": {
       "japanese": "{TIFA}\n「……ピンチの……時には\n ……来てくれるって\n 約束したのに……」",
-      "baseline": "{TIFA}\n「위기의 순간에\n 구하러 와준다고\n 약속했으면서……」",
+      "baseline": "{TIFA}\n「……위기의…… 순간에\n ……구하러 와준다고\n 약속했으면서……」",
       "seed": {
         "field": "NVMKIN22.DAT",
         "discs": [
@@ -1235,8 +1540,8 @@
         "japanese_hex": "EC E7 DD D2 D2 2B 98 60 7B D2 D2 FA AB 75 41 E7 3F D2 D2 FC 87 65 4F 8D 8B 9D 65 E7 3F FC A6 FC A9 57 5F 7B 75 D2 D2 DE",
         "patched_hex": "EC E7 DD D2 D2 6A 71 6E D2 D2 FC 20 0E 8B E4 4D E7 3F D2 D2 84 FB E4 79 1E E7 3F FA 76 74 D2 D2 0E 0B 59 54 D2 D2 DE",
         "rewrite_runs": [
-          "「위기의 순간에",
-          " 구하러 와준다고",
+          "「……위기의…… 순간에",
+          " ……구하러 와준다고",
           " 약속했으면서……」"
         ],
         "references": [

@@ -4,7 +4,7 @@
   "rows": {
     "030-D1": {
       "japanese": "ウェッジ\n「{CLOUD}さん、こっちっす。\n 五番魔晄炉はこのハシゴの先っす」",
-      "baseline": "웨지\n「{CLOUD} 씨, 이쪽이에요.\n 사다리 너머가 5번 마황로예요」",
+      "baseline": "웨지\n「{CLOUD} 씨, 이쪽으로요!\n 이 사다리 너머가 5번 마황로예요」",
       "seed": {
         "field": "4SBWY_5.DAT",
         "discs": [
@@ -16,8 +16,27 @@
         "rewrite_runs": [
           "웨지",
           "「",
-          " 씨, 이쪽이에요.",
-          " 사다리 너머가 5번 마황로예요」"
+          " 씨, 이쪽으로요!",
+          " 이 사다리 너머가 5번 마황로예요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1262,
+            "id": 1,
+            "before": [
+              8,
+              18,
+              212,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -37,7 +56,7 @@
     },
     "030-D2-3": {
       "japanese": "ウェッジ\n「{CLOUD}さん、こっちっす。\n 五番魔晄炉はこのハシゴの先っす」",
-      "baseline": "웨지\n「{CLOUD} 씨, 이쪽이에요.\n 사다리 너머가 5번 마황로예요」",
+      "baseline": "웨지\n「{CLOUD} 씨, 이쪽으로요!\n 이 사다리 너머가 5번 마황로예요」",
       "seed": {
         "field": "4SBWY_5.DAT",
         "discs": [
@@ -50,8 +69,44 @@
         "rewrite_runs": [
           "웨지",
           "「",
-          " 씨, 이쪽이에요.",
-          " 사다리 너머가 5번 마황로예요」"
+          " 씨, 이쪽으로요!",
+          " 이 사다리 너머가 5번 마황로예요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1262,
+            "id": 1,
+            "before": [
+              8,
+              18,
+              212,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1262,
+            "id": 1,
+            "before": [
+              8,
+              18,
+              212,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -79,7 +134,10 @@
           1
         ],
         "japanese_hex": "37 FC 05 FC 06 2D 8C D0 66 FB 08 FB 18",
-        "patched_hex": "37 B1 13 E4 7D DC 6C 66 E4 A5 69"
+        "patched_hex": "37 B1 13 E4 7D DC 6C 66 E4 A5 69",
+        "rewrite_runs": [
+          "4번가 플레이트 하부"
+        ]
       },
       "parts": [
         "",
@@ -87,12 +145,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "4番街プレート下部",
-      "baseline": "4적가 알레로트 하부",
+      "baseline": "4번가 플레이트 하부",
       "seed": {
         "field": "4SBWY_5.DAT",
         "string_id": 2,
@@ -101,7 +159,10 @@
           3
         ],
         "japanese_hex": "37 FC 05 FC 06 2D 8C D0 66 FB 08 FB 18",
-        "patched_hex": "37 65 13 E4 E1 DC 8E 66 E4 A5 69"
+        "patched_hex": "37 65 13 E4 E1 DC 8E 66 E4 A5 69",
+        "rewrite_runs": [
+          "4번가 플레이트 하부"
+        ]
       },
       "parts": [
         "",
@@ -109,7 +170,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

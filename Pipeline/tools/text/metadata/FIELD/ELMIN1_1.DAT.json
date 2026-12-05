@@ -4,7 +4,7 @@
   "rows": {
     "004": {
       "japanese": "民家1階",
-      "baseline": "민가 1층 ",
+      "baseline": "민가 1층",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 4,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FD 06 FC 18 34 FB 15",
-        "patched_hex": "FB 15 13 E4 34 FC 37 E4"
+        "patched_hex": "FB 15 13 E4 34 FC 37 E4",
+        "rewrite_runs": [
+          "민가 1층"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "053": {
       "japanese": "「魔晄エネルギーのおかげで\n 生活が色々と便利になったわ。\n 神羅さまさまよね」{NEW}\n「あなたも、そう思うでしょ?」\n    そうかもしれない\n    そんなことはない",
-      "baseline": "「마황 에너지 덕분에\n 생활이 여러모로 편해졌어요.\n 신라 덕택이네요」{NEW}\n「당신도 그렇게 생각하죠?」\n    그럴지도\n    아니",
+      "baseline": "「마황 에너지 덕분에\n 생활이 여러모로 편해졌어요.\n 다 신라 덕분이죠」{NEW}\n「당신도 그렇게 생각하죠?」\n    그럴지도 모르지\n    그렇지는 않아",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 53,
@@ -60,7 +66,68 @@
           3
         ],
         "japanese_hex": "DD FA 69 FA 2B 6E 78 8A 0C D0 7B 71 4B 11 25 E7 3F FA 15 FC 3F 0B FA D0 FB 74 67 FE 6D FD 4A 75 73 9D 5F 97 3E E7 3F FA 35 FA 62 55 7D 55 7D 95 79 DE E8 DD 6B 73 5F 85 3D 5D 69 FC 8D 69 25 57 A3 AF DE E7 3F 3F 3F 3F 5D 69 4B 85 57 8D 73 6D E7 3F 3F 3F 3F 5D 99 73 53 67 41 73 6D",
-        "patched_hex": "DD 5A FC A5 E4 6E 2D 9B E4 FA 6B 89 6E E7 3F 2B FC A4 6C E4 82 50 5E 8E E4 FC 7B 01 FB DA 09 85 3E E7 3F 77 A8 E4 FA 6B FC 5C 6C AA 85 DE E8 DD 00 77 45 E4 24 53 1B E4 2B 14 A5 99 AF DE E7 3F 3F 3F 3F 24 FA 9C 9B 45 E7 3F 3F 3F 3F 7A 32"
+        "patched_hex": "DD 5A FC A5 E4 6E 2D 9B E4 FA 6B 89 6E E7 3F 2B FC A4 6C E4 82 50 5E 8E E4 FC 7B 01 FB DA 09 85 3E E7 3F 77 A8 E4 FA 6B FC 5C 6C AA 85 DE E8 DD 00 77 45 E4 24 53 1B E4 2B 14 A5 99 AF DE E7 3F 3F 3F 3F 24 FA 9C 9B 45 E7 3F 3F 3F 3F 7A 32",
+        "rewrite_runs": [
+          "「마황 에너지 덕분에",
+          " 생활이 여러모로 편해졌어요.",
+          " 다 신라 덕분이죠」",
+          "「당신도 그렇게 생각하죠?」",
+          "    그럴지도 모르지",
+          "    그렇지는 않아"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1250,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              186,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1250,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              186,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1250,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              186,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -78,12 +145,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "054": {
       "japanese": "「そうでしょ!\n もう、魔晄エネルギーのない\n 生活なんて考えられないわね」",
-      "baseline": "「그렇죠!\n 정말,마황 에너지가 없는\n 생활따윈 상상도 할 수 없다구요」",
+      "baseline": "「그렇죠!\n 이제 마황 에너지가 없는 생활은\n 상상도 할 수 없어요」",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 54,
@@ -93,7 +160,12 @@
           3
         ],
         "japanese_hex": "DD 5D 69 25 57 A3 AE E7 3F 85 69 3D FA 69 FA 2B 6E 78 8A 0C D0 7B 73 6D E7 3F FA 15 FC 3F 73 99 65 FC 91 6F 87 8D 73 6D 97 79 DE",
-        "patched_hex": "DD 24 53 99 AE E7 3F 96 26 3D 5A FC A5 E4 6E 2D 9B 13 E4 30 31 E7 3F 2B FC A4 FA 85 FC D1 E4 0A 0A 45 E4 04 E4 BB E4 30 79 22 85 DE"
+        "patched_hex": "DD 24 53 99 AE E7 3F 96 26 3D 5A FC A5 E4 6E 2D 9B 13 E4 30 31 E7 3F 2B FC A4 FA 85 FC D1 E4 0A 0A 45 E4 04 E4 BB E4 30 79 22 85 DE",
+        "rewrite_runs": [
+          "「그렇죠!",
+          " 이제 마황 에너지가 없는 생활은",
+          " 상상도 할 수 없어요」"
+        ]
       },
       "parts": [
         "",
@@ -105,12 +177,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "055": {
       "japanese": "「ふ〜ん。\n でも、魔晄エネルギーのない\n 生活なんて、私は考えられないわね」",
-      "baseline": "「흐〜응.\n 하지만,마황 에너지가 없는\n 생활따윈 전 상상도 할 수 없는걸요」",
+      "baseline": "「흐~음.\n 그래도 마황 에너지가 없는 생활은\n 전 상상도 할 수 없네요」",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 55,
@@ -120,7 +192,12 @@
           3
         ],
         "japanese_hex": "DD 45 D1 99 3E E7 3F 25 85 3D FA 69 FA 2B 6E 78 8A 0C D0 7B 73 6D E7 3F FA 15 FC 3F 73 99 65 3D FC B5 41 FC 91 6F 87 8D 73 6D 97 79 DE",
-        "patched_hex": "DD FC AF D1 FB BE 3E E7 3F A5 9B 5C 3D 5A FC A5 E4 6E 2D 9B 13 E4 30 31 E7 3F 2B FC A4 FA 85 FC D1 E4 95 E4 0A 0A 45 E4 04 E4 BB E4 30 31 1A 85 DE"
+        "patched_hex": "DD FC AF D1 FB BE 3E E7 3F A5 9B 5C 3D 5A FC A5 E4 6E 2D 9B 13 E4 30 31 E7 3F 2B FC A4 FA 85 FC D1 E4 95 E4 0A 0A 45 E4 04 E4 BB E4 30 31 1A 85 DE",
+        "rewrite_runs": [
+          "「흐~음.",
+          " 그래도 마황 에너지가 없는 생활은",
+          " 전 상상도 할 수 없네요」"
+        ]
       },
       "parts": [
         "",
@@ -132,12 +209,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "059": {
       "japanese": "「魔晄エネルギーのおかげで\n 生活が色々と便利になったわ。\n 神羅さまさまよね」",
-      "baseline": "「마황 에너지 덕분에\n 생활이 여러모로 편해졌어요.\n 신라 덕택이네요」",
+      "baseline": "「마황 에너지 덕분에\n 생활이 여러모로 편해졌어요.\n 다 신라 덕분이죠」",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 59,
@@ -147,7 +224,65 @@
           3
         ],
         "japanese_hex": "DD FA 69 FA 2B 6E 78 8A 0C D0 7B 71 4B 11 25 E7 3F FA 15 FC 3F 0B FA D0 FB 74 67 FE 6D FD 4A 75 73 9D 5F 97 3E E7 3F FA 35 FA 62 55 7D 55 7D 95 79 DE",
-        "patched_hex": "DD 5A FC A5 E4 6E 2D 9B E4 FA 6B 89 6E E7 3F 2B FC A4 6C E4 82 50 5E 8E E4 FC 7B 01 FB DA 09 85 3E E7 3F 77 A8 E4 FA 6B FC 5C 6C AA 85 DE"
+        "patched_hex": "DD 5A FC A5 E4 6E 2D 9B E4 FA 6B 89 6E E7 3F 2B FC A4 6C E4 82 50 5E 8E E4 FC 7B 01 FB DA 09 85 3E E7 3F 77 A8 E4 FA 6B FC 5C 6C AA 85 DE",
+        "rewrite_runs": [
+          "「마황 에너지 덕분에",
+          " 생활이 여러모로 편해졌어요.",
+          " 다 신라 덕분이죠」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1231,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              186,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1231,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              186,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1231,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              186,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -159,12 +294,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "096": {
       "japanese": "「メテオが落ちてくると言うけど大丈夫!\n そんなもの、神羅カンパニーが\n きっとなんとかしてくれるわよ」",
-      "baseline": "「메테오가 떨어진다고 하지만 괜찮아!\n 그런 거,신라 컴퍼니가\n 분명 어떻게든 해줄 거예요」",
+      "baseline": "「메테오가 떨어진다지만 괜찮아요!\n 그런 건 신라 컴퍼니가\n 분명 어떻게든 해 줄 거예요」",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 96,
@@ -174,7 +309,12 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 0B FC 28 61 65 4F 8B 67 FC 58 69 51 27 FA 09 FE 47 FD 21 AE E7 3F 5D 99 73 85 7B 3D FA 35 FA 62 4A 98 29 74 D0 0B E7 3F 4D 9D 67 73 99 67 4B 57 65 4F 8D 8B 97 95 DE",
-        "patched_hex": "DD 5D A3 83 13 E4 FA 8B 09 9D 79 1E E4 A5 9B 5C E4 FA 21 FD 0E 7A AE E7 3F 24 51 E4 18 3D 77 A8 E4 FC 47 FC 77 32 13 E7 3F 89 FB 08 E4 09 FA 8C 1B 4A E4 01 FB E5 E4 18 FB A2 85 DE"
+        "patched_hex": "DD 5D A3 83 13 E4 FA 8B 09 9D 79 1E E4 A5 9B 5C E4 FA 21 FD 0E 7A AE E7 3F 24 51 E4 18 3D 77 A8 E4 FC 47 FC 77 32 13 E7 3F 89 FB 08 E4 09 FA 8C 1B 4A E4 01 FB E5 E4 18 FB A2 85 DE",
+        "rewrite_runs": [
+          "「메테오가 떨어진다지만 괜찮아요!",
+          " 그런 건 신라 컴퍼니가",
+          " 분명 어떻게든 해 줄 거예요」"
+        ]
       },
       "parts": [
         "",
@@ -186,12 +326,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "097": {
       "japanese": "「あなた、信じられる!?\n あの神羅カンパニーが\n つぶれちゃったんですって!!」{NEW}\n「アバランチなんていうテロリストが\n 余計なことしてくれたおかげで\n もう、この世はおしまいよ」",
-      "baseline": "「당신,믿겨져!?\n 그 신라 컴퍼니가\n 망해버리다니 말이야!!」{NEW}\n「아발란치라고 하는 테러리스트가\n 쓸데없는 일을 해준 덕에\n 이제,이 세상은 끝이야」",
+      "baseline": "「당신, 믿어지세요!?\n 그 신라 컴퍼니가\n 망해 버렸대요!!」{NEW}\n「아발란치라는 테러리스트가\n 쓸데없는 짓을 해 준 덕분에\n 이제 세상은 끝이에요」",
       "seed": {
         "field": "ELMIN1_1.DAT",
         "string_id": 97,
@@ -201,7 +341,15 @@
           3
         ],
         "japanese_hex": "DD 6B 73 5F 3D FC 8B 17 87 8D 8B AE AF E7 3F 6B 7B FA 35 FA 62 4A 98 29 74 D0 0B E7 3F 63 05 8D 61 9F 9D 5F 99 25 59 9D 65 AE AE DE E8 DD 6A 00 86 98 60 73 99 65 6D 69 64 8E 88 58 66 0B E7 3F FC 2B FA AC 73 53 67 57 65 4F 8D 5F 71 4B 11 25 E7 3F 85 69 3D 53 7B FA 58 41 71 57 7D 6D 95 DE",
-        "patched_hex": "DD 00 77 3D FB 16 FA 0F FB D8 AE AF E7 3F 24 E4 77 A8 E4 FC 47 FC 77 32 13 E7 3F FA C6 01 40 88 79 32 E4 26 6C 7F AE AE DE E8 DD 7A 63 C2 9E A8 1E E4 A5 31 E4 A3 50 88 58 66 13 E7 3F FB 7D 44 30 31 E4 90 8B E4 01 FB E4 E4 FA 6B 6E E7 3F 6C 56 3D 6C E4 72 0A 8A E4 FA 3F 6C 7F DE"
+        "patched_hex": "DD 00 77 3D FB 16 FA 0F FB D8 AE AF E7 3F 24 E4 77 A8 E4 FC 47 FC 77 32 13 E7 3F FA C6 01 40 88 79 32 E4 26 6C 7F AE AE DE E8 DD 7A 63 C2 9E A8 1E E4 A5 31 E4 A3 50 88 58 66 13 E7 3F FB 7D 44 30 31 E4 90 8B E4 01 FB E4 E4 FA 6B 6E E7 3F 6C 56 3D 6C E4 72 0A 8A E4 FA 3F 6C 7F DE",
+        "rewrite_runs": [
+          "「당신, 믿어지세요!?",
+          " 그 신라 컴퍼니가",
+          " 망해 버렸대요!!」",
+          "「아발란치라는 테러리스트가",
+          " 쓸데없는 짓을 해 준 덕분에",
+          " 이제 세상은 끝이에요」"
+        ]
       },
       "parts": [
         "",
@@ -219,7 +367,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

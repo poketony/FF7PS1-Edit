@@ -5,6 +5,7 @@ from struct import unpack_from
 from common.disc import (
     RAW_SECTOR, Disc, checksummed_sector, image_path, open_base, ppf_records, write_image,
 )
+from build.cache import digest, file_keys, key, remember
 from common.paths import EDITED
 from opening import stage as opening
 from text import legacy
@@ -48,7 +49,7 @@ def prepared_dialogue(project, number, disc, opening_only, reviewed_dialogue):
     return dialogue_files(disc, number, opening_only, revised)
 
 
-def records_for_disc(disc, number, opening_only, graphics, opening_override=None, field_payloads=None):
+def records_for_disc(disc, number, opening_only, graphics, opening_override=None, field_payloads=None, *, cache=None):
     boot = disc.sector(16)
     if boot != checksummed_sector(boot):
         raise ValueError(f"Disc {number}: invalid source sector checksum")
@@ -83,21 +84,33 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
         address, stock = disc.file("FIELD", FIELD_OVERLAY)
         current = fields.get(FIELD_OVERLAY, stock)
         if resized_dialogue:
-            current = update_dat_lengths(current, resized_dialogue)
+            version = key(current, resized_dialogue) if cache else None
+            current = remember(cache, "FIELD 로더 길이", number, version, update_dat_lengths,
+                               current, resized_dialogue)
         if resized_backgrounds:
-            current = update_mim_lengths(current, resized_backgrounds)
+            version = key(current, resized_backgrounds) if cache else None
+            current = remember(cache, "배경 로더 길이", number, version, update_mim_lengths,
+                               current, resized_backgrounds)
         changes = [(lba, data) for lba, data in changes if lba != address]
         changes.append((address, current))
 
     result = bytearray()
     for lba, replacement in sorted(changes, key=lambda edit: edit[0]):
-        result.extend(ppf_records(disc, lba, replacement))
+        version = key(cache.sources[number - 1], replacement) if cache else None
+        result.extend(remember(cache, "PPF 섹터", (number, lba), version, ppf_records,
+                               disc, lba, replacement))
     return result
+
+
+def field_plan_for_cache(path):
+    from text.field_edits import load_manifest
+
+    return {number: dict(maps) for number, maps in load_manifest(path).items()}
 
 
 def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=False,
             field_edits=None, font_source=None, kernel_edits=None, default_names=False,
-            scene_edits=None, world_edits=None, chocobo_edits=None):
+            scene_edits=None, world_edits=None, chocobo_edits=None, *, cache=None):
     if graphics_edits:
         from graphics import stage as graphics
         if isinstance(graphics_edits, Path):
@@ -121,8 +134,13 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
 
     if field_edits is not None:
         manifests = (field_edits,) if isinstance(field_edits, Path) else field_edits
+        from text.workspace import metadata_path
+
         for manifest in manifests:
-            for number, fields in field_text.load_manifest(manifest).items():
+            metadata = metadata_path(manifest)
+            version = key(digest(manifest), digest(metadata) if metadata else None) if cache else None
+            field_plan = remember(cache, "FIELD 편집 읽기", manifest.name, version, field_plan_for_cache, manifest)
+            for number, fields in field_plan.items():
                 for name, rows in fields.items():
                     combined = edits.setdefault(number, {}).setdefault(name, {})
                     if combined.keys() & rows.keys():
@@ -145,40 +163,58 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
         chocobo_plan = chocobo.load_manifest(chocobo_edits)
 
     source = project / "OriginalROM"
+    edited = project / "Pipeline" / EDITED
+    if cache:
+        sources = cache.sources
+        font_key = key(font)
+        names_key = file_keys((edited / "INIT/기본 이름.json",))
+        menu_key = file_keys([*(edited / "MENU").glob("*.json"), edited / "ROOT/SLPS.json"])
+        small_font_key = file_keys((edited / "INIT/WINDOW.BIN").rglob("*.png"))
+        graphics_keys = {path: file_keys([path, *path.parent.rglob("*.png")]) for path in graphics_edits or ()}
     prepared = PreparedDiscs()
     for number in (1, 2, 3):
         print(f"Disc {number}: rebuilding edits from the source ROM", flush=True)
         path = image_path(source, number)
         with open_base(path, number) as stream:
             disc = Disc(stream)
-            changes = [
-                change for manifest in graphics_edits or ()
-                for change in graphics.edits_for_disc(project, disc, number, manifest)
-            ]
-            fields = prepared_dialogue(project, number, disc, opening_only, reviewed_dialogue)
-            if number in edits or default_names:
-                fields = field_text.apply(project, number, disc, fields, font, edits.get(number, {}),
-                                          fix_names=default_names)
+            disc_key = key(sources[number - 1], sources[number + 2], font_key) if cache else None
+            changes = []
+            for manifest in graphics_edits or ():
+                version = key(sources, graphics_keys[manifest]) if cache else None
+                changes.extend(remember(cache, "그래픽", (number, str(manifest)), version,
+                                        graphics.edits_for_disc, project, disc, number, manifest))
+            version = key(disc_key, opening_only, reviewed_dialogue) if cache else None
+            fields = remember(cache, "오프닝", number, version, prepared_dialogue,
+                              project, number, disc, opening_only, reviewed_dialogue)
             if reviewed_dialogue:
-                line_layout.align_fields(disc, fields, font)
-                for folder, name, data in menu_ui.edits_for_disc(project, number, disc, font=font):
+                version = key(disc_key, menu_key) if cache else None
+                menu_assets = remember(cache, "메뉴", number, version, menu_ui.edits_for_disc,
+                                       project, number, disc, font=font)
+                for folder, name, data in menu_assets:
                     if folder is None:
                         data = small_latin.patch_menu_renderer(data)
                     changes.append((folder, name, data))
             if default_names:
-                changes.append(names.edit_menu(project, number, disc, font))
+                version = key(disc_key, names_key) if cache else None
+                changes.append(remember(cache, "기본 이름", number, version, names.edit_menu,
+                                        project, number, disc, font))
             scene_index = None
             if number in scene_plan:
-                battle_asset, scene_index = scene.edit_asset(project, number, disc, font, scene_plan[number])
+                version = key(disc_key, repr(scene_plan[number])) if cache else None
+                battle_asset, scene_index = remember(cache, "SCENE", number, version, scene.edit_asset,
+                                                     project, number, disc, font, scene_plan[number])
                 changes.append(battle_asset)
             if number in world_plan:
-                changes.extend(world.edit_assets(project, number, disc, font, world_plan[number],
-                                                 align_quotes=reviewed_dialogue))
+                version = key(disc_key, repr(world_plan[number]), reviewed_dialogue) if cache else None
+                changes.extend(remember(cache, "WORLD", number, version, world.edit_assets,
+                                        project, number, disc, font, world_plan[number], align_quotes=reviewed_dialogue))
             kernel_asset = None
             window_asset = None
             if number in kernel_plan or default_names or scene_index is not None:
                 plan = kernel_plan.get(number, {})
-                kernel_asset = kernel.edit_asset(project, number, disc, font, plan, default_names, scene_index)
+                version = key(disc_key, repr(plan), default_names, names_key, scene_index) if cache else None
+                kernel_asset = remember(cache, "KERNEL", number, version, kernel.edit_asset,
+                                        project, number, disc, font, plan, default_names, scene_index)
                 changes.append(kernel_asset)
                 if any("싸" in text for _, _, text in plan.get("command", {}).values()):
                     window_asset = kernel.edit_command_font(disc)
@@ -190,19 +226,46 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                 window_asset = ("INIT", "WINDOW.BIN", small_latin.restore_window(updated_window, japanese_window))
             if window_asset is not None:
                 changes.append(window_asset)
+            if number in edits or default_names:
+                fields = field_text.apply(project, number, disc, fields, font, edits.get(number, {}),
+                                          fix_names=default_names,
+                                          display_window=window_asset[2] if window_asset is not None else None,
+                                          align_quotes=reviewed_dialogue, cache=cache)
+            if reviewed_dialogue:
+                line_layout.align_fields(disc, fields, font, cache=cache)
             if chocobo_edits is not None:
                 kernel_data = kernel_asset[2] if kernel_asset else disc.file(*chocobo.KERNEL)[1]
-                changes.append(chocobo.edit_asset(project, number, disc, font, chocobo_plan, kernel_data))
+                version = key(disc_key, repr(chocobo_plan), kernel_data) if cache else None
+                changes.append(remember(cache, "초코보", number, version, chocobo.edit_asset,
+                                        project, number, disc, font, chocobo_plan, kernel_data))
             name_records = b""
             if default_names:
                 from font import name_build
 
-                changes, name_records, track, evidence = name_build.apply(project, number, disc, font, changes, font_source)
+                if cache:
+                    from text.menu_catalog import SLOTS
+
+                    runtime_assets = {("MENU", slot.asset) for slot in SLOTS if slot.asset != "ROOT"}
+                    runtime_assets.update({(None, f"SLPS_010.{56 + number}"), ("INIT", "WINDOW.BIN"),
+                                           ("INIT", "KERNEL.BIN"), ("WORLD", "WORLD.BIN"),
+                                           ("BATTLE", "SCENE.BIN"), ("BATTLE", "BATTLE.X")})
+                    runtime_input = [change for change in changes if change[:2] in runtime_assets]
+                    other_assets = [change for change in changes if change[:2] not in runtime_assets]
+                    version = key(disc_key, menu_key, names_key, small_font_key, runtime_input)
+                    runtime_output, name_records, track, evidence = cache.remember(
+                        "이름·메뉴 런타임", number, version, name_build.apply,
+                        project, number, disc, font, runtime_input, font_source,
+                    )
+                    changes = runtime_output + other_assets
+                else:
+                    changes, name_records, track, evidence = name_build.apply(
+                        project, number, disc, font, changes, font_source,
+                    )
                 if prepared.font_track and prepared.font_track != track:
                     raise ValueError("the three name overlays disagree on the shared font track")
                 prepared.font_track = track
                 prepared.name_metadata.append(evidence)
-            records = records_for_disc(disc, number, opening_only, changes, field_payloads=fields)
+            records = records_for_disc(disc, number, opening_only, changes, field_payloads=fields, cache=cache)
             records.extend(name_records)
             prepared[number] = (path, records)
     return prepared

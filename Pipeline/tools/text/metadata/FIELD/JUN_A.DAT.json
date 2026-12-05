@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "アクセサリー屋",
-      "baseline": "악세점  ",
+      "baseline": "액세서리점",
       "seed": {
         "field": "JUN_A.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "6A 4E 5A 54 88 D0 FB 0F",
-        "patched_hex": "FB 80 72 FB D3 E4 E4"
+        "patched_hex": "FB 80 72 FB D3 E4 E4",
+        "rewrite_runs": [
+          "액세서리점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「わし、元ソルジャ〜。\n 引退して、この店をひらいたんだけど…」{NEW}\n「ほんというと\n 下のお店にいきたいんよ」",
-      "baseline": "「난,전직 솔져〜.\n 은퇴해서,이 가게를 열고 있지만…」{NEW}\n「사실은,\n 아래 가게에 가고싶다구」",
+      "baseline": "「나는, 전직 솔저라네~.\n 은퇴해서, 이 가게를 열었는데…」{NEW}\n「사실은\n 아래 가게에 가고 싶다네」",
       "seed": {
         "field": "JUN_A.DAT",
         "string_id": 1,
@@ -37,7 +40,13 @@
           3
         ],
         "japanese_hex": "DD 97 57 3D FB D6 5C 8A 16 9E D1 3E E7 3F FC 33 FC 6D 57 65 3D 53 7B FD 61 9B 43 87 6D 5F 99 1F 51 27 D2 DE E8 DD 49 99 67 6D 69 67 E7 3F FB 08 7B 71 FD 61 75 6D 4D 5F 6D 99 95 DE",
-        "patched_hex": "DD 29 3D 95 9C E4 FB 5B FB D8 D1 3E E7 3F 8A FD AE 01 54 3D 6C E4 13 1B 0D E4 FB 9C 1E E4 91 9B 5C D2 DE E8 DD 6D 78 8A 3D E7 3F 7A 4F E4 13 1B 6E E4 13 1E FA AF 79 22 DE"
+        "patched_hex": "DD 29 3D 95 9C E4 FB 5B FB D8 D1 3E E7 3F 8A FD AE 01 54 3D 6C E4 13 1B 0D E4 FB 9C 1E E4 91 9B 5C D2 DE E8 DD 6D 78 8A 3D E7 3F 7A 4F E4 13 1B 6E E4 13 1E FA AF 79 22 DE",
+        "rewrite_runs": [
+          "「나는, 전직 솔저라네~.",
+          " 은퇴해서, 이 가게를 열었는데…」",
+          "「사실은",
+          " 아래 가게에 가고 싶다네」"
+        ]
       },
       "parts": [
         "",
@@ -51,12 +60,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「わし、元ソルジャ〜。\n 最近、どうもこんな格好がしたくなる…」{NEW}\n「どうしてかの〜きせつはずれじゃの〜」",
-      "baseline": "「난,전직 솔져〜.\n 최근 이런 복장을 하고싶어서…」{NEW}\n「왜 그런걸까〜계절은 이미 지났는데〜」",
+      "baseline": "「나는, 전직 솔저라네~.\n 요즘은, 자꾸 이런 차림을 하고 싶어져…」{NEW}\n「왜 그런지 모르겠구먼~ 계절에도 안 맞는데~」",
       "seed": {
         "field": "JUN_A.DAT",
         "string_id": 2,
@@ -66,7 +75,65 @@
           3
         ],
         "japanese_hex": "DD 97 57 3D FB D6 5C 8A 16 9E D1 3E E7 3F FB 39 FD 22 3D 27 69 85 53 99 73 FD 4C FC 94 0B 57 5F 4F 73 8B D2 DE E8 DD 27 69 57 65 4B 7B D1 4D 5B 63 41 19 8D 17 9F 7B D1 DE",
-        "patched_hex": "DD 29 3D 95 9C E4 FB 5B FB D8 D1 3E E7 3F FC 2B FA 2C E4 6C 51 E4 FB 30 93 8B E4 A5 1E FA AF 09 54 D2 DE E8 DD FB AD E4 24 51 1A 27 D1 FA 17 FB D2 8A E4 6C 62 E4 9B FA 45 31 44 D1 DE"
+        "patched_hex": "DD 29 3D 95 9C E4 FB 5B FB D8 D1 3E E7 3F FC 2B FA 2C E4 6C 51 E4 FB 30 93 8B E4 A5 1E FA AF 09 54 D2 DE E8 DD FB AD E4 24 51 1A 27 D1 FA 17 FB D2 8A E4 6C 62 E4 9B FA 45 31 44 D1 DE",
+        "rewrite_runs": [
+          "「나는, 전직 솔저라네~.",
+          " 요즘은, 자꾸 이런 차림을 하고 싶어져…」",
+          "「왜 그런지 모르겠구먼~ 계절에도 안 맞는데~」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1025,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              255,
+              41
+            ],
+            "after": [
+              270,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1025,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              255,
+              41
+            ],
+            "after": [
+              270,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1025,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              255,
+              41
+            ],
+            "after": [
+              270,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -78,7 +145,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

@@ -30,7 +30,7 @@
     },
     "032-D1": {
       "japanese": "ジェシー\n「こんどはもっとましなもの\n プレゼントするわ」{NEW}\n「先にアジトに帰って研究開発に\n はげんでるからね」",
-      "baseline": "제시\n「다음엔 더 나은 걸\n 선물해 줄게」{NEW}\n「난 먼저 아지트에 돌아가서\n 새로 만들어 볼 테니까」",
+      "baseline": "제시\n「다음엔 좀 더 괜찮은 걸\n 선물해 줄게」{NEW}\n「난 먼저 아지트로 돌아가서\n 새로 만들 방법을 연구할 테니까」",
       "seed": {
         "field": "4SBWY_3.DAT",
         "discs": [
@@ -41,10 +41,10 @@
         "patched_hex": "56 B0 E7 DD 79 8C 6E 31 E4 56 42 8E E4 FB 8B E4 18 8E E7 3F FB 50 FB 10 01 FB E5 1B DE E8 DD FA D0 94 E4 7A 9B 66 6E E4 E5 7A 13 54 E7 3F CB 22 FC C0 63 6E E4 4B 09 16 E4 A3 32 27 DE",
         "rewrite_runs": [
           "제시",
-          "「다음엔 더 나은 걸",
+          "「다음엔 좀 더 괜찮은 걸",
           " 선물해 줄게」",
-          "「난 먼저 아지트에 돌아가서",
-          " 새로 만들어 볼 테니까」"
+          "「난 먼저 아지트로 돌아가서",
+          " 새로 만들 방법을 연구할 테니까」"
         ]
       },
       "parts": [
@@ -66,7 +66,7 @@
     },
     "033-D1": {
       "japanese": "「列車のIDスキャンのミス\n 私のせいなの」{NEW}\n「{CLOUD}のIDカード。\n 私の特別製にしたから……\n あんなことに」{NEW}\n「心をこめたつもりだったんだけどね。\n 失敗しちゃった」",
-      "baseline": "「열차 ID 스캔이 어긋난 건\n 내 탓이야」{NEW}\n「{CLOUD}의 ID 카드를\n 특별히 만든 게……\n 문제였어」{NEW}\n「마음을 담아서 만들었는데,\n 잘못되고 말았네」",
+      "baseline": "「열차의 ID 스캔이 어긋난 건\n 내 탓이야」{NEW}\n「{CLOUD}의 ID 카드를\n 내가 특별히 만들어서……\n 그런 일이 생겼어」{NEW}\n「마음을 담아 만든 건데 말이지.\n 결국 실패하고 말았네」",
       "seed": {
         "field": "4SBWY_3.DAT",
         "discs": [
@@ -76,18 +76,37 @@
         "japanese_hex": "DD FA 87 FB 52 7B BC B7 58 4C 9E 98 7B 7E 58 E7 3F FC B5 7B 5B 6D 73 7B DE E8 DD EA 7B BC B7 4A D0 26 3E E7 3F FC B5 7B FB B0 FC 89 FD 89 75 57 5F 4B 87 D2 D2 E7 3F 6B 99 73 53 67 75 DE E8 DD FC 11 9B 53 83 5F 63 85 89 1F 9D 5F 99 1F 51 27 79 3E E7 3F FC 60 FC 61 57 61 9F 9D 5F DE",
         "patched_hex": "DD FB 9C FC 13 E4 FB 2E B7 58 FC 42 E4 78 FC 75 31 E7 3F 28 E4 4D 60 6C 7F DE E8 DD EA 7B E4 FB 2E B7 A0 02 3E E7 3F 6F 13 E4 FC 6C 06 A5 1B E4 56 FB C6 01 54 D2 D2 E7 3F 24 51 E4 90 6C D2 DE E8 DD 5A 8C 8B E4 FA 68 7A E4 5C 4B 81 9B 5C E4 26 7F 3E E7 3F 78 FC 75 01 40 FA A7 AA DE",
         "rewrite_runs": [
-          "「열차 ID 스캔이 어긋난 건",
+          "「열차의 ID 스캔이 어긋난 건",
           " 내 탓이야」",
           "「",
           "의 ID 카드를",
-          " 특별히 만든 게……",
-          " 문제였어」",
-          "「마음을 담아서 만들었는데,",
-          " 잘못되고 말았네」"
+          " 내가 특별히 만들어서……",
+          " 그런 일이 생겼어」",
+          "「마음을 담아 만든 건데 말이지.",
+          " 결국 실패하고 말았네」"
         ],
         "preserve_latin": [
           "ID",
           "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1068,
+            "id": 1,
+            "before": [
+              71,
+              10,
+              231,
+              57
+            ],
+            "after": [
+              238,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -118,7 +137,7 @@
     },
     "032-D2-3": {
       "japanese": "ジェシー\n「こんどはもっとましなもの\n プレゼントするわ」{NEW}\n「先にアジトに帰って研究開発に\n はげんでるからね」",
-      "baseline": "제시\n「다음엔 더 나은 걸\n 선물해 줄게」{NEW}\n「난 먼저 아지트에 돌아가서\n 새로 만들어 볼 테니까」",
+      "baseline": "제시\n「다음엔 좀 더 괜찮은 걸\n 선물해 줄게」{NEW}\n「난 먼저 아지트로 돌아가서\n 새로 만들 방법을 연구할 테니까」",
       "seed": {
         "field": "4SBWY_3.DAT",
         "discs": [
@@ -130,10 +149,10 @@
         "patched_hex": "97 B0 E7 DD 79 8C 6E 31 E4 97 42 55 E4 FB 8B E4 18 55 E7 3F FB 50 FB 10 01 FB E5 1B DE E8 DD FA D0 94 E4 7A 9B 66 6E E4 46 7A 13 70 E7 3F CB 22 FC C0 63 6E E4 4B 09 16 A3 32 27 DE",
         "rewrite_runs": [
           "제시",
-          "「다음엔 더 나은 걸",
+          "「다음엔 좀 더 괜찮은 걸",
           " 선물해 줄게」",
-          "「난 먼저 아지트에 돌아가서",
-          " 새로 만들어 볼 테니까」"
+          "「난 먼저 아지트로 돌아가서",
+          " 새로 만들 방법을 연구할 테니까」"
         ]
       },
       "parts": [
@@ -155,7 +174,7 @@
     },
     "033-D2-3": {
       "japanese": "「列車のIDスキャンのミス\n 私のせいなの」{NEW}\n「{CLOUD}のIDカード。\n 私の特別製にしたから……\n あんなことに」{NEW}\n「心をこめたつもりだったんだけどね。\n 失敗しちゃった」",
-      "baseline": "「열차 ID 스캔이 어긋난 건\n 내 탓이야」{NEW}\n「{CLOUD}의 ID 카드를\n 특별히 만든 게……\n 문제였어」{NEW}\n「마음을 담아서 만들었는데,\n 잘못되고 말았네」",
+      "baseline": "「열차의 ID 스캔이 어긋난 건\n 내 탓이야」{NEW}\n「{CLOUD}의 ID 카드를\n 내가 특별히 만들어서……\n 그런 일이 생겼어」{NEW}\n「마음을 담아 만든 건데 말이지.\n 결국 실패하고 말았네」",
       "seed": {
         "field": "4SBWY_3.DAT",
         "discs": [
@@ -166,18 +185,54 @@
         "japanese_hex": "DD FA 87 FB 52 7B BC B7 58 4C 9E 98 7B 7E 58 E7 3F FC B5 7B 5B 6D 73 7B DE E8 DD EA 7B BC B7 4A D0 26 3E E7 3F FC B5 7B FB B0 FC 89 FD 89 75 57 5F 4B 87 D2 D2 E7 3F 6B 99 73 53 67 75 DE E8 DD FC 11 9B 53 83 5F 63 85 89 1F 9D 5F 99 1F 51 27 79 3E E7 3F FC 60 FC 61 57 61 9F 9D 5F DE",
         "patched_hex": "DD FB 9C FC 13 7B E4 FB 2E B7 58 FC 42 E4 78 FC 75 31 E7 3F 28 E4 4D 60 8E 7F DE E8 DD EA 7B E4 FB 2E B7 A0 02 3E E7 3F 6F 13 E4 FC 6C 06 A5 1B E4 97 FB C6 01 70 D2 D2 E7 3F 24 51 E4 90 8E D2 DE E8 DD 5A 8C 8B E4 FA 68 7A E4 59 4B 81 9B 59 E4 5B 7F 3E E7 3F 78 FC 75 01 64 FA A7 2E DE",
         "rewrite_runs": [
-          "「열차 ID 스캔이 어긋난 건",
+          "「열차의 ID 스캔이 어긋난 건",
           " 내 탓이야」",
           "「",
           "의 ID 카드를",
-          " 특별히 만든 게……",
-          " 문제였어」",
-          "「마음을 담아서 만들었는데,",
-          " 잘못되고 말았네」"
+          " 내가 특별히 만들어서……",
+          " 그런 일이 생겼어」",
+          "「마음을 담아 만든 건데 말이지.",
+          " 결국 실패하고 말았네」"
         ],
         "preserve_latin": [
           "ID",
           "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1068,
+            "id": 1,
+            "before": [
+              71,
+              10,
+              231,
+              57
+            ],
+            "after": [
+              238,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1068,
+            "id": 1,
+            "before": [
+              71,
+              10,
+              231,
+              57
+            ],
+            "after": [
+              238,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -208,7 +263,7 @@
     },
     "001-D1": {
       "japanese": "4番街プレート内部",
-      "baseline": "4번가 플레이트 내부 ",
+      "baseline": "4번가 플레이트 내부",
       "seed": {
         "field": "4SBWY_3.DAT",
         "string_id": 1,
@@ -216,7 +271,10 @@
           1
         ],
         "japanese_hex": "37 FC 05 FC 06 2D 8C D0 66 FB AD FB 18",
-        "patched_hex": "37 B1 13 E4 7D DC 6C 66 E4 6F 69 E4"
+        "patched_hex": "37 B1 13 E4 7D DC 6C 66 E4 6F 69 E4",
+        "rewrite_runs": [
+          "4번가 플레이트 내부"
+        ]
       },
       "parts": [
         "",
@@ -224,7 +282,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029-D1": {
@@ -237,7 +295,11 @@
           1
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 13 83 99 73 55 6D DE",
-        "patched_hex": "56 B0 E7 DD 62 8D 01 DE"
+        "patched_hex": "56 B0 E7 DD 62 8D 01 DE",
+        "rewrite_runs": [
+          "제시",
+          "「미안해」"
+        ]
       },
       "parts": [
         "",
@@ -247,12 +309,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "4番街プレート内部",
-      "baseline": "4적가 알레로트 내부",
+      "baseline": "4번가 플레이트 내부",
       "seed": {
         "field": "4SBWY_3.DAT",
         "string_id": 1,
@@ -261,7 +323,10 @@
           3
         ],
         "japanese_hex": "37 FC 05 FC 06 2D 8C D0 66 FB AD FB 18",
-        "patched_hex": "37 65 13 E4 E1 DC 8E 66 E4 6F 69"
+        "patched_hex": "37 65 13 E4 E1 DC 8E 66 E4 6F 69",
+        "rewrite_runs": [
+          "4번가 플레이트 내부"
+        ]
       },
       "parts": [
         "",
@@ -269,12 +334,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029-D2-3": {
       "japanese": "ジェシー\n「ごめんなさい」",
-      "baseline": "르시\n「미안해」",
+      "baseline": "제시\n「미안해」",
       "seed": {
         "field": "4SBWY_3.DAT",
         "string_id": 29,
@@ -283,7 +348,11 @@
           3
         ],
         "japanese_hex": "16 AA 56 D0 E7 DD 13 83 99 73 55 6D DE",
-        "patched_hex": "97 B0 E7 DD 62 8D 01 DE"
+        "patched_hex": "97 B0 E7 DD 62 8D 01 DE",
+        "rewrite_runs": [
+          "제시",
+          "「미안해」"
+        ]
       },
       "parts": [
         "",
@@ -293,7 +362,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

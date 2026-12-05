@@ -4,7 +4,7 @@
   "rows": {
     "001": {
       "japanese": "「アイヨ、らっしゃい!」{NEW}\n「鉄は熱いうちに打てってな!\n できたてのキレモノが\n そろってるぜ!」",
-      "baseline": "「여어,어서 와!」{NEW}\n「철은 뜨거울 때에 쳐야겠지!\n 갓 만든 물건들이\n 잔뜩 있다구!」",
+      "baseline": "「여어, 어서 와!」{NEW}\n「쇠는 달궜을 때 두드리라잖아!\n 갓 벼려 낸 날카로운 무기들이\n 잔뜩 있다고!」",
       "seed": {
         "field": "UTA_WA.DAT",
         "string_id": 1,
@@ -14,7 +14,66 @@
           3
         ],
         "japanese_hex": "DD 6A 6C 94 3D 87 9D 57 9F 6D AE DE E8 DD FA 0C 41 FC 4A 6D 69 61 75 FA 48 65 9D 65 73 AE E7 3F 25 4D 5F 65 7B 4C 8C 84 7A 0B E7 3F 5D 8F 9D 65 8B 1B AE DE",
-        "patched_hex": "DD 82 09 3D 09 54 E4 84 AE DE E8 DD FC 23 8A E4 FD 48 18 FB B3 E4 4D 6E E4 FC 27 7F 1D 9B AE E7 3F FA 04 E4 5C 4A E4 FB 10 19 4B 6C E7 3F FB C7 FA 90 E4 91 79 22 AE DE"
+        "patched_hex": "DD 82 09 3D 09 54 E4 84 AE DE E8 DD FC 23 8A E4 FD 48 18 FB B3 E4 4D 6E E4 FC 27 7F 1D 9B AE E7 3F FA 04 E4 5C 4A E4 FB 10 19 4B 6C E7 3F FB C7 FA 90 E4 91 79 22 AE DE",
+        "rewrite_runs": [
+          "「여어, 어서 와!」",
+          "「쇠는 달궜을 때 두드리라잖아!",
+          " 갓 벼려 낸 날카로운 무기들이",
+          " 잔뜩 있다고!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 885,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              178,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 885,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              178,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 885,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              178,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -28,12 +87,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「アイヨ、らっしゃい!」{NEW}\n「あんたらもまだ\n あきらめてないクチかい?」{NEW}\n「うれしいねえ!\n さあ、買った買った!」",
-      "baseline": "「여어,어서 와!」{NEW}\n「당신들도 아직\n 포기하지 않은 거야?」{NEW}\n「기쁘구만!\n 자,사둬 사둬!」",
+      "baseline": "「여어, 어서 와!」{NEW}\n「자네들도 아직\n 포기하지 않은 모양이군?」{NEW}\n「반갑구먼!\n 자, 골라 골라!」",
       "seed": {
         "field": "UTA_WA.DAT",
         "string_id": 2,
@@ -43,7 +102,67 @@
           3
         ],
         "japanese_hex": "DD 6A 6C 94 3D 87 9D 57 9F 6D AE DE E8 DD 6B 99 5F 87 85 7D 1F E7 3F 6B 4D 87 83 65 73 6D 4E 60 4B 6D AF DE E8 DD 69 8D 57 6D 79 6F AE E7 3F 55 6B 3D FD 45 9D 5F FD 45 9D 5F AE DE",
-        "patched_hex": "DD 82 09 3D 09 54 E4 84 AE DE E8 DD 00 77 4B 45 E4 7A 9C E7 3F 48 71 A5 9B E4 7C 8A E4 18 7F AF DE E8 DD 71 FD 67 22 5C AE E7 3F 92 3D 6D FA 7B E4 6D FA 7B AE DE"
+        "patched_hex": "DD 82 09 3D 09 54 E4 84 AE DE E8 DD 00 77 4B 45 E4 7A 9C E7 3F 48 71 A5 9B E4 7C 8A E4 18 7F AF DE E8 DD 71 FD 67 22 5C AE E7 3F 92 3D 6D FA 7B E4 6D FA 7B AE DE",
+        "rewrite_runs": [
+          "「여어, 어서 와!」",
+          "「자네들도 아직",
+          " 포기하지 않은 모양이군?」",
+          "「반갑구먼!",
+          " 자, 골라 골라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 900,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              167,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 900,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              167,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 900,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              167,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -59,12 +178,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「やあ。こないだは悪かったな。\n じつは{YUFFIE}ちゃんに\n アンタらに売るの、止められててさ」{NEW}\n「でももう解決したんだよな?\n さあ、買った買った!」",
-      "baseline": "「여어.지난번은 미안했어.\n 실은 {YUFFIE}에게 당신들한테\n 파는 걸 금지당하고 있었어」{NEW}\n「하지만 이젠 해결된 거지?\n 자,사둬 사둬!」",
+      "baseline": "「여어. 지난번에는 미안했네.\n 사실은, {YUFFIE} 양이\n 자네들한테는 팔지 말라고 해서 말이야」{NEW}\n「그런데 이제 해결된 거지?\n 자, 골라 골라!」",
       "seed": {
         "field": "UTA_WA.DAT",
         "string_id": 4,
@@ -74,7 +193,68 @@
           3
         ],
         "japanese_hex": "DD 91 6B 3E 53 73 6D 1F 41 FC 8F 4B 9D 5F 73 3E E7 3F 17 63 41 EF 61 9F 99 75 E7 3F 6A 98 5E 87 75 FC A1 8B 7B 3D FA 54 83 87 8D 65 65 55 DE E8 DD 25 85 85 69 FC 35 FA 7F 57 5F 99 1F 95 73 AF E7 3F 55 6B 3D FD 45 9D 5F FD 45 9D 5F AE DE",
-        "patched_hex": "DD 82 09 3E 9B 29 B1 8A E4 62 8D 0E 09 3E E7 3F 78 8A E4 EF 6E 1B E4 00 77 4B A6 A3 E7 3F 08 31 E4 1A E4 25 9B 00 A5 1E E4 91 81 09 DE E8 DD A5 9B 5C E4 6C FB D6 E4 01 FA 13 FB 8B E4 18 9B AF E7 3F 92 3D 6D FA 7B E4 6D FA 7B AE DE"
+        "patched_hex": "DD 82 09 3E 9B 29 B1 8A E4 62 8D 0E 09 3E E7 3F 78 8A E4 EF 6E 1B E4 00 77 4B A6 A3 E7 3F 08 31 E4 1A E4 25 9B 00 A5 1E E4 91 81 09 DE E8 DD A5 9B 5C E4 6C FB D6 E4 01 FA 13 FB 8B E4 18 9B AF E7 3F 92 3D 6D FA 7B E4 6D FA 7B AE DE",
+        "rewrite_runs": [
+          "「여어. 지난번에는 미안했네.",
+          " 사실은, ",
+          " 양이",
+          " 자네들한테는 팔지 말라고 해서 말이야」",
+          "「그런데 이제 해결된 거지?",
+          " 자, 골라 골라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1016,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              204,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1016,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              204,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1016,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              204,
+              57
+            ],
+            "after": [
+              248,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -92,12 +272,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「ここは、あきらめない人間による\n あきらめない人間のための武器屋!\n さあ、見てってくれ!」",
-      "baseline": "「여기는,포기하지 않는 사람에 의한\n 포기하지 않는 사람을 위한 무기점!\n 자,사둬 사둬!」",
+      "baseline": "「여기는, 포기하지 않는 사람이 만드는\n 포기하지 않는 사람을 위한 무기점!\n 자, 둘러보고 가게!」",
       "seed": {
         "field": "UTA_WA.DAT",
         "string_id": 5,
@@ -107,7 +287,65 @@
           3
         ],
         "japanese_hex": "DD 53 53 41 3D 6B 4D 87 83 73 6D FB 91 FB 1D 75 95 8B E7 3F 6B 4D 87 83 73 6D FB 91 FB 1D 7B 5F 83 7B FA 34 FA 67 FB 0F AE E7 3F 55 6B 3D FB CF 65 9D 65 4F 8D AE DE",
-        "patched_hex": "DD 82 71 31 3D 48 71 A5 9B E4 7C 31 E4 6D A1 6E E4 7B A6 E7 3F 48 71 A5 9B E4 7C 31 E4 6D A1 8B E4 6A A6 E4 80 71 FB D3 AE E7 3F 92 3D 6D FA 7B E4 6D FA 7B AE DE"
+        "patched_hex": "DD 82 71 31 3D 48 71 A5 9B E4 7C 31 E4 6D A1 6E E4 7B A6 E7 3F 48 71 A5 9B E4 7C 31 E4 6D A1 8B E4 6A A6 E4 80 71 FB D3 AE E7 3F 92 3D 6D FA 7B E4 6D FA 7B AE DE",
+        "rewrite_runs": [
+          "「여기는, 포기하지 않는 사람이 만드는",
+          " 포기하지 않는 사람을 위한 무기점!",
+          " 자, 둘러보고 가게!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 995,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              209,
+              57
+            ],
+            "after": [
+              229,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 995,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              218,
+              57
+            ],
+            "after": [
+              229,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 995,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              218,
+              57
+            ],
+            "after": [
+              229,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -119,12 +357,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「すまないね。\n じつのところ……\n いや、なんでもない。\n また今度きてくれよ」",
-      "baseline": "「미안하구만.\n 실은……\n 아니,아무것도 아냐.\n 다음에 또 와줘」",
+      "baseline": "「미안하네.\n 사실은……\n 아니, 아무것도 아니야.\n 다음에 다시 와 주게」",
       "seed": {
         "field": "UTA_WA.DAT",
         "string_id": 6,
@@ -134,7 +372,66 @@
           3
         ],
         "japanese_hex": "DD 59 7D 73 6D 79 3E E7 3F 17 63 7B 67 53 8F D2 D2 E7 3F 6D 91 3D 73 99 25 85 73 6D 3E E7 3F 7D 5F FB 92 FE 8A 4D 65 4F 8D 95 DE",
-        "patched_hex": "DD 62 8D A5 22 5C 3E E7 3F 78 8A D2 D2 E7 3F 7A 32 3D 7A 80 1F 45 E4 7A FB 3A 3E E7 3F 79 8C 6E E4 FA 8E E4 84 FC 02 DE"
+        "patched_hex": "DD 62 8D A5 22 5C 3E E7 3F 78 8A D2 D2 E7 3F 7A 32 3D 7A 80 1F 45 E4 7A FB 3A 3E E7 3F 79 8C 6E E4 FA 8E E4 84 FC 02 DE",
+        "rewrite_runs": [
+          "「미안하네.",
+          " 사실은……",
+          " 아니, 아무것도 아니야.",
+          " 다음에 다시 와 주게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 854,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              146,
+              73
+            ],
+            "after": [
+              163,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 854,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              146,
+              73
+            ],
+            "after": [
+              163,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 854,
+            "id": 2,
+            "before": [
+              90,
+              10,
+              146,
+              73
+            ],
+            "after": [
+              163,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -148,8 +445,188 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "003-D1": {
+      "japanese": "「すまないが、ウチの商品\n いまみんな売りきれなんだ」{NEW}\n「ここにあるの?\n あ、いや、これは……」{NEW}\n「そう、見本!見本なんだ。\n わるいな、また後できてくれよ」",
+      "baseline": "「미안하지만, 우리 상품은\n 지금 모두 품절이야」{NEW}\n「여기 있는 거?\n 아, 아니, 이건……」{NEW}\n「그래, 견본! 견본이야.\n 미안하네, 나중에 다시 와 주게」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTA_WA.DAT",
+        "string_id": 3,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 59 7D 73 6D 0B 3D 68 60 7B FB 10 FB 11 E7 3F 6D 7D 7F 99 73 FC A1 89 4D 8D 73 99 1F DE E8 DD 53 53 75 6B 8B 7B AF E7 3F 6B 3D 6D 91 3D 53 8D 41 D2 D2 DE E8 DD 5D 69 3D FB CF FB AA AE FB CF FB AA 73 99 1F 3E E7 3F 97 8B 6D 73 3D 7D 5F FA 88 25 4D 65 4F 8D 95 DE",
+        "patched_hex": "DD 62 8D A5 9B 5C 3D 5E 4A E4 0A FC 85 4B 6C E7 3F FC 9B FB CE E4 FC 85 FB D2 6C 7F DE E8 DD 82 71 6E E4 91 31 E4 18 AF E7 3F 7A 3D 7A 32 3D 6C 19 D2 D2 DE E8 DD 24 4F 3D FA 12 FB 31 AE E4 FA 12 FB 31 6C 7F 3E E7 3F 62 8D A5 22 5C 3D 79 8C 6E E4 FA 8E E4 84 E4 FC 02 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「미안하지만, 우리 상품은",
+          " 지금 모두 품절이야」",
+          "「여기 있는 거?",
+          " 아, 아니, 이건……」",
+          "「그래, 견본! 견본이야.",
+          " 미안하네, 나중에 다시 와 주게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1031,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              188,
+              41
+            ],
+            "after": [
+              208,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D2": {
+      "japanese": "「すまないが、ウチの商品\n いまみんな売りきれなんだ」{NEW}\n「ここにあるの?\n あ、いや、これは……」{NEW}\n「そう、見本!見本なんだ。\n わるいな、また後できてくれよ」",
+      "baseline": "「미안하지만, 우리 상품은\n 지금 모두 품절이야」{NEW}\n「여기 있는 거?\n 아, 아니, 이건……」{NEW}\n「그래, 견본! 견본이야.\n 미안하네, 나중에 다시 와 주게」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTA_WA.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 59 7D 73 6D 0B 3D 68 60 7B FB 10 FB 11 E7 3F 6D 7D 7F 99 73 FC A1 89 4D 8D 73 99 1F DE E8 DD 53 53 75 6B 8B 7B AF E7 3F 6B 3D 6D 91 3D 53 8D 41 D2 D2 DE E8 DD 5D 69 3D FB CF FB AA AE FB CF FB AA 73 99 1F 3E E7 3F 97 8B 6D 73 3D 7D 5F FA 88 25 4D 65 4F 8D 95 DE",
+        "patched_hex": "DD 62 8D A5 9B 5C 3D 5E 4A E4 0A FC 85 4B 6C E7 3F FC 9B FB CE E4 FC 85 FB D2 6C 7F DE E8 DD 82 71 6E E4 91 31 E4 18 AF E7 3F 7A 3D 7A 32 3D 6C 19 D2 D2 DE E8 DD 24 4F 3D FA 12 FB 31 AE E4 FA 12 FB 31 6C 7F 3E E7 3F 62 8D A5 22 5C 3D 79 8C 6E E4 FA 8E E4 84 E4 FC 02 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「미안하지만, 우리 상품은",
+          " 지금 모두 품절이야」",
+          "「여기 있는 거?",
+          " 아, 아니, 이건……」",
+          "「그래, 견본! 견본이야.",
+          " 미안하네, 나중에 다시 와 주게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1031,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              188,
+              41
+            ],
+            "after": [
+              208,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "「すまないが、ウチの商品\n いまみんな売りきれなんだ」{NEW}\n「ここにあるの?\n あ、いや、これは……」{NEW}\n「そう、見本!見本なんだ。\n わるいな、また後できてくれよ」",
+      "baseline": "「미안하지만, 우리 상품은\n 지금 모두 품절이야」{NEW}\n「여기 있는 거?\n 아, 아니, 이건……」{NEW}\n「그래, 견본! 견본이야.\n 미안하네, 나중에 다시 와 주게」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTA_WA.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 59 7D 73 6D 0B 3D 68 60 7B FB 10 FB 11 E7 3F 6D 7D 7F 99 73 FC A1 89 4D 8D 73 99 1F DE E8 DD 53 53 75 6B 8B 7B AF E7 3F 6B 3D 6D 91 3D 53 8D 41 D2 D2 DE E8 DD 5D 69 3D FB CF FB AA AE FB CF FB AA 73 99 1F 3E E7 3F 97 8B 6D 73 3D 7D 5F FA 88 25 4D 65 4F 8D 95 DE",
+        "patched_hex": "DD 62 8D A5 9B 5C 3D 5E 4A E4 0A FC 85 4B 6C E7 3F FC 9B FB CE E4 FC 85 FB D2 6C 7F DE E8 DD 82 71 6E E4 91 31 E4 18 AF E7 3F 7A 3D 7A 32 3D 6C 19 D2 D2 DE E8 DD 24 4F 3D FA 12 FB 31 AE E4 FA 12 FB 31 6C 7F 3E E7 3F 62 8D A5 22 5C 3D 79 8C 6E E4 FA 8E E4 84 E4 FC 02 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「미안하지만, 우리 상품은",
+          " 지금 모두 품절이야」",
+          "「여기 있는 거?",
+          " 아, 아니, 이건……」",
+          "「그래, 견본! 견본이야.",
+          " 미안하네, 나중에 다시 와 주게」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1031,
+            "id": 2,
+            "before": [
+              60,
+              16,
+              188,
+              41
+            ],
+            "after": [
+              208,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

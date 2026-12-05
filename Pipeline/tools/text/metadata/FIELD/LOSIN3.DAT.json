@@ -4,7 +4,7 @@
   "rows": {
     "002": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 2,
@@ -14,7 +14,67 @@
           3
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
+          "를 선택하면",
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1095,
+            "id": 0,
+            "before": [
+              60,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1095,
+            "id": 0,
+            "before": [
+              60,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1095,
+            "id": 0,
+            "before": [
+              60,
+              10,
+              200,
+              57
+            ],
+            "after": [
+              211,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -30,7 +90,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
@@ -45,7 +105,10 @@
           3
         ],
         "japanese_hex": "B0 7C 16 9C 4E 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 B2 9C E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 B2 9C E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『매직 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -53,7 +116,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
@@ -68,7 +131,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 68 9C DE",
-        "patched_hex": "EA E7 DD D2 D2 FB BC DE"
+        "patched_hex": "EA E7 DD D2 D2 FB BC DE",
+        "rewrite_runs": [
+          "「……윽」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -76,7 +142,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -91,7 +157,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 FB 2E FB 2F FB 30 7B FC 58 FC 59 AF DE",
-        "patched_hex": "EA E7 DD D2 D2 1E 42 CC 7B E4 FB 90 09 AF DE"
+        "patched_hex": "EA E7 DD D2 D2 1E 42 CC 7B E4 FB 90 09 AF DE",
+        "rewrite_runs": [
+          "「……고대종의 언어?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -99,12 +168,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{CLOUD}\n「……ダメだ。\n おれには、わからない」",
-      "baseline": "{CLOUD}\n「……안 돼.\n 나에겐,알 수 없어」",
+      "baseline": "{CLOUD}\n「……안 돼.\n 나는, 알아들을 수 없어」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 14,
@@ -114,7 +183,115 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 1E 82 1F 3E E7 3F 71 8D 75 41 3D 97 4B 87 73 6D DE",
-        "patched_hex": "EA E7 DD D2 D2 8D E4 FC 7E 3E E7 3F 28 6E FC BF 3D E1 E4 BB E4 30 09 DE"
+        "patched_hex": "EA E7 DD D2 D2 8D E4 FC 7E 3E E7 3F 28 6E FC BF 3D E1 E4 BB E4 30 09 DE",
+        "rewrite_runs": [
+          "「……안 돼.",
+          " 나는, 알아들을 수 없어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1238,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              146,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1238,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              146,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1238,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              146,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1287,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              146,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1287,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              146,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1287,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              146,
+              57
+            ],
+            "after": [
+              167,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -124,12 +301,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{CLOUD}\n「……ウッ、またか」",
-      "baseline": "{CLOUD}\n「……윽,또인가」",
+      "baseline": "{CLOUD}\n「……윽, 또인가」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 15,
@@ -139,7 +316,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 68 9C 3D 7D 5F 4B DE",
-        "patched_hex": "EA E7 DD D2 D2 FB BC 3D FA 8E 8F 13 DE"
+        "patched_hex": "EA E7 DD D2 D2 FB BC 3D FA 8E 8F 13 DE",
+        "rewrite_runs": [
+          "「……윽, 또인가」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -147,12 +327,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{CLOUD}\n「意識に流れこんでくる……\n ……古代種の言葉なのか?」",
-      "baseline": "{CLOUD}\n「의식에 흘러들어 온다……\n ……고대종의 언어인 건가?」",
+      "baseline": "{CLOUD}\n「의식 속으로 흘러들어 와……\n ……고대종의 언어인 건가?」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 16,
@@ -162,7 +342,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 81 FD 0C 75 FC A5 8D 53 99 25 4F 8B D2 D2 E7 3F D2 D2 FB 2E FB 2F FB 30 7B FC 58 FC 59 73 7B 4B AF DE",
-        "patched_hex": "EA E7 DD 7B FB 71 6E E4 FC B2 50 4B 09 E4 FB A4 79 D2 D2 E7 3F D2 D2 1E 42 CC 7B E4 FB 90 09 8F E4 19 13 AF DE"
+        "patched_hex": "EA E7 DD 7B FB 71 6E E4 FC B2 50 4B 09 E4 FB A4 79 D2 D2 E7 3F D2 D2 1E 42 CC 7B E4 FB 90 09 8F E4 19 13 AF DE",
+        "rewrite_runs": [
+          "「의식 속으로 흘러들어 와……",
+          " ……고대종의 언어인 건가?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -172,7 +356,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
@@ -187,7 +371,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 4C 9E 9C AE AF DE",
-        "patched_hex": "EC E7 DD FC 16 FB 84 AE AF DE"
+        "patched_hex": "EC E7 DD FC 16 FB 84 AE AF DE",
+        "rewrite_runs": [
+          "「꺄앗!?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -195,12 +382,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "{TIFA}\n「……古代種の意識?」",
-      "baseline": "{TIFA}\n「……고대종의 정신?」",
+      "baseline": "{TIFA}\n「……고대종의 의식?」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 18,
@@ -210,7 +397,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 FB 2E FB 2F FB 30 7B FC 81 FD 0C AF DE",
-        "patched_hex": "EC E7 DD D2 D2 1E 42 CC 7B E4 96 77 AF DE"
+        "patched_hex": "EC E7 DD D2 D2 1E 42 CC 7B E4 96 77 AF DE",
+        "rewrite_runs": [
+          "「……고대종의 의식?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -218,12 +408,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "{TIFA}\n「……ごめんなさい。\n ……私には……わからない」",
-      "baseline": "{TIFA}\n「……미안해.\n ……나에겐……알 수 없어」",
+      "baseline": "{TIFA}\n「……미안해.\n ……나는……알아들을 수 없어」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 19,
@@ -233,7 +423,115 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 13 83 99 73 55 6D 3E E7 3F D2 D2 FC B5 75 41 D2 D2 97 4B 87 73 6D DE",
-        "patched_hex": "EC E7 DD D2 D2 62 8D 01 3E E7 3F D2 D2 28 6E FC BF D2 D2 E1 E4 BB E4 30 09 DE"
+        "patched_hex": "EC E7 DD D2 D2 62 8D 01 3E E7 3F D2 D2 28 6E FC BF D2 D2 E1 E4 BB E4 30 09 DE",
+        "rewrite_runs": [
+          "「……미안해.",
+          " ……나는……알아들을 수 없어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1393,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              186,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1393,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              186,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1393,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              186,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1442,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              176,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1442,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              176,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1442,
+            "id": 0,
+            "before": [
+              28,
+              18,
+              176,
+              57
+            ],
+            "after": [
+              203,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -243,7 +541,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
@@ -258,7 +556,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 4C 9E 9C AE AF E7 3F 7D 5F AF DE",
-        "patched_hex": "EC E7 DD FC 16 FB 84 AE AF E7 3F FA 8E AF DE"
+        "patched_hex": "EC E7 DD FC 16 FB 84 AE AF E7 3F FA 8E AF DE",
+        "rewrite_runs": [
+          "「꺄앗!?",
+          " 또?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -268,12 +570,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "{TIFA}\n「頭に直接語りかけてくる……\n これは、古代種の意識?」",
-      "baseline": "{TIFA}\n「머릿속에 직접 이야기하고 있어……\n 이건,고대종의 정신?」",
+      "baseline": "{TIFA}\n「머릿속에 직접 말을 걸어 와……\n 이건, 고대종의 의식?」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 21,
@@ -283,7 +585,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD FB BC 75 FA 82 FD 8B FD 58 89 4B 51 65 4F 8B D2 D2 E7 3F 53 8D 41 3D FB 2E FB 2F FB 30 7B FC 81 FD 0C AF DE",
-        "patched_hex": "EC E7 DD FA CE FA C0 74 6E E4 9C FB D4 E4 6C 7F 71 A5 1E E4 91 09 D2 D2 E7 3F 6C 19 3D 1E 42 CC 7B E4 96 77 AF DE"
+        "patched_hex": "EC E7 DD FA CE FA C0 74 6E E4 9C FB D4 E4 6C 7F 71 A5 1E E4 91 09 D2 D2 E7 3F 6C 19 3D 1E 42 CC 7B E4 96 77 AF DE",
+        "rewrite_runs": [
+          "「머릿속에 직접 말을 걸어 와……",
+          " 이건, 고대종의 의식?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -293,7 +599,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -308,7 +614,10 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 71 97 9D AE DE",
-        "patched_hex": "F2 E7 DD 68 FB AA AE DE"
+        "patched_hex": "F2 E7 DD 68 FB AA AE DE",
+        "rewrite_runs": [
+          "「우왓!」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -316,12 +625,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "{CID}\n「古代種さんよぉ\n オレ様には、あんたが何言いたいのか\n さっぱりわかんねえぜ」",
-      "baseline": "{CID}\n「고대종 형씨,\n 이몸에겐,당신이 뭘 말하고 싶은지\n 완전히 알 수 없다고」",
+      "baseline": "{CID}\n「고대종 양반아\n 이 몸은, 당신이 무슨 말을 하고 싶은 건지\n 도통 모르겠다고」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 24,
@@ -331,7 +640,116 @@
           3
         ],
         "japanese_hex": "F2 E7 DD FB 2E FB 2F FB 30 55 99 95 AD E7 3F 70 8C FB 22 75 41 3D 6B 99 5F 0B FB 27 FC 58 6D 5F 6D 7B 4B E7 3F 55 9D 2A 89 97 4B 99 79 6F 1B DE",
-        "patched_hex": "F2 E7 DD 1E 42 CC E4 FC 9D FB 7E 3D E7 3F 6C FB 0C 6E FC BF 3D 00 77 6C E4 FB 12 E4 26 A5 1E E4 FA AF 8A 9B E7 3F FB A9 95 AD E4 E1 E4 BB E4 30 79 1E DE"
+        "patched_hex": "F2 E7 DD 1E 42 CC E4 FC 9D FB 7E 3D E7 3F 6C FB 0C 6E FC BF 3D 00 77 6C E4 FB 12 E4 26 A5 1E E4 FA AF 8A 9B E7 3F FB A9 95 AD E4 E1 E4 BB E4 30 79 1E DE",
+        "rewrite_runs": [
+          "「고대종 양반아",
+          " 이 몸은, 당신이 무슨 말을 하고 싶은 건지",
+          " 도통 모르겠다고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1548,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              217,
+              73
+            ],
+            "after": [
+              258,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1548,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              217,
+              73
+            ],
+            "after": [
+              258,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1548,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              217,
+              73
+            ],
+            "after": [
+              258,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1597,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              217,
+              73
+            ],
+            "after": [
+              258,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1597,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              217,
+              73
+            ],
+            "after": [
+              258,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1597,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              217,
+              73
+            ],
+            "after": [
+              258,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -343,12 +761,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "{CID}\n「うわっち!\n またかよ、おい」",
-      "baseline": "{CID}\n「우와왓!\n 또냐,어이」",
+      "baseline": "{CID}\n「으앗!\n 또냐, 어이」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 25,
@@ -358,7 +776,11 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 69 97 9D 61 AE E7 3F 7D 5F 4B 95 3D 71 6D DE",
-        "patched_hex": "F2 E7 DD 68 84 FB AA AE E7 3F FA 8E FB 3A 3D 09 6C DE"
+        "patched_hex": "F2 E7 DD 68 84 FB AA AE E7 3F FA 8E FB 3A 3D 09 6C DE",
+        "rewrite_runs": [
+          "「으앗!",
+          " 또냐, 어이」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -368,12 +790,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "{CID}\n「誰だ? オレ様の頭を\n のぞこうとするのは?\n まさか、古代種の意識が?」",
-      "baseline": "{CID}\n「누구냐? 이몸의 머릿속에\n 끼어드는 녀석은?\n 설마,고대종의 정신인가」",
+      "baseline": "{CID}\n「누구냐? 이 몸의 머릿속을\n 들여다보려는 놈은?\n 설마, 고대종의 의식이?」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 26,
@@ -383,7 +805,12 @@
           3
         ],
         "japanese_hex": "F2 E7 DD FB 94 1F AF 3F 70 8C FB 22 7B FB BC 9B E7 3F 7B 1D 53 69 67 59 8B 7B 41 AF E7 3F 7D 55 4B 3D FB 2E FB 2F FB 30 7B FC 81 FD 0C 0B AF DE",
-        "patched_hex": "F2 E7 DD FA 58 22 FB 3A AF E4 6C FB 0C 7B E4 FA CE FA C0 74 6E E7 3F FA 40 09 02 31 E4 2F 5B 8A AF E7 3F FB 51 5A 3D 1E 42 CC 7B E4 96 77 8F 13 DE"
+        "patched_hex": "F2 E7 DD FA 58 22 FB 3A AF E4 6C FB 0C 7B E4 FA CE FA C0 74 6E E7 3F FA 40 09 02 31 E4 2F 5B 8A AF E7 3F FB 51 5A 3D 1E 42 CC 7B E4 96 77 8F 13 DE",
+        "rewrite_runs": [
+          "「누구냐? 이 몸의 머릿속을",
+          " 들여다보려는 놈은?",
+          " 설마, 고대종의 의식이?」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -395,12 +822,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "075": {
       "japanese": "{CLOUD}\n「調べているヒマはない」",
-      "baseline": "{CLOUD}\n「조사하고 있을 시간은 없어」",
+      "baseline": "{CLOUD}\n「살펴볼 시간은 없어」",
       "seed": {
         "field": "LOSIN3.DAT",
         "string_id": 75,
@@ -410,7 +837,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FD 05 07 65 6D 8B 42 7C 41 73 6D DE",
-        "patched_hex": "EA E7 DD C4 6D A5 1E E4 91 8B E4 B0 15 8A E4 30 09 DE"
+        "patched_hex": "EA E7 DD C4 6D A5 1E E4 91 8B E4 B0 15 8A E4 30 09 DE",
+        "rewrite_runs": [
+          "「살펴볼 시간은 없어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -418,8 +848,86 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D1": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "LOSIN3.DAT",
+        "string_id": 0,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D2": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "LOSIN3.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "忘らるる都",
+      "baseline": "잊혀진 도시",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "LOSIN3.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "FC 08 87 8B 8B FC 09",
+        "patched_hex": "FB C5 FC 9A 9D E4 45 B0",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "잊혀진 도시"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

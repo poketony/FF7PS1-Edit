@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "なんでも屋",
-      "baseline": "뭐든지 하는 가게",
+      "baseline": "잡화점",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "73 99 25 85 FB 0F",
-        "patched_hex": "61 4A 9B E4 A5 31 E4 13 1B"
+        "patched_hex": "61 4A 9B E4 A5 31 E4 13 1B",
+        "rewrite_runs": [
+          "잡화점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「ど〜ぞ!\n おはいりくださ〜い」",
-      "baseline": "「네〜에!\n 어서 들어오세요〜」",
+      "baseline": "「어~서!\n 들어오세~요」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 1,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "DD 27 D1 1D AE E7 3F 71 41 6D 89 4F 1F 55 D1 6D DE",
-        "patched_hex": "DD AA D1 6E AE E7 3F 09 54 E4 4B 09 83 72 85 D1 DE"
+        "patched_hex": "DD AA D1 6E AE E7 3F 09 54 E4 4B 09 83 72 85 D1 DE",
+        "rewrite_runs": [
+          "「어~서!",
+          " 들어오세~요」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「いらっしゃいま〜せ!」",
-      "baseline": "「어서오세요〜!」",
+      "baseline": "「어서 오세~요!」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 2,
@@ -62,7 +69,10 @@
           3
         ],
         "japanese_hex": "DD 6D 87 9D 57 9F 6D 7D D1 5B AE DE",
-        "patched_hex": "DD 09 54 83 72 85 D1 AE DE"
+        "patched_hex": "DD 09 54 83 72 85 D1 AE DE",
+        "rewrite_runs": [
+          "「어서 오세~요!」"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +80,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「たくさん買っていってね」",
-      "baseline": "「많이 사가시길」",
+      "baseline": "「많이 사 가세요」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 4,
@@ -85,7 +95,10 @@
           3
         ],
         "japanese_hex": "DD 5F 4F 55 99 FD 45 9D 65 6D 9D 65 79 DE",
-        "patched_hex": "DD FA C3 6C E4 6D 13 B0 FA 31 DE"
+        "patched_hex": "DD FA C3 6C E4 6D 13 B0 FA 31 DE",
+        "rewrite_runs": [
+          "「많이 사 가세요」"
+        ]
       },
       "parts": [
         "",
@@ -93,12 +106,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「カウンターへどうぞ」",
-      "baseline": "「카운터로 부디」",
+      "baseline": "「카운터로 오세요」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 5,
@@ -108,7 +121,10 @@
           3
         ],
         "japanese_hex": "DD 4A 68 98 5E D0 47 27 69 1D DE",
-        "patched_hex": "DD A0 FC AE D9 8E E4 69 FA 97 DE"
+        "patched_hex": "DD A0 FC AE D9 8E E4 69 FA 97 DE",
+        "rewrite_runs": [
+          "「카운터로 오세요」"
+        ]
       },
       "parts": [
         "",
@@ -116,12 +132,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「ありがとうございました〜!」",
-      "baseline": "「감사합니다〜!」",
+      "baseline": "「감사합니다~!」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 6,
@@ -131,7 +147,10 @@
           3
         ],
         "japanese_hex": "DD 6B 89 0B 67 69 13 15 6D 7D 57 5F D1 AE DE",
-        "patched_hex": "DD FA 01 6D FC 8E 32 79 D1 AE DE"
+        "patched_hex": "DD FA 01 6D FC 8E 32 79 D1 AE DE",
+        "rewrite_runs": [
+          "「감사합니다~!」"
+        ]
       },
       "parts": [
         "",
@@ -139,12 +158,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「ジュノンにはお店が多いんでね」{NEW}\n「こうでもしないと……\n 商売に勝ち残っていけないんですよ」",
-      "baseline": "「쥬논은 가게가 많아서 말야」{NEW}\n「이러지 않으면……\n 장사에서 이길 수 없다구요」",
+      "baseline": "「주논에는 가게가 많거든요」{NEW}\n「이렇게라도 하지 않으면……\n 장사 경쟁에서 살아남을 수가 없어요」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 7,
@@ -154,7 +173,65 @@
           3
         ],
         "japanese_hex": "DD 16 A0 7A 98 75 41 71 FD 61 0B FC 27 6D 99 25 79 DE E8 DD 53 69 25 85 57 73 6D 67 D2 D2 E7 3F FB 10 FC A1 75 FC 31 61 FC B0 9D 65 6D 51 73 6D 99 25 59 95 DE",
-        "patched_hex": "DD FC 04 FE 08 8A E4 13 1B 13 E4 FA C3 7A 54 E4 26 7F DE E8 DD 6C 50 9B E4 7C 0B 59 D2 D2 E7 3F 93 6D 6E 54 E4 6C FA 31 E4 BB E4 30 79 22 85 DE"
+        "patched_hex": "DD FC 04 FE 08 8A E4 13 1B 13 E4 FA C3 7A 54 E4 26 7F DE E8 DD 6C 50 9B E4 7C 0B 59 D2 D2 E7 3F 93 6D 6E 54 E4 6C FA 31 E4 BB E4 30 79 22 85 DE",
+        "rewrite_runs": [
+          "「주논에는 가게가 많거든요」",
+          "「이렇게라도 하지 않으면……",
+          " 장사 경쟁에서 살아남을 수가 없어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1856,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              217,
+              41
+            ],
+            "after": [
+              235,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1856,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              217,
+              41
+            ],
+            "after": [
+              235,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1856,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              217,
+              41
+            ],
+            "after": [
+              235,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -166,12 +243,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「でも、店の売り上げよりも\n 女の子たちのバイト代のほうが\n 高いってのが悩みの種なんだなあ」",
-      "baseline": "「근데 장사수입 오르는 거보다\n 여자애들 알바비가\n 더 나오는게 고민이구만」",
+      "baseline": "「그런데, 가게 매출보다\n 아가씨들 아르바이트비가\n 더 많이 나가는 게 고민이라니까요」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 8,
@@ -181,7 +258,65 @@
           3
         ],
         "japanese_hex": "DD 25 85 3D FD 61 7B FC A1 89 FB 2B 11 95 89 85 E7 3F FA 9C 7B FB 0D 5F 61 7B 00 6C 66 FB 2F 7B 49 69 0B E7 3F FB 6B 6D 9D 65 7B 0B FD C7 7F 7B FB 30 73 99 1F 73 6B DE",
-        "patched_hex": "DD FA 2C 44 E4 93 6D BB FB C2 E4 83 97 31 E4 18 67 79 E7 3F 82 92 FB 87 4B E4 E1 A7 43 13 E7 3F 55 E4 28 83 31 1B E4 1E FB 15 6C 22 5C DE"
+        "patched_hex": "DD FA 2C 44 E4 93 6D BB FB C2 E4 83 97 31 E4 18 67 79 E7 3F 82 92 FB 87 4B E4 E1 A7 43 13 E7 3F 55 E4 28 83 31 1B E4 1E FB 15 6C 22 5C DE",
+        "rewrite_runs": [
+          "「그런데, 가게 매출보다",
+          " 아가씨들 아르바이트비가",
+          " 더 많이 나가는 게 고민이라니까요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1872,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              211,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1872,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              211,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1872,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              211,
+              57
+            ],
+            "after": [
+              223,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -193,12 +328,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「もうこの世の終わりだってんで\n 女の子たち、増やしてみたんだけど\n 失敗かなあ」{NEW}\n「ますます借金かさんじゃうなあ。\n なんとかふみたおしたいなあ。\n ウェポンだのみかなあ」",
-      "baseline": "「이제 이 세상도 끝이라서\n 여자애들을 더 늘려봤지만\n 실패인 건가」{NEW}\n「더욱 더 적자가 늘어나버렸어…\n 어떻게든 줄여야하는데…\n 웨폰에게 부탁해볼까…」",
+      "baseline": "「이제 세상도 끝이라길래\n 아가씨들을, 더 늘려 봤는데\n 실패였을까요」{NEW}\n「빚이 갈수록 늘어나네요.\n 어떻게든 떼먹고 싶은데 말이죠.\n 웨폰만 믿어야겠는데요」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 9,
@@ -208,7 +343,68 @@
           3
         ],
         "japanese_hex": "DD 85 69 53 7B FA 58 7B FB DA 97 89 1F 9D 65 99 25 E7 3F FA 9C 7B FB 0D 5F 61 3D FE 36 91 57 65 7F 5F 99 1F 51 27 E7 3F FC 60 FC 61 4B 73 6B DE E8 DD 7D 59 7D 59 FE 91 FA 99 4B 55 99 17 9F 69 73 6B 3E E7 3F 73 99 67 4B 45 7F 5F 71 57 5F 6D 73 6B 3E E7 3F 68 AA 31 98 1F 7B 7F 4B 73 6B DE",
-        "patched_hex": "DD 6C 56 E4 6C E4 72 0A 45 E4 FA 3F 6C A8 54 E7 3F 82 92 FB 87 4B 8B E4 55 E4 FA 5E 70 FD 53 9B 5C E7 3F 78 FC 75 8F E4 19 13 DE E8 DD 55 FB B2 E4 55 E4 65 92 13 E4 FA 5E 09 28 40 FA A7 09 D2 E7 3F 09 FA 8C 1B 4A E4 FB E5 82 7F A5 31 44 D2 E7 3F FB B9 FC 80 6E 1B E4 69 FC 56 01 FB 32 27 D2 DE"
+        "patched_hex": "DD 6C 56 E4 6C E4 72 0A 45 E4 FA 3F 6C A8 54 E7 3F 82 92 FB 87 4B 8B E4 55 E4 FA 5E 70 FD 53 9B 5C E7 3F 78 FC 75 8F E4 19 13 DE E8 DD 55 FB B2 E4 55 E4 65 92 13 E4 FA 5E 09 28 40 FA A7 09 D2 E7 3F 09 FA 8C 1B 4A E4 FB E5 82 7F A5 31 44 D2 E7 3F FB B9 FC 80 6E 1B E4 69 FC 56 01 FB 32 27 D2 DE",
+        "rewrite_runs": [
+          "「이제 세상도 끝이라길래",
+          " 아가씨들을, 더 늘려 봤는데",
+          " 실패였을까요」",
+          "「빚이 갈수록 늘어나네요.",
+          " 어떻게든 떼먹고 싶은데 말이죠.",
+          " 웨폰만 믿어야겠는데요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1831,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              205,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1831,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              205,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1831,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              205,
+              57
+            ],
+            "after": [
+              207,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -226,12 +422,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "「メテオもウェポンもわすれて\n こんなときこそ衝動買いなのよ!」",
-      "baseline": "「메테오도 웨폰도 잊고\n 이럴때야말로 충동구매예요!」",
+      "baseline": "「메테오도 웨폰도 잊고\n 이럴 때야말로 충동구매를 하는 거예요!」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 10,
@@ -241,7 +437,64 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 85 68 AA 31 98 85 97 59 8D 65 E7 3F 53 99 73 67 4D 53 5D FA 10 FA 44 FD 45 6D 73 7B 95 AE DE",
-        "patched_hex": "DD 5D A3 83 45 E4 FB B9 FC 80 45 E4 FB C5 1E E7 3F 6C FA 9C 4D 7F 26 8E E4 FC 32 FA 74 22 B2 FB A2 85 AE DE"
+        "patched_hex": "DD 5D A3 83 45 E4 FB B9 FC 80 45 E4 FB C5 1E E7 3F 6C FA 9C 4D 7F 26 8E E4 FC 32 FA 74 22 B2 FB A2 85 AE DE",
+        "rewrite_runs": [
+          "「메테오도 웨폰도 잊고",
+          " 이럴 때야말로 충동구매를 하는 거예요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1666,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              197,
+              41
+            ],
+            "after": [
+              255,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1666,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              197,
+              41
+            ],
+            "after": [
+              255,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1666,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              197,
+              41
+            ],
+            "after": [
+              255,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -251,12 +504,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「ピチピチの若い子にまじって\n 最後にひとはなさかせたいもんじゃ」",
-      "baseline": "「팔팔한 어린애들에게 둘러쌓여\n 마지막으로 화원을 꾸리고 싶다구」",
+      "baseline": "「팔팔한 젊은 애들 틈에 끼어서\n 마지막으로 한 번 꽃을 피워 보고 싶구먼」",
       "seed": {
         "field": "JUN_I2.DAT",
         "string_id": 11,
@@ -266,7 +519,64 @@
           3
         ],
         "japanese_hex": "DD 2B 60 2B 60 7B FD 0A 6D FB 0D 75 7D 17 9D 65 E7 3F FB 39 FA 88 75 43 67 41 73 55 4B 5B 5F 6D 85 99 17 9F DE",
-        "patched_hex": "DD FC 74 FC 74 A6 E4 09 0C FB 87 4B 6E 1B E4 FA 79 50 FE 63 82 E7 3F 5A 9B FA C2 0B 8E E4 AC 87 8B E4 FD 16 88 1E E4 FA AF 79 22 DE"
+        "patched_hex": "DD FC 74 FC 74 A6 E4 09 0C FB 87 4B 6E 1B E4 FA 79 50 FE 63 82 E7 3F 5A 9B FA C2 0B 8E E4 AC 87 8B E4 FD 16 88 1E E4 FA AF 79 22 DE",
+        "rewrite_runs": [
+          "「팔팔한 젊은 애들 틈에 끼어서",
+          " 마지막으로 한 번 꽃을 피워 보고 싶구먼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1743,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              221,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1743,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              221,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1743,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              221,
+              41
+            ],
+            "after": [
+              256,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -276,8 +586,95 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "003-D1": {
+      "japanese": "「うふ♥\n この笑顔はサービスにしとくわ」",
+      "baseline": "「후후♥\n 이 미소는 서비스로 드릴게요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUN_I2.DAT",
+        "string_id": 3,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 69 45 D9 E7 3F 53 7B FD 32 FC D0 41 54 D0 02 58 75 57 67 4F 97 DE",
+        "patched_hex": "DD 68 FC A9 FD CD E7 3F 6C E4 FB B5 8C 8A E4 54 43 58 8E E4 01 02 FA BD 1B 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「후후♥",
+          " 이 미소는 서비스로 드릴게요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D2": {
+      "japanese": "「うふ♥\n この笑顔はサービスにしとくわ」",
+      "baseline": "「후후♥\n 이 미소는 서비스로 드릴게요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUN_I2.DAT",
+        "string_id": 3,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 69 45 D9 E7 3F 53 7B FD 32 FC D0 41 54 D0 02 58 75 57 67 4F 97 DE",
+        "patched_hex": "DD 68 FC A9 FD CD E7 3F 6C E4 FB B5 8C 8A E4 54 43 58 8E E4 01 02 FA BD 1B 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「후후♥",
+          " 이 미소는 서비스로 드릴게요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "003-D3": {
+      "japanese": "「うふ♥\n この笑顔はサービスにしとくわ」",
+      "baseline": "「후후♥\n 이 미소는 서비스로 드릴게요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUN_I2.DAT",
+        "string_id": 3,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 69 45 D9 E7 3F 53 7B FD 32 FC D0 41 54 D0 02 58 75 57 67 4F 97 DE",
+        "patched_hex": "DD 68 FC A9 FD CD E7 3F 6C E4 FB B5 8C 8A E4 54 43 58 8E E4 01 02 FA BD 1B 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「후후♥",
+          " 이 미소는 서비스로 드릴게요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

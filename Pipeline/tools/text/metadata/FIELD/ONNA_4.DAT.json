@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "蜜蜂の館",
-      "baseline": "꿀벌관",
+      "baseline": "꿀벌의 집",
       "seed": {
         "field": "ONNA_4.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FB 06 FB 05 7B FB 07",
-        "patched_hex": "FA 3B FB 26 21"
+        "patched_hex": "FA 3B FB 26 21",
+        "rewrite_runs": [
+          "꿀벌의 집"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{CLOUD}\n「使用中のようだな」\n    聞き耳をたてる\n    のぞき見る",
-      "baseline": "{CLOUD}\n「사용중인 것 같군」\n    귀를 대본다\n    엿본다",
+      "baseline": "{CLOUD}\n「다른 손님이 있군」\n    귀를 기울인다\n    들여다본다",
       "seed": {
         "field": "ONNA_4.DAT",
         "string_id": 13,
@@ -37,7 +40,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 21 FC 8C FB 9F 7B 95 69 1F 73 DE E7 3F 3F 3F 3F FC 86 4D FD C1 9B 5F 65 8B E7 3F 3F 3F 3F 7B 1D 4D FB CF 8B",
-        "patched_hex": "EA E7 DD 6D FB B1 FA C4 8F E4 1F E4 17 23 DE E7 3F 3F 3F 3F FA 29 0D E4 42 FB 31 79 E7 3F 3F 3F 3F FD 83 FB 31 79"
+        "patched_hex": "EA E7 DD 6D FB B1 FA C4 8F E4 1F E4 17 23 DE E7 3F 3F 3F 3F FA 29 0D E4 42 FB 31 79 E7 3F 3F 3F 3F FD 83 FB 31 79",
+        "rewrite_runs": [
+          "「다른 손님이 있군」",
+          "    귀를 기울인다",
+          "    들여다본다"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -49,7 +57,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
@@ -64,7 +72,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 59 13 6D AE AE DE",
-        "patched_hex": "EA E7 DD D2 D2 FA 54 FA 94 23 AE AE DE"
+        "patched_hex": "EA E7 DD D2 D2 FA 54 FA 94 23 AE AE DE",
+        "rewrite_runs": [
+          "「……놀랍군!!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -72,12 +83,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「不適切な内容がふくまれているため\n 残念ながら、お見せできません」",
-      "baseline": "「부적절한 내용이 포함되어있으므로\n 유감이지만,보여줄 수 없습니다」",
+      "baseline": "「부적절한 내용이 들어 있어\n 아쉽지만 보여 드릴 수 없습니다」",
       "seed": {
         "field": "ONNA_4.DAT",
         "string_id": 15,
@@ -87,7 +98,11 @@
           3
         ],
         "japanese_hex": "DD FB 0C FE AE FB E4 73 FB AD FE 59 0B 45 4F 7D 8D 65 6D 8B 5F 83 E7 3F FC B0 FD B0 73 0B 87 3D 71 FB CF 5B 25 4D 7D 5B 99 DE",
-        "patched_hex": "DD 69 65 FB D2 A6 E4 6F FB B1 6C E4 48 E3 47 09 91 0B FB 13 8E E7 3F A9 FA 01 6C 9B 5C 3D 67 82 FB E5 E4 BB E4 30 FC 66 32 79 DE"
+        "patched_hex": "DD 69 65 FB D2 A6 E4 6F FB B1 6C E4 48 E3 47 09 91 0B FB 13 8E E7 3F A9 FA 01 6C 9B 5C 3D 67 82 FB E5 E4 BB E4 30 FC 66 32 79 DE",
+        "rewrite_runs": [
+          "「부적절한 내용이 들어 있어",
+          " 아쉽지만 보여 드릴 수 없습니다」"
+        ]
       },
       "parts": [
         "",
@@ -97,12 +112,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{CLOUD}\n「空いているようだな」\n    この部屋にするか\n    ふみとどまる",
-      "baseline": "{CLOUD}\n「비어있는 것 같군」\n    이 방으로 한다\n    머무른다",
+      "baseline": "{CLOUD}\n「빈방인 모양이군」\n    이 방으로 한다\n    일단 그만둔다",
       "seed": {
         "field": "ONNA_4.DAT",
         "string_id": 17,
@@ -112,7 +127,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA C7 6D 65 6D 8B 95 69 1F 73 DE E7 3F 3F 3F 3F 53 7B FB 18 FB 0F 75 59 8B 4B E7 3F 3F 3F 3F 45 7F 67 27 7D 8B",
-        "patched_hex": "EA E7 DD 43 09 91 31 E4 1F E4 17 23 DE E7 3F 3F 3F 3F 6C E4 FB 20 0B 8E E4 A6 79 E7 3F 3F 3F 3F FA CE 80 FA B9 79"
+        "patched_hex": "EA E7 DD 43 09 91 31 E4 1F E4 17 23 DE E7 3F 3F 3F 3F 6C E4 FB 20 0B 8E E4 A6 79 E7 3F 3F 3F 3F FA CE 80 FA B9 79",
+        "rewrite_runs": [
+          "「빈방인 모양이군」",
+          "    이 방으로 한다",
+          "    일단 그만둔다"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -124,7 +144,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
@@ -139,7 +159,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 53 7B FB 18 FB 0F 75 FA 7F 83 5F 95 DE",
-        "patched_hex": "EA E7 DD 6C E4 FB 20 0B 8E E4 A5 9B DE"
+        "patched_hex": "EA E7 DD 6C E4 FB 20 0B 8E E4 A5 9B DE",
+        "rewrite_runs": [
+          "「이 방으로 하지」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -147,12 +170,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "{CLOUD}\n「たのんだら、変えてくれるかな」\n    こっちの部屋がいい\n    ふみとどまる",
-      "baseline": "{CLOUD}\n「부탁하면 바꿔줄까」\n    이 방으로 한다\n    머무른다",
+      "baseline": "{CLOUD}\n「부탁하면 바꿔 주려나」\n    이쪽 방으로 바꾼다\n    일단 그만둔다",
       "seed": {
         "field": "ONNA_4.DAT",
         "string_id": 19,
@@ -162,7 +185,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5F 7B 99 1F 87 3D FA 7A 6F 65 4F 8D 8B 4B 73 DE E7 3F 3F 3F 3F 53 9D 61 7B FB 18 FB 0F 0B 6D 6D E7 3F 3F 3F 3F 45 7F 67 27 7D 8B",
-        "patched_hex": "EA E7 DD 69 FC 56 A5 59 E4 A7 FD 1A FB E5 27 DE E7 3F 3F 3F 3F 6C E4 FB 20 0B 8E E4 A6 79 E7 3F 3F 3F 3F FA CE 80 FA B9 79"
+        "patched_hex": "EA E7 DD 69 FC 56 A5 59 E4 A7 FD 1A FB E5 27 DE E7 3F 3F 3F 3F 6C E4 FB 20 0B 8E E4 A6 79 E7 3F 3F 3F 3F FA CE 80 FA B9 79",
+        "rewrite_runs": [
+          "「부탁하면 바꿔 주려나」",
+          "    이쪽 방으로 바꾼다",
+          "    일단 그만둔다"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -174,12 +202,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{CLOUD}\n「気が変わったんだが…\n ……チェンジだ」",
-      "baseline": "{CLOUD}\n「생각이 바뀌었다…\n ……체인지다」",
+      "baseline": "{CLOUD}\n「마음이 바뀌었어…\n ……방을 바꿔 줘」",
       "seed": {
         "field": "ONNA_4.DAT",
         "string_id": 20,
@@ -189,7 +217,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD FA 3A 0B FA 7A 97 9D 5F 99 1F 0B D2 E7 3F D2 D2 60 AA 98 16 1F DE",
-        "patched_hex": "EA E7 DD 2B 14 6C E4 A7 FD 1B 81 79 D2 E7 3F D2 D2 BD 8F 9B 79 DE"
+        "patched_hex": "EA E7 DD 2B 14 6C E4 A7 FD 1B 81 79 D2 E7 3F D2 D2 BD 8F 9B 79 DE",
+        "rewrite_runs": [
+          "「마음이 바뀌었어…",
+          " ……방을 바꿔 줘」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -199,8 +231,1388 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "001-D1": {
+      "japanese": "「ポッ……♥\n お客さん♥」{NEW}\n「4つのお部屋から\n 好きなコースを選んでね♥」{NEW}\n「空いてないお部屋は\n ダメなのよ♥」",
+      "baseline": "「발그레……♥\n 손님♥」{NEW}\n「방 네 개 중에서\n 마음에 드는 코스를 고르세요♥」{NEW}\n「손님이 있는 방은\n 안 돼요♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 1,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 31 9C D2 D2 D9 E7 3F 71 FD 17 55 99 D9 DE E8 DD 37 63 7B 71 FB 18 FB 0F 4B 87 E7 3F FC 94 4D 73 52 D0 58 9B FC 04 99 25 79 D9 DE E8 DD FA C7 6D 65 73 6D 71 FB 18 FB 0F 41 E7 3F 1E 82 73 7B 95 D9 DE",
+        "patched_hex": "DD FE 02 D2 D2 FD CD E7 3F FB 5A FA 63 FD CD DE E8 DD 37 FC C0 7B E4 FB 20 E4 FA C4 6E 54 E7 3F FC 01 6E 02 31 E4 9F 58 0D E4 1E 97 72 85 FD CD DE E8 DD 43 9B 7C 8A E4 FB 20 8A E7 3F 8D FC 7E 85 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「발그레……♥",
+          " 손님♥」",
+          "「방 네 개 중에서",
+          " 마음에 드는 코스를 고르세요♥」",
+          "「손님이 있는 방은",
+          " 안 돼요♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3909,
+            "id": 0,
+            "before": [
+              8,
+              170,
+              171,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D2": {
+      "japanese": "「ポッ……♥\n お客さん♥」{NEW}\n「4つのお部屋から\n 好きなコースを選んでね♥」{NEW}\n「空いてないお部屋は\n ダメなのよ♥」",
+      "baseline": "「발그레……♥\n 손님♥」{NEW}\n「방 네 개 중에서\n 마음에 드는 코스를 고르세요♥」{NEW}\n「손님이 있는 방은\n 안 돼요♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 1,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 31 9C D2 D2 D9 E7 3F 71 FD 17 55 99 D9 DE E8 DD 37 63 7B 71 FB 18 FB 0F 4B 87 E7 3F FC 94 4D 73 52 D0 58 9B FC 04 99 25 79 D9 DE E8 DD FA C7 6D 65 73 6D 71 FB 18 FB 0F 41 E7 3F 1E 82 73 7B 95 D9 DE",
+        "patched_hex": "DD FE 02 D2 D2 FD CD E7 3F FB 5A FA 63 FD CD DE E8 DD 37 FC C0 7B E4 FB 20 E4 FA C4 6E 54 E7 3F FC 01 6E 02 31 E4 9F 58 0D E4 1E 97 72 85 FD CD DE E8 DD 43 9B 7C 8A E4 FB 20 8A E7 3F 8D FC 7E 85 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「발그레……♥",
+          " 손님♥」",
+          "「방 네 개 중에서",
+          " 마음에 드는 코스를 고르세요♥」",
+          "「손님이 있는 방은",
+          " 안 돼요♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3909,
+            "id": 0,
+            "before": [
+              8,
+              170,
+              171,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "001-D3": {
+      "japanese": "「ポッ……♥\n お客さん♥」{NEW}\n「4つのお部屋から\n 好きなコースを選んでね♥」{NEW}\n「空いてないお部屋は\n ダメなのよ♥」",
+      "baseline": "「발그레……♥\n 손님♥」{NEW}\n「방 네 개 중에서\n 마음에 드는 코스를 고르세요♥」{NEW}\n「손님이 있는 방은\n 안 돼요♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 1,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 31 9C D2 D2 D9 E7 3F 71 FD 17 55 99 D9 DE E8 DD 37 63 7B 71 FB 18 FB 0F 4B 87 E7 3F FC 94 4D 73 52 D0 58 9B FC 04 99 25 79 D9 DE E8 DD FA C7 6D 65 73 6D 71 FB 18 FB 0F 41 E7 3F 1E 82 73 7B 95 D9 DE",
+        "patched_hex": "DD FE 02 D2 D2 FD CD E7 3F FB 5A FA 63 FD CD DE E8 DD 37 FC C0 7B E4 FB 20 E4 FA C4 6E 54 E7 3F FC 01 6E 02 31 E4 9F 58 0D E4 1E 97 72 85 FD CD DE E8 DD 43 9B 7C 8A E4 FB 20 8A E7 3F 8D FC 7E 85 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「발그레……♥",
+          " 손님♥」",
+          "「방 네 개 중에서",
+          " 마음에 드는 코스를 고르세요♥」",
+          "「손님이 있는 방은",
+          " 안 돼요♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3909,
+            "id": 0,
+            "before": [
+              8,
+              170,
+              171,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D1": {
+      "japanese": "「ポッ……♥\n お客さん♥」{NEW}\n「はやくっはやくっ♥」",
+      "baseline": "「발그레……♥\n 손님♥」{NEW}\n「얼른, 얼른요♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 31 9C D2 D2 D9 E7 3F 71 FD 17 55 99 D9 DE E8 DD 41 91 4F 9D 41 91 4F 9D D9 DE",
+        "patched_hex": "DD FE 02 D2 D2 FD CD E7 3F FB 5A FA 63 FD CD DE E8 DD FB 92 FA B9 FB 92 FA B9 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「발그레……♥",
+          " 손님♥」",
+          "「얼른, 얼른요♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "「ポッ……♥\n お客さん♥」{NEW}\n「はやくっはやくっ♥」",
+      "baseline": "「발그레……♥\n 손님♥」{NEW}\n「얼른, 얼른요♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 31 9C D2 D2 D9 E7 3F 71 FD 17 55 99 D9 DE E8 DD 41 91 4F 9D 41 91 4F 9D D9 DE",
+        "patched_hex": "DD FE 02 D2 D2 FD CD E7 3F FB 5A FA 63 FD CD DE E8 DD FB 92 FA B9 FB 92 FA B9 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「발그레……♥",
+          " 손님♥」",
+          "「얼른, 얼른요♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "「ポッ……♥\n お客さん♥」{NEW}\n「はやくっはやくっ♥」",
+      "baseline": "「발그레……♥\n 손님♥」{NEW}\n「얼른, 얼른요♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 31 9C D2 D2 D9 E7 3F 71 FD 17 55 99 D9 DE E8 DD 41 91 4F 9D 41 91 4F 9D D9 DE",
+        "patched_hex": "DD FE 02 D2 D2 FD CD E7 3F FB 5A FA 63 FD CD DE E8 DD FB 92 FA B9 FB 92 FA B9 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「발그레……♥",
+          " 손님♥」",
+          "「얼른, 얼른요♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "010-D1": {
+      "japanese": "「お部屋を選んでね♥\n (変なお客……。\n ま、いつものこと♥)」",
+      "baseline": "「방을 골라 주세요♥\n (별난 손님…….\n 뭐, 늘 있는 일이지만♥)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 10,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 71 FB 18 FB 0F 9B FC 04 99 25 79 D9 E7 3F DF FA 7A 73 71 FD 17 D2 D2 3E E7 3F 7D 3D 6D 63 85 7B 53 67 D9 E0 DE",
+        "patched_hex": "DD FB 20 8B E4 FA 1B A8 9A 72 85 FD CD E7 3F DF 6C 0A A6 E4 FB 5A FA 63 D2 D2 3E E7 3F 61 3D FA 5E E4 91 81 9B 5C FD CD FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「방을 골라 주세요♥",
+          " (별난 손님…….",
+          " 뭐, 늘 있는 일이지만♥)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3867,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              140,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "010-D2": {
+      "japanese": "「お部屋を選んでね♥\n (変なお客……。\n ま、いつものこと♥)」",
+      "baseline": "「방을 골라 주세요♥\n (별난 손님…….\n 뭐, 늘 있는 일이지만♥)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 10,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 71 FB 18 FB 0F 9B FC 04 99 25 79 D9 E7 3F DF FA 7A 73 71 FD 17 D2 D2 3E E7 3F 7D 3D 6D 63 85 7B 53 67 D9 E0 DE",
+        "patched_hex": "DD FB 20 8B E4 FA 1B A8 9A 72 85 FD CD E7 3F DF 6C 0A A6 E4 FB 5A FA 63 D2 D2 3E E7 3F 61 3D FA 5E E4 91 81 9B 5C FD CD FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「방을 골라 주세요♥",
+          " (별난 손님…….",
+          " 뭐, 늘 있는 일이지만♥)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3867,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              140,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "010-D3": {
+      "japanese": "「お部屋を選んでね♥\n (変なお客……。\n ま、いつものこと♥)」",
+      "baseline": "「방을 골라 주세요♥\n (별난 손님…….\n 뭐, 늘 있는 일이지만♥)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 10,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 71 FB 18 FB 0F 9B FC 04 99 25 79 D9 E7 3F DF FA 7A 73 71 FD 17 D2 D2 3E E7 3F 7D 3D 6D 63 85 7B 53 67 D9 E0 DE",
+        "patched_hex": "DD FB 20 8B E4 FA 1B A8 9A 72 85 FD CD E7 3F DF 6C 0A A6 E4 FB 5A FA 63 D2 D2 3E E7 3F 61 3D FA 5E E4 91 81 9B 5C FD CD FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「방을 골라 주세요♥",
+          " (별난 손님…….",
+          " 뭐, 늘 있는 일이지만♥)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3867,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              140,
+              57
+            ],
+            "after": [
+              174,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "「は〜い♥\n 決めたら、後はお部屋に入るだけよ♥」{NEW}\n「もう気持ちは変わらない?」\n    何度も言わせないでくれ\n    まだ決めかねているんだ",
+      "baseline": "「네~♥\n 정하셨으면 방에 들어가시면 돼요♥」{NEW}\n「이제 마음이 바뀌지는 않겠죠?」\n    같은 말을 다시 하게 하지 마\n    아직 못 정했어",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 41 D1 6D D9 E7 3F FA 7F 83 5F 87 3D FA 88 41 71 FB 18 FB 0F 75 FB 0A 8B 1F 51 95 D9 DE E8 DD 85 69 FA 3A FA 70 61 41 FA 7A 97 87 73 6D AF DE E7 3F 3F 3F 3F FB 27 FE 8A 85 FC 58 97 5B 73 6D 25 4F 8D E7 3F 3F 3F 3F 7D 1F FA 7F 83 4B 79 65 6D 8B 99 1F",
+        "patched_hex": "DD AA 6E D1 FD CD E4 96 0E 0B 59 3D 2A 8A E4 19 E7 3F 4B 09 13 31 1F E4 FD 66 6C 6E 85 FD CD DE E8 DD 55 31 E4 A7 FD 16 B0 9B E4 7C 0B 78 19 13 85 AF DE E7 3F 3F 3F 3F FC C4 B1 8B E4 26 A5 1B E4 A5 9B 5A E7 3F 3F 3F 3F 7A 9C E4 FA 13 96 8B E4 FB 0D 0E 09",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「네~♥",
+          " 정하셨으면 방에 들어가시면 돼요♥」",
+          "「이제 마음이 바뀌지는 않겠죠?」",
+          "    같은 말을 다시 하게 하지 마",
+          "    아직 못 정했어"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D2": {
+      "japanese": "「は〜い♥\n 決めたら、後はお部屋に入るだけよ♥」{NEW}\n「もう気持ちは変わらない?」\n    何度も言わせないでくれ\n    まだ決めかねているんだ",
+      "baseline": "「네~♥\n 정하셨으면 방에 들어가시면 돼요♥」{NEW}\n「이제 마음이 바뀌지는 않겠죠?」\n    같은 말을 다시 하게 하지 마\n    아직 못 정했어",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 21,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 41 D1 6D D9 E7 3F FA 7F 83 5F 87 3D FA 88 41 71 FB 18 FB 0F 75 FB 0A 8B 1F 51 95 D9 DE E8 DD 85 69 FA 3A FA 70 61 41 FA 7A 97 87 73 6D AF DE E7 3F 3F 3F 3F FB 27 FE 8A 85 FC 58 97 5B 73 6D 25 4F 8D E7 3F 3F 3F 3F 7D 1F FA 7F 83 4B 79 65 6D 8B 99 1F",
+        "patched_hex": "DD AA 6E D1 FD CD E4 96 0E 0B 59 3D 2A 8A E4 19 E7 3F 4B 09 13 31 1F E4 FD 66 6C 6E 85 FD CD DE E8 DD 55 31 E4 A7 FD 16 B0 9B E4 7C 0B 78 19 13 85 AF DE E7 3F 3F 3F 3F FC C4 B1 8B E4 26 A5 1B E4 A5 9B 5A E7 3F 3F 3F 3F 7A 9C E4 FA 13 96 8B E4 FB 0D 0E 09",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「네~♥",
+          " 정하셨으면 방에 들어가시면 돼요♥」",
+          "「이제 마음이 바뀌지는 않겠죠?」",
+          "    같은 말을 다시 하게 하지 마",
+          "    아직 못 정했어"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D3": {
+      "japanese": "「は〜い♥\n 決めたら、後はお部屋に入るだけよ♥」{NEW}\n「もう気持ちは変わらない?」\n    何度も言わせないでくれ\n    まだ決めかねているんだ",
+      "baseline": "「네~♥\n 정하셨으면 방에 들어가시면 돼요♥」{NEW}\n「이제 마음이 바뀌지는 않겠죠?」\n    같은 말을 다시 하게 하지 마\n    아직 못 정했어",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 21,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 41 D1 6D D9 E7 3F FA 7F 83 5F 87 3D FA 88 41 71 FB 18 FB 0F 75 FB 0A 8B 1F 51 95 D9 DE E8 DD 85 69 FA 3A FA 70 61 41 FA 7A 97 87 73 6D AF DE E7 3F 3F 3F 3F FB 27 FE 8A 85 FC 58 97 5B 73 6D 25 4F 8D E7 3F 3F 3F 3F 7D 1F FA 7F 83 4B 79 65 6D 8B 99 1F",
+        "patched_hex": "DD AA 6E D1 FD CD E4 96 0E 0B 59 3D 2A 8A E4 19 E7 3F 4B 09 13 31 1F E4 FD 66 6C 6E 85 FD CD DE E8 DD 55 31 E4 A7 FD 16 B0 9B E4 7C 0B 78 19 13 85 AF DE E7 3F 3F 3F 3F FC C4 B1 8B E4 26 A5 1B E4 A5 9B 5A E7 3F 3F 3F 3F 7A 9C E4 FA 13 96 8B E4 FB 0D 0E 09",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「네~♥",
+          " 정하셨으면 방에 들어가시면 돼요♥」",
+          "「이제 마음이 바뀌지는 않겠죠?」",
+          "    같은 말을 다시 하게 하지 마",
+          "    아직 못 정했어"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D1": {
+      "japanese": "「怒っちゃや〜♥\n (いやだ……\n きっと、乱暴なお客ね…)」",
+      "baseline": "「화를 내시면 안 되죠~♥\n (싫다……\n 분명 난폭한 손님이야…)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 22,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FA 0A 9D 61 9F 91 D1 D9 E7 3F DF 6D 91 1F D2 D2 E7 3F 4D 9D 67 3D FA 4C FB 9B 73 71 FD 17 79 D2 E0 DE",
+        "patched_hex": "DD AC FA 45 79 7A D1 FD CD E7 3F DF FB 72 79 D2 D2 E7 3F 89 FB 08 3D 29 FC 7F A6 E4 FB 5A FA 63 6C AA D2 FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「화를 내시면 안 되죠~♥",
+          " (싫다……",
+          " 분명 난폭한 손님이야…)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4024,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              57
+            ],
+            "after": [
+              178,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D2": {
+      "japanese": "「怒っちゃや〜♥\n (いやだ……\n きっと、乱暴なお客ね…)」",
+      "baseline": "「화를 내시면 안 되죠~♥\n (싫다……\n 분명 난폭한 손님이야…)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 22,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FA 0A 9D 61 9F 91 D1 D9 E7 3F DF 6D 91 1F D2 D2 E7 3F 4D 9D 67 3D FA 4C FB 9B 73 71 FD 17 79 D2 E0 DE",
+        "patched_hex": "DD AC FA 45 79 7A D1 FD CD E7 3F DF FB 72 79 D2 D2 E7 3F 89 FB 08 3D 29 FC 7F A6 E4 FB 5A FA 63 6C AA D2 FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「화를 내시면 안 되죠~♥",
+          " (싫다……",
+          " 분명 난폭한 손님이야…)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4024,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              57
+            ],
+            "after": [
+              178,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "022-D3": {
+      "japanese": "「怒っちゃや〜♥\n (いやだ……\n きっと、乱暴なお客ね…)」",
+      "baseline": "「화를 내시면 안 되죠~♥\n (싫다……\n 분명 난폭한 손님이야…)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 22,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FA 0A 9D 61 9F 91 D1 D9 E7 3F DF 6D 91 1F D2 D2 E7 3F 4D 9D 67 3D FA 4C FB 9B 73 71 FD 17 79 D2 E0 DE",
+        "patched_hex": "DD AC FA 45 79 7A D1 FD CD E7 3F DF FB 72 79 D2 D2 E7 3F 89 FB 08 3D 29 FC 7F A6 E4 FB 5A FA 63 6C AA D2 FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「화를 내시면 안 되죠~♥",
+          " (싫다……",
+          " 분명 난폭한 손님이야…)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4024,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              170,
+              57
+            ],
+            "after": [
+              178,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "023-D1": {
+      "japanese": "「いいわ〜ん♥\n ゆっくり考えて♥\n (ムッツリさん!)」",
+      "baseline": "「좋아요~♥\n 천천히 생각해요♥\n (무뚝뚝하시기는!)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 23,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 6D 6D 97 D1 99 D9 E7 3F 93 9D 4F 89 FC 91 6F 65 D9 E7 3F DF 80 9C 62 88 55 99 AE E0 DE",
+        "patched_hex": "DD 98 7A 85 83 D1 FD CD E7 3F FA 5D FD 08 6C E4 2B 14 01 FD CD E7 3F DF 6C E4 80 FD 45 FD 45 6C 7F AE FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「좋아요~♥",
+          " 천천히 생각해요♥",
+          " (무뚝뚝하시기는!)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4043,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              124,
+              57
+            ],
+            "after": [
+              151,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "023-D2": {
+      "japanese": "「いいわ〜ん♥\n ゆっくり考えて♥\n (ムッツリさん!)」",
+      "baseline": "「좋아요~♥\n 천천히 생각해요♥\n (무뚝뚝하시기는!)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 23,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 6D 6D 97 D1 99 D9 E7 3F 93 9D 4F 89 FC 91 6F 65 D9 E7 3F DF 80 9C 62 88 55 99 AE E0 DE",
+        "patched_hex": "DD 98 7A 85 83 D1 FD CD E7 3F FA 5D FD 08 6C E4 2B 14 01 FD CD E7 3F DF 6C E4 80 FD 45 FD 45 6C 7F AE FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「좋아요~♥",
+          " 천천히 생각해요♥",
+          " (무뚝뚝하시기는!)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4043,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              124,
+              57
+            ],
+            "after": [
+              151,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "023-D3": {
+      "japanese": "「いいわ〜ん♥\n ゆっくり考えて♥\n (ムッツリさん!)」",
+      "baseline": "「좋아요~♥\n 천천히 생각해요♥\n (무뚝뚝하시기는!)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 23,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 6D 6D 97 D1 99 D9 E7 3F 93 9D 4F 89 FC 91 6F 65 D9 E7 3F DF 80 9C 62 88 55 99 AE E0 DE",
+        "patched_hex": "DD 98 7A 85 83 D1 FD CD E7 3F FA 5D FD 08 6C E4 2B 14 01 FD CD E7 3F DF 6C E4 80 FD 45 FD 45 6C 7F AE FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「좋아요~♥",
+          " 천천히 생각해요♥",
+          " (무뚝뚝하시기는!)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4043,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              124,
+              57
+            ],
+            "after": [
+              151,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D1": {
+      "japanese": "「は〜い♥ どうぞ♥」",
+      "baseline": "「네~♥ 어서요♥」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 24,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 41 D1 6D D9 3F 27 69 1D D9 DE",
+        "patched_hex": "DD AA 6E D1 FD CD E4 92 7A D1 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「네~♥ 어서요♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D2": {
+      "japanese": "「は〜い♥ どうぞ♥」",
+      "baseline": "「네~♥ 어서요♥」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 24,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 41 D1 6D D9 3F 27 69 1D D9 DE",
+        "patched_hex": "DD AA 6E D1 FD CD E4 92 7A D1 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「네~♥ 어서요♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D3": {
+      "japanese": "「は〜い♥ どうぞ♥」",
+      "baseline": "「네~♥ 어서요♥」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 24,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 41 D1 6D D9 3F 27 69 1D D9 DE",
+        "patched_hex": "DD AA 6E D1 FD CD E4 92 7A D1 FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「네~♥ 어서요♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D1": {
+      "japanese": "「はぁ♥ はいはい♥\n (優じゅう不断…)」",
+      "baseline": "「아휴♥ 네, 네♥\n (우유부단하기는…)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 25,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 41 A5 D9 3F 41 6D 41 6D D9 E7 3F DF FD 93 17 A1 69 FB 0C FE 07 D2 E0 DE",
+        "patched_hex": "DD AA 6E FD CD E4 AA 6E AA 6E FD CD E7 3F DF 68 A9 69 FA 65 D2 FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아휴♥ 네, 네♥",
+          " (우유부단하기는…)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3221,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              137,
+              57
+            ],
+            "after": [
+              156,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3474,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              137,
+              57
+            ],
+            "after": [
+              156,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D2": {
+      "japanese": "「はぁ♥ はいはい♥\n (優じゅう不断…)」",
+      "baseline": "「아휴♥ 네, 네♥\n (우유부단하기는…)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 25,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 41 A5 D9 3F 41 6D 41 6D D9 E7 3F DF FD 93 17 A1 69 FB 0C FE 07 D2 E0 DE",
+        "patched_hex": "DD AA 6E FD CD E4 AA 6E AA 6E FD CD E7 3F DF 68 A9 69 FA 65 D2 FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아휴♥ 네, 네♥",
+          " (우유부단하기는…)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3221,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              137,
+              57
+            ],
+            "after": [
+              156,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3474,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              137,
+              57
+            ],
+            "after": [
+              156,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D3": {
+      "japanese": "「はぁ♥ はいはい♥\n (優じゅう不断…)」",
+      "baseline": "「아휴♥ 네, 네♥\n (우유부단하기는…)」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 25,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 41 A5 D9 3F 41 6D 41 6D D9 E7 3F DF FD 93 17 A1 69 FB 0C FE 07 D2 E0 DE",
+        "patched_hex": "DD AA 6E FD CD E4 AA 6E AA 6E FD CD E7 3F DF 68 A9 69 FA 65 D2 FC 05 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「아휴♥ 네, 네♥",
+          " (우유부단하기는…)」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3221,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              137,
+              57
+            ],
+            "after": [
+              156,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3474,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              137,
+              57
+            ],
+            "after": [
+              156,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D1": {
+      "japanese": "「安心して、お客さん……\n 女装が趣味だってことは\n ふたりだけの秘密ね」{NEW}\n「じゃあね♥\n バイバ〜イ♥」",
+      "baseline": "「걱정 마세요, 손님……\n 여장이 취미라는 얘기는\n 우리 둘만 아는 거예요」{NEW}\n「그럼 또 봐요♥\n 안녕히 가세요~♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 30,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FB 00 FC 11 57 65 3D 71 FD 17 55 99 D2 D2 E7 3F FA 9C FA 65 0B FE 1A FB 88 1F 9D 65 53 67 41 E7 3F 45 5F 89 1F 51 7B FB 23 FD 3D 79 DE E8 DD 17 9F 6B 79 D9 E7 3F 00 6C 00 D1 6C D9 DE",
+        "patched_hex": "DD FA 0A 96 5A 72 85 3D FB 5A FA 63 D2 D2 E7 3F 82 93 6C E4 FC 34 62 8F E4 19 E7 3F FA 79 5C 7B E4 43 FB 17 6C 6E 85 DE E8 DD 92 E4 24 FB 3F FD CD E7 3F A7 6C A7 D1 6C FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「걱정 마세요, 손님……",
+          " 여장이 취미라는 얘기는",
+          " 우리 둘만 아는 거예요」",
+          "「그럼 또 봐요♥",
+          " 안녕히 가세요~♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D2": {
+      "japanese": "「安心して、お客さん……\n 女装が趣味だってことは\n ふたりだけの秘密ね」{NEW}\n「じゃあね♥\n バイバ〜イ♥」",
+      "baseline": "「걱정 마세요, 손님……\n 여장이 취미라는 얘기는\n 우리 둘만 아는 거예요」{NEW}\n「그럼 또 봐요♥\n 안녕히 가세요~♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 30,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FB 00 FC 11 57 65 3D 71 FD 17 55 99 D2 D2 E7 3F FA 9C FA 65 0B FE 1A FB 88 1F 9D 65 53 67 41 E7 3F 45 5F 89 1F 51 7B FB 23 FD 3D 79 DE E8 DD 17 9F 6B 79 D9 E7 3F 00 6C 00 D1 6C D9 DE",
+        "patched_hex": "DD FA 0A 96 5A 72 85 3D FB 5A FA 63 D2 D2 E7 3F 82 93 6C E4 FC 34 62 8F E4 19 E7 3F FA 79 5C 7B E4 43 FB 17 6C 6E 85 DE E8 DD 92 E4 24 FB 3F FD CD E7 3F A7 6C A7 D1 6C FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「걱정 마세요, 손님……",
+          " 여장이 취미라는 얘기는",
+          " 우리 둘만 아는 거예요」",
+          "「그럼 또 봐요♥",
+          " 안녕히 가세요~♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "030-D3": {
+      "japanese": "「安心して、お客さん……\n 女装が趣味だってことは\n ふたりだけの秘密ね」{NEW}\n「じゃあね♥\n バイバ〜イ♥」",
+      "baseline": "「걱정 마세요, 손님……\n 여장이 취미라는 얘기는\n 우리 둘만 아는 거예요」{NEW}\n「그럼 또 봐요♥\n 안녕히 가세요~♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 30,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FB 00 FC 11 57 65 3D 71 FD 17 55 99 D2 D2 E7 3F FA 9C FA 65 0B FE 1A FB 88 1F 9D 65 53 67 41 E7 3F 45 5F 89 1F 51 7B FB 23 FD 3D 79 DE E8 DD 17 9F 6B 79 D9 E7 3F 00 6C 00 D1 6C D9 DE",
+        "patched_hex": "DD FA 0A 96 5A 72 85 3D FB 5A FA 63 D2 D2 E7 3F 82 93 6C E4 FC 34 62 8F E4 19 E7 3F FA 79 5C 7B E4 43 FB 17 6C 6E 85 DE E8 DD 92 E4 24 FB 3F FD CD E7 3F A7 6C A7 D1 6C FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「걱정 마세요, 손님……",
+          " 여장이 취미라는 얘기는",
+          " 우리 둘만 아는 거예요」",
+          "「그럼 또 봐요♥",
+          " 안녕히 가세요~♥」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D1": {
+      "japanese": "「じゃあね♥\n バイバ〜イ♥」",
+      "baseline": "「그럼 또 봐요♥\n 안녕히 가세요~♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 31,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 17 9F 6B 79 D9 E7 3F 00 6C 00 D1 6C D9 DE",
+        "patched_hex": "DD 92 E4 24 FB 3F FD CD E7 3F A7 6C A7 D1 6C FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그럼 또 봐요♥",
+          " 안녕히 가세요~♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3837,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              108,
+              57
+            ],
+            "after": [
+              130,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D2": {
+      "japanese": "「じゃあね♥\n バイバ〜イ♥」",
+      "baseline": "「그럼 또 봐요♥\n 안녕히 가세요~♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 31,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 17 9F 6B 79 D9 E7 3F 00 6C 00 D1 6C D9 DE",
+        "patched_hex": "DD 92 E4 24 FB 3F FD CD E7 3F A7 6C A7 D1 6C FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그럼 또 봐요♥",
+          " 안녕히 가세요~♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3837,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              108,
+              57
+            ],
+            "after": [
+              130,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "031-D3": {
+      "japanese": "「じゃあね♥\n バイバ〜イ♥」",
+      "baseline": "「그럼 또 봐요♥\n 안녕히 가세요~♥」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "ONNA_4.DAT",
+        "string_id": 31,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 17 9F 6B 79 D9 E7 3F 00 6C 00 D1 6C D9 DE",
+        "patched_hex": "DD 92 E4 24 FB 3F FD CD E7 3F A7 6C A7 D1 6C FD CD DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「그럼 또 봐요♥",
+          " 안녕히 가세요~♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3837,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              108,
+              57
+            ],
+            "after": [
+              130,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

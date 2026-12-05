@@ -28,7 +28,7 @@
     },
     "002-D1": {
       "japanese": "スカーレット\n「すっご〜い!」",
-      "baseline": "스칼렛\n「굉장한데!」",
+      "baseline": "스칼렛\n「굉장~해!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -39,7 +39,7 @@
         "patched_hex": "58 4A D0 8C 9C 66 E7 DD 59 9D 13 D1 6D AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「굉장한데!」"
+          "「굉장~해!」"
         ]
       },
       "parts": [
@@ -55,7 +55,7 @@
     },
     "003-D1": {
       "japanese": "スカーレット\n「これ、ぜ〜んぶマテリアだわ!」",
-      "baseline": "스칼렛\n「이게 다 마테리아잖아!」",
+      "baseline": "스칼렛\n「이게, 전~부 마테리아잖아!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -66,7 +66,7 @@
         "patched_hex": "58 4A D0 8C 9C 66 E7 DD 53 8D 3D 1B D1 99 05 7C 64 88 6A 1F 97 AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「이게 다 마테리아잖아!」"
+          "「이게, 전~부 마테리아잖아!」"
         ]
       },
       "parts": [
@@ -82,7 +82,7 @@
     },
     "004-D1": {
       "japanese": "ルーファウス\n「外は豊富な魔晄。\n そして中心部はマテリアの宝庫。\n これぞまさに約束の地だな」",
-      "baseline": "루퍼스\n「밖에는 마황이 풍부하고\n 한가운데는 마테리아가 가득하지.\n 이거야말로 약속의 땅이군」",
+      "baseline": "루퍼스\n「밖에는 풍부한 마황.\n 그리고 중심부는 마테리아의 보고.\n 이거야말로 약속의 땅이군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -91,15 +91,30 @@
         "string_id": 4,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD FB 9A 41 FD 20 FD A5 73 FA 69 FA 2B 3E E7 3F 5D 57 65 FB 9F FC 11 FB 18 41 7C 64 88 6A 7B FB C9 FE 3B 3E E7 3F 53 8D 1D 7D 55 75 FC A6 FC A9 7B FA 03 1F 73 DE",
         "patched_hex": "8A D0 44 A4 68 58 E7 DD FB 9A 41 FD 20 FD A5 73 FA 69 FA 2B 3E E7 3F 5D 57 65 FB 9F FC 11 FB 18 41 7C 64 88 6A 7B FB C9 FE 3B 3E E7 3F 53 8D 1D 7D 55 75 FC A6 FC A9 7B FA 03 1F 73 DE",
-        "window_width": [
-          194,
-          220
-        ],
         "rewrite_runs": [
           "루퍼스",
-          "「밖에는 마황이 풍부하고",
-          " 한가운데는 마테리아가 가득하지.",
+          "「밖에는 풍부한 마황.",
+          " 그리고 중심부는 마테리아의 보고.",
           " 이거야말로 약속의 땅이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4877,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              194,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -119,7 +134,7 @@
     },
     "005-D1": {
       "japanese": "宝条\n「約束の地など存在しない。\n 伝説……言い伝え\n ……ばかばかしい」",
-      "baseline": "호조\n「약속의 땅 같은 건 존재하지 않아.\n 전설…… 구전……\n ……어처구니없군」",
+      "baseline": "호조\n「약속의 땅 같은 건 존재하지 않아.\n 전설……전해 오는 이야기\n ……허무맹랑하군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -128,15 +143,30 @@
         "string_id": 5,
         "japanese_hex": "FB C9 FB CA E7 DD FC A6 FC A9 7B FA 03 73 27 FE 0D FD 72 57 73 6D 3E E7 3F FD 01 FC CA D2 D2 FC 58 6D FD 01 6F E7 3F D2 D2 01 4B 01 4B 57 6D DE",
         "patched_hex": "FB C9 FB CA E7 DD FC A6 FC A9 7B FA 03 73 27 FE 0D FD 72 57 73 6D 3E E7 3F FD 01 FC CA D2 D2 FC 58 6D FD 01 6F E7 3F D2 D2 01 4B 01 4B 57 6D DE",
-        "window_width": [
-          171,
-          220
-        ],
         "rewrite_runs": [
           "호조",
           "「약속의 땅 같은 건 존재하지 않아.",
-          " 전설…… 구전……",
-          " ……어처구니없군」"
+          " 전설……전해 오는 이야기",
+          " ……허무맹랑하군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4890,
+            "id": 1,
+            "before": [
+              70,
+              150,
+              171,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -156,7 +186,7 @@
     },
     "006-D1": {
       "japanese": "ルーファウス\n「想像していたとおりのものがここにある。\n それで良いではないか?」{NEW}\n「そのカタさが\n 二流科学者の限界だな」",
-      "baseline": "루퍼스\n「상상하던 것이 여기 있잖나.\n 그거면 됐지 않나?」{NEW}\n「그 융통성 없는 사고가\n 이류 과학자의 한계다」",
+      "baseline": "루퍼스\n「상상했던 그대로가 여기에 있어.\n 그거면 되지 않나?」{NEW}\n「그 융통성 없는 사고가\n 이류 과학자의 한계로군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -167,10 +197,10 @@
         "patched_hex": "8A D0 44 A4 68 58 E7 DD FC 24 FB CB 57 65 6D 5F 67 71 89 7B 85 7B 0B 53 53 75 6B 8B 3E E7 3F 5D 8D 25 FC C5 6D 25 41 73 6D 4B AF DE E8 DD 5D 7B 4A 5E 55 0B E7 3F FD CD FC A5 FD 5F FD 0B FA 5F 7B FB 20 FC 7A 1F 73 DE",
         "rewrite_runs": [
           "루퍼스",
-          "「상상하던 것이 여기 있잖나.",
-          " 그거면 됐지 않나?」",
+          "「상상했던 그대로가 여기에 있어.",
+          " 그거면 되지 않나?」",
           "「그 융통성 없는 사고가",
-          " 이류 과학자의 한계다」"
+          " 이류 과학자의 한계로군」"
         ]
       },
       "parts": [
@@ -192,7 +222,7 @@
     },
     "007-D1": {
       "japanese": "ルーファウス\n「どうした!?」",
-      "baseline": "루퍼스\n「무슨 일이야!?」",
+      "baseline": "루퍼스\n「무슨 일이지!?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -201,13 +231,28 @@
         "string_id": 7,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD 27 69 57 5F AE AF DE",
         "patched_hex": "8A D0 44 A4 68 58 E7 DD 27 69 57 5F AE AF DE",
-        "window_width": [
-          98,
-          124
-        ],
         "rewrite_runs": [
           "루퍼스",
-          "「무슨 일이야!?」"
+          "「무슨 일이지!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4558,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              98,
+              41
+            ],
+            "after": [
+              124,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -223,7 +268,7 @@
     },
     "008-D1": {
       "japanese": "スカーレット\n「壁の中よ!\n 何か入ってる! 動いてる!」",
-      "baseline": "스칼렛\n「벽 안쪽이야!\n 뭔가 있어! 움직이잖아!」",
+      "baseline": "스칼렛\n「벽 안쪽이야!\n 뭔가 들어 있어! 움직이잖아!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -235,7 +280,26 @@
         "rewrite_runs": [
           "스칼렛",
           "「벽 안쪽이야!",
-          " 뭔가 있어! 움직이잖아!」"
+          " 뭔가 들어 있어! 움직이잖아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4908,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              170,
+              57
+            ],
+            "after": [
+              197,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -280,7 +344,7 @@
     },
     "010-D1": {
       "japanese": "宝条\n「……本当にいたのか。\n 信じてはいなかった」",
-      "baseline": "호조\n「……정말 있었군.\n 믿지는 않았는데」",
+      "baseline": "호조\n「……정말로 있었나.\n 믿지는 않았는데」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -291,7 +355,7 @@
         "patched_hex": "FB C9 FB CA E7 DD D2 D2 FB AA FB 95 75 6D 5F 7B 4B 3E E7 3F FC 8B 17 65 41 6D 73 4B 9D 5F DE",
         "rewrite_runs": [
           "호조",
-          "「……정말 있었군.",
+          "「……정말로 있었나.",
           " 믿지는 않았는데」"
         ]
       },
@@ -310,7 +374,7 @@
     },
     "011-D1": {
       "japanese": "ルーファウス\n「なんだというのだ?」",
-      "baseline": "루퍼스\n「대체 뭔데?」",
+      "baseline": "루퍼스\n「그게 대체 뭐지?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -321,7 +385,7 @@
         "patched_hex": "8A D0 44 A4 68 58 E7 DD 73 99 1F 67 6D 69 7B 1F AF DE",
         "rewrite_runs": [
           "루퍼스",
-          "「대체 뭔데?」"
+          "「그게 대체 뭐지?」"
         ]
       },
       "parts": [
@@ -337,7 +401,7 @@
     },
     "012-D1": {
       "japanese": "宝条\n「……ウェポン。\n 星が生み出すモンスター」{NEW}\n「星の危機にあらわれて\n すべてを無にする……」{NEW}\n「ガスト博士のレポートには\n そう記されていたな」",
-      "baseline": "호조\n「……웨폰.\n 별이 만들어 낸 몬스터다」{NEW}\n「별이 위기에 처하면 나타나\n 모든 것을 무로 돌리지……」{NEW}\n「가스트 박사의 보고서에\n 그렇게 적혀 있었어」",
+      "baseline": "호조\n「……웨폰.\n 별이 만들어 내는 몬스터」{NEW}\n「별이 위기에 처하면 나타나\n 모든 것을 무로 돌린다……」{NEW}\n「가스트 박사의 보고서에는\n 그렇게 적혀 있었지」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -346,18 +410,33 @@
         "string_id": 12,
         "japanese_hex": "FB C9 FB CA E7 DD D2 D2 68 AA 31 98 3E E7 3F FA 3F 0B FA 15 7F FA 6F 59 84 98 58 5E D0 DE E8 DD FA 3F 7B FC 52 FB A4 75 6B 87 97 8D 65 E7 3F 59 07 65 9B FB 1E 75 59 8B D2 D2 DE E8 DD 0A 58 66 FE 29 FC B4 7B 8C 31 D0 66 75 41 E7 3F 5D 69 FC 02 55 8D 65 6D 5F 73 DE",
         "patched_hex": "FB C9 FB CA E7 DD D2 D2 68 AA 31 98 3E E7 3F FA 3F 0B FA 15 7F FA 6F 59 84 98 58 5E D0 DE E8 DD FA 3F 7B FC 52 FB A4 75 6B 87 97 8D 65 E7 3F 59 07 65 9B FB 1E 75 59 8B D2 D2 DE E8 DD 0A 58 66 FE 29 FC B4 7B 8C 31 D0 66 75 41 E7 3F 5D 69 FC 02 55 8D 65 6D 5F 73 DE",
-        "window_width": [
-          162,
-          186
-        ],
         "rewrite_runs": [
           "호조",
           "「……웨폰.",
-          " 별이 만들어 낸 몬스터다」",
+          " 별이 만들어 내는 몬스터」",
           "「별이 위기에 처하면 나타나",
-          " 모든 것을 무로 돌리지……」",
-          "「가스트 박사의 보고서에",
-          " 그렇게 적혀 있었어」"
+          " 모든 것을 무로 돌린다……」",
+          "「가스트 박사의 보고서에는",
+          " 그렇게 적혀 있었지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5180,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              162,
+              57
+            ],
+            "after": [
+              186,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -383,7 +462,7 @@
     },
     "014-D1": {
       "japanese": "ルーファウス\n「そんなレポートは見たことがない。\n ……どこにある?」",
-      "baseline": "루퍼스\n「그런 보고서는 본 적 없는데.\n ……어디 있나?」",
+      "baseline": "루퍼스\n「그런 보고서는 본 적이 없어.\n ……어디 있지?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -394,8 +473,8 @@
         "patched_hex": "8A D0 44 A4 68 58 E7 DD 5D 99 73 8C 31 D0 66 41 FB CF 5F 53 67 0B 73 6D 3E E7 3F D2 D2 27 53 75 6B 8B AF DE",
         "rewrite_runs": [
           "루퍼스",
-          "「그런 보고서는 본 적 없는데.",
-          " ……어디 있나?」"
+          "「그런 보고서는 본 적이 없어.",
+          " ……어디 있지?」"
         ]
       },
       "parts": [
@@ -413,7 +492,7 @@
     },
     "015-D1": {
       "japanese": "宝条\n「ここだ、ここ」",
-      "baseline": "호조\n「여기, 여기야」",
+      "baseline": "호조\n「여기다, 여기」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -422,13 +501,28 @@
         "string_id": 15,
         "japanese_hex": "FB C9 FB CA E7 DD 53 53 1F 3D 53 53 DE",
         "patched_hex": "FB C9 FB CA E7 DD 53 53 1F 3D 53 53 DE",
-        "window_width": [
-          96,
-          116
-        ],
         "rewrite_runs": [
           "호조",
-          "「여기, 여기야」"
+          "「여기다, 여기」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5216,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              96,
+              41
+            ],
+            "after": [
+              116,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -444,7 +538,7 @@
     },
     "016-D1": {
       "japanese": "ルーファウス\n「君は隠し事が多いな」",
-      "baseline": "루퍼스\n「숨기는 게 많군」",
+      "baseline": "루퍼스\n「자네는 숨기는 게 많군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -455,7 +549,26 @@
         "patched_hex": "8A D0 44 A4 68 58 E7 DD FB AB 41 FC 42 57 FB 2D 0B FC 27 6D 73 DE",
         "rewrite_runs": [
           "루퍼스",
-          "「숨기는 게 많군」"
+          "「자네는 숨기는 게 많군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4610,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              147,
+              41
+            ],
+            "after": [
+              154,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -471,7 +584,7 @@
     },
     "017-D1": {
       "japanese": "スカーレット\n「社長……\n なんだかイヤ〜な予感がするわ」",
-      "baseline": "스칼렛\n「사장님……\n 왠지 불길한 예감이 들어요」",
+      "baseline": "스칼렛\n「사장님……\n 왠지 불길~한 예감이 들어요」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -483,7 +596,7 @@
         "rewrite_runs": [
           "스칼렛",
           "「사장님……",
-          " 왠지 불길한 예감이 들어요」"
+          " 왠지 불길~한 예감이 들어요」"
         ]
       },
       "parts": [
@@ -501,7 +614,7 @@
     },
     "018-D1": {
       "japanese": "ルーファウス\n「フム……一度飛空艇に帰ろうか。\n 本格的な調査の準備も必要だしな」",
-      "baseline": "루퍼스\n「흠…… 일단 비공정으로 돌아갈까.\n 본격적으로 조사하려면 준비도 필요하니」",
+      "baseline": "루퍼스\n「흠……일단 비공정으로 돌아갈까.\n 본격적인 조사를 하려면 준비도 필요하니 말이야」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -510,14 +623,29 @@
         "string_id": 18,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD 44 80 D2 D2 FA 5D FE 8A FB 98 FA C7 FC 0B 75 FC 9C 8F 69 4B 3E E7 3F FB AA FD 4C FB 75 73 FD 05 FD 5C 7B FD 14 FA 66 85 FA 00 FC BE 1F 57 73 DE",
         "patched_hex": "8A D0 44 A4 68 58 E7 DD 44 80 D2 D2 FA 5D FE 8A FB 98 FA C7 FC 0B 75 FC 9C 8F 69 4B 3E E7 3F FB AA FD 4C FB 75 73 FD 05 FD 5C 7B FD 14 FA 66 85 FA 00 FC BE 1F 57 73 DE",
-        "window_width": [
-          221,
-          260
-        ],
         "rewrite_runs": [
           "루퍼스",
-          "「흠…… 일단 비공정으로 돌아갈까.",
-          " 본격적으로 조사하려면 준비도 필요하니」"
+          "「흠……일단 비공정으로 돌아갈까.",
+          " 본격적인 조사를 하려면 준비도 필요하니 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4644,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              221,
+              57
+            ],
+            "after": [
+              301,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -535,7 +663,7 @@
     },
     "019-D1": {
       "japanese": "スカーレット\n「ちょっと!!\n どこから来たのよっ!」",
-      "baseline": "스칼렛\n「잠깐!\n 어디서 온 거야!」",
+      "baseline": "스칼렛\n「잠깐!!\n 어디서 온 거야!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -546,7 +674,7 @@
         "patched_hex": "58 4A D0 8C 9C 66 E7 DD 61 A3 9D 67 AE AE E7 3F 27 53 4B 87 FC 87 5F 7B 95 9D AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「잠깐!",
+          "「잠깐!!",
           " 어디서 온 거야!」"
         ]
       },
@@ -589,7 +717,7 @@
     },
     "021-D1": {
       "japanese": "{CLOUD}\n「ここはあんたたちの\n 手には負えない」{NEW}\n「あとは俺にまかせて\n さっさと出て行け」",
-      "baseline": "{CLOUD}\n「당신들이 감당할 수 있는\n 곳이 아니야」{NEW}\n「이제 나한테 맡기고\n 얼른 나가」",
+      "baseline": "{CLOUD}\n「여기는 너희가\n 감당할 수 있는 곳이 아니야」{NEW}\n「나머지는 나한테 맡기고\n 얼른 나가」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -598,15 +726,30 @@
         "string_id": 21,
         "japanese_hex": "EA E7 DD 53 53 41 6B 99 5F 5F 61 7B E7 3F FA 72 75 41 FE 2E 6F 73 6D DE E8 DD 6B 67 41 FC B1 75 7D 4B 5B 65 E7 3F 55 9D 55 67 FA 6F 65 FA 7E 51 DE",
         "patched_hex": "EA E7 DD 53 53 41 6B 99 5F 5F 61 7B E7 3F FA 72 75 41 FE 2E 6F 73 6D DE E8 DD 6B 67 41 FC B1 75 7D 4B 5B 65 E7 3F 55 9D 55 67 FA 6F 65 FA 7E 51 DE",
-        "window_width": [
-          130,
-          168
-        ],
         "rewrite_runs": [
-          "「당신들이 감당할 수 있는",
-          " 곳이 아니야」",
-          "「이제 나한테 맡기고",
+          "「여기는 너희가",
+          " 감당할 수 있는 곳이 아니야」",
+          "「나머지는 나한테 맡기고",
           " 얼른 나가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2565,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              130,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -626,7 +769,7 @@
     },
     "022-D1": {
       "japanese": "ルーファウス\n「……おまえにまかせる?\n フッ……良くわからないな」",
-      "baseline": "루퍼스\n「……네게 맡기라고?\n 훗…… 무슨 소린지 모르겠군」",
+      "baseline": "루퍼스\n「……네게 맡기라고?\n 훗……무슨 소린지 모르겠군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -635,14 +778,29 @@
         "string_id": 22,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD D2 D2 71 7D 6F 75 7D 4B 5B 8B AF E7 3F 44 9C D2 D2 FC C5 4F 97 4B 87 73 6D 73 DE",
         "patched_hex": "8A D0 44 A4 68 58 E7 DD D2 D2 71 7D 6F 75 7D 4B 5B 8B AF E7 3F 44 9C D2 D2 FC C5 4F 97 4B 87 73 6D 73 DE",
-        "window_width": [
-          170,
-          198
-        ],
         "rewrite_runs": [
           "루퍼스",
           "「……네게 맡기라고?",
-          " 훗…… 무슨 소린지 모르겠군」"
+          " 훗……무슨 소린지 모르겠군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4709,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              170,
+              57
+            ],
+            "after": [
+              198,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -660,7 +818,7 @@
     },
     "023-D1": {
       "japanese": "{CLOUD}\n「ここはリユニオンの最終地点。\n すべてが終わり、また始まる場所」",
-      "baseline": "{CLOUD}\n「여기는 리유니온의 최종 목적지.\n 모든 것이 끝나고 다시 시작되는 곳」",
+      "baseline": "{CLOUD}\n「여기는 리유니온의 최종 지점.\n 모든 것이 끝나고, 다시 시작되는 곳」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -669,13 +827,28 @@
         "string_id": 23,
         "japanese_hex": "EA E7 DD 53 53 41 88 92 74 70 98 7B FB 39 FB DA FA 03 FA 30 3E E7 3F 59 07 65 0B FB DA 97 89 3D 7D 5F FB 7A 7D 8B FB 1A FB 1B DE",
         "patched_hex": "EA E7 DD 53 53 41 88 92 74 70 98 7B FB 39 FB DA FA 03 FA 30 3E E7 3F 59 07 65 0B FB DA 97 89 3D 7D 5F FB 7A 7D 8B FB 1A FB 1B DE",
-        "window_width": [
-          208,
-          230
-        ],
         "rewrite_runs": [
-          "「여기는 리유니온의 최종 목적지.",
-          " 모든 것이 끝나고 다시 시작되는 곳」"
+          "「여기는 리유니온의 최종 지점.",
+          " 모든 것이 끝나고, 다시 시작되는 곳」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2589,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              208,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -691,7 +864,7 @@
     },
     "025-D1": {
       "japanese": "{BARRET}\n「おう!\n 助けに来てやったぞ!」",
-      "baseline": "{BARRET}\n「이봐!\n 도우러 왔다!」",
+      "baseline": "{BARRET}\n「어이!\n 도와주러 왔다고!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -701,8 +874,8 @@
         "japanese_hex": "EB E7 DD 71 69 AE E7 3F FC BD 51 75 FC 87 65 91 9D 5F 1D AE DE",
         "patched_hex": "EB E7 DD 71 69 AE E7 3F FC BD 51 75 FC 87 65 91 9D 5F 1D AE DE",
         "rewrite_runs": [
-          "「이봐!",
-          " 도우러 왔다!」"
+          "「어이!",
+          " 도와주러 왔다고!」"
         ]
       },
       "parts": [
@@ -718,7 +891,7 @@
     },
     "026-D1": {
       "japanese": "{RED XIII}\n「来たよ!\n 助けに来たよ、{CLOUD}!」",
-      "baseline": "{RED XIII}\n「왔어!\n 도우러 왔어, {CLOUD}!」",
+      "baseline": "{RED XIII}\n「왔어!\n 도와주러 왔어, {CLOUD}!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -729,8 +902,27 @@
         "patched_hex": "EE E7 DD FC 87 5F 95 AE E7 3F FC BD 51 75 FC 87 5F 95 3D EA AE DE",
         "rewrite_runs": [
           "「왔어!",
-          " 도우러 왔어, ",
+          " 도와주러 왔어, ",
           "!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4038,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              199,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -748,7 +940,7 @@
     },
     "028-D1": {
       "japanese": "{CLOUD}\n「ありがとう……{BARRET}。\n 黒マテリアは?」",
-      "baseline": "{CLOUD}\n「고마워…… {BARRET}.\n 흑 마테리아는?」",
+      "baseline": "{CLOUD}\n「고마워……{BARRET}.\n 흑 마테리아는?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -758,7 +950,7 @@
         "japanese_hex": "EA E7 DD 6B 89 0B 67 69 D2 D2 EB 3E E7 3F FA 18 7C 64 88 6A 41 AF DE",
         "patched_hex": "EA E7 DD 6B 89 0B 67 69 D2 D2 EB 3E E7 3F FA 18 7C 64 88 6A 41 AF DE",
         "rewrite_runs": [
-          "「고마워…… ",
+          "「고마워……",
           ".",
           " 흑 마테리아는?」"
         ]
@@ -778,7 +970,7 @@
     },
     "029-D1": {
       "japanese": "{CLOUD}\n「ありがとう……{RED XIII}。\n 黒マテリアは?」",
-      "baseline": "{CLOUD}\n「고마워…… {RED XIII}.\n 흑 마테리아는?」",
+      "baseline": "{CLOUD}\n「고마워……{RED XIII}.\n 흑 마테리아는?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -788,7 +980,7 @@
         "japanese_hex": "EA E7 DD 6B 89 0B 67 69 D2 D2 EE 3E E7 3F FA 18 7C 64 88 6A 41 AF DE",
         "patched_hex": "EA E7 DD 6B 89 0B 67 69 D2 D2 EE 3E E7 3F FA 18 7C 64 88 6A 41 AF DE",
         "rewrite_runs": [
-          "「고마워…… ",
+          "「고마워……",
           ".",
           " 흑 마테리아는?」"
         ]
@@ -862,7 +1054,7 @@
     },
     "032-D1": {
       "japanese": "{CLOUD}\n「ここからは俺がやる。\n 黒マテリアを……俺に」",
-      "baseline": "{CLOUD}\n「이제부터 내가 할게.\n 흑 마테리아를…… 나한테 줘」",
+      "baseline": "{CLOUD}\n「이제부터는 내가 할게.\n 흑 마테리아를……나한테」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -871,13 +1063,28 @@
         "string_id": 32,
         "japanese_hex": "EA E7 DD 53 53 4B 87 41 FC B1 0B 91 8B 3E E7 3F FA 18 7C 64 88 6A 9B D2 D2 FC B1 75 DE",
         "patched_hex": "EA E7 DD 53 53 4B 87 41 FC B1 0B 91 8B 3E E7 3F FA 18 7C 64 88 6A 9B D2 D2 FC B1 75 DE",
-        "window_width": [
-          148,
-          200
-        ],
         "rewrite_runs": [
-          "「이제부터 내가 할게.",
-          " 흑 마테리아를…… 나한테 줘」"
+          "「이제부터는 내가 할게.",
+          " 흑 마테리아를……나한테」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2735,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              148,
+              57
+            ],
+            "after": [
+              200,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -944,7 +1151,7 @@
     },
     "035-D1": {
       "japanese": "{BARRET}\n「じゃあ、これ。\n すげえプレッシャーだったぜ」",
-      "baseline": "{BARRET}\n「자, 여기.\n 부담감이 장난 아니더군」",
+      "baseline": "{BARRET}\n「그럼, 여기.\n 부담감이 장난 아니더군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -954,7 +1161,7 @@
         "japanese_hex": "EB E7 DD 17 9F 6B 3D 53 8D 3E E7 3F 59 11 6F 2D 8C 9C 56 9E D0 1F 9D 5F 1B DE",
         "patched_hex": "EB E7 DD 17 9F 6B 3D 53 8D 3E E7 3F 59 11 6F 2D 8C 9C 56 9E D0 1F 9D 5F 1B DE",
         "rewrite_runs": [
-          "「자, 여기.",
+          "「그럼, 여기.",
           " 부담감이 장난 아니더군」"
         ]
       },
@@ -980,13 +1187,28 @@
         "string_id": 36,
         "japanese_hex": "EE E7 DD 5D 8D 17 9F 6B 3D 41 6D 3E E7 3F 53 8D FA 70 9D 65 8B 7B FD 15 4B 9D 5F 99 1F DE",
         "patched_hex": "EE E7 DD 5D 8D 17 9F 6B 3D 41 6D 3E E7 3F 53 8D FA 70 9D 65 8B 7B FD 15 4B 9D 5F 99 1F DE",
-        "window_width": [
-          177,
-          188
-        ],
         "rewrite_runs": [
           "「그럼, 자.",
           " 이걸 갖고 있는 게 무서웠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4091,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              177,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1002,7 +1224,7 @@
     },
     "037-D1": {
       "japanese": "{CLOUD}\n「ありがとう。\n あとは俺が…………{PAUSE}やります」",
-      "baseline": "{CLOUD}\n「고마워.\n 이제 제가…………{PAUSE} 하겠습니다」",
+      "baseline": "{CLOUD}\n「고마워.\n 나머지는 내가…………{PAUSE}하겠습니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1011,14 +1233,29 @@
         "string_id": 37,
         "japanese_hex": "EA E7 DD 6B 89 0B 67 69 3E E7 3F 6B 67 41 FC B1 0B D2 D2 D2 D2 FE DC 91 89 7D 59 DE",
         "patched_hex": "EA E7 DD 6B 89 0B 67 69 3E E7 3F 6B 67 41 FC B1 0B D2 D2 D2 D2 FE DC 91 89 7D 59 DE",
-        "window_width": [
-          185,
-          208
-        ],
         "rewrite_runs": [
           "「고마워.",
-          " 이제 제가…………",
-          " 하겠습니다」"
+          " 나머지는 내가…………",
+          "하겠습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2762,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1088,7 +1325,7 @@
     },
     "043-D1": {
       "japanese": "{CLOUD}\n「みんな、今までありがとう。\n それに……ごめんなさい」",
-      "baseline": "{CLOUD}\n「여러분, 그동안 고마웠습니다.\n 그리고…… 미안합니다」",
+      "baseline": "{CLOUD}\n「다들, 지금까지 고마웠어.\n 그리고……미안합니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1102,8 +1339,8 @@
           204
         ],
         "rewrite_runs": [
-          "「여러분, 그동안 고마웠습니다.",
-          " 그리고…… 미안합니다」"
+          "「다들, 지금까지 고마웠어.",
+          " 그리고……미안합니다」"
         ]
       },
       "parts": [
@@ -1171,7 +1408,7 @@
     },
     "046-D1": {
       "japanese": "{CLOUD}\n「特に{TIFA}……さん。\n 本当にごめんなさい」{NEW}\n「いろいろ良くしてくれたのに……\n なんて言ったらいいのか……」",
-      "baseline": "{CLOUD}\n「특히 {TIFA}…… 씨.\n 정말 미안합니다」{NEW}\n「많이 챙겨 주셨는데……\n 뭐라고 말씀드려야 할지……」",
+      "baseline": "{CLOUD}\n「특히 {TIFA}…… 씨.\n 정말 미안합니다」{NEW}\n「여러모로 잘해 주셨는데……\n 뭐라고 말씀드려야 할지……」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1184,8 +1421,27 @@
           "「특히 ",
           "…… 씨.",
           " 정말 미안합니다」",
-          "「많이 챙겨 주셨는데……",
+          "「여러모로 잘해 주셨는데……",
           " 뭐라고 말씀드려야 할지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3007,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              187,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1207,7 +1463,7 @@
     },
     "047-D1": {
       "japanese": "{CLOUD}\n「俺、{CLOUD}には\n なりきれませんでした」{NEW}\n「{TIFA}さん……\n いつかどこかで本当の{CLOUD}くんに\n 会えるといいですね」",
-      "baseline": "{CLOUD}\n「전 {CLOUD}가\n 되지 못했습니다」{NEW}\n「{TIFA} 씨……\n 언젠가 어딘가에서 진짜 {CLOUD}를\n 만날 수 있으면 좋겠네요」",
+      "baseline": "{CLOUD}\n「저, {CLOUD}가\n 끝내 되지는 못했습니다」{NEW}\n「{TIFA} 씨……\n 언젠가 어딘가에서 진짜 {CLOUD} 군을\n 만날 수 있으면 좋겠네요」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1217,14 +1473,33 @@
         "japanese_hex": "EA E7 DD FC B1 3D EA 75 41 E7 3F 73 89 4D 8D 7D 5B 99 25 57 5F DE E8 DD EC 55 99 D2 D2 E7 3F 6D 63 4B 27 53 4B 25 FB AA FB 95 7B EA 4F 99 75 E7 3F FB 03 6F 8B 67 6D 6D 25 59 79 DE",
         "patched_hex": "EA E7 DD FC B1 3D EA 75 41 E7 3F 73 89 4D 8D 7D 5B 99 25 57 5F DE E8 DD EC 55 99 D2 D2 E7 3F 6D 63 4B 27 53 4B 25 FB AA FB 95 7B EA 4F 99 75 E7 3F FB 03 6F 8B 67 6D 6D 25 59 79 DE",
         "rewrite_runs": [
-          "「전 ",
+          "「저, ",
           "가",
-          " 되지 못했습니다」",
+          " 끝내 되지는 못했습니다」",
           "「",
           " 씨……",
           " 언젠가 어딘가에서 진짜 ",
-          "를",
+          " 군을",
           " 만날 수 있으면 좋겠네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3024,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              248,
+              57
+            ],
+            "after": [
+              267,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1252,7 +1527,7 @@
     },
     "049-D1": {
       "japanese": "宝条\n「クックックッ……\n 素晴らしい……」{NEW}\n「私の実験がパーフェクトに\n 成功したわけだな」",
-      "baseline": "호조\n「큭큭큭……\n 훌륭해……」{NEW}\n「내 실험이 완벽하게\n 성공한 거로군」",
+      "baseline": "호조\n「크크크……\n 훌륭해……」{NEW}\n「내 실험이 완벽하게\n 성공했다는 거로군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1263,10 +1538,10 @@
         "patched_hex": "FB C9 FB CA E7 DD 4E 9C 4E 9C 4E 9C D2 D2 E7 3F FD 3A FA 2F 87 57 6D D2 D2 DE E8 DD FC B5 7B FA CB FB D8 0B 29 D0 44 AA 4E 66 75 E7 3F FB E1 FD C0 57 5F 97 51 1F 73 DE",
         "rewrite_runs": [
           "호조",
-          "「큭큭큭……",
+          "「크크크……",
           " 훌륭해……」",
           "「내 실험이 완벽하게",
-          " 성공한 거로군」"
+          " 성공했다는 거로군」"
         ]
       },
       "parts": [
@@ -1288,7 +1563,7 @@
     },
     "050-D1": {
       "japanese": "宝条\n「おまえ、ナンバーはいくつだ?\n ん? イレズミはどこだ?」",
-      "baseline": "호조\n「네 번호는 몇 번이지?\n 응? 문신은 어디에 있나?」",
+      "baseline": "호조\n「너, 번호가 몇 번이지?\n 응? 문신은 어디 있나?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1299,8 +1574,8 @@
         "patched_hex": "FB C9 FB CA E7 DD 71 7D 6F 3D 72 98 00 D0 41 6D 4F 63 1F AF E7 3F 99 AF 3F 6C 8C 18 7E 41 27 53 1F AF DE",
         "rewrite_runs": [
           "호조",
-          "「네 번호는 몇 번이지?",
-          " 응? 문신은 어디에 있나?」"
+          "「너, 번호가 몇 번이지?",
+          " 응? 문신은 어디 있나?」"
         ]
       },
       "parts": [
@@ -1318,7 +1593,7 @@
     },
     "051-D1": {
       "japanese": "{CLOUD}\n「宝条博士……\n 俺、ナンバー、ありません」{NEW}\n「俺、失敗作だから博士が\n ナンバーをくれませんでした」",
-      "baseline": "{CLOUD}\n「호조 박사님……\n 전 번호가 없습니다」{NEW}\n「전 실패작이라 박사님께서\n 번호를 주시지 않았습니다」",
+      "baseline": "{CLOUD}\n「호조 박사님……\n 저, 번호가, 없습니다」{NEW}\n「저, 실패작이어서 박사님이\n 번호를 주시지 않았습니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1329,9 +1604,28 @@
         "patched_hex": "EA E7 DD FB C9 FB CA FE 29 FC B4 D2 D2 E7 3F FC B1 3D 72 98 00 D0 3D 6B 89 7D 5B 99 DE E8 DD FC B1 3D FC 60 FC 61 FB AE 1F 4B 87 FE 29 FC B4 0B E7 3F 72 98 00 D0 9B 4F 8D 7D 5B 99 25 57 5F DE",
         "rewrite_runs": [
           "「호조 박사님……",
-          " 전 번호가 없습니다」",
-          "「전 실패작이라 박사님께서",
+          " 저, 번호가, 없습니다」",
+          "「저, 실패작이어서 박사님이",
           " 번호를 주시지 않았습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3060,
+            "id": 1,
+            "before": [
+              70,
+              10,
+              175,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1384,7 +1678,7 @@
     },
     "055-D1": {
       "japanese": "宝条\n「だまれ、失敗作め……」",
-      "baseline": "호조\n「닥쳐라, 실패작……」",
+      "baseline": "호조\n「닥쳐라, 이 실패작아……」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1395,7 +1689,26 @@
         "patched_hex": "FB C9 FB CA E7 DD 1F 7D 8D 3D FC 60 FC 61 FB AE 83 D2 D2 DE",
         "rewrite_runs": [
           "호조",
-          "「닥쳐라, 실패작……」"
+          "「닥쳐라, 이 실패작아……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5339,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              157,
+              41
+            ],
+            "after": [
+              170,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1411,7 +1724,7 @@
     },
     "056-D1": {
       "japanese": "{CLOUD}\n「博士……ナンバー、ください。\n 俺にもナンバーをください……」",
-      "baseline": "{CLOUD}\n「박사님…… 번호를 주세요.\n 저한테도 번호를 주세요……」",
+      "baseline": "{CLOUD}\n「박사님……번호를, 주세요.\n 저한테도 번호를 주세요……」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1421,8 +1734,27 @@
         "japanese_hex": "EA E7 DD FE 29 FC B4 D2 D2 72 98 00 D0 3D 4F 1F 55 6D 3E E7 3F FC B1 75 85 72 98 00 D0 9B 4F 1F 55 6D D2 D2 DE",
         "patched_hex": "EA E7 DD FE 29 FC B4 D2 D2 72 98 00 D0 3D 4F 1F 55 6D 3E E7 3F FC B1 75 85 72 98 00 D0 9B 4F 1F 55 6D D2 D2 DE",
         "rewrite_runs": [
-          "「박사님…… 번호를 주세요.",
+          "「박사님……번호를, 주세요.",
           " 저한테도 번호를 주세요……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3079,
+            "id": 1,
+            "before": [
+              70,
+              10,
+              188,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1438,7 +1770,7 @@
     },
     "061-D1": {
       "japanese": "{TIFA}\n「私の声、聞こえないの!?」",
-      "baseline": "{TIFA}\n「내 목소리가 안 들려!?」",
+      "baseline": "{TIFA}\n「내 목소리가, 안 들려!?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1448,7 +1780,7 @@
         "japanese_hex": "EC E7 DD FC B5 7B FC CB 3D FC 86 53 6F 73 6D 7B AE AF DE",
         "patched_hex": "EC E7 DD FC B5 7B FC CB 3D FC 86 53 6F 73 6D 7B AE AF DE",
         "rewrite_runs": [
-          "「내 목소리가 안 들려!?」"
+          "「내 목소리가, 안 들려!?」"
         ]
       },
       "parts": [
@@ -1475,6 +1807,25 @@
           "「안 돼, 안 된다고!",
           " ",
           "를 막아 줘!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3551,
+            "id": 2,
+            "before": [
+              10,
+              70,
+              167,
+              57
+            ],
+            "after": [
+              180,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1492,7 +1843,7 @@
     },
     "064-D1": {
       "japanese": "宝条\n「見たか!! セフィロスだぞ!\n やはり、ここにいたのだ!」",
-      "baseline": "호조\n「봤나! 세피로스다!\n 역시 여기에 있었군!」",
+      "baseline": "호조\n「봤나!! 세피로스다!\n 역시, 여기에 있었군!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1503,8 +1854,8 @@
         "patched_hex": "FB C9 FB CA E7 DD FB CF 5F 4B AE AE 3F 5A 44 A6 8E 58 1F 1D AE E7 3F 91 41 89 3D 53 53 75 6D 5F 7B 1F AE DE",
         "rewrite_runs": [
           "호조",
-          "「봤나! 세피로스다!",
-          " 역시 여기에 있었군!」"
+          "「봤나!! 세피로스다!",
+          " 역시, 여기에 있었군!」"
         ]
       },
       "parts": [
@@ -1522,7 +1873,7 @@
     },
     "065-D1": {
       "japanese": "宝条\n「素晴らしい!\n ジェノバのリユニオンと\n セフィロスの意志のちから!」{NEW}\n「ライフストリームに拡散することなく\n ここに結集したのだ!\n クァックァックァッ!」",
-      "baseline": "호조\n「훌륭해!\n 제노바의 리유니온과\n 세피로스의 의지가 가진 힘!」{NEW}\n「라이프 스트림에 흩어지지 않고\n 이곳에 모인 거야!\n 크하하하!」",
+      "baseline": "호조\n「훌륭해!\n 제노바의 리유니온과\n 세피로스의 의지가 가진 힘!」{NEW}\n「라이프 스트림에 흩어지지 않고\n 이곳에 모인 거다!\n 크하하하!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1537,7 +1888,7 @@
           " 제노바의 리유니온과",
           " 세피로스의 의지가 가진 힘!」",
           "「라이프 스트림에 흩어지지 않고",
-          " 이곳에 모인 거야!",
+          " 이곳에 모인 거다!",
           " 크하하하!」"
         ]
       },
@@ -1564,7 +1915,7 @@
     },
     "066-D1": {
       "japanese": "{TIFA}\n「宝条博士……何がそんなにうれしいの?\n どういうことかわかってるの……?」",
-      "baseline": "{TIFA}\n「호조 박사님…… 뭐가 그렇게 좋죠?\n 이게 무슨 뜻인지 알아요……?」",
+      "baseline": "{TIFA}\n「호조 박사님……뭐가 그렇게 좋으세요?\n 이게 무슨 뜻인지 알고는 계신 거예요……?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1574,8 +1925,27 @@
         "japanese_hex": "EC E7 DD FB C9 FB CA FE 29 FC B4 D2 D2 FB 27 0B 5D 99 73 75 69 8D 57 6D 7B AF E7 3F 27 69 6D 69 53 67 4B 97 4B 9D 65 8B 7B D2 D2 AF DE",
         "patched_hex": "EC E7 DD FB C9 FB CA FE 29 FC B4 D2 D2 FB 27 0B 5D 99 73 75 69 8D 57 6D 7B AF E7 3F 27 69 6D 69 53 67 4B 97 4B 9D 65 8B 7B D2 D2 AF DE",
         "rewrite_runs": [
-          "「호조 박사님…… 뭐가 그렇게 좋죠?",
-          " 이게 무슨 뜻인지 알아요……?」"
+          "「호조 박사님……뭐가 그렇게 좋으세요?",
+          " 이게 무슨 뜻인지 알고는 계신 거예요……?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3606,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              236,
+              57
+            ],
+            "after": [
+              273,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1604,6 +1974,25 @@
           "「",
           "가 흑 마테리아를",
           " 갖고 있단 말이에요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3623,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              182,
+              57
+            ],
+            "after": [
+              194,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1621,7 +2010,7 @@
     },
     "068-D1": {
       "japanese": "{TIFA}\n「セフィロスはメテオを呼んでしまうのよ!\n みんな、みんな、死んじゃうのよ!」",
-      "baseline": "{TIFA}\n「세피로스가 메테오를 부를 거예요!\n 모두, 모두 죽는다고요!」",
+      "baseline": "{TIFA}\n「세피로스가 메테오를 불러 버릴 거예요!\n 모두, 모두, 죽는다고요!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1631,8 +2020,27 @@
         "japanese_hex": "EC E7 DD 5A 44 A6 8E 58 41 82 64 70 9B FA 6E 99 25 57 7D 69 7B 95 AE E7 3F 7F 99 73 3D 7F 99 73 3D FA 26 99 17 9F 69 7B 95 AE DE",
         "patched_hex": "EC E7 DD 5A 44 A6 8E 58 41 82 64 70 9B FA 6E 99 25 57 7D 69 7B 95 AE E7 3F 7F 99 73 3D 7F 99 73 3D FA 26 99 17 9F 69 7B 95 AE DE",
         "rewrite_runs": [
-          "「세피로스가 메테오를 부를 거예요!",
-          " 모두, 모두 죽는다고요!」"
+          "「세피로스가 메테오를 불러 버릴 거예요!",
+          " 모두, 모두, 죽는다고요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3640,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              226,
+              57
+            ],
+            "after": [
+              239,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1648,7 +2056,7 @@
     },
     "069-D1": {
       "japanese": "ルーファウス\n「もう、何を言っても遅い……\n そろそろ、ここから出た方が良さそうだ」",
-      "baseline": "루퍼스\n「이제 무슨 말을 해도 늦었어……\n 슬슬 여기서 나가는 게 좋겠군」",
+      "baseline": "루퍼스\n「이제, 무슨 말을 해도 늦었어……\n 슬슬, 여기서 나가는 게 좋겠군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1659,8 +2067,8 @@
         "patched_hex": "8A D0 44 A4 68 58 E7 DD 85 69 3D FB 27 9B FC 58 9D 65 85 FB 83 6D D2 D2 E7 3F 5D 8F 5D 8F 3D 53 53 4B 87 FA 6F 5F FA 7D 0B FC C5 55 5D 69 1F DE",
         "rewrite_runs": [
           "루퍼스",
-          "「이제 무슨 말을 해도 늦었어……",
-          " 슬슬 여기서 나가는 게 좋겠군」"
+          "「이제, 무슨 말을 해도 늦었어……",
+          " 슬슬, 여기서 나가는 게 좋겠군」"
         ]
       },
       "parts": [
@@ -1678,7 +2086,7 @@
     },
     "070-D1": {
       "japanese": "「君たちも一緒に来てもらおうか。\n いろいろと話が聞きたい」",
-      "baseline": "「너희도 함께 가자.\n 묻고 싶은 게 많다」",
+      "baseline": "「너희도 함께 가도록 하지.\n 듣고 싶은 이야기가 많거든」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1688,8 +2096,8 @@
         "japanese_hex": "DD FB AB 5F 61 85 FA 5D FE 8E 75 FC 87 65 85 87 71 69 4B 3E E7 3F 6D 8F 6D 8F 67 FC 9B 0B FC 86 4D 5F 6D DE",
         "patched_hex": "DD FB AB 5F 61 85 FA 5D FE 8E 75 FC 87 65 85 87 71 69 4B 3E E7 3F 6D 8F 6D 8F 67 FC 9B 0B FC 86 4D 5F 6D DE",
         "rewrite_runs": [
-          "「너희도 함께 가자.",
-          " 묻고 싶은 게 많다」"
+          "「너희도 함께 가도록 하지.",
+          " 듣고 싶은 이야기가 많거든」"
         ]
       },
       "parts": [
@@ -1705,7 +2113,7 @@
     },
     "071-D1": {
       "japanese": "{BARRET}\n「おい! {CLOUD}!\n やめろっ! やめてくれ!」",
-      "baseline": "{BARRET}\n「이봐, {CLOUD}!\n 그만둬! 제발 그만둬!」",
+      "baseline": "{BARRET}\n「어이! {CLOUD}!\n 그만둬! 제발 그만둬!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1714,14 +2122,29 @@
         "string_id": 71,
         "japanese_hex": "EB E7 DD 71 6D AE 3F EA AE E7 3F 91 83 8F 9D AE 3F 91 83 65 4F 8D AE DE",
         "patched_hex": "EB E7 DD 71 6D AE 3F EA AE E7 3F 91 83 8F 9D AE 3F 91 83 65 4F 8D AE DE",
-        "window_width": [
-          153,
-          164
-        ],
         "rewrite_runs": [
-          "「이봐, ",
+          "「어이! ",
           "!",
           " 그만둬! 제발 그만둬!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3906,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              153,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1739,7 +2162,7 @@
     },
     "072-D1": {
       "japanese": "{RED XIII}\n「{CLOUD}! やめて! やめてよ!」",
-      "baseline": "{RED XIII}\n「{CLOUD}! 그만둬! 제발!」",
+      "baseline": "{RED XIII}\n「{CLOUD}! 그만둬! 제발 그만둬!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1750,7 +2173,26 @@
         "patched_hex": "EE E7 DD EA AE 3F 91 83 65 AE 3F 91 83 65 95 AE DE",
         "rewrite_runs": [
           "「",
-          "! 그만둬! 제발!」"
+          "! 그만둬! 제발 그만둬!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4139,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              229,
+              41
+            ],
+            "after": [
+              241,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1766,7 +2208,7 @@
     },
     "073": {
       "japanese": "{TIFA}\n「{CLOUD}ーーーーー!!」",
-      "baseline": "{TIFA}\n「{CLOUD}——!!」",
+      "baseline": "{TIFA}\n「{CLOUD}ーーーーー!!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1779,7 +2221,7 @@
         "patched_hex": "EC E7 DD EA D0 D0 D0 D0 D0 AE AE DE",
         "rewrite_runs": [
           "「",
-          "——!!」"
+          "ーーーーー!!」"
         ]
       },
       "parts": [
@@ -1820,7 +2262,7 @@
     },
     "002-D2-3": {
       "japanese": "スカーレット\n「すっご〜い!」",
-      "baseline": "스칼렛\n「굉장한데!」",
+      "baseline": "스칼렛\n「굉장~해!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1832,7 +2274,7 @@
         "patched_hex": "58 FC 3F 05 E7 DD 42 FA 65 01 D1 AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「굉장한데!」"
+          "「굉장~해!」"
         ]
       },
       "parts": [
@@ -1848,7 +2290,7 @@
     },
     "003-D2": {
       "japanese": "スカーレット\n「これ、ぜ〜んぶマテリアだわ!」",
-      "baseline": "스칼렛\n「이게 다 마테리아잖아!」",
+      "baseline": "스칼렛\n「이게, 전~부 마테리아잖아!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1859,7 +2301,7 @@
         "patched_hex": "58 FC 3F 05 E7 DD 6C 18 3D 95 D1 69 E4 5A A3 88 7A FB A2 85 AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「이게 다 마테리아잖아!」"
+          "「이게, 전~부 마테리아잖아!」"
         ]
       },
       "parts": [
@@ -1875,7 +2317,7 @@
     },
     "004-D2-3": {
       "japanese": "ルーファウス\n「外は豊富な魔晄。\n そして中心部はマテリアの宝庫。\n これぞまさに約束の地だな」",
-      "baseline": "루퍼스\n「밖에는 마황이 풍부하고\n 한가운데는 마테리아가 가득하지.\n 이거야말로 약속의 땅이군」",
+      "baseline": "루퍼스\n「밖에는 풍부한 마황.\n 그리고 중심부는 마테리아의 보고.\n 이거야말로 약속의 땅이군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1885,15 +2327,47 @@
         "string_id": 4,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD FB 9A 41 FD 20 FD A5 73 FA 69 FA 2B 3E E7 3F 5D 57 65 FB 9F FC 11 FB 18 41 7C 64 88 6A 7B FB C9 FE 3B 3E E7 3F 53 8D 1D 7D 55 75 FC A6 FC A9 7B FA 03 1F 73 DE",
         "patched_hex": "FA B3 FC 77 58 E7 DD FB 1A 8A E4 FA 38 69 A6 E4 5A FC A5 3E E7 3F 24 88 1E E4 8D 8A E4 5A A3 88 7A 7B E4 67 1E 3E E7 3F 6C 1F 6C 7F 26 8E E4 FA 76 74 7B E4 FA 86 6C 79 DE",
-        "window_width": [
-          194,
-          220
-        ],
         "rewrite_runs": [
           "루퍼스",
-          "「밖에는 마황이 풍부하고",
-          " 한가운데는 마테리아가 가득하지.",
+          "「밖에는 풍부한 마황.",
+          " 그리고 중심부는 마테리아의 보고.",
           " 이거야말로 약속의 땅이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4877,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              194,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4877,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              194,
+              73
+            ],
+            "after": [
+              220,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1913,7 +2387,7 @@
     },
     "005-D2-3": {
       "japanese": "宝条\n「約束の地など存在しない。\n 伝説……言い伝え\n ……ばかばかしい」",
-      "baseline": "호조\n「약속의 땅 같은 건 존재하지 않아.\n 전설…… 구전……\n ……어처구니없군」",
+      "baseline": "호조\n「약속의 땅 같은 건 존재하지 않아.\n 전설……전해 오는 이야기\n ……허무맹랑하군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1926,8 +2400,8 @@
         "rewrite_runs": [
           "호조",
           "「약속의 땅 같은 건 존재하지 않아.",
-          " 전설…… 구전……",
-          " ……어처구니없군」"
+          " 전설……전해 오는 이야기",
+          " ……허무맹랑하군」"
         ]
       },
       "parts": [
@@ -1947,7 +2421,7 @@
     },
     "006-D2-3": {
       "japanese": "ルーファウス\n「想像していたとおりのものがここにある。\n それで良いではないか?」{NEW}\n「そのカタさが\n 二流科学者の限界だな」",
-      "baseline": "루퍼스\n「상상하던 것이 여기 있잖나.\n 그거면 됐지 않나?」{NEW}\n「그 융통성 없는 사고가\n 이류 과학자의 한계다」",
+      "baseline": "루퍼스\n「상상했던 그대로가 여기에 있어.\n 그거면 되지 않나?」{NEW}\n「그 융통성 없는 사고가\n 이류 과학자의 한계로군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1959,10 +2433,10 @@
         "patched_hex": "FA B3 FC 77 58 E7 DD 0A 0A 0E 75 E4 1F 6C E4 82 71 6E E4 91 79 3E E7 3F 24 1A 8E E4 FA 75 9B E4 7C 28 AF DE E8 DD 24 E4 FD 3F FD 3F E3 6C E7 3F 35 FA B8 E4 20 FC 8C 92 7B E4 A6 FA 17 9B DE",
         "rewrite_runs": [
           "루퍼스",
-          "「상상하던 것이 여기 있잖나.",
-          " 그거면 됐지 않나?」",
+          "「상상했던 그대로가 여기에 있어.",
+          " 그거면 되지 않나?」",
           "「그 융통성 없는 사고가",
-          " 이류 과학자의 한계다」"
+          " 이류 과학자의 한계로군」"
         ]
       },
       "parts": [
@@ -1984,7 +2458,7 @@
     },
     "007-D2-3": {
       "japanese": "ルーファウス\n「どうした!?」",
-      "baseline": "루퍼스\n「무슨 일이야!?」",
+      "baseline": "루퍼스\n「무슨 일이지!?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -1996,7 +2470,7 @@
         "patched_hex": "FA B3 FC 77 58 E7 DD 80 FB 6D E4 90 6C FB 3A AE AF DE",
         "rewrite_runs": [
           "루퍼스",
-          "「무슨 일이야!?」"
+          "「무슨 일이지!?」"
         ]
       },
       "parts": [
@@ -2012,7 +2486,7 @@
     },
     "008-D2-3": {
       "japanese": "スカーレット\n「壁の中よ!\n 何か入ってる! 動いてる!」",
-      "baseline": "스칼렛\n「벽 안쪽이야!\n 뭔가 있어! 움직이잖아!」",
+      "baseline": "스칼렛\n「벽 안쪽이야!\n 뭔가 들어 있어! 움직이잖아!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2025,7 +2499,7 @@
         "rewrite_runs": [
           "스칼렛",
           "「벽 안쪽이야!",
-          " 뭔가 있어! 움직이잖아!」"
+          " 뭔가 들어 있어! 움직이잖아!」"
         ]
       },
       "parts": [
@@ -2071,7 +2545,7 @@
     },
     "010-D2-3": {
       "japanese": "宝条\n「……本当にいたのか。\n 信じてはいなかった」",
-      "baseline": "호조\n「……정말 있었군.\n 믿지는 않았는데」",
+      "baseline": "호조\n「……정말로 있었나.\n 믿지는 않았는데」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2083,7 +2557,7 @@
         "patched_hex": "AB C4 E7 DD D2 D2 96 26 8E E4 91 81 23 3E E7 3F FB 16 9B E4 7C 7E 81 9B 5C DE",
         "rewrite_runs": [
           "호조",
-          "「……정말 있었군.",
+          "「……정말로 있었나.",
           " 믿지는 않았는데」"
         ]
       },
@@ -2102,7 +2576,7 @@
     },
     "011-D2-3": {
       "japanese": "ルーファウス\n「なんだというのだ?」",
-      "baseline": "루퍼스\n「대체 뭔데?」",
+      "baseline": "루퍼스\n「그게 대체 뭐지?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2114,7 +2588,7 @@
         "patched_hex": "FA B3 FC 77 58 E7 DD 61 A8 1E AF DE",
         "rewrite_runs": [
           "루퍼스",
-          "「대체 뭔데?」"
+          "「그게 대체 뭐지?」"
         ]
       },
       "parts": [
@@ -2130,7 +2604,7 @@
     },
     "012-D2": {
       "japanese": "宝条\n「……ウェポン。\n 星が生み出すモンスター」{NEW}\n「星の危機にあらわれて\n すべてを無にする……」{NEW}\n「ガスト博士のレポートには\n そう記されていたな」",
-      "baseline": "호조\n「……웨폰.\n 별이 만들어 낸 몬스터다」{NEW}\n「별이 위기에 처하면 나타나\n 모든 것을 무로 돌리지……」{NEW}\n「가스트 박사의 보고서에\n 그렇게 적혀 있었어」",
+      "baseline": "호조\n「……웨폰.\n 별이 만들어 내는 몬스터」{NEW}\n「별이 위기에 처하면 나타나\n 모든 것을 무로 돌린다……」{NEW}\n「가스트 박사의 보고서에는\n 그렇게 적혀 있었지」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2142,11 +2616,11 @@
         "rewrite_runs": [
           "호조",
           "「……웨폰.",
-          " 별이 만들어 낸 몬스터다」",
+          " 별이 만들어 내는 몬스터」",
           "「별이 위기에 처하면 나타나",
-          " 모든 것을 무로 돌리지……」",
-          "「가스트 박사의 보고서에",
-          " 그렇게 적혀 있었어」"
+          " 모든 것을 무로 돌린다……」",
+          "「가스트 박사의 보고서에는",
+          " 그렇게 적혀 있었지」"
         ]
       },
       "parts": [
@@ -2172,7 +2646,7 @@
     },
     "014-D2-3": {
       "japanese": "ルーファウス\n「そんなレポートは見たことがない。\n ……どこにある?」",
-      "baseline": "루퍼스\n「그런 보고서는 본 적 없는데.\n ……어디 있나?」",
+      "baseline": "루퍼스\n「그런 보고서는 본 적이 없어.\n ……어디 있지?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2184,8 +2658,8 @@
         "patched_hex": "FA B3 FC 77 58 E7 DD 24 51 E4 88 48 66 31 E4 FB 31 E4 65 6C E4 30 79 3E E7 3F D2 D2 09 FA 97 6E E4 91 9B AF DE",
         "rewrite_runs": [
           "루퍼스",
-          "「그런 보고서는 본 적 없는데.",
-          " ……어디 있나?」"
+          "「그런 보고서는 본 적이 없어.",
+          " ……어디 있지?」"
         ]
       },
       "parts": [
@@ -2203,7 +2677,7 @@
     },
     "015-D2-3": {
       "japanese": "宝条\n「ここだ、ここ」",
-      "baseline": "호조\n「여기, 여기야」",
+      "baseline": "호조\n「여기다, 여기」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2215,7 +2689,7 @@
         "patched_hex": "AB C4 E7 DD 82 71 79 3D 82 71 DE",
         "rewrite_runs": [
           "호조",
-          "「여기, 여기야」"
+          "「여기다, 여기」"
         ]
       },
       "parts": [
@@ -2231,7 +2705,7 @@
     },
     "016-D2-3": {
       "japanese": "ルーファウス\n「君は隠し事が多いな」",
-      "baseline": "루퍼스\n「숨기는 게 많군」",
+      "baseline": "루퍼스\n「자네는 숨기는 게 많군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2243,7 +2717,7 @@
         "patched_hex": "FA B3 FC 77 58 E7 DD 92 AA 31 E4 FB 62 71 1E E4 91 31 1B E4 FA C3 23 DE",
         "rewrite_runs": [
           "루퍼스",
-          "「숨기는 게 많군」"
+          "「자네는 숨기는 게 많군」"
         ]
       },
       "parts": [
@@ -2259,7 +2733,7 @@
     },
     "017-D2-3": {
       "japanese": "スカーレット\n「社長……\n なんだかイヤ〜な予感がするわ」",
-      "baseline": "스칼렛\n「사장님……\n 왠지 불길한 예감이 들어요」",
+      "baseline": "스칼렛\n「사장님……\n 왠지 불길~한 예감이 들어요」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2272,7 +2746,7 @@
         "rewrite_runs": [
           "스칼렛",
           "「사장님……",
-          " 왠지 불길한 예감이 들어요」"
+          " 왠지 불길~한 예감이 들어요」"
         ]
       },
       "parts": [
@@ -2290,7 +2764,7 @@
     },
     "018-D2-3": {
       "japanese": "ルーファウス\n「フム……一度飛空艇に帰ろうか。\n 本格的な調査の準備も必要だしな」",
-      "baseline": "루퍼스\n「흠…… 일단 비공정으로 돌아갈까.\n 본격적으로 조사하려면 준비도 필요하니」",
+      "baseline": "루퍼스\n「흠……일단 비공정으로 돌아갈까.\n 본격적인 조사를 하려면 준비도 필요하니 말이야」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2300,14 +2774,46 @@
         "string_id": 18,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD 44 80 D2 D2 FA 5D FE 8A FB 98 FA C7 FC 0B 75 FC 9C 8F 69 4B 3E E7 3F FB AA FD 4C FB 75 73 FD 05 FD 5C 7B FD 14 FA 66 85 FA 00 FC BE 1F 57 73 DE",
         "patched_hex": "FA B3 FC 77 58 E7 DD FC B3 D2 D2 90 FA 65 E4 43 FA 1E 96 6E E4 E5 7A 13 9B 3E E7 3F FB 31 CA 65 8F E4 C4 6D 7B E4 FB E4 43 45 E4 FC 8A 85 A5 1E DE",
-        "window_width": [
-          221,
-          260
-        ],
         "rewrite_runs": [
           "루퍼스",
-          "「흠…… 일단 비공정으로 돌아갈까.",
-          " 본격적으로 조사하려면 준비도 필요하니」"
+          "「흠……일단 비공정으로 돌아갈까.",
+          " 본격적인 조사를 하려면 준비도 필요하니 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4644,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              221,
+              57
+            ],
+            "after": [
+              301,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4644,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              221,
+              57
+            ],
+            "after": [
+              301,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2325,7 +2831,7 @@
     },
     "019-D2-3": {
       "japanese": "スカーレット\n「ちょっと!!\n どこから来たのよっ!」",
-      "baseline": "스칼렛\n「잠깐!\n 어디서 온 거야!」",
+      "baseline": "스칼렛\n「잠깐!!\n 어디서 온 거야!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2337,7 +2843,7 @@
         "patched_hex": "58 FC 3F 05 E7 DD 6C 03 85 AE AE E7 3F 09 FA 97 54 E4 FB A4 E4 18 99 AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「잠깐!",
+          "「잠깐!!",
           " 어디서 온 거야!」"
         ]
       },
@@ -2381,7 +2887,7 @@
     },
     "021-D2": {
       "japanese": "{CLOUD}\n「ここはあんたたちの\n 手には負えない」{NEW}\n「あとは俺にまかせて\n さっさと出て行け」",
-      "baseline": "{CLOUD}\n「당신들이 감당할 수 있는\n 곳이 아니야」{NEW}\n「이제 나한테 맡기고\n 얼른 나가」",
+      "baseline": "{CLOUD}\n「여기는 너희가\n 감당할 수 있는 곳이 아니야」{NEW}\n「나머지는 나한테 맡기고\n 얼른 나가」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2391,10 +2897,29 @@
         "japanese_hex": "EA E7 DD 53 53 41 6B 99 5F 5F 61 7B E7 3F FA 72 75 41 FE 2E 6F 73 6D DE E8 DD 6B 67 41 FC B1 75 7D 4B 5B 65 E7 3F 55 9D 55 67 FA 6F 65 FA 7E 51 DE",
         "patched_hex": "EA E7 DD 82 FA 30 E4 00 77 4B 6C E7 3F FA 01 00 04 E4 BB E4 30 79 DE E8 DD 28 FA CE 9D E4 6F 1B E4 FA C8 FA 0F A8 3E E7 3F FC 6B 88 E4 28 13 A8 DE",
         "rewrite_runs": [
-          "「당신들이 감당할 수 있는",
-          " 곳이 아니야」",
-          "「이제 나한테 맡기고",
+          "「여기는 너희가",
+          " 감당할 수 있는 곳이 아니야」",
+          "「나머지는 나한테 맡기고",
           " 얼른 나가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2565,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              165,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
         ]
       },
       "parts": [
@@ -2414,7 +2939,7 @@
     },
     "022-D2-3": {
       "japanese": "ルーファウス\n「……おまえにまかせる?\n フッ……良くわからないな」",
-      "baseline": "루퍼스\n「……네게 맡기라고?\n 훗…… 무슨 소린지 모르겠군」",
+      "baseline": "루퍼스\n「……네게 맡기라고?\n 훗……무슨 소린지 모르겠군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2424,14 +2949,46 @@
         "string_id": 22,
         "japanese_hex": "8A D0 44 A4 68 58 E7 DD D2 D2 71 7D 6F 75 7D 4B 5B 8B AF E7 3F 44 9C D2 D2 FC C5 4F 97 4B 87 73 6D 73 DE",
         "patched_hex": "FA B3 FC 77 58 E7 DD D2 D2 2D 6E 1B E4 FA C8 FA 0F A8 AF E7 3F FE 02 D2 D2 FB C9 E4 5E 97 1D 31 44 DE",
-        "window_width": [
-          170,
-          198
-        ],
         "rewrite_runs": [
           "루퍼스",
           "「……네게 맡기라고?",
-          " 훗…… 무슨 소린지 모르겠군」"
+          " 훗……무슨 소린지 모르겠군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4709,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              170,
+              57
+            ],
+            "after": [
+              198,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4709,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              170,
+              57
+            ],
+            "after": [
+              198,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2449,7 +3006,7 @@
     },
     "023-D2-3": {
       "japanese": "{CLOUD}\n「ここはリユニオンの最終地点。\n すべてが終わり、また始まる場所」",
-      "baseline": "{CLOUD}\n「여기는 리유니온의 최종 목적지.\n 모든 것이 끝나고 다시 시작되는 곳」",
+      "baseline": "{CLOUD}\n「여기는 리유니온의 최종 지점.\n 모든 것이 끝나고, 다시 시작되는 곳」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2460,8 +3017,44 @@
         "japanese_hex": "EA E7 DD 53 53 41 88 92 74 70 98 7B FB 39 FB DA FA 03 FA 30 3E E7 3F 59 07 65 0B FB DA 97 89 3D 7D 5F FB 7A 7D 8B FB 1A FB 1B DE",
         "patched_hex": "EA E7 DD 82 71 31 E4 88 A9 32 FB A4 7B E4 CC FB D3 3E E7 3F 5E 4A E4 1B E4 FA 3F 28 3D 79 B0 E4 B0 FB C6 47 31 E4 93 73 DE",
         "rewrite_runs": [
-          "「여기는 리유니온의 최종 목적지.",
-          " 모든 것이 끝나고 다시 시작되는 곳」"
+          "「여기는 리유니온의 최종 지점.",
+          " 모든 것이 끝나고, 다시 시작되는 곳」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2589,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              233,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2589,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              233,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2477,7 +3070,7 @@
     },
     "025-D2-3": {
       "japanese": "{BARRET}\n「おう!\n 助けに来てやったぞ!」",
-      "baseline": "{BARRET}\n「이봐!\n 도우러 왔다!」",
+      "baseline": "{BARRET}\n「어이!\n 도와주러 왔다고!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2488,8 +3081,8 @@
         "japanese_hex": "EB E7 DD 71 69 AE E7 3F FC BD 51 75 FC 87 65 91 9D 5F 1D AE DE",
         "patched_hex": "EB E7 DD 83 68 AE E7 3F 45 68 50 FB AB 79 1E AE DE",
         "rewrite_runs": [
-          "「이봐!",
-          " 도우러 왔다!」"
+          "「어이!",
+          " 도와주러 왔다고!」"
         ]
       },
       "parts": [
@@ -2505,7 +3098,7 @@
     },
     "026-D2-3": {
       "japanese": "{RED XIII}\n「来たよ!\n 助けに来たよ、{CLOUD}!」",
-      "baseline": "{RED XIII}\n「왔어!\n 도우러 왔어, {CLOUD}!」",
+      "baseline": "{RED XIII}\n「왔어!\n 도와주러 왔어, {CLOUD}!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2517,8 +3110,44 @@
         "patched_hex": "EE E7 DD FB AB 09 AE E7 3F 45 68 50 FB AB 09 3D EA AE DE",
         "rewrite_runs": [
           "「왔어!",
-          " 도우러 왔어, ",
+          " 도와주러 왔어, ",
           "!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4038,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              199,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4038,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              199,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2536,7 +3165,7 @@
     },
     "028-D2-3": {
       "japanese": "{CLOUD}\n「ありがとう……{BARRET}。\n 黒マテリアは?」",
-      "baseline": "{CLOUD}\n「고마워…… {BARRET}.\n 흑 마테리아는?」",
+      "baseline": "{CLOUD}\n「고마워……{BARRET}.\n 흑 마테리아는?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2547,7 +3176,7 @@
         "japanese_hex": "EA E7 DD 6B 89 0B 67 69 D2 D2 EB 3E E7 3F FA 18 7C 64 88 6A 41 AF DE",
         "patched_hex": "EA E7 DD 1E 5A FB B7 D2 D2 EB 3E E7 3F C8 E4 5A A3 88 7A 31 AF DE",
         "rewrite_runs": [
-          "「고마워…… ",
+          "「고마워……",
           ".",
           " 흑 마테리아는?」"
         ]
@@ -2567,7 +3196,7 @@
     },
     "029-D2-3": {
       "japanese": "{CLOUD}\n「ありがとう……{RED XIII}。\n 黒マテリアは?」",
-      "baseline": "{CLOUD}\n「고마워…… {RED XIII}.\n 흑 마테리아는?」",
+      "baseline": "{CLOUD}\n「고마워……{RED XIII}.\n 흑 마테리아는?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2578,7 +3207,7 @@
         "japanese_hex": "EA E7 DD 6B 89 0B 67 69 D2 D2 EE 3E E7 3F FA 18 7C 64 88 6A 41 AF DE",
         "patched_hex": "EA E7 DD 1E 5A FB B7 D2 D2 EE 3E E7 3F C8 E4 5A A3 88 7A 31 AF DE",
         "rewrite_runs": [
-          "「고마워…… ",
+          "「고마워……",
           ".",
           " 흑 마테리아는?」"
         ]
@@ -2654,7 +3283,7 @@
     },
     "032-D2-3": {
       "japanese": "{CLOUD}\n「ここからは俺がやる。\n 黒マテリアを……俺に」",
-      "baseline": "{CLOUD}\n「이제부터 내가 할게.\n 흑 마테리아를…… 나한테 줘」",
+      "baseline": "{CLOUD}\n「이제부터는 내가 할게.\n 흑 마테리아를……나한테」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2664,13 +3293,45 @@
         "string_id": 32,
         "japanese_hex": "EA E7 DD 53 53 4B 87 41 FC B1 0B 91 8B 3E E7 3F FA 18 7C 64 88 6A 9B D2 D2 FC B1 75 DE",
         "patched_hex": "EA E7 DD 82 71 54 69 FC 60 E4 6F 13 E4 04 1B 3E E7 3F C8 E4 5A A3 88 7A 0D D2 D2 6F 1B DE",
-        "window_width": [
-          173,
-          200
-        ],
         "rewrite_runs": [
-          "「이제부터 내가 할게.",
-          " 흑 마테리아를…… 나한테 줘」"
+          "「이제부터는 내가 할게.",
+          " 흑 마테리아를……나한테」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2735,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              173,
+              57
+            ],
+            "after": [
+              200,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2735,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              173,
+              57
+            ],
+            "after": [
+              200,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2739,7 +3400,7 @@
     },
     "035-D2-3": {
       "japanese": "{BARRET}\n「じゃあ、これ。\n すげえプレッシャーだったぜ」",
-      "baseline": "{BARRET}\n「자, 여기.\n 부담감이 장난 아니더군」",
+      "baseline": "{BARRET}\n「그럼, 여기.\n 부담감이 장난 아니더군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2750,7 +3411,7 @@
         "japanese_hex": "EB E7 DD 17 9F 6B 3D 53 8D 3E E7 3F 59 11 6F 2D 8C 9C 56 9E D0 1F 9D 5F 1B DE",
         "patched_hex": "EB E7 DD 92 3D 82 71 3E E7 3F FA 23 93 AD E4 58 66 DC 58 FB 9F 79 1E DE",
         "rewrite_runs": [
-          "「자, 여기.",
+          "「그럼, 여기.",
           " 부담감이 장난 아니더군」"
         ]
       },
@@ -2794,7 +3455,7 @@
     },
     "037-D2-3": {
       "japanese": "{CLOUD}\n「ありがとう。\n あとは俺が…………{PAUSE}やります」",
-      "baseline": "{CLOUD}\n「고마워.\n 이제 제가…………{PAUSE} 하겠습니다」",
+      "baseline": "{CLOUD}\n「고마워.\n 나머지는 내가…………{PAUSE}하겠습니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2806,8 +3467,44 @@
         "patched_hex": "EA E7 DD 1E 5A FB B7 3E E7 3F 28 FA CE 9D E4 6F 13 D2 D2 D2 D2 FE DC FC 8E 32 79 DE",
         "rewrite_runs": [
           "「고마워.",
-          " 이제 제가…………",
-          " 하겠습니다」"
+          " 나머지는 내가…………",
+          "하겠습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2762,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              210,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2762,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              210,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2875,7 +3572,7 @@
     },
     "043-D2-3": {
       "japanese": "{CLOUD}\n「みんな、今までありがとう。\n それに……ごめんなさい」",
-      "baseline": "{CLOUD}\n「여러분, 그동안 고마웠습니다.\n 그리고…… 미안합니다」",
+      "baseline": "{CLOUD}\n「다들, 지금까지 고마웠어.\n 그리고……미안합니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2890,8 +3587,8 @@
           204
         ],
         "rewrite_runs": [
-          "「여러분, 그동안 고마웠습니다.",
-          " 그리고…… 미안합니다」"
+          "「다들, 지금까지 고마웠어.",
+          " 그리고……미안합니다」"
         ]
       },
       "parts": [
@@ -2961,7 +3658,7 @@
     },
     "046-D2-3": {
       "japanese": "{CLOUD}\n「特に{TIFA}……さん。\n 本当にごめんなさい」{NEW}\n「いろいろ良くしてくれたのに……\n なんて言ったらいいのか……」",
-      "baseline": "{CLOUD}\n「특히 {TIFA}…… 씨.\n 정말 미안합니다」{NEW}\n「많이 챙겨 주셨는데……\n 뭐라고 말씀드려야 할지……」",
+      "baseline": "{CLOUD}\n「특히 {TIFA}…… 씨.\n 정말 미안합니다」{NEW}\n「여러모로 잘해 주셨는데……\n 뭐라고 말씀드려야 할지……」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -2975,8 +3672,44 @@
           "「특히 ",
           "…… 씨.",
           " 정말 미안합니다」",
-          "「많이 챙겨 주셨는데……",
+          "「여러모로 잘해 주셨는데……",
           " 뭐라고 말씀드려야 할지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3007,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              187,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3007,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              187,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2998,7 +3731,7 @@
     },
     "047-D2": {
       "japanese": "{CLOUD}\n「俺、{CLOUD}には\n なりきれませんでした」{NEW}\n「{TIFA}さん……\n いつかどこかで本当の{CLOUD}くんに\n 会えるといいですね」",
-      "baseline": "{CLOUD}\n「전 {CLOUD}가\n 되지 못했습니다」{NEW}\n「{TIFA} 씨……\n 언젠가 어딘가에서 진짜 {CLOUD}를\n 만날 수 있으면 좋겠네요」",
+      "baseline": "{CLOUD}\n「저, {CLOUD}가\n 끝내 되지는 못했습니다」{NEW}\n「{TIFA} 씨……\n 언젠가 어딘가에서 진짜 {CLOUD} 군을\n 만날 수 있으면 좋겠네요」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3008,14 +3741,33 @@
         "japanese_hex": "EA E7 DD FC B1 3D EA 75 41 E7 3F 73 89 4D 8D 7D 5B 99 25 57 5F DE E8 DD EC 55 99 D2 D2 E7 3F 6D 63 4B 27 53 4B 25 FB AA FB 95 7B EA 4F 99 75 E7 3F FB 03 6F 8B 67 6D 6D 25 59 79 DE",
         "patched_hex": "EA E7 DD 95 3D EA 13 E7 3F 47 9B E4 FB 0D 0E 09 85 DE E8 DD EC FB 7E D2 D2 E7 3F FB 90 FB D6 13 3D 09 FA 97 FB 50 13 E4 9D 96 A6 E4 EA FB 7E 0D E7 3F 5C FA 42 E4 BB E4 91 0B 59 E4 98 1D AA 85 DE",
         "rewrite_runs": [
-          "「전 ",
+          "「저, ",
           "가",
-          " 되지 못했습니다」",
+          " 끝내 되지는 못했습니다」",
           "「",
           " 씨……",
           " 언젠가 어딘가에서 진짜 ",
-          "를",
+          " 군을",
           " 만날 수 있으면 좋겠네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3024,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              258,
+              57
+            ],
+            "after": [
+              267,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
         ]
       },
       "parts": [
@@ -3043,7 +3795,7 @@
     },
     "049-D2-3": {
       "japanese": "宝条\n「クックックッ……\n 素晴らしい……」{NEW}\n「私の実験がパーフェクトに\n 成功したわけだな」",
-      "baseline": "호조\n「큭큭큭……\n 훌륭해……」{NEW}\n「내 실험이 완벽하게\n 성공한 거로군」",
+      "baseline": "호조\n「크크크……\n 훌륭해……」{NEW}\n「내 실험이 완벽하게\n 성공했다는 거로군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3055,10 +3807,10 @@
         "patched_hex": "AB C4 E7 DD FD AB FD AB FD AB D2 D2 E7 3F FD C0 FD 51 A5 23 D2 D2 DE E8 DD 6F E4 78 FC 96 6C E4 FB A9 FB 2D AD E7 3F FA 11 FA 1E A6 E4 18 79 DE",
         "rewrite_runs": [
           "호조",
-          "「큭큭큭……",
+          "「크크크……",
           " 훌륭해……」",
           "「내 실험이 완벽하게",
-          " 성공한 거로군」"
+          " 성공했다는 거로군」"
         ]
       },
       "parts": [
@@ -3080,7 +3832,7 @@
     },
     "050-D2-3": {
       "japanese": "宝条\n「おまえ、ナンバーはいくつだ?\n ん? イレズミはどこだ?」",
-      "baseline": "호조\n「네 번호는 몇 번이지?\n 응? 문신은 어디에 있나?」",
+      "baseline": "호조\n「너, 번호가 몇 번이지?\n 응? 문신은 어디 있나?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3092,8 +3844,8 @@
         "patched_hex": "AB C4 E7 DD 2D 3D FB 63 92 31 E4 FC C4 8F 13 AF E7 3F FB BE AF E4 60 77 8A E4 09 FE 0E 9B AF DE",
         "rewrite_runs": [
           "호조",
-          "「네 번호는 몇 번이지?",
-          " 응? 문신은 어디에 있나?」"
+          "「너, 번호가 몇 번이지?",
+          " 응? 문신은 어디 있나?」"
         ]
       },
       "parts": [
@@ -3111,7 +3863,7 @@
     },
     "051-D2": {
       "japanese": "{CLOUD}\n「宝条博士……\n 俺、ナンバー、ありません」{NEW}\n「俺、失敗作だから博士が\n ナンバーをくれませんでした」",
-      "baseline": "{CLOUD}\n「호조 박사님……\n 전 번호가 없습니다」{NEW}\n「전 실패작이라 박사님께서\n 번호를 주시지 않았습니다」",
+      "baseline": "{CLOUD}\n「호조 박사님……\n 저, 번호가, 없습니다」{NEW}\n「저, 실패작이어서 박사님이\n 번호를 주시지 않았습니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3122,9 +3874,28 @@
         "patched_hex": "EA E7 DD AB C4 E4 FB 19 6D FA 63 D2 D2 E7 3F 94 3D FB 63 92 3D 30 FC 66 32 79 DE E8 DD 94 3D 78 FC 75 FB C6 6C A8 54 E4 FB 19 6D FA 63 6C E7 3F FB 63 92 0D E4 9A 9B E4 7C 7E FC 66 32 79 DE",
         "rewrite_runs": [
           "「호조 박사님……",
-          " 전 번호가 없습니다」",
-          "「전 실패작이라 박사님께서",
+          " 저, 번호가, 없습니다」",
+          "「저, 실패작이어서 박사님이",
           " 번호를 주시지 않았습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3060,
+            "id": 1,
+            "before": [
+              70,
+              10,
+              175,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
         ]
       },
       "parts": [
@@ -3178,7 +3949,7 @@
     },
     "055-D2-3": {
       "japanese": "宝条\n「だまれ、失敗作め……」",
-      "baseline": "호조\n「닥쳐라, 실패작……」",
+      "baseline": "호조\n「닥쳐라, 이 실패작아……」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3190,7 +3961,43 @@
         "patched_hex": "AB C4 E7 DD FA 64 FC 27 A8 3D 78 FC 75 FB C6 D2 D2 DE",
         "rewrite_runs": [
           "호조",
-          "「닥쳐라, 실패작……」"
+          "「닥쳐라, 이 실패작아……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5339,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              157,
+              41
+            ],
+            "after": [
+              170,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5339,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              157,
+              41
+            ],
+            "after": [
+              170,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3206,7 +4013,7 @@
     },
     "056-D2-3": {
       "japanese": "{CLOUD}\n「博士……ナンバー、ください。\n 俺にもナンバーをください……」",
-      "baseline": "{CLOUD}\n「박사님…… 번호를 주세요.\n 저한테도 번호를 주세요……」",
+      "baseline": "{CLOUD}\n「박사님……번호를, 주세요.\n 저한테도 번호를 주세요……」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3217,8 +4024,44 @@
         "japanese_hex": "EA E7 DD FE 29 FC B4 D2 D2 72 98 00 D0 3D 4F 1F 55 6D 3E E7 3F FC B1 75 85 72 98 00 D0 9B 4F 1F 55 6D D2 D2 DE",
         "patched_hex": "EA E7 DD FB 19 6D FA 63 D2 D2 FB 63 92 0D 3D 9A 72 85 3E E7 3F 56 1B 45 E4 FB 63 92 0D E4 9A 72 85 D2 D2 DE",
         "rewrite_runs": [
-          "「박사님…… 번호를 주세요.",
+          "「박사님……번호를, 주세요.",
           " 저한테도 번호를 주세요……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3079,
+            "id": 1,
+            "before": [
+              70,
+              10,
+              188,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3079,
+            "id": 1,
+            "before": [
+              70,
+              10,
+              188,
+              57
+            ],
+            "after": [
+              192,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3234,7 +4077,7 @@
     },
     "061-D2-3": {
       "japanese": "{TIFA}\n「私の声、聞こえないの!?」",
-      "baseline": "{TIFA}\n「내 목소리가 안 들려!?」",
+      "baseline": "{TIFA}\n「내 목소리가, 안 들려!?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3245,7 +4088,7 @@
         "japanese_hex": "EC E7 DD FC B5 7B FC CB 3D FC 86 53 6F 73 6D 7B AE AF DE",
         "patched_hex": "EC E7 DD 6F E4 26 6C 3D 4B 88 9B E4 7C 31 E4 18 7F AE AF DE",
         "rewrite_runs": [
-          "「내 목소리가 안 들려!?」"
+          "「내 목소리가, 안 들려!?」"
         ]
       },
       "parts": [
@@ -3290,7 +4133,7 @@
     },
     "064-D2": {
       "japanese": "宝条\n「見たか!! セフィロスだぞ!\n やはり、ここにいたのだ!」",
-      "baseline": "호조\n「봤나! 세피로스다!\n 역시 여기에 있었군!」",
+      "baseline": "호조\n「봤나!! 세피로스다!\n 역시, 여기에 있었군!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3301,8 +4144,8 @@
         "patched_hex": "AB C4 E7 DD FD 53 FA 5D FB 3A AE AE E4 72 76 8E 58 79 AE E7 3F FB 9A B0 3D 82 71 6E E4 91 81 23 AE DE",
         "rewrite_runs": [
           "호조",
-          "「봤나! 세피로스다!",
-          " 역시 여기에 있었군!」"
+          "「봤나!! 세피로스다!",
+          " 역시, 여기에 있었군!」"
         ]
       },
       "parts": [
@@ -3320,7 +4163,7 @@
     },
     "065-D2": {
       "japanese": "宝条\n「素晴らしい!\n ジェノバのリユニオンと\n セフィロスの意志のちから!」{NEW}\n「ライフストリームに拡散することなく\n ここに結集したのだ!\n クァックァックァッ!」",
-      "baseline": "호조\n「훌륭해!\n 제노바의 리유니온과\n 세피로스의 의지가 가진 힘!」{NEW}\n「라이프 스트림에 흩어지지 않고\n 이곳에 모인 거야!\n 크하하하!」",
+      "baseline": "호조\n「훌륭해!\n 제노바의 리유니온과\n 세피로스의 의지가 가진 힘!」{NEW}\n「라이프 스트림에 흩어지지 않고\n 이곳에 모인 거다!\n 크하하하!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3335,7 +4178,7 @@
           " 제노바의 리유니온과",
           " 세피로스의 의지가 가진 힘!」",
           "「라이프 스트림에 흩어지지 않고",
-          " 이곳에 모인 거야!",
+          " 이곳에 모인 거다!",
           " 크하하하!」"
         ]
       },
@@ -3362,7 +4205,7 @@
     },
     "066-D2-3": {
       "japanese": "{TIFA}\n「宝条博士……何がそんなにうれしいの?\n どういうことかわかってるの……?」",
-      "baseline": "{TIFA}\n「호조 박사님…… 뭐가 그렇게 좋죠?\n 이게 무슨 뜻인지 알아요……?」",
+      "baseline": "{TIFA}\n「호조 박사님……뭐가 그렇게 좋으세요?\n 이게 무슨 뜻인지 알고는 계신 거예요……?」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3373,8 +4216,44 @@
         "japanese_hex": "EC E7 DD FB C9 FB CA FE 29 FC B4 D2 D2 FB 27 0B 5D 99 73 75 69 8D 57 6D 7B AF E7 3F 27 69 6D 69 53 67 4B 97 4B 9D 65 8B 7B D2 D2 AF DE",
         "patched_hex": "EC E7 DD AB C4 E4 FB 19 6D D2 D2 61 13 E4 24 88 E4 71 FA 00 E4 18 7F AF E7 3F 6C 1B E4 80 FB 6D E4 90 8F 9B E4 E1 7A D2 D2 AF DE",
         "rewrite_runs": [
-          "「호조 박사님…… 뭐가 그렇게 좋죠?",
-          " 이게 무슨 뜻인지 알아요……?」"
+          "「호조 박사님……뭐가 그렇게 좋으세요?",
+          " 이게 무슨 뜻인지 알고는 계신 거예요……?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3606,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              236,
+              57
+            ],
+            "after": [
+              273,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3606,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              236,
+              57
+            ],
+            "after": [
+              273,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3403,6 +4282,25 @@
           "「",
           "가 흑 마테리아를",
           " 갖고 있단 말이에요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3623,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              182,
+              57
+            ],
+            "after": [
+              194,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
         ]
       },
       "parts": [
@@ -3420,7 +4318,7 @@
     },
     "068-D2-3": {
       "japanese": "{TIFA}\n「セフィロスはメテオを呼んでしまうのよ!\n みんな、みんな、死んじゃうのよ!」",
-      "baseline": "{TIFA}\n「세피로스가 메테오를 부를 거예요!\n 모두, 모두 죽는다고요!」",
+      "baseline": "{TIFA}\n「세피로스가 메테오를 불러 버릴 거예요!\n 모두, 모두, 죽는다고요!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3431,8 +4329,44 @@
         "japanese_hex": "EC E7 DD 5A 44 A6 8E 58 41 82 64 70 9B FA 6E 99 25 57 7D 69 7B 95 AE E7 3F 7F 99 73 3D 7F 99 73 3D FA 26 99 17 9F 69 7B 95 AE DE",
         "patched_hex": "EC E7 DD 72 76 8E 58 13 E4 5D A3 83 0D E4 69 0D E4 18 7F AE E7 3F 5E 49 3D 5E 49 3D FB E3 09 40 0C 79 1E AE DE",
         "rewrite_runs": [
-          "「세피로스가 메테오를 부를 거예요!",
-          " 모두, 모두 죽는다고요!」"
+          "「세피로스가 메테오를 불러 버릴 거예요!",
+          " 모두, 모두, 죽는다고요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3640,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              226,
+              57
+            ],
+            "after": [
+              239,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3640,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              226,
+              57
+            ],
+            "after": [
+              239,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3448,7 +4382,7 @@
     },
     "069-D2-3": {
       "japanese": "ルーファウス\n「もう、何を言っても遅い……\n そろそろ、ここから出た方が良さそうだ」",
-      "baseline": "루퍼스\n「이제 무슨 말을 해도 늦었어……\n 슬슬 여기서 나가는 게 좋겠군」",
+      "baseline": "루퍼스\n「이제, 무슨 말을 해도 늦었어……\n 슬슬, 여기서 나가는 게 좋겠군」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3460,8 +4394,8 @@
         "patched_hex": "FA B3 FC 77 58 E7 DD 55 31 3D 80 FB 6D E4 26 8B E4 01 45 E4 FD 34 81 79 D2 D2 E7 3F BF BF 3D 82 71 54 E4 28 13 31 E4 1B E4 98 1D 23 DE",
         "rewrite_runs": [
           "루퍼스",
-          "「이제 무슨 말을 해도 늦었어……",
-          " 슬슬 여기서 나가는 게 좋겠군」"
+          "「이제, 무슨 말을 해도 늦었어……",
+          " 슬슬, 여기서 나가는 게 좋겠군」"
         ]
       },
       "parts": [
@@ -3479,7 +4413,7 @@
     },
     "070-D2-3": {
       "japanese": "「君たちも一緒に来てもらおうか。\n いろいろと話が聞きたい」",
-      "baseline": "「너희도 함께 가자.\n 묻고 싶은 게 많다」",
+      "baseline": "「너희도 함께 가도록 하지.\n 듣고 싶은 이야기가 많거든」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3490,8 +4424,8 @@
         "japanese_hex": "DD FB AB 5F 61 85 FA 5D FE 8E 75 FC 87 65 85 87 71 69 4B 3E E7 3F 6D 8F 6D 8F 67 FC 9B 0B FC 86 4D 5F 6D DE",
         "patched_hex": "DD 2D FC B6 4B 45 E4 E3 FA 37 E4 84 FB E5 27 3E E7 3F 82 50 E4 13 9B E4 6C 7F FA 31 E4 FA 7F 1E E4 FA AF 23 DE",
         "rewrite_runs": [
-          "「너희도 함께 가자.",
-          " 묻고 싶은 게 많다」"
+          "「너희도 함께 가도록 하지.",
+          " 듣고 싶은 이야기가 많거든」"
         ]
       },
       "parts": [
@@ -3507,7 +4441,7 @@
     },
     "071-D2-3": {
       "japanese": "{BARRET}\n「おい! {CLOUD}!\n やめろっ! やめてくれ!」",
-      "baseline": "{BARRET}\n「이봐, {CLOUD}!\n 그만둬! 제발 그만둬!」",
+      "baseline": "{BARRET}\n「어이! {CLOUD}!\n 그만둬! 제발 그만둬!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3518,7 +4452,7 @@
         "japanese_hex": "EB E7 DD 71 6D AE 3F EA AE E7 3F 91 83 8F 9D AE 3F 91 83 65 4F 8D AE DE",
         "patched_hex": "EB E7 DD 09 6C AE E4 EA AE E7 3F 24 5C FA 7B A8 AE E4 24 5C 49 A8 1E AE DE",
         "rewrite_runs": [
-          "「이봐, ",
+          "「어이! ",
           "!",
           " 그만둬! 제발 그만둬!」"
         ]
@@ -3538,7 +4472,7 @@
     },
     "072-D2-3": {
       "japanese": "{RED XIII}\n「{CLOUD}! やめて! やめてよ!」",
-      "baseline": "{RED XIII}\n「{CLOUD}! 그만둬! 제발!」",
+      "baseline": "{RED XIII}\n「{CLOUD}! 그만둬! 제발 그만둬!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3550,7 +4484,43 @@
         "patched_hex": "EE E7 DD EA AE E4 24 5C 01 AE E4 FB 00 FC 33 AE DE",
         "rewrite_runs": [
           "「",
-          "! 그만둬! 제발!」"
+          "! 그만둬! 제발 그만둬!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4139,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              229,
+              41
+            ],
+            "after": [
+              241,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4139,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              229,
+              41
+            ],
+            "after": [
+              241,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3566,7 +4536,7 @@
     },
     "003-D3": {
       "japanese": "スカーレット\n「これ、ぜ〜んぶマテリアだわ!」",
-      "baseline": "스칼렛\n「이게 다 마테리아잖아!」",
+      "baseline": "스칼렛\n「이게, 전~부 마테리아잖아!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3577,7 +4547,7 @@
         "patched_hex": "58 FC 3F 05 E7 DD 6C 18 3D 95 D1 69 E4 5A A3 88 7A 6E 85 AE DE",
         "rewrite_runs": [
           "스칼렛",
-          "「이게 다 마테리아잖아!」"
+          "「이게, 전~부 마테리아잖아!」"
         ]
       },
       "parts": [
@@ -3593,7 +4563,7 @@
     },
     "012-D3": {
       "japanese": "宝条\n「……ウェポン。\n 星が生み出すモンスター」{NEW}\n「星の危機にあらわれて\n すべてを無にする……」{NEW}\n「ガスト博士のレポートには\n そう記されていたな」",
-      "baseline": "호조\n「……웨폰.\n 별이 만들어 낸 몬스터다」{NEW}\n「별이 위기에 처하면 나타나\n 모든 것을 무로 돌리지……」{NEW}\n「가스트 박사의 보고서에\n 그렇게 적혀 있었어」",
+      "baseline": "호조\n「……웨폰.\n 별이 만들어 내는 몬스터」{NEW}\n「별이 위기에 처하면 나타나\n 모든 것을 무로 돌린다……」{NEW}\n「가스트 박사의 보고서에는\n 그렇게 적혀 있었지」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3605,11 +4575,11 @@
         "rewrite_runs": [
           "호조",
           "「……웨폰.",
-          " 별이 만들어 낸 몬스터다」",
+          " 별이 만들어 내는 몬스터」",
           "「별이 위기에 처하면 나타나",
-          " 모든 것을 무로 돌리지……」",
-          "「가스트 박사의 보고서에",
-          " 그렇게 적혀 있었어」"
+          " 모든 것을 무로 돌린다……」",
+          "「가스트 박사의 보고서에는",
+          " 그렇게 적혀 있었지」"
         ]
       },
       "parts": [
@@ -3635,7 +4605,7 @@
     },
     "021-D3": {
       "japanese": "{CLOUD}\n「ここはあんたたちの\n 手には負えない」{NEW}\n「あとは俺にまかせて\n さっさと出て行け」",
-      "baseline": "{CLOUD}\n「당신들이 감당할 수 있는\n 곳이 아니야」{NEW}\n「이제 나한테 맡기고\n 얼른 나가」",
+      "baseline": "{CLOUD}\n「여기는 너희가\n 감당할 수 있는 곳이 아니야」{NEW}\n「나머지는 나한테 맡기고\n 얼른 나가」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3645,10 +4615,29 @@
         "japanese_hex": "EA E7 DD 53 53 41 6B 99 5F 5F 61 7B E7 3F FA 72 75 41 FE 2E 6F 73 6D DE E8 DD 6B 67 41 FC B1 75 7D 4B 5B 65 E7 3F 55 9D 55 67 FA 6F 65 FA 7E 51 DE",
         "patched_hex": "EA E7 DD 82 FA 30 E4 00 77 4B 6C E7 3F FA 01 00 04 E4 BB E4 30 79 DE E8 DD 28 FA CE 9D E4 28 6E 1B E4 FA C8 FA 0F A8 E7 3F FC 6B 88 E4 28 13 A8 DE",
         "rewrite_runs": [
-          "「당신들이 감당할 수 있는",
-          " 곳이 아니야」",
-          "「이제 나한테 맡기고",
+          "「여기는 너희가",
+          " 감당할 수 있는 곳이 아니야」",
+          "「나머지는 나한테 맡기고",
           " 얼른 나가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2565,
+            "id": 1,
+            "before": [
+              150,
+              10,
+              165,
+              57
+            ],
+            "after": [
+              188,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3695,7 +4684,7 @@
     },
     "047-D3": {
       "japanese": "{CLOUD}\n「俺、{CLOUD}には\n なりきれませんでした」{NEW}\n「{TIFA}さん……\n いつかどこかで本当の{CLOUD}くんに\n 会えるといいですね」",
-      "baseline": "{CLOUD}\n「전 {CLOUD}가\n 되지 못했습니다」{NEW}\n「{TIFA} 씨……\n 언젠가 어딘가에서 진짜 {CLOUD}를\n 만날 수 있으면 좋겠네요」",
+      "baseline": "{CLOUD}\n「저, {CLOUD}가\n 끝내 되지는 못했습니다」{NEW}\n「{TIFA} 씨……\n 언젠가 어딘가에서 진짜 {CLOUD} 군을\n 만날 수 있으면 좋겠네요」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3705,14 +4694,33 @@
         "japanese_hex": "EA E7 DD FC B1 3D EA 75 41 E7 3F 73 89 4D 8D 7D 5B 99 25 57 5F DE E8 DD EC 55 99 D2 D2 E7 3F 6D 63 4B 27 53 4B 25 FB AA FB 95 7B EA 4F 99 75 E7 3F FB 03 6F 8B 67 6D 6D 25 59 79 DE",
         "patched_hex": "EA E7 DD 95 3D EA 13 E7 3F 47 9B E4 FB 0D 0E 09 85 DE E8 DD EC FB 7E D2 D2 E7 3F FB 90 FB D6 13 E4 09 FA 97 FB 50 13 E4 9D 96 A6 E4 EA FB 7E 0D E7 3F 5C FA 42 E4 BB E4 91 0B 59 E4 98 1D AA 85 DE",
         "rewrite_runs": [
-          "「전 ",
+          "「저, ",
           "가",
-          " 되지 못했습니다」",
+          " 끝내 되지는 못했습니다」",
           "「",
           " 씨……",
           " 언젠가 어딘가에서 진짜 ",
-          "를",
+          " 군을",
           " 만날 수 있으면 좋겠네요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3024,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              258,
+              57
+            ],
+            "after": [
+              267,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3740,7 +4748,7 @@
     },
     "051-D3": {
       "japanese": "{CLOUD}\n「宝条博士……\n 俺、ナンバー、ありません」{NEW}\n「俺、失敗作だから博士が\n ナンバーをくれませんでした」",
-      "baseline": "{CLOUD}\n「호조 박사님……\n 전 번호가 없습니다」{NEW}\n「전 실패작이라 박사님께서\n 번호를 주시지 않았습니다」",
+      "baseline": "{CLOUD}\n「호조 박사님……\n 저, 번호가, 없습니다」{NEW}\n「저, 실패작이어서 박사님이\n 번호를 주시지 않았습니다」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3751,9 +4759,28 @@
         "patched_hex": "EA E7 DD AB C4 E4 FB 19 6D FA 63 D2 D2 E7 3F 94 3D FB 63 92 3D 30 FC 66 32 79 DE E8 DD 94 3D 78 FC 75 FB C6 6C 32 27 E4 FB 19 6D FA 63 6C E7 3F FB 63 92 0D E4 9A 9B E4 7C 7E FC 66 32 79 DE",
         "rewrite_runs": [
           "「호조 박사님……",
-          " 전 번호가 없습니다」",
-          "「전 실패작이라 박사님께서",
+          " 저, 번호가, 없습니다」",
+          "「저, 실패작이어서 박사님이",
           " 번호를 주시지 않았습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3060,
+            "id": 1,
+            "before": [
+              70,
+              10,
+              175,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -3773,7 +4800,7 @@
     },
     "064-D3": {
       "japanese": "宝条\n「見たか!! セフィロスだぞ!\n やはり、ここにいたのだ!」",
-      "baseline": "호조\n「봤나! 세피로스다!\n 역시 여기에 있었군!」",
+      "baseline": "호조\n「봤나!! 세피로스다!\n 역시, 여기에 있었군!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3784,8 +4811,8 @@
         "patched_hex": "AB C4 E7 DD FD 53 31 13 AE AE E4 72 76 8E 58 79 AE E7 3F FB 9A B0 3D 82 71 6E E4 91 81 23 AE DE",
         "rewrite_runs": [
           "호조",
-          "「봤나! 세피로스다!",
-          " 역시 여기에 있었군!」"
+          "「봤나!! 세피로스다!",
+          " 역시, 여기에 있었군!」"
         ]
       },
       "parts": [
@@ -3803,7 +4830,7 @@
     },
     "065-D3": {
       "japanese": "宝条\n「素晴らしい!\n ジェノバのリユニオンと\n セフィロスの意志のちから!」{NEW}\n「ライフストリームに拡散することなく\n ここに結集したのだ!\n クァックァックァッ!」",
-      "baseline": "호조\n「훌륭해!\n 제노바의 리유니온과\n 세피로스의 의지가 가진 힘!」{NEW}\n「라이프 스트림에 흩어지지 않고\n 이곳에 모인 거야!\n 크하하하!」",
+      "baseline": "호조\n「훌륭해!\n 제노바의 리유니온과\n 세피로스의 의지가 가진 힘!」{NEW}\n「라이프 스트림에 흩어지지 않고\n 이곳에 모인 거다!\n 크하하하!」",
       "seed": {
         "field": "TRNAD_51.DAT",
         "discs": [
@@ -3818,7 +4845,7 @@
           " 제노바의 리유니온과",
           " 세피로스의 의지가 가진 힘!」",
           "「라이프 스트림에 흩어지지 않고",
-          " 이곳에 모인 거야!",
+          " 이곳에 모인 거다!",
           " 크하하하!」"
         ]
       },
@@ -3858,6 +4885,25 @@
           "「",
           "가 흑 마테리아를",
           " 갖고 있단 말이에요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3623,
+            "id": 2,
+            "before": [
+              10,
+              40,
+              182,
+              57
+            ],
+            "after": [
+              194,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [

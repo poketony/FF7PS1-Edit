@@ -4,7 +4,7 @@
   "rows": {
     "006-D1": {
       "japanese": "神羅ビル・70階",
-      "baseline": "신라빌딩ㆍ70층",
+      "baseline": "신라 빌딩 · 70층",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 6,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 3A 33 FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 3A 33 FC 37"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 3A 33 FC 37",
+        "rewrite_runs": [
+          "신라 빌딩 · 70층"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "プレジデント神羅\n「準備のほうは?」",
-      "baseline": "신라회장\n「준비는 어떤가」",
+      "baseline": "프레지던트 신라\n「준비는 어떤가?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 13,
@@ -35,7 +38,64 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD FD 14 FA 66 7B 49 69 41 AF DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD FB E4 43 31 E4 09 FA 8A 13 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD FB E4 43 31 E4 09 FA 8A 13 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「준비는 어떤가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2801,
+            "id": 0,
+            "before": [
+              160,
+              20,
+              119,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2801,
+            "id": 0,
+            "before": [
+              160,
+              20,
+              119,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2801,
+            "id": 0,
+            "before": [
+              160,
+              20,
+              119,
+              41
+            ],
+            "after": [
+              120,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -45,12 +105,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "ハイデッカー\n「ガハハ!! 順調順調!\n 実行部隊はタークスです」",
-      "baseline": "하이데커\n「가하하!! 순조롭습니다!\n 실행부대가 턱스입니다」",
+      "baseline": "하이데커\n「으하하!! 순조롭고말고요!\n 실행은 턱스가 맡습니다」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 14,
@@ -60,7 +120,65 @@
           3
         ],
         "japanese_hex": "40 6C 24 9C 4A D0 E7 DD 0A 40 40 AE AE 3F FD AD FD 05 FD AD FD 05 AE E7 3F FA CB FA 7E FB 18 FB B5 41 5E D0 4E 58 25 59 DE",
-        "patched_hex": "A5 6C 44 FC 45 E7 DD 13 A5 A5 AE AE E4 FB 60 C4 FA AD FC 66 32 79 AE E7 3F 78 2E 69 42 13 E4 FB 79 58 FB C2 32 79 DE"
+        "patched_hex": "A5 6C 44 FC 45 E7 DD 13 A5 A5 AE AE E4 FB 60 C4 FA AD FC 66 32 79 AE E7 3F 78 2E 69 42 13 E4 FB 79 58 FB C2 32 79 DE",
+        "rewrite_runs": [
+          "하이데커",
+          "「으하하!! 순조롭고말고요!",
+          " 실행은 턱스가 맡습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3426,
+            "id": 2,
+            "before": [
+              75,
+              140,
+              163,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3426,
+            "id": 2,
+            "before": [
+              75,
+              140,
+              163,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3426,
+            "id": 2,
+            "before": [
+              75,
+              140,
+              163,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -72,12 +190,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "リーブ\n「プレジデント!\n 本当にやるのですか?\n たかだか数人の組織をつぶすのに……」",
-      "baseline": "리브\n「회장님!!\n 정말로 하실 생각입니까?\n 고작 몇 명 때문에……」",
+      "baseline": "리브\n「프레지던트!\n 정말 실행하실 겁니까?\n 겨우 몇 명뿐인 조직을 없애겠다고……」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 15,
@@ -87,7 +205,66 @@
           3
         ],
         "japanese_hex": "88 D0 04 E7 DD 2D 8C 16 24 98 66 AE E7 3F FB AA FB 95 75 91 8B 7B 25 59 4B AF E7 3F 5F 4B 1F 4B FB 8D FB 91 7B FC 2A FD 11 9B 63 05 59 7B 75 D2 D2 DE",
-        "patched_hex": "88 6B E7 DD FC A6 93 FA 63 AE AE E7 3F 96 26 8E E4 A5 78 E4 2B 14 FB C2 32 27 AF E7 3F 1E FB C6 E4 FC C4 E4 FB 08 E4 4D 60 6E D2 D2 DE"
+        "patched_hex": "88 6B E7 DD FC A6 93 FA 63 AE AE E7 3F 96 26 8E E4 A5 78 E4 2B 14 FB C2 32 27 AF E7 3F 1E FB C6 E4 FC C4 E4 FB 08 E4 4D 60 6E D2 D2 DE",
+        "rewrite_runs": [
+          "리브",
+          "「프레지던트!",
+          " 정말 실행하실 겁니까?",
+          " 겨우 몇 명뿐인 조직을 없애겠다고……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3261,
+            "id": 1,
+            "before": [
+              66,
+              140,
+              238,
+              73
+            ],
+            "after": [
+              247,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3261,
+            "id": 1,
+            "before": [
+              66,
+              140,
+              238,
+              73
+            ],
+            "after": [
+              247,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3261,
+            "id": 1,
+            "before": [
+              66,
+              140,
+              238,
+              73
+            ],
+            "after": [
+              247,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -101,12 +278,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "プレジデント神羅\n「いまさらナニかね、リーブ君」",
-      "baseline": "신라회장\n「이제와서 뭔가,리브군」",
+      "baseline": "프레지던트 신라\n「이제 와서 무슨 말인가, 리브 군」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 16,
@@ -116,7 +293,64 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 6D 7D 55 87 72 74 4B 79 3D 88 D0 04 FB AB DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 6C 56 84 54 E4 FB 11 13 3D 88 6B 23 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 6C 56 84 54 E4 FB 11 13 3D 88 6B 23 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「이제 와서 무슨 말인가, 리브 군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2815,
+            "id": 0,
+            "before": [
+              130,
+              20,
+              177,
+              41
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2815,
+            "id": 0,
+            "before": [
+              130,
+              20,
+              177,
+              41
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2815,
+            "id": 0,
+            "before": [
+              130,
+              20,
+              177,
+              41
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -126,12 +360,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "ハイデッカー\n「リーブ、そういう個人的な問題は\n 朝のうちにトイレで流しちまうんだな!」",
-      "baseline": "하이데커\n「리브,그런 개인적인 문제는\n 아침에 화장실에서 흘려보내라고!」",
+      "baseline": "하이데커\n「리브, 그런 사사로운 일은\n 아침에 변기에나 내려 버려!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 18,
@@ -141,7 +375,12 @@
           3
         ],
         "japanese_hex": "40 6C 24 9C 4A D0 E7 DD 88 D0 04 3D 5D 69 6D 69 FE 1F FB 91 FB 75 73 FC BF FD 3B 41 E7 3F FD B9 7B 69 61 75 66 6C 8C 25 FC A5 57 61 7D 69 99 1F 73 AE DE",
-        "patched_hex": "A5 6C 44 FC 45 E7 DD 88 6B 3D 24 51 E4 FC C0 8F 65 8F E4 60 56 31 E7 3F 7A C9 6E E4 AC 93 78 6E 54 E4 FC B2 70 67 6F A8 1E AE DE"
+        "patched_hex": "A5 6C 44 FC 45 E7 DD 88 6B 3D 24 51 E4 FC C0 8F 65 8F E4 60 56 31 E7 3F 7A C9 6E E4 AC 93 78 6E 54 E4 FC B2 70 67 6F A8 1E AE DE",
+        "rewrite_runs": [
+          "하이데커",
+          "「리브, 그런 사사로운 일은",
+          " 아침에 변기에나 내려 버려!」"
+        ]
       },
       "parts": [
         "",
@@ -153,12 +392,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "リーブ\n「市長も反対しているわけであり……」",
-      "baseline": "리브\n「시장도 반대하고 있습니다만……」",
+      "baseline": "리브\n「시장도 반대하는 상황이라……」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 19,
@@ -168,7 +407,11 @@
           3
         ],
         "japanese_hex": "88 D0 04 E7 DD FC A3 FB C5 85 FA C0 FD 04 57 65 6D 8B 97 51 25 6B 89 D2 D2 DE",
-        "patched_hex": "88 6B E7 DD B0 93 45 E4 FB 1B 42 A5 1E E4 91 FC 66 32 79 5C D2 D2 DE"
+        "patched_hex": "88 6B E7 DD B0 93 45 E4 FB 1B 42 A5 1E E4 91 FC 66 32 79 5C D2 D2 DE",
+        "rewrite_runs": [
+          "리브",
+          "「시장도 반대하는 상황이라……」"
+        ]
       },
       "parts": [
         "",
@@ -178,12 +421,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "ハイデッカー\n「それでは失礼します!」",
-      "baseline": "하이데커\n「그럼 실례하겠습니다!」",
+      "baseline": "하이데커\n「그럼 이만 실례하겠습니다!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 21,
@@ -193,7 +436,64 @@
           3
         ],
         "japanese_hex": "40 6C 24 9C 4A D0 E7 DD 5D 8D 25 41 FC 60 FC A8 57 7D 59 AE DE",
-        "patched_hex": "A5 6C 44 FC 45 E7 DD 24 FB 3F E4 78 FA A9 A5 1D FC 66 32 79 AE DE"
+        "patched_hex": "A5 6C 44 FC 45 E7 DD 24 FB 3F E4 78 FA A9 A5 1D FC 66 32 79 AE DE",
+        "rewrite_runs": [
+          "하이데커",
+          "「그럼 이만 실례하겠습니다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3534,
+            "id": 2,
+            "before": [
+              10,
+              70,
+              173,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3534,
+            "id": 2,
+            "before": [
+              10,
+              70,
+              173,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3534,
+            "id": 2,
+            "before": [
+              10,
+              70,
+              173,
+              41
+            ],
+            "after": [
+              182,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -203,12 +503,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022-D1": {
       "japanese": "プレジデント神羅\n「君はつかれているんだよ。\n 休暇をとって旅行でも行ってなさい」",
-      "baseline": "신라회장\n「자네는 지쳐있는 것 같군.\n 휴가라도 받아서 여행을 다녀오게나」",
+      "baseline": "프레지던트 신라\n「자네가 피곤한 모양이군.\n 휴가라도 내서 여행 다녀오게」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 22,
@@ -216,7 +516,12 @@
           1
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD FB AB 41 63 4B 8D 65 6D 8B 99 1F 95 3E E7 3F FC B9 FD 69 9B 67 9D 65 FC D1 FA 7E 25 85 FA 7E 9D 65 73 55 6D DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 92 AA 31 E4 9B FC 27 91 31 E4 1F E4 17 23 3E E7 3F FC AD 13 A8 45 E4 FB 1C 7A 54 E4 82 2E 8B E4 79 2F 83 1B 28 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 92 AA 31 E4 9B FC 27 91 31 E4 1F E4 17 23 3E E7 3F FC AD 13 A8 45 E4 FB 1C 7A 54 E4 82 2E 8B E4 79 2F 83 1B 28 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「자네가 피곤한 모양이군.",
+          " 휴가라도 내서 여행 다녀오게」"
+        ]
       },
       "parts": [
         "",
@@ -228,12 +533,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "プレジデント神羅\n「7番街を破壊する。\n アバランチの仕業として報道する。\n 神羅カンパニーによる救助活動。\n フフフ……かんぺきだ」",
-      "baseline": "신라회장\n「7번가를 파괴한다.\n 아발란치의 짓이라고 보도하고,\n 신라에서 구조팀을 보내는 거지.\n 후후후……완벽하군」",
+      "baseline": "프레지던트 신라\n「7번가를 파괴한다.\n 아발란치의 소행으로 보도한 뒤,\n 신라 컴퍼니가 구조에 나서는 거지.\n 후후후…… 완벽해」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 23,
@@ -243,7 +548,67 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 3A FC 05 FC 06 9B FA 2A FA 1C 59 8B 3E E7 3F 6A 00 86 98 60 7B FC 88 FD 0D 67 57 65 FB D0 FC 16 59 8B 3E E7 3F FA 35 FA 62 4A 98 29 74 D0 75 95 8B FC 9E FC BD FC 3F FA 44 3E E7 3F 44 44 44 D2 D2 4B 99 30 4D 1F DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 3A B1 13 0D E4 08 FA 22 A6 79 3E E7 3F 7A 63 C2 9E 7B E4 FC 0E 6C A8 1E E4 67 45 A5 1E 3D E7 3F 77 A8 6E 54 E4 22 C4 FC 71 8B E4 67 6F 31 E4 18 9B 3E E7 3F FC A9 FC A9 FC A9 D2 D2 FB A9 FB 2D A5 23 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 3A B1 13 0D E4 08 FA 22 A6 79 3E E7 3F 7A 63 C2 9E 7B E4 FC 0E 6C A8 1E E4 67 45 A5 1E 3D E7 3F 77 A8 6E 54 E4 22 C4 FC 71 8B E4 67 6F 31 E4 18 9B 3E E7 3F FC A9 FC A9 FC A9 D2 D2 FB A9 FB 2D A5 23 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「7번가를 파괴한다.",
+          " 아발란치의 소행으로 보도한 뒤,",
+          " 신라 컴퍼니가 구조에 나서는 거지.",
+          " 후후후…… 완벽해」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2868,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              217,
+              89
+            ],
+            "after": [
+              223,
+              89
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2868,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              217,
+              89
+            ],
+            "after": [
+              223,
+              89
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2868,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              217,
+              89
+            ],
+            "after": [
+              223,
+              89
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -259,12 +624,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "{CLOUD}\n「{AERITH}はどこだ!」",
-      "baseline": "{CLOUD}\n「{AERITH}는 어딨지!」",
+      "baseline": "{CLOUD}\n「{AERITH}는 어디 있지!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 26,
@@ -274,7 +639,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD ED 41 27 53 1F AE DE",
-        "patched_hex": "EA E7 DD ED 31 E4 09 FE 0E 9B AE DE"
+        "patched_hex": "EA E7 DD ED 31 E4 09 FE 0E 9B AE DE",
+        "rewrite_runs": [
+          "「",
+          "는 어디 있지!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1540,
+            "id": 0,
+            "before": [
+              10,
+              168,
+              168,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1540,
+            "id": 0,
+            "before": [
+              10,
+              168,
+              168,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1540,
+            "id": 0,
+            "before": [
+              10,
+              168,
+              168,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -284,12 +706,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "プレジデント神羅\n「安全な場所にいる」",
-      "baseline": "신라회장\n「안전한 장소에 있다」",
+      "baseline": "프레지던트 신라\n「안전한 곳에 있네」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 27,
@@ -299,7 +721,11 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD FB 00 FA 92 73 FB 1A FB 1B 75 6D 8B DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 8D 95 A6 E4 93 73 6E E4 91 79 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 8D 95 A6 E4 93 73 6E E4 91 79 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「안전한 곳에 있네」"
+        ]
       },
       "parts": [
         "",
@@ -309,12 +735,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "プレジデント神羅\n「あれは貴重な\n 古代種の生き残りだからな」",
-      "baseline": "신라회장\n「귀중한 고대종의 생존자니까\n 말이지」",
+      "baseline": "프레지던트 신라\n「그 애는 귀중한\n 고대종의 생존자니까」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 28,
@@ -324,7 +750,12 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 6B 8D 41 FE 53 FA C4 73 E7 3F FB 2E FB 2F FB 30 7B FA 15 4D FC B0 89 1F 4B 87 73 DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD FA 29 FA C4 A6 E4 1E 42 CC 7B E4 2B FB DD 92 32 27 E7 3F 26 6C 9B DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD FA 29 FA C4 A6 E4 1E 42 CC 7B E4 2B FB DD 92 32 27 E7 3F 26 6C 9B DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「그 애는 귀중한",
+          " 고대종의 생존자니까」"
+        ]
       },
       "parts": [
         "",
@@ -336,12 +767,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "プレジデント神羅\n「知らんのか?\n 自らをセトラと呼び、数千年の昔に生き\n 今は歴史の中に埋もれてしまった種族」",
-      "baseline": "신라회장\n「모르나?\n 자신들을 세트라라고 부르는,수천년 전에\n 살았던,지금은 역사에 남지도 않은 종족」",
+      "baseline": "프레지던트 신라\n「모르나?\n 스스로 세트라라 부르며 수천 년 전에 살다가\n 지금은 역사 속에 묻힌 종족일세」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 29,
@@ -351,7 +782,66 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD FC 85 87 99 7B 4B AF E7 3F FA 1F 87 9B 5A 66 86 67 FA 6E 03 3D FB 8D FE 55 FC AC 7B FE 2C 75 FA 15 4D E7 3F FB 92 41 FE 56 FE 57 7B FB 9F 75 FE 1B 85 8D 65 57 7D 9D 5F FB 30 FB B6 DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 5E 97 28 AF E7 3F 92 77 4B 8B E4 72 66 A8 A8 1E E4 69 97 31 3D BB FC 22 FA 50 E4 95 6E E7 3F FB 49 7E 75 3D 9B 25 8A E4 FB 9A 6D 6E E4 2A 9B 45 E4 7C 8A E4 CC FB DC DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 5E 97 28 AF E7 3F 92 77 4B 8B E4 72 66 A8 A8 1E E4 69 97 31 3D BB FC 22 FA 50 E4 95 6E E7 3F FB 49 7E 75 3D 9B 25 8A E4 FB 9A 6D 6E E4 2A 9B 45 E4 7C 8A E4 CC FB DC DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「모르나?",
+          " 스스로 세트라라 부르며 수천 년 전에 살다가",
+          " 지금은 역사 속에 묻힌 종족일세」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2990,
+            "id": 3,
+            "before": [
+              60,
+              10,
+              251,
+              73
+            ],
+            "after": [
+              269,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2990,
+            "id": 3,
+            "before": [
+              60,
+              10,
+              251,
+              73
+            ],
+            "after": [
+              269,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2990,
+            "id": 3,
+            "before": [
+              60,
+              10,
+              251,
+              73
+            ],
+            "after": [
+              269,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -365,12 +855,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "{RED XIII}\n「セトラ……あの娘が\n セトラの生き残り?」",
-      "baseline": "{RED XIII}\n「세트라……그 아가씨가\n 세트라의 생존자?」",
+      "baseline": "{RED XIII}\n「세트라…… 그 애가\n 세트라의 생존자란 말인가?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 30,
@@ -380,7 +870,64 @@
           3
         ],
         "japanese_hex": "EE E7 DD 5A 66 86 D2 D2 6B 7B FB 32 0B E7 3F 5A 66 86 7B FA 15 4D FC B0 89 AF DE",
-        "patched_hex": "EE E7 DD 72 66 A8 D2 D2 24 E4 7A 13 FB 7E 13 E7 3F 72 66 A8 7B E4 2B FB DD 92 AF DE"
+        "patched_hex": "EE E7 DD 72 66 A8 D2 D2 24 E4 7A 13 FB 7E 13 E7 3F 72 66 A8 7B E4 2B FB DD 92 AF DE",
+        "rewrite_runs": [
+          "「세트라…… 그 애가",
+          " 세트라의 생존자란 말인가?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2272,
+            "id": 3,
+            "before": [
+              155,
+              60,
+              152,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2272,
+            "id": 3,
+            "before": [
+              155,
+              60,
+              152,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2272,
+            "id": 3,
+            "before": [
+              155,
+              60,
+              152,
+              57
+            ],
+            "after": [
+              189,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -390,12 +937,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "プレジデント神羅\n「セトラ、すなわち古代種は\n 我らに『約束の地』を教えてくれる。\n 彼女には期待しているのだ」",
-      "baseline": "신라회장\n「세트라,또는 고대종은 우리들에게\n 『약속의 땅』을 알려줄 거다.\n 그녀에겐 기대하고 있지」",
+      "baseline": "프레지던트 신라\n「세트라, 즉 고대종은\n 우리에게 『약속의 땅』을 알려 주네.\n 그 애에게 기대하는 바가 커」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 31,
@@ -405,7 +952,66 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 5A 66 86 3D 59 73 97 61 FB 2E FB 2F FB 30 41 E7 3F FC BA 87 75 B0 FC A6 FC A9 7B FA 03 B1 9B FC 76 6F 65 4F 8D 8B 3E E7 3F FD 51 FA 9C 75 41 FD 29 FC AD 57 65 6D 8B 7B 1F DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 72 66 A8 3D FA 8E 31 E4 1E 42 CC 8A E4 68 88 4B 6E 1B E7 3F FD C8 FA 76 74 7B E4 FA 86 FD C9 8B E4 E1 70 FB E5 E4 18 79 3E E7 3F 24 2F 6E FC BF E4 71 42 A5 1E E4 91 9B DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 72 66 A8 3D FA 8E 31 E4 1E 42 CC 8A E4 68 88 4B 6E 1B E7 3F FD C8 FA 76 74 7B E4 FA 86 FD C9 8B E4 E1 70 FB E5 E4 18 79 3E E7 3F 24 2F 6E FC BF E4 71 42 A5 1E E4 91 9B DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「세트라, 즉 고대종은",
+          " 우리에게 『약속의 땅』을 알려 주네.",
+          " 그 애에게 기대하는 바가 커」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3033,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              216,
+              73
+            ],
+            "after": [
+              231,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3033,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              216,
+              73
+            ],
+            "after": [
+              231,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3033,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              216,
+              73
+            ],
+            "after": [
+              231,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -419,12 +1025,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "{RED XIII}\n「約束の地?\n それは言い伝えではないか?」",
-      "baseline": "{RED XIII}\n「약속의 땅?\n 그건 단순한 전설이지 않나?」",
+      "baseline": "{RED XIII}\n「약속의 땅?\n 전승 속 이야기 아닌가?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 32,
@@ -434,7 +1040,11 @@
           3
         ],
         "japanese_hex": "EE E7 DD FC A6 FC A9 7B FA 03 AF E7 3F 5D 8D 41 FC 58 6D FD 01 6F 25 41 73 6D 4B AF DE",
-        "patched_hex": "EE E7 DD FA 76 74 7B E4 FA 86 AF E7 3F 24 19 E4 FA 65 FB 60 A6 E4 95 FB 51 6C 9B E4 7C 28 AF DE"
+        "patched_hex": "EE E7 DD FA 76 74 7B E4 FA 86 AF E7 3F 24 19 E4 FA 65 FB 60 A6 E4 95 FB 51 6C 9B E4 7C 28 AF DE",
+        "rewrite_runs": [
+          "「약속의 땅?",
+          " 전승 속 이야기 아닌가?」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -444,12 +1054,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "{BARRET}\n「魔晄エネルギーだな!」",
-      "baseline": "{BARRET}\n「마황 에너지군!」",
+      "baseline": "{BARRET}\n「마황 에너지 얘기군!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 34,
@@ -459,7 +1069,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD FA 69 FA 2B 6E 78 8A 0C D0 1F 73 AE DE",
-        "patched_hex": "EB E7 DD 5A FC A5 E4 6E 2D 9B 23 AE DE"
+        "patched_hex": "EB E7 DD 5A FC A5 E4 6E 2D 9B 23 AE DE",
+        "rewrite_runs": [
+          "「마황 에너지 얘기군!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -467,12 +1080,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "プレジデント神羅\n「そのとおり。\n そこでは金喰い虫の魔晄炉など\n 必要ないのだ」{NEW}\n「豊富な魔晄エネルギーが\n 勝手に吹き出してくる」",
-      "baseline": "신라회장\n「그 말대로.\n 그곳에선 돈을 빨아먹는\n 마황로따윈 필요없는 거지」{NEW}\n「풍부한 마황 에너지가\n 마음껏 내뿜어질 테니」",
+      "baseline": "프레지던트 신라\n「그렇네.\n 거기선 돈만 축내는 마황로 따위\n 필요 없다네」{NEW}\n「풍부한 마황 에너지가\n 저절로 솟구칠 테니까」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 35,
@@ -482,7 +1095,68 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 5D 7B 67 71 89 3E E7 3F 5D 53 25 41 FA 99 FC 68 6D FB BF 7B FA 69 FA 2B FB A7 73 27 E7 3F FA 00 FC BE 73 6D 7B 1F DE E8 DD FD 20 FD A5 73 FA 69 FA 2B 6E 78 8A 0C D0 0B E7 3F FC 31 FA 72 75 FA 3D 4D FA 6F 57 65 4F 8B DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 24 E4 26 42 8E 3E E7 3F 24 FA 1D 6E FB 50 E4 BE 8B E4 FC 6B 7A FA CF 31 E7 3F 5A FC A5 8E FA 85 FC D1 E4 FC 8A 85 30 31 E4 18 9B DE E8 DD FA 38 69 A6 E4 5A FC A5 E4 6E 2D 9B 13 E7 3F 5A 8C FD 0F E4 6F FE 48 09 FC 0B E4 A3 32 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 24 E4 26 42 8E 3E E7 3F 24 FA 1D 6E FB 50 E4 BE 8B E4 FC 6B 7A FA CF 31 E7 3F 5A FC A5 8E FA 85 FC D1 E4 FC 8A 85 30 31 E4 18 9B DE E8 DD FA 38 69 A6 E4 5A FC A5 E4 6E 2D 9B 13 E7 3F 5A 8C FD 0F E4 6F FE 48 09 FC 0B E4 A3 32 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「그렇네.",
+          " 거기선 돈만 축내는 마황로 따위",
+          " 필요 없다네」",
+          "「풍부한 마황 에너지가",
+          " 저절로 솟구칠 테니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3079,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              193,
+              73
+            ],
+            "after": [
+              201,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3079,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              193,
+              73
+            ],
+            "after": [
+              201,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3079,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              193,
+              73
+            ],
+            "after": [
+              201,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -500,12 +1174,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "プレジデント神羅\n「そこに建設されるネオ・ミッドガル。\n 我が神羅カンパニーのさらなる栄光……」",
-      "baseline": "신라회장\n「그 곳에 건설될 네오ㆍ미드갈.\n 우리들 신라 컴퍼니의 새로운 영광……」",
+      "baseline": "프레지던트 신라\n「그곳에 들어설 네오 미드가르.\n 우리 신라 컴퍼니의 더 큰 영광……」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 36,
@@ -515,7 +1189,12 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 5D 53 75 FD 25 FD A0 55 8D 8B 78 70 CE 7E 9C 26 0A 8A 3E E7 3F FC BA 0B FA 35 FA 62 4A 98 29 74 D0 7B 55 87 73 8B FE 09 FA BE D2 D2 DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 24 E4 FA 1D 6E E4 19 FB 51 FA 77 E4 AA 83 CE 62 02 16 3E E7 3F 68 88 4B E4 77 A8 E4 FC 47 FC 77 32 7B E4 FB 4B 8E FC AE E4 FB A0 FA 1F D2 D2 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 24 E4 FA 1D 6E E4 19 FB 51 FA 77 E4 AA 83 CE 62 02 16 3E E7 3F 68 88 4B E4 77 A8 E4 FC 47 FC 77 32 7B E4 FB 4B 8E FC AE E4 FB A0 FA 1F D2 D2 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「그곳에 들어설 네오 미드가르.",
+          " 우리 신라 컴퍼니의 더 큰 영광……」"
+        ]
       },
       "parts": [
         "",
@@ -527,12 +1206,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
       "japanese": "{BARRET}\n「ケッ!\n 夢みてんじゃねえよ!」",
-      "baseline": "{BARRET}\n「쳇!\n 꿈도 크시군!」",
+      "baseline": "{BARRET}\n「쳇!\n 꿈 깨시지!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 37,
@@ -542,7 +1221,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 50 9C AE E7 3F FC C8 7F 65 99 17 9F 79 6F 95 AE DE",
-        "patched_hex": "EB E7 DD FD A0 AE E7 3F FA 3C 45 E4 4E B0 23 AE DE"
+        "patched_hex": "EB E7 DD FD A0 AE E7 3F FA 3C 45 E4 4E B0 23 AE DE",
+        "rewrite_runs": [
+          "「쳇!",
+          " 꿈 깨시지!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -552,12 +1235,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "プレジデント神羅\n「おやおや、知らないのか?\n 最近では金と力さえあれば\n 夢はかなうのだ」",
-      "baseline": "신라회장\n「이런이런,몰랐나?\n 지금은 돈과 권력만 있으면\n 모든 꿈을 이룰 수 있지」",
+      "baseline": "프레지던트 신라\n「저런, 모르나?\n 요즘은 돈과 힘만 있으면\n 꿈이 이루어지는 법이라네」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 38,
@@ -567,7 +1250,66 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 71 91 71 91 3D FC 85 87 73 6D 7B 4B AF E7 3F FB 39 FD 22 25 41 FA 99 67 FA C5 55 6F 6B 8D 01 E7 3F FC C8 41 4B 73 69 7B 1F DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 6C 51 6C 51 3D FB 0B FD 4B 28 AF E7 3F 9B 25 8A E4 BE 20 E4 FD 05 FA A3 5C E4 91 0B 59 E7 3F 5E 4A E4 FA 3C 8B E4 6C FA 4A E4 BB E4 91 9B DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 6C 51 6C 51 3D FB 0B FD 4B 28 AF E7 3F 9B 25 8A E4 BE 20 E4 FD 05 FA A3 5C E4 91 0B 59 E7 3F 5E 4A E4 FA 3C 8B E4 6C FA 4A E4 BB E4 91 9B DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「저런, 모르나?",
+          " 요즘은 돈과 힘만 있으면",
+          " 꿈이 이루어지는 법이라네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3124,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              168,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3124,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              168,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3124,
+            "id": 3,
+            "before": [
+              10,
+              10,
+              168,
+              73
+            ],
+            "after": [
+              179,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -581,12 +1323,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039-D1": {
       "japanese": "プレジデント神羅\n「さて、会見はこれで終わりだ」",
-      "baseline": "신라회장\n「자,회견은 이걸로 끝이다」",
+      "baseline": "프레지던트 신라\n「자, 면담은 이만 마치지」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 39,
@@ -594,7 +1336,11 @@
           1
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 55 65 3D FB 03 FB CF 41 53 8D 25 FB DA 97 89 1F DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 92 3D FC A6 FA 12 8A E4 6C 1A 8E E4 FA 3F 6C 79 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 92 3D FC A6 FA 12 8A E4 6C 1A 8E E4 FA 3F 6C 79 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「자, 면담은 이만 마치지」"
+        ]
       },
       "parts": [
         "",
@@ -604,12 +1350,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
       "japanese": "{BARRET}\n「待ちやがれ!\n テメエには言いたいことが\n 山ほどあるんだ!」",
-      "baseline": "{BARRET}\n「기다려!\n 네놈에겐 할 말이\n 많단 말이다!」",
+      "baseline": "{BARRET}\n「거기 서!\n 네놈한테 할 말이\n 산더미라고!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 40,
@@ -619,7 +1365,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD FC AD 61 91 0B 8D AE E7 3F 64 82 6E 75 41 FC 58 6D 5F 6D 53 67 0B E7 3F FA 56 49 27 6B 8B 99 1F AE DE",
-        "patched_hex": "EB E7 DD 71 79 70 AE E7 3F AA FA 55 6E FC BF E4 04 E4 26 6C E7 3F FA C3 FA 65 E4 26 6C 79 AE DE"
+        "patched_hex": "EB E7 DD 71 79 70 AE E7 3F AA FA 55 6E FC BF E4 04 E4 26 6C E7 3F FA C3 FA 65 E4 26 6C 79 AE DE",
+        "rewrite_runs": [
+          "「거기 서!",
+          " 네놈한테 할 말이",
+          " 산더미라고!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -631,12 +1382,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
       "japanese": "プレジデント神羅\n「何かあるなら……\n 秘書をとおしてくれたまえ」",
-      "baseline": "신라회장\n「볼일이 있다면……\n 내 비서에게 말해두도록」",
+      "baseline": "프레지던트 신라\n「할 말이 있다면……\n 비서를 통하게」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 41,
@@ -646,7 +1397,12 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD FB 27 4B 6B 8B 73 87 D2 D2 E7 3F FB 23 FD 68 9B 67 71 57 65 4F 8D 5F 7D 6F DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD FB 32 90 6C E4 91 79 59 D2 D2 E7 3F 6F E4 43 54 6E 1B E4 26 01 49 45 FA AA DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD FB 32 90 6C E4 91 79 59 D2 D2 E7 3F 6F E4 43 54 6E 1B E4 26 01 49 45 FA AA DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「할 말이 있다면……",
+          " 비서를 통하게」"
+        ]
       },
       "parts": [
         "",
@@ -658,12 +1414,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "042": {
       "japanese": "ルード\n「さあ! さがれ!」",
-      "baseline": "루드\n「자! 물러나라!」",
+      "baseline": "루드\n「자! 뒤로 가!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 42,
@@ -673,7 +1429,11 @@
           3
         ],
         "japanese_hex": "8A D0 26 E7 DD 55 6B AE 3F 55 0B 8D AE DE",
-        "patched_hex": "FA B3 02 E7 DD 92 AE E4 FB 10 50 28 A8 AE DE"
+        "patched_hex": "FA B3 02 E7 DD 92 AE E4 FB 10 50 28 A8 AE DE",
+        "rewrite_runs": [
+          "루드",
+          "「자! 뒤로 가!」"
+        ]
       },
       "parts": [
         "",
@@ -683,12 +1443,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
       "japanese": "{BARRET}\n「死んでる……\n 神羅カンパニーのボスが死んだ……」",
-      "baseline": "{BARRET}\n「죽었어……\n 신라컴퍼니의 보스가 죽어있어……」",
+      "baseline": "{BARRET}\n「죽었어……\n 신라 컴퍼니 보스가 죽었잖아……」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 43,
@@ -698,7 +1458,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD FA 26 99 25 8B D2 D2 E7 3F FA 35 FA 62 4A 98 29 74 D0 7B 08 58 0B FA 26 99 1F D2 D2 DE",
-        "patched_hex": "EB E7 DD FB E3 81 09 D2 D2 E7 3F 77 A8 FC 47 FC 77 32 7B E4 67 58 13 E4 FB E3 09 91 09 D2 D2 DE"
+        "patched_hex": "EB E7 DD FB E3 81 09 D2 D2 E7 3F 77 A8 FC 47 FC 77 32 7B E4 67 58 13 E4 FB E3 09 91 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「죽었어……",
+          " 신라 컴퍼니 보스가 죽었잖아……」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -708,7 +1472,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
@@ -723,7 +1487,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 53 7B FB 4D 41 AF AE DE",
-        "patched_hex": "EC E7 DD 6C E4 FC 3F 8A AF AE DE"
+        "patched_hex": "EC E7 DD 6C E4 FC 3F 8A AF AE DE",
+        "rewrite_runs": [
+          "「이 칼은?!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -731,12 +1498,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "{CLOUD}\n「セフィロスのものだ!!」",
-      "baseline": "{CLOUD}\n「세피로스의 것이다!!」",
+      "baseline": "{CLOUD}\n「세피로스의 칼이야!!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 45,
@@ -746,7 +1513,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 7B 85 7B 1F AE AE DE",
-        "patched_hex": "EA E7 DD 72 76 8E 58 7B E4 1F 6C 79 AE AE DE"
+        "patched_hex": "EA E7 DD 72 76 8E 58 7B E4 1F 6C 79 AE AE DE",
+        "rewrite_runs": [
+          "「세피로스의 칼이야!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1590,
+            "id": 0,
+            "before": [
+              10,
+              160,
+              146,
+              41
+            ],
+            "after": [
+              148,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1590,
+            "id": 0,
+            "before": [
+              10,
+              160,
+              146,
+              41
+            ],
+            "after": [
+              148,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1590,
+            "id": 0,
+            "before": [
+              10,
+              160,
+              146,
+              41
+            ],
+            "after": [
+              148,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -754,12 +1577,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046": {
       "japanese": "{TIFA}\n「……セフィロスは生きているのね?」",
-      "baseline": "{TIFA}\n「……세피로스가 살아있다는 거야?」",
+      "baseline": "{TIFA}\n「……세피로스가 살아 있다는 거야?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 46,
@@ -769,7 +1592,63 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 5A 44 A6 8E 58 41 FA 15 4D 65 6D 8B 7B 79 AF DE",
-        "patched_hex": "EC E7 DD D2 D2 72 76 8E 58 13 E4 FB 49 7A 91 79 31 E4 18 7F AF DE"
+        "patched_hex": "EC E7 DD D2 D2 72 76 8E 58 13 E4 FB 49 7A 91 79 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「……세피로스가 살아 있다는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1603,
+            "id": 2,
+            "before": [
+              50,
+              30,
+              218,
+              41
+            ],
+            "after": [
+              224,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1603,
+            "id": 2,
+            "before": [
+              50,
+              30,
+              218,
+              41
+            ],
+            "after": [
+              224,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1603,
+            "id": 2,
+            "before": [
+              50,
+              30,
+              218,
+              41
+            ],
+            "after": [
+              224,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -777,12 +1656,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "047": {
       "japanese": "{CLOUD}\n「……そうみたいだな。\n この刀を使えるのは\n セフィロスしかいないはずだ」",
-      "baseline": "{CLOUD}\n「……그런 것 같군.\n 이 칼을 다룰 수 있는건\n 세피로스 뿐이야」",
+      "baseline": "{CLOUD}\n「……그런 것 같아.\n 이 칼을 다룰 수 있는 건\n 세피로스뿐일 테니까」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 47,
@@ -792,7 +1671,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 5D 69 7F 5F 6D 1F 73 3E E7 3F 53 7B FB 4D 9B FA 21 6F 8B 7B 41 E7 3F 5A 44 A6 8E 58 57 4B 6D 73 6D 41 19 1F DE",
-        "patched_hex": "EA E7 DD D2 D2 24 51 E4 1F E4 17 23 3E E7 3F 6C E4 FC 3F 8B E4 79 FA 4A E4 BB E4 91 31 19 E7 3F 72 76 8E 58 E4 FD 66 6C 7F DE"
+        "patched_hex": "EA E7 DD D2 D2 24 51 E4 1F E4 17 23 3E E7 3F 6C E4 FC 3F 8B E4 79 FA 4A E4 BB E4 91 31 19 E7 3F 72 76 8E 58 E4 FD 66 6C 7F DE",
+        "rewrite_runs": [
+          "「……그런 것 같아.",
+          " 이 칼을 다룰 수 있는 건",
+          " 세피로스뿐일 테니까」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -804,12 +1688,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "048": {
       "japanese": "{BARRET}\n「誰がやったっていいじゃねえか!\n これで神羅も終わりだぜ!」",
-      "baseline": "{BARRET}\n「누가 했건 무슨 상관이야!\n 이걸로 신라는 끝이라고!」",
+      "baseline": "{BARRET}\n「누가 했든 무슨 상관이야!\n 이걸로 신라도 끝장이라고!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 48,
@@ -819,7 +1703,64 @@
           3
         ],
         "japanese_hex": "EB E7 DD FB 94 0B 91 9D 5F 9D 65 6D 6D 17 9F 79 6F 4B AE E7 3F 53 8D 25 FA 35 FA 62 85 FB DA 97 89 1F 1B AE DE",
-        "patched_hex": "EB E7 DD FA 58 13 E4 0E 19 E4 80 FB 6D E4 0A 21 6C 7F AE E7 3F 6C 1A 8E E4 77 A8 31 E4 FA 3F 6C A8 1E AE DE"
+        "patched_hex": "EB E7 DD FA 58 13 E4 0E 19 E4 80 FB 6D E4 0A 21 6C 7F AE E7 3F 6C 1A 8E E4 77 A8 31 E4 FA 3F 6C A8 1E AE DE",
+        "rewrite_runs": [
+          "「누가 했든 무슨 상관이야!",
+          " 이걸로 신라도 끝장이라고!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1927,
+            "id": 1,
+            "before": [
+              90,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              186,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1927,
+            "id": 1,
+            "before": [
+              90,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              186,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1927,
+            "id": 1,
+            "before": [
+              90,
+              10,
+              185,
+              57
+            ],
+            "after": [
+              186,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -829,7 +1770,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "049": {
@@ -844,7 +1785,10 @@
           3
         ],
         "japanese_hex": "DD 69 43 A3 AE DE",
-        "patched_hex": "DD 68 FC A8 AE DE"
+        "patched_hex": "DD 68 FC A8 AE DE",
+        "rewrite_runs": [
+          "「우효!」"
+        ]
       },
       "parts": [
         "",
@@ -852,12 +1796,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "050": {
       "japanese": "パルマー\n「こここここころさないでくれ!」",
-      "baseline": "팔머\n「주주주주주죽이지 말아줘!」",
+      "baseline": "팔머\n「주주주주주죽이지 마!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 50,
@@ -867,7 +1811,11 @@
           3
         ],
         "japanese_hex": "29 8A 7C D0 E7 DD 53 53 53 53 53 53 8F 55 73 6D 25 4F 8D AE DE",
-        "patched_hex": "FC 74 FA CE E7 DD 9A 9A 9A 9A 9A FB E3 6C 9B E4 26 7A FC 02 AE DE"
+        "patched_hex": "FC 74 FA CE E7 DD 9A 9A 9A 9A 9A FB E3 6C 9B E4 26 7A FC 02 AE DE",
+        "rewrite_runs": [
+          "팔머",
+          "「주주주주주죽이지 마!」"
+        ]
       },
       "parts": [
         "",
@@ -877,12 +1825,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "051": {
       "japanese": "{CLOUD}\n「何があったんだ?」",
-      "baseline": "{CLOUD}\n「어떻게 된 거지?」",
+      "baseline": "{CLOUD}\n「무슨 일이 있었지?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 51,
@@ -892,7 +1840,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB 27 0B 6B 9D 5F 99 1F AF DE",
-        "patched_hex": "EA E7 DD 09 FA 8C 1B E4 FB 8B E4 18 9B AF DE"
+        "patched_hex": "EA E7 DD 09 FA 8C 1B E4 FB 8B E4 18 9B AF DE",
+        "rewrite_runs": [
+          "「무슨 일이 있었지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2455,
+            "id": 0,
+            "before": [
+              10,
+              40,
+              129,
+              41
+            ],
+            "after": [
+              136,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2455,
+            "id": 0,
+            "before": [
+              10,
+              40,
+              129,
+              41
+            ],
+            "after": [
+              136,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2455,
+            "id": 0,
+            "before": [
+              10,
+              40,
+              129,
+              41
+            ],
+            "after": [
+              136,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -900,12 +1904,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "052": {
       "japanese": "パルマー\n「セ、セフィロス。\n セフィロスが来た」",
-      "baseline": "팔머\n「세,세피로스.\n 세피로스가 왔어」",
+      "baseline": "팔머\n「세, 세피로스.\n 세피로스가 왔어」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 52,
@@ -915,7 +1919,65 @@
           3
         ],
         "japanese_hex": "29 8A 7C D0 E7 DD 5A 3D 5A 44 A6 8E 58 3E E7 3F 5A 44 A6 8E 58 0B FC 87 5F DE",
-        "patched_hex": "FC 74 FA CE E7 DD 72 3D 72 76 8E 58 3E E7 3F 72 76 8E 58 13 E4 FB AB 09 DE"
+        "patched_hex": "FC 74 FA CE E7 DD 72 3D 72 76 8E 58 3E E7 3F 72 76 8E 58 13 E4 FB AB 09 DE",
+        "rewrite_runs": [
+          "팔머",
+          "「세, 세피로스.",
+          " 세피로스가 왔어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2476,
+            "id": 3,
+            "before": [
+              150,
+              150,
+              122,
+              57
+            ],
+            "after": [
+              127,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2476,
+            "id": 3,
+            "before": [
+              150,
+              150,
+              122,
+              57
+            ],
+            "after": [
+              127,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2476,
+            "id": 3,
+            "before": [
+              150,
+              150,
+              122,
+              57
+            ],
+            "after": [
+              127,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -927,12 +1989,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "054": {
       "japanese": "パルマー\n「ああ、見た! この目で見た!」",
-      "baseline": "팔머\n「아아,봤어! 이 눈으로 봤어!」",
+      "baseline": "팔머\n「그래, 봤다고! 이 눈으로 봤어!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 54,
@@ -942,7 +2004,64 @@
           3
         ],
         "japanese_hex": "29 8A 7C D0 E7 DD 6B 6B 3D FB CF 5F AE 3F 53 7B FA C2 25 FB CF 5F AE DE",
-        "patched_hex": "FC 74 FA CE E7 DD 7A 7A 3D FD 53 09 AE E4 6C E4 FA 59 0B 8E E4 FD 53 09 AE DE"
+        "patched_hex": "FC 74 FA CE E7 DD 7A 7A 3D FD 53 09 AE E4 6C E4 FA 59 0B 8E E4 FD 53 09 AE DE",
+        "rewrite_runs": [
+          "팔머",
+          "「그래, 봤다고! 이 눈으로 봤어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2510,
+            "id": 3,
+            "before": [
+              110,
+              150,
+              192,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2510,
+            "id": 3,
+            "before": [
+              110,
+              150,
+              192,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2510,
+            "id": 3,
+            "before": [
+              110,
+              150,
+              192,
+              41
+            ],
+            "after": [
+              204,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -952,12 +2071,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "055": {
       "japanese": "{CLOUD}\n「本当に見たんだな?」",
-      "baseline": "{CLOUD}\n「정말로 본 건가?」",
+      "baseline": "{CLOUD}\n「정말 본 게 맞나?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 55,
@@ -967,7 +2086,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FB AA FB 95 75 FB CF 5F 99 1F 73 AF DE",
-        "patched_hex": "EA E7 DD 96 26 8E E4 FB 31 E4 19 13 AF DE"
+        "patched_hex": "EA E7 DD 96 26 8E E4 FB 31 E4 19 13 AF DE",
+        "rewrite_runs": [
+          "「정말 본 게 맞나?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -975,12 +2097,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "056": {
       "japanese": "パルマー\n「うひょっ!\n こんな時にウソなんか言わない!\n それに声も聞いたんだ、うひょっ!」",
-      "baseline": "팔머\n「우효옷!\n 이런 때에 거짓말은 안 해!\n 게다가 목소리도 들었다고,우효!」",
+      "baseline": "팔머\n「우효옷!\n 이런 때에 거짓말을 하겠어?\n 목소리도 들었다고, 우효옷!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 56,
@@ -990,7 +2112,13 @@
           3
         ],
         "japanese_hex": "29 8A 7C D0 E7 DD 69 43 A3 9D AE E7 3F 53 99 73 FA AB 75 68 5C 73 99 4B FC 58 97 73 6D AE E7 3F 5D 8D 75 FC CB 85 FC 86 6D 5F 99 1F 3D 69 43 A3 9D AE DE",
-        "patched_hex": "FC 74 FA CE E7 DD 68 FC A8 FB A8 AE E7 3F 6C 51 E4 4D 6E E4 18 FC 0E 26 8A E4 8D E4 01 AE E7 3F 1B 79 13 E4 FB 09 73 88 45 E4 4B 81 79 1E 3D 68 FC A8 AE DE"
+        "patched_hex": "FC 74 FA CE E7 DD 68 FC A8 FB A8 AE E7 3F 6C 51 E4 4D 6E E4 18 FC 0E 26 8A E4 8D E4 01 AE E7 3F 1B 79 13 E4 FB 09 73 88 45 E4 4B 81 79 1E 3D 68 FC A8 AE DE",
+        "rewrite_runs": [
+          "팔머",
+          "「우효옷!",
+          " 이런 때에 거짓말을 하겠어?",
+          " 목소리도 들었다고, 우효옷!」"
+        ]
       },
       "parts": [
         "",
@@ -1004,12 +2132,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "058": {
       "japanese": "{TIFA}\n「それじゃあ、なに?」{NEW}\n「約束の地っていうのは本当にあって\n セフィロスは約束の地を\n 神羅から守るためにこんなことを?」",
-      "baseline": "{TIFA}\n「그렇다면,뭐야?」{NEW}\n「약속의 땅이라는게 정말로 있고,\n 세피로스는 약속의 땅을 신라로\n 부터 지키려고 했다는 거야?」",
+      "baseline": "{TIFA}\n「그럼 이게 무슨 뜻이지?」{NEW}\n「약속의 땅은 실제로 있는 곳이고\n 세피로스는 그 땅을 신라한테서\n 지키려고 이런 일을 벌인 거야?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 58,
@@ -1019,7 +2147,13 @@
           3
         ],
         "japanese_hex": "EC E7 DD 5D 8D 17 9F 6B 3D 73 75 AF DE E8 DD FC A6 FC A9 7B FA 03 9D 65 6D 69 7B 41 FB AA FB 95 75 6B 9D 65 E7 3F 5A 44 A6 8E 58 41 FC A6 FC A9 7B FA 03 9B E7 3F FA 35 FA 62 4B 87 FA 40 8B 5F 83 75 53 99 73 53 67 9B AF DE",
-        "patched_hex": "EC E7 DD 24 53 79 59 3D 61 7F AF DE E8 DD FA 76 74 7B E4 FA 86 6C A8 31 1B E4 96 26 8E E4 91 1E 3D E7 3F 72 76 8E 58 31 E4 FA 76 74 7B E4 FA 86 8B E4 77 A8 8E E7 3F 69 D9 E4 9B FC 53 70 1E E4 0E 79 31 E4 18 7F AF DE"
+        "patched_hex": "EC E7 DD 24 53 79 59 3D 61 7F AF DE E8 DD FA 76 74 7B E4 FA 86 6C A8 31 1B E4 96 26 8E E4 91 1E 3D E7 3F 72 76 8E 58 31 E4 FA 76 74 7B E4 FA 86 8B E4 77 A8 8E E7 3F 69 D9 E4 9B FC 53 70 1E E4 0E 79 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「그럼 이게 무슨 뜻이지?」",
+          "「약속의 땅은 실제로 있는 곳이고",
+          " 세피로스는 그 땅을 신라한테서",
+          " 지키려고 이런 일을 벌인 거야?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1033,12 +2167,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "059": {
       "japanese": "{BARRET}\n「いいやつじゃねえのか?」",
-      "baseline": "{BARRET}\n「좋은 녀석인데?」",
+      "baseline": "{BARRET}\n「그럼 좋은 녀석 아냐?」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 59,
@@ -1048,7 +2182,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 6D 6D 91 63 17 9F 79 6F 7B 4B AF DE",
-        "patched_hex": "EB E7 DD 98 8A E4 2F 5B 8F 44 AF DE"
+        "patched_hex": "EB E7 DD 98 8A E4 2F 5B 8F 44 AF DE",
+        "rewrite_runs": [
+          "「그럼 좋은 녀석 아냐?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1056,12 +2193,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "060": {
       "japanese": "{CLOUD}\n「約束の地を守る?\n いいやつ? ちがう!!」{NEW}\n「そんな単純な話じゃない!\n 俺は知ってるんだ!\n セフィロスの目的はちがう!」",
-      "baseline": "{CLOUD}\n「약속의 땅을 지킨다고?\n 좋은 녀석? 아니야!!」{NEW}\n「그렇게 단순한 게 아니야!!\n 난 알고 있어!\n 세피로스의 목적은 달라!」",
+      "baseline": "{CLOUD}\n「약속의 땅을 지킨다고?\n 좋은 녀석이라고? 아니야!!」{NEW}\n「그렇게 단순하지 않다고!\n 내가 알아!\n 세피로스의 목적은 달라!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 60,
@@ -1071,7 +2208,67 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC A6 FC A9 7B FA 03 9B FA 40 8B AF E7 3F 6D 6D 91 63 AF 3F 61 0B 69 AE AE DE E8 DD 5D 99 73 FA CD FD A7 73 FC 9B 17 9F 73 6D AE E7 3F FC B1 41 FC 85 9D 65 8B 99 1F AE E7 3F 5A 44 A6 8E 58 7B FA C2 FB 75 41 61 0B 69 AE DE",
-        "patched_hex": "EA E7 DD FA 76 74 7B E4 FA 86 8B E4 9B FC 54 79 1E AF E7 3F 98 8A E4 2F 5B AF E4 7A 32 7F AE AE DE E8 DD 24 53 1B E4 FA 65 FB 60 A6 E4 1B E4 7A 32 7F AE AE E7 3F 29 E4 E1 1E E4 91 09 AE E7 3F 72 76 8E 58 7B E4 FB 09 65 8A E4 FA 66 A8 AE DE"
+        "patched_hex": "EA E7 DD FA 76 74 7B E4 FA 86 8B E4 9B FC 54 79 1E AF E7 3F 98 8A E4 2F 5B AF E4 7A 32 7F AE AE DE E8 DD 24 53 1B E4 FA 65 FB 60 A6 E4 1B E4 7A 32 7F AE AE E7 3F 29 E4 E1 1E E4 91 09 AE E7 3F 72 76 8E 58 7B E4 FB 09 65 8A E4 FA 66 A8 AE DE",
+        "rewrite_runs": [
+          "「약속의 땅을 지킨다고?",
+          " 좋은 녀석이라고? 아니야!!」",
+          "「그렇게 단순하지 않다고!",
+          " 내가 알아!",
+          " 세피로스의 목적은 달라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1675,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              170,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1675,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              170,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1675,
+            "id": 0,
+            "before": [
+              10,
+              30,
+              170,
+              57
+            ],
+            "after": [
+              191,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -1087,12 +2284,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "061": {
       "japanese": "{BARRET}\n「ルーファウス!\n しまった! アイツがいたか!」",
-      "baseline": "{BARRET}\n「루퍼스!\n 젠장! 저 녀석이 있었군!」",
+      "baseline": "{BARRET}\n「루퍼스!\n 젠장! 저 녀석이 있었지!」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 61,
@@ -1102,7 +2299,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 8A D0 44 A4 68 58 AE E7 3F 57 7D 9D 5F AE 3F 6A 6C 62 0B 6D 5F 4B AE DE",
-        "patched_hex": "EB E7 DD FA B3 FC 77 58 AE E7 3F FB D6 93 AE E4 94 E4 2F 5B 6C E4 91 81 23 AE DE"
+        "patched_hex": "EB E7 DD FA B3 FC 77 58 AE E7 3F FB D6 93 AE E4 94 E4 2F 5B 6C E4 91 81 23 AE DE",
+        "rewrite_runs": [
+          "「루퍼스!",
+          " 젠장! 저 녀석이 있었지!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1112,7 +2313,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "062": {
@@ -1127,7 +2328,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FB 94 73 7B AF DE",
-        "patched_hex": "EC E7 DD FA 58 23 44 AF DE"
+        "patched_hex": "EC E7 DD FA 58 23 44 AF DE",
+        "rewrite_runs": [
+          "「누군데?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1135,12 +2339,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "063": {
       "japanese": "{BARRET}\n「副社長ルーファウス。\n プレジデントの息子だ」",
-      "baseline": "{BARRET}\n「부회장 루퍼스.\n 회장의 아들이야」",
+      "baseline": "{BARRET}\n「부사장 루퍼스.\n 프레지던트의 아들이야」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 63,
@@ -1150,7 +2354,64 @@
           3
         ],
         "japanese_hex": "EB E7 DD FC 41 FC 21 FB C5 8A D0 44 A4 68 58 3E E7 3F 2D 8C 16 24 98 66 7B FA 25 FB 0D 1F DE",
-        "patched_hex": "EB E7 DD 69 FC A6 93 E4 FA B3 FC 77 58 3E E7 3F FC A6 93 7B E4 7A 4B 6C 7F DE"
+        "patched_hex": "EB E7 DD 69 FC A6 93 E4 FA B3 FC 77 58 3E E7 3F FC A6 93 7B E4 7A 4B 6C 7F DE",
+        "rewrite_runs": [
+          "「부사장 루퍼스.",
+          " 프레지던트의 아들이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2028,
+            "id": 1,
+            "before": [
+              150,
+              140,
+              147,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2028,
+            "id": 1,
+            "before": [
+              150,
+              140,
+              147,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2028,
+            "id": 1,
+            "before": [
+              150,
+              140,
+              147,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1160,12 +2421,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "神羅ビル・70階",
-      "baseline": "신라빌딩ㆍ70층 ",
+      "baseline": "신라 빌딩 · 70층",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 6,
@@ -1174,7 +2435,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 3A 33 FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 3A 33 FC 37 E4"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 3A 33 FC 37 E4",
+        "rewrite_runs": [
+          "신라 빌딩 · 70층"
+        ]
       },
       "parts": [
         "",
@@ -1182,12 +2446,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022-D2-3": {
       "japanese": "プレジデント神羅\n「君はつかれているんだよ。\n 休暇をとって旅行でも行ってなさい」",
-      "baseline": "신라회장\n「자네는 지쳐있는 것 같네.\n 휴가라도 받아서 여행을 다녀오게나」",
+      "baseline": "프레지던트 신라\n「자네가 피곤한 모양이군.\n 휴가라도 내서 여행 다녀오게」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 22,
@@ -1196,7 +2460,12 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD FB AB 41 63 4B 8D 65 6D 8B 99 1F 95 3E E7 3F FC B9 FD 69 9B 67 9D 65 FC D1 FA 7E 25 85 FA 7E 9D 65 73 55 6D DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 92 AA 31 E4 9B FC 27 91 31 E4 1F E4 17 AA 3E E7 3F FC AD 13 A8 45 E4 FB 1C 7A 54 E4 82 2E 8B E4 79 2F 83 1B 28 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 92 AA 31 E4 9B FC 27 91 31 E4 1F E4 17 AA 3E E7 3F FC AD 13 A8 45 E4 FB 1C 7A 54 E4 82 2E 8B E4 79 2F 83 1B 28 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「자네가 피곤한 모양이군.",
+          " 휴가라도 내서 여행 다녀오게」"
+        ]
       },
       "parts": [
         "",
@@ -1208,12 +2477,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039-D2-3": {
       "japanese": "プレジデント神羅\n「さて、会見はこれで終わりだ」",
-      "baseline": "신라회장\n「자,미팅은 이걸로 끝이다」",
+      "baseline": "프레지던트 신라\n「자, 면담은 이만 마치지」",
       "seed": {
         "field": "BLIN70_2.DAT",
         "string_id": 39,
@@ -1222,7 +2491,11 @@
           3
         ],
         "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 55 65 3D FB 03 FB CF 41 53 8D 25 FB DA 97 89 1F DE",
-        "patched_hex": "77 A8 FC A6 93 E7 DD 92 3D 62 FC 72 8A E4 6C 1A 8E E4 FA 3F 6C 79 DE"
+        "patched_hex": "77 A8 FC A6 93 E7 DD 92 3D 62 FC 72 8A E4 6C 1A 8E E4 FA 3F 6C 79 DE",
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「자, 면담은 이만 마치지」"
+        ]
       },
       "parts": [
         "",
@@ -1232,8 +2505,800 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "017-D1": {
+      "japanese": "リーブ\n「……いいえ」{NEW}\n「しかし、私は都市開発責任者として\n ミッドガルの建造、運営の\n すべてにかかわってきました。\n ですから……」",
+      "baseline": "리브\n「……아닙니다」{NEW}\n「하지만 저는 도시 개발 책임자로서\n 미드가르의 건설과 운영\n 전반에 관여해 왔습니다.\n 그래서 하는 말씀입니다만……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 17,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "88 D0 04 E7 DD D2 D2 6D 6D 6F DE E8 DD 57 4B 57 3D FC B5 41 FC 09 FC A3 FB 79 FA 8D FD 24 FC CC FA 5F 67 57 65 E7 3F 7E 9C 26 0A 8A 7B FD 25 FD 6C 3D FC 0D FE 1C 7B E7 3F 59 07 65 75 4B 4B 97 9D 65 4D 7D 57 5F 3E E7 3F 25 59 4B 87 D2 D2 DE",
+        "patched_hex": "88 6B E7 DD D2 D2 7A 32 83 DE E8 DD A5 9B 5C E4 45 B0 FC C0 63 E4 FC 1D FB C1 92 8E 54 E7 3F 62 02 16 7B E4 19 FB 51 20 E4 FC AE FB A0 6E E7 3F FB A4 E4 FC BB 8B E4 FB 7A 7A FB AB FC 66 32 79 3E E7 3F 24 50 32 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "리브",
+          "「……아닙니다」",
+          "「하지만 저는 도시 개발 책임자로서",
+          " 미드가르의 건설과 운영",
+          " 전반에 관여해 왔습니다.",
+          " 그래서 하는 말씀입니다만……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D2": {
+      "japanese": "リーブ\n「……いいえ」{NEW}\n「しかし、私は都市開発責任者として\n ミッドガルの建造、運営の\n すべてにかかわってきました。\n ですから……」",
+      "baseline": "리브\n「……아닙니다」{NEW}\n「하지만 저는 도시 개발 책임자로서\n 미드가르의 건설과 운영\n 전반에 관여해 왔습니다.\n 그래서 하는 말씀입니다만……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 17,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "88 D0 04 E7 DD D2 D2 6D 6D 6F DE E8 DD 57 4B 57 3D FC B5 41 FC 09 FC A3 FB 79 FA 8D FD 24 FC CC FA 5F 67 57 65 E7 3F 7E 9C 26 0A 8A 7B FD 25 FD 6C 3D FC 0D FE 1C 7B E7 3F 59 07 65 75 4B 4B 97 9D 65 4D 7D 57 5F 3E E7 3F 25 59 4B 87 D2 D2 DE",
+        "patched_hex": "88 6B E7 DD D2 D2 7A 32 83 DE E8 DD A5 9B 5C E4 45 B0 FC C0 63 E4 FC 1D FB C1 92 8E 54 E7 3F 62 02 16 7B E4 19 FB 51 20 E4 FC AE FB A0 6E E7 3F FB A4 E4 FC BB 8B E4 FB 7A 7A FB AB FC 66 32 79 3E E7 3F 24 50 32 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "리브",
+          "「……아닙니다」",
+          "「하지만 저는 도시 개발 책임자로서",
+          " 미드가르의 건설과 운영",
+          " 전반에 관여해 왔습니다.",
+          " 그래서 하는 말씀입니다만……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "017-D3": {
+      "japanese": "リーブ\n「……いいえ」{NEW}\n「しかし、私は都市開発責任者として\n ミッドガルの建造、運営の\n すべてにかかわってきました。\n ですから……」",
+      "baseline": "리브\n「……아닙니다」{NEW}\n「하지만 저는 도시 개발 책임자로서\n 미드가르의 건설과 운영\n 전반에 관여해 왔습니다.\n 그래서 하는 말씀입니다만……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 17,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "88 D0 04 E7 DD D2 D2 6D 6D 6F DE E8 DD 57 4B 57 3D FC B5 41 FC 09 FC A3 FB 79 FA 8D FD 24 FC CC FA 5F 67 57 65 E7 3F 7E 9C 26 0A 8A 7B FD 25 FD 6C 3D FC 0D FE 1C 7B E7 3F 59 07 65 75 4B 4B 97 9D 65 4D 7D 57 5F 3E E7 3F 25 59 4B 87 D2 D2 DE",
+        "patched_hex": "88 6B E7 DD D2 D2 7A 32 83 DE E8 DD A5 9B 5C E4 45 B0 FC C0 63 E4 FC 1D FB C1 92 8E 54 E7 3F 62 02 16 7B E4 19 FB 51 20 E4 FC AE FB A0 6E E7 3F FB A4 E4 FC BB 8B E4 FB 7A 7A FB AB FC 66 32 79 3E E7 3F 24 50 32 D2 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "리브",
+          "「……아닙니다」",
+          "「하지만 저는 도시 개발 책임자로서",
+          " 미드가르의 건설과 운영",
+          " 전반에 관여해 왔습니다.",
+          " 그래서 하는 말씀입니다만……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D1": {
+      "japanese": "ハイデッカー\n「市長!?」{NEW}\n「このビルの中でボソボソと\n メシをくってるあいつか!?\n あいつを、まだ市長と呼ぶのか?」",
+      "baseline": "하이데커\n「시장!?」{NEW}\n「이 빌딩에 틀어박혀\n 밥이나 깨작대는 그놈이!?\n 아직도 그놈을 시장이라고 부르냐?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 20,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "40 6C 24 9C 4A D0 E7 DD FC A3 FB C5 AE AF DE E8 DD 53 7B 02 8A 7B FB 9F 25 08 5C 08 5C 67 E7 3F 82 56 9B 4F 9D 65 8B 6B 6D 63 4B AE AF E7 3F 6B 6D 63 9B 3D 7D 1F FC A3 FB C5 67 FA 6E 05 7B 4B AF DE",
+        "patched_hex": "A5 6C 44 FC 45 E7 DD B0 93 AE AF DE E8 DD 6C E4 FB 41 FA 84 6E 54 E4 FD 95 FD 95 A5 1E E7 3F FB 1F 8B E4 FA CF 1E E4 91 31 E4 24 E4 2F 5B 6C AE AF E7 3F 2F 5B 8B E4 7A 9C 45 E4 B0 93 6C A8 1E E7 3F 69 97 31 E4 18 FB 3A AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "하이데커",
+          "「시장!?」",
+          "「이 빌딩에 틀어박혀",
+          " 밥이나 깨작대는 그놈이!?",
+          " 아직도 그놈을 시장이라고 부르냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3489,
+            "id": 2,
+            "before": [
+              10,
+              20,
+              208,
+              73
+            ],
+            "after": [
+              229,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D2": {
+      "japanese": "ハイデッカー\n「市長!?」{NEW}\n「このビルの中でボソボソと\n メシをくってるあいつか!?\n あいつを、まだ市長と呼ぶのか?」",
+      "baseline": "하이데커\n「시장!?」{NEW}\n「이 빌딩에 틀어박혀\n 밥이나 깨작대는 그놈이!?\n 아직도 그놈을 시장이라고 부르냐?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 20,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "40 6C 24 9C 4A D0 E7 DD FC A3 FB C5 AE AF DE E8 DD 53 7B 02 8A 7B FB 9F 25 08 5C 08 5C 67 E7 3F 82 56 9B 4F 9D 65 8B 6B 6D 63 4B AE AF E7 3F 6B 6D 63 9B 3D 7D 1F FC A3 FB C5 67 FA 6E 05 7B 4B AF DE",
+        "patched_hex": "A5 6C 44 FC 45 E7 DD B0 93 AE AF DE E8 DD 6C E4 FB 41 FA 84 6E 54 E4 FD 95 FD 95 A5 1E E7 3F FB 1F 8B E4 FA CF 1E E4 91 31 E4 24 E4 2F 5B 6C AE AF E7 3F 2F 5B 8B E4 7A 9C 45 E4 B0 93 6C A8 1E E7 3F 69 97 31 E4 18 FB 3A AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "하이데커",
+          "「시장!?」",
+          "「이 빌딩에 틀어박혀",
+          " 밥이나 깨작대는 그놈이!?",
+          " 아직도 그놈을 시장이라고 부르냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3489,
+            "id": 2,
+            "before": [
+              10,
+              20,
+              208,
+              73
+            ],
+            "after": [
+              229,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "020-D3": {
+      "japanese": "ハイデッカー\n「市長!?」{NEW}\n「このビルの中でボソボソと\n メシをくってるあいつか!?\n あいつを、まだ市長と呼ぶのか?」",
+      "baseline": "하이데커\n「시장!?」{NEW}\n「이 빌딩에 틀어박혀\n 밥이나 깨작대는 그놈이!?\n 아직도 그놈을 시장이라고 부르냐?」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 20,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "40 6C 24 9C 4A D0 E7 DD FC A3 FB C5 AE AF DE E8 DD 53 7B 02 8A 7B FB 9F 25 08 5C 08 5C 67 E7 3F 82 56 9B 4F 9D 65 8B 6B 6D 63 4B AE AF E7 3F 6B 6D 63 9B 3D 7D 1F FC A3 FB C5 67 FA 6E 05 7B 4B AF DE",
+        "patched_hex": "A5 6C 44 FC 45 E7 DD B0 93 AE AF DE E8 DD 6C E4 FB 41 FA 84 6E 54 E4 FD 95 FD 95 A5 1E E7 3F FB 1F 8B E4 FA CF 1E E4 91 31 E4 24 E4 2F 5B 6C AE AF E7 3F 2F 5B 8B E4 7A 9C 45 E4 B0 93 6C A8 1E E7 3F 69 97 31 E4 18 FB 3A AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "하이데커",
+          "「시장!?」",
+          "「이 빌딩에 틀어박혀",
+          " 밥이나 깨작대는 그놈이!?",
+          " 아직도 그놈을 시장이라고 부르냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3489,
+            "id": 2,
+            "before": [
+              10,
+              20,
+              208,
+              73
+            ],
+            "after": [
+              229,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D1": {
+      "japanese": "{CLOUD}\n「みんなもつかまったのか……\n …………?」",
+      "baseline": "{CLOUD}\n「다들 붙잡힌 건가……\n …………?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 25,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD 7F 99 73 85 63 4B 7D 9D 5F 7B 4B D2 D2 E7 3F D2 D2 D2 D2 AF DE",
+        "patched_hex": "EA E7 DD 5E 49 E4 79 E4 FB CB FC B9 19 13 D2 D2 E7 3F D2 D2 D2 D2 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「다들 붙잡힌 건가……",
+          " …………?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1522,
+            "id": 0,
+            "before": [
+              10,
+              168,
+              176,
+              41
+            ],
+            "after": [
+              176,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D2": {
+      "japanese": "{CLOUD}\n「みんなもつかまったのか……\n …………?」",
+      "baseline": "{CLOUD}\n「다들 붙잡힌 건가……\n …………?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 25,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD 7F 99 73 85 63 4B 7D 9D 5F 7B 4B D2 D2 E7 3F D2 D2 D2 D2 AF DE",
+        "patched_hex": "EA E7 DD 5E 49 E4 79 E4 FB CB FC B9 19 13 D2 D2 E7 3F D2 D2 D2 D2 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「다들 붙잡힌 건가……",
+          " …………?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1522,
+            "id": 0,
+            "before": [
+              10,
+              168,
+              176,
+              41
+            ],
+            "after": [
+              176,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "025-D3": {
+      "japanese": "{CLOUD}\n「みんなもつかまったのか……\n …………?」",
+      "baseline": "{CLOUD}\n「다들 붙잡힌 건가……\n …………?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 25,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD 7F 99 73 85 63 4B 7D 9D 5F 7B 4B D2 D2 E7 3F D2 D2 D2 D2 AF DE",
+        "patched_hex": "EA E7 DD 5E 49 E4 79 E4 FB CB FC B9 19 13 D2 D2 E7 3F D2 D2 D2 D2 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「다들 붙잡힌 건가……",
+          " …………?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1522,
+            "id": 0,
+            "before": [
+              10,
+              168,
+              176,
+              41
+            ],
+            "after": [
+              176,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D1": {
+      "japanese": "プレジデント神羅\n「だからといって放っておくには\n あまりにも魅力的だ」{NEW}\n「約束の地は途方もなく豊かな土地と\n 言われているからな」{NEW}\n「……土地が豊かだということは」",
+      "baseline": "프레지던트 신라\n「그렇다 해도 그냥 두기에는\n 너무나 매력적이지」{NEW}\n「약속의 땅은 더없이 비옥하다고\n 전해지니까」{NEW}\n「……땅이 비옥하다는 건」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 33,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 1F 4B 87 67 6D 9D 65 FA 22 9D 65 71 4F 75 41 E7 3F 6B 7D 89 75 85 FC 71 FA C5 FB 75 1F DE E8 DD FC A6 FC A9 7B FA 03 41 FD 46 FA 7D 85 73 4F FD 20 4B 73 FB 6A FA 03 67 E7 3F FC 58 97 8D 65 6D 8B 4B 87 73 DE E8 DD D2 D2 FB 6A FA 03 0B FD 20 4B 1F 67 6D 69 53 67 41 DE",
+        "patched_hex": "77 A8 FC A6 93 E7 DD 24 53 79 1E E4 6F 40 70 49 71 FB 98 E7 3F 2D 80 28 45 E4 B2 FA A3 65 6C 9B DE E8 DD FA 76 74 7B E4 FA 86 8A E4 FC 8D FC 25 28 1B E7 3F FA 38 85 8E FC AE E4 FA 86 6C A8 1E E7 3F 95 01 9B 1E E4 91 0B 32 27 DE E8 DD D2 D2 FA 86 6C E4 FA 38 69 A5 FA 65 E4 26 8A DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「그렇다 해도 그냥 두기에는",
+          " 너무나 매력적이지」",
+          "「약속의 땅은 더없이 비옥하다고",
+          " 전해지니까」",
+          "「……땅이 비옥하다는 건」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D2": {
+      "japanese": "プレジデント神羅\n「だからといって放っておくには\n あまりにも魅力的だ」{NEW}\n「約束の地は途方もなく豊かな土地と\n 言われているからな」{NEW}\n「……土地が豊かだということは」",
+      "baseline": "프레지던트 신라\n「그렇다 해도 그냥 두기에는\n 너무나 매력적이지」{NEW}\n「약속의 땅은 더없이 비옥하다고\n 전해지니까」{NEW}\n「……땅이 비옥하다는 건」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 33,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 1F 4B 87 67 6D 9D 65 FA 22 9D 65 71 4F 75 41 E7 3F 6B 7D 89 75 85 FC 71 FA C5 FB 75 1F DE E8 DD FC A6 FC A9 7B FA 03 41 FD 46 FA 7D 85 73 4F FD 20 4B 73 FB 6A FA 03 67 E7 3F FC 58 97 8D 65 6D 8B 4B 87 73 DE E8 DD D2 D2 FB 6A FA 03 0B FD 20 4B 1F 67 6D 69 53 67 41 DE",
+        "patched_hex": "77 A8 FC A6 93 E7 DD 24 53 79 1E E4 6F 40 70 49 71 FB 98 E7 3F 2D 80 28 45 E4 B2 FA A3 65 6C 9B DE E8 DD FA 76 74 7B E4 FA 86 8A E4 FC 8D FC 25 28 1B E7 3F FA 38 85 8E FC AE E4 FA 86 6C A8 1E E7 3F 95 01 9B 1E E4 91 0B 32 27 DE E8 DD D2 D2 FA 86 6C E4 FA 38 69 A5 FA 65 E4 26 8A DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「그렇다 해도 그냥 두기에는",
+          " 너무나 매력적이지」",
+          "「약속의 땅은 더없이 비옥하다고",
+          " 전해지니까」",
+          "「……땅이 비옥하다는 건」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "033-D3": {
+      "japanese": "プレジデント神羅\n「だからといって放っておくには\n あまりにも魅力的だ」{NEW}\n「約束の地は途方もなく豊かな土地と\n 言われているからな」{NEW}\n「……土地が豊かだということは」",
+      "baseline": "프레지던트 신라\n「그렇다 해도 그냥 두기에는\n 너무나 매력적이지」{NEW}\n「약속의 땅은 더없이 비옥하다고\n 전해지니까」{NEW}\n「……땅이 비옥하다는 건」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 33,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "2D 8C 16 24 98 66 FA 35 FA 62 E7 DD 1F 4B 87 67 6D 9D 65 FA 22 9D 65 71 4F 75 41 E7 3F 6B 7D 89 75 85 FC 71 FA C5 FB 75 1F DE E8 DD FC A6 FC A9 7B FA 03 41 FD 46 FA 7D 85 73 4F FD 20 4B 73 FB 6A FA 03 67 E7 3F FC 58 97 8D 65 6D 8B 4B 87 73 DE E8 DD D2 D2 FB 6A FA 03 0B FD 20 4B 1F 67 6D 69 53 67 41 DE",
+        "patched_hex": "77 A8 FC A6 93 E7 DD 24 53 79 1E E4 6F 40 70 49 71 FB 98 E7 3F 2D 80 28 45 E4 B2 FA A3 65 6C 9B DE E8 DD FA 76 74 7B E4 FA 86 8A E4 FC 8D FC 25 28 1B E7 3F FA 38 85 8E FC AE E4 FA 86 6C A8 1E E7 3F 95 01 9B 1E E4 91 0B 32 27 DE E8 DD D2 D2 FA 86 6C E4 FA 38 69 A5 FA 65 E4 26 8A DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "프레지던트 신라",
+          "「그렇다 해도 그냥 두기에는",
+          " 너무나 매력적이지」",
+          "「약속의 땅은 더없이 비옥하다고",
+          " 전해지니까」",
+          "「……땅이 비옥하다는 건」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "053-D1": {
+      "japanese": "{CLOUD}\n「見たのか? セフィロスを見たのか?」",
+      "baseline": "{CLOUD}\n「봤어? 세피로스를 직접 본 거야?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 53,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EA E7 DD FB CF 5F 7B 4B AF 3F 5A 44 A6 8E 58 9B FB CF 5F 7B 4B AF DE",
+        "patched_hex": "EA E7 DD FD 53 28 AF E7 3F 72 76 8E 58 0D E4 FB 31 E4 19 13 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「봤어? 세피로스를 직접 본 거야?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "053-D2": {
+      "japanese": "{CLOUD}\n「見たのか? セフィロスを見たのか?」",
+      "baseline": "{CLOUD}\n「봤어? 세피로스를 직접 본 거야?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 53,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EA E7 DD FB CF 5F 7B 4B AF 3F 5A 44 A6 8E 58 9B FB CF 5F 7B 4B AF DE",
+        "patched_hex": "EA E7 DD FD 53 28 AF E7 3F 72 76 8E 58 0D E4 FB 31 E4 19 13 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「봤어? 세피로스를 직접 본 거야?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "053-D3": {
+      "japanese": "{CLOUD}\n「見たのか? セフィロスを見たのか?」",
+      "baseline": "{CLOUD}\n「봤어? 세피로스를 직접 본 거야?」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 53,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EA E7 DD FB CF 5F 7B 4B AF 3F 5A 44 A6 8E 58 9B FB CF 5F 7B 4B AF DE",
+        "patched_hex": "EA E7 DD FD 53 28 AF E7 3F 72 76 8E 58 0D E4 FB 31 E4 19 13 AF DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「봤어? 세피로스를 직접 본 거야?」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "057-D1": {
+      "japanese": "パルマー\n「えっと『約束の地は渡さない』って\n ブツブツ言ってた」",
+      "baseline": "팔머\n「음, 『약속의 땅은 안 넘겨준다』고\n 중얼거리던데」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 57,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "29 8A 7C D0 E7 DD 6F 9D 67 B0 FC A6 FC A9 7B FA 03 41 FD 5D 55 73 6D B1 9D 65 E7 3F 04 62 04 62 FC 58 9D 65 5F DE",
+        "patched_hex": "FC 74 FA CE E7 DD 24 50 32 27 3D E7 3F FD C8 FA 76 74 7B E4 FA 86 8A E4 FA 4F FA 0F FB E5 E4 BB E4 30 79 FD C9 1E E7 3F FA C4 FB 92 18 FA A7 09 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "팔머",
+          "「음, 『약속의 땅은 안 넘겨준다』고",
+          " 중얼거리던데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2573,
+            "id": 3,
+            "before": [
+              100,
+              134,
+              206,
+              73
+            ],
+            "after": [
+              212,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "057-D2": {
+      "japanese": "パルマー\n「えっと『約束の地は渡さない』って\n ブツブツ言ってた」",
+      "baseline": "팔머\n「음, 『약속의 땅은 안 넘겨준다』고\n 중얼거리던데」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 57,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "29 8A 7C D0 E7 DD 6F 9D 67 B0 FC A6 FC A9 7B FA 03 41 FD 5D 55 73 6D B1 9D 65 E7 3F 04 62 04 62 FC 58 9D 65 5F DE",
+        "patched_hex": "FC 74 FA CE E7 DD 24 50 32 27 3D E7 3F FD C8 FA 76 74 7B E4 FA 86 8A E4 FA 4F FA 0F FB E5 E4 BB E4 30 79 FD C9 1E E7 3F FA C4 FB 92 18 FA A7 09 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "팔머",
+          "「음, 『약속의 땅은 안 넘겨준다』고",
+          " 중얼거리던데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2573,
+            "id": 3,
+            "before": [
+              100,
+              134,
+              206,
+              73
+            ],
+            "after": [
+              212,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "057-D3": {
+      "japanese": "パルマー\n「えっと『約束の地は渡さない』って\n ブツブツ言ってた」",
+      "baseline": "팔머\n「음, 『약속의 땅은 안 넘겨준다』고\n 중얼거리던데」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLIN70_2.DAT",
+        "string_id": 57,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "29 8A 7C D0 E7 DD 6F 9D 67 B0 FC A6 FC A9 7B FA 03 41 FD 5D 55 73 6D B1 9D 65 E7 3F 04 62 04 62 FC 58 9D 65 5F DE",
+        "patched_hex": "FC 74 FA CE E7 DD 24 50 32 27 3D E7 3F FD C8 FA 76 74 7B E4 FA 86 8A E4 FA 4F FA 0F FB E5 E4 BB E4 30 79 FD C9 1E E7 3F FA C4 FB 92 18 FA A7 09 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "팔머",
+          "「음, 『약속의 땅은 안 넘겨준다』고",
+          " 중얼거리던데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2573,
+            "id": 3,
+            "before": [
+              100,
+              134,
+              206,
+              73
+            ],
+            "after": [
+              212,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

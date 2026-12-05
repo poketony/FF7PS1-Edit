@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ウータイ総本山",
-      "baseline": "우타이 총본산   ",
+      "baseline": "우타이 총본산",
       "seed": {
         "field": "UTTMPIN1.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "68 D0 5E 6C FD AF FB AA FA 56",
-        "patched_hex": "68 A2 6C E4 FC 2A FB 31 FB 48 E4 E4 E4"
+        "patched_hex": "68 A2 6C E4 FC 2A FB 31 FB 48 E4 E4 E4",
+        "rewrite_runs": [
+          "우타이 총본산"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{CLOUD}\n「…………」\n    休んでいくか\n    先を急ごう",
-      "baseline": "{CLOUD}\n「…………」\n    쉬고갈까\n    서두르지",
+      "baseline": "{CLOUD}\n「…………」\n    쉬었다 갈까\n    갈 길을 서두르자",
       "seed": {
         "field": "UTTMPIN1.DAT",
         "string_id": 1,
@@ -37,7 +40,65 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 D2 D2 DE E7 3F 3F 3F 3F FC B9 99 25 6D 4F 4B E7 3F 3F 3F 3F FB 0B 9B FC 4C 13 69",
-        "patched_hex": "EA E7 DD D2 D2 D2 D2 DE E7 3F 3F 3F 3F FB 69 1E 16 27 E7 3F 3F 3F 3F 54 49 97 9B"
+        "patched_hex": "EA E7 DD D2 D2 D2 D2 DE E7 3F 3F 3F 3F FB 69 1E 16 27 E7 3F 3F 3F 3F 54 49 97 9B",
+        "rewrite_runs": [
+          "「…………」",
+          "    쉬었다 갈까",
+          "    갈 길을 서두르자"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2552,
+            "id": 1,
+            "before": [
+              100,
+              135,
+              119,
+              73
+            ],
+            "after": [
+              133,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2552,
+            "id": 1,
+            "before": [
+              100,
+              135,
+              119,
+              73
+            ],
+            "after": [
+              133,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2552,
+            "id": 1,
+            "before": [
+              100,
+              135,
+              119,
+              73
+            ],
+            "after": [
+              133,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -49,12 +110,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{CID}\n「ヤレヤレ……」\n    ちょっくら休んでくか\n    グズグズしてられねえ",
-      "baseline": "{CID}\n「이런이런……」\n    조금 쉬고가실까\n    꾸물거릴 때가아냐",
+      "baseline": "{CID}\n「이거야 원……」\n    잠깐 쉬었다 갈까\n    꾸물거리고 있을 수는 없지",
       "seed": {
         "field": "UTTMPIN1.DAT",
         "string_id": 3,
@@ -64,7 +125,65 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 90 8C 90 8C D2 D2 DE E7 3F 3F 3F 3F 61 A3 9D 4F 87 FC B9 99 25 4F 4B E7 3F 3F 3F 3F 0E 18 0E 18 57 65 87 8D 79 6F",
-        "patched_hex": "F2 E7 DD 6C 51 6C 51 D2 D2 DE E7 3F 3F 3F 3F C4 25 E4 FB 69 1E 13 78 27 E7 3F 3F 3F 3F FD 16 FB 10 18 FA BD E4 4D 13 7A FB 3A"
+        "patched_hex": "F2 E7 DD 6C 51 6C 51 D2 D2 DE E7 3F 3F 3F 3F C4 25 E4 FB 69 1E 13 78 27 E7 3F 3F 3F 3F FD 16 FB 10 18 FA BD E4 4D 13 7A FB 3A",
+        "rewrite_runs": [
+          "「이거야 원……」",
+          "    잠깐 쉬었다 갈까",
+          "    꾸물거리고 있을 수는 없지"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2602,
+            "id": 1,
+            "before": [
+              100,
+              135,
+              162,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2602,
+            "id": 1,
+            "before": [
+              100,
+              135,
+              162,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2602,
+            "id": 1,
+            "before": [
+              100,
+              135,
+              162,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -76,8 +195,104 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "002-D1": {
+      "japanese": "{TIFA}\n「フウ……」\n    休んでいこうかな\n    今はつかれてないわね",
+      "baseline": "{TIFA}\n「후우……」\n    쉬었다 가 볼까\n    지금은 피곤하지 않아",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTTMPIN1.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EC E7 DD 44 68 D2 D2 DE E7 3F 3F 3F 3F FC B9 99 25 6D 53 69 4B 73 E7 3F 3F 3F 3F FB 92 41 63 4B 8D 65 73 6D 97 79",
+        "patched_hex": "EC E7 DD FC A9 68 D2 D2 DE E7 3F 3F 3F 3F FB 69 1E 16 27 28 E7 3F 3F 3F 3F 9B 25 8A E4 06 8E E4 FC BB 4B 9B 7C 7A",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「후우……」",
+          "    쉬었다 가 볼까",
+          "    지금은 피곤하지 않아"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "{TIFA}\n「フウ……」\n    休んでいこうかな\n    今はつかれてないわね",
+      "baseline": "{TIFA}\n「후우……」\n    쉬었다 가 볼까\n    지금은 피곤하지 않아",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTTMPIN1.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EC E7 DD 44 68 D2 D2 DE E7 3F 3F 3F 3F FC B9 99 25 6D 53 69 4B 73 E7 3F 3F 3F 3F FB 92 41 63 4B 8D 65 73 6D 97 79",
+        "patched_hex": "EC E7 DD FC A9 68 D2 D2 DE E7 3F 3F 3F 3F FB 69 1E 16 27 28 E7 3F 3F 3F 3F 9B 25 8A E4 06 8E E4 FC BB 4B 9B 7C 7A",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「후우……」",
+          "    쉬었다 가 볼까",
+          "    지금은 피곤하지 않아"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "{TIFA}\n「フウ……」\n    休んでいこうかな\n    今はつかれてないわね",
+      "baseline": "{TIFA}\n「후우……」\n    쉬었다 가 볼까\n    지금은 피곤하지 않아",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "UTTMPIN1.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EC E7 DD 44 68 D2 D2 DE E7 3F 3F 3F 3F FC B9 99 25 6D 53 69 4B 73 E7 3F 3F 3F 3F FB 92 41 63 4B 8D 65 73 6D 97 79",
+        "patched_hex": "EC E7 DD FC A9 68 D2 D2 DE E7 3F 3F 3F 3F FB 69 1E 16 27 28 E7 3F 3F 3F 3F 9B 25 8A E4 06 8E E4 FC BB 4B 9B 7C 7A",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「후우……」",
+          "    쉬었다 가 볼까",
+          "    지금은 피곤하지 않아"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

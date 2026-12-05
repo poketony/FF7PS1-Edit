@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 0,
@@ -14,7 +14,166 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2918,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2918,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2918,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3052,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3052,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3052,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3192,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3192,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3192,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -24,12 +183,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "ボーンビレッジ",
-      "baseline": "본 빌리지 ",
+      "baseline": "본 빌리지",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 3,
@@ -37,7 +196,10 @@
           1
         ],
         "japanese_hex": "08 D0 98 02 8C 9C 16",
-        "patched_hex": "FB 31 E4 FB 41 88 9B E4"
+        "patched_hex": "FB 31 E4 FB 41 88 9B E4",
+        "rewrite_runs": [
+          "본 빌리지"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +207,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "『バントライン』を手にいれた!",
-      "baseline": "『번틀라인』을 손에 넣었다!",
+      "baseline": "『번트라인』을 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 10,
@@ -60,7 +222,10 @@
           3
         ],
         "japanese_hex": "B0 00 98 66 86 6C 98 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 B1 FC 6E A8 8F FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 B1 FC 6E A8 8F FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『번트라인』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -68,12 +233,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "キーアイテム『ルナハープ』を手に入れた!",
-      "baseline": "키ー아이템『루나 하프』를 손에 넣었다!",
+      "baseline": "중요 아이템 『루나 하프』를 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 11,
@@ -83,7 +248,10 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 8A 72 40 D0 2D B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 FA B3 28 E4 A5 A4 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 FA B3 28 E4 A5 A4 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『루나 하프』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -91,7 +259,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
@@ -106,7 +274,10 @@
           3
         ],
         "japanese_hex": "B0 84 9C 2D B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 42 1A DC FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 42 1A DC FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『대걸레』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -114,7 +285,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -129,7 +300,10 @@
           3
         ],
         "japanese_hex": "B0 6E 88 4E 54 D0 B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『엘릭서』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -137,7 +311,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
@@ -152,7 +326,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -160,7 +337,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
@@ -175,7 +352,10 @@
           3
         ],
         "japanese_hex": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『라스트 엘릭서』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -183,12 +363,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "『バハムートれいしき』のマテリアを入手!",
-      "baseline": "『바하무트 영식』마테리아를 손에 넣었다!",
+      "baseline": "『바하무트 영식』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 16,
@@ -198,7 +378,63 @@
           3
         ],
         "japanese_hex": "B0 00 40 80 D0 66 8D 6D 57 4D B1 7B 7C 64 88 6A 9B FB 0A FA 72 AE",
-        "patched_hex": "FD C8 A7 A5 80 66 E4 FB A0 FB 71 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 A7 A5 80 66 E4 FB A0 FB 71 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『바하무트 영식』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3033,
+            "id": 0,
+            "before": [
+              37,
+              10,
+              249,
+              25
+            ],
+            "after": [
+              252,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3033,
+            "id": 0,
+            "before": [
+              37,
+              10,
+              249,
+              25
+            ],
+            "after": [
+              252,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3033,
+            "id": 0,
+            "before": [
+              37,
+              10,
+              249,
+              25
+            ],
+            "after": [
+              252,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -206,12 +442,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "『フェニックス』のマテリアを手に入れた!",
-      "baseline": "『피닉스』마테리아를 손에 넣었다!",
+      "baseline": "『피닉스』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 17,
@@ -221,7 +457,10 @@
           3
         ],
         "japanese_hex": "B0 44 AA 74 9C 4E 58 B1 7B 7C 64 88 6A 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 76 FA 60 58 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 76 FA 60 58 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『피닉스』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -229,12 +468,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "『Wアイテム』のマテリアを手に入れた!",
-      "baseline": "『W아이템』마테리아를 손에 넣었다!",
+      "baseline": "『W 아이템』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 18,
@@ -244,7 +483,66 @@
           3
         ],
         "japanese_hex": "B0 CA 6A 6C 64 80 B1 7B 7C 64 88 6A 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 FA 10 7A 6C FC 65 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 FA 10 7A 6C FC 65 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『W 아이템』 마테리아를 손에 넣었다!"
+        ],
+        "preserve_latin": [
+          "W"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3173,
+            "id": 0,
+            "before": [
+              40,
+              10,
+              223,
+              25
+            ],
+            "after": [
+              226,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3173,
+            "id": 0,
+            "before": [
+              40,
+              10,
+              223,
+              25
+            ],
+            "after": [
+              226,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3173,
+            "id": 0,
+            "before": [
+              40,
+              10,
+              223,
+              25
+            ],
+            "after": [
+              226,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -254,7 +552,7 @@
       "latin": [
         "W"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
@@ -269,7 +567,10 @@
           3
         ],
         "japanese_hex": "FB 27 85 73 6D AE",
-        "patched_hex": "7A 80 1F 45 E4 30 79 AE"
+        "patched_hex": "7A 80 1F 45 E4 30 79 AE",
+        "rewrite_runs": [
+          "아무것도 없다!"
+        ]
       },
       "parts": [
         "",
@@ -277,7 +578,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
@@ -292,7 +593,10 @@
           3
         ],
         "japanese_hex": "B0 31 D0 56 A2 98 B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『포션』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -300,12 +604,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "『エーテルターボ』を手に入れた!",
-      "baseline": "『에텔터보』를 손에 넣었다!",
+      "baseline": "『에텔 터보』를 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 22,
@@ -315,7 +619,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A 5E D0 08 B1 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 D9 67 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 D9 67 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔 터보』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -323,12 +630,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "キーアイテム『5番街ゲートの鍵』を入手!",
-      "baseline": "키ー아이템『5번가 게이트 키』를 손에 넣었다!",
+      "baseline": "중요 아이템 『5번가 게이트의 열쇠』를 손에 넣었다!",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 23,
@@ -338,7 +645,165 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 38 FC 05 FC 06 10 D0 66 7B FB 31 B1 9B FB 0A FA 72 AE",
-        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 38 B1 13 E4 1B 6C 66 E4 FC 53 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FC 53 D0 7A 6C FC 65 FD C8 38 B1 13 E4 1B 6C 66 E4 FC 53 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『5번가 게이트의 열쇠』를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3279,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3279,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3279,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3408,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3408,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3408,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3547,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3547,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3547,
+            "id": 0,
+            "before": [
+              35,
+              10,
+              263,
+              25
+            ],
+            "after": [
+              303,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -346,12 +811,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D1": {
       "japanese": "「ようこそ、自然主義者の村。\n ボーンビレッジへ」",
-      "baseline": "「어서오게,자연주의자의 마을.\n 본 빌리지에」",
+      "baseline": "「어서 와, 자연주의자들의 마을.\n 본 빌리지에」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 33,
@@ -359,7 +824,11 @@
           1
         ],
         "japanese_hex": "DD 95 69 53 5D 3D FA 1F FC 92 FC 43 FE 44 FA 5F 7B FB 3B 3E E7 3F 08 D0 98 02 8C 9C 16 47 DE",
-        "patched_hex": "DD 09 54 83 1B 3D 92 CB 9A 7B 92 7B E4 5A 8B 3E E7 3F FB 31 E4 FB 41 88 9B 6E DE"
+        "patched_hex": "DD 09 54 83 1B 3D 92 CB 9A 7B 92 7B E4 5A 8B 3E E7 3F FB 31 E4 FB 41 88 9B 6E DE",
+        "rewrite_runs": [
+          "「어서 와, 자연주의자들의 마을.",
+          " 본 빌리지에」"
+        ]
       },
       "parts": [
         "",
@@ -369,12 +838,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "「何か用かな?」\n    古代種の都はどこだ?\n    {AERITH}を知らないか?\n    何をしている?",
-      "baseline": "「뭔가 볼일이라도?」\n    고대종의 도시는 어디지?\n    {AERITH}를 모르나?\n    뭘하고 있지?",
+      "baseline": "「뭔가 볼일이라도?」\n    고대종의 도시는 어디지?\n    {AERITH}를 모르나?\n    뭘 하고 있지?",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 34,
@@ -384,7 +853,14 @@
           3
         ],
         "japanese_hex": "DD FB 27 4B FC 8C 4B 73 AF DE E7 3F 3F 3F 3F FB 2E FB 2F FB 30 7B FC 09 41 27 53 1F AF E7 3F 3F 3F 3F ED 9B FC 85 87 73 6D 4B AF E7 3F 3F 3F 3F FB 27 9B 57 65 6D 8B AF",
-        "patched_hex": "DD FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 1E 42 CC 7B E4 45 B0 31 E4 09 FA 97 9B AF E7 3F 3F 3F 3F ED 0D E4 5E 97 28 AF E7 3F 3F 3F 3F FB 12 A5 1E E4 91 9B AF"
+        "patched_hex": "DD FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 1E 42 CC 7B E4 45 B0 31 E4 09 FA 97 9B AF E7 3F 3F 3F 3F ED 0D E4 5E 97 28 AF E7 3F 3F 3F 3F FB 12 A5 1E E4 91 9B AF",
+        "rewrite_runs": [
+          "「뭔가 볼일이라도?」",
+          "    고대종의 도시는 어디지?",
+          "    ",
+          "를 모르나?",
+          "    뭘 하고 있지?"
+        ]
       },
       "parts": [
         "",
@@ -400,12 +876,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "「何か用かな?」\n    セフィロスを見かけたか?\n    何をしている?",
-      "baseline": "「뭔가 볼일이라도?」\n    세피로스를 보았나?\n    뭘하고 있지?",
+      "baseline": "「뭔가 볼일이라도?」\n    세피로스를 봤나?\n    뭘 하고 있지?",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 35,
@@ -415,7 +891,12 @@
           3
         ],
         "japanese_hex": "DD FB 27 4B FC 8C 4B 73 AF DE E7 3F 3F 3F 3F 5A 44 A6 8E 58 9B FB CF 4B 51 5F 4B AF E7 3F 3F 3F 3F FB 27 9B 57 65 6D 8B AF",
-        "patched_hex": "DD FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 72 76 8E 58 0D E4 67 7E 28 AF E7 3F 3F 3F 3F FB 12 A5 1E E4 91 9B AF"
+        "patched_hex": "DD FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 72 76 8E 58 0D E4 67 7E 28 AF E7 3F 3F 3F 3F FB 12 A5 1E E4 91 9B AF",
+        "rewrite_runs": [
+          "「뭔가 볼일이라도?」",
+          "    세피로스를 봤나?",
+          "    뭘 하고 있지?"
+        ]
       },
       "parts": [
         "",
@@ -427,12 +908,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036-D1": {
       "japanese": "「ああ、黒い服の男か。\n 古代種の神殿をさがしていたな」\n    古代種の神殿?\n    ありがとう",
-      "baseline": "「아,검은 옷의 남자말인가?\n 고대종의 신전을 찾고 있었어」\n    고대종의 신전?\n    고맙군",
+      "baseline": "「아, 검은 옷을 입은 남자 말이지.\n 고대종의 신전을 찾고 있었어」\n    고대종의 신전?\n    고마워",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 36,
@@ -440,7 +921,32 @@
           1
         ],
         "japanese_hex": "DD 6B 6B 3D FA 18 6D FD 75 7B FC AB 4B 3E E7 3F FB 2E FB 2F FB 30 7B FA 35 FB 21 9B 55 0B 57 65 6D 5F 73 DE E7 3F 3F 3F 3F FB 2E FB 2F FB 30 7B FA 35 FB 21 AF E7 3F 3F 3F 3F 6B 89 0B 67 69",
-        "patched_hex": "DD 7A 3D FA 0B 8A E4 FB A8 7B E4 2A 92 26 8F 13 AF E7 3F 1E 42 CC 7B E4 77 95 8B E4 FC 1B 1E E4 91 81 09 DE E7 3F 3F 3F 3F 1E 42 CC 7B E4 77 95 AF E7 3F 3F 3F 3F 1E FA A2 23"
+        "patched_hex": "DD 7A 3D FA 0B 8A E4 FB A8 7B E4 2A 92 26 8F 13 AF E7 3F 1E 42 CC 7B E4 77 95 8B E4 FC 1B 1E E4 91 81 09 DE E7 3F 3F 3F 3F 1E 42 CC 7B E4 77 95 AF E7 3F 3F 3F 3F 1E FA A2 23",
+        "rewrite_runs": [
+          "「아, 검은 옷을 입은 남자 말이지.",
+          " 고대종의 신전을 찾고 있었어」",
+          "    고대종의 신전?",
+          "    고마워"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2301,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              199,
+              73
+            ],
+            "after": [
+              206,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -454,12 +960,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037-D1": {
       "japanese": "「ずうっと南に行ったところだ。\n ちょうどこの村と内海をはさんで\n 反対がわだよ」{NEW}\n「森の中にそびえるピラミッドさ」\n    どうやって中にはいる?\n    もういい",
-      "baseline": "「쭉 남쪽으로 가면 돼.\n 대충 이 마을과 바다를 끼고\n 정반대쪽이야」{NEW}\n「숲안에 우뚝 솟아있는 피라미드지」\n    어떻게 안에 들어가지?\n    알았어",
+      "baseline": "「쭉 남쪽으로 가면 나오는 곳이야.\n 바로 이 마을과 내해를 사이에 두고\n 반대편에 있지」{NEW}\n「숲속에 우뚝 솟은 피라미드야」\n    어떻게 안에 들어가지?\n    이제 됐어",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 37,
@@ -467,7 +973,34 @@
           1
         ],
         "japanese_hex": "DD 19 69 9D 67 FA B2 75 FA 7E 9D 5F 67 53 8F 1F 3E E7 3F 61 A3 69 27 53 7B FB 3B 67 FB AD FA 0F 9B 41 55 99 25 E7 3F FA C0 FD 04 0B 97 1F 95 DE E8 DD FA 61 7B FB 9F 75 5D 03 6F 8B 2B 86 7E 9C 26 55 DE E7 3F 3F 3F 3F 27 69 91 9D 65 FB 9F 75 41 6D 8B AF E7 3F 3F 3F 3F 85 69 6D 6D",
-        "patched_hex": "DD FE 33 E4 2A FC 12 0B 8E E4 13 59 E4 FC 7E 3E E7 3F 42 FC 32 E4 6C E4 5A 8B 20 E4 A7 79 0D E4 FA 40 1E E7 3F 96 FB 1B 42 FC 12 6C 7F DE E8 DD FB 66 8D 6E E4 68 FD 45 E4 FE 4F 7A 91 31 E4 76 A8 62 02 9B DE E7 3F 3F 3F 3F 09 FA 8C 1B E4 8D 6E E4 4B 09 13 9B AF E7 3F 3F 3F 3F E1 7E 09"
+        "patched_hex": "DD FE 33 E4 2A FC 12 0B 8E E4 13 59 E4 FC 7E 3E E7 3F 42 FC 32 E4 6C E4 5A 8B 20 E4 A7 79 0D E4 FA 40 1E E7 3F 96 FB 1B 42 FC 12 6C 7F DE E8 DD FB 66 8D 6E E4 68 FD 45 E4 FE 4F 7A 91 31 E4 76 A8 62 02 9B DE E7 3F 3F 3F 3F 09 FA 8C 1B E4 8D 6E E4 4B 09 13 9B AF E7 3F 3F 3F 3F E1 7E 09",
+        "rewrite_runs": [
+          "「쭉 남쪽으로 가면 나오는 곳이야.",
+          " 바로 이 마을과 내해를 사이에 두고",
+          " 반대편에 있지」",
+          "「숲속에 우뚝 솟은 피라미드야」",
+          "    어떻게 안에 들어가지?",
+          "    이제 됐어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2328,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              209,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -485,12 +1018,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "「キーストーンがないとダメさ」\n    キーストーンって?\n    ああ知っている",
-      "baseline": "「키 스톤이 없으면 안 돼」\n    키 스톤이란?\n    아아 알고있어",
+      "baseline": "「키스톤이 없으면 안 돼」\n    키스톤이 뭐지?\n    아아 알고 있어",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 38,
@@ -500,7 +1033,12 @@
           3
         ],
         "japanese_hex": "DD 4C D0 58 66 D0 98 0B 73 6D 67 1E 82 55 DE E7 3F 3F 3F 3F 4C D0 58 66 D0 98 9D 65 AF E7 3F 3F 3F 3F 6B 6B FC 85 9D 65 6D 8B",
-        "patched_hex": "DD FC 53 E4 58 FC 67 6C E4 30 0B 59 E4 8D E4 FC 7E DE E7 3F 3F 3F 3F FC 53 E4 58 FC 67 6C C2 AF E7 3F 3F 3F 3F 7A 7A E4 E1 1E 91 09"
+        "patched_hex": "DD FC 53 E4 58 FC 67 6C E4 30 0B 59 E4 8D E4 FC 7E DE E7 3F 3F 3F 3F FC 53 E4 58 FC 67 6C C2 AF E7 3F 3F 3F 3F 7A 7A E4 E1 1E 91 09",
+        "rewrite_runs": [
+          "「키스톤이 없으면 안 돼」",
+          "    키스톤이 뭐지?",
+          "    아아 알고 있어"
+        ]
       },
       "parts": [
         "",
@@ -512,12 +1050,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039-D1": {
       "japanese": "「文字通りカギとなる石さ。\n どこかの金持ちが持っているって\n 話だな」",
-      "baseline": "「말 그대로 열쇠가 되는 돌이지.\n 어딘가의 부자가 가지고 있다는\n 소문이던데」",
+      "baseline": "「말 그대로 열쇠가 되는 돌이야.\n 어디 사는 부자가 가지고 있다는\n 소문이지」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 39,
@@ -525,7 +1063,12 @@
           1
         ],
         "japanese_hex": "DD FE 1D FB 50 FB 46 89 4A 0C 67 73 8B FB 72 55 3E E7 3F 27 53 4B 7B FA 99 FA 70 61 0B FA 70 9D 65 6D 8B 9D 65 E7 3F FC 9B 1F 73 DE",
-        "patched_hex": "DD 26 E4 24 42 8E E4 FB 9C FB 5D 13 E4 47 31 E4 E5 6C 9B 3E E7 3F 09 FA 82 13 7B E4 69 92 13 E4 13 9B 1E E4 91 79 31 E7 3F 73 60 6C 75 44 DE"
+        "patched_hex": "DD 26 E4 24 42 8E E4 FB 9C FB 5D 13 E4 47 31 E4 E5 6C 9B 3E E7 3F 09 FA 82 13 7B E4 69 92 13 E4 13 9B 1E E4 91 79 31 E7 3F 73 60 6C 75 44 DE",
+        "rewrite_runs": [
+          "「말 그대로 열쇠가 되는 돌이야.",
+          " 어디 사는 부자가 가지고 있다는",
+          " 소문이지」"
+        ]
       },
       "parts": [
         "",
@@ -537,12 +1080,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
       "japanese": "「何か用かな?」\n    逃げないのか??\n    何をしている?",
-      "baseline": "「뭔가 볼일이라도?」\n    도망치지 않나??\n    뭘하고 있지?",
+      "baseline": "「뭔가 볼일이라도?」\n    도망치지 않나??\n    뭘 하고 있지?",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 40,
@@ -552,7 +1095,12 @@
           3
         ],
         "japanese_hex": "DD FB 27 4B FC 8C 4B 73 AF DE E7 3F 3F 3F 3F FB 84 11 73 6D 7B 4B AF AF E7 3F 3F 3F 3F FB 27 9B 57 65 6D 8B AF",
-        "patched_hex": "DD FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 45 FA C6 9E 9B E4 7C 28 AF AF E7 3F 3F 3F 3F FB 12 A5 1E E4 91 9B AF"
+        "patched_hex": "DD FB 11 13 E4 FB 32 90 6C A8 45 AF DE E7 3F 3F 3F 3F 45 FA C6 9E 9B E4 7C 28 AF AF E7 3F 3F 3F 3F FB 12 A5 1E E4 91 9B AF",
+        "rewrite_runs": [
+          "「뭔가 볼일이라도?」",
+          "    도망치지 않나??",
+          "    뭘 하고 있지?"
+        ]
       },
       "parts": [
         "",
@@ -564,12 +1112,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041-D1": {
       "japanese": "「僕たちはこの星の始まりから\n 今にいたるまでを化石を通して\n 知ってきた」{NEW}\n「そして今、この星の終わりを\n 見届けようとしている……\n なんだか複雑な気持ちだよ」",
-      "baseline": "「우리들은 이 별의 시작에서부터\n 지금에 도달할 때까지를 화석을 통해\n 알아왔네」{NEW}\n「그리고 지금,이 별의 마지막을\n 지켜보려 하고 있지……\n 왠지 복잡한 기분이야」",
+      "baseline": "「우리는 이 별의 시작부터\n 지금까지의 역사를 화석을 통해\n 알아 왔어」{NEW}\n「그리고 지금, 이 별의 끝을\n 지켜보려 하고 있어……\n 왠지 마음이 복잡해」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 41,
@@ -577,7 +1125,15 @@
           1
         ],
         "japanese_hex": "DD FE 0C 5F 61 41 53 7B FA 3F 7B FB 7A 7D 89 4B 87 E7 3F FB 92 75 6D 5F 8B 7D 25 9B FA 7B FB 72 9B FB 46 57 65 E7 3F FC 85 9D 65 4D 5F DE E8 DD 5D 57 65 FB 92 3D 53 7B FA 3F 7B FB DA 97 89 9B E7 3F FB CF FD 30 51 95 69 67 57 65 6D 8B D2 D2 E7 3F 73 99 1F 4B FB 87 FE 5F 73 FA 3A FA 70 61 1F 95 DE",
-        "patched_hex": "DD 68 88 4B 8A E4 6C E4 06 7B E4 B0 FB C6 6E 54 69 D9 E7 3F 9B 25 6E E4 45 FA 66 04 E4 4D 27 9B 0D E4 AC 5B 8B E4 FC 69 01 E7 3F E1 7A FB AB AA DE E8 DD 24 88 1E E4 9B 25 3D 6C E4 06 7B E4 5A 9B FA C2 8B E7 3F 9B FC 4A 67 70 E4 A5 1E E4 91 9B D2 D2 E7 3F FD 85 9B E4 FB 30 FB CB A6 E4 71 89 6C 7F DE"
+        "patched_hex": "DD 68 88 4B 8A E4 6C E4 06 7B E4 B0 FB C6 6E 54 69 D9 E7 3F 9B 25 6E E4 45 FA 66 04 E4 4D 27 9B 0D E4 AC 5B 8B E4 FC 69 01 E7 3F E1 7A FB AB AA DE E8 DD 24 88 1E E4 9B 25 3D 6C E4 06 7B E4 5A 9B FA C2 8B E7 3F 9B FC 4A 67 70 E4 A5 1E E4 91 9B D2 D2 E7 3F FD 85 9B E4 FB 30 FB CB A6 E4 71 89 6C 7F DE",
+        "rewrite_runs": [
+          "「우리는 이 별의 시작부터",
+          " 지금까지의 역사를 화석을 통해",
+          " 알아 왔어」",
+          "「그리고 지금, 이 별의 끝을",
+          " 지켜보려 하고 있어……",
+          " 왠지 마음이 복잡해」"
+        ]
       },
       "parts": [
         "",
@@ -595,12 +1151,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043-D1": {
       "japanese": "「あの女の子のことか?\n 俺はやめろと言ったのに\n 【眠りの森】に入っていったんだ」",
-      "baseline": "「그 여자애 말인가?\n 난 말렸는데 말이지,\n 【잠의 숲】에 들어가버렸어」",
+      "baseline": "「그 여자애 말인가?\n 난 그만두라고 했는데도\n 【잠의 숲】에 들어갔어」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 43,
@@ -608,7 +1164,12 @@
           1
         ],
         "japanese_hex": "DD 6B 7B FA 9C 7B FB 0D 7B 53 67 4B AF E7 3F FC B1 41 91 83 8F 67 FC 58 9D 5F 7B 75 E7 3F D7 FB 37 89 7B FA 61 D8 75 FB 0A 9D 65 6D 9D 5F 99 1F DE",
-        "patched_hex": "DD 24 E4 82 92 FB 87 E4 26 8F 13 AF E7 3F 29 E4 26 FA A7 31 44 E4 26 6C 9B 3D E7 3F FD CB FB CA 7B E4 FB 66 FD CC 6E E4 4B 09 13 40 FA A7 09 DE"
+        "patched_hex": "DD 24 E4 82 92 FB 87 E4 26 8F 13 AF E7 3F 29 E4 26 FA A7 31 44 E4 26 6C 9B 3D E7 3F FD CB FB CA 7B E4 FB 66 FD CC 6E E4 4B 09 13 40 FA A7 09 DE",
+        "rewrite_runs": [
+          "「그 여자애 말인가?",
+          " 난 그만두라고 했는데도",
+          " 【잠의 숲】에 들어갔어」"
+        ]
       },
       "parts": [
         "",
@@ -620,12 +1181,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
       "japanese": "「化石をほっているのさ。\n 大地が語る、この星の歴史……」",
-      "baseline": "「화석을 발굴하고 있어.\n 대지가 말해주는,이 별의 역사를……」",
+      "baseline": "「화석을 발굴하고 있어.\n 대지가 들려주는, 이 별의 역사를……」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 44,
@@ -635,7 +1196,166 @@
           3
         ],
         "japanese_hex": "DD FA 7B FB 72 9B 49 9D 65 6D 8B 7B 55 3E E7 3F FA 09 FA 03 0B FD 58 8B 3D 53 7B FA 3F 7B FE 56 FE 57 D2 D2 DE",
-        "patched_hex": "DD AC 5B 8B E4 63 FA 26 A5 1E E4 91 09 3E E7 3F 42 9B 13 E4 26 01 9A 31 3D 6C E4 06 7B E4 FB 9A 6D 0D D2 D2 DE"
+        "patched_hex": "DD AC 5B 8B E4 63 FA 26 A5 1E E4 91 09 3E E7 3F 42 9B 13 E4 26 01 9A 31 3D 6C E4 06 7B E4 FB 9A 6D 0D D2 D2 DE",
+        "rewrite_runs": [
+          "「화석을 발굴하고 있어.",
+          " 대지가 들려주는, 이 별의 역사를……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2148,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              231,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2148,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              231,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2148,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              231,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2236,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              201,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2236,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              201,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2236,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              201,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2278,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              201,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2278,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              201,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2278,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              201,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -645,12 +1365,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046-D1": {
       "japanese": "「なにか買ってくかい?」",
-      "baseline": "「뭔가 살텐가?」",
+      "baseline": "「뭐 좀 사 갈래?」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 46,
@@ -658,7 +1378,10 @@
           1
         ],
         "japanese_hex": "DD 73 75 4B FD 45 9D 65 4F 4B 6D AF DE",
-        "patched_hex": "DD FB 11 13 E4 FB 49 FC 63 13 AF DE"
+        "patched_hex": "DD FB 11 13 E4 FB 49 FC 63 13 AF DE",
+        "rewrite_runs": [
+          "「뭐 좀 사 갈래?」"
+        ]
       },
       "parts": [
         "",
@@ -666,12 +1389,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "049": {
       "japanese": "「ルナ・ハープはこの土地の地下にねむっている。\n ハックツして欲しいのならうけおうぜ」\n    ハックツをたのむ\n    かいものをしたい\n    今は用はない",
-      "baseline": "「루나ㆍ하프는 이 땅의 지하에 잠들어있어.\n 발굴해 주었음 한다면 의뢰를 맡지」\n    발굴을 부탁한다\n    물건을 사고싶다\n    지금은 볼일없다",
+      "baseline": "「루나·하프는 이 땅속에 잠들어 있어.\n 발굴해 달라면 맡아 주지」\n    발굴을 부탁한다\n    물건을 사고 싶다\n    지금은 볼일 없다",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 49,
@@ -681,7 +1404,14 @@
           3
         ],
         "japanese_hex": "DD 8A 72 CE 40 D0 2D 41 53 7B FB 6A FA 03 7B FA 03 FB 08 75 79 81 9D 65 6D 8B 3E E7 3F 40 9C 4E 62 57 65 FD 60 57 6D 7B 73 87 69 51 71 69 1B DE E7 3F 3F 3F 3F 40 9C 4E 62 9B 5F 7B 81 E7 3F 3F 3F 3F 4B 6D 85 7B 9B 57 5F 6D E7 3F 3F 3F 3F FB 92 41 FC 8C 41 73 6D",
-        "patched_hex": "DD FA B3 28 CE A5 A4 31 E4 6C E4 FA 86 7B E4 9B A5 6E E4 FB CA 4B 09 91 09 3E E7 3F 63 FA 26 01 E4 9A 81 8C E4 A6 79 59 E4 7B FA B0 0D E4 FA C8 9B DE E7 3F 3F 3F 3F 63 FA 26 8B E4 69 FC 56 A6 79 E7 3F 3F 3F 3F FB 10 19 8B E4 6D 1E FA AF 79 E7 3F 3F 3F 3F 9B 25 8A E4 FB 32 90 30 79"
+        "patched_hex": "DD FA B3 28 CE A5 A4 31 E4 6C E4 FA 86 7B E4 9B A5 6E E4 FB CA 4B 09 91 09 3E E7 3F 63 FA 26 01 E4 9A 81 8C E4 A6 79 59 E4 7B FA B0 0D E4 FA C8 9B DE E7 3F 3F 3F 3F 63 FA 26 8B E4 69 FC 56 A6 79 E7 3F 3F 3F 3F FB 10 19 8B E4 6D 1E FA AF 79 E7 3F 3F 3F 3F 9B 25 8A E4 FB 32 90 30 79",
+        "rewrite_runs": [
+          "「루나·하프는 이 땅속에 잠들어 있어.",
+          " 발굴해 달라면 맡아 주지」",
+          "    발굴을 부탁한다",
+          "    물건을 사고 싶다",
+          "    지금은 볼일 없다"
+        ]
       },
       "parts": [
         "",
@@ -697,12 +1427,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "050": {
       "japanese": "「ルナ・ハープだけがハックツ対象じゃないぜ。\n どれをハックツする?」\n    ルナ・ハープ\n    ちょっといい宝\n    普通の宝",
-      "baseline": "「루나ㆍ하프뿐만이 발굴 대상이 아니야.\n 무엇을 발굴할까?」\n    루나ㆍ하프\n    조금 괜찮은 것\n    보통의 것",
+      "baseline": "「루나·하프만 발굴하는 건 아니야.\n 뭘 발굴할까?」\n    루나·하프\n    제법 괜찮은 보물\n    보통 보물",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 50,
@@ -712,7 +1442,14 @@
           3
         ],
         "japanese_hex": "DD 8A 72 CE 40 D0 2D 1F 51 0B 40 9C 4E 62 FD 04 FA 64 17 9F 73 6D 1B 3E E7 3F 27 8D 9B 40 9C 4E 62 59 8B AF DE E7 3F 3F 3F 3F 8A 72 CE 40 D0 2D E7 3F 3F 3F 3F 61 A3 9D 67 6D 6D FB C9 E7 3F 3F 3F 3F FD 3C FB 46 7B FB C9",
-        "patched_hex": "DD FA B3 28 CE A5 A4 FD 66 5C 6C E4 63 FA 26 E4 42 0A 6C E4 7A 32 7F 3E E7 3F 80 FD 81 8B E4 63 FA 26 04 27 AF DE E7 3F 3F 3F 3F FA B3 28 CE A5 A4 E7 3F 3F 3F 3F C4 25 E4 FA 21 FD 0E 8A E4 1F E7 3F 3F 3F 3F 67 FC 69 7B E4 1F"
+        "patched_hex": "DD FA B3 28 CE A5 A4 FD 66 5C 6C E4 63 FA 26 E4 42 0A 6C E4 7A 32 7F 3E E7 3F 80 FD 81 8B E4 63 FA 26 04 27 AF DE E7 3F 3F 3F 3F FA B3 28 CE A5 A4 E7 3F 3F 3F 3F C4 25 E4 FA 21 FD 0E 8A E4 1F E7 3F 3F 3F 3F 67 FC 69 7B E4 1F",
+        "rewrite_runs": [
+          "「루나·하프만 발굴하는 건 아니야.",
+          " 뭘 발굴할까?」",
+          "    루나·하프",
+          "    제법 괜찮은 보물",
+          "    보통 보물"
+        ]
       },
       "parts": [
         "",
@@ -728,12 +1465,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "051": {
       "japanese": "「そりゃもうハックツずみさ」",
-      "baseline": "「그건 이미 발굴했다고」",
+      "baseline": "「그건 이미 발굴했어」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 51,
@@ -743,7 +1480,10 @@
           3
         ],
         "japanese_hex": "DD 5D 89 9F 85 69 40 9C 4E 62 19 7F 55 DE",
-        "patched_hex": "DD 24 19 E4 6C 62 E4 63 FA 26 0E 79 1E DE"
+        "patched_hex": "DD 24 19 E4 6C 62 E4 63 FA 26 0E 79 1E DE",
+        "rewrite_runs": [
+          "「그건 이미 발굴했어」"
+        ]
       },
       "parts": [
         "",
@@ -751,12 +1491,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "052": {
       "japanese": "「よし!じゃあ、俺のスタッフをかしてやろう。\n ハックツポイントを指定してくれ!」",
-      "baseline": "「좋아! 그럼,나의 스탭을 빌려주지.\n 발굴 포인트를 지정해줘!」",
+      "baseline": "「좋아! 그럼, 내 스태프를 빌려주지.\n 발굴 지점을 정해 줘!」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 52,
@@ -766,7 +1506,11 @@
           3
         ],
         "japanese_hex": "DD 95 57 AE 17 9F 6B 3D FC B1 7B 58 5E 9C 44 9B 4B 57 65 91 8F 69 3E E7 3F 40 9C 4E 62 31 6C 98 66 9B FB 76 FA 80 57 65 4F 8D AE DE",
-        "patched_hex": "DD 98 7A AE E4 24 FB 3F 3D 28 7B E4 58 FE 12 8B E4 FB 41 70 9A 9B 3E E7 3F 63 FA 26 E4 48 8F 66 0D E4 9B 96 01 FC 02 AE DE"
+        "patched_hex": "DD 98 7A AE E4 24 FB 3F 3D 28 7B E4 58 FE 12 8B E4 FB 41 70 9A 9B 3E E7 3F 63 FA 26 E4 48 8F 66 0D E4 9B 96 01 FC 02 AE DE",
+        "rewrite_runs": [
+          "「좋아! 그럼, 내 스태프를 빌려주지.",
+          " 발굴 지점을 정해 줘!」"
+        ]
       },
       "parts": [
         "",
@@ -776,12 +1520,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "054": {
       "japanese": "「この地層に星の記憶が\n 積み重ねられているのよ。\n ロマンを感じるでしょ?」",
-      "baseline": "「이 지층에 별의 기억이\n 쌓여 있어요.\n 로맨틱하지 않아요?」",
+      "baseline": "「이 지층에 별의 기억이\n 층층이 쌓여 있어요.\n 낭만이 느껴지지 않아요?」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 54,
@@ -791,7 +1535,65 @@
           3
         ],
         "japanese_hex": "DD 53 7B FA 03 FD 5B 75 FA 3F 7B FC 02 FC 03 0B E7 3F FE CE 7F FA C4 79 87 8D 65 6D 8B 7B 95 3E E7 3F 8E 7C 98 9B FC 9F 17 8B 25 57 A3 AF DE",
-        "patched_hex": "DD 6C E4 9B FC 37 6E E4 06 7B E4 71 FB 8F 6C E7 3F FE 63 82 E4 91 09 85 3E E7 3F 8E FA CC FA 28 A5 9B E4 7C 7A 85 AF DE"
+        "patched_hex": "DD 6C E4 9B FC 37 6E E4 06 7B E4 71 FB 8F 6C E7 3F FE 63 82 E4 91 09 85 3E E7 3F 8E FA CC FA 28 A5 9B E4 7C 7A 85 AF DE",
+        "rewrite_runs": [
+          "「이 지층에 별의 기억이",
+          " 층층이 쌓여 있어요.",
+          " 낭만이 느껴지지 않아요?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2523,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2523,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2523,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              160,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -803,12 +1605,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "055": {
       "japanese": "「この先の森は【眠りの森】とよんでる。\n 森が眠り、まどろんでいる間はそこに\n 迷いこんだ人間を惑わすと言われています。\n 入ったら二度と出られないとも……」",
-      "baseline": "「이 앞쪽의 숲은【잠의 숲】이라고 불려요.\n 숲이 잠들어,졸고 있는 동안엔\n 사람을 헤매이게 유혹한다고 전해지고 있죠.\n 들어가면 두 번 다시 나올 수 없다고……」",
+      "baseline": "「이 앞의 숲은【잠의 숲】이라고 불러요.\n 숲이 잠들어, 졸고 있는 동안은 그곳에\n 잘못 들어선 사람을 홀린다고 해요.\n 들어가면 다시는 나올 수 없다고도……」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 55,
@@ -818,7 +1620,13 @@
           3
         ],
         "japanese_hex": "DD 53 7B FB 0B 7B FA 61 41 D7 FB 37 89 7B FA 61 D8 67 95 99 25 8B 3E E7 3F FA 61 0B FB 37 89 3D 7D 27 8F 99 25 6D 8B FB 1D 41 5D 53 75 E7 3F FC 1C 6D 53 99 1F FB 91 FB 1D 9B FA AF 97 59 67 FC 58 97 8D 65 6D 7D 59 3E E7 3F FB 0A 9D 5F 87 FD CD FE 8A 67 FA 6F 87 8D 73 6D 67 85 D2 D2 DE",
-        "patched_hex": "DD 6C E4 FB 86 FC 12 7B E4 FB 66 8A FD CB FB CA 7B E4 FB 66 FD CC 6C A8 1E E4 2C 70 85 3E E7 3F FB 66 6C E4 FB CA 4B 09 3D FE 2C 1E E4 91 31 E4 FA 74 8D FB 98 E7 3F 6D A1 8B E4 46 B2 6C 1B E4 A9 FC 9F A6 79 1E E4 95 01 9B 1E E4 91 99 3E E7 3F 4B 09 13 59 E4 49 E4 B1 E4 79 B0 E4 28 FB A5 E4 BB E4 30 79 1E D2 D2 DE"
+        "patched_hex": "DD 6C E4 FB 86 FC 12 7B E4 FB 66 8A FD CB FB CA 7B E4 FB 66 FD CC 6C A8 1E E4 2C 70 85 3E E7 3F FB 66 6C E4 FB CA 4B 09 3D FE 2C 1E E4 91 31 E4 FA 74 8D FB 98 E7 3F 6D A1 8B E4 46 B2 6C 1B E4 A9 FC 9F A6 79 1E E4 95 01 9B 1E E4 91 99 3E E7 3F 4B 09 13 59 E4 49 E4 B1 E4 79 B0 E4 28 FB A5 E4 BB E4 30 79 1E D2 D2 DE",
+        "rewrite_runs": [
+          "「이 앞의 숲은【잠의 숲】이라고 불러요.",
+          " 숲이 잠들어, 졸고 있는 동안은 그곳에",
+          " 잘못 들어선 사람을 홀린다고 해요.",
+          " 들어가면 다시는 나올 수 없다고도……」"
+        ]
       },
       "parts": [
         "",
@@ -832,12 +1640,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "056": {
       "japanese": "「でもさっき、ピンクの女の子と\n 黒い男の人が入っていったわ。\n だいじょうぶかしら?」",
-      "baseline": "「하지만 조금 전,핑크색의 여자애와\n 검은 남자가 들어가버렸어요.\n 괜찮을까나?」",
+      "baseline": "「하지만 아까, 분홍 옷의 여자애와\n 검은 옷의 남자가 들어갔어요.\n 괜찮을까요?」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 56,
@@ -847,7 +1655,12 @@
           3
         ],
         "japanese_hex": "DD 25 85 55 9D 4D 3D 2B 98 4E 7B FA 9C 7B FB 0D 67 E7 3F FA 18 6D FC AB 7B FB 91 0B FB 0A 9D 65 6D 9D 5F 97 3E E7 3F 1F 6D 17 A3 69 05 4B 57 87 AF DE",
-        "patched_hex": "DD A5 9B 5C E4 C4 25 E4 95 3D FC 8B 4E FB 4C 7B E4 82 92 FB 87 84 E7 3F FA 0B 8A E4 2A 92 13 E4 4B 09 13 40 FA A7 09 85 3E E7 3F FA 21 FD 0E 8B 27 28 AF DE"
+        "patched_hex": "DD A5 9B 5C E4 C4 25 E4 95 3D FC 8B 4E FB 4C 7B E4 82 92 FB 87 84 E7 3F FA 0B 8A E4 2A 92 13 E4 4B 09 13 40 FA A7 09 85 3E E7 3F FA 21 FD 0E 8B 27 28 AF DE",
+        "rewrite_runs": [
+          "「하지만 아까, 분홍 옷의 여자애와",
+          " 검은 옷의 남자가 들어갔어요.",
+          " 괜찮을까요?」"
+        ]
       },
       "parts": [
         "",
@@ -859,12 +1672,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "057": {
       "japanese": "「ルナ・ハープという楽器があれば\n 【眠りの森】は目をさますはず」{NEW}\n「目をさませば、森は道をひらくと\n 言われています」",
-      "baseline": "「루나ㆍ하프라고 하는 악기가 있으면\n 【잠의 숲】은 눈을 뜰 터」{NEW}\n「눈을 뜨면,숲은 길을 열어준다\n 라 전해지고 있습니다」",
+      "baseline": "「루나·하프라는 악기가 있으면\n 【잠의 숲】이 깨어날 거예요」{NEW}\n「깨어나면, 숲은 길을 열어 준다고\n 전해져요」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 57,
@@ -874,7 +1687,13 @@
           3
         ],
         "japanese_hex": "DD 8A 72 CE 40 D0 2D 67 6D 69 FB 38 FA 67 0B 6B 8D 01 E7 3F D7 FB 37 89 7B FA 61 D8 41 FA C2 9B 55 7D 59 41 19 DE E8 DD FA C2 9B 55 7D 5B 01 3D FA 61 41 FC 16 9B 43 87 4F 67 E7 3F FC 58 97 8D 65 6D 7D 59 DE",
-        "patched_hex": "DD FA B3 28 CE A5 A4 A8 1E E4 A5 31 E4 FB 80 71 13 E4 91 0B 59 E7 3F FD CB FB CA 7B E4 FB 66 FD CC 8A E4 FA 59 8B E4 FE 85 E4 D9 DE E8 DD FA 59 8B E4 FD 48 59 3D FB 66 8A E4 FA 31 8B E4 FB 9C 09 FB E4 79 E7 3F A8 E4 95 01 9B 1E E4 91 FC 66 32 79 DE"
+        "patched_hex": "DD FA B3 28 CE A5 A4 A8 1E E4 A5 31 E4 FB 80 71 13 E4 91 0B 59 E7 3F FD CB FB CA 7B E4 FB 66 FD CC 8A E4 FA 59 8B E4 FE 85 E4 D9 DE E8 DD FA 59 8B E4 FD 48 59 3D FB 66 8A E4 FA 31 8B E4 FB 9C 09 FB E4 79 E7 3F A8 E4 95 01 9B 1E E4 91 FC 66 32 79 DE",
+        "rewrite_runs": [
+          "「루나·하프라는 악기가 있으면",
+          " 【잠의 숲】이 깨어날 거예요」",
+          "「깨어나면, 숲은 길을 열어 준다고",
+          " 전해져요」"
+        ]
       },
       "parts": [
         "",
@@ -888,12 +1707,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "058": {
       "japanese": "「さっききたピンクの女の子もルナ・ハープを\n つかって森を抜けたんだ」\n    ルナ・ハープがほしい\n    興味ない",
-      "baseline": "「방금 전에 온 핑크색의 아이도 루나ㆍ하프를\n 사용해 숲을 빠져나갔어」\n    루나ㆍ하프를 갖고싶다\n    흥미없어",
+      "baseline": "「아까 온 분홍 옷의 여자애도 루나·하프를\n 써서 숲을 빠져나갔어」\n    루나·하프를 갖고 싶어\n    관심 없어",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 58,
@@ -903,7 +1722,13 @@
           3
         ],
         "japanese_hex": "DD 55 9D 4D 4D 5F 2B 98 4E 7B FA 9C 7B FB 0D 85 8A 72 CE 40 D0 2D 9B E7 3F 63 4B 9D 65 FA 61 9B FA 55 51 5F 99 1F DE E7 3F 3F 3F 3F 8A 72 CE 40 D0 2D 0B 49 57 6D E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "DD FB 20 25 E4 95 6E E4 FB A4 E4 FC 8B 4E FB 4C 7B E4 7A 6C 45 E4 FA B3 28 CE A5 A4 0D E7 3F 6D FB B1 01 E4 FB 66 8B E4 FB 46 FB D8 28 FA 05 09 DE E7 3F 3F 3F 3F FA B3 28 CE A5 A4 0D E4 FC C6 1E FA AF 79 E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD FB 20 25 E4 95 6E E4 FB A4 E4 FC 8B 4E FB 4C 7B E4 7A 6C 45 E4 FA B3 28 CE A5 A4 0D E7 3F 6D FB B1 01 E4 FB 66 8B E4 FB 46 FB D8 28 FA 05 09 DE E7 3F 3F 3F 3F FA B3 28 CE A5 A4 0D E4 FC C6 1E FA AF 79 E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「아까 온 분홍 옷의 여자애도 루나·하프를",
+          " 써서 숲을 빠져나갔어」",
+          "    루나·하프를 갖고 싶어",
+          "    관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -917,12 +1742,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "059": {
       "japanese": "「下のテントにいる男に聞いてな」",
-      "baseline": "「아래 텐트에 있는 남자에게 물어보세요」",
+      "baseline": "「아래 텐트에 있는 남자한테 물어봐」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 59,
@@ -932,7 +1757,10 @@
           3
         ],
         "japanese_hex": "DD FB 08 7B 64 98 66 75 6D 8B FC AB 75 FC 86 6D 65 73 DE",
-        "patched_hex": "DD 7A 4F E4 FC 63 66 6E E4 91 31 E4 2A 92 6E 1B E4 FB 10 09 67 72 85 DE"
+        "patched_hex": "DD 7A 4F E4 FC 63 66 6E E4 91 31 E4 2A 92 6E 1B E4 FB 10 09 67 72 85 DE",
+        "rewrite_runs": [
+          "「아래 텐트에 있는 남자한테 물어봐」"
+        ]
       },
       "parts": [
         "",
@@ -940,12 +1768,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "066": {
       "japanese": "「ハックツってのは地道な作業だよ。\n 俺たちがほりおこした宝物はテント\n の横のハコにしまっておくんだ。\n おぼえておきな」",
-      "baseline": "「발굴이라는 건 착실한 작업이야.\n 우리가 발굴한 물건은 텐트\n 옆의 상자에 넣어두니까.\n 기억해두라고」",
+      "baseline": "「발굴이라는 건 꾸준히 해야 하는 작업이야.\n 우리가 파낸 보물은 텐트\n 옆의 상자에 넣어 두거든.\n 기억해 둬」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 66,
@@ -955,7 +1783,66 @@
           3
         ],
         "japanese_hex": "DD 40 9C 4E 62 9D 65 7B 41 FA 03 FC 16 73 FB AE FD 0D 1F 95 3E E7 3F FC B1 5F 61 0B 49 89 71 53 57 5F FB C9 FA 73 41 64 98 66 E7 3F 7B FE C5 7B 40 52 75 57 7D 9D 65 71 4F 99 1F 3E E7 3F 71 09 6F 65 71 4D 73 DE",
-        "patched_hex": "DD 63 FA 26 6C A8 31 E4 19 E4 FC 14 78 A6 E4 FB C6 FB 95 6C 7F 3E E7 3F 68 88 13 E4 63 FA 26 A6 E4 FB 10 19 8A E4 FC 63 66 E7 3F FB A1 7B E4 0A 92 6E E4 FD 2B 09 49 32 27 3E E7 3F 71 FB 8F 01 49 A8 1E DE"
+        "patched_hex": "DD 63 FA 26 6C A8 31 E4 19 E4 FC 14 78 A6 E4 FB C6 FB 95 6C 7F 3E E7 3F 68 88 13 E4 63 FA 26 A6 E4 FB 10 19 8A E4 FC 63 66 E7 3F FB A1 7B E4 0A 92 6E E4 FD 2B 09 49 32 27 3E E7 3F 71 FB 8F 01 49 A8 1E DE",
+        "rewrite_runs": [
+          "「발굴이라는 건 꾸준히 해야 하는 작업이야.",
+          " 우리가 파낸 보물은 텐트",
+          " 옆의 상자에 넣어 두거든.",
+          " 기억해 둬」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1870,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              207,
+              73
+            ],
+            "after": [
+              259,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1870,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              207,
+              73
+            ],
+            "after": [
+              259,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1870,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              207,
+              73
+            ],
+            "after": [
+              259,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -969,12 +1856,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "067": {
       "japanese": "「や、やっぱりコワイ……」",
-      "baseline": "「여,역시 무서워……」",
+      "baseline": "「여, 역시 무서워……」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 67,
@@ -984,7 +1871,10 @@
           3
         ],
         "japanese_hex": "DD 91 3D 91 9D 2A 89 52 96 6C D2 D2 DE",
-        "patched_hex": "DD 82 3D FB 9A B0 E4 80 54 FB B7 D2 D2 DE"
+        "patched_hex": "DD 82 3D FB 9A B0 E4 80 54 FB B7 D2 D2 DE",
+        "rewrite_runs": [
+          "「여, 역시 무서워……」"
+        ]
       },
       "parts": [
         "",
@@ -992,12 +1882,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "ボーンビレッジ",
-      "baseline": "본 빌리지   ",
+      "baseline": "본 빌리지",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 3,
@@ -1006,7 +1896,10 @@
           3
         ],
         "japanese_hex": "08 D0 98 02 8C 9C 16",
-        "patched_hex": "FB 31 E4 FB 41 88 9B E4 E4 E4"
+        "patched_hex": "FB 31 E4 FB 41 88 9B E4 E4 E4",
+        "rewrite_runs": [
+          "본 빌리지"
+        ]
       },
       "parts": [
         "",
@@ -1014,12 +1907,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033-D2-3": {
       "japanese": "「ようこそ、自然主義者の村。\n ボーンビレッジへ」",
-      "baseline": "「어서오세요,자연주의자의 마을.\n 본 빌리지에」",
+      "baseline": "「어서 와, 자연주의자들의 마을.\n 본 빌리지에」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 33,
@@ -1028,7 +1921,11 @@
           3
         ],
         "japanese_hex": "DD 95 69 53 5D 3D FA 1F FC 92 FC 43 FE 44 FA 5F 7B FB 3B 3E E7 3F 08 D0 98 02 8C 9C 16 47 DE",
-        "patched_hex": "DD 09 54 83 72 85 3D 92 CB 9A 7B 92 7B E4 5A 8B 3E E7 3F FB 31 E4 FB 41 88 9B 6E DE"
+        "patched_hex": "DD 09 54 83 72 85 3D 92 CB 9A 7B 92 7B E4 5A 8B 3E E7 3F FB 31 E4 FB 41 88 9B 6E DE",
+        "rewrite_runs": [
+          "「어서 와, 자연주의자들의 마을.",
+          " 본 빌리지에」"
+        ]
       },
       "parts": [
         "",
@@ -1038,12 +1935,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036-D2-3": {
       "japanese": "「ああ、黒い服の男か。\n 古代種の神殿をさがしていたな」\n    古代種の神殿?\n    ありがとう",
-      "baseline": "「아,검은 옷의 남자말인가.\n 고대종의 신전을 찾고 있었어」\n    고대종의 신전?\n    고맙군",
+      "baseline": "「아, 검은 옷을 입은 남자 말이지.\n 고대종의 신전을 찾고 있었어」\n    고대종의 신전?\n    고마워",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 36,
@@ -1052,7 +1949,49 @@
           3
         ],
         "japanese_hex": "DD 6B 6B 3D FA 18 6D FD 75 7B FC AB 4B 3E E7 3F FB 2E FB 2F FB 30 7B FA 35 FB 21 9B 55 0B 57 65 6D 5F 73 DE E7 3F 3F 3F 3F FB 2E FB 2F FB 30 7B FA 35 FB 21 AF E7 3F 3F 3F 3F 6B 89 0B 67 69",
-        "patched_hex": "DD 7A 3D FA 0B 8A E4 FB A8 7B E4 2A 92 26 8F 13 3E E7 3F 1E 42 CC 7B E4 77 95 8B E4 FC 1B 1E E4 91 81 09 DE E7 3F 3F 3F 3F 1E 42 CC 7B E4 77 95 AF E7 3F 3F 3F 3F 1E FA A2 23"
+        "patched_hex": "DD 7A 3D FA 0B 8A E4 FB A8 7B E4 2A 92 26 8F 13 3E E7 3F 1E 42 CC 7B E4 77 95 8B E4 FC 1B 1E E4 91 81 09 DE E7 3F 3F 3F 3F 1E 42 CC 7B E4 77 95 AF E7 3F 3F 3F 3F 1E FA A2 23",
+        "rewrite_runs": [
+          "「아, 검은 옷을 입은 남자 말이지.",
+          " 고대종의 신전을 찾고 있었어」",
+          "    고대종의 신전?",
+          "    고마워"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2301,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              199,
+              73
+            ],
+            "after": [
+              206,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2301,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              199,
+              73
+            ],
+            "after": [
+              206,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1066,12 +2005,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037-D2-3": {
       "japanese": "「ずうっと南に行ったところだ。\n ちょうどこの村と内海をはさんで\n 反対がわだよ」{NEW}\n「森の中にそびえるピラミッドさ」\n    どうやって中にはいる?\n    もういい",
-      "baseline": "「쭉 남쪽으로 가면 있어.\n 대충 이 마을과 바다를 끼고\n 정반대쪽이야」{NEW}\n「숲안에 우뚝 솟아있는 피라미드지」\n    어떻게 안에 들어가지?\n    알았어",
+      "baseline": "「쭉 남쪽으로 가면 나오는 곳이야.\n 바로 이 마을과 내해를 사이에 두고\n 반대편에 있지」{NEW}\n「숲속에 우뚝 솟은 피라미드야」\n    어떻게 안에 들어가지?\n    이제 됐어",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 37,
@@ -1080,7 +2019,51 @@
           3
         ],
         "japanese_hex": "DD 19 69 9D 67 FA B2 75 FA 7E 9D 5F 67 53 8F 1F 3E E7 3F 61 A3 69 27 53 7B FB 3B 67 FB AD FA 0F 9B 41 55 99 25 E7 3F FA C0 FD 04 0B 97 1F 95 DE E8 DD FA 61 7B FB 9F 75 5D 03 6F 8B 2B 86 7E 9C 26 55 DE E7 3F 3F 3F 3F 27 69 91 9D 65 FB 9F 75 41 6D 8B AF E7 3F 3F 3F 3F 85 69 6D 6D",
-        "patched_hex": "DD FE 33 E4 2A FC 12 0B 8E E4 13 59 E4 91 09 3E E7 3F 42 FC 32 E4 6C E4 5A 8B 20 E4 A7 79 0D E4 FA 40 1E E7 3F 96 FB 1B 42 FC 12 6C 7F DE E8 DD FB 66 8D 6E E4 68 FD 45 E4 FE 4F 7A 91 31 E4 76 A8 62 02 9B DE E7 3F 3F 3F 3F 09 FA 8C 1B E4 8D 6E E4 4B 09 13 9B AF E7 3F 3F 3F 3F E1 7E 09"
+        "patched_hex": "DD FE 33 E4 2A FC 12 0B 8E E4 13 59 E4 91 09 3E E7 3F 42 FC 32 E4 6C E4 5A 8B 20 E4 A7 79 0D E4 FA 40 1E E7 3F 96 FB 1B 42 FC 12 6C 7F DE E8 DD FB 66 8D 6E E4 68 FD 45 E4 FE 4F 7A 91 31 E4 76 A8 62 02 9B DE E7 3F 3F 3F 3F 09 FA 8C 1B E4 8D 6E E4 4B 09 13 9B AF E7 3F 3F 3F 3F E1 7E 09",
+        "rewrite_runs": [
+          "「쭉 남쪽으로 가면 나오는 곳이야.",
+          " 바로 이 마을과 내해를 사이에 두고",
+          " 반대편에 있지」",
+          "「숲속에 우뚝 솟은 피라미드야」",
+          "    어떻게 안에 들어가지?",
+          "    이제 됐어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2328,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              209,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2328,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              209,
+              57
+            ],
+            "after": [
+              217,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1098,12 +2081,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039-D2-3": {
       "japanese": "「文字通りカギとなる石さ。\n どこかの金持ちが持っているって\n 話だな」",
-      "baseline": "「말 그대로 열쇠가 되는 돌이야.\n 어딘가의 부자가 가지고 있다는\n 소문이던데」",
+      "baseline": "「말 그대로 열쇠가 되는 돌이야.\n 어디 사는 부자가 가지고 있다는\n 소문이지」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 39,
@@ -1112,7 +2095,12 @@
           3
         ],
         "japanese_hex": "DD FE 1D FB 50 FB 46 89 4A 0C 67 73 8B FB 72 55 3E E7 3F 27 53 4B 7B FA 99 FA 70 61 0B FA 70 9D 65 6D 8B 9D 65 E7 3F FC 9B 1F 73 DE",
-        "patched_hex": "DD 26 E4 24 42 8E E4 FB 9C FB 5D 13 E4 47 31 E4 E5 6C 7F 3E E7 3F 09 FA 82 13 7B E4 69 92 13 E4 13 9B 1E E4 91 79 31 E7 3F 73 60 6C 75 44 DE"
+        "patched_hex": "DD 26 E4 24 42 8E E4 FB 9C FB 5D 13 E4 47 31 E4 E5 6C 7F 3E E7 3F 09 FA 82 13 7B E4 69 92 13 E4 13 9B 1E E4 91 79 31 E7 3F 73 60 6C 75 44 DE",
+        "rewrite_runs": [
+          "「말 그대로 열쇠가 되는 돌이야.",
+          " 어디 사는 부자가 가지고 있다는",
+          " 소문이지」"
+        ]
       },
       "parts": [
         "",
@@ -1124,12 +2112,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041-D2-3": {
       "japanese": "「僕たちはこの星の始まりから\n 今にいたるまでを化石を通して\n 知ってきた」{NEW}\n「そして今、この星の終わりを\n 見届けようとしている……\n なんだか複雑な気持ちだよ」",
-      "baseline": "「우리들은 이 별의 시작에서부터\n 지금에 도달할 때까지를 화석을 통해\n 알아왔어」{NEW}\n「그리고 지금,이 별의 마지막을\n 지켜보려 하고 있지……\n 어쩐지 복잡한 기분이야」",
+      "baseline": "「우리는 이 별의 시작부터\n 지금까지의 역사를 화석을 통해\n 알아 왔어」{NEW}\n「그리고 지금, 이 별의 끝을\n 지켜보려 하고 있어……\n 왠지 마음이 복잡해」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 41,
@@ -1138,7 +2126,15 @@
           3
         ],
         "japanese_hex": "DD FE 0C 5F 61 41 53 7B FA 3F 7B FB 7A 7D 89 4B 87 E7 3F FB 92 75 6D 5F 8B 7D 25 9B FA 7B FB 72 9B FB 46 57 65 E7 3F FC 85 9D 65 4D 5F DE E8 DD 5D 57 65 FB 92 3D 53 7B FA 3F 7B FB DA 97 89 9B E7 3F FB CF FD 30 51 95 69 67 57 65 6D 8B D2 D2 E7 3F 73 99 1F 4B FB 87 FE 5F 73 FA 3A FA 70 61 1F 95 DE",
-        "patched_hex": "DD 68 88 4B 8A E4 6C E4 06 7B E4 B0 FB C6 6E 54 69 D9 E7 3F 9B 25 6E E4 45 FA 66 04 E4 4D 27 9B 0D E4 AC 5B 8B E4 FC 69 01 E7 3F E1 7A FB AB 09 DE E8 DD 24 88 1E E4 9B 25 3D 6C E4 06 7B E4 5A 9B FA C2 8B E7 3F 9B FC 4A 67 70 E4 A5 1E E4 91 9B D2 D2 E7 3F 09 FD 93 9B E4 FB 30 FB CB A6 E4 71 89 6C 7F DE"
+        "patched_hex": "DD 68 88 4B 8A E4 6C E4 06 7B E4 B0 FB C6 6E 54 69 D9 E7 3F 9B 25 6E E4 45 FA 66 04 E4 4D 27 9B 0D E4 AC 5B 8B E4 FC 69 01 E7 3F E1 7A FB AB 09 DE E8 DD 24 88 1E E4 9B 25 3D 6C E4 06 7B E4 5A 9B FA C2 8B E7 3F 9B FC 4A 67 70 E4 A5 1E E4 91 9B D2 D2 E7 3F 09 FD 93 9B E4 FB 30 FB CB A6 E4 71 89 6C 7F DE",
+        "rewrite_runs": [
+          "「우리는 이 별의 시작부터",
+          " 지금까지의 역사를 화석을 통해",
+          " 알아 왔어」",
+          "「그리고 지금, 이 별의 끝을",
+          " 지켜보려 하고 있어……",
+          " 왠지 마음이 복잡해」"
+        ]
       },
       "parts": [
         "",
@@ -1156,12 +2152,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043-D2-3": {
       "japanese": "「あの女の子のことか?\n 俺はやめろと言ったのに\n 【眠りの森】に入っていったんだ」",
-      "baseline": "「그 여자애 말인가?\n 나는 말렸는데 말이야\n 【잠의 숲】에 들어가버렸어」",
+      "baseline": "「그 여자애 말인가?\n 난 그만두라고 했는데도\n 【잠의 숲】에 들어갔어」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 43,
@@ -1170,7 +2166,12 @@
           3
         ],
         "japanese_hex": "DD 6B 7B FA 9C 7B FB 0D 7B 53 67 4B AF E7 3F FC B1 41 91 83 8F 67 FC 58 9D 5F 7B 75 E7 3F D7 FB 37 89 7B FA 61 D8 75 FB 0A 9D 65 6D 9D 5F 99 1F DE",
-        "patched_hex": "DD 24 E4 82 92 FB 87 E4 26 8F 13 AF E7 3F 28 31 E4 26 FA A7 31 44 E4 26 6C 7F E7 3F FD CB FB CA 7B E4 FB 66 FD CC 6E E4 4B 09 13 40 FA A7 09 DE"
+        "patched_hex": "DD 24 E4 82 92 FB 87 E4 26 8F 13 AF E7 3F 28 31 E4 26 FA A7 31 44 E4 26 6C 7F E7 3F FD CB FB CA 7B E4 FB 66 FD CC 6E E4 4B 09 13 40 FA A7 09 DE",
+        "rewrite_runs": [
+          "「그 여자애 말인가?",
+          " 난 그만두라고 했는데도",
+          " 【잠의 숲】에 들어갔어」"
+        ]
       },
       "parts": [
         "",
@@ -1182,12 +2183,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046-D2-3": {
       "japanese": "「なにか買ってくかい?」",
-      "baseline": "「뭔가 살 텐가?」",
+      "baseline": "「뭐 좀 사 갈래?」",
       "seed": {
         "field": "BONEVIL.DAT",
         "string_id": 46,
@@ -1196,7 +2197,10 @@
           3
         ],
         "japanese_hex": "DD 73 75 4B FD 45 9D 65 4F 4B 6D AF DE",
-        "patched_hex": "DD FB 11 13 E4 FB 49 E4 FC 63 13 AF DE"
+        "patched_hex": "DD FB 11 13 E4 FB 49 E4 FC 63 13 AF DE",
+        "rewrite_runs": [
+          "「뭐 좀 사 갈래?」"
+        ]
       },
       "parts": [
         "",
@@ -1204,8 +2208,257 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "042-D1": {
+      "japanese": "「古代種の都?\n ああ、忘らるる都のことだな」",
+      "baseline": "「고대종의 도시?\n 아아, 잊혀진 도시 말이군」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BONEVIL.DAT",
+        "string_id": 42,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FB 2E FB 2F FB 30 7B FC 09 AF E7 3F 6B 6B 3D FC 08 87 8B 8B FC 09 7B 53 67 1F 73 DE",
+        "patched_hex": "DD 1E 42 CC 7B E4 45 B0 AF E7 3F 7A 7A 3D FB C5 FC 9A 9D E4 45 B0 26 6C 23 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「고대종의 도시?",
+          " 아아, 잊혀진 도시 말이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2198,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              178,
+              41
+            ],
+            "after": [
+              180,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "042-D2": {
+      "japanese": "「古代種の都?\n ああ、忘らるる都のことだな」",
+      "baseline": "「고대종의 도시?\n 아아, 잊혀진 도시 말이군」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BONEVIL.DAT",
+        "string_id": 42,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FB 2E FB 2F FB 30 7B FC 09 AF E7 3F 6B 6B 3D FC 08 87 8B 8B FC 09 7B 53 67 1F 73 DE",
+        "patched_hex": "DD 1E 42 CC 7B E4 45 B0 AF E7 3F 7A 7A 3D FB C5 FC 9A 9D E4 45 B0 26 6C 23 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「고대종의 도시?",
+          " 아아, 잊혀진 도시 말이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2198,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              178,
+              41
+            ],
+            "after": [
+              180,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "042-D3": {
+      "japanese": "「古代種の都?\n ああ、忘らるる都のことだな」",
+      "baseline": "「고대종의 도시?\n 아아, 잊혀진 도시 말이군」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BONEVIL.DAT",
+        "string_id": 42,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FB 2E FB 2F FB 30 7B FC 09 AF E7 3F 6B 6B 3D FC 08 87 8B 8B FC 09 7B 53 67 1F 73 DE",
+        "patched_hex": "DD 1E 42 CC 7B E4 45 B0 AF E7 3F 7A 7A 3D FB C5 FC 9A 9D E4 45 B0 26 6C 23 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「고대종의 도시?",
+          " 아아, 잊혀진 도시 말이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2198,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              178,
+              41
+            ],
+            "after": [
+              180,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "060-D1": {
+      "japanese": "「私たちは最新のシステムで地下に\n 埋まっているものを発見するの。\n 爆弾で人工的に地震をおこし\n その振動の反射をそくていするのね」",
+      "baseline": "「우리는 최신 시스템으로 지하에\n 묻힌 것들을 찾아내요.\n 폭탄으로 인공 지진을 일으켜\n 그 진동의 반사를 측정하죠」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BONEVIL.DAT",
+        "string_id": 60,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD FC B5 5F 61 41 FB 39 FB A8 7B 56 58 64 80 25 FA 03 FB 08 75 E7 3F FE 1B 7D 9D 65 6D 8B 85 7B 9B FA 8D FB CF 59 8B 7B 3E E7 3F FA 20 FA A7 25 FB 91 FD 2A FB 75 75 FA 03 FC 5A 9B 71 53 57 E7 3F 5D 7B FB 9D FA 44 7B FA C0 FA 23 9B 5D 4F 65 6D 59 8B 7B 79 DE",
+        "patched_hex": "DD 68 88 31 E4 FC 2B 77 7B E4 B0 58 FC 65 0B 8E E4 9B A5 6E E7 3F 08 FD 56 FC B9 E4 1F 4B 8B E4 63 FA 12 A5 9B 3E E7 3F FC 7F FC 57 0B 8E E4 8F FA 1E E4 9B 9D 8B E4 5C 4B 09 E7 3F 24 E4 9D FA 74 7B E4 FB 1B 6D 0D E4 FC 36 96 A5 31 E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리는 최신 시스템으로 지하에",
+          " 묻힌 것들을 찾아내요.",
+          " 폭탄으로 인공 지진을 일으켜",
+          " 그 진동의 반사를 측정하죠」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "060-D2": {
+      "japanese": "「私たちは最新のシステムで地下に\n 埋まっているものを発見するの。\n 爆弾で人工的に地震をおこし\n その振動の反射をそくていするのね」",
+      "baseline": "「우리는 최신 시스템으로 지하에\n 묻힌 것들을 찾아내요.\n 폭탄으로 인공 지진을 일으켜\n 그 진동의 반사를 측정하죠」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BONEVIL.DAT",
+        "string_id": 60,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD FC B5 5F 61 41 FB 39 FB A8 7B 56 58 64 80 25 FA 03 FB 08 75 E7 3F FE 1B 7D 9D 65 6D 8B 85 7B 9B FA 8D FB CF 59 8B 7B 3E E7 3F FA 20 FA A7 25 FB 91 FD 2A FB 75 75 FA 03 FC 5A 9B 71 53 57 E7 3F 5D 7B FB 9D FA 44 7B FA C0 FA 23 9B 5D 4F 65 6D 59 8B 7B 79 DE",
+        "patched_hex": "DD 68 88 31 E4 FC 2B 77 E4 B0 58 FC 65 0B 8E E4 9B A5 6E E7 3F 08 FD 56 FC B9 E4 1F 4B 8B E4 63 FA 12 A5 9B 3E E7 3F FC 7F FC 57 0B 8E E4 8F FA 1E E4 9B 9D 8B E4 5C 4B 09 E7 3F 24 E4 9D FA 74 7B E4 FB 1B 6D 0D E4 FC 36 96 A5 31 E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리는 최신 시스템으로 지하에",
+          " 묻힌 것들을 찾아내요.",
+          " 폭탄으로 인공 지진을 일으켜",
+          " 그 진동의 반사를 측정하죠」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "060-D3": {
+      "japanese": "「私たちは最新のシステムで地下に\n 埋まっているものを発見するの。\n 爆弾で人工的に地震をおこし\n その振動の反射をそくていするのね」",
+      "baseline": "「우리는 최신 시스템으로 지하에\n 묻힌 것들을 찾아내요.\n 폭탄으로 인공 지진을 일으켜\n 그 진동의 반사를 측정하죠」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BONEVIL.DAT",
+        "string_id": 60,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD FC B5 5F 61 41 FB 39 FB A8 7B 56 58 64 80 25 FA 03 FB 08 75 E7 3F FE 1B 7D 9D 65 6D 8B 85 7B 9B FA 8D FB CF 59 8B 7B 3E E7 3F FA 20 FA A7 25 FB 91 FD 2A FB 75 75 FA 03 FC 5A 9B 71 53 57 E7 3F 5D 7B FB 9D FA 44 7B FA C0 FA 23 9B 5D 4F 65 6D 59 8B 7B 79 DE",
+        "patched_hex": "DD 68 88 31 E4 FC 2B 77 E4 B0 58 FC 65 0B 8E E4 9B A5 6E E7 3F 08 FD 56 FC B9 E4 1F 4B 8B E4 63 FA 12 A5 9B 3E E7 3F FC 7F FC 57 0B 8E E4 8F FA 1E E4 9B 9D 8B E4 5C 4B 09 E7 3F 24 E4 9D FA 74 7B E4 FB 1B 6D 0D E4 FC 36 96 A5 31 E4 18 7F DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「우리는 최신 시스템으로 지하에",
+          " 묻힌 것들을 찾아내요.",
+          " 폭탄으로 인공 지진을 일으켜",
+          " 그 진동의 반사를 측정하죠」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

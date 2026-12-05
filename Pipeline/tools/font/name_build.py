@@ -7,7 +7,7 @@ from common.disc import DATA_SECTOR, RAW_SECTOR, Disc, image_path
 from build.relocate import kernel_records
 from font import name_keyboard, name_keyboard_ext, name_mode, name_render, name_runtime, name_save, world_names, small_latin, small_resource, small_runtime, small_png
 from font.psx_pages import dialogue_source
-from text import field_edits, kernel, kernel_ui, menu_catalog, command_ui
+from text import default_names, field_edits, kernel, kernel_ui, menu_catalog, command_ui
 
 FONT_FILE = "FF7-Korean-Font.bin"
 FONT_LBA = 317741
@@ -75,7 +75,8 @@ def apply(project, number, disc, font, changes, font_source=None):
     original_kernel, compaction = small_runtime.compact_kernel_text(original_kernel)
     small, small_bank = small_context(project, disc.file("INIT", "WINDOW.BIN")[1], reference, window, font, charset)
     from text import scene
-    scalar_ordinals = scene.extended_ordinals(assets.get(scene.ASSET, disc.file(*scene.ASSET)[1]))
+    scalar_ordinals = tuple(sorted(set(scene.extended_ordinals(assets.get(scene.ASSET, disc.file(*scene.ASSET)[1])))
+                                   | set(kernel.extended_ordinals(original_kernel))))
     tile = name_runtime.scratch_tile(window)
     _, runtime = name_runtime.kernel_payload(original_kernel, charset, bank_lba, tile, file_limit=24576, small=small, scalar_ordinals=scalar_ordinals)
     executable_key = (None, f"SLPS_010.{56 + number}")
@@ -104,7 +105,9 @@ def apply(project, number, disc, font, changes, font_source=None):
                               for char in text)
     protected = tuple(sorted({fixed[i + 1] for i in range(len(fixed) - 1)
                               if fixed[i] == 0xFE and 0 < fixed[i + 1] < 0xB4}))
-    menu = name_keyboard_ext.bundle(assets[menu_key], charset, characters, runtime, protected)
+    _, initial = default_names.load(project)
+    menu = name_keyboard_ext.bundle(assets[menu_key], charset, characters, runtime, protected,
+                                    unnamed_name=initial[0][1])
     with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
         original = Disc(stream)
         latin_keys = name_keyboard_ext.latin_keys(assets[menu_key], charset)

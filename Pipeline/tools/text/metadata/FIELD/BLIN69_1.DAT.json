@@ -4,7 +4,7 @@
   "rows": {
     "008-D1": {
       "japanese": "神羅ビル・69階",
-      "baseline": "신라빌딩ㆍ69층",
+      "baseline": "신라 빌딩 · 69층",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 8,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 39 3C FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3C FC 37"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3C FC 37",
+        "rewrite_runs": [
+          "신라 빌딩 · 69층"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고 {PURPLE}「저장」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 12,
@@ -35,7 +38,14 @@
           3
         ],
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+        "rewrite_runs": [
+          "【저장 포인트】",
+          "메뉴를 열고 ",
+          "「저장」",
+          "를 선택하면",
+          "게임 상태를 저장할 수 있습니다."
+        ]
       },
       "parts": [
         "",
@@ -51,7 +61,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "099": {
@@ -66,7 +76,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 8A D0 44 A4 68 58 41 AF DE",
-        "patched_hex": "EC E7 DD FA B3 FC 77 58 31 AF DE"
+        "patched_hex": "EC E7 DD FA B3 FC 77 58 31 AF DE",
+        "rewrite_runs": [
+          "「루퍼스는?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -74,12 +87,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "100-D1": {
       "japanese": "{CLOUD}\n「とどめはさせなかった。\n 面倒なことになりそうだ」",
-      "baseline": "{CLOUD}\n「끝장을 못 냈다.\n 귀찮게 될 것 같군」",
+      "baseline": "{CLOUD}\n「마무리는 못 했어.\n 일이 골치 아파지겠군」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 100,
@@ -87,7 +100,11 @@
           1
         ],
         "japanese_hex": "EA E7 DD 67 27 83 41 55 5B 73 4B 9D 5F 3E E7 3F FA 4A FC B8 73 53 67 75 73 89 5D 69 1F DE",
-        "patched_hex": "EA E7 DD FA 3F 93 8B E4 FB 0D E4 FD 26 79 3E E7 3F FA 29 FD 0E 1B E4 FA 77 E4 1F E4 17 23 DE"
+        "patched_hex": "EA E7 DD FA 3F 93 8B E4 FB 0D E4 FD 26 79 3E E7 3F FA 29 FD 0E 1B E4 FA 77 E4 1F E4 17 23 DE",
+        "rewrite_runs": [
+          "「마무리는 못 했어.",
+          " 일이 골치 아파지겠군」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -97,12 +114,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "101": {
       "japanese": "{AERITH}\n「{CLOUD}、なんか、思いつめてた」",
-      "baseline": "{AERITH}\n「{CLOUD},뭔가 깊이 생각했었어」",
+      "baseline": "{AERITH}\n「{CLOUD}, 뭔가에 사로잡힌 것 같았어」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 101,
@@ -112,7 +129,64 @@
           3
         ],
         "japanese_hex": "ED E7 DD EA 3D 73 99 4B 3D FC 8D 6D 63 83 65 5F DE",
-        "patched_hex": "ED E7 DD EA 3D FB 11 13 E4 FD 09 6C E4 2B 14 0E 81 09 DE"
+        "patched_hex": "ED E7 DD EA 3D FB 11 13 E4 FD 09 6C E4 2B 14 0E 81 09 DE",
+        "rewrite_runs": [
+          "「",
+          ", 뭔가에 사로잡힌 것 같았어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3411,
+            "id": 1,
+            "before": [
+              10,
+              30,
+              236,
+              41
+            ],
+            "after": [
+              269,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3411,
+            "id": 1,
+            "before": [
+              10,
+              30,
+              236,
+              41
+            ],
+            "after": [
+              269,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3411,
+            "id": 1,
+            "before": [
+              10,
+              30,
+              236,
+              41
+            ],
+            "after": [
+              269,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -122,12 +196,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "102": {
       "japanese": "{TIFA}\n「……私、{CLOUD}を待つわ!\n みんなはエレベーターで先に!」",
-      "baseline": "{TIFA}\n「……나,{CLOUD}를 기다릴래!\n 모두 엘레베이터로 먼저 가!」",
+      "baseline": "{TIFA}\n「……나는 {CLOUD}를 기다릴게!\n 다들 엘리베이터로 먼저 가!」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 102,
@@ -137,7 +211,116 @@
           3
         ],
         "japanese_hex": "EC E7 DD D2 D2 FC B5 3D EA 9B FC AD 63 97 AE E7 3F 7F 99 73 41 6E 8C 06 D0 5E D0 25 FB 0B 75 AE DE",
-        "patched_hex": "EC E7 DD D2 D2 28 3D EA 0D E4 71 79 FA BD 4F AE E7 3F 5E 49 E4 FB 99 DC D8 6C D9 8E E4 FA D0 94 E4 13 AE DE"
+        "patched_hex": "EC E7 DD D2 D2 28 3D EA 0D E4 71 79 FA BD 4F AE E7 3F 5E 49 E4 FB 99 DC D8 6C D9 8E E4 FA D0 94 E4 13 AE DE",
+        "rewrite_runs": [
+          "「……나는 ",
+          "를 기다릴게!",
+          " 다들 엘리베이터로 먼저 가!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3583,
+            "id": 1,
+            "before": [
+              120,
+              140,
+              206,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3583,
+            "id": 1,
+            "before": [
+              120,
+              140,
+              206,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3583,
+            "id": 1,
+            "before": [
+              120,
+              140,
+              206,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3745,
+            "id": 1,
+            "before": [
+              120,
+              140,
+              206,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3745,
+            "id": 1,
+            "before": [
+              120,
+              140,
+              206,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3745,
+            "id": 1,
+            "before": [
+              120,
+              140,
+              206,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -149,12 +332,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "103-D1": {
       "japanese": "{AERITH}\n「さあ、この先きっと\n ガードがきびしくなるわ。\n 装備をととのえておいたほうがいいわね」",
-      "baseline": "{AERITH}\n「자,이 앞은 분명\n 경비가 삼엄해졌을 거야.\n 준비를 제대로 하고 가는 게 좋겠네」",
+      "baseline": "{AERITH}\n「자, 이 앞은 분명\n 경비가 더 삼엄해질 거야.\n 장비를 챙겨 두는 게 좋겠어」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 103,
@@ -162,7 +345,12 @@
           1
         ],
         "japanese_hex": "ED E7 DD 55 6B 3D 53 7B FB 0B 4D 9D 67 E7 3F 0A D0 26 0B 4D 03 57 4F 73 8B 97 3E E7 3F FA 65 FA 66 9B 67 67 7B 6F 65 71 6D 5F 49 69 0B 6D 6D 97 79 DE",
-        "patched_hex": "ED E7 DD 92 3D 6C E4 FB 86 8A E4 89 FB 08 E7 3F FA 15 43 13 E4 FB 4A FC 8D 01 FB DA 8B E4 18 7F 3E E7 3F FB E4 43 0D E4 56 42 8E E4 A5 1E E4 13 31 E4 1B E4 98 1D AA DE"
+        "patched_hex": "ED E7 DD 92 3D 6C E4 FB 86 8A E4 89 FB 08 E7 3F FA 15 43 13 E4 FB 4A FC 8D 01 FB DA 8B E4 18 7F 3E E7 3F FB E4 43 0D E4 56 42 8E E4 A5 1E E4 13 31 E4 1B E4 98 1D AA DE",
+        "rewrite_runs": [
+          "「자, 이 앞은 분명",
+          " 경비가 더 삼엄해질 거야.",
+          " 장비를 챙겨 두는 게 좋겠어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -174,12 +362,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "104-D1": {
       "japanese": "{CLOUD}、{TIFA}のマテリアを……\n    【はずす】\n    【そのまま】",
-      "baseline": "{CLOUD},{TIFA}의 마테리아를……\n    【뺀다】\n    【그대로 둔다】",
+      "baseline": "{CLOUD}, {TIFA}의 마테리아를……\n    【해제한다】\n    【그대로 둔다】",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 104,
@@ -187,7 +375,32 @@
           1
         ],
         "japanese_hex": "EA 3D EC 7B 7C 64 88 6A 9B D2 D2 E7 3F 3F 3F 3F D7 41 19 59 D8 E7 3F 3F 3F 3F D7 5D 7B 7D 7D D8",
-        "patched_hex": "EA 3D EC 7B E4 5A A3 88 7A 0D D2 D2 E7 3F 3F 3F 3F FD CB FE 8B 79 FD CC E7 3F 3F 3F 3F FD CB 24 42 8E E4 FA 78 79 FD CC"
+        "patched_hex": "EA 3D EC 7B E4 5A A3 88 7A 0D D2 D2 E7 3F 3F 3F 3F FD CB FE 8B 79 FD CC E7 3F 3F 3F 3F FD CB 24 42 8E E4 FA 78 79 FD CC",
+        "rewrite_runs": [
+          ", ",
+          "의 마테리아를……",
+          "    【해제한다】",
+          "    【그대로 둔다】"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2910,
+            "id": 3,
+            "before": [
+              17,
+              153,
+              269,
+              57
+            ],
+            "after": [
+              284,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}",
@@ -201,12 +414,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "173": {
       "japanese": "{BARRET}\n「どこ行くんだい?\n {CYAN}【66階エレベーター】{WHITE}で\n みんな待ってるぜ」",
-      "baseline": "{BARRET}\n「어디에 가는 거야?\n {CYAN}【66층 엘레베이터】{WHITE}에서\n 모두 기다린다고!」",
+      "baseline": "{BARRET}\n「어디 가는 거야?\n {CYAN}【66층 엘리베이터】{WHITE}에서\n 다들 기다리고 있다고」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 173,
@@ -216,7 +429,67 @@
           3
         ],
         "japanese_hex": "EB E7 DD 27 53 FA 7E 4F 99 1F 6D AF E7 3F FE D7 D7 39 39 FB 15 6E 8C 06 D0 5E D0 D8 FE D9 25 E7 3F 7F 99 73 FC AD 9D 65 8B 1B DE",
-        "patched_hex": "EB E7 DD 09 FA 97 6E E4 13 31 E4 18 7F AF E7 3F FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 5E 49 E4 71 79 0C 79 1E AE DE"
+        "patched_hex": "EB E7 DD 09 FA 97 6E E4 13 31 E4 18 7F AF E7 3F FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 5E 49 E4 71 79 0C 79 1E AE DE",
+        "rewrite_runs": [
+          "「어디 가는 거야?",
+          " ",
+          "【66층 엘리베이터】",
+          "에서",
+          " 다들 기다리고 있다고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3122,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              140,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3122,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              140,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3122,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              140,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -232,12 +505,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "174": {
       "japanese": "{TIFA}\n「どこ行くの?\n {CYAN}【66階のエレベータ】{WHITE}で\n みんな待っているわよ」",
-      "baseline": "{TIFA}\n「어디에 가는 거야?\n {CYAN}【66층 엘레베이터】{WHITE}에서\n 모두 기다리고 있어」",
+      "baseline": "{TIFA}\n「어디로 가려고?\n {CYAN}【66층 엘리베이터】{WHITE}에서\n 다들 기다리고 있어」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 174,
@@ -247,7 +520,67 @@
           3
         ],
         "japanese_hex": "EC E7 DD 27 53 FA 7E 4F 7B AF E7 3F FE D7 D7 39 39 FB 15 7B 6E 8C 06 D0 5E D8 FE D9 25 E7 3F 7F 99 73 FC AD 9D 65 6D 8B 97 95 DE",
-        "patched_hex": "EC E7 DD 09 FA 97 6E E4 13 31 E4 18 7F AF E7 3F FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 5E 49 E4 71 79 88 1E E4 91 09 DE"
+        "patched_hex": "EC E7 DD 09 FA 97 6E E4 13 31 E4 18 7F AF E7 3F FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 5E 49 E4 71 79 88 1E E4 91 09 DE",
+        "rewrite_runs": [
+          "「어디로 가려고?",
+          " ",
+          "【66층 엘리베이터】",
+          "에서",
+          " 다들 기다리고 있어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3140,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              147,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3140,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              147,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3140,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              147,
+              73
+            ],
+            "after": [
+              157,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -263,12 +596,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "175": {
       "japanese": "{AERITH}\n「そっちじゃない!\n みんなは{CYAN}【66階エレベータ】{WHITE}で\n 待っているわ」",
-      "baseline": "{AERITH}\n「거기가 아닌걸!\n 모두들 {CYAN}【66층 엘레베이터】{WHITE}에서\n 기다리고 있어」",
+      "baseline": "{AERITH}\n「그쪽이 아니야!\n 다들 {CYAN}【66층 엘리베이터】{WHITE}에서\n 기다리고 있잖아」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 175,
@@ -278,7 +611,67 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 9D 61 17 9F 73 6D AE E7 3F 7F 99 73 41 FE D7 D7 39 39 FB 15 6E 8C 06 D0 5E D8 FE D9 25 E7 3F FC AD 9D 65 6D 8B 97 DE",
-        "patched_hex": "ED E7 DD 18 71 13 E4 7A FA 61 1A AE E7 3F 5E 49 4B E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 71 79 88 1E E4 91 09 DE"
+        "patched_hex": "ED E7 DD 18 71 13 E4 7A FA 61 1A AE E7 3F 5E 49 4B E4 FE D7 FD CB 39 39 FC 37 E4 FB 99 DC D8 6C D9 FD CC FE D9 6E 54 E7 3F 71 79 88 1E E4 91 09 DE",
+        "rewrite_runs": [
+          "「그쪽이 아니야!",
+          " 다들 ",
+          "【66층 엘리베이터】",
+          "에서",
+          " 기다리고 있잖아」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3155,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              177,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3155,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              177,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3155,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              177,
+              73
+            ],
+            "after": [
+              185,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -294,12 +687,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "神羅ビル・69階",
-      "baseline": "신라빌딩ㆍ69층  ",
+      "baseline": "신라 빌딩 · 69층",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 8,
@@ -308,7 +701,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 39 3C FB 15",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3C FC 37 E4 E4"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 39 3C FC 37 E4 E4",
+        "rewrite_runs": [
+          "신라 빌딩 · 69층"
+        ]
       },
       "parts": [
         "",
@@ -316,12 +712,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "100-D2-3": {
       "japanese": "{CLOUD}\n「とどめはさせなかった。\n 面倒なことになりそうだ」",
-      "baseline": "{CLOUD}\n「끝장을 못 냈어.\n 귀찮게 될 것 같군」",
+      "baseline": "{CLOUD}\n「마무리는 못 했어.\n 일이 골치 아파지겠군」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 100,
@@ -330,7 +726,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 67 27 83 41 55 5B 73 4B 9D 5F 3E E7 3F FA 4A FC B8 73 53 67 75 73 89 5D 69 1F DE",
-        "patched_hex": "EA E7 DD FA 3F 93 8B E4 FB 0D E4 FD 26 09 3E E7 3F FA 29 FD 0E 1B E4 FA 77 E4 1F E4 17 23 DE"
+        "patched_hex": "EA E7 DD FA 3F 93 8B E4 FB 0D E4 FD 26 09 3E E7 3F FA 29 FD 0E 1B E4 FA 77 E4 1F E4 17 23 DE",
+        "rewrite_runs": [
+          "「마무리는 못 했어.",
+          " 일이 골치 아파지겠군」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -340,12 +740,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "103-D2-3": {
       "japanese": "{AERITH}\n「さあ、この先きっと\n ガードがきびしくなるわ。\n 装備をととのえておいたほうがいいわね」",
-      "baseline": "{AERITH}\n「자,이 앞은 분명\n 경비가 삼엄해졌을 거야.\n 준비를 제대로 하고 가는게 좋겠네」",
+      "baseline": "{AERITH}\n「자, 이 앞은 분명\n 경비가 더 삼엄해질 거야.\n 장비를 챙겨 두는 게 좋겠어」",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 103,
@@ -354,7 +754,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD 55 6B 3D 53 7B FB 0B 4D 9D 67 E7 3F 0A D0 26 0B 4D 03 57 4F 73 8B 97 3E E7 3F FA 65 FA 66 9B 67 67 7B 6F 65 71 6D 5F 49 69 0B 6D 6D 97 79 DE",
-        "patched_hex": "ED E7 DD 92 3D 6C E4 FB 86 8A E4 89 FB 08 E7 3F FA 15 43 13 E4 FB 4A FC 8D 01 FB DA 8B E4 18 7F 3E E7 3F FB E4 43 0D E4 56 42 8E E4 A5 1E E4 13 31 1B E4 98 1D AA DE"
+        "patched_hex": "ED E7 DD 92 3D 6C E4 FB 86 8A E4 89 FB 08 E7 3F FA 15 43 13 E4 FB 4A FC 8D 01 FB DA 8B E4 18 7F 3E E7 3F FB E4 43 0D E4 56 42 8E E4 A5 1E E4 13 31 1B E4 98 1D AA DE",
+        "rewrite_runs": [
+          "「자, 이 앞은 분명",
+          " 경비가 더 삼엄해질 거야.",
+          " 장비를 챙겨 두는 게 좋겠어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -366,12 +771,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "104-D2-3": {
       "japanese": "{CLOUD}、{TIFA}のマテリアを……\n    【はずす】\n    【そのまま】",
-      "baseline": "{CLOUD},{TIFA}의 마테리아를……\n    【해제】\n    【그대로 둔다】",
+      "baseline": "{CLOUD}, {TIFA}의 마테리아를……\n    【해제한다】\n    【그대로 둔다】",
       "seed": {
         "field": "BLIN69_1.DAT",
         "string_id": 104,
@@ -380,7 +785,49 @@
           3
         ],
         "japanese_hex": "EA 3D EC 7B 7C 64 88 6A 9B D2 D2 E7 3F 3F 3F 3F D7 41 19 59 D8 E7 3F 3F 3F 3F D7 5D 7B 7D 7D D8",
-        "patched_hex": "EA 3D EC 7B E4 5A A3 88 7A 0D D2 D2 E7 3F 3F 3F 3F FD CB 01 56 FD CC E7 3F 3F 3F 3F FD CB 24 42 8E E4 FA 78 79 FD CC"
+        "patched_hex": "EA 3D EC 7B E4 5A A3 88 7A 0D D2 D2 E7 3F 3F 3F 3F FD CB 01 56 FD CC E7 3F 3F 3F 3F FD CB 24 42 8E E4 FA 78 79 FD CC",
+        "rewrite_runs": [
+          ", ",
+          "의 마테리아를……",
+          "    【해제한다】",
+          "    【그대로 둔다】"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2910,
+            "id": 3,
+            "before": [
+              17,
+              153,
+              269,
+              57
+            ],
+            "after": [
+              284,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2910,
+            "id": 3,
+            "before": [
+              17,
+              153,
+              269,
+              57
+            ],
+            "after": [
+              284,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}",
@@ -394,7 +841,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

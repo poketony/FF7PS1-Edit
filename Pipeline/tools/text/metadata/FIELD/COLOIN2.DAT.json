@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 0B 91 9D 5F 7B 4B AE DE",
-        "patched_hex": "EA E7 DD 72 76 8E 58 7B E4 FC 0E 8F 13 AE DE"
+        "patched_hex": "EA E7 DD 72 76 8E 58 7B E4 FC 0E 8F 13 AE DE",
+        "rewrite_runs": [
+          "「세피로스의 짓인가!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D1": {
       "japanese": "{CLOUD}\n「これは……ちがう………\n 銃で撃たれている……\n セフィロスは銃など使わない…」",
-      "baseline": "{CLOUD}\n「이건……아냐………\n 총에 맞은 흔적이다……\n 세피로스는 총 따윈 쓰지 않아…」",
+      "baseline": "{CLOUD}\n「이건……아니야………\n 총에 맞았어……\n 세피로스는 총 같은 건 쓰지 않아…」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 1,
@@ -33,7 +36,31 @@
           1
         ],
         "japanese_hex": "EA E7 DD 53 8D 41 D2 D2 61 0B 69 D2 D2 D2 E7 3F FB D5 25 FA 2C 5F 8D 65 6D 8B D2 D2 E7 3F 5A 44 A6 8E 58 41 FB D5 73 27 FA 21 97 73 6D D2 DE",
-        "patched_hex": "EA E7 DD 6C 19 D2 D2 7A FB 3A D2 D2 D2 E7 3F FC 2A 6E E4 FA C7 8A E4 FE 73 65 6C 79 D2 D2 E7 3F 72 76 8E 58 31 E4 FC 2A E4 FA 85 FC D1 E4 FB 7B 9B E4 7C 7A D2 DE"
+        "patched_hex": "EA E7 DD 6C 19 D2 D2 7A FB 3A D2 D2 D2 E7 3F FC 2A 6E E4 FA C7 8A E4 FE 73 65 6C 79 D2 D2 E7 3F 72 76 8E 58 31 E4 FC 2A E4 FA 85 FC D1 E4 FB 7B 9B E4 7C 7A D2 DE",
+        "rewrite_runs": [
+          "「이건……아니야………",
+          " 총에 맞았어……",
+          " 세피로스는 총 같은 건 쓰지 않아…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1467,
+            "id": 1,
+            "before": [
+              55,
+              0,
+              213,
+              73
+            ],
+            "after": [
+              227,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -45,12 +72,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「う、うう」",
-      "baseline": "「으,으으」",
+      "baseline": "「으, 으으」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 2,
@@ -60,7 +87,63 @@
           3
         ],
         "japanese_hex": "DD 69 3D 69 69 DE",
-        "patched_hex": "DD 0B 3D 0B 0B DE"
+        "patched_hex": "DD 0B 3D 0B 0B DE",
+        "rewrite_runs": [
+          "「으, 으으」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2578,
+            "id": 2,
+            "before": [
+              300,
+              0,
+              78,
+              25
+            ],
+            "after": [
+              82,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2578,
+            "id": 2,
+            "before": [
+              300,
+              0,
+              78,
+              25
+            ],
+            "after": [
+              82,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2578,
+            "id": 2,
+            "before": [
+              300,
+              0,
+              78,
+              25
+            ],
+            "after": [
+              82,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -68,12 +151,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{CLOUD}\n「おい、何があったんだ!」",
-      "baseline": "{CLOUD}\n「어이,무슨 일이 있었나!」",
+      "baseline": "{CLOUD}\n「이봐, 무슨 일이 있었던 거야!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 3,
@@ -81,7 +164,29 @@
           1
         ],
         "japanese_hex": "EA E7 DD 71 6D 3D FB 27 0B 6B 9D 5F 99 1F AE DE",
-        "patched_hex": "EA E7 DD 09 6C 3D 80 FB 6D E4 90 6C E4 91 81 28 AE DE"
+        "patched_hex": "EA E7 DD 09 6C 3D 80 FB 6D E4 90 6C E4 91 81 28 AE DE",
+        "rewrite_runs": [
+          "「이봐, 무슨 일이 있었던 거야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1518,
+            "id": 2,
+            "before": [
+              73,
+              30,
+              167,
+              41
+            ],
+            "after": [
+              197,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -89,12 +194,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
       "japanese": "被害者\n「ウ…ウ…片腕が銃の男……」",
-      "baseline": "피해자\n「하…하…한팔이 총인 남자……」",
+      "baseline": "피해자\n「으…으…한쪽 팔에 총이 달린 남자……」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 4,
@@ -102,7 +207,30 @@
           1
         ],
         "japanese_hex": "FE 49 FA BB FA 5F E7 DD 68 D2 68 D2 FA 7C FA A9 0B FB D5 7B FC AB D2 D2 DE",
-        "patched_hex": "76 01 92 E7 DD A5 D2 A5 D2 A6 FC 74 6C E4 FC 2A 8F E4 2A 92 D2 D2 DE"
+        "patched_hex": "76 01 92 E7 DD A5 D2 A5 D2 A6 FC 74 6C E4 FC 2A 8F E4 2A 92 D2 D2 DE",
+        "rewrite_runs": [
+          "피해자",
+          "「으…으…한쪽 팔에 총이 달린 남자……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1537,
+            "id": 2,
+            "before": [
+              60,
+              40,
+              217,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -112,12 +240,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "{AERITH}\n「ま、まさか!?」",
-      "baseline": "{AERITH}\n「서,설마!?」",
+      "baseline": "{AERITH}\n「서, 설마!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 5,
@@ -125,7 +253,10 @@
           1
         ],
         "japanese_hex": "ED E7 DD 7D 3D 7D 55 4B AE AF DE",
-        "patched_hex": "ED E7 DD 54 3D FB 51 5A AE AF DE"
+        "patched_hex": "ED E7 DD 54 3D FB 51 5A AE AF DE",
+        "rewrite_runs": [
+          "「서, 설마!?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -133,12 +264,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D1": {
       "japanese": "{TIFA}\n「片腕が銃!?」",
-      "baseline": "{TIFA}\n「한팔이 총!?」",
+      "baseline": "{TIFA}\n「한쪽 팔에 총이!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 6,
@@ -146,7 +277,29 @@
           1
         ],
         "japanese_hex": "EC E7 DD FA 7C FA A9 0B FB D5 AE AF DE",
-        "patched_hex": "EC E7 DD A6 FC 74 6C E4 FC 2A AE AF DE"
+        "patched_hex": "EC E7 DD A6 FC 74 6C E4 FC 2A AE AF DE",
+        "rewrite_runs": [
+          "「한쪽 팔에 총이!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2117,
+            "id": 2,
+            "before": [
+              86,
+              30,
+              128,
+              41
+            ],
+            "after": [
+              132,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -154,12 +307,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1": {
       "japanese": "{RED XIII}\n「……あいつが!?」",
-      "baseline": "{RED XIII}\n「……그녀석이!?」",
+      "baseline": "{RED XIII}\n「……그 녀석이!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 7,
@@ -167,7 +320,10 @@
           1
         ],
         "japanese_hex": "EE E7 DD D2 D2 6B 6D 63 0B AE AF DE",
-        "patched_hex": "EE E7 DD D2 D2 24 2F 5B 6C AE AF DE"
+        "patched_hex": "EE E7 DD D2 D2 24 2F 5B 6C AE AF DE",
+        "rewrite_runs": [
+          "「……그 녀석이!?」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -175,12 +331,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D1": {
       "japanese": "{YUFFIE}\n「へぇ、やるぅ!!」",
-      "baseline": "{YUFFIE}\n「헤에,하는데!!」",
+      "baseline": "{YUFFIE}\n「헤에, 제법인데!!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 8,
@@ -188,7 +344,29 @@
           1
         ],
         "japanese_hex": "EF E7 DD 47 AB 3D 91 8B A9 AE AE DE",
-        "patched_hex": "EF E7 DD 46 6E 3D A5 31 44 AE AE DE"
+        "patched_hex": "EF E7 DD 46 6E 3D A5 31 44 AE AE DE",
+        "rewrite_runs": [
+          "「헤에, 제법인데!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2345,
+            "id": 2,
+            "before": [
+              84,
+              30,
+              121,
+              41
+            ],
+            "after": [
+              132,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -196,12 +374,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「そこまでだ!\n おとなしくしろ!!」",
-      "baseline": "「거기까지다!\n 꼼짝마라!!」",
+      "baseline": "「거기까지다!\n 얌전히 있어라!!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 9,
@@ -211,7 +389,64 @@
           3
         ],
         "japanese_hex": "DD 5D 53 7D 25 1F AE E7 3F 71 67 73 57 4F 57 8F AE AE DE",
-        "patched_hex": "DD 18 71 27 9B 79 AE E7 3F FE 79 FC 10 5A A8 AE AE DE"
+        "patched_hex": "DD 18 71 27 9B 79 AE E7 3F FE 79 FC 10 5A A8 AE AE DE",
+        "rewrite_runs": [
+          "「거기까지다!",
+          " 얌전히 있어라!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2592,
+            "id": 2,
+            "before": [
+              40,
+              200,
+              121,
+              41
+            ],
+            "after": [
+              129,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2592,
+            "id": 2,
+            "before": [
+              40,
+              200,
+              121,
+              41
+            ],
+            "after": [
+              129,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2592,
+            "id": 2,
+            "before": [
+              40,
+              200,
+              121,
+              41
+            ],
+            "after": [
+              129,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -221,12 +456,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D1": {
       "japanese": "ディオ\n「お前らがやったのか!?」",
-      "baseline": "디오\n「너희들이 한 짓인가!?」",
+      "baseline": "디오\n「너희가 한 짓인가!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 10,
@@ -234,7 +469,11 @@
           1
         ],
         "japanese_hex": "24 A6 70 E7 DD 71 FA 83 87 0B 91 9D 5F 7B 4B AE AF DE",
-        "patched_hex": "FA 97 83 E7 DD 2D FC B6 4B 6C E4 A6 E4 FC 0E 8F 13 AE AF DE"
+        "patched_hex": "FA 97 83 E7 DD 2D FC B6 4B 6C E4 A6 E4 FC 0E 8F 13 AE AF DE",
+        "rewrite_runs": [
+          "디오",
+          "「너희가 한 짓인가!?」"
+        ]
       },
       "parts": [
         "",
@@ -244,12 +483,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D1": {
       "japanese": "{CLOUD}\n「ち、ちがう、俺たちじゃない!」",
-      "baseline": "{CLOUD}\n「우리가 한 짓이 아니다!」",
+      "baseline": "{CLOUD}\n「아, 아니야, 우리가 한 게 아니야!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 11,
@@ -257,7 +496,29 @@
           1
         ],
         "japanese_hex": "EA E7 DD 61 3D 61 0B 69 3D FC B1 5F 61 17 9F 73 6D AE DE",
-        "patched_hex": "EA E7 DD 68 88 13 E4 A6 E4 FC 0E 6C E4 7A 32 79 AE DE"
+        "patched_hex": "EA E7 DD 68 88 13 E4 A6 E4 FC 0E 6C E4 7A 32 79 AE DE",
+        "rewrite_runs": [
+          "「아, 아니야, 우리가 한 게 아니야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1851,
+            "id": 2,
+            "before": [
+              70,
+              30,
+              180,
+              41
+            ],
+            "after": [
+              222,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -265,12 +526,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012-D1": {
       "japanese": "ディオ\n「私の見こみ違いというわけか…」",
-      "baseline": "디오\n「내가 잘못 본 건가……」",
+      "baseline": "디오\n「내가 사람을 잘못 봤다는 건가…」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 12,
@@ -278,7 +539,30 @@
           1
         ],
         "japanese_hex": "24 A6 70 E7 DD FC B5 7B FB CF 53 7F FE 05 6D 67 6D 69 97 51 4B D2 DE",
-        "patched_hex": "FA 97 83 E7 DD 6F 13 E4 FB C9 FB 0D E4 FB 31 E4 19 13 D2 D2 DE"
+        "patched_hex": "FA 97 83 E7 DD 6F 13 E4 FB C9 FB 0D E4 FB 31 E4 19 13 D2 D2 DE",
+        "rewrite_runs": [
+          "디오",
+          "「내가 사람을 잘못 봤다는 건가…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2843,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              199,
+              41
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -288,7 +572,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013-D1": {
@@ -301,7 +585,11 @@
           1
         ],
         "japanese_hex": "24 A6 70 E7 DD FE 48 87 6F 8F AE AE DE",
-        "patched_hex": "FA 97 83 E7 DD FB CB 7A A8 AE AE DE"
+        "patched_hex": "FA 97 83 E7 DD FB CB 7A A8 AE AE DE",
+        "rewrite_runs": [
+          "디오",
+          "「잡아라!!」"
+        ]
       },
       "parts": [
         "",
@@ -311,12 +599,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D1": {
       "japanese": "{CLOUD}\n「お、おい!」",
-      "baseline": "{CLOUD}\n「어,어이!」",
+      "baseline": "{CLOUD}\n「이, 이봐!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 15,
@@ -324,7 +612,10 @@
           1
         ],
         "japanese_hex": "EA E7 DD 71 3D 71 6D AE DE",
-        "patched_hex": "EA E7 DD 09 3D 09 6C AE DE"
+        "patched_hex": "EA E7 DD 09 3D 09 6C AE DE",
+        "rewrite_runs": [
+          "「이, 이봐!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -332,12 +623,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "{CLOUD}\n「セフィロスがやったのか!」",
-      "baseline": "{CLOUD}\n「세피더스의 짓인가!」",
+      "baseline": "{CLOUD}\n「세피로스의 짓인가!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 0,
@@ -346,7 +637,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 0B 91 9D 5F 7B 4B AE DE",
-        "patched_hex": "EA E7 DD 72 76 55 58 7B E4 FC 0E 8F 13 AE DE"
+        "patched_hex": "EA E7 DD 72 76 55 58 7B E4 FC 0E 8F 13 AE DE",
+        "rewrite_runs": [
+          "「세피로스의 짓인가!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -354,12 +648,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "{CLOUD}\n「これは……ちがう………\n 銃で撃たれている……\n セフィロスは銃など使わない…」",
-      "baseline": "{CLOUD}\n「로건……다제다………\n 총에 맞은 흔번……\n 세피더스는 총따윈 쓰지 않아…」",
+      "baseline": "{CLOUD}\n「이건……아니야………\n 총에 맞았어……\n 세피로스는 총 같은 건 쓰지 않아…」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 1,
@@ -368,7 +662,48 @@
           3
         ],
         "japanese_hex": "EA E7 DD 53 8D 41 D2 D2 61 0B 69 D2 D2 D2 E7 3F FB D5 25 FA 2C 5F 8D 65 6D 8B D2 D2 E7 3F 5A 44 A6 8E 58 41 FB D5 73 27 FA 21 97 73 6D D2 DE",
-        "patched_hex": "EA E7 DD 8E 19 D2 D2 79 56 79 D2 D2 D2 E7 3F FC 2A 6E E4 FA C7 8A E4 FE 73 B1 D2 D2 E7 3F 72 76 55 58 31 E4 FC 2A FA 85 FC D1 E4 FB 7B 9B E4 7C 7A D2 DE"
+        "patched_hex": "EA E7 DD 8E 19 D2 D2 79 56 79 D2 D2 D2 E7 3F FC 2A 6E E4 FA C7 8A E4 FE 73 B1 D2 D2 E7 3F 72 76 55 58 31 E4 FC 2A FA 85 FC D1 E4 FB 7B 9B E4 7C 7A D2 DE",
+        "rewrite_runs": [
+          "「이건……아니야………",
+          " 총에 맞았어……",
+          " 세피로스는 총 같은 건 쓰지 않아…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1467,
+            "id": 1,
+            "before": [
+              55,
+              0,
+              203,
+              73
+            ],
+            "after": [
+              227,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1467,
+            "id": 1,
+            "before": [
+              55,
+              0,
+              203,
+              73
+            ],
+            "after": [
+              227,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -380,12 +715,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{CLOUD}\n「おい、何があったんだ!」",
-      "baseline": "{CLOUD}\n「어로,노슨 일로 있었나!」",
+      "baseline": "{CLOUD}\n「이봐, 무슨 일이 있었던 거야!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 3,
@@ -394,7 +729,46 @@
           3
         ],
         "japanese_hex": "EA E7 DD 71 6D 3D FB 27 0B 6B 9D 5F 99 1F AE DE",
-        "patched_hex": "EA E7 DD 09 8E 3D 5F FB 6D E4 90 8E E4 91 81 28 AE DE"
+        "patched_hex": "EA E7 DD 09 8E 3D 5F FB 6D E4 90 8E E4 91 81 28 AE DE",
+        "rewrite_runs": [
+          "「이봐, 무슨 일이 있었던 거야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1518,
+            "id": 2,
+            "before": [
+              73,
+              30,
+              167,
+              41
+            ],
+            "after": [
+              197,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1518,
+            "id": 2,
+            "before": [
+              73,
+              30,
+              167,
+              41
+            ],
+            "after": [
+              197,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -402,12 +776,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "被害者\n「ウ…ウ…片腕が銃の男……」",
-      "baseline": "피해자\n「하…하…한쪽팔로 총인 남자……」",
+      "baseline": "피해자\n「으…으…한쪽 팔에 총이 달린 남자……」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 4,
@@ -416,7 +790,47 @@
           3
         ],
         "japanese_hex": "FE 49 FA BB FA 5F E7 DD 68 D2 68 D2 FA 7C FA A9 0B FB D5 7B FC AB D2 D2 DE",
-        "patched_hex": "76 01 92 E7 DD A5 D2 A5 D2 A6 FC 12 FC 74 8E E4 FC 2A 8F E4 2A 92 D2 D2 DE"
+        "patched_hex": "76 01 92 E7 DD A5 D2 A5 D2 A6 FC 12 FC 74 8E E4 FC 2A 8F E4 2A 92 D2 D2 DE",
+        "rewrite_runs": [
+          "피해자",
+          "「으…으…한쪽 팔에 총이 달린 남자……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1537,
+            "id": 2,
+            "before": [
+              60,
+              40,
+              217,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1537,
+            "id": 2,
+            "before": [
+              60,
+              40,
+              217,
+              41
+            ],
+            "after": [
+              243,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -426,12 +840,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "{AERITH}\n「ま、まさか!?」",
-      "baseline": "{AERITH}\n「려,설마!?」",
+      "baseline": "{AERITH}\n「서, 설마!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 5,
@@ -440,7 +854,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 7D 3D 7D 55 4B AE AF DE",
-        "patched_hex": "ED E7 DD 70 3D FB 51 5A AE AF DE"
+        "patched_hex": "ED E7 DD 70 3D FB 51 5A AE AF DE",
+        "rewrite_runs": [
+          "「서, 설마!?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -448,12 +865,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "{TIFA}\n「片腕が銃!?」",
-      "baseline": "{TIFA}\n「한쪽팔로 총!?」",
+      "baseline": "{TIFA}\n「한쪽 팔에 총이!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 6,
@@ -462,7 +879,46 @@
           3
         ],
         "japanese_hex": "EC E7 DD FA 7C FA A9 0B FB D5 AE AF DE",
-        "patched_hex": "EC E7 DD A6 FC 12 FC 74 8E E4 FC 2A AE AF DE"
+        "patched_hex": "EC E7 DD A6 FC 12 FC 74 8E E4 FC 2A AE AF DE",
+        "rewrite_runs": [
+          "「한쪽 팔에 총이!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2117,
+            "id": 2,
+            "before": [
+              86,
+              30,
+              108,
+              41
+            ],
+            "after": [
+              132,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2117,
+            "id": 2,
+            "before": [
+              86,
+              30,
+              108,
+              41
+            ],
+            "after": [
+              132,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -470,12 +926,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2-3": {
       "japanese": "{RED XIII}\n「……あいつが!?」",
-      "baseline": "{RED XIII}\n「……그녀말로!?」",
+      "baseline": "{RED XIII}\n「……그 녀석이!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 7,
@@ -484,7 +940,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD D2 D2 6B 6D 63 0B AE AF DE",
-        "patched_hex": "EE E7 DD D2 D2 24 2F 26 8E AE AF DE"
+        "patched_hex": "EE E7 DD D2 D2 24 2F 26 8E AE AF DE",
+        "rewrite_runs": [
+          "「……그 녀석이!?」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -492,12 +951,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "{YUFFIE}\n「へぇ、やるぅ!!」",
-      "baseline": "{YUFFIE}\n「돌에,하는데!!」",
+      "baseline": "{YUFFIE}\n「헤에, 제법인데!!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 8,
@@ -506,7 +965,46 @@
           3
         ],
         "japanese_hex": "EF E7 DD 47 AB 3D 91 8B A9 AE AE DE",
-        "patched_hex": "EF E7 DD E5 6E 3D A5 31 44 AE AE DE"
+        "patched_hex": "EF E7 DD E5 6E 3D A5 31 44 AE AE DE",
+        "rewrite_runs": [
+          "「헤에, 제법인데!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2345,
+            "id": 2,
+            "before": [
+              84,
+              30,
+              111,
+              41
+            ],
+            "after": [
+              132,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2345,
+            "id": 2,
+            "before": [
+              84,
+              30,
+              111,
+              41
+            ],
+            "after": [
+              132,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -514,12 +1012,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D2-3": {
       "japanese": "ディオ\n「お前らがやったのか!?」",
-      "baseline": "독오\n「너희들로 한 짓인가!?」",
+      "baseline": "디오\n「너희가 한 짓인가!?」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 10,
@@ -528,7 +1026,11 @@
           3
         ],
         "japanese_hex": "24 A6 70 E7 DD 71 FA 83 87 0B 91 9D 5F 7B 4B AE AF DE",
-        "patched_hex": "4C 83 E7 DD 2D FC B6 4B 8E E4 A6 E4 FC 0E 8F 13 AE AF DE"
+        "patched_hex": "4C 83 E7 DD 2D FC B6 4B 8E E4 A6 E4 FC 0E 8F 13 AE AF DE",
+        "rewrite_runs": [
+          "디오",
+          "「너희가 한 짓인가!?」"
+        ]
       },
       "parts": [
         "",
@@ -538,12 +1040,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D2-3": {
       "japanese": "{CLOUD}\n「ち、ちがう、俺たちじゃない!」",
-      "baseline": "{CLOUD}\n「우리들로 한 짓로 아니야!」",
+      "baseline": "{CLOUD}\n「아, 아니야, 우리가 한 게 아니야!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 11,
@@ -552,7 +1054,46 @@
           3
         ],
         "japanese_hex": "EA E7 DD 61 3D 61 0B 69 3D FC B1 5F 61 17 9F 73 6D AE DE",
-        "patched_hex": "EA E7 DD 68 88 4B 8E E4 A6 E4 FC 0E 8E E4 7A 32 7F AE DE"
+        "patched_hex": "EA E7 DD 68 88 4B 8E E4 A6 E4 FC 0E 8E E4 7A 32 7F AE DE",
+        "rewrite_runs": [
+          "「아, 아니야, 우리가 한 게 아니야!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1851,
+            "id": 2,
+            "before": [
+              70,
+              30,
+              180,
+              41
+            ],
+            "after": [
+              222,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1851,
+            "id": 2,
+            "before": [
+              70,
+              30,
+              180,
+              41
+            ],
+            "after": [
+              222,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -560,12 +1101,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012-D2-3": {
       "japanese": "ディオ\n「私の見こみ違いというわけか…」",
-      "baseline": "독오\n「내가 잘못 본 건가……」",
+      "baseline": "디오\n「내가 사람을 잘못 봤다는 건가…」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 12,
@@ -574,7 +1115,47 @@
           3
         ],
         "japanese_hex": "24 A6 70 E7 DD FC B5 7B FB CF 53 7F FE 05 6D 67 6D 69 97 51 4B D2 DE",
-        "patched_hex": "4C 83 E7 DD 6F 13 E4 FB C9 FB 0D E4 FB 31 E4 19 13 D2 D2 DE"
+        "patched_hex": "4C 83 E7 DD 6F 13 E4 FB C9 FB 0D E4 FB 31 E4 19 13 D2 D2 DE",
+        "rewrite_runs": [
+          "디오",
+          "「내가 사람을 잘못 봤다는 건가…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2843,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              199,
+              41
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2843,
+            "id": 2,
+            "before": [
+              20,
+              40,
+              199,
+              41
+            ],
+            "after": [
+              206,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -584,12 +1165,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013-D2-3": {
       "japanese": "ディオ\n「捕らえろ!!」",
-      "baseline": "독오\n「잡아라!!」",
+      "baseline": "디오\n「잡아라!!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 13,
@@ -598,7 +1179,11 @@
           3
         ],
         "japanese_hex": "24 A6 70 E7 DD FE 48 87 6F 8F AE AE DE",
-        "patched_hex": "4C 83 E7 DD FB CB 7A A8 AE AE DE"
+        "patched_hex": "4C 83 E7 DD FB CB 7A A8 AE AE DE",
+        "rewrite_runs": [
+          "디오",
+          "「잡아라!!」"
+        ]
       },
       "parts": [
         "",
@@ -608,12 +1193,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015-D2-3": {
       "japanese": "{CLOUD}\n「お、おい!」",
-      "baseline": "{CLOUD}\n「어,어로!」",
+      "baseline": "{CLOUD}\n「이, 이봐!」",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 15,
@@ -622,7 +1207,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 71 3D 71 6D AE DE",
-        "patched_hex": "EA E7 DD 09 3D 09 8E AE DE"
+        "patched_hex": "EA E7 DD 09 3D 09 8E AE DE",
+        "rewrite_runs": [
+          "「이, 이봐!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -630,12 +1218,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "闘技場ロビー",
-      "baseline": "투기장 더이  ",
+      "baseline": "투기장 로비",
       "seed": {
         "field": "COLOIN2.DAT",
         "string_id": 16,
@@ -644,7 +1232,10 @@
           3
         ],
         "japanese_hex": "FA 4D FA 02 FB 1A 8E 02 D0",
-        "patched_hex": "FC 6A 71 93 E4 55 6C E4 E4"
+        "patched_hex": "FC 6A 71 93 E4 55 6C E4 E4",
+        "rewrite_runs": [
+          "투기장 로비"
+        ]
       },
       "parts": [
         "",
@@ -652,8 +1243,169 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "014-D1": {
+      "japanese": "{CAIT SITH}\n「はよ逃げな、やばいで」",
+      "baseline": "{CAIT SITH}\n「어서 도망치죠, 위험하니까요」",
+      "parts": [
+        "{CAIT SITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN2.DAT",
+        "string_id": 14,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "F0 E7 DD 41 95 FB 84 11 73 3D 91 01 6D 25 DE",
+        "patched_hex": "F0 E7 DD 45 FA C6 FA 02 B0 79 3D 6A FC 96 A5 32 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「어서 도망치죠, 위험하니까요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2466,
+            "id": 0,
+            "before": [
+              30,
+              30,
+              153,
+              41
+            ],
+            "after": [
+              196,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "014-D2": {
+      "japanese": "{CAIT SITH}\n「はよ逃げな、やばいで」",
+      "baseline": "{CAIT SITH}\n「어서 도망치죠, 위험하니까요」",
+      "parts": [
+        "{CAIT SITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN2.DAT",
+        "string_id": 14,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "F0 E7 DD 41 95 FB 84 11 73 3D 91 01 6D 25 DE",
+        "patched_hex": "F0 E7 DD 45 FA C6 FA 02 B0 79 3D 89 FC 96 A5 32 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「어서 도망치죠, 위험하니까요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2466,
+            "id": 0,
+            "before": [
+              30,
+              30,
+              153,
+              41
+            ],
+            "after": [
+              196,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "014-D3": {
+      "japanese": "{CAIT SITH}\n「はよ逃げな、やばいで」",
+      "baseline": "{CAIT SITH}\n「어서 도망치죠, 위험하니까요」",
+      "parts": [
+        "{CAIT SITH}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN2.DAT",
+        "string_id": 14,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "F0 E7 DD 41 95 FB 84 11 73 3D 91 01 6D 25 DE",
+        "patched_hex": "F0 E7 DD 45 FA C6 FA 02 B0 79 3D 89 FC 96 A5 32 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「어서 도망치죠, 위험하니까요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2466,
+            "id": 0,
+            "before": [
+              30,
+              30,
+              153,
+              41
+            ],
+            "after": [
+              196,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D1": {
+      "japanese": "闘技場ロビー",
+      "baseline": "투기장 로비",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN2.DAT",
+        "string_id": 16,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "FA 4D FA 02 FB 1A 8E 02 D0",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "투기장 로비"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

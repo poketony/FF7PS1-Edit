@@ -4,7 +4,7 @@
   "rows": {
     "003-D1": {
       "japanese": "          車両2ロック完了\n         警戒レベル3に移行",
-      "baseline": "      2번 칸 잠금 완료\n      경계 레벨 3으로 전환",
+      "baseline": "           2번 칸 잠금 완료\n         경계 레벨 3으로 전환",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -14,8 +14,8 @@
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 35 8E 9C 4E FB D3 FB D4 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 75 FC 51 FA 7E",
         "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F E4 FC 13 FA 9A 35 E4 FA AA E4 FB A9 FA B1 3F 3F 3F E7 3F 3F 3F 3F 3F 3F 3F 3F E4 67 8D E4 DC FB 2B E4 36 8B E4 6C 2E 3F",
         "rewrite_runs": [
-          "      2번 칸 잠금 완료",
-          "      경계 레벨 3으로 전환"
+          "           2번 칸 잠금 완료",
+          "         경계 레벨 3으로 전환"
         ]
       },
       "parts": [
@@ -31,7 +31,7 @@
     },
     "004-D1": {
       "japanese": "    未確認IDは列車前半部に移動中\n     現在位置の再確認に入ります",
-      "baseline": "  미확인 ID 소지자가 앞 칸으로 이동 중\n       현재 위치를 다시 확인합니다",
+      "baseline": "    미확인 ID 소지자가 앞쪽으로 이동\n 중\n     현재 위치를 다시 확인합니다",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -41,17 +41,37 @@
         "japanese_hex": "3F 3F 3F 3F FC CF FA 74 FD 16 BC B7 41 FA 87 FB 52 FA 83 FB 68 FB 18 75 FC 51 FA 44 FB 9F E7 3F 3F 3F 3F 3F FC 34 FD 72 FA 89 FA 8A 7B FD 1B FA 74 FD 16 75 FB 0A 89 7D 59",
         "patched_hex": "3F 3F 3F E4 62 FC A2 8F E4 FB 2E B7 31 E4 FB 9C FC 13 E4 95 FB 1B 69 6E E4 6C FA 74 FA C4 E7 3F 3F 3F E4 FC 9B FB CE 6A 9E 7B E4 FB CE FC A2 8F 6E E4 4B 09 FA 02 32 79 3E",
         "rewrite_runs": [
-          "  미확인 ID 소지자가 앞 칸으로 이동 중",
-          "       현재 위치를 다시 확인합니다"
+          "    미확인 ID 소지자가 앞쪽으로 이동\n 중\n     현재 위치를 다시 확인합니다"
         ],
         "preserve_latin": [
           "ID"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 2720,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              291,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
         "",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -63,7 +83,7 @@
     },
     "006-D1": {
       "japanese": "          車両3ロック完了\n         警戒レベル4に移行",
-      "baseline": "      3번 칸 잠금 완료\n      경계 레벨 4로 전환",
+      "baseline": "           3번 칸 잠금 완료\n         경계 레벨 4로 전환",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -73,8 +93,8 @@
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 8E 9C 4E FB D3 FB D4 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 37 75 FC 51 FA 7E",
         "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F E4 FC 13 FA 9A 36 E4 FA AA E4 FB A9 FA B1 3F 3F 3F E7 3F 3F 3F 3F 3F 3F 3F 3F E4 67 8D E4 DC FB 2B E4 37 0D E4 6C 2E 3F",
         "rewrite_runs": [
-          "      3번 칸 잠금 완료",
-          "      경계 레벨 4로 전환"
+          "           3번 칸 잠금 완료",
+          "         경계 레벨 4로 전환"
         ]
       },
       "parts": [
@@ -90,7 +110,15 @@
     },
     "007": {
       "japanese": "{BARRET}\n「よし!!\n ぬけたか!?」",
-      "baseline": "{BARRET}\n「좋아!」{NEW}\n{BARRET}\n「빠져나온\n 거냐?!」",
+      "baseline": "{BARRET}\n「좋아!!\n 따돌렸냐!?」",
+      "parts": [
+        "{BARRET}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -102,27 +130,71 @@
         "japanese_hex": "EB E7 DD 95 57 AE AE E7 3F 77 51 5F 4B AE AF DE",
         "patched_hex": "EB E7 DD 98 7A AE AE DE E8 EB E7 DD FB 46 FB D8 28 FB A4 E7 3F 19 13 AE AF DE",
         "rewrite_runs": [
-          "「좋아!」",
-          "「빠져나온",
-          " 거냐?!」"
+          "「좋아!!",
+          " 따돌렸냐!?」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 4167,
+            "id": 1,
+            "before": [
+              131,
+              8,
+              101,
+              57
+            ],
+            "after": [
+              104,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4167,
+            "id": 1,
+            "before": [
+              131,
+              8,
+              101,
+              57
+            ],
+            "after": [
+              104,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4167,
+            "id": 1,
+            "before": [
+              131,
+              8,
+              101,
+              57
+            ],
+            "after": [
+              104,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "{BARRET}\n",
-        null,
-        "{NEW}\n{BARRET}\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "008-D1": {
       "japanese": "ジェシー\n「まだよ、すぐ次の検知がはじまるわ。\n バレたらアウトよ!」{NEW}\n「でも、心配しないで。\n 前の車両に順々にうつっていけば\n やりすごせるわ!」",
-      "baseline": "제시\n「아직이야. 곧 다시 검사할 거야.\n 들키면 끝이야!」{NEW}\n「그래도 걱정 마.\n 계속 다음 칸으로 옮겨 가면\n 피할 수 있어!」",
+      "baseline": "제시\n「아직이야. 곧 다시 검사할 거야.\n 들키면 끝이라고!」{NEW}\n「그래도 걱정 마.\n 앞쪽 칸으로 하나씩 옮겨 가면\n 따돌릴 수 있어!」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -134,10 +206,10 @@
         "rewrite_runs": [
           "제시",
           "「아직이야. 곧 다시 검사할 거야.",
-          " 들키면 끝이야!」",
+          " 들키면 끝이라고!」",
           "「그래도 걱정 마.",
-          " 계속 다음 칸으로 옮겨 가면",
-          " 피할 수 있어!」"
+          " 앞쪽 칸으로 하나씩 옮겨 가면",
+          " 따돌릴 수 있어!」"
         ]
       },
       "parts": [
@@ -243,7 +315,7 @@
     },
     "023": {
       "japanese": " \n \n{PURPLE}ドアロックまで",
-      "baseline": "\n \n{PURPLE}문이 잠기기까지",
+      "baseline": " \n \n{PURPLE}문이 잠기기까지",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -255,7 +327,7 @@
         "japanese_hex": "3F E7 3F E7 FE D5 26 6A 8E 9C 4E 7D 25",
         "patched_hex": "3F E7 3F E7 FE D5 45 09 FA AA E4 27 9B",
         "rewrite_runs": [
-          "",
+          " ",
           " ",
           "문이 잠기기까지"
         ]
@@ -275,7 +347,7 @@
     },
     "025": {
       "japanese": "        車両3ドアロック完了\n     未確認IDを駅まで護送します",
-      "baseline": "       3번 칸 문 잠금 완료\n  미확인 ID 승객을 역에 호송",
+      "baseline": "         3번 칸 문 잠금 완료\n     미확인 ID 승객을 역까지 호송",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -287,11 +359,64 @@
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 26 6A 8E 9C 4E FB D3 FB D4 E7 3F 3F 3F 3F 3F FC CF FA 74 FD 16 BC B7 9B FD 70 7D 25 FA 41 FE 82 57 7D 59",
         "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F FC 13 FA 9A 36 E4 45 09 FA AA E4 FB A9 FA B1 3F 3F E7 3F 3F 3F 3F 62 FC A2 8F E4 FB 2E B7 0D E4 FB 9A 27 9B E4 95 FB 5C FC 8E 32 79 3F 3F",
         "rewrite_runs": [
-          "       3번 칸 문 잠금 완료",
-          "  미확인 ID 승객을 역에 호송"
+          "         3번 칸 문 잠금 완료",
+          "     미확인 ID 승객을 역까지 호송"
         ],
         "preserve_latin": [
           "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2796,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2796,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2796,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -309,7 +434,7 @@
     },
     "027": {
       "japanese": "        車両4ドアロック完了\n     未確認IDを駅まで護送します",
-      "baseline": "       4번 칸 문 잠금 완료\n  미확인 ID 승객을 역에 호송",
+      "baseline": "         4번 칸 문 잠금 완료\n     미확인 ID 승객을 역까지 호송",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -321,11 +446,64 @@
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 37 26 6A 8E 9C 4E FB D3 FB D4 E7 3F 3F 3F 3F 3F FC CF FA 74 FD 16 BC B7 9B FD 70 7D 25 FA 41 FE 82 57 7D 59",
         "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F FC 13 FA 9A 37 E4 45 09 FA AA E4 FB A9 FA B1 3F 3F E7 3F 3F 3F 3F 62 FC A2 8F E4 FB 2E B7 0D E4 FB 9A 27 9B E4 95 FB 5C FC 8E 32 79 3F 3F",
         "rewrite_runs": [
-          "       4번 칸 문 잠금 완료",
-          "  미확인 ID 승객을 역에 호송"
+          "         4번 칸 문 잠금 완료",
+          "     미확인 ID 승객을 역까지 호송"
         ],
         "preserve_latin": [
           "ID"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2796,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2796,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2796,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              271,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -398,7 +576,7 @@
     },
     "030-D1": {
       "japanese": "{TIFA}\n「シッ〜!\n いまはだめ!」",
-      "baseline": "{TIFA}\n「쉿!\n 아직 안 돼」",
+      "baseline": "{TIFA}\n「쉿!\n 지금은 안 돼」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -409,7 +587,26 @@
         "patched_hex": "EC E7 DD AE E7 3F 6D E1 41 1F 83 AE DE",
         "rewrite_runs": [
           "「쉿!",
-          " 아직 안 돼」"
+          " 지금은 안 돼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4445,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              102,
+              57
+            ],
+            "after": [
+              107,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -451,7 +648,7 @@
     },
     "032-D1": {
       "japanese": "ジョニー\n「さらば、グッバイ、アディオス!\n ミッドガル!!」",
-      "baseline": "조니\n「잘 있어, 굿바이, 아디오스!\n 미드가르!」",
+      "baseline": "조니\n「잘 있어, 굿바이, 아디오스!\n 미드가르!!」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -463,7 +660,7 @@
         "rewrite_runs": [
           "조니",
           "「잘 있어, 굿바이, 아디오스!",
-          " 미드가르!」"
+          " 미드가르!!」"
         ]
       },
       "parts": [
@@ -510,7 +707,7 @@
     },
     "036": {
       "japanese": "「むぎゅ〜〜」",
-      "baseline": "「으으윽」",
+      "baseline": "「으윽……」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -522,7 +719,7 @@
         "japanese_hex": "DD 81 0D A1 D1 D1 DE",
         "patched_hex": "DD 0B 09 FB 8F D1 D1 DE",
         "rewrite_runs": [
-          "「으으윽」"
+          "「으윽……」"
         ]
       },
       "parts": [
@@ -536,7 +733,7 @@
     },
     "037-D1": {
       "japanese": "「に、逃げ場がない……」",
-      "baseline": "「도, 도망칠 데가……」",
+      "baseline": "「도, 도망갈 곳이 없어」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -546,7 +743,7 @@
         "japanese_hex": "DD 75 3D FB 84 11 FB 1A 0B 73 6D D2 D2 DE",
         "patched_hex": "DD 45 3D 45 FA C6 FC 3A E4 FA 1D 6C E4 30 09 D2 D2 DE",
         "rewrite_runs": [
-          "「도, 도망칠 데가……」"
+          "「도, 도망갈 곳이 없어」"
         ]
       },
       "parts": [
@@ -560,7 +757,7 @@
     },
     "039": {
       "japanese": "「すいましぇ〜ん。\n 返しま〜しゅ」",
-      "baseline": "「죄송해요!\n 돌려줄게욧」",
+      "baseline": "「죄송해여어.\n 돌려드릴게여어」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -572,8 +769,61 @@
         "japanese_hex": "DD 59 6D 7D 57 AB D1 99 3E E7 3F FB 90 57 7D D1 57 A1 DE",
         "patched_hex": "DD FB E2 FB 5C FC 8E 32 FA 6A D1 E7 3F 02 3D 02 88 1D FC 66 32 FA 6A DE",
         "rewrite_runs": [
-          "「죄송해요!",
-          " 돌려줄게욧」"
+          "「죄송해여어.",
+          " 돌려드릴게여어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4892,
+            "id": 2,
+            "before": [
+              8,
+              160,
+              115,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4892,
+            "id": 2,
+            "before": [
+              8,
+              160,
+              115,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4892,
+            "id": 2,
+            "before": [
+              8,
+              160,
+              115,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -616,7 +866,7 @@
     },
     "041-D1": {
       "japanese": "「わかりますっ?」{NEW}\n「目が覚めたら、すっぱだかで\n 男3人だった気分!」{NEW}\n「わかんないでしょうねぇ」",
-      "baseline": "「그 마음 알아요?」{NEW}\n「눈을 떴더니 벌거벗은 채\n 남자 셋이 있는 기분!」{NEW}\n「모르겠죠?」",
+      "baseline": "「이 기분을 아시겠어요?」{NEW}\n「눈을 뜨니 남자 셋이\n 홀딱 벗고 있었다고요!」{NEW}\n「모르시겠죠?」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -626,10 +876,10 @@
         "japanese_hex": "DD 97 4B 89 7D 59 9D AF DE E8 DD FA C2 0B FA 86 83 5F 87 3D 59 9D 2A 1F 4B 25 E7 3F FC AB 36 FB 91 1F 9D 5F FA 3A FA 81 AE DE E8 DD 97 4B 99 73 6D 25 57 A3 69 79 AB DE",
         "patched_hex": "DD 24 18 E4 E1 7A 85 AF DE E8 DD FB CA 6E 54 E4 FE 23 55 32 3D E1 FB 0C 7B E4 2A 92 E7 3F FB 56 6C E4 91 81 79 AE E4 C2 E4 71 89 AE DE E8 DD 5E 97 1D 9B 85 83 D1 DE",
         "rewrite_runs": [
-          "「그 마음 알아요?」",
-          "「눈을 떴더니 벌거벗은 채",
-          " 남자 셋이 있는 기분!」",
-          "「모르겠죠?」"
+          "「이 기분을 아시겠어요?」",
+          "「눈을 뜨니 남자 셋이",
+          " 홀딱 벗고 있었다고요!」",
+          "「모르시겠죠?」"
         ]
       },
       "parts": [
@@ -649,7 +899,7 @@
     },
     "042-D1": {
       "japanese": "「こわい年上の女性がわたしに\n 爆弾をつきつけて……」{NEW}\n「ことわれませんでした、ハイ」",
-      "baseline": "「무서운 누님이 저한테\n 폭탄을 들이대서……」{NEW}\n「거절을 못 했죠, 예」",
+      "baseline": "「무서운 연상 여자가 제게\n 폭탄을 들이댔거든요……」{NEW}\n「거절은 못 했습니다. 예」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -659,9 +909,9 @@
         "japanese_hex": "DD 53 97 6D FC AC FB 2B 7B FA 9C FB 65 0B 97 5F 57 75 E7 3F FA 20 FA A7 9B 63 4D 63 51 65 D2 D2 DE E8 DD 53 67 97 8D 7D 5B 99 25 57 5F 3D 40 6C DE",
         "patched_hex": "DD 80 54 FC AE E4 CB 0A 7B E4 82 FA 11 6C E4 94 6E 1B E7 3F FC 7F FC 57 8B E4 4B 6C 42 54 D2 D2 DE E8 DD 79 E4 FA 4F FA 0F FD 8C FC 66 99 3D AA DE",
         "rewrite_runs": [
-          "「무서운 누님이 저한테",
-          " 폭탄을 들이대서……」",
-          "「거절을 못 했죠, 예」"
+          "「무서운 연상 여자가 제게",
+          " 폭탄을 들이댔거든요……」",
+          "「거절은 못 했습니다. 예」"
         ]
       },
       "parts": [
@@ -679,7 +929,19 @@
     },
     "043-D1": {
       "japanese": "「ブルブルブル……」{NEW}\n「ひどいんです。\n いまどき、おいはぎ。\n みぐるみはぐんですから」",
-      "baseline": "「덜덜덜……」{NEW}\n「심하지 않나요?\n 요즘 세상에\n 노상강도라니.\n 홀딱 벗겨 갔다고요」",
+      "baseline": "「덜덜덜……」{NEW}\n「기가 막혀요.\n 요즘에 웬 강도래요.\n 옷을 홀딱 벗겨 갔잖아요」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -690,28 +952,34 @@
         "patched_hex": "DD FD 3A FD 3A FD 3A D2 D2 DE E8 DD 2D 80 FC 8E 32 79 3E E7 3F 85 FC 09 17 8A E4 4D 3D E7 3F 5F 0A BA 45 A8 32 3E E7 3F 9E 13 E4 FA 8B FA BF 32 79 3D 96 26 8E DE",
         "rewrite_runs": [
           "「덜덜덜……」",
-          "「심하지 않나요?",
-          " 요즘 세상에",
-          " 노상강도라니.",
-          " 홀딱 벗겨 갔다고요」"
+          "「기가 막혀요.",
+          " 요즘에 웬 강도래요.",
+          " 옷을 홀딱 벗겨 갔잖아요」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 5811,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        "{NEW}\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "044-D1": {
       "japanese": "「なにさっ!」",
@@ -763,7 +1031,7 @@
     },
     "003-D2-3": {
       "japanese": "          車両2ロック完了\n         警戒レベル3に移行",
-      "baseline": "      2번 칸 잠금 완료\n      경계 레벨 3으로 전환",
+      "baseline": "           2번 칸 잠금 완료\n         경계 레벨 3으로 전환",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -774,8 +1042,8 @@
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 35 8E 9C 4E FB D3 FB D4 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 75 FC 51 FA 7E",
         "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F E4 FC 13 FA 9A 35 E4 FA AA E4 FB A9 FA B1 3F 3F 3F E7 3F 3F 3F 3F 3F 3F 3F 3F E4 67 8D E4 DC FB 2B E4 36 8B E4 8E AA 3F",
         "rewrite_runs": [
-          "      2번 칸 잠금 완료",
-          "      경계 레벨 3으로 전환"
+          "           2번 칸 잠금 완료",
+          "         경계 레벨 3으로 전환"
         ]
       },
       "parts": [
@@ -791,7 +1059,7 @@
     },
     "004-D2-3": {
       "japanese": "    未確認IDは列車前半部に移動中\n     現在位置の再確認に入ります",
-      "baseline": "  미확인 ID 소지자가 앞 칸으로 이동 중\n       현재 위치를 다시 확인합니다",
+      "baseline": "    미확인 ID 소지자가 앞쪽으로 이동\n 중\n     현재 위치를 다시 확인합니다",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -802,17 +1070,54 @@
         "japanese_hex": "3F 3F 3F 3F FC CF FA 74 FD 16 BC B7 41 FA 87 FB 52 FA 83 FB 68 FB 18 75 FC 51 FA 44 FB 9F E7 3F 3F 3F 3F 3F FC 34 FD 72 FA 89 FA 8A 7B FD 1B FA 74 FD 16 75 FB 0A 89 7D 59",
         "patched_hex": "3F 3F 3F E4 62 FC A2 8F E4 FB 2E B7 31 E4 FB 9C FC 13 E4 95 FB 1B 69 6E E4 8E FA 74 FA C4 E7 3F 3F 3F E4 FC 9B FB CE 89 9E 7B E4 FB CE FC A2 8F 6E E4 4B 09 FA 02 32 79 3E",
         "rewrite_runs": [
-          "  미확인 ID 소지자가 앞 칸으로 이동 중",
-          "       현재 위치를 다시 확인합니다"
+          "    미확인 ID 소지자가 앞쪽으로 이동\n 중\n     현재 위치를 다시 확인합니다"
         ],
         "preserve_latin": [
           "ID"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 2720,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              291,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2720,
+            "id": 0,
+            "before": [
+              28,
+              8,
+              253,
+              41
+            ],
+            "after": [
+              291,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
         "",
-        null,
-        "\n",
         null,
         ""
       ],
@@ -824,7 +1129,7 @@
     },
     "006-D2-3": {
       "japanese": "          車両3ロック完了\n         警戒レベル4に移行",
-      "baseline": "      3번 칸 잠금 완료\n      경계 레벨 4로 전환",
+      "baseline": "           3번 칸 잠금 완료\n         경계 레벨 4로 전환",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -835,8 +1140,8 @@
         "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 8E 9C 4E FB D3 FB D4 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 37 75 FC 51 FA 7E",
         "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F E4 FC 13 FA 9A 36 E4 FA AA E4 FB A9 FA B1 3F 3F 3F E7 3F 3F 3F 3F 3F 3F 3F 3F E4 67 8D E4 DC FB 2B E4 37 0D E4 8E AA 3F",
         "rewrite_runs": [
-          "      3번 칸 잠금 완료",
-          "      경계 레벨 4로 전환"
+          "           3번 칸 잠금 완료",
+          "         경계 레벨 4로 전환"
         ]
       },
       "parts": [
@@ -852,7 +1157,7 @@
     },
     "008-D2-3": {
       "japanese": "ジェシー\n「まだよ、すぐ次の検知がはじまるわ。\n バレたらアウトよ!」{NEW}\n「でも、心配しないで。\n 前の車両に順々にうつっていけば\n やりすごせるわ!」",
-      "baseline": "제시\n「아직이야. 곧 다시 검사할 거야.\n 들키면 끝이야!」{NEW}\n「그래도 걱정 마.\n 계속 다음 칸으로 옮겨 가면\n 피할 수 있어!」",
+      "baseline": "제시\n「아직이야. 곧 다시 검사할 거야.\n 들키면 끝이라고!」{NEW}\n「그래도 걱정 마.\n 앞쪽 칸으로 하나씩 옮겨 가면\n 따돌릴 수 있어!」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -865,10 +1170,10 @@
         "rewrite_runs": [
           "제시",
           "「아직이야. 곧 다시 검사할 거야.",
-          " 들키면 끝이야!」",
+          " 들키면 끝이라고!」",
           "「그래도 걱정 마.",
-          " 계속 다음 칸으로 옮겨 가면",
-          " 피할 수 있어!」"
+          " 앞쪽 칸으로 하나씩 옮겨 가면",
+          " 따돌릴 수 있어!」"
         ]
       },
       "parts": [
@@ -976,7 +1281,7 @@
     },
     "030-D2-3": {
       "japanese": "{TIFA}\n「シッ〜!\n いまはだめ!」",
-      "baseline": "{TIFA}\n「쉿!\n 아직 안 돼」",
+      "baseline": "{TIFA}\n「쉿!\n 지금은 안 돼」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -988,7 +1293,43 @@
         "patched_hex": "EC E7 DD 56 9C D1 AE E7 3F 6D 7D 41 1F 83 AE DE",
         "rewrite_runs": [
           "「쉿!",
-          " 아직 안 돼」"
+          " 지금은 안 돼」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4445,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              102,
+              57
+            ],
+            "after": [
+              107,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4445,
+            "id": 0,
+            "before": [
+              8,
+              100,
+              102,
+              57
+            ],
+            "after": [
+              107,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1004,7 +1345,7 @@
     },
     "032-D2-3": {
       "japanese": "ジョニー\n「さらば、グッバイ、アディオス!\n ミッドガル!!」",
-      "baseline": "조니\n「잘 있어, 굿바이, 아디오스!\n 미드가르!」",
+      "baseline": "조니\n「잘 있어, 굿바이, 아디오스!\n 미드가르!!」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -1017,7 +1358,7 @@
         "rewrite_runs": [
           "조니",
           "「잘 있어, 굿바이, 아디오스!",
-          " 미드가르!」"
+          " 미드가르!!」"
         ]
       },
       "parts": [
@@ -1035,7 +1376,7 @@
     },
     "037-D2-3": {
       "japanese": "「に、逃げ場がない……」",
-      "baseline": "「도, 도망칠 데가……」",
+      "baseline": "「도, 도망갈 곳이 없어」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -1046,7 +1387,7 @@
         "japanese_hex": "DD 75 3D FB 84 11 FB 1A 0B 73 6D D2 D2 DE",
         "patched_hex": "DD 45 3D 45 FA C6 FC 3A E4 FA 1D 8E E4 80 09 D2 D2 DE",
         "rewrite_runs": [
-          "「도, 도망칠 데가……」"
+          "「도, 도망갈 곳이 없어」"
         ]
       },
       "parts": [
@@ -1088,7 +1429,7 @@
     },
     "041-D2-3": {
       "japanese": "「わかりますっ?」{NEW}\n「目が覚めたら、すっぱだかで\n 男3人だった気分!」{NEW}\n「わかんないでしょうねぇ」",
-      "baseline": "「그 마음 알아요?」{NEW}\n「눈을 떴더니 벌거벗은 채\n 남자 셋이 있는 기분!」{NEW}\n「모르겠죠?」",
+      "baseline": "「이 기분을 아시겠어요?」{NEW}\n「눈을 뜨니 남자 셋이\n 홀딱 벗고 있었다고요!」{NEW}\n「모르시겠죠?」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -1099,10 +1440,10 @@
         "japanese_hex": "DD 97 4B 89 7D 59 9D AF DE E8 DD FA C2 0B FA 86 83 5F 87 3D 59 9D 2A 1F 4B 25 E7 3F FC AB 36 FB 91 1F 9D 5F FA 3A FA 81 AE DE E8 DD 97 4B 99 73 6D 25 57 A3 69 79 AB DE",
         "patched_hex": "DD 24 18 E4 7D 7A 85 AF DE E8 DD FB CA 6E 70 E4 FE 23 43 32 3D 7D FB 0C 7B E4 2A 92 E7 3F FB 56 8E E4 91 81 79 AE E4 FA 92 E4 71 6A AE DE E8 DD 5E 56 1D 9B 85 83 D1 DE",
         "rewrite_runs": [
-          "「그 마음 알아요?」",
-          "「눈을 떴더니 벌거벗은 채",
-          " 남자 셋이 있는 기분!」",
-          "「모르겠죠?」"
+          "「이 기분을 아시겠어요?」",
+          "「눈을 뜨니 남자 셋이",
+          " 홀딱 벗고 있었다고요!」",
+          "「모르시겠죠?」"
         ]
       },
       "parts": [
@@ -1122,7 +1463,7 @@
     },
     "042-D2-3": {
       "japanese": "「こわい年上の女性がわたしに\n 爆弾をつきつけて……」{NEW}\n「ことわれませんでした、ハイ」",
-      "baseline": "「무서운 누님이 저한테\n 폭탄을 들이대서……」{NEW}\n「거절을 못 했죠, 예」",
+      "baseline": "「무서운 연상 여자가 제게\n 폭탄을 들이댔거든요……」{NEW}\n「거절은 못 했습니다. 예」",
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -1133,9 +1474,9 @@
         "japanese_hex": "DD 53 97 6D FC AC FB 2B 7B FA 9C FB 65 0B 97 5F 57 75 E7 3F FA 20 FA A7 9B 63 4D 63 51 65 D2 D2 DE E8 DD 53 67 97 8D 7D 5B 99 25 57 5F 3D 40 6C DE",
         "patched_hex": "DD 5F 70 FC AE E4 CB 0A 7B E4 82 FA 11 8E E4 94 6E 1B E7 3F FC 7F FC 57 8B E4 4B 8E 42 70 D2 D2 DE E8 DD 79 E4 FA 4F FA 0F FD 8C FC 66 99 3D 2E DE",
         "rewrite_runs": [
-          "「무서운 누님이 저한테",
-          " 폭탄을 들이대서……」",
-          "「거절을 못 했죠, 예」"
+          "「무서운 연상 여자가 제게",
+          " 폭탄을 들이댔거든요……」",
+          "「거절은 못 했습니다. 예」"
         ]
       },
       "parts": [
@@ -1153,7 +1494,19 @@
     },
     "043-D2-3": {
       "japanese": "「ブルブルブル……」{NEW}\n「ひどいんです。\n いまどき、おいはぎ。\n みぐるみはぐんですから」",
-      "baseline": "「덜덜덜……」{NEW}\n「심하지 않나요?\n 요즘 세상에\n 노상강도라니.\n 홀딱 벗겨 갔다고요」",
+      "baseline": "「덜덜덜……」{NEW}\n「기가 막혀요.\n 요즘에 웬 강도래요.\n 옷을 홀딱 벗겨 갔잖아요」",
+      "parts": [
+        "",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "TIN_4.DAT",
         "discs": [
@@ -1165,28 +1518,51 @@
         "patched_hex": "DD FD 3A FD 3A FD 3A D2 D2 DE E8 DD 2D 5F FC 8E 32 79 3E E7 3F 85 FC 09 17 8A E4 4D 3D E7 3F 30 0A BA 45 A8 32 3E E7 3F 9E 13 E4 FA 8B FA BF 32 79 3D 96 5B 55 DE",
         "rewrite_runs": [
           "「덜덜덜……」",
-          "「심하지 않나요?",
-          " 요즘 세상에",
-          " 노상강도라니.",
-          " 홀딱 벗겨 갔다고요」"
+          "「기가 막혀요.",
+          " 요즘에 웬 강도래요.",
+          " 옷을 홀딱 벗겨 갔잖아요」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "window_sizes": [
+          {
+            "offset": 5811,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5811,
+            "id": 2,
+            "before": [
+              8,
+              8,
+              158,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
-      "parts": [
-        "",
-        null,
-        "{NEW}\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "044-D2-3": {
       "japanese": "「なにさっ!」",
@@ -1240,7 +1616,7 @@
     },
     "000-D1": {
       "japanese": "客車内",
-      "baseline": "열차 안 ",
+      "baseline": "열차 안",
       "seed": {
         "field": "TIN_4.DAT",
         "string_id": 0,
@@ -1248,7 +1624,10 @@
           1
         ],
         "japanese_hex": "FD 17 FB 52 FB AD",
-        "patched_hex": "FB 9C FC 13 E4 8D E4"
+        "patched_hex": "FB 9C FC 13 E4 8D E4",
+        "rewrite_runs": [
+          "열차 안"
+        ]
       },
       "parts": [
         "",
@@ -1256,7 +1635,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -1271,7 +1650,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 27 99 7D 6D AE E7 3F 27 99 7D 6D AE DE",
-        "patched_hex": "EC E7 DD FA 21 FD 0E 7A AE E7 3F FA 21 FD 0E 7A AE DE"
+        "patched_hex": "EC E7 DD FA 21 FD 0E 7A AE E7 3F FA 21 FD 0E 7A AE DE",
+        "rewrite_runs": [
+          "「괜찮아!",
+          " 괜찮아!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1281,12 +1664,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034-D1": {
       "japanese": "「ニヒニヒ!!」",
-      "baseline": "「이히이히!!」",
+      "baseline": "「히히힛!!」",
       "seed": {
         "field": "TIN_4.DAT",
         "string_id": 34,
@@ -1294,7 +1677,10 @@
           1
         ],
         "japanese_hex": "DD 74 42 74 42 AE AE DE",
-        "patched_hex": "DD 6C AD 6C AD AE AE DE"
+        "patched_hex": "DD 6C AD 6C AD AE AE DE",
+        "rewrite_runs": [
+          "「히히힛!!」"
+        ]
       },
       "parts": [
         "",
@@ -1302,12 +1688,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "「シュタッ!!」",
-      "baseline": "「퍼억!!」",
+      "baseline": "「휙!!」",
       "seed": {
         "field": "TIN_4.DAT",
         "string_id": 35,
@@ -1317,7 +1703,10 @@
           3
         ],
         "japanese_hex": "DD 56 A0 5E 9C AE AE DE",
-        "patched_hex": "DD FC 77 FB 8F AE AE DE"
+        "patched_hex": "DD FC 77 FB 8F AE AE DE",
+        "rewrite_runs": [
+          "「휙!!」"
+        ]
       },
       "parts": [
         "",
@@ -1325,12 +1714,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038-D1": {
       "japanese": "「もっ、もしかして……」{NEW}\n「ばれてます?」\n    ん……?\n    そうだ",
-      "baseline": "「서,설마……」{NEW}\n「들켰나요?」\n    응……?\n    그래",
+      "baseline": "「서, 설마……」{NEW}\n「들켰어요?」\n    응……?\n    그래",
       "seed": {
         "field": "TIN_4.DAT",
         "string_id": 38,
@@ -1338,7 +1727,13 @@
           1
         ],
         "japanese_hex": "DD 85 9D 3D 85 57 4B 57 65 D2 D2 DE E8 DD 01 8D 65 7D 59 AF DE E7 3F 3F 3F 3F 99 D2 D2 AF E7 3F 3F 3F 3F 5D 69 1F",
-        "patched_hex": "DD 54 3D FB 51 5A D2 D2 DE E8 DD 4B FD CF 28 85 AF DE E7 3F 3F 3F 3F FB BE D2 D2 AF E7 3F 3F 3F 3F 24 4F"
+        "patched_hex": "DD 54 3D FB 51 5A D2 D2 DE E8 DD 4B FD CF 28 85 AF DE E7 3F 3F 3F 3F FB BE D2 D2 AF E7 3F 3F 3F 3F 24 4F",
+        "rewrite_runs": [
+          "「서, 설마……」",
+          "「들켰어요?」",
+          "    응……?",
+          "    그래"
+        ]
       },
       "parts": [
         "",
@@ -1352,7 +1747,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
@@ -1366,7 +1761,10 @@
           3
         ],
         "japanese_hex": "FD 17 FB 52 FB AD",
-        "patched_hex": "FB 9C FC 13 E4 8D"
+        "patched_hex": "FB 9C FC 13 E4 8D",
+        "rewrite_runs": [
+          "열차 안"
+        ]
       },
       "parts": [
         "",
@@ -1374,12 +1772,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034-D2-3": {
       "japanese": "「ニヒニヒ!!」",
-      "baseline": "「로히로히!!」",
+      "baseline": "「히히힛!!」",
       "seed": {
         "field": "TIN_4.DAT",
         "string_id": 34,
@@ -1388,7 +1786,10 @@
           3
         ],
         "japanese_hex": "DD 74 42 74 42 AE AE DE",
-        "patched_hex": "DD 8E AD 8E AD AE AE DE"
+        "patched_hex": "DD 8E AD 8E AD AE AE DE",
+        "rewrite_runs": [
+          "「히히힛!!」"
+        ]
       },
       "parts": [
         "",
@@ -1396,12 +1797,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038-D2-3": {
       "japanese": "「もっ、もしかして……」{NEW}\n「ばれてます?」\n    ん……?\n    そうだ",
-      "baseline": "「려,설마……」{NEW}\n「들켰나요?」\n    응……?\n    그래",
+      "baseline": "「서, 설마……」{NEW}\n「들켰어요?」\n    응……?\n    그래",
       "seed": {
         "field": "TIN_4.DAT",
         "string_id": 38,
@@ -1410,7 +1811,13 @@
           3
         ],
         "japanese_hex": "DD 85 9D 3D 85 57 4B 57 65 D2 D2 DE E8 DD 01 8D 65 7D 59 AF DE E7 3F 3F 3F 3F 99 D2 D2 AF E7 3F 3F 3F 3F 5D 69 1F",
-        "patched_hex": "DD 70 3D FB 51 5A D2 D2 DE E8 DD 4B FD CF 28 85 AF DE E7 3F 3F 3F 3F FB BE D2 D2 AF E7 3F 3F 3F 3F 24 4F"
+        "patched_hex": "DD 70 3D FB 51 5A D2 D2 DE E8 DD 4B FD CF 28 85 AF DE E7 3F 3F 3F 3F FB BE D2 D2 AF E7 3F 3F 3F 3F 24 4F",
+        "rewrite_runs": [
+          "「서, 설마……」",
+          "「들켰어요?」",
+          "    응……?",
+          "    그래"
+        ]
       },
       "parts": [
         "",
@@ -1424,8 +1831,182 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "002-D1": {
+      "japanese": "           警戒レベル2\n         車両2をロックします",
+      "baseline": "           경계 레벨 2\n         2번 칸을 잠급니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TIN_4.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 35 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 35 9B 8E 9C 4E 57 7D 59",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "           경계 레벨 2",
+          "         2번 칸을 잠급니다"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "           警戒レベル2\n         車両2をロックします",
+      "baseline": "           경계 레벨 2\n         2번 칸을 잠급니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TIN_4.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 35 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 35 9B 8E 9C 4E 57 7D 59",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "           경계 레벨 2",
+          "         2번 칸을 잠급니다"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "           警戒レベル2\n         車両2をロックします",
+      "baseline": "           경계 레벨 2\n         2번 칸을 잠급니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TIN_4.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 35 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 35 9B 8E 9C 4E 57 7D 59",
+        "patched_hex": "",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "           경계 레벨 2",
+          "         2번 칸을 잠급니다"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D1": {
+      "japanese": "           警戒レベル3\n         車両3をロックします",
+      "baseline": "           경계 레벨 3\n         3번 칸을 잠급니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TIN_4.DAT",
+        "string_id": 5,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 9B 8E 9C 4E 57 7D 59",
+        "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 9B 8E 9C 4E 57 7D 59",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "           경계 레벨 3",
+          "         3번 칸을 잠급니다"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "           警戒レベル3\n         車両3をロックします",
+      "baseline": "           경계 레벨 3\n         3번 칸을 잠급니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TIN_4.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 9B 8E 9C 4E 57 7D 59",
+        "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 9B 8E 9C 4E 57 7D 59",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "           경계 레벨 3",
+          "         3번 칸을 잠급니다"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "           警戒レベル3\n         車両3をロックします",
+      "baseline": "           경계 레벨 3\n         3번 칸을 잠급니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "TIN_4.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 9B 8E 9C 4E 57 7D 59",
+        "patched_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F FB AF FE 94 8C 06 8A 36 E7 3F 3F 3F 3F 3F 3F 3F 3F 3F FB 52 FB A9 36 9B 8E 9C 4E 57 7D 59",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "           경계 레벨 3",
+          "         3번 칸을 잠급니다"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

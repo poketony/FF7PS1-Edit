@@ -4,7 +4,7 @@
   "rows": {
     "001": {
       "japanese": "「こちらのアトラクションは\n 10GPになります」\n    はらう\n    やっぱりやめた",
-      "baseline": "「이쪽의 어트랙션은\n 10GP 입니다」\n    낸다\n    역시 그만두지",
+      "baseline": "「이 어트랙션의 요금은\n 10GP입니다」\n    낸다\n    역시 그만둔다",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 1,
@@ -14,7 +14,16 @@
           3
         ],
         "japanese_hex": "DD 53 61 87 7B 6A 66 86 4E 56 A2 98 41 E7 3F 34 33 BA C3 75 73 89 7D 59 DE E7 3F 3F 3F 3F 41 87 69 E7 3F 3F 3F 3F 91 9D 2A 89 91 83 5F",
-        "patched_hex": "DD 6C FC 12 7B E4 09 66 FA 6C FB 58 8A E7 3F 34 33 FB 9D C3 E4 FB C2 32 79 DE E7 3F 3F 3F 3F FA 47 79 E7 3F 3F 3F 3F FB 9A B0 E4 24 5C 49 9B"
+        "patched_hex": "DD 6C FC 12 7B E4 09 66 FA 6C FB 58 8A E7 3F 34 33 FB 9D C3 E4 FB C2 32 79 DE E7 3F 3F 3F 3F FA 47 79 E7 3F 3F 3F 3F FB 9A B0 E4 24 5C 49 9B",
+        "rewrite_runs": [
+          "「이 어트랙션의 요금은",
+          " 10GP입니다」",
+          "    낸다",
+          "    역시 그만둔다"
+        ],
+        "preserve_latin": [
+          "GP"
+        ]
       },
       "parts": [
         "",
@@ -30,12 +39,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「お客様は、こちら初めてでございますね?\n まずは、ゲームの内容をそちらで\n お聞きになるのがよいかと思います」",
-      "baseline": "「손님,여긴 처음이시군요?\n 일단 게임의 내용을 저쪽에서\n 들으시는 편이 좋다고 생각합니다」",
+      "baseline": "「손님은, 여기가 처음이시죠?\n 먼저, 저쪽에서 게임 설명을\n 들어 보시는 게 좋을 것 같습니다」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 2,
@@ -45,7 +54,12 @@
           3
         ],
         "japanese_hex": "DD 71 FD 17 FB 22 41 3D 53 61 87 FB 3A 83 65 25 13 15 6D 7D 59 79 AF E7 3F 7D 19 41 3D 10 D0 80 7B FB AD FE 59 9B 5D 61 87 25 E7 3F 71 FC 86 4D 75 73 8B 7B 0B 95 6D 4B 67 FC 8D 6D 7D 59 DE",
-        "patched_hex": "DD FB 5A FA 63 3D 82 FA 30 E4 FC 20 8C 6C B0 23 85 AF E7 3F 90 FA 65 E4 1B FB C1 7B E4 6F FB B1 8B E4 94 FC 12 6E 54 E7 3F 4B 0B B0 31 E4 FC 7B 6C E4 98 79 1E E4 2B 14 FC 8E 32 79 DE"
+        "patched_hex": "DD FB 5A FA 63 3D 82 FA 30 E4 FC 20 8C 6C B0 23 85 AF E7 3F 90 FA 65 E4 1B FB C1 7B E4 6F FB B1 8B E4 94 FC 12 6E 54 E7 3F 4B 0B B0 31 E4 FC 7B 6C E4 98 79 1E E4 2B 14 FC 8E 32 79 DE",
+        "rewrite_runs": [
+          "「손님은, 여기가 처음이시죠?",
+          " 먼저, 저쪽에서 게임 설명을",
+          " 들어 보시는 게 좋을 것 같습니다」"
+        ]
       },
       "parts": [
         "",
@@ -57,12 +71,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「はい、ごあんな〜い」",
-      "baseline": "「네,안내〜입니다」",
+      "baseline": "「네, 안내해 드릴게~요」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 3,
@@ -72,7 +86,63 @@
           3
         ],
         "japanese_hex": "DD 41 6D 3D 13 6B 99 73 D1 6D DE",
-        "patched_hex": "DD AA 3D 8D 6F D1 FB C2 32 79 DE"
+        "patched_hex": "DD AA 3D 8D 6F D1 FB C2 32 79 DE",
+        "rewrite_runs": [
+          "「네, 안내해 드릴게~요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4996,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              140,
+              41
+            ],
+            "after": [
+              152,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4996,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              140,
+              41
+            ],
+            "after": [
+              152,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4996,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              140,
+              41
+            ],
+            "after": [
+              152,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -80,12 +150,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「…………\n お客さん、GPがたりません」",
-      "baseline": "「…………\n 손님,GP가 부족하네요」",
+      "baseline": "「…………\n 손님, GP가 부족하네요」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 5,
@@ -95,7 +165,14 @@
           3
         ],
         "japanese_hex": "DD D2 D2 D2 D2 E7 3F 71 FD 17 55 99 3D BA C3 0B 5F 89 7D 5B 99 DE",
-        "patched_hex": "DD D2 D2 D2 D2 E7 3F FB 5A FA 63 3D FB 9D C3 13 E4 69 FB DC A5 AA 85 DE"
+        "patched_hex": "DD D2 D2 D2 D2 E7 3F FB 5A FA 63 3D FB 9D C3 13 E4 69 FB DC A5 AA 85 DE",
+        "rewrite_runs": [
+          "「…………",
+          " 손님, GP가 부족하네요」"
+        ],
+        "preserve_latin": [
+          "GP"
+        ]
       },
       "parts": [
         "",
@@ -107,12 +184,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「は〜い、このアトラクションの\n ルールを知りたい?\n     ああ\n     興味ない",
-      "baseline": "「네〜에,이 어트랙션의\n 룰을 알고 싶나요?\n     아아\n     흥미없어",
+      "baseline": "「네~에, 이 어트랙션의\n 규칙을 알고 싶어요?\n     그래\n     관심 없어",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 6,
@@ -122,7 +199,13 @@
           3
         ],
         "japanese_hex": "DD 41 D1 6D 3D 53 7B 6A 66 86 4E 56 A2 98 7B E7 3F 8A D0 8A 9B FC 85 89 5F 6D AF E7 3F 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "DD AA D1 6E 3D 6C E4 09 66 FA 6C FB 58 7B E7 3F FA 4A 8B E4 E1 1E E4 FA AF 28 85 AF E7 3F 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD AA D1 6E 3D 6C E4 09 66 FA 6C FB 58 7B E7 3F FA 4A 8B E4 E1 1E E4 FA AF 28 85 AF E7 3F 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「네~에, 이 어트랙션의",
+          " 규칙을 알고 싶어요?",
+          "     그래",
+          "     관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -136,12 +219,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D1-3": {
       "japanese": "「このアトラクション\n 『シューティングコースター』はね」{NEW}\n「ゴーッと走る中にピュンピュンと\n 出てくる物をバンバンと撃って\n ドッカーンとやっつけるの。\n どう、簡単でしょ?」{NEW}\n「あっ撃つのは〇ボタンよ。\n それから〜、画面左についてるバーは\n パワーメーターなの」{NEW}\n「いっぱいの時うつと、ガーンていって\n 少ないときはチョビチョビって\n 弱くなっちゃうの、気をつけてね」{NEW}\n「あとね、お客さんの点数は上位3つまで\n 出口の人が記録しておいてくれるの\n がんばってね♥」",
-      "baseline": "「이 어트랙션\n 『슈팅 코스터』는 말이죠」{NEW}\n「쭈욱 달리는 도중에 쨘하고\n 나오는 것을 팡팡 쏴서\n 퍼벙하고 터트리는 거예요.\n 어때요,간단하죠?」{NEW}\n「앗,공격은 〇버튼이에요.\n 그리고〜,화면왼쪽에 있는 건\n 파워 게이지예요」{NEW}\n「가득 찬 순간,빠앙하고 나가고\n 적을 땐 픽하고\n 약해져버리니,조심하시길」{NEW}\n「그리고 또,손님의 점수는 3위까지\n 출구의 안내원이 기록해주오니\n 열심히 해보시길〜」",
+      "baseline": "「이 어트랙션\n 『슈팅 코스터』는 말이죠」{NEW}\n「쌔앵 달리는 동안 휙휙\n 튀어나오는 걸 탕탕 쏴서\n 펑 하고 터뜨리는 거예요.\n 어때요, 간단하죠?」{NEW}\n「앗, 쏘는 건 〇버튼이에요.\n 그리고~, 화면 왼쪽에 있는 막대가\n 파워 게이지예요」{NEW}\n「가득 찼을 때 쏘면, 빵 하고 나가고\n 적을 때는 찔끔찔끔\n 약해져 버리니까, 조심해요」{NEW}\n「그리고 말이죠, 손님의 점수는 상위3개까지\n 출구 직원이 기록해 줘요\n 힘내요♥」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 7,
@@ -150,7 +233,61 @@
           3
         ],
         "japanese_hex": "DD 53 7B 6A 66 86 4E 56 A2 98 E7 3F B0 56 A0 D0 64 A6 98 0E 52 D0 58 5E D0 B1 41 79 DE E8 DD 12 D0 9C 67 FC 4B 8B FB 9F 75 2B A0 98 2B A0 98 67 E7 3F FA 6F 65 4F 8B FA 73 9B 00 98 00 98 67 FA 2C 9D 65 E7 3F 26 9C 4A D0 98 67 91 9D 63 51 8B 7B 3E E7 3F 27 69 3D FE 25 FA CD 25 57 A3 AF DE E8 DD 6B 9D FA 2C 63 7B 41 F6 08 5E 98 95 3E E7 3F 5D 8D 4B 87 D1 3D FA 2D FA 4A FB C2 75 63 6D 65 8B 00 D0 41 E7 3F 29 96 D0 82 D0 5E D0 73 7B DE E8 DD 6D 9D 2A 6D 7B FA AB 69 63 67 3D 0A D0 98 65 6D 9D 65 E7 3F FC B2 73 6D 67 4D 41 60 A2 02 60 A2 02 9D 65 E7 3F FA 76 4F 73 9D 61 9F 69 7B 3D FA 3A 9B 63 51 65 79 DE E8 DD 6B 67 79 3D 71 FD 17 55 99 7B FA 30 FB 8D 41 FB 2B FA 89 36 63 7D 25 E7 3F FA 6F FC 39 7B FB 91 0B FC 02 FD 92 57 65 71 6D 65 4F 8D 8B 7B E7 3F 0B 99 01 9D 65 79 D9 DE",
-        "patched_hex": "DD 6C E4 09 66 FA 6C FB 58 E7 3F FD C8 FB 6C FC 72 E4 9F 58 D9 FD C9 31 E4 26 6C 99 DE E8 DD FD 9B FB B2 E4 FA 66 88 31 E4 45 FA C4 6E E4 FE 92 A5 1E E7 3F 28 83 31 E4 1F 8B E4 FC 4B FC 4B E4 FD 78 54 E7 3F FC 77 FA 07 A5 1E E4 D9 66 88 31 E4 18 FB A2 85 3E E7 3F 09 4D 85 3D 15 FA 65 A5 99 AF DE E8 DD FB 84 3D FA 1E CA 8A E4 F6 40 FC 6D 6C 6E 85 3E E7 3F 24 88 1E D1 3D AC 59 FB AF FC 12 6E E4 91 31 E4 19 E7 3F 08 FB B7 E4 1B 6C 9B FB A2 85 DE E8 DD 13 FA 7E E4 FC 15 E4 FB 60 15 3D FB 46 FB 85 A5 1E E4 28 13 1E E7 3F 65 8B E4 FE 2D E4 FE 93 A5 1E E7 3F FA 76 01 FB D8 40 88 32 3D C4 FB 73 A5 B0 FA 31 DE E8 DD 24 88 1E E4 FA 8E 3D FB 5A FA 63 7B E4 FB D3 BB 31 E4 36 6A 27 9B E7 3F FC 30 22 7B E4 8D 6F 87 6C E4 71 FA AA 01 9A 83 32 E7 3F FB 9C FB 73 AD E4 01 67 B0 FA 31 D1 DE"
+        "patched_hex": "DD 6C E4 09 66 FA 6C FB 58 E7 3F FD C8 FB 6C FC 72 E4 9F 58 D9 FD C9 31 E4 26 6C 99 DE E8 DD FD 9B FB B2 E4 FA 66 88 31 E4 45 FA C4 6E E4 FE 92 A5 1E E7 3F 28 83 31 E4 1F 8B E4 FC 4B FC 4B E4 FD 78 54 E7 3F FC 77 FA 07 A5 1E E4 D9 66 88 31 E4 18 FB A2 85 3E E7 3F 09 4D 85 3D 15 FA 65 A5 99 AF DE E8 DD FB 84 3D FA 1E CA 8A E4 F6 40 FC 6D 6C 6E 85 3E E7 3F 24 88 1E D1 3D AC 59 FB AF FC 12 6E E4 91 31 E4 19 E7 3F 08 FB B7 E4 1B 6C 9B FB A2 85 DE E8 DD 13 FA 7E E4 FC 15 E4 FB 60 15 3D FB 46 FB 85 A5 1E E4 28 13 1E E7 3F 65 8B E4 FE 2D E4 FE 93 A5 1E E7 3F FA 76 01 FB D8 40 88 32 3D C4 FB 73 A5 B0 FA 31 DE E8 DD 24 88 1E E4 FA 8E 3D FB 5A FA 63 7B E4 FB D3 BB 31 E4 36 6A 27 9B E7 3F FC 30 22 7B E4 8D 6F 87 6C E4 71 FA AA 01 9A 83 32 E7 3F FB 9C FB 73 AD E4 01 67 B0 FA 31 D1 DE",
+        "rewrite_runs": [
+          "「이 어트랙션",
+          " 『슈팅 코스터』는 말이죠」",
+          "「쌔앵 달리는 동안 휙휙",
+          " 튀어나오는 걸 탕탕 쏴서",
+          " 펑 하고 터뜨리는 거예요.",
+          " 어때요, 간단하죠?」",
+          "「앗, 쏘는 건 ",
+          "버튼이에요.",
+          " 그리고~, 화면 왼쪽에 있는 막대가",
+          " 파워 게이지예요」",
+          "「가득 찼을 때 쏘면, 빵 하고 나가고",
+          " 적을 때는 찔끔찔끔",
+          " 약해져 버리니까, 조심해요」",
+          "「그리고 말이죠, 손님의 점수는 상위3개까지",
+          " 출구 직원이 기록해 줘요",
+          " 힘내요♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5172,
+            "id": 1,
+            "before": [
+              35,
+              0,
+              234,
+              73
+            ],
+            "after": [
+              260,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5172,
+            "id": 1,
+            "before": [
+              35,
+              0,
+              234,
+              73
+            ],
+            "after": [
+              260,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -188,12 +325,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "プラットホーム",
-      "baseline": "플랫폼  ",
+      "baseline": "승강장",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 10,
@@ -203,7 +340,10 @@
           3
         ],
         "japanese_hex": "2D 86 9C 66 48 D0 80",
-        "patched_hex": "7D FD 4C FC 81 E4 E4"
+        "patched_hex": "7D FD 4C FC 81 E4 E4",
+        "rewrite_runs": [
+          "승강장"
+        ]
       },
       "parts": [
         "",
@@ -211,12 +351,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "「あなたの得点は\n {RNUM} 点でした」",
-      "baseline": "「당신의 득점은\n {RNUM} 점 입니다」",
+      "baseline": "「손님의 점수는\n {RNUM}점이었습니다」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 13,
@@ -226,7 +366,65 @@
           3
         ],
         "japanese_hex": "DD 6B 73 5F 7B FB DC FA 30 41 E7 3F FE E1 3F FA 30 25 57 5F DE",
-        "patched_hex": "DD 00 77 7B E4 FA 7E FB D3 8A E7 3F FE E1 E4 FB D3 E4 FB C2 32 79 DE"
+        "patched_hex": "DD 00 77 7B E4 FA 7E FB D3 8A E7 3F FE E1 E4 FB D3 E4 FB C2 32 79 DE",
+        "rewrite_runs": [
+          "「손님의 점수는",
+          " ",
+          "점이었습니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1867,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              133,
+              41
+            ],
+            "after": [
+              156,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1867,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              133,
+              41
+            ],
+            "after": [
+              156,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1867,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              133,
+              41
+            ],
+            "after": [
+              156,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -238,12 +436,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "「あなたの得点は\n{RAINBOW}{RNUM}{WHITE} 点です」",
-      "baseline": "「당신의 득점은\n{RAINBOW}{RNUM}{WHITE} 점 입니다」",
+      "baseline": "「손님의 점수는\n{RAINBOW}{RNUM}{WHITE}점입니다」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 14,
@@ -253,7 +451,64 @@
           3
         ],
         "japanese_hex": "DD 6B 73 5F 7B FB DC FA 30 41 E7 FE DB FE E1 FE D9 3F FA 30 25 59 DE",
-        "patched_hex": "DD 00 77 7B E4 FA 7E FB D3 8A E7 FE DB FE E1 FE D9 3F FB D3 E4 FB C2 32 79 DE"
+        "patched_hex": "DD 00 77 7B E4 FA 7E FB D3 8A E7 FE DB FE E1 FE D9 3F FB D3 E4 FB C2 32 79 DE",
+        "rewrite_runs": [
+          "「손님의 점수는",
+          "점입니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1846,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              113,
+              41
+            ],
+            "after": [
+              119,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1846,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              113,
+              41
+            ],
+            "after": [
+              119,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1846,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              113,
+              41
+            ],
+            "after": [
+              119,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -263,12 +518,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「あなたのスコア記録を見ますか?\n    ああ\n    興味ない",
-      "baseline": "「당신의 기록을 봅니까?\n    아아\n    흥미없어",
+      "baseline": "「손님의 점수 기록을 보시겠어요?\n    그래\n    관심 없어",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 15,
@@ -278,7 +533,65 @@
           3
         ],
         "japanese_hex": "DD 6B 73 5F 7B 58 52 6A FC 02 FD 92 9B FB CF 7D 59 4B AF E7 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "DD 00 77 7B E4 71 FA AA 8B E4 FB 34 32 27 AF E7 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD 00 77 7B E4 71 FA AA 8B E4 FB 34 32 27 AF E7 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「손님의 점수 기록을 보시겠어요?",
+          "    그래",
+          "    관심 없어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5247,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              201,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5247,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              201,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5247,
+            "id": 1,
+            "before": [
+              300,
+              0,
+              201,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -290,12 +603,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "ハイスコア {CLOUD}\n{FIXED} 1 {NUM} \n 2 {NUM} \n 3 {NUM} {FIXED}",
-      "baseline": "하이 스코어 {CLOUD}\n{FIXED} 1 {NUM} \n 2 {NUM} \n 3 {NUM} {FIXED}",
+      "baseline": "최고 점수 {CLOUD}\n{FIXED} 1 {NUM} \n 2 {NUM} \n 3 {NUM} {FIXED}",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 17,
@@ -305,7 +618,16 @@
           3
         ],
         "japanese_hex": "40 6C 58 52 6A 3F EA E7 FE E9 3F 34 3F FE DE 3F E7 3F 35 3F FE DE 3F E7 3F 36 3F FE DE 3F FE E9",
-        "patched_hex": "A5 6C E4 58 9F 09 3F EA E7 FE E9 3F 34 3F FE DE 3F E7 3F 35 3F FE DE 3F E7 3F 36 3F FE DE 3F FE E9"
+        "patched_hex": "A5 6C E4 58 9F 09 3F EA E7 FE E9 3F 34 3F FE DE 3F E7 3F 35 3F FE DE 3F E7 3F 36 3F FE DE 3F FE E9",
+        "rewrite_runs": [
+          "최고 점수 ",
+          " 1 ",
+          " ",
+          " 2 ",
+          " ",
+          " 3 ",
+          " "
+        ]
       },
       "parts": [
         "",
@@ -325,7 +647,7 @@
         "{FIXED}"
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
@@ -340,7 +662,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 69 9D D2 DE",
-        "patched_hex": "EA E7 DD FB BC D2 DE"
+        "patched_hex": "EA E7 DD FB BC D2 DE",
+        "rewrite_runs": [
+          "「윽…」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -348,7 +673,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
@@ -363,7 +688,11 @@
           3
         ],
         "japanese_hex": "FB 12 FB 11 67 57 65 E7 B0 34 D4 36 38 FA 35 FA 62 FA CC B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 34 D4 36 38 77 A8 FB 2F FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 34 D4 36 38 77 A8 FB 2F FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "경품으로",
+          "『1/35신라병』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -373,7 +702,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
@@ -388,7 +717,11 @@
           3
         ],
         "japanese_hex": "FB 12 FB 11 67 57 65 E7 B0 FA 32 FA 4E FA 99 58 6C D0 29 D0 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 FC 28 FC 8E 25 E4 58 6A FC 77 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 FC 28 FC 8E 25 E4 58 6A FC 77 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "경품으로",
+          "『초합금 스위퍼』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -398,7 +731,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
@@ -413,7 +746,11 @@
           3
         ],
         "japanese_hex": "FB 12 FB 11 67 57 65 E7 B0 7C 54 80 78 04 8C D0 26 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 5A 6D 80 AA E4 52 DC 6C 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 5A 6D 80 AA E4 52 DC 6C 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "경품으로",
+          "『마사무네 블레이드』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -423,7 +760,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -438,7 +775,11 @@
           3
         ],
         "japanese_hex": "FB 12 FB 11 67 57 65 E7 B0 6A 98 04 8C 86 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 FC 8D 6B FA A1 50 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 FC 8D 6B FA A1 50 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "경품으로",
+          "『엄브렐러』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -448,7 +789,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
@@ -463,7 +804,11 @@
           3
         ],
         "japanese_hex": "FB 12 FB 11 67 57 65 E7 B0 FA 7D FA 1A FA 2D FB 4E B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 FB 20 FC 22 AC FA 2B FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FA 15 FC 85 0B 8E E7 FD C8 FB 20 FC 22 AC FA 2B FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "경품으로",
+          "『방천화극』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -473,12 +818,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "{AERITH}\n「そんな場合じゃない、でしょ!?\n はやく、{CAIT SITH}、追いましょ!」",
-      "baseline": "{AERITH}\n「이럴 때가 아냐,잖아!?\n 얼른,{CAIT SITH},쫓아가자!」",
+      "baseline": "{AERITH}\n「이러고 있을 때가 아니지, 안 그래!?\n 얼른, {CAIT SITH}를 쫓아가자!」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 24,
@@ -488,7 +833,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 99 73 FB 1A FA 4E 17 9F 73 6D 3D 25 57 A3 AE AF E7 3F 41 91 4F 3D F0 3D FC C9 6D 7D 57 A3 AE DE",
-        "patched_hex": "ED E7 DD 6C FA 9C E4 4D 13 E4 7A FB 3A 3D FB C8 7A AE AF E7 3F FB 92 FA B9 3D F0 3D FD 9A 7A 13 92 AE DE"
+        "patched_hex": "ED E7 DD 6C FA 9C E4 4D 13 E4 7A FB 3A 3D FB C8 7A AE AF E7 3F FB 92 FA B9 3D F0 3D FD 9A 7A 13 92 AE DE",
+        "rewrite_runs": [
+          "「이러고 있을 때가 아니지, 안 그래!?",
+          " 얼른, ",
+          "를 쫓아가자!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2803,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              222,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2803,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              222,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2803,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              222,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -500,12 +903,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "{TIFA}\n「ゆっくりしてるヒマは無いわよ。\n はやく{CAIT SITH}を追いましょ!」",
-      "baseline": "{TIFA}\n「느긋이 있을 시간은 없다구.\n 얼른 {CAIT SITH}를 쫓자!」",
+      "baseline": "{TIFA}\n「느긋하게 있을 시간은 없어.\n 얼른 {CAIT SITH}를 쫓아가자!」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 25,
@@ -515,7 +918,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD 93 9D 4F 89 57 65 8B 42 7C 41 FB 1E 6D 97 95 3E E7 3F 41 91 4F F0 9B FC C9 6D 7D 57 A3 AE DE",
-        "patched_hex": "EC E7 DD FA 5D FD 08 6C E4 91 8B E4 B0 15 8A E4 30 79 22 3E E7 3F FB 92 FA B9 E4 F0 0D E4 FD 9A 92 AE DE"
+        "patched_hex": "EC E7 DD FA 5D FD 08 6C E4 91 8B E4 B0 15 8A E4 30 79 22 3E E7 3F FB 92 FA B9 E4 F0 0D E4 FD 9A 92 AE DE",
+        "rewrite_runs": [
+          "「느긋하게 있을 시간은 없어.",
+          " 얼른 ",
+          "를 쫓아가자!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -527,12 +935,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "{YUFFIE}\n「そんな、ゆっくりしてていいのか?\n {CAIT SITH}を追うんじゃないのか?」",
-      "baseline": "{YUFFIE}\n「그렇게 여유부려도 돼?\n {CAIT SITH}를 안 쫓을 거야?」",
+      "baseline": "{YUFFIE}\n「그렇게, 느긋하게 있어도 돼?\n {CAIT SITH}를 쫓아야 하잖아?」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 26,
@@ -542,7 +950,12 @@
           3
         ],
         "japanese_hex": "EF E7 DD 5D 99 73 3D 93 9D 4F 89 57 65 65 6D 6D 7B 4B AF E7 3F F0 9B FC C9 69 99 17 9F 73 6D 7B 4B AF DE",
-        "patched_hex": "EF E7 DD 24 53 1B E4 82 A9 69 70 45 E4 FC 7E AF E7 3F F0 0D E4 8D E4 FD 9A 8B E4 18 7F AF DE"
+        "patched_hex": "EF E7 DD 24 53 1B E4 82 A9 69 70 45 E4 FC 7E AF E7 3F F0 0D E4 8D E4 FD 9A 8B E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「그렇게, 느긋하게 있어도 돼?",
+          " ",
+          "를 쫓아야 하잖아?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -554,12 +967,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "{BARRET}\n「何してんだ!\n はやく{CAIT SITH}を追うぞ」",
-      "baseline": "{BARRET}\n「뭐하는 거야!\n 빨리 {CAIT SITH}를 쫓자고」",
+      "baseline": "{BARRET}\n「뭐 하는 거야!\n 빨리 {CAIT SITH}를 쫓아가자고」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 27,
@@ -569,7 +982,65 @@
           3
         ],
         "japanese_hex": "EB E7 DD FB 27 57 65 99 1F AE E7 3F 41 91 4F F0 9B FC C9 69 1D DE",
-        "patched_hex": "EB E7 DD 61 A5 31 E4 18 7F AE E7 3F FC 6B 88 E4 F0 0D E4 FD 9A 92 1E DE"
+        "patched_hex": "EB E7 DD 61 A5 31 E4 18 7F AE E7 3F FC 6B 88 E4 F0 0D E4 FD 9A 92 1E DE",
+        "rewrite_runs": [
+          "「뭐 하는 거야!",
+          " 빨리 ",
+          "를 쫓아가자고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3095,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              191,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3095,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              191,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3095,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              191,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -581,12 +1052,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007-D2": {
       "japanese": "「このアトラクション\n 『シューティングコースター』はね」{NEW}\n「ゴーッと走る中にピュンピュンと\n 出てくる物をバンバンと撃って\n ドッカーンとやっつけるの。\n どう、簡単でしょ?」{NEW}\n「あっ撃つのは〇ボタンよ。\n それから〜、画面左についてるバーは\n パワーメーターなの」{NEW}\n「いっぱいの時うつと、ガーンていって\n 少ないときはチョビチョビって\n 弱くなっちゃうの、気をつけてね」{NEW}\n「あとね、お客さんの点数は上位3つまで\n 出口の人が記録しておいてくれるの\n がんばってね♥」",
-      "baseline": "「이 어트랙션\n 『슈팅 코스터』는 말이죠」{NEW}\n「쭈욱 달리는 도중에 쨘하고\n 나오는 것을 팡팡 쏴서\n 퍼벙하고 터트리는 거예요.\n 어때요,간단하죠?」{NEW}\n「앗,공격은 〇버튼이에요.\n 그리고〜,화면왼쪽에 있는 건\n 파워 게이지예요」{NEW}\n「가득 찬 순간,빠앙하고 나가고\n 적을 때엔 픽하고\n 약해져버리니,조심하시길」{NEW}\n「그리고 또,손님의 점수는 3위까지\n 출구의 안내원이 기록해주오니\n 열심히 해보시길〜」",
+      "baseline": "「이 어트랙션\n 『슈팅 코스터』는 말이죠」{NEW}\n「쌔앵 달리는 동안 휙휙\n 튀어나오는 걸 탕탕 쏴서\n 펑 하고 터뜨리는 거예요.\n 어때요, 간단하죠?」{NEW}\n「앗, 쏘는 건 〇버튼이에요.\n 그리고~, 화면 왼쪽에 있는 막대가\n 파워 게이지예요」{NEW}\n「가득 찼을 때 쏘면, 빵 하고 나가고\n 적을 때는 찔끔찔끔\n 약해져 버리니까, 조심해요」{NEW}\n「그리고 말이죠, 손님의 점수는 상위3개까지\n 출구 직원이 기록해 줘요\n 힘내요♥」",
       "seed": {
         "field": "JETIN1.DAT",
         "string_id": 7,
@@ -594,7 +1065,44 @@
           2
         ],
         "japanese_hex": "DD 53 7B 6A 66 86 4E 56 A2 98 E7 3F B0 56 A0 D0 64 A6 98 0E 52 D0 58 5E D0 B1 41 79 DE E8 DD 12 D0 9C 67 FC 4B 8B FB 9F 75 2B A0 98 2B A0 98 67 E7 3F FA 6F 65 4F 8B FA 73 9B 00 98 00 98 67 FA 2C 9D 65 E7 3F 26 9C 4A D0 98 67 91 9D 63 51 8B 7B 3E E7 3F 27 69 3D FE 25 FA CD 25 57 A3 AF DE E8 DD 6B 9D FA 2C 63 7B 41 F6 08 5E 98 95 3E E7 3F 5D 8D 4B 87 D1 3D FA 2D FA 4A FB C2 75 63 6D 65 8B 00 D0 41 E7 3F 29 96 D0 82 D0 5E D0 73 7B DE E8 DD 6D 9D 2A 6D 7B FA AB 69 63 67 3D 0A D0 98 65 6D 9D 65 E7 3F FC B2 73 6D 67 4D 41 60 A2 02 60 A2 02 9D 65 E7 3F FA 76 4F 73 9D 61 9F 69 7B 3D FA 3A 9B 63 51 65 79 DE E8 DD 6B 67 79 3D 71 FD 17 55 99 7B FA 30 FB 8D 41 FB 2B FA 89 36 63 7D 25 E7 3F FA 6F FC 39 7B FB 91 0B FC 02 FD 92 57 65 71 6D 65 4F 8D 8B 7B E7 3F 0B 99 01 9D 65 79 D9 DE",
-        "patched_hex": "DD 6C E4 09 66 FA 6C FB 58 E7 3F FD C8 FB 6C FC 72 E4 9F 58 D9 FD C9 31 E4 26 6C 99 DE E8 DD FD 9B FB B2 E4 FA 66 88 31 E4 45 FA C4 6E E4 FE 92 A5 1E E7 3F 28 83 31 E4 1F 8B E4 FC 4B FC 4B E4 FD 78 54 E7 3F FC 77 FA 07 A5 1E E4 D9 66 88 31 E4 18 FB A2 85 3E E7 3F 09 4D 85 3D 15 FA 65 A5 99 AF DE E8 DD FB 84 3D FA 1E CA 8A E4 F6 40 FC 6D 6C 6E 85 3E E7 3F 24 88 1E D1 3D AC 59 FB AF FC 12 6E E4 91 31 E4 19 E7 3F 08 FB B7 E4 1B 6C 9B FB A2 85 DE E8 DD 13 FA 7E E4 FC 15 E4 FB 60 15 3D FB 46 FB 85 A5 1E E4 28 13 1E E7 3F 65 8B E4 4D FB 98 E4 FE 93 A5 1E E7 3F FA 76 01 FB D8 40 88 32 3D C4 FB 73 A5 B0 FA 31 DE E8 DD 24 88 1E E4 FA 8E 3D FB 5A FA 63 7B E4 FB D3 BB 31 E4 36 6A 27 9B E7 3F FC 30 22 7B E4 8D 6F 87 6C E4 71 FA AA 01 9A 83 32 E7 3F FB 9C FB 73 AD E4 01 67 B0 FA 31 D1 DE"
+        "patched_hex": "DD 6C E4 09 66 FA 6C FB 58 E7 3F FD C8 FB 6C FC 72 E4 9F 58 D9 FD C9 31 E4 26 6C 99 DE E8 DD FD 9B FB B2 E4 FA 66 88 31 E4 45 FA C4 6E E4 FE 92 A5 1E E7 3F 28 83 31 E4 1F 8B E4 FC 4B FC 4B E4 FD 78 54 E7 3F FC 77 FA 07 A5 1E E4 D9 66 88 31 E4 18 FB A2 85 3E E7 3F 09 4D 85 3D 15 FA 65 A5 99 AF DE E8 DD FB 84 3D FA 1E CA 8A E4 F6 40 FC 6D 6C 6E 85 3E E7 3F 24 88 1E D1 3D AC 59 FB AF FC 12 6E E4 91 31 E4 19 E7 3F 08 FB B7 E4 1B 6C 9B FB A2 85 DE E8 DD 13 FA 7E E4 FC 15 E4 FB 60 15 3D FB 46 FB 85 A5 1E E4 28 13 1E E7 3F 65 8B E4 4D FB 98 E4 FE 93 A5 1E E7 3F FA 76 01 FB D8 40 88 32 3D C4 FB 73 A5 B0 FA 31 DE E8 DD 24 88 1E E4 FA 8E 3D FB 5A FA 63 7B E4 FB D3 BB 31 E4 36 6A 27 9B E7 3F FC 30 22 7B E4 8D 6F 87 6C E4 71 FA AA 01 9A 83 32 E7 3F FB 9C FB 73 AD E4 01 67 B0 FA 31 D1 DE",
+        "rewrite_runs": [
+          "「이 어트랙션",
+          " 『슈팅 코스터』는 말이죠」",
+          "「쌔앵 달리는 동안 휙휙",
+          " 튀어나오는 걸 탕탕 쏴서",
+          " 펑 하고 터뜨리는 거예요.",
+          " 어때요, 간단하죠?」",
+          "「앗, 쏘는 건 ",
+          "버튼이에요.",
+          " 그리고~, 화면 왼쪽에 있는 막대가",
+          " 파워 게이지예요」",
+          "「가득 찼을 때 쏘면, 빵 하고 나가고",
+          " 적을 때는 찔끔찔끔",
+          " 약해져 버리니까, 조심해요」",
+          "「그리고 말이죠, 손님의 점수는 상위3개까지",
+          " 출구 직원이 기록해 줘요",
+          " 힘내요♥」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5172,
+            "id": 1,
+            "before": [
+              35,
+              0,
+              234,
+              73
+            ],
+            "after": [
+              260,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -632,8 +1140,443 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "000-D1": {
+      "japanese": "「お客さま\n お申しこみは\n こちらでおねがいします」",
+      "baseline": "「손님\n 신청은\n 이쪽에서 해 주세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 71 FD 17 55 7D E7 3F 71 FD 37 57 53 7F 41 E7 3F 53 61 87 25 71 79 0B 6D 57 7D 59 DE",
+        "patched_hex": "DD FB 5A FA 63 3D 77 FC 25 8A E7 3F 6C FC 12 6E 54 E4 69 FC 56 02 FA BF 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「손님",
+          " 신청은",
+          " 이쪽에서 해 주세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5066,
+            "id": 1,
+            "before": [
+              73,
+              0,
+              157,
+              41
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D2": {
+      "japanese": "「お客さま\n お申しこみは\n こちらでおねがいします」",
+      "baseline": "「손님\n 신청은\n 이쪽에서 해 주세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 71 FD 17 55 7D E7 3F 71 FD 37 57 53 7F 41 E7 3F 53 61 87 25 71 79 0B 6D 57 7D 59 DE",
+        "patched_hex": "DD FB 5A FA 63 3D 77 FC 25 8A E7 3F 6C FC 12 6E 54 E4 69 FC 56 02 FA BF 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「손님",
+          " 신청은",
+          " 이쪽에서 해 주세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5066,
+            "id": 1,
+            "before": [
+              73,
+              0,
+              157,
+              41
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "000-D3": {
+      "japanese": "「お客さま\n お申しこみは\n こちらでおねがいします」",
+      "baseline": "「손님\n 신청은\n 이쪽에서 해 주세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 71 FD 17 55 7D E7 3F 71 FD 37 57 53 7F 41 E7 3F 53 61 87 25 71 79 0B 6D 57 7D 59 DE",
+        "patched_hex": "DD FB 5A FA 63 3D 77 FC 25 8A E7 3F 6C FC 12 6E 54 E4 69 FC 56 02 FA BF 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「손님",
+          " 신청은",
+          " 이쪽에서 해 주세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5066,
+            "id": 1,
+            "before": [
+              73,
+              0,
+              157,
+              41
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D1": {
+      "japanese": "「ただいま、故障中でして…」",
+      "baseline": "「지금은, 고장이 나서요…」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 8,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 5F 1F 6D 7D 3D FC A0 FD 8C FB 9F 25 57 65 D2 DE",
+        "patched_hex": "DD FC 9B FB CE 3D BB 88 FA C4 6E E4 91 FC 66 32 79 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「지금은, 고장이 나서요…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D2": {
+      "japanese": "「ただいま、故障中でして…」",
+      "baseline": "「지금은, 고장이 나서요…」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 8,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 5F 1F 6D 7D 3D FC A0 FD 8C FB 9F 25 57 65 D2 DE",
+        "patched_hex": "DD FC 9B FB CE 3D BB 88 FA C4 6E E4 91 FC 66 32 79 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「지금은, 고장이 나서요…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "008-D3": {
+      "japanese": "「ただいま、故障中でして…」",
+      "baseline": "「지금은, 고장이 나서요…」",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 8,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 5F 1F 6D 7D 3D FC A0 FD 8C FB 9F 25 57 65 D2 DE",
+        "patched_hex": "DD FC 9B FB CE 3D BB 88 FA C4 6E E4 91 FC 66 32 79 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「지금은, 고장이 나서요…」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "011-D1": {
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "baseline": " 현재 보유 GP\n {RNUM} GP",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{RNUM}",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP",
+        "GP"
+      ],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 11,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+        "patched_hex": "3F FC 9B FB CE E4 73 A9 E4 FB 9D C3 E7 3F FE E1 3F FB 9D C3",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " 현재 보유 GP",
+          " ",
+          " GP"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "011-D2": {
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "baseline": " 현재 보유 GP\n {RNUM} GP",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{RNUM}",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP",
+        "GP"
+      ],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 11,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+        "patched_hex": "3F FC 9B FB CE E4 73 A9 E4 FB 9D C3 E7 3F FE E1 3F FB 9D C3",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " 현재 보유 GP",
+          " ",
+          " GP"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "011-D3": {
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "baseline": " 현재 보유 GP\n {RNUM} GP",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{RNUM}",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP",
+        "GP"
+      ],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 11,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+        "patched_hex": "3F FC 9B FB CE E4 73 A9 E4 FB 9D C3 E7 3F FE E1 3F FB 9D C3",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " 현재 보유 GP",
+          " ",
+          " GP"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D1": {
+      "japanese": "「3000点以上取ったら\n 景品があります、ガンバッテください」",
+      "baseline": "「3000점 이상 올리시면\n 경품이 있어요, 힘내세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 16,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 36 33 33 33 FA 30 FB 99 FB 2B FB 8F 9D 5F 87 E7 3F FB 12 FB 11 0B 6B 89 7D 59 3D 0A 98 00 9C 64 4F 1F 55 6D DE",
+        "patched_hex": "DD 36 33 33 33 FB D3 6C 0A E4 FB 91 0B 59 E7 3F FA 15 FC 85 6C E4 91 FC 66 32 79 3D FC BB 6F 09 E4 9A 72 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「3000점 이상 올리시면",
+          " 경품이 있어요, 힘내세요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D2": {
+      "japanese": "「3000点以上取ったら\n 景品があります、ガンバッテください」",
+      "baseline": "「3000점 이상 올리시면\n 경품이 있어요, 힘내세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 16,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 36 33 33 33 FA 30 FB 99 FB 2B FB 8F 9D 5F 87 E7 3F FB 12 FB 11 0B 6B 89 7D 59 3D 0A 98 00 9C 64 4F 1F 55 6D DE",
+        "patched_hex": "DD 36 33 33 33 FB D3 6C 0A E4 FB 91 0B 59 E7 3F FA 15 FC 85 6C E4 91 FC 66 32 79 3D FC BB 6F 09 E4 9A 72 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「3000점 이상 올리시면",
+          " 경품이 있어요, 힘내세요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "016-D3": {
+      "japanese": "「3000点以上取ったら\n 景品があります、ガンバッテください」",
+      "baseline": "「3000점 이상 올리시면\n 경품이 있어요, 힘내세요」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JETIN1.DAT",
+        "string_id": 16,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 36 33 33 33 FA 30 FB 99 FB 2B FB 8F 9D 5F 87 E7 3F FB 12 FB 11 0B 6B 89 7D 59 3D 0A 98 00 9C 64 4F 1F 55 6D DE",
+        "patched_hex": "DD 36 33 33 33 FB D3 6C 0A E4 FB 91 0B 59 E7 3F FA 15 FC 85 6C E4 91 FC 66 32 79 3D FC BB 6F 09 E4 9A 72 85 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「3000점 이상 올리시면",
+          " 경품이 있어요, 힘내세요」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

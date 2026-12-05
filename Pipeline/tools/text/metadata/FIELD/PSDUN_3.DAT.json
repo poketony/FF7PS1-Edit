@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "7E 58 88 8A 7C 6C 98",
-        "patched_hex": "62 58 FA BD E4 FA 1F FB 48"
+        "patched_hex": "62 58 FA BD E4 FA 1F FB 48",
+        "rewrite_runs": [
+          "미스릴 광산"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "B0 64 98 66 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 FC 63 66 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 FC 63 66 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『텐트』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "『えんきょりこうげき』のマテリアを手にいれた!",
-      "baseline": "『원거리 공격』마테리아를 손에 넣었다!",
+      "baseline": "『원거리 공격』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "PSDUN_3.DAT",
         "string_id": 3,
@@ -60,7 +66,10 @@
           3
         ],
         "japanese_hex": "B0 6F 99 4D A3 89 53 69 11 4D B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 87 18 88 E4 FA 1E CA FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 87 18 88 E4 FA 1E CA FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『원거리 공격』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -68,7 +77,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
@@ -83,7 +92,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -91,12 +103,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "PSDUN_3.DAT",
         "string_id": 5,
@@ -104,7 +116,30 @@
           1
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1247,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -114,12 +149,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "비로상 마테리아를 가질 H 무음.\n마테리아를 하나 로상 롱서주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "PSDUN_3.DAT",
         "string_id": 5,
@@ -128,7 +163,47 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E"
+        "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 1247,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1247,
+            "id": 0,
+            "before": [
+              62,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -138,7 +213,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

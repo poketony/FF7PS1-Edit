@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "神羅ビル・2階ロビー",
-      "baseline": "신라빌딩ㆍ2층 로비  ",
+      "baseline": "신라 빌딩 · 2층 로비",
       "seed": {
         "field": "BLIN2.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE 35 FB 15 8E 02 D0",
-        "patched_hex": "77 A8 FB 41 FA 84 CE 35 FC 37 E4 8E 43 E4 E4"
+        "patched_hex": "77 A8 FB 41 FA 84 CE 35 FC 37 E4 8E 43 E4 E4",
+        "rewrite_runs": [
+          "신라 빌딩 · 2층 로비"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{AERITH}\n「はやく、ここから\n 逃げなくちゃ……」",
-      "baseline": "{AERITH}\n「빨리,여기서\n 벗어나야……」",
+      "baseline": "{AERITH}\n「빨리 여기서\n 빠져나가야 하는데……」",
       "seed": {
         "field": "BLIN2.DAT",
         "string_id": 1,
@@ -37,7 +40,115 @@
           3
         ],
         "japanese_hex": "ED E7 DD 41 91 4F 3D 53 53 4B 87 E7 3F FB 84 11 73 4F 61 9F D2 D2 DE",
-        "patched_hex": "ED E7 DD FC 6B 88 3D 82 71 54 E7 3F FD 5B 09 28 7F D2 D2 DE"
+        "patched_hex": "ED E7 DD FC 6B 88 3D 82 71 54 E7 3F FD 5B 09 28 7F D2 D2 DE",
+        "rewrite_runs": [
+          "「빨리 여기서",
+          " 빠져나가야 하는데……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2235,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              126,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2235,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              126,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2235,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              126,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2353,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              126,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2353,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              126,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2353,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              126,
+              57
+            ],
+            "after": [
+              164,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -47,7 +158,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

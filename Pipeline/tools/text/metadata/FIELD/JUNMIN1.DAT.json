@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "兵舎",
-      "baseline": "내무반",
+      "baseline": "병영",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA CC FE 6F",
-        "patched_hex": "6F 80 FB 1B"
+        "patched_hex": "6F 80 FB 1B",
+        "rewrite_runs": [
+          "병영"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「ひどいんですよっ!\n 先輩たち起こしてくれないんだもん!」",
-      "baseline": "「너무합니다!\n 선배들이 안깨워줬지 말임다!」",
+      "baseline": "「너무해요!\n 선배들이 깨워 주지도 않았단 말이에요!」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 1,
@@ -37,7 +40,64 @@
           3
         ],
         "japanese_hex": "DD 43 27 6D 99 25 59 95 9D AE E7 3F FB 0B FE 92 5F 61 FC 2E 53 57 65 4F 8D 73 6D 99 1F 85 99 AE DE",
-        "patched_hex": "DD 2D 80 FC 8E 32 79 AE E7 3F FB 50 FB 21 4B 6C E4 8D FA 3D FB B7 FD 8C 9B E4 26 FB C1 79 AE DE"
+        "patched_hex": "DD 2D 80 FC 8E 32 79 AE E7 3F FB 50 FB 21 4B 6C E4 8D FA 3D FB B7 FD 8C 9B E4 26 FB C1 79 AE DE",
+        "rewrite_runs": [
+          "「너무해요!",
+          " 선배들이 깨워 주지도 않았단 말이에요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1302,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              219,
+              41
+            ],
+            "after": [
+              254,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1302,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              219,
+              41
+            ],
+            "after": [
+              254,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1302,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              219,
+              41
+            ],
+            "after": [
+              254,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -47,12 +107,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「ロッカーに入れといた制服も見あたらないし。\n どこかに忘れてきたのかなあ」",
-      "baseline": "「사물함에 넣어뒀던 제복도 안보이고,\n 어디다가 두었더라…」",
+      "baseline": "「로커에 넣어 뒀던 제복도 안 보이고.\n 어딘가에 두고 온 걸까요」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 2,
@@ -62,7 +122,11 @@
           3
         ],
         "japanese_hex": "DD 8E 9C 4A D0 75 FB 0A 8D 67 6D 5F FB 1F FD 75 85 FB CF 6B 5F 87 73 6D 57 3E E7 3F 27 53 4B 75 FC 08 8D 65 4D 5F 7B 4B 73 6B DE",
-        "patched_hex": "DD 6D FB 10 E3 6E E4 FD 2B 09 FD 3C 75 E4 56 FB 30 45 E4 8D 67 6C 1E 3D E7 3F 09 FA 97 79 13 E4 49 81 55 A8 D2 DE"
+        "patched_hex": "DD 6D FB 10 E3 6E E4 FD 2B 09 FD 3C 75 E4 56 FB 30 45 E4 8D 67 6C 1E 3D E7 3F 09 FA 97 79 13 E4 49 81 55 A8 D2 DE",
+        "rewrite_runs": [
+          "「로커에 넣어 뒀던 제복도 안 보이고.",
+          " 어딘가에 두고 온 걸까요」"
+        ]
       },
       "parts": [
         "",
@@ -72,12 +136,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「はっ! もしや、これは…\n イジメというやつでは」",
-      "baseline": "「앗! 설마,이건…\n 새로운 갈굼인가!?」",
+      "baseline": "「앗! 설마, 이게…\n 괴롭힘이라는 건가요」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 3,
@@ -87,7 +151,64 @@
           3
         ],
         "japanese_hex": "DD 41 9D AE 3F 85 57 91 3D 53 8D 41 D2 E7 3F 6C 16 82 67 6D 69 91 63 25 41 DE",
-        "patched_hex": "DD FB 84 AE E4 FB 51 5A 3D 6C 19 D2 E7 3F FB 4B 8E FC AE E4 16 FE 61 8F 13 AE AF DE"
+        "patched_hex": "DD FB 84 AE E4 FB 51 5A 3D 6C 19 D2 E7 3F FB 4B 8E FC AE E4 16 FE 61 8F 13 AE AF DE",
+        "rewrite_runs": [
+          "「앗! 설마, 이게…",
+          " 괴롭힘이라는 건가요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1258,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              145,
+              41
+            ],
+            "after": [
+              152,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1258,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              145,
+              41
+            ],
+            "after": [
+              152,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1258,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              145,
+              41
+            ],
+            "after": [
+              152,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -97,12 +218,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「ああ〜\n ボクの軍隊生活、お先まっくら」",
-      "baseline": "「아아〜\n 내 군생활,앞이 깜깜하구나」",
+      "baseline": "「아아~\n 제 군 생활, 앞날이 캄캄해요」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 4,
@@ -112,7 +233,64 @@
           3
         ],
         "japanese_hex": "DD 6B 6B D1 E7 3F 08 4E 7B FB 43 FB B5 FA 15 FC 3F 3D 71 FB 0B 7D 9D 4F 87 DE",
-        "patched_hex": "DD 7A 7A D1 E7 3F 6F E4 23 2B FC A4 3D FB 86 6C E4 FD 0B FD 0B A5 22 28 DE"
+        "patched_hex": "DD 7A 7A D1 E7 3F 6F E4 23 2B FC A4 3D FB 86 6C E4 FD 0B FD 0B A5 22 28 DE",
+        "rewrite_runs": [
+          "「아아~",
+          " 제 군 생활, 앞날이 캄캄해요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1233,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              193,
+              41
+            ],
+            "after": [
+              195,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1233,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              193,
+              41
+            ],
+            "after": [
+              195,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1233,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              193,
+              41
+            ],
+            "after": [
+              195,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -122,12 +300,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「パレードに遅刻したあの日から\n 毎日毎日、マンツーマンのきそくんれん」{NEW}\n「もういやでありま〜す」",
-      "baseline": "「퍼레이드에 지각한 그날부터\n 매일매일,개인교습과 기초훈련」{NEW}\n「정말 싫지말임다〜」",
+      "baseline": "「퍼레이드에 지각한 그날부터\n 매일매일, 일대일로 기초 훈련을 받습니다」{NEW}\n「이젠 지긋지긋합니~다」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 5,
@@ -137,7 +315,65 @@
           3
         ],
         "japanese_hex": "DD 29 8C D0 26 75 FB 83 FE CF 57 5F 6B 7B FC 30 4B 87 E7 3F FC 8E FC 30 FC 8E FC 30 3D 7C 98 62 D0 7C 98 7B 4D 5D 4F 99 8D 99 DE E8 DD 85 69 6D 91 25 6B 89 7D D1 59 DE",
-        "patched_hex": "DD FC 77 DC 6C 02 6E E4 9B 14 A6 E4 24 FA 42 69 D9 E7 3F B2 90 B2 90 3D FC C0 8F FA 24 FC 66 20 E4 71 FC 28 FE 72 FA A4 DE E8 DD 96 26 E4 FB 72 9B 26 FB C1 79 D1 DE"
+        "patched_hex": "DD FC 77 DC 6C 02 6E E4 9B 14 A6 E4 24 FA 42 69 D9 E7 3F B2 90 B2 90 3D FC C0 8F FA 24 FC 66 20 E4 71 FC 28 FE 72 FA A4 DE E8 DD 96 26 E4 FB 72 9B 26 FB C1 79 D1 DE",
+        "rewrite_runs": [
+          "「퍼레이드에 지각한 그날부터",
+          " 매일매일, 일대일로 기초 훈련을 받습니다」",
+          "「이젠 지긋지긋합니~다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1544,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              223,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1544,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              223,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1544,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              223,
+              41
+            ],
+            "after": [
+              267,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -149,12 +385,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「むっ?\n おまえも物知りじまんか?」{NEW}\n「よしっ!!\n はいってよろしい!!」",
-      "baseline": "「음?\n 너도 박식한 게 자랑인가?」{NEW}\n「으음!!\n 들어와도 좋아!!」",
+      "baseline": "「음?\n 너도 척척박사라는 거냐?」{NEW}\n「좋아!!\n 들어와도 된다!!」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 8,
@@ -164,7 +400,13 @@
           3
         ],
         "japanese_hex": "DD 81 9D AF E7 3F 71 7D 6F 85 FA 73 FC 85 89 17 7D 99 4B AF DE E8 DD 95 57 9D AE AE E7 3F 41 6D 9D 65 95 8F 57 6D AE AE DE",
-        "patched_hex": "DD 8C AF E7 3F 2D 45 E4 FB 19 FB 71 A6 E4 1B E4 92 FA 96 8F 13 AF DE E8 DD 0B 8C AE AE E7 3F 4B 09 84 45 E4 98 7A AE AE DE"
+        "patched_hex": "DD 8C AF E7 3F 2D 45 E4 FB 19 FB 71 A6 E4 1B E4 92 FA 96 8F 13 AF DE E8 DD 0B 8C AE AE E7 3F 4B 09 84 45 E4 98 7A AE AE DE",
+        "rewrite_runs": [
+          "「음?",
+          " 너도 척척박사라는 거냐?」",
+          "「좋아!!",
+          " 들어와도 된다!!」"
+        ]
       },
       "parts": [
         "",
@@ -178,12 +420,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "「むっ?\n おまえは入る資格なし!」",
-      "baseline": "「음?\n 너는 자격이 없다!」",
+      "baseline": "「음?\n 너는 들어올 자격이 없어!」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 10,
@@ -193,7 +435,64 @@
           3
         ],
         "japanese_hex": "DD 81 9D AF E7 3F 71 7D 6F 41 FB 0A 8B FD 9F FD 4C 73 57 AE DE",
-        "patched_hex": "DD 8C AF E7 3F 2D 31 E4 92 CA 6C E4 30 79 AE DE"
+        "patched_hex": "DD 8C AF E7 3F 2D 31 E4 92 CA 6C E4 30 79 AE DE",
+        "rewrite_runs": [
+          "「음?",
+          " 너는 들어올 자격이 없어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1822,
+            "id": 2,
+            "before": [
+              190,
+              8,
+              161,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1822,
+            "id": 2,
+            "before": [
+              190,
+              8,
+              161,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1822,
+            "id": 2,
+            "before": [
+              190,
+              8,
+              161,
+              41
+            ],
+            "after": [
+              178,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -203,12 +502,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「むっ?\n 帰ってきたな、物知りじまん!」{NEW}\n「よしっ!!\n はいってよろしい!!」",
-      "baseline": "「음?\n 다시왔군,박식한 형씨!」{NEW}\n「으음!!\n 들어와도 좋아!!」",
+      "baseline": "「음?\n 돌아왔군, 척척박사!」{NEW}\n「좋아!!\n 들어와도 된다!!」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 11,
@@ -218,7 +517,13 @@
           3
         ],
         "japanese_hex": "DD 81 9D AF E7 3F FC 9C 9D 65 4D 5F 73 3D FA 73 FC 85 89 17 7D 99 AE DE E8 DD 95 57 9D AE AE E7 3F 41 6D 9D 65 95 8F 57 6D AE AE DE",
-        "patched_hex": "DD 8C AF E7 3F 79 B0 FB AB 23 3D FB 19 FB 71 A6 E4 FC 9D FB 7E AE DE E8 DD 0B 8C AE AE E7 3F 4B 09 84 45 E4 98 7A AE AE DE"
+        "patched_hex": "DD 8C AF E7 3F 79 B0 FB AB 23 3D FB 19 FB 71 A6 E4 FC 9D FB 7E AE DE E8 DD 0B 8C AE AE E7 3F 4B 09 84 45 E4 98 7A AE AE DE",
+        "rewrite_runs": [
+          "「음?",
+          " 돌아왔군, 척척박사!」",
+          "「좋아!!",
+          " 들어와도 된다!!」"
+        ]
       },
       "parts": [
         "",
@@ -232,12 +537,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "「なんとなく\n やめられなくなってしまったで\n ありま〜す!!」{NEW}\n「まいったでありま〜す!\n 自分も実戦にでたいでありま〜す!」",
-      "baseline": "「어째선지\n 그만둘 수 없게\n 되어버렸슴다!!」{NEW}\n「곤란하게 되었슴다〜!\n 저도 실전에 나가고 싶지 말임다〜!」",
+      "baseline": "「어쩌다 보니\n 그만둘 수가 없게\n 되어 버렸습니~다!!」{NEW}\n「이거 큰일입니~다!\n 저도 실전에 나가고 싶습니~다!」",
       "seed": {
         "field": "JUNMIN1.DAT",
         "string_id": 12,
@@ -247,7 +552,14 @@
           3
         ],
         "japanese_hex": "DD 73 99 67 73 4F E7 3F 91 83 87 8D 73 4F 73 9D 65 57 7D 9D 5F 25 E7 3F 6B 89 7D D1 59 AE AE DE E8 DD 7D 6D 9D 5F 25 6B 89 7D D1 59 AE E7 3F FA 1F FA 81 85 FA CB FA AE 75 25 5F 6D 25 6B 89 7D D1 59 AE DE",
-        "patched_hex": "DD 09 FC 11 FB 50 9B E7 3F 24 5C FA 79 E4 BB E4 30 1B E7 3F 47 09 40 FA A7 FB 6F 79 AE AE DE E8 DD FA 19 C2 A5 1B E4 47 81 FB 6F 79 D1 AE E7 3F 94 45 E4 78 95 6E E4 28 13 1E E4 FA AF 9B E4 26 FB C1 79 D1 AE DE"
+        "patched_hex": "DD 09 FC 11 FB 50 9B E7 3F 24 5C FA 79 E4 BB E4 30 1B E7 3F 47 09 40 FA A7 FB 6F 79 AE AE DE E8 DD FA 19 C2 A5 1B E4 47 81 FB 6F 79 D1 AE E7 3F 94 45 E4 78 95 6E E4 28 13 1E E4 FA AF 9B E4 26 FB C1 79 D1 AE DE",
+        "rewrite_runs": [
+          "「어쩌다 보니",
+          " 그만둘 수가 없게",
+          " 되어 버렸습니~다!!」",
+          "「이거 큰일입니~다!",
+          " 저도 실전에 나가고 싶습니~다!」"
+        ]
       },
       "parts": [
         "",
@@ -263,8 +575,296 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "006-D1": {
+      "japanese": "「こらっ!!\n じゃますんな!」",
+      "baseline": "「이봐!!\n 방해하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNMIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 87 9D AE AE E7 3F 17 9F 7D 59 99 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F FB 20 01 A5 9B E4 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 방해하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1620,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              109,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D2": {
+      "japanese": "「こらっ!!\n じゃますんな!」",
+      "baseline": "「이봐!!\n 방해하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNMIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 87 9D AE AE E7 3F 17 9F 7D 59 99 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F FB 20 01 A5 9B E4 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 방해하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1620,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              109,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D3": {
+      "japanese": "「こらっ!!\n じゃますんな!」",
+      "baseline": "「이봐!!\n 방해하지 마라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNMIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 87 9D AE AE E7 3F 17 9F 7D 59 99 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F FB 20 01 A5 9B E4 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!!",
+          " 방해하지 마라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1620,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              109,
+              41
+            ],
+            "after": [
+              123,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D1": {
+      "japanese": "「こらっ!\n むだぐちたたくな!」",
+      "baseline": "「이봐!\n 쓸데없는 소리 말아라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNMIN1.DAT",
+        "string_id": 7,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 87 9D AE E7 3F 81 1F 0F 61 5F 5F 4F 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F FB CB FA 68 A5 9B E4 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!",
+          " 쓸데없는 소리 말아라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1659,
+            "id": 0,
+            "before": [
+              190,
+              33,
+              130,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D2": {
+      "japanese": "「こらっ!\n むだぐちたたくな!」",
+      "baseline": "「이봐!\n 쓸데없는 소리 말아라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNMIN1.DAT",
+        "string_id": 7,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 87 9D AE E7 3F 81 1F 0F 61 5F 5F 4F 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F FB CB FA 68 A5 9B E4 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!",
+          " 쓸데없는 소리 말아라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1659,
+            "id": 0,
+            "before": [
+              190,
+              33,
+              130,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "007-D3": {
+      "japanese": "「こらっ!\n むだぐちたたくな!」",
+      "baseline": "「이봐!\n 쓸데없는 소리 말아라!」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "JUNMIN1.DAT",
+        "string_id": 7,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 87 9D AE E7 3F 81 1F 0F 61 5F 5F 4F 73 AE DE",
+        "patched_hex": "DD 6C FE 5B AE AE E7 3F FB CB FA 68 A5 9B E4 5A A8 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「이봐!",
+          " 쓸데없는 소리 말아라!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1659,
+            "id": 0,
+            "before": [
+              190,
+              33,
+              130,
+              41
+            ],
+            "after": [
+              162,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

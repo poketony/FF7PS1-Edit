@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "神羅ビル・階段",
-      "baseline": "신라빌딩ㆍ계단   ",
+      "baseline": "신라 빌딩 · 계단",
       "seed": {
         "field": "BLINST_3.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 02 8A CE FB 15 FC 49",
-        "patched_hex": "77 A8 FB 41 FA 84 CE FA 17 FA 65 E4 E4 E4"
+        "patched_hex": "77 A8 FB 41 FA 84 CE FA 17 FA 65 E4 E4 E4",
+        "rewrite_runs": [
+          "신라 빌딩 · 계단"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{BARRET}\n「や……やっと……\n つい……た……」{NEW}\n「か……階段なんて……\n もう見るのもゴメンだ……」",
-      "baseline": "{BARRET}\n「드……드디어……\n 다왔……다……」{NEW}\n「계……계단따위……\n 꼴도보기……싫어……」",
+      "baseline": "{BARRET}\n「드…… 드디어……\n 다 왔……다……」{NEW}\n「계…… 계단은 이제……\n 꼴도 보기 싫어……」",
       "seed": {
         "field": "BLINST_3.DAT",
         "string_id": 1,
@@ -37,7 +40,13 @@
           3
         ],
         "japanese_hex": "EB E7 DD 91 D2 D2 91 9D 67 D2 D2 E7 3F 63 6D D2 D2 5F D2 D2 DE E8 DD 4B D2 D2 FB 15 FC 49 73 99 65 D2 D2 E7 3F 85 69 FB CF 8B 7B 85 12 82 98 1F D2 D2 DE",
-        "patched_hex": "EB E7 DD 02 D2 D2 02 FA 97 09 D2 D2 E7 3F 79 FB AB D2 D2 79 D2 D2 DE E8 DD FA 17 D2 D2 FA 17 FA 65 FA 85 6A D2 D2 E7 3F FD 12 45 67 71 D2 D2 FB 72 09 D2 D2 DE"
+        "patched_hex": "EB E7 DD 02 D2 D2 02 FA 97 09 D2 D2 E7 3F 79 FB AB D2 D2 79 D2 D2 DE E8 DD FA 17 D2 D2 FA 17 FA 65 FA 85 6A D2 D2 E7 3F FD 12 45 67 71 D2 D2 FB 72 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「드…… 드디어……",
+          " 다 왔……다……」",
+          "「계…… 계단은 이제……",
+          " 꼴도 보기 싫어……」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -51,8 +60,179 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "002-D1": {
+      "japanese": "{TIFA}\n「ハア……ハア……\n さすがにこれは……\n こたえたわ……ね……」{NEW}\n「……でも、これからが本番よね。\n 元気出していかなきゃ……!」",
+      "baseline": "{TIFA}\n「하아…… 하아……\n 이건 아무래도……\n 좀 힘들었……네……」{NEW}\n「……그래도 이제부터가 진짜야.\n 힘을 내야지……!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLINST_3.DAT",
+        "string_id": 2,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "EC E7 DD 40 6A D2 D2 40 6A D2 D2 E7 3F 55 59 0B 75 53 8D 41 D2 D2 E7 3F 53 5F 6F 5F 97 D2 D2 79 D2 D2 DE E8 DD D2 D2 25 85 3D 53 8D 4B 87 0B FB AA FC 05 95 79 3E E7 3F FB D6 FA 3A FA 6F 57 65 6D 4B 73 4D 9F D2 D2 AE DE",
+        "patched_hex": "EC E7 DD A5 7A D2 D2 A5 7A D2 D2 E7 3F FC A2 78 AD D2 D2 E7 3F FB C9 E4 FC 18 7E D2 D2 AA D2 D2 DE E8 DD D2 D2 D2 D2 A5 9B 5C 3D 9B 25 69 D9 7F 3E E7 3F FC BB 3D 6F 92 D2 D2 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하아…… 하아……",
+          " 이건 아무래도……",
+          " 좀 힘들었……네……」",
+          "「……그래도 이제부터가 진짜야.",
+          " 힘을 내야지……!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1407,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              195,
+              73
+            ],
+            "after": [
+              198,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D2": {
+      "japanese": "{TIFA}\n「ハア……ハア……\n さすがにこれは……\n こたえたわ……ね……」{NEW}\n「……でも、これからが本番よね。\n 元気出していかなきゃ……!」",
+      "baseline": "{TIFA}\n「하아…… 하아……\n 이건 아무래도……\n 좀 힘들었……네……」{NEW}\n「……그래도 이제부터가 진짜야.\n 힘을 내야지……!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLINST_3.DAT",
+        "string_id": 2,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "EC E7 DD 40 6A D2 D2 40 6A D2 D2 E7 3F 55 59 0B 75 53 8D 41 D2 D2 E7 3F 53 5F 6F 5F 97 D2 D2 79 D2 D2 DE E8 DD D2 D2 25 85 3D 53 8D 4B 87 0B FB AA FC 05 95 79 3E E7 3F FB D6 FA 3A FA 6F 57 65 6D 4B 73 4D 9F D2 D2 AE DE",
+        "patched_hex": "EC E7 DD A5 7A D2 D2 A5 7A D2 D2 E7 3F FC A2 78 AD D2 D2 E7 3F FB C9 E4 FC 18 7E D2 D2 AA D2 D2 DE E8 DD D2 D2 D2 D2 A5 9B 5C 3D 9B 25 69 D9 7F 3E E7 3F FC BB 3D 6F 92 D2 D2 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하아…… 하아……",
+          " 이건 아무래도……",
+          " 좀 힘들었……네……」",
+          "「……그래도 이제부터가 진짜야.",
+          " 힘을 내야지……!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1407,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              195,
+              73
+            ],
+            "after": [
+              198,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "002-D3": {
+      "japanese": "{TIFA}\n「ハア……ハア……\n さすがにこれは……\n こたえたわ……ね……」{NEW}\n「……でも、これからが本番よね。\n 元気出していかなきゃ……!」",
+      "baseline": "{TIFA}\n「하아…… 하아……\n 이건 아무래도……\n 좀 힘들었……네……」{NEW}\n「……그래도 이제부터가 진짜야.\n 힘을 내야지……!」",
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "BLINST_3.DAT",
+        "string_id": 2,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "EC E7 DD 40 6A D2 D2 40 6A D2 D2 E7 3F 55 59 0B 75 53 8D 41 D2 D2 E7 3F 53 5F 6F 5F 97 D2 D2 79 D2 D2 DE E8 DD D2 D2 25 85 3D 53 8D 4B 87 0B FB AA FC 05 95 79 3E E7 3F FB D6 FA 3A FA 6F 57 65 6D 4B 73 4D 9F D2 D2 AE DE",
+        "patched_hex": "EC E7 DD A5 7A D2 D2 A5 7A D2 D2 E7 3F FC A2 78 AD D2 D2 E7 3F FB C9 E4 FC 18 7E D2 D2 AA D2 D2 DE E8 DD D2 D2 D2 D2 A5 9B 5C 3D 9B 25 69 D9 7F 3E E7 3F FC BB 3D 6F 92 D2 D2 AE DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하아…… 하아……",
+          " 이건 아무래도……",
+          " 좀 힘들었……네……」",
+          "「……그래도 이제부터가 진짜야.",
+          " 힘을 내야지……!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1407,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              195,
+              73
+            ],
+            "after": [
+              198,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

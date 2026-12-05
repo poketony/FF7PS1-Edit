@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "闘技場ロビー",
-      "baseline": "투기장 로비   ",
+      "baseline": "투기장 로비",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 4D FA 02 FB 1A 8E 02 D0",
-        "patched_hex": "FC 6A 71 93 E4 8E 43 E4 E4 E4"
+        "patched_hex": "FC 6A 71 93 E4 8E 43 E4 E4 E4",
+        "rewrite_runs": [
+          "투기장 로비"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「ゴールドソーサーに来たら\n ここの園長ディオ様の\n 数々のコレクションを1度はのぞいて\n いくことをおすすめしますよ」",
-      "baseline": "「골드 소서에 오셨다면\n 여기의 원장 디오님의\n 여러 가지 콜렉션을 한번쯤 보고\n 가는 걸 추천합니다」",
+      "baseline": "「골드 소서에 오셨다면\n 이곳 지배인 디오 님의\n 다양한 컬렉션을 한 번쯤 둘러보고\n 가시길 추천합니다」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 1,
@@ -37,7 +40,66 @@
           3
         ],
         "japanese_hex": "DD 12 D0 8A 26 5C D0 54 D0 75 FC 87 5F 87 E7 3F 53 53 7B FD AE FB C5 24 A6 70 FB 22 7B E7 3F FB 8D FB 74 7B 52 8C 4E 56 A2 98 9B 34 FE 8A 41 7B 1D 6D 65 E7 3F 6D 4F 53 67 9B 71 59 59 83 57 7D 59 95 DE",
-        "patched_hex": "DD FA 1B 02 E4 73 54 6E E4 83 FC 2C 79 59 E7 3F 82 71 7B E4 87 93 E4 FA 97 83 FA 63 7B E7 3F 82 50 E4 13 9B E4 FC 4D FA A0 FB 58 8B E4 A6 B1 FD 9C E4 67 1E E7 3F 13 31 E4 1A E4 FC 2D FC 22 FC 8E 32 79 DE"
+        "patched_hex": "DD FA 1B 02 E4 73 54 6E E4 83 FC 2C 79 59 E7 3F 82 71 7B E4 87 93 E4 FA 97 83 FA 63 7B E7 3F 82 50 E4 13 9B E4 FC 4D FA A0 FB 58 8B E4 A6 B1 FD 9C E4 67 1E E7 3F 13 31 E4 1A E4 FC 2D FC 22 FC 8E 32 79 DE",
+        "rewrite_runs": [
+          "「골드 소서에 오셨다면",
+          " 이곳 지배인 디오 님의",
+          " 다양한 컬렉션을 한 번쯤 둘러보고",
+          " 가시길 추천합니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2716,
+            "id": 1,
+            "before": [
+              50,
+              0,
+              203,
+              73
+            ],
+            "after": [
+              215,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2716,
+            "id": 1,
+            "before": [
+              50,
+              0,
+              203,
+              73
+            ],
+            "after": [
+              215,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2716,
+            "id": 1,
+            "before": [
+              50,
+              0,
+              203,
+              73
+            ],
+            "after": [
+              215,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -51,12 +113,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「ちっ!\n まだ、ポイントが足りねぇか」",
-      "baseline": "「칫!\n 아직,포인트가 부족한 건가」",
+      "baseline": "「칫!\n 아직, 포인트가 모자란 건가」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 2,
@@ -66,7 +128,115 @@
           3
         ],
         "japanese_hex": "DD 61 9D AE E7 3F 7D 1F 3D 31 6C 98 66 0B FB BA 89 79 AB 4B DE",
-        "patched_hex": "DD FD A4 AE E7 3F 7A 9C 3D 48 8F 66 13 E4 69 FB DC A6 E4 19 13 DE"
+        "patched_hex": "DD FD A4 AE E7 3F 7A 9C 3D 48 8F 66 13 E4 69 FB DC A6 E4 19 13 DE",
+        "rewrite_runs": [
+          "「칫!",
+          " 아직, 포인트가 모자란 건가」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4698,
+            "id": 1,
+            "before": [
+              79,
+              30,
+              172,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4698,
+            "id": 1,
+            "before": [
+              79,
+              30,
+              172,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4698,
+            "id": 1,
+            "before": [
+              79,
+              30,
+              172,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4827,
+            "id": 1,
+            "before": [
+              79,
+              30,
+              172,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4827,
+            "id": 1,
+            "before": [
+              79,
+              30,
+              172,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4827,
+            "id": 1,
+            "before": [
+              79,
+              30,
+              172,
+              41
+            ],
+            "after": [
+              191,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -76,7 +246,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
@@ -91,7 +261,10 @@
           3
         ],
         "japanese_hex": "DD 45 81 D2 DE",
-        "patched_hex": "DD FC B3 D2 DE"
+        "patched_hex": "DD FC B3 D2 DE",
+        "rewrite_runs": [
+          "「흠…」"
+        ]
       },
       "parts": [
         "",
@@ -99,12 +272,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「おう、その後の調子はどうだい?」\n    まかせろ\n    ボチボチだな",
-      "baseline": "「오우,그 후론 어때?」\n    내게 맡기라고\n    그럭저럭",
+      "baseline": "「오, 그 후로는 좀 어때?」\n    맡겨 둬\n    그럭저럭이야",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 4,
@@ -114,7 +287,12 @@
           3
         ],
         "japanese_hex": "DD 71 69 3D 5D 7B FA 88 7B FD 05 FB 0D 41 27 69 1F 6D AF DE E7 3F 3F 3F 3F 7D 4B 5B 8F E7 3F 3F 3F 3F 08 60 08 60 1F 73",
-        "patched_hex": "DD 83 68 3D 24 E4 FC A9 FA AB E4 09 4D AF DE E7 3F 3F 3F 3F 6F 1B E4 FA C8 71 A8 1E E7 3F 3F 3F 3F 24 FA 9B 94 FA 9B"
+        "patched_hex": "DD 83 68 3D 24 E4 FC A9 FA AB E4 09 4D AF DE E7 3F 3F 3F 3F 6F 1B E4 FA C8 71 A8 1E E7 3F 3F 3F 3F 24 FA 9B 94 FA 9B",
+        "rewrite_runs": [
+          "「오, 그 후로는 좀 어때?」",
+          "    맡겨 둬",
+          "    그럭저럭이야"
+        ]
       },
       "parts": [
         "",
@@ -126,12 +304,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「ほう、たいしたもんだ」",
-      "baseline": "「호오,꽤나 하는군」",
+      "baseline": "「호오, 제법인데」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 5,
@@ -141,7 +319,10 @@
           3
         ],
         "japanese_hex": "DD 49 69 3D 5F 6D 57 5F 85 99 1F DE",
-        "patched_hex": "DD AB 83 3D FD 15 28 E4 A5 31 23 DE"
+        "patched_hex": "DD AB 83 3D FD 15 28 E4 A5 31 23 DE",
+        "rewrite_runs": [
+          "「호오, 제법인데」"
+        ]
       },
       "parts": [
         "",
@@ -149,12 +330,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「ん? あんた新顔だな?\n なら、おれ様がこの闘技場のことを\n 教えてやろうか?」",
-      "baseline": "「응? 당신 신참이군?\n 그럼,이몸이 이 투기장에 대해\n 가르쳐줄까?」",
+      "baseline": "「응? 처음 보는 얼굴인데?\n 그럼, 이 몸이 이 투기장에 대해\n 가르쳐 줄까?」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 7,
@@ -164,7 +345,12 @@
           3
         ],
         "japanese_hex": "DD 99 AF 3F 6B 99 5F FB A8 FC D0 1F 73 AF E7 3F 73 87 3D 71 8D FB 22 0B 53 7B FA 4D FA 02 FB 1A 7B 53 67 9B E7 3F FC 76 6F 65 91 8F 69 4B AF DE",
-        "patched_hex": "DD FB BE AF E4 00 77 E4 77 FC 18 6C 23 AF E7 3F 24 FB 3F 3D 6C FB 0C 6C E4 6C E4 FC 6A 71 93 6E E4 42 01 E7 3F 13 97 FC 27 FB E5 27 AF DE"
+        "patched_hex": "DD FB BE AF E4 00 77 E4 77 FC 18 6C 23 AF E7 3F 24 FB 3F 3D 6C FB 0C 6C E4 6C E4 FC 6A 71 93 6E E4 42 01 E7 3F 13 97 FC 27 FB E5 27 AF DE",
+        "rewrite_runs": [
+          "「응? 처음 보는 얼굴인데?",
+          " 그럼, 이 몸이 이 투기장에 대해",
+          " 가르쳐 줄까?」"
+        ]
       },
       "parts": [
         "",
@@ -176,12 +362,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "    たのむ\n    興味ないね",
-      "baseline": "    부탁하지\n    흥미없어",
+      "baseline": "    부탁하지\n    관심 없어",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 8,
@@ -191,7 +377,11 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 5F 7B 81 E7 3F 3F 3F 3F FA 9D FB 88 73 6D 79",
-        "patched_hex": "3F 3F 3F 3F 69 FC 56 A5 9B E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "3F 3F 3F 3F 69 FC 56 A5 9B E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "    부탁하지",
+          "    관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -201,12 +391,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "「ここは、戦って戦って戦い抜いて\n バトルポイントをもらい\n そいつで商品をもらう所さ」{NEW}\n「バトルゲーム…、ゲームといっても\n 体を張ったゲームだがな\n これには奥のフロントで\n GPを払って、ゲームに登録すればいい」{NEW}\n「バトルは8戦まで連続で\n 行うことができる。\n もちろん勝ち抜けば勝ち抜くほど\n もらえるバトルポイントは増えていく」{NEW}\n「ただし、途中で敗けた場合\n そのバトルでかせいだポイントは0になる\n 勝った時点で、次のバトルに進むか\n どうかは、あんたの自由ってわけさ」{NEW}\n「それと、バトルにはハンデがつく\n こちらの不利な条件だらけだ」{NEW}\n「ハンデの内容は向こうがきめる\n こっちは、何のハンデを背負うかは\n バトル直前までわからん」{NEW}\n「最後に、バトルポイントは\n 『闘技場』をでると\n 無効になっちまう、気をつけな」{NEW}\n「おっと、それと個人のバトルポイントの\n 所有は65000までだ。\n それ以上は入手できない\n 1回商品に換えることだな」",
-      "baseline": "「여기는,싸우고 싸워서\n 배틀 포인트를 받아\n 그 녀석으로 상품을 받는 곳이야」{NEW}\n「배틀 게임…,게임이라고 해도\n 몸을 사리지 않는 게임이니까\n 등록은 안쪽의 프론트에서\n GP를 지불 후 등록하면 돼」{NEW}\n「배틀은 8전까지 연속으로\n 할 수가 있어.\n 물론 이기면 이길수록\n 받을 수 있는 배틀 포인트는 늘어나지」{NEW}\n「다만,도중에 패할 경우\n 그 배틀에서 모은 포인트는 0.\n 이겼을 때에,다음 배틀을 진행할지\n 말지는,네 마음 대로라는 거야」{NEW}\n「그리고,배틀에는 핸디캡이 붙어.\n 우리만 불리한 조건투성이지」{NEW}\n「핸디캡의 내용은 저쪽이 결정해.\n 우리는,어느 핸디캡을 얻을 지\n 배틀 직전까지 알 수 없어」{NEW}\n「마지막으로,배틀 포인트는\n 『투기장』을 나가면\n 완전히 없어져버리니,조심하라고」{NEW}\n「아,그리고 개인 배틀 포인트의\n 소유는 65000 까지야.\n 그 이상은 입수할 수 없어\n 상품으로 바꿔야 해」",
+      "baseline": "「여기는, 싸우고 싸우고 끝까지 싸워서\n 배틀 포인트를 받아서\n 그걸로 상품을 받는 곳이야」{NEW}\n「배틀 게임…, 게임이라고는 해도\n 몸을 걸고 하는 게임이지\n 안쪽 접수처에서\n GP를 내고, 참가 등록을 하면 돼」{NEW}\n「배틀은 최대 8번까지 연속으로\n 할 수 있어.\n 물론 계속 이겨 나갈수록\n 받는 배틀 포인트도 늘어나지」{NEW}\n「다만, 도중에 패배하면\n 그 배틀에서 번 포인트는 0이 돼\n 이긴 뒤에, 다음 배틀로 나아갈지\n 말지는, 자네 마음이라는 거야」{NEW}\n「그리고, 배틀에는 핸디캡이 붙어\n 이쪽에 불리한 조건투성이지」{NEW}\n「핸디캡의 내용은 저쪽에서 정해\n 이쪽은, 어떤 핸디캡을 짊어질지\n 배틀 직전까지 알 수 없지」{NEW}\n「마지막으로, 배틀 포인트는\n 『투기장』을 나가면\n 무효가 되니, 조심하라고」{NEW}\n「아참, 그리고 개인이 소지할 수 있는 배틀 포인트는\n 65000까지야.\n 그 이상은 얻을 수 없으니\n 한 번 상품으로 바꾸라는 거지」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 10,
@@ -216,7 +406,92 @@
           3
         ],
         "japanese_hex": "DD 53 53 41 3D FA AE 9D 65 FA AE 9D 65 FA AE 6D FA 55 6D 65 E7 3F 00 66 8A 31 6C 98 66 9B 85 87 6D E7 3F 5D 6D 63 25 FB 10 FB 11 9B 85 87 69 FB 1B 55 DE E8 DD 00 66 8A 10 D0 80 D2 3D 10 D0 80 67 6D 9D 65 85 E7 3F FA 4F 9B FC 93 9D 5F 10 D0 80 1F 0B 73 E7 3F 53 8D 75 41 FB 36 7B 44 8E 98 66 25 E7 3F BA C3 9B FE 69 9D 65 3D 10 D0 80 75 FC 45 FD 92 59 8D 01 6D 6D DE E8 DD 00 66 8A 41 3B FA AE 7D 25 FA 8F FA 90 25 E7 3F FA 7E 69 53 67 0B 25 4D 8B 3E E7 3F 85 61 8F 99 FC 31 61 FA 55 51 01 FC 31 61 FA 55 4F 49 27 E7 3F 85 87 6F 8B 00 66 8A 31 6C 98 66 41 FE 36 6F 65 6D 4F DE E8 DD 5F 1F 57 3D FD 46 FB 9F 25 FC 61 51 5F FB 1A FA 4E E7 3F 5D 7B 00 66 8A 25 4B 5B 6D 1F 31 6C 98 66 41 33 75 73 8B E7 3F FC 31 9D 5F FA AB FA 30 25 3D FD 38 7B 00 66 8A 75 FB 2C 81 4B E7 3F 27 69 4B 41 3D 6B 99 5F 7B FA 1F FC 00 9D 65 97 51 55 DE E8 DD 5D 8D 67 3D 00 66 8A 75 41 40 98 24 0B 63 4F E7 3F 53 61 87 7B FB 0C FD 4A 73 FB CA FC 23 1F 87 51 1F DE E8 DD 40 98 24 7B FB AD FE 59 41 FD 33 53 69 0B 4D 83 8B E7 3F 53 9D 61 41 3D FB 27 7B 40 98 24 9B FB E3 FE 2E 69 4B 41 E7 3F 00 66 8A FA 82 FA 83 7D 25 97 4B 87 99 DE E8 DD FB 39 FA 88 75 3D 00 66 8A 31 6C 98 66 41 E7 3F B0 FA 4D FA 02 FB 1A B1 9B 25 8B 67 E7 3F FB 1E FA 94 75 73 9D 61 7D 69 3D FA 3A 9B 63 51 73 DE E8 DD 71 9D 67 3D 5D 8D 67 FE 1F FB 91 7B 00 66 8A 31 6C 98 66 7B E7 3F FB 1B FA BA 41 39 38 33 33 33 7D 25 1F 3E E7 3F 5D 8D FB 99 FB 2B 41 FB 0A FA 72 25 4D 73 6D E7 3F 34 FA 8E FB 10 FB 11 75 FB 14 6F 8B 53 67 1F 73 DE",
-        "patched_hex": "DD 82 71 31 3D FB 76 68 1E E4 FB 76 FB B7 54 E7 3F FB 21 FC 6E E4 48 8F 66 0D E4 FB 1C 7A E7 3F 24 E4 2F 5B 0B 8E E4 0A FC 85 8B E4 FB 1C 31 E4 FA 1D 6C 7F DE E8 DD FB 21 FC 6E E4 1B FB C1 D2 3D 1B FB C1 6C A8 1E E4 01 45 E7 3F FB 0C 8B E4 6D 88 9B E4 7C 31 E4 1B FB C1 6C 32 27 E7 3F FA 81 FA AA 8A E4 8D FC 12 7B E4 A4 FA AB 66 6E 54 E7 3F FB 9D C3 0D E4 9B 2C E4 FC A9 E4 FA 81 FA AA A5 59 E4 FC 7E DE E8 DD FB 21 FC 6E 8A E4 3B 95 27 9B E4 CB 74 0B 8E E7 3F 04 E4 BB 13 E4 91 09 3E E7 3F FB 10 FA AB E4 6C 71 59 E4 6C FA 31 BB FA AA E7 3F FB 1C 8B E4 BB E4 91 31 E4 FB 21 FC 6E E4 48 8F 66 31 E4 FA 5E 09 28 9B DE E8 DD 79 5C 3D 45 FA C4 6E E4 FC 75 04 E4 FA 15 68 E7 3F 24 E4 FB 21 FC 6E 6E 54 E4 5E 8A E4 48 8F 66 31 E4 33 3E E7 3F 6C FC C8 8B E4 4D 6E 3D 79 8C E4 FB 21 FC 6E 8B E4 9D 2E 04 9B E7 3F 26 9B 31 3D AA E4 5A 8C E4 42 8E A8 31 E4 18 7F DE E8 DD 24 88 1E 3D FB 21 FC 6E 6E 31 E4 FC 91 FA 97 FC 43 6C E4 FB 3D 09 3E E7 3F 68 88 5C E4 2C 88 A6 E4 C4 19 FC 6A FA 11 6C 9B DE E8 DD FC 91 FA 97 FC 43 7B E4 6F FB B1 8A E4 94 FC 12 6C E4 FA 13 96 01 3E E7 3F 68 88 31 3D 09 FA 5D E4 FC 91 FA 97 FC 43 8B E4 FB 91 8B E4 9B E7 3F FB 21 FC 6E E4 9C 95 27 9B E4 E1 E4 BB E4 30 09 DE E8 DD 5A 9B FA C2 0B 8E 3D FB 21 FC 6E E4 48 8F 66 31 E7 3F FD C8 FC 6A 71 93 FD C9 8B E4 28 13 59 E7 3F FB A9 95 AD E4 30 09 FB D8 40 88 32 3D C4 FB 73 A5 A8 1E DE E8 DD 7A 3D 24 88 1E E4 FC C0 8F E4 FB 21 FC 6E E4 48 8F 66 7B E7 3F 73 A9 31 E4 39 38 33 33 33 E4 27 9B 7F 3E E7 3F 24 E4 6C 0A 8A E4 FB C2 BB 04 E4 BB E4 30 09 E7 3F 0A FC 85 0B 8E E4 A7 FD 1A 7F E4 01 DE"
+        "patched_hex": "DD 82 71 31 3D FB 76 68 1E E4 FB 76 FB B7 54 E7 3F FB 21 FC 6E E4 48 8F 66 0D E4 FB 1C 7A E7 3F 24 E4 2F 5B 0B 8E E4 0A FC 85 8B E4 FB 1C 31 E4 FA 1D 6C 7F DE E8 DD FB 21 FC 6E E4 1B FB C1 D2 3D 1B FB C1 6C A8 1E E4 01 45 E7 3F FB 0C 8B E4 6D 88 9B E4 7C 31 E4 1B FB C1 6C 32 27 E7 3F FA 81 FA AA 8A E4 8D FC 12 7B E4 A4 FA AB 66 6E 54 E7 3F FB 9D C3 0D E4 9B 2C E4 FC A9 E4 FA 81 FA AA A5 59 E4 FC 7E DE E8 DD FB 21 FC 6E 8A E4 3B 95 27 9B E4 CB 74 0B 8E E7 3F 04 E4 BB 13 E4 91 09 3E E7 3F FB 10 FA AB E4 6C 71 59 E4 6C FA 31 BB FA AA E7 3F FB 1C 8B E4 BB E4 91 31 E4 FB 21 FC 6E E4 48 8F 66 31 E4 FA 5E 09 28 9B DE E8 DD 79 5C 3D 45 FA C4 6E E4 FC 75 04 E4 FA 15 68 E7 3F 24 E4 FB 21 FC 6E 6E 54 E4 5E 8A E4 48 8F 66 31 E4 33 3E E7 3F 6C FC C8 8B E4 4D 6E 3D 79 8C E4 FB 21 FC 6E 8B E4 9D 2E 04 9B E7 3F 26 9B 31 3D AA E4 5A 8C E4 42 8E A8 31 E4 18 7F DE E8 DD 24 88 1E 3D FB 21 FC 6E 6E 31 E4 FC 91 FA 97 FC 43 6C E4 FB 3D 09 3E E7 3F 68 88 5C E4 2C 88 A6 E4 C4 19 FC 6A FA 11 6C 9B DE E8 DD FC 91 FA 97 FC 43 7B E4 6F FB B1 8A E4 94 FC 12 6C E4 FA 13 96 01 3E E7 3F 68 88 31 3D 09 FA 5D E4 FC 91 FA 97 FC 43 8B E4 FB 91 8B E4 9B E7 3F FB 21 FC 6E E4 9C 95 27 9B E4 E1 E4 BB E4 30 09 DE E8 DD 5A 9B FA C2 0B 8E 3D FB 21 FC 6E E4 48 8F 66 31 E7 3F FD C8 FC 6A 71 93 FD C9 8B E4 28 13 59 E7 3F FB A9 95 AD E4 30 09 FB D8 40 88 32 3D C4 FB 73 A5 A8 1E DE E8 DD 7A 3D 24 88 1E E4 FC C0 8F E4 FB 21 FC 6E E4 48 8F 66 7B E7 3F 73 A9 31 E4 39 38 33 33 33 E4 27 9B 7F 3E E7 3F 24 E4 6C 0A 8A E4 FB C2 BB 04 E4 BB E4 30 09 E7 3F 0A FC 85 0B 8E E4 A7 FD 1A 7F E4 01 DE",
+        "rewrite_runs": [
+          "「여기는, 싸우고 싸우고 끝까지 싸워서",
+          " 배틀 포인트를 받아서",
+          " 그걸로 상품을 받는 곳이야」",
+          "「배틀 게임…, 게임이라고는 해도",
+          " 몸을 걸고 하는 게임이지",
+          " 안쪽 접수처에서",
+          " GP를 내고, 참가 등록을 하면 돼」",
+          "「배틀은 최대 8번까지 연속으로",
+          " 할 수 있어.",
+          " 물론 계속 이겨 나갈수록",
+          " 받는 배틀 포인트도 늘어나지」",
+          "「다만, 도중에 패배하면",
+          " 그 배틀에서 번 포인트는 0이 돼",
+          " 이긴 뒤에, 다음 배틀로 나아갈지",
+          " 말지는, 자네 마음이라는 거야」",
+          "「그리고, 배틀에는 핸디캡이 붙어",
+          " 이쪽에 불리한 조건투성이지」",
+          "「핸디캡의 내용은 저쪽에서 정해",
+          " 이쪽은, 어떤 핸디캡을 짊어질지",
+          " 배틀 직전까지 알 수 없지」",
+          "「마지막으로, 배틀 포인트는",
+          " 『투기장』을 나가면",
+          " 무효가 되니, 조심하라고」",
+          "「아참, 그리고 개인이 소지할 수 있는 배틀 포인트는",
+          " 65000까지야.",
+          " 그 이상은 얻을 수 없으니",
+          " 한 번 상품으로 바꾸라는 거지」"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4759,
+            "id": 1,
+            "before": [
+              50,
+              10,
+              240,
+              73
+            ],
+            "after": [
+              301,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4759,
+            "id": 1,
+            "before": [
+              50,
+              10,
+              240,
+              73
+            ],
+            "after": [
+              301,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4759,
+            "id": 1,
+            "before": [
+              50,
+              10,
+              240,
+              73
+            ],
+            "after": [
+              301,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -278,12 +553,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「お客様、そちらはバトルゲームへ\n 登録をすませた、チャレンジャーが\n 入るところです。\n 登録をこちらですませてください」",
-      "baseline": "「손님,그쪽은 배틀 게임에\n 등록을 끝낸,도전자가\n 들어가는 곳입니다.\n 등록은 여기서 하시길 바랍니다」",
+      "baseline": "「손님, 그쪽은 배틀 게임에\n 등록을 마친, 도전자분들이\n 들어가는 곳입니다.\n 여기서 등록을 마쳐 주세요」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 11,
@@ -293,7 +568,13 @@
           3
         ],
         "japanese_hex": "DD 71 FD 17 FB 22 3D 5D 61 87 41 00 66 8A 10 D0 80 47 E7 3F FC 45 FD 92 9B 59 7D 5B 5F 3D 60 9E 8C 98 16 9E D0 0B E7 3F FB 0A 8B 67 53 8F 25 59 3E E7 3F FC 45 FD 92 9B 53 61 87 25 59 7D 5B 65 4F 1F 55 6D DE",
-        "patched_hex": "DD FB 5A FA 63 3D 24 FC 12 8A E4 FB 21 FC 6E E4 1B FB C1 6E E7 3F FA 81 FA AA 8B E4 FA 3F FA 47 3D 45 95 92 13 E7 3F 4B 09 13 31 E4 FA 1D FB C2 32 79 3E E7 3F FA 81 FA AA 8A E4 82 71 54 E4 A5 B0 FA 31 E4 A7 FA 94 32 79 DE"
+        "patched_hex": "DD FB 5A FA 63 3D 24 FC 12 8A E4 FB 21 FC 6E E4 1B FB C1 6E E7 3F FA 81 FA AA 8B E4 FA 3F FA 47 3D 45 95 92 13 E7 3F 4B 09 13 31 E4 FA 1D FB C2 32 79 3E E7 3F FA 81 FA AA 8A E4 82 71 54 E4 A5 B0 FA 31 E4 A7 FA 94 32 79 DE",
+        "rewrite_runs": [
+          "「손님, 그쪽은 배틀 게임에",
+          " 등록을 마친, 도전자분들이",
+          " 들어가는 곳입니다.",
+          " 여기서 등록을 마쳐 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -307,12 +588,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "「あっ、そっちはゲームに登録した人が\n 入るところだから、まだしてない\n あなたは、入れないわけ。\n こっちで登録してからにして」",
-      "baseline": "「아,그쪽은 게임에 등록한 사람이\n 들어가는 곳이니까,아직 하지 않은\n 당신은,들어갈 수 없어.\n 여기서 등록하고 들어가세요」",
+      "baseline": "「아, 그쪽은 게임에 등록한 사람이\n 들어가는 곳이니까, 아직 등록하지 않은\n 당신은, 들어갈 수 없어.\n 이쪽에서 등록부터 해 줘」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 12,
@@ -322,7 +603,66 @@
           3
         ],
         "japanese_hex": "DD 6B 9D 3D 5D 9D 61 41 10 D0 80 75 FC 45 FD 92 57 5F FB 91 0B E7 3F FB 0A 8B 67 53 8F 1F 4B 87 3D 7D 1F 57 65 73 6D E7 3F 6B 73 5F 41 3D FB 0A 8D 73 6D 97 51 3E E7 3F 53 9D 61 25 FC 45 FD 92 57 65 4B 87 75 57 65 DE",
-        "patched_hex": "DD 7A 3D 24 FC 12 8A E4 1B FB C1 6E E4 FA 81 FA AA A6 E4 6D A1 6C E7 3F 4B 09 13 31 E4 FA 1D 6C 32 27 3D 7A 9C E4 A5 9B E4 7C 8A E7 3F 00 77 8A 3D 4B 09 16 E4 BB E4 30 09 3E E7 3F 82 71 54 E4 FA 81 FA AA A5 1E E4 4B 09 13 72 85 DE"
+        "patched_hex": "DD 7A 3D 24 FC 12 8A E4 1B FB C1 6E E4 FA 81 FA AA A6 E4 6D A1 6C E7 3F 4B 09 13 31 E4 FA 1D 6C 32 27 3D 7A 9C E4 A5 9B E4 7C 8A E7 3F 00 77 8A 3D 4B 09 16 E4 BB E4 30 09 3E E7 3F 82 71 54 E4 FA 81 FA AA A5 1E E4 4B 09 13 72 85 DE",
+        "rewrite_runs": [
+          "「아, 그쪽은 게임에 등록한 사람이",
+          " 들어가는 곳이니까, 아직 등록하지 않은",
+          " 당신은, 들어갈 수 없어.",
+          " 이쪽에서 등록부터 해 줘」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3931,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              210,
+              73
+            ],
+            "after": [
+              246,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3931,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              210,
+              73
+            ],
+            "after": [
+              246,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3931,
+            "id": 1,
+            "before": [
+              0,
+              20,
+              210,
+              73
+            ],
+            "after": [
+              246,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -336,12 +676,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "『ようこそ、あなたのバトルポイントは\n {RNUM} ポイントです』",
-      "baseline": "『어서오세요,당신의 배틀 포인트는\n {RNUM} 포인트입니다』",
+      "baseline": "『어서 오세요, 손님의 배틀 포인트는\n {RNUM} 포인트입니다』",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 14,
@@ -351,7 +691,12 @@
           3
         ],
         "japanese_hex": "B0 95 69 53 5D 3D 6B 73 5F 7B 00 66 8A 31 6C 98 66 41 E7 3F FE E1 3F 31 6C 98 66 25 59 B1",
-        "patched_hex": "FD C8 09 54 83 72 85 3D 00 77 7B E4 FB 21 FC 6E E4 48 8F 66 31 E7 3F FE E1 3F 48 8F 66 FB C2 32 79 FD C9"
+        "patched_hex": "FD C8 09 54 83 72 85 3D 00 77 7B E4 FB 21 FC 6E E4 48 8F 66 31 E7 3F FE E1 3F 48 8F 66 FB C2 32 79 FD C9",
+        "rewrite_runs": [
+          "『어서 오세요, 손님의 배틀 포인트는",
+          " ",
+          " 포인트입니다』"
+        ]
       },
       "parts": [
         "",
@@ -363,12 +708,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "『商品と交換いたしますか?』\n    ああ\n    やめておく",
-      "baseline": "『상품과 교환합니까?』\n    아아\n    그만둔다",
+      "baseline": "『상품으로 교환하시겠습니까?』\n    그래\n    그만둔다",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 15,
@@ -378,7 +723,65 @@
           3
         ],
         "japanese_hex": "B0 FB 10 FB 11 67 FB 13 FB 14 6D 5F 57 7D 59 4B AF B1 E7 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 91 83 65 71 4F",
-        "patched_hex": "FD C8 0A FC 85 20 E4 FA 24 FC A3 FC 8E 32 27 AF FD C9 E7 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 24 5C FA 78 79"
+        "patched_hex": "FD C8 0A FC 85 20 E4 FA 24 FC A3 FC 8E 32 27 AF FD C9 E7 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 24 5C FA 78 79",
+        "rewrite_runs": [
+          "『상품으로 교환하시겠습니까?』",
+          "    그래",
+          "    그만둔다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5550,
+            "id": 1,
+            "before": [
+              62,
+              20,
+              180,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5550,
+            "id": 1,
+            "before": [
+              62,
+              20,
+              180,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5550,
+            "id": 1,
+            "before": [
+              62,
+              20,
+              180,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -390,12 +793,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "『ありがとうございました\n バトルポイントは闘技場内より\n 外に出ますと無効となりますので\n ご注意ください』",
-      "baseline": "『감사합니다\n 배틀 포인트는 투기장에서\n 밖으로 나가면 없어지니\n 주의해주십시오』",
+      "baseline": "『감사합니다\n 배틀 포인트는 투기장\n 밖으로 나가시면 무효가 되니\n 주의해 주세요』",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 16,
@@ -405,7 +808,13 @@
           3
         ],
         "japanese_hex": "B0 6B 89 0B 67 69 13 15 6D 7D 57 5F E7 3F 00 66 8A 31 6C 98 66 41 FA 4D FA 02 FB 1A FB AD 95 89 E7 3F FB 9A 75 FA 6F 7D 59 67 FB 1E FA 94 67 73 89 7D 59 7B 25 E7 3F 13 FD 55 FC 81 4F 1F 55 6D B1",
-        "patched_hex": "FD C8 FA 01 6D FC 8E 32 79 E7 3F FB 21 FC 6E E4 48 8F 66 31 E4 FC 6A 71 93 6E 54 E7 3F FB 1A 0B 8E E4 28 13 59 E4 30 09 9B 32 E7 3F 9A 7B 01 9A FB 74 B0 83 FD C9"
+        "patched_hex": "FD C8 FA 01 6D FC 8E 32 79 E7 3F FB 21 FC 6E E4 48 8F 66 31 E4 FC 6A 71 93 6E 54 E7 3F FB 1A 0B 8E E4 28 13 59 E4 30 09 9B 32 E7 3F 9A 7B 01 9A FB 74 B0 83 FD C9",
+        "rewrite_runs": [
+          "『감사합니다",
+          " 배틀 포인트는 투기장",
+          " 밖으로 나가시면 무효가 되니",
+          " 주의해 주세요』"
+        ]
       },
       "parts": [
         "",
@@ -419,12 +828,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "「やっぱり、あそこで\n やめておけばなぁ\n ヤメ時がむずかしいんだ…」",
-      "baseline": "「역시,저기에서\n 그만둬야겠는데\n 타이밍이 어렵구만…」",
+      "baseline": "「역시, 거기서\n 그만뒀어야 했는데\n 그만둘 때를 알기가 어렵단 말이야…」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 17,
@@ -434,7 +843,65 @@
           3
         ],
         "japanese_hex": "DD 91 9D 2A 89 3D 6B 5D 53 25 E7 3F 91 83 65 71 51 01 73 A5 E7 3F 90 82 FA AB 0B 81 19 4B 57 6D 99 1F D2 DE",
-        "patched_hex": "DD FB 9A B0 3D 94 71 6E 54 E7 3F 24 5C FA 7B 7F 1D 31 44 E7 3F A2 6C FB 18 6C E4 09 FA A6 22 5C D2 DE"
+        "patched_hex": "DD FB 9A B0 3D 94 71 6E 54 E7 3F 24 5C FA 7B 7F 1D 31 44 E7 3F A2 6C FB 18 6C E4 09 FA A6 22 5C D2 DE",
+        "rewrite_runs": [
+          "「역시, 거기서",
+          " 그만뒀어야 했는데",
+          " 그만둘 때를 알기가 어렵단 말이야…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5222,
+            "id": 1,
+            "before": [
+              65,
+              30,
+              174,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5222,
+            "id": 1,
+            "before": [
+              65,
+              30,
+              174,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5222,
+            "id": 1,
+            "before": [
+              65,
+              30,
+              174,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -446,12 +913,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「もうチョットいけたかなぁ\n ヤメ時がむずかしいんだ…」",
-      "baseline": "「아주 조금 됐을려나\n 타이밍이 어렵구만…」",
+      "baseline": "「조금 더 할 수 있었으려나\n 그만둘 때를 알기가 어렵단 말이야…」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 18,
@@ -461,7 +928,64 @@
           3
         ],
         "japanese_hex": "DD 85 69 60 A2 9C 66 6D 51 5F 4B 73 A5 E7 3F 90 82 FA AB 0B 81 19 4B 57 6D 99 1F D2 DE",
-        "patched_hex": "DD 7A 9A E4 C4 25 E4 FA 75 8B 70 28 E7 3F A2 6C FB 18 6C E4 09 FA A6 22 5C D2 DE"
+        "patched_hex": "DD 7A 9A E4 C4 25 E4 FA 75 8B 70 28 E7 3F A2 6C FB 18 6C E4 09 FA A6 22 5C D2 DE",
+        "rewrite_runs": [
+          "「조금 더 할 수 있었으려나",
+          " 그만둘 때를 알기가 어렵단 말이야…」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5237,
+            "id": 1,
+            "before": [
+              65,
+              30,
+              174,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5237,
+            "id": 1,
+            "before": [
+              65,
+              30,
+              174,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5237,
+            "id": 1,
+            "before": [
+              65,
+              30,
+              174,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -471,12 +995,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "「さ〜て、アタシもそろそろ\n また戦うかな」",
-      "baseline": "「자아〜,나도 슬슬\n 또 싸워볼까」",
+      "baseline": "「자~, 나도 슬슬\n 다시 싸워 볼까」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 19,
@@ -486,7 +1010,11 @@
           3
         ],
         "japanese_hex": "DD 55 D1 65 3D 6A 5E 56 85 5D 8F 5D 8F E7 3F 7D 5F FA AE 69 4B 73 DE",
-        "patched_hex": "DD 92 7A D1 3D 28 45 E4 BF BF E7 3F FA 8E E4 FB 76 FB B7 FB 32 27 DE"
+        "patched_hex": "DD 92 7A D1 3D 28 45 E4 BF BF E7 3F FA 8E E4 FB 76 FB B7 FB 32 27 DE",
+        "rewrite_runs": [
+          "「자~, 나도 슬슬",
+          " 다시 싸워 볼까」"
+        ]
       },
       "parts": [
         "",
@@ -496,12 +1024,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "「今度は、負けないわ」",
-      "baseline": "「이번엔,지지않을 테다」",
+      "baseline": "「이번에는, 지지 않겠어」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 20,
@@ -511,7 +1039,63 @@
           3
         ],
         "japanese_hex": "DD FB 92 FE 8A 41 3D FE 2E 51 73 6D 97 DE",
-        "patched_hex": "DD 6C B1 FB 98 3D 9B 9B 7C 8B E4 A3 79 DE"
+        "patched_hex": "DD 6C B1 FB 98 3D 9B 9B 7C 8B E4 A3 79 DE",
+        "rewrite_runs": [
+          "「이번에는, 지지 않겠어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5437,
+            "id": 1,
+            "before": [
+              81,
+              30,
+              142,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5437,
+            "id": 1,
+            "before": [
+              81,
+              30,
+              142,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5437,
+            "id": 1,
+            "before": [
+              81,
+              30,
+              142,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -519,12 +1103,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "「メテオなんて、アタシのこのケリで\n ガツーン……、というわけには\n いかないか?」",
-      "baseline": "「메테오따위,나의 이 주먹으로\n 콰광……,이란 건 불가능\n 하겠지?」",
+      "baseline": "「메테오쯤은, 내 이 발차기로\n 콰앙……, 하고 끝낼 수는\n 없겠지?」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 21,
@@ -534,7 +1118,12 @@
           3
         ],
         "japanese_hex": "DD 82 64 70 73 99 65 3D 6A 5E 56 7B 53 7B 50 88 25 E7 3F 0A 62 D0 98 D2 D2 3D 67 6D 69 97 51 75 41 E7 3F 6D 4B 73 6D 4B AF DE",
-        "patched_hex": "DD 5D A3 83 FA 85 6A 3D 28 7B E4 6C E4 9A FA CF 0B 8E E7 3F FE 25 FA 1F D2 D2 3D 6C C2 E4 19 E4 2C 13 FA 5F E7 3F A5 1D 9B AF DE"
+        "patched_hex": "DD 5D A3 83 FA 85 6A 3D 28 7B E4 6C E4 9A FA CF 0B 8E E7 3F FE 25 FA 1F D2 D2 3D 6C C2 E4 19 E4 2C 13 FA 5F E7 3F A5 1D 9B AF DE",
+        "rewrite_runs": [
+          "「메테오쯤은, 내 이 발차기로",
+          " 콰앙……, 하고 끝낼 수는",
+          " 없겠지?」"
+        ]
       },
       "parts": [
         "",
@@ -546,12 +1135,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "「ねぇ、知ってる?\n なんかスゴイ事があったらしいわね」{NEW}\n「神羅兵と一緒にここのスタッフまで\n 撃たれたって聞いたわ」{NEW}\n「けど、撃たれた神羅兵は即死だった\n らしいけど、スタッフは2人とも\n ケガだけですんだって話よ」",
-      "baseline": "「저기,알고 있어?\n 뭔가 엄청난 일이 있었던 것 같아」{NEW}\n「신라병과 함께 여기 스탭까지\n 총에 맞았다고 들었어」{NEW}\n「근데,총에 맞은 신라병은 \n 즉사했지만,스탭 2명은\n 상처만 입었다는 거야」",
+      "baseline": "「있지, 알고 있어?\n 뭔가 엄청난 일이 있었나 봐」{NEW}\n「신라병뿐 아니라 이곳 직원들까지\n 총에 맞았다고 들었어」{NEW}\n「그런데, 총에 맞은 신라병은 즉사한\n 모양이지만, 직원들은 둘 다\n 다치기만 하고 끝났다는 얘기야」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 22,
@@ -561,7 +1150,16 @@
           3
         ],
         "japanese_hex": "DD 79 AB 3D FC 85 9D 65 8B AF E7 3F 73 99 4B 58 12 6C FB 2D 0B 6B 9D 5F 87 57 6D 97 79 DE E8 DD FA 35 FA 62 FA CC 67 FA 5D FE 8E 75 53 53 7B 58 5E 9C 44 7D 25 E7 3F FA 2C 5F 8D 5F 9D 65 FC 86 6D 5F 97 DE E8 DD 51 27 3D FA 2C 5F 8D 5F FA 35 FA 62 FA CC 41 FA 93 FA 26 1F 9D 5F E7 3F 87 57 6D 51 27 3D 58 5E 9C 44 41 35 FB 91 67 85 E7 3F 50 0A 1F 51 25 59 99 1F 9D 65 FC 9B 95 DE",
-        "patched_hex": "DD 94 71 3D E1 1E E4 91 09 AF E7 3F FB 11 13 E4 FC 8D FC 25 29 E4 90 6C E4 91 81 75 E4 1F E4 17 7A DE E8 DD 77 A8 FB 2F 20 E4 E3 FA 37 E4 82 71 E4 58 FE 12 27 9B E7 3F FC 2A 6E E4 FA C7 7E 79 1E E4 4B 81 09 DE E8 DD FA 2C 44 3D FC 2A 6E E4 FA C7 8A E4 77 A8 FB 2F 8A E4 E7 3F FC 06 6D 0E 9B 5C 3D 58 FE 12 E4 35 FB 08 8A E7 3F 0A FC 20 5C E4 FB C2 81 79 31 E4 18 7F DE"
+        "patched_hex": "DD 94 71 3D E1 1E E4 91 09 AF E7 3F FB 11 13 E4 FC 8D FC 25 29 E4 90 6C E4 91 81 75 E4 1F E4 17 7A DE E8 DD 77 A8 FB 2F 20 E4 E3 FA 37 E4 82 71 E4 58 FE 12 27 9B E7 3F FC 2A 6E E4 FA C7 7E 79 1E E4 4B 81 09 DE E8 DD FA 2C 44 3D FC 2A 6E E4 FA C7 8A E4 77 A8 FB 2F 8A E4 E7 3F FC 06 6D 0E 9B 5C 3D 58 FE 12 E4 35 FB 08 8A E7 3F 0A FC 20 5C E4 FB C2 81 79 31 E4 18 7F DE",
+        "rewrite_runs": [
+          "「있지, 알고 있어?",
+          " 뭔가 엄청난 일이 있었나 봐」",
+          "「신라병뿐 아니라 이곳 직원들까지",
+          " 총에 맞았다고 들었어」",
+          "「그런데, 총에 맞은 신라병은 즉사한",
+          " 모양이지만, 직원들은 둘 다",
+          " 다치기만 하고 끝났다는 얘기야」"
+        ]
       },
       "parts": [
         "",
@@ -581,12 +1179,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "「そこの2人、カケオチしちゃったのよ\n 『最後の時を君と〜』とか\n なんとか言っちゃってさ\n まいっちゃうわね」{NEW}\n「ま、私にはそんな人いないし\n こうなったら、なるようにしか\n ならないでしょ」{NEW}\n「ってわけで私は働いてるわけ。\n あっ、ゴメンなさいグチっちゃって」",
-      "baseline": "「그 2명,눈이 맞아버려선\n 『마지막을 당신과 함께』라든지\n 뭐라던가 말하고선 말야\n 곤란하네 정말」{NEW}\n「뭐,내겐 그런 사람도 없고\n 그렇다면,되게끔 바라는 것도 \n 요원한 일이겠네요」{NEW}\n「란 이유로 나는 일하고 있다는 거.\n 앗,죄송합니다,불평해서리」",
+      "baseline": "「저기 있던 두 사람, 눈이 맞아 도망가 버렸어\n 『마지막 순간을 그대와~』라느니\n 뭐라느니 해 가면서 말이야\n 정말 못 말린다니까」{NEW}\n「뭐, 나한테는 그런 사람도 없고\n 이렇게 된 이상, 될 대로 될 수밖에\n 없잖아」{NEW}\n「그래서 나는 이렇게 일하고 있는 거야.\n 아, 미안해 투정을 부렸네」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 23,
@@ -596,7 +1194,71 @@
           3
         ],
         "japanese_hex": "DD 5D 53 7B 35 FB 91 3D 4A 50 70 60 57 61 9F 9D 5F 7B 95 E7 3F B0 FB 39 FA 88 7B FA AB 9B FB AB 67 D1 B1 67 4B E7 3F 73 99 67 4B FC 58 9D 61 9F 9D 65 55 E7 3F 7D 6D 9D 61 9F 69 97 79 DE E8 DD 7D 3D FC B5 75 41 5D 99 73 FB 91 6D 73 6D 57 E7 3F 53 69 73 9D 5F 87 3D 73 8B 95 69 75 57 4B E7 3F 73 87 73 6D 25 57 A3 DE E8 DD 9D 65 97 51 25 FC B5 41 FD B7 6D 65 8B 97 51 3E E7 3F 6B 9D 3D 12 82 98 73 55 6D 0E 60 9D 61 9F 9D 65 DE",
-        "patched_hex": "DD 24 E4 35 FB 08 3D FA 59 6C E4 FA C7 7A 40 70 FB 50 E7 3F FD C8 5A 9B FA C2 8B E4 00 77 20 E4 E3 FA 37 FD C9 A8 4A 9B E7 3F 61 A8 75 13 E4 26 A5 1E FB 50 E4 26 7F E7 3F FA 19 C2 A5 AA E4 96 26 DE E8 DD 61 3D 6F FC BF E4 24 51 E4 6D A1 45 E4 30 1E E7 3F 24 53 79 59 3D 47 1B FD 1D E4 A7 A8 31 E4 1F 45 E4 E7 3F 85 87 A6 E4 90 6C 1D AA 85 DE E8 DD C2 E4 6C A9 8E E4 28 31 E4 90 A5 1E E4 91 79 31 E4 18 3E E7 3F FB 84 3D FB E2 FB 5C FC 8E 32 79 3D 2C FC 7C 01 54 88 DE"
+        "patched_hex": "DD 24 E4 35 FB 08 3D FA 59 6C E4 FA C7 7A 40 70 FB 50 E7 3F FD C8 5A 9B FA C2 8B E4 00 77 20 E4 E3 FA 37 FD C9 A8 4A 9B E7 3F 61 A8 75 13 E4 26 A5 1E FB 50 E4 26 7F E7 3F FA 19 C2 A5 AA E4 96 26 DE E8 DD 61 3D 6F FC BF E4 24 51 E4 6D A1 45 E4 30 1E E7 3F 24 53 79 59 3D 47 1B FD 1D E4 A7 A8 31 E4 1F 45 E4 E7 3F 85 87 A6 E4 90 6C 1D AA 85 DE E8 DD C2 E4 6C A9 8E E4 28 31 E4 90 A5 1E E4 91 79 31 E4 18 3E E7 3F FB 84 3D FB E2 FB 5C FC 8E 32 79 3D 2C FC 7C 01 54 88 DE",
+        "rewrite_runs": [
+          "「저기 있던 두 사람, 눈이 맞아 도망가 버렸어",
+          " 『마지막 순간을 그대와~』라느니",
+          " 뭐라느니 해 가면서 말이야",
+          " 정말 못 말린다니까」",
+          "「뭐, 나한테는 그런 사람도 없고",
+          " 이렇게 된 이상, 될 대로 될 수밖에",
+          " 없잖아」",
+          "「그래서 나는 이렇게 일하고 있는 거야.",
+          " 아, 미안해 투정을 부렸네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2926,
+            "id": 1,
+            "before": [
+              52,
+              0,
+              220,
+              73
+            ],
+            "after": [
+              264,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2926,
+            "id": 1,
+            "before": [
+              52,
+              0,
+              220,
+              73
+            ],
+            "after": [
+              264,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2926,
+            "id": 1,
+            "before": [
+              52,
+              0,
+              220,
+              73
+            ],
+            "after": [
+              264,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -620,7 +1282,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
@@ -635,7 +1297,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 1E 6C 98 D2 D2 DE",
-        "patched_hex": "EB E7 DD 79 8F D2 D2 DE"
+        "patched_hex": "EB E7 DD 79 8F D2 D2 DE",
+        "rewrite_runs": [
+          "「다인……」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -643,12 +1308,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "「ねぇねぇ\n 前から思ってたんだけど\n あなた、とっても強いわよね?」{NEW}\n「たぶん、歴代ファイターでも\n 1、2をあらそう強さだわ」{NEW}\n「あなたなら、あれに挑戦できるかも\n 知れないわね……」{NEW}\n「どう? とっておきの裏バトルが\n あるんだけどやってみる?」\n    やってやるぜ\n    興味ない",
-      "baseline": "「저기저기\n 전부터 생각했었는데\n 당신,엄청 강하죠?」{NEW}\n「아마,역대 파이터라도\n 1,2위를 다투는 강함이에요」{NEW}\n「당신이라면,저것에 도전할 수 있을지도\n 모르겠네요……」{NEW}\n「어때요? 비장의 스페셜\n 배틀이 있는데 해볼래요?」\n    해주지\n    흥미없어",
+      "baseline": "「있지 있지\n 전부터 생각했는데\n 당신, 정말 강하더라?」{NEW}\n「아마, 역대 파이터 중에서도\n 1, 2위를 다툴 실력이야」{NEW}\n「당신이라면, 그 배틀에 도전할 수 있을지도\n 모르겠네……」{NEW}\n「어때? 비장의 비밀 배틀이\n 있는데 해 볼래?」\n    해 보지\n    관심 없어",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 25,
@@ -658,7 +1323,73 @@
           3
         ],
         "japanese_hex": "DD 79 AB 79 AB E7 3F FA 83 4B 87 FC 8D 9D 65 5F 99 1F 51 27 E7 3F 6B 73 5F 3D 67 9D 65 85 FB B3 6D 97 95 79 AF DE E8 DD 5F 05 99 3D FE 56 FB 2F 44 A4 6C 5E D0 25 85 E7 3F 34 3D 35 9B 6B 87 5D 69 FB B3 55 1F 97 DE E8 DD 6B 73 5F 73 87 3D 6B 8D 75 FC 7C FA AE 25 4D 8B 4B 85 E7 3F FC 85 8D 73 6D 97 79 D2 D2 DE E8 DD 27 69 AF 3F 67 9D 65 71 4D 7B FB 51 00 66 8A 0B E7 3F 6B 8B 99 1F 51 27 91 9D 65 7F 8B AF DE E7 3F 3F 3F 3F 91 9D 65 91 8B 1B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "DD 94 71 94 71 E7 3F 95 69 D9 E4 2B 14 0E 81 31 44 E7 3F 00 77 3D FC 8D FC 25 E4 BA A5 99 AF DE E8 DD 7A 5A 3D FB 9A 42 E4 08 6C D9 A8 45 E7 3F 34 3D 35 6A 0D E4 79 FC 6A 31 E4 BA E3 6C 6E 85 DE E8 DD 00 77 6C A8 59 3D 94 1F 6E E4 45 95 04 E4 BB E4 91 8B 9B 45 E7 3F 5E 97 1D AA 85 D2 D2 DE E8 DD 09 4D 85 AF E4 43 93 7B E4 58 FC 78 FB 59 E7 3F FB 21 FC 6E 6C E4 91 31 44 E4 01 FB 32 4F 85 AF DE E7 3F 3F 3F 3F 01 9A 9B E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD 94 71 94 71 E7 3F 95 69 D9 E4 2B 14 0E 81 31 44 E7 3F 00 77 3D FC 8D FC 25 E4 BA A5 99 AF DE E8 DD 7A 5A 3D FB 9A 42 E4 08 6C D9 A8 45 E7 3F 34 3D 35 6A 0D E4 79 FC 6A 31 E4 BA E3 6C 6E 85 DE E8 DD 00 77 6C A8 59 3D 94 1F 6E E4 45 95 04 E4 BB E4 91 8B 9B 45 E7 3F 5E 97 1D AA 85 D2 D2 DE E8 DD 09 4D 85 AF E4 43 93 7B E4 58 FC 78 FB 59 E7 3F FB 21 FC 6E 6C E4 91 31 44 E4 01 FB 32 4F 85 AF DE E7 3F 3F 3F 3F 01 9A 9B E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「있지 있지",
+          " 전부터 생각했는데",
+          " 당신, 정말 강하더라?」",
+          "「아마, 역대 파이터 중에서도",
+          " 1, 2위를 다툴 실력이야」",
+          "「당신이라면, 그 배틀에 도전할 수 있을지도",
+          " 모르겠네……」",
+          "「어때? 비장의 비밀 배틀이",
+          " 있는데 해 볼래?」",
+          "    해 보지",
+          "    관심 없어"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3101,
+            "id": 1,
+            "before": [
+              48,
+              0,
+              237,
+              73
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3101,
+            "id": 1,
+            "before": [
+              48,
+              0,
+              237,
+              73
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3101,
+            "id": 1,
+            "before": [
+              48,
+              0,
+              237,
+              73
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -686,12 +1417,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "「バトルに登録しますか?\n 登録料は10GPです」\n    裏バトルをやる\n    普通のバトルをやる\n    興味ない",
-      "baseline": "「배틀에 등록합니까?\n 등록비는 10 GP입니다」\n    스페셜배틀을 한다\n    일반배틀을 한다\n    흥미없어",
+      "baseline": "「배틀에 등록하시겠습니까?\n 등록비는 10GP입니다」\n    비밀 배틀을 한다\n    일반 배틀을 한다\n    관심 없어",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 26,
@@ -701,7 +1432,17 @@
           3
         ],
         "japanese_hex": "DD 00 66 8A 75 FC 45 FD 92 57 7D 59 4B AF E7 3F FC 45 FD 92 FB 29 41 34 33 BA C3 25 59 DE E7 3F 3F 3F 3F FB 51 00 66 8A 9B 91 8B E7 3F 3F 3F 3F FD 3C FB 46 7B 00 66 8A 9B 91 8B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "DD FB 21 FC 6E 6E E4 FA 81 FA AA FC 8E 32 27 AF E7 3F FA 81 FA AA 43 31 E4 34 33 E4 FB 9D C3 FB C2 32 79 DE E7 3F 3F 3F 3F 58 FC 78 FB 59 FB 21 FC 6E 8B E4 A6 79 E7 3F 3F 3F 3F 90 FB 1B FB 21 FC 6E 8B E4 A6 79 E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD FB 21 FC 6E 6E E4 FA 81 FA AA FC 8E 32 27 AF E7 3F FA 81 FA AA 43 31 E4 34 33 E4 FB 9D C3 FB C2 32 79 DE E7 3F 3F 3F 3F 58 FC 78 FB 59 FB 21 FC 6E 8B E4 A6 79 E7 3F 3F 3F 3F 90 FB 1B FB 21 FC 6E 8B E4 A6 79 E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「배틀에 등록하시겠습니까?",
+          " 등록비는 10GP입니다」",
+          "    비밀 배틀을 한다",
+          "    일반 배틀을 한다",
+          "    관심 없어"
+        ],
+        "preserve_latin": [
+          "GP"
+        ]
       },
       "parts": [
         "",
@@ -719,12 +1460,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
       "japanese": "「バトルに登録しますか?\n 登録料は10GPです」\n    やってやるぜ\n    興味ない",
-      "baseline": "「배틀에 등록합니까?\n 등록비는 10 GP입니다」\n    해주지\n    흥미없어",
+      "baseline": "「배틀에 등록하시겠습니까?\n 등록비는 10GP입니다」\n    해 보지\n    관심 없어",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 27,
@@ -734,7 +1475,16 @@
           3
         ],
         "japanese_hex": "DD 00 66 8A 75 FC 45 FD 92 57 7D 59 4B AF E7 3F FC 45 FD 92 FB 29 41 34 33 BA C3 25 59 DE E7 3F 3F 3F 3F 91 9D 65 91 8B 1B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "DD FB 21 FC 6E 6E E4 FA 81 FA AA FC 8E 32 27 AF E7 3F FA 81 FA AA 43 31 E4 34 33 E4 FB 9D C3 FB C2 32 79 DE E7 3F 3F 3F 3F 01 9A 9B E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "DD FB 21 FC 6E 6E E4 FA 81 FA AA FC 8E 32 27 AF E7 3F FA 81 FA AA 43 31 E4 34 33 E4 FB 9D C3 FB C2 32 79 DE E7 3F 3F 3F 3F 01 9A 9B E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "「배틀에 등록하시겠습니까?",
+          " 등록비는 10GP입니다」",
+          "    해 보지",
+          "    관심 없어"
+        ],
+        "preserve_latin": [
+          "GP"
+        ]
       },
       "parts": [
         "",
@@ -750,12 +1500,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "「バトルへの参加は\n 1人となっております\n どなたが参加いたしますか?」",
-      "baseline": "「배틀의 참가는\n 정원 1명입니다\n 어떤 분이 참가합니까?」",
+      "baseline": "「배틀에는\n 1명만 참가하실 수 있습니다\n 어느 분이 참가하시겠습니까?」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 28,
@@ -765,7 +1515,167 @@
           3
         ],
         "japanese_hex": "DD 00 66 8A 47 7B FC 84 FC A4 41 E7 3F 34 FB 91 67 73 9D 65 71 89 7D 59 E7 3F 27 73 5F 0B FC 84 FC A4 6D 5F 57 7D 59 4B AF DE",
-        "patched_hex": "DD FB 21 FC 6E 7B E4 FC 18 13 31 E7 3F 96 87 E4 34 FB 08 FB C2 32 79 E7 3F 09 FA 8A E4 89 6C E4 FC 18 13 FC 8E 32 27 AF DE"
+        "patched_hex": "DD FB 21 FC 6E 7B E4 FC 18 13 31 E7 3F 96 87 E4 34 FB 08 FB C2 32 79 E7 3F 09 FA 8A E4 89 6C E4 FC 18 13 FC 8E 32 27 AF DE",
+        "rewrite_runs": [
+          "「배틀에는",
+          " 1명만 참가하실 수 있습니다",
+          " 어느 분이 참가하시겠습니까?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3266,
+            "id": 1,
+            "before": [
+              59,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3266,
+            "id": 1,
+            "before": [
+              59,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3266,
+            "id": 1,
+            "before": [
+              59,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3458,
+            "id": 1,
+            "before": [
+              59,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3458,
+            "id": 1,
+            "before": [
+              59,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3458,
+            "id": 1,
+            "before": [
+              59,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4189,
+            "id": 1,
+            "before": [
+              0,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4189,
+            "id": 1,
+            "before": [
+              0,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4189,
+            "id": 1,
+            "before": [
+              0,
+              0,
+              186,
+              57
+            ],
+            "after": [
+              202,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -777,12 +1687,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "「バトルは連続して8回まで\n することができます。\n 数をますごとにハンデやモンスターが\n 強くなりますのでご注意ください」",
-      "baseline": "「배틀은 연속으로 8회까지\n 할 수가 있습니다.\n 수를 더할 때마다 핸디캡이나 몬스터가\n 강해지기 때문에 주의해주십시오」",
+      "baseline": "「배틀은 연속으로 8번까지\n 하실 수 있습니다.\n 횟수가 늘수록 핸디캡과 몬스터가\n 강해지니 주의해 주세요」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 30,
@@ -792,7 +1702,13 @@
           3
         ],
         "japanese_hex": "DD 00 66 8A 41 FA 8F FA 90 57 65 3B FA 8E 7D 25 E7 3F 59 8B 53 67 0B 25 4D 7D 59 3E E7 3F FB 8D 9B 7D 59 13 67 75 40 98 24 91 84 98 58 5E D0 0B E7 3F FB B3 4F 73 89 7D 59 7B 25 13 FD 55 FC 81 4F 1F 55 6D DE",
-        "patched_hex": "DD FB 21 FC 6E 8A E4 CB 74 0B 8E E4 3B FC A6 27 9B E7 3F 04 E4 BB 13 E4 91 FC 66 32 79 3E E7 3F BB 0D E4 55 04 E4 4D 5A 79 E4 FC 91 FA 97 FC 43 6C 28 E4 FB 0A 58 D9 13 E7 3F BA 01 9B 71 E4 4D 60 6E E4 9A 7B 01 9A FB 74 B0 83 DE"
+        "patched_hex": "DD FB 21 FC 6E 8A E4 CB 74 0B 8E E4 3B FC A6 27 9B E7 3F 04 E4 BB 13 E4 91 FC 66 32 79 3E E7 3F BB 0D E4 55 04 E4 4D 5A 79 E4 FC 91 FA 97 FC 43 6C 28 E4 FB 0A 58 D9 13 E7 3F BA 01 9B 71 E4 4D 60 6E E4 9A 7B 01 9A FB 74 B0 83 DE",
+        "rewrite_runs": [
+          "「배틀은 연속으로 8번까지",
+          " 하실 수 있습니다.",
+          " 횟수가 늘수록 핸디캡과 몬스터가",
+          " 강해지니 주의해 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -806,12 +1722,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "「GPが足りないようですね」",
-      "baseline": "「GP가 부족하시네요」",
+      "baseline": "「GP가 부족한 것 같네요」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 32,
@@ -821,7 +1737,13 @@
           3
         ],
         "japanese_hex": "DD BA C3 0B FB BA 89 73 6D 95 69 25 59 79 DE",
-        "patched_hex": "DD FB 9D C3 13 E4 69 FB DC A5 B0 AA 85 DE"
+        "patched_hex": "DD FB 9D C3 13 E4 69 FB DC A5 B0 AA 85 DE",
+        "rewrite_runs": [
+          "「GP가 부족한 것 같네요」"
+        ],
+        "preserve_latin": [
+          "GP"
+        ]
       },
       "parts": [
         "",
@@ -831,7 +1753,7 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
@@ -846,7 +1768,17 @@
           3
         ],
         "japanese_hex": "00 66 8A 31 6C 98 66 9B E7 3F FE E1 3F 31 6C 98 66 FB DB FB DC E7 E7 3F FA 4E FA AC 3F FE E1 3F B5 C3",
-        "patched_hex": "FB 21 FC 6E E4 48 8F 66 0D E7 3F FE E1 3F 48 8F 66 E4 FC A7 FA 7E E7 E7 3F FC 8E FA 17 3F FE E1 3F B5 C3"
+        "patched_hex": "FB 21 FC 6E E4 48 8F 66 0D E7 3F FE E1 3F 48 8F 66 E4 FC A7 FA 7E E7 E7 3F FC 8E FA 17 3F FE E1 3F B5 C3",
+        "rewrite_runs": [
+          "배틀 포인트를",
+          " ",
+          " 포인트 획득",
+          " 합계 ",
+          " BP"
+        ],
+        "preserve_latin": [
+          "BP"
+        ]
       },
       "parts": [
         "",
@@ -864,12 +1796,12 @@
       "latin": [
         "BP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "{CLOUD}\n「さて、たまには\n 戦いを楽しむか」",
-      "baseline": "{CLOUD}\n「자아,가끔은\n 전투를 즐겨볼까」",
+      "baseline": "{CLOUD}\n「그럼, 가끔은\n 싸움을 즐겨 볼까」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 35,
@@ -879,7 +1811,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD 55 65 3D 5F 7D 75 41 E7 3F FA AE 6D 9B FB 38 57 81 4B DE",
-        "patched_hex": "EA E7 DD 92 7A 3D 13 FD 1D 8A E7 3F 95 FC 6A 0D E4 FC 08 FA 0F FB 32 27 DE"
+        "patched_hex": "EA E7 DD 92 7A 3D 13 FD 1D 8A E7 3F 95 FC 6A 0D E4 FC 08 FA 0F FB 32 27 DE",
+        "rewrite_runs": [
+          "「그럼, 가끔은",
+          " 싸움을 즐겨 볼까」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -889,12 +1825,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "{CLOUD}\n「よし、ガンバルぞ」",
-      "baseline": "{CLOUD}\n「좋아,해주겠어」",
+      "baseline": "{CLOUD}\n「좋아, 해 보자」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 36,
@@ -904,7 +1840,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 95 57 3D 0A 98 00 8A 1D DE",
-        "patched_hex": "EA E7 DD 98 7A 3D 01 9A 1D 09 DE"
+        "patched_hex": "EA E7 DD 98 7A 3D 01 9A 1D 09 DE",
+        "rewrite_runs": [
+          "「좋아, 해 보자」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -912,12 +1851,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
       "japanese": "{BARRET}\n「あばれまくってやるぜ!」",
-      "baseline": "{BARRET}\n「마구 날뛰어주겠어!」",
+      "baseline": "{BARRET}\n「마구 날뛰어 주겠어!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 37,
@@ -927,7 +1866,10 @@
           3
         ],
         "japanese_hex": "EB E7 DD 6B 01 8D 7D 4F 9D 65 91 8B 1B AE DE",
-        "patched_hex": "EB E7 DD 5A 22 E4 FA 42 FD 47 09 9A 1D 09 AE DE"
+        "patched_hex": "EB E7 DD 5A 22 E4 FA 42 FD 47 09 9A 1D 09 AE DE",
+        "rewrite_runs": [
+          "「마구 날뛰어 주겠어!」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -935,12 +1877,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "{TIFA}\n「ガツーンといくわよ!」",
-      "baseline": "{TIFA}\n「콰광하고 가요!」",
+      "baseline": "{TIFA}\n「화끈하게 가 볼게!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 38,
@@ -950,7 +1892,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 0A 62 D0 98 67 6D 4F 97 95 AE DE",
-        "patched_hex": "EC E7 DD FE 25 FA 1F A5 1E E4 13 85 AE DE"
+        "patched_hex": "EC E7 DD FE 25 FA 1F A5 1E E4 13 85 AE DE",
+        "rewrite_runs": [
+          "「화끈하게 가 볼게!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -958,12 +1903,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039": {
       "japanese": "{AERITH}\n「サクッといってみよっかな」",
-      "baseline": "{AERITH}\n「사뿐히 가볼까나」",
+      "baseline": "{AERITH}\n「가볍게 해 볼까」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 39,
@@ -973,7 +1918,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 54 4E 9C 67 6D 9D 65 7F 95 9D 4B 73 DE",
-        "patched_hex": "ED E7 DD 6D FD 66 AD E4 13 FB 32 27 28 DE"
+        "patched_hex": "ED E7 DD 6D FD 66 AD E4 13 FB 32 27 28 DE",
+        "rewrite_runs": [
+          "「가볍게 해 볼까」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -981,12 +1929,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
       "japanese": "{RED XIII}\n「腕だめしには\n ちょうどいいかな」",
-      "baseline": "{RED XIII}\n「실력발휘론\n 딱 좋으려나」",
+      "baseline": "{RED XIII}\n「실력을 시험하기에는\n 딱 좋으려나」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 40,
@@ -996,7 +1944,64 @@
           3
         ],
         "japanese_hex": "EE E7 DD FA A9 1F 83 57 75 41 E7 3F 61 A3 69 27 6D 6D 4B 73 DE",
-        "patched_hex": "EE E7 DD 78 FA A3 63 FC AC FA AB E7 3F FD 3F E4 98 0B 70 28 DE"
+        "patched_hex": "EE E7 DD 78 FA A3 63 FC AC FA AB E7 3F FD 3F E4 98 0B 70 28 DE",
+        "rewrite_runs": [
+          "「실력을 시험하기에는",
+          " 딱 좋으려나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2489,
+            "id": 1,
+            "before": [
+              90,
+              30,
+              123,
+              57
+            ],
+            "after": [
+              138,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2489,
+            "id": 1,
+            "before": [
+              90,
+              30,
+              123,
+              57
+            ],
+            "after": [
+              138,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2489,
+            "id": 1,
+            "before": [
+              90,
+              30,
+              123,
+              57
+            ],
+            "after": [
+              138,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -1006,12 +2011,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
       "japanese": "{CID}\n「この{CID}様にまかせとけ!」",
-      "baseline": "{CID}\n「이 {CID}님께 맡겨두라고!」",
+      "baseline": "{CID}\n「이 {CID} 님께 맡겨 두라고!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 41,
@@ -1021,7 +2026,64 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 53 7B F2 FB 22 75 7D 4B 5B 67 51 AE DE",
-        "patched_hex": "F2 E7 DD 6C E4 F2 FA 63 FA 37 E4 FA C8 FA 0F 49 A8 1E AE DE"
+        "patched_hex": "F2 E7 DD 6C E4 F2 FA 63 FA 37 E4 FA C8 FA 0F 49 A8 1E AE DE",
+        "rewrite_runs": [
+          "「이 ",
+          " 님께 맡겨 두라고!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2530,
+            "id": 1,
+            "before": [
+              40,
+              30,
+              223,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2530,
+            "id": 1,
+            "before": [
+              40,
+              30,
+              223,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2530,
+            "id": 1,
+            "before": [
+              40,
+              30,
+              223,
+              41
+            ],
+            "after": [
+              231,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -1031,12 +2093,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "042": {
       "japanese": "{YUFFIE}\n「アタシのカレイな舞をみせてやる!」",
-      "baseline": "{YUFFIE}\n「나의 화려한 춤을 보여주겠어!」",
+      "baseline": "{YUFFIE}\n「내 화려한 춤을 보여 주겠어!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 42,
@@ -1046,7 +2108,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6A 5E 56 7B 4A 8C 6C 73 FC 5D 9B 7F 5B 65 91 8B AE DE",
-        "patched_hex": "EF E7 DD 28 7B E4 AC 70 A6 E4 FC 31 8B E4 67 82 9A 1D 09 AE DE"
+        "patched_hex": "EF E7 DD 28 7B E4 AC 70 A6 E4 FC 31 8B E4 67 82 9A 1D 09 AE DE",
+        "rewrite_runs": [
+          "「내 화려한 춤을 보여 주겠어!」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -1054,12 +2119,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
       "japanese": "{VINCENT}\n「フッ……戦いと言うものを\n 教えてやろう」",
-      "baseline": "{VINCENT}\n「훗……전투라는 걸\n 가르쳐주지」",
+      "baseline": "{VINCENT}\n「훗……싸움이라는 것을\n 가르쳐 주지」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 43,
@@ -1069,7 +2134,11 @@
           3
         ],
         "japanese_hex": "F1 E7 DD 44 9C D2 D2 FA AE 6D 67 FC 58 69 85 7B 9B E7 3F FC 76 6F 65 91 8F 69 DE",
-        "patched_hex": "F1 E7 DD FE 02 D2 D2 95 FC 6A A8 31 E4 1A E7 3F 13 97 FC 27 9A 9B DE"
+        "patched_hex": "F1 E7 DD FE 02 D2 D2 95 FC 6A A8 31 E4 1A E7 3F 13 97 FC 27 9A 9B DE",
+        "rewrite_runs": [
+          "「훗……싸움이라는 것을",
+          " 가르쳐 주지」"
+        ]
       },
       "parts": [
         "{VINCENT}\n",
@@ -1079,12 +2148,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "044": {
       "japanese": "{CAIT SITH}\n「ほな、行くで〜!」",
-      "baseline": "{CAIT SITH}\n「자아,갑니다〜!」",
+      "baseline": "{CAIT SITH}\n「그럼, 갑니다~!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 44,
@@ -1094,7 +2163,10 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 49 73 3D FA 7E 4F 25 D1 AE DE",
-        "patched_hex": "F0 E7 DD 92 7A 3D FA 02 32 79 D1 AE DE"
+        "patched_hex": "F0 E7 DD 92 7A 3D FA 02 32 79 D1 AE DE",
+        "rewrite_runs": [
+          "「그럼, 갑니다~!」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -1102,12 +2174,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "所持BP  {RNUM}\n{FIXED}  ポーション        80\n  フェニックスの尾    160\n  ボムのかけら      320\n  エーテル        640\n  ミメットの野菜    1280\n  怒りの指輪      2560\n  てきよせ       5120\n  せんせいこうげき  10240\n  スピード      20480\n  チャンピオンベルト 40960\n    {FIXED}やっぱりやめた",
-      "baseline": "소지 BP  {RNUM}\n{FIXED}  포션           80\n  피닉스의꼬리      160\n  봄의파편        320\n  에텔          640\n  미매트의야채     1280\n  분노의반지      2560\n  적 부름       5120\n  선제공격      10240\n  스피드       20480\n  참피온벨트     40960\n    {FIXED}역시 그만둔다",
+      "baseline": "소지 BP  {RNUM}\n{FIXED}  포션        80\n  피닉스의 꼬리    160\n  봄의 파편      320\n  에텔        640\n  미매트의 야채    1280\n  분노의 반지      2560\n  적 유인       5120\n  선제 공격  10240\n  스피드      20480\n  챔피언 벨트 40960\n    {FIXED}역시 그만둔다",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 45,
@@ -1117,7 +2189,78 @@
           3
         ],
         "japanese_hex": "FB 1B FA 70 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 31 D0 56 A2 98 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 E7 3F 3F 44 AA 74 9C 4E 58 7B FA 96 3F 3F 3F 3F 34 39 33 E7 3F 3F 08 80 7B 4B 51 87 3F 3F 3F 3F 3F 3F 36 35 33 E7 3F 3F 6E D0 64 8A 3F 3F 3F 3F 3F 3F 3F 3F 39 37 33 E7 3F 3F 7E 82 9C 66 7B FA C9 FA CA 3F 3F 3F 3F 34 35 3B 33 E7 3F 3F FA 0A 89 7B FB 76 FB 54 3F 3F 3F 3F 3F 3F 35 38 39 33 E7 3F 3F 65 4D 95 5B 3F 3F 3F 3F 3F 3F 3F 38 34 35 33 E7 3F 3F 5B 99 5B 6D 53 69 11 4D 3F 3F 34 33 35 37 33 E7 3F 3F 58 2B D0 26 3F 3F 3F 3F 3F 3F 35 33 37 3B 33 E7 3F 3F 60 9E 98 2B 70 98 06 8A 66 3F 37 33 3C 39 33 E7 3F 3F 3F 3F FE E9 91 9D 2A 89 91 83 5F",
-        "patched_hex": "73 9B E4 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 E7 3F 3F 76 FA 60 58 7B FB 94 88 3F 3F 3F 3F 3F 3F 34 39 33 E7 3F 3F FB 33 7B 08 FC 7B 3F 3F 3F 3F 3F 3F 3F 3F 36 35 33 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 39 37 33 E7 3F 3F 62 B2 66 7B 7F FC 1C 3F 3F 3F 3F 3F 34 35 3B 33 E7 3F 3F 89 5F 7B FB 1B 9B 3F 3F 3F 3F 3F 3F 35 38 39 33 E7 3F 3F 65 E4 69 FA BA 3F 3F 3F 3F 3F 3F 3F 38 34 35 33 E7 3F 3F FB 50 56 FA 1E CA 3F 3F 3F 3F 3F 3F 34 33 35 37 33 E7 3F 3F 58 76 02 3F 3F 3F 3F 3F 3F 3F 35 33 37 3B 33 E7 3F 3F FC 18 76 FB A4 FB 2B 66 3F 3F 3F 3F 3F 37 33 3C 39 33 E7 3F 3F 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "73 9B E4 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 E7 3F 3F 76 FA 60 58 7B FB 94 88 3F 3F 3F 3F 3F 3F 34 39 33 E7 3F 3F FB 33 7B 08 FC 7B 3F 3F 3F 3F 3F 3F 3F 3F 36 35 33 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 39 37 33 E7 3F 3F 62 B2 66 7B 7F FC 1C 3F 3F 3F 3F 3F 34 35 3B 33 E7 3F 3F 89 5F 7B FB 1B 9B 3F 3F 3F 3F 3F 3F 35 38 39 33 E7 3F 3F 65 E4 69 FA BA 3F 3F 3F 3F 3F 3F 3F 38 34 35 33 E7 3F 3F FB 50 56 FA 1E CA 3F 3F 3F 3F 3F 3F 34 33 35 37 33 E7 3F 3F 58 76 02 3F 3F 3F 3F 3F 3F 3F 35 33 37 3B 33 E7 3F 3F FC 18 76 FB A4 FB 2B 66 3F 3F 3F 3F 3F 37 33 3C 39 33 E7 3F 3F 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "소지 BP  ",
+          "  포션        80",
+          "  피닉스의 꼬리    160",
+          "  봄의 파편      320",
+          "  에텔        640",
+          "  미매트의 야채    1280",
+          "  분노의 반지      2560",
+          "  적 유인       5120",
+          "  선제 공격  10240",
+          "  스피드      20480",
+          "  챔피언 벨트 40960",
+          "    ",
+          "역시 그만둔다"
+        ],
+        "preserve_latin": [
+          "BP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5625,
+            "id": 1,
+            "before": [
+              30,
+              0,
+              244,
+              201
+            ],
+            "after": [
+              250,
+              201
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5625,
+            "id": 1,
+            "before": [
+              30,
+              0,
+              244,
+              201
+            ],
+            "after": [
+              250,
+              201
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5625,
+            "id": 1,
+            "before": [
+              30,
+              0,
+              244,
+              201
+            ],
+            "after": [
+              250,
+              201
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1151,12 +2294,12 @@
       "latin": [
         "BP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046": {
       "japanese": "所持BP  {RNUM}\n{FIXED}  フェニックスの尾     100\n  万能薬          200\n  ミメットの野菜      400\n  てきよせ         800\n  巨鳥のハネ       1600\n  Sマイン        3200\n  せんせいこうげき    6400\n  スピード       12800\n  チャンピオンベルト  25600\n  超究武神覇斬(限定1)51200\n  {FIXED}やっぱりやめた",
-      "baseline": "소지 BP  {RNUM}\n{FIXED}  피닉스의꼬리       100\n  만능약          200\n  미매트의야채       400\n  적 부름         800\n  큰날개         1600\n  S마인         3200\n  선제공격        6400\n  스피드        12800\n  참피온벨트      25600\n  초구무신패참(한정1)51200\n  {FIXED}역시 그만둔다",
+      "baseline": "소지 BP  {RNUM}\n{FIXED}  피닉스의 꼬리     100\n  만능약          200\n  미매트의 야채      400\n  적 유인         800\n  거대 새의 깃털       1600\n  S마인        3200\n  선제 공격    6400\n  스피드       12800\n  챔피언 벨트  25600\n  초구무신패참(한정1)51200\n  {FIXED}역시 그만둔다",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 46,
@@ -1166,7 +2309,79 @@
           3
         ],
         "japanese_hex": "FB 1B FA 70 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 44 AA 74 9C 4E 58 7B FA 96 3F 3F 3F 3F 3F 34 33 33 E7 3F 3F FA 63 FA A2 FA A3 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 33 E7 3F 3F 7E 82 9C 66 7B FA C9 FA CA 3F 3F 3F 3F 3F 3F 37 33 33 E7 3F 3F 65 4D 95 5B 3F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 33 E7 3F 3F FA C1 FA B8 7B 40 78 3F 3F 3F 3F 3F 3F 3F 34 39 33 33 E7 3F 3F C6 7C 6C 98 3F 3F 3F 3F 3F 3F 3F 3F 36 35 33 33 E7 3F 3F 5B 99 5B 6D 53 69 11 4D 3F 3F 3F 3F 39 37 33 33 E7 3F 3F 58 2B D0 26 3F 3F 3F 3F 3F 3F 3F 34 35 3B 33 33 E7 3F 3F 60 9E 98 2B 70 98 06 8A 66 3F 3F 35 38 39 33 33 E7 3F 3F FA 32 FA 33 FA 34 FA 35 FA 36 FA 0B DF FB 20 FA 80 34 E0 38 34 35 33 33 E7 3F 3F FE E9 91 9D 2A 89 91 83 5F",
-        "patched_hex": "73 9B E4 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 76 FA 60 58 7B FB 94 88 3F 3F 3F 3F 3F 3F 3F 34 33 33 E7 3F 3F 5C FA 5F FA 76 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 33 E7 3F 3F 62 B2 66 7B 7F FC 1C 3F 3F 3F 3F 3F 3F 3F 37 33 33 E7 3F 3F 65 E4 69 FA BA 3F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 33 E7 3F 3F FC 52 FA 42 FC C0 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 39 33 33 E7 3F 3F FC 68 5A 8F 3F 3F 3F 3F 3F 3F 3F 3F 3F 36 35 33 33 E7 3F 3F FB 50 56 FA 1E CA 3F 3F 3F 3F 3F 3F 3F 3F 39 37 33 33 E7 3F 3F 58 76 02 3F 3F 3F 3F 3F 3F 3F 3F 34 35 3B 33 33 E7 3F 3F FC 18 76 FB A4 FB 2B 66 3F 3F 3F 3F 3F 3F 35 38 39 33 33 E7 3F 3F FC 28 22 80 77 FC 75 FC 18 DF A6 96 34 FC 05 38 34 35 33 33 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "73 9B E4 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 76 FA 60 58 7B FB 94 88 3F 3F 3F 3F 3F 3F 3F 34 33 33 E7 3F 3F 5C FA 5F FA 76 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 33 E7 3F 3F 62 B2 66 7B 7F FC 1C 3F 3F 3F 3F 3F 3F 3F 37 33 33 E7 3F 3F 65 E4 69 FA BA 3F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 33 E7 3F 3F FC 52 FA 42 FC C0 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 39 33 33 E7 3F 3F FC 68 5A 8F 3F 3F 3F 3F 3F 3F 3F 3F 3F 36 35 33 33 E7 3F 3F FB 50 56 FA 1E CA 3F 3F 3F 3F 3F 3F 3F 3F 39 37 33 33 E7 3F 3F 58 76 02 3F 3F 3F 3F 3F 3F 3F 3F 34 35 3B 33 33 E7 3F 3F FC 18 76 FB A4 FB 2B 66 3F 3F 3F 3F 3F 3F 35 38 39 33 33 E7 3F 3F FC 28 22 80 77 FC 75 FC 18 DF A6 96 34 FC 05 38 34 35 33 33 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "소지 BP  ",
+          "  피닉스의 꼬리     100",
+          "  만능약          200",
+          "  미매트의 야채      400",
+          "  적 유인         800",
+          "  거대 새의 깃털       1600",
+          "  S마인        3200",
+          "  선제 공격    6400",
+          "  스피드       12800",
+          "  챔피언 벨트  25600",
+          "  초구무신패참(한정1)51200",
+          "  ",
+          "역시 그만둔다"
+        ],
+        "preserve_latin": [
+          "BP",
+          "S"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6429,
+            "id": 1,
+            "before": [
+              22,
+              0,
+              260,
+              201
+            ],
+            "after": [
+              289,
+              201
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6429,
+            "id": 1,
+            "before": [
+              22,
+              0,
+              260,
+              201
+            ],
+            "after": [
+              289,
+              201
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6429,
+            "id": 1,
+            "before": [
+              22,
+              0,
+              260,
+              201
+            ],
+            "after": [
+              289,
+              201
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1201,12 +2416,12 @@
         "BP",
         "S"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "047": {
       "japanese": "所持BP  {RNUM}\n{FIXED}  万能薬          100\n  てきよせ         250\n  ボムの右腕        500\n  せんせいこうげき    1000\n  レイゲンの野菜     2000\n  スピード        4000\n  星の砂         8000\n  チャンピオンベルト  16000\n  超究武神覇斬(限定1)32000\n  Wしょうかん(限定1)64000\n  {FIXED}やっぱりやめた",
-      "baseline": "소지 BP  {RNUM}\n{FIXED}  만능약          100\n  적 부름         250\n  봄의오른팔        500\n  선제공격        1000\n  레이겐의야채      2000\n  스피드         4000\n  별의모래        8000\n  참피온벨트      16000\n  초구무신패참(한정1)32000\n  W소환(한정1)   64000\n  {FIXED}역시 그만둔다",
+      "baseline": "소지 BP  {RNUM}\n{FIXED}  만능약          100\n  적 유인         250\n  봄의 오른팔        500\n  선제 공격    1000\n  레이겐의 야채     2000\n  스피드        4000\n  별의 모래         8000\n  챔피언 벨트  16000\n  초구무신패참(한정1)32000\n  W소환(한정1)64000\n  {FIXED}역시 그만둔다",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 47,
@@ -1216,7 +2431,79 @@
           3
         ],
         "japanese_hex": "FB 1B FA 70 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F FA 63 FA A2 FA A3 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 33 33 E7 3F 3F 65 4D 95 5B 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 38 33 E7 3F 3F 08 80 7B FA A8 FA A9 3F 3F 3F 3F 3F 3F 3F 3F 38 33 33 E7 3F 3F 5B 99 5B 6D 53 69 11 4D 3F 3F 3F 3F 34 33 33 33 E7 3F 3F 8C 6C 10 98 7B FA C9 FA CA 3F 3F 3F 3F 3F 35 33 33 33 E7 3F 3F 58 2B D0 26 3F 3F 3F 3F 3F 3F 3F 3F 37 33 33 33 E7 3F 3F FA 3F 7B FA AA 3F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 33 33 E7 3F 3F 60 9E 98 2B 70 98 06 8A 66 3F 3F 34 39 33 33 33 E7 3F 3F FA 32 FA 33 FA 34 FA 35 FA 36 FA 0B DF FB 20 FA 80 34 E0 36 35 33 33 33 E7 3F 3F CA 57 A3 69 4B 99 DF FB 20 FA 80 34 E0 39 37 33 33 33 E7 3F 3F FE E9 91 9D 2A 89 91 83 5F",
-        "patched_hex": "73 9B E4 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 5C FA 5F FA 76 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 33 33 E7 3F 3F 65 E4 69 FA BA 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 38 33 E7 3F 3F FB 33 7B 83 FA B9 FC 74 3F 3F 3F 3F 3F 3F 3F 3F 38 33 33 E7 3F 3F FB 50 56 FA 1E CA 3F 3F 3F 3F 3F 3F 3F 3F 34 33 33 33 E7 3F 3F DC 6C FC BF 7B 7F FC 1C 3F 3F 3F 3F 3F 3F 35 33 33 33 E7 3F 3F 58 76 02 3F 3F 3F 3F 3F 3F 3F 3F 3F 37 33 33 33 E7 3F 3F 06 7B 5E 4F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 33 33 E7 3F 3F FC 18 76 FB A4 FB 2B 66 3F 3F 3F 3F 3F 3F 34 39 33 33 33 E7 3F 3F FC 28 22 80 77 FC 75 FC 18 DF A6 96 34 FC 05 36 35 33 33 33 E7 3F 3F FA 10 73 FC A3 DF A6 96 34 FC 05 3F 3F 3F 39 37 33 33 33 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "73 9B E4 B5 C3 3F 3F FE E1 E7 FE E9 3F 3F 5C FA 5F FA 76 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 33 33 E7 3F 3F 65 E4 69 FA BA 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 38 33 E7 3F 3F FB 33 7B 83 FA B9 FC 74 3F 3F 3F 3F 3F 3F 3F 3F 38 33 33 E7 3F 3F FB 50 56 FA 1E CA 3F 3F 3F 3F 3F 3F 3F 3F 34 33 33 33 E7 3F 3F DC 6C FC BF 7B 7F FC 1C 3F 3F 3F 3F 3F 3F 35 33 33 33 E7 3F 3F 58 76 02 3F 3F 3F 3F 3F 3F 3F 3F 3F 37 33 33 33 E7 3F 3F 06 7B 5E 4F 3F 3F 3F 3F 3F 3F 3F 3F 3B 33 33 33 E7 3F 3F FC 18 76 FB A4 FB 2B 66 3F 3F 3F 3F 3F 3F 34 39 33 33 33 E7 3F 3F FC 28 22 80 77 FC 75 FC 18 DF A6 96 34 FC 05 36 35 33 33 33 E7 3F 3F FA 10 73 FC A3 DF A6 96 34 FC 05 3F 3F 3F 39 37 33 33 33 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "소지 BP  ",
+          "  만능약          100",
+          "  적 유인         250",
+          "  봄의 오른팔        500",
+          "  선제 공격    1000",
+          "  레이겐의 야채     2000",
+          "  스피드        4000",
+          "  별의 모래         8000",
+          "  챔피언 벨트  16000",
+          "  초구무신패참(한정1)32000",
+          "  W소환(한정1)64000",
+          "  ",
+          "역시 그만둔다"
+        ],
+        "preserve_latin": [
+          "BP",
+          "W"
+        ],
+        "window_sizes": [
+          {
+            "offset": 7249,
+            "id": 1,
+            "before": [
+              22,
+              0,
+              260,
+              201
+            ],
+            "after": [
+              276,
+              201
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7249,
+            "id": 1,
+            "before": [
+              22,
+              0,
+              260,
+              201
+            ],
+            "after": [
+              276,
+              201
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7249,
+            "id": 1,
+            "before": [
+              22,
+              0,
+              260,
+              201
+            ],
+            "after": [
+              276,
+              201
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1251,12 +2538,12 @@
         "BP",
         "W"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "050": {
       "japanese": "『ポーション』を手にいれた!",
-      "baseline": "「포션」을 손에 넣었다!",
+      "baseline": "『포션』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 50,
@@ -1266,7 +2553,10 @@
           3
         ],
         "japanese_hex": "B0 31 D0 56 A2 98 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 48 FB 58 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 48 FB 58 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『포션』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1274,12 +2564,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "051": {
       "japanese": "『フェニックスの尾』を手にいれた!",
-      "baseline": "「피닉스의 꼬리」를 손에 넣었다!",
+      "baseline": "『피닉스의 꼬리』를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 51,
@@ -1289,7 +2579,10 @@
           3
         ],
         "japanese_hex": "B0 44 AA 74 9C 4E 58 7B FA 96 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 76 FA 60 58 7B E4 FB 94 88 DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 76 FA 60 58 7B E4 FB 94 88 DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『피닉스의 꼬리』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1297,12 +2590,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "052": {
       "japanese": "『ボムのかけら』を手にいれた!",
-      "baseline": "「봄의 파편」을 손에 넣었다!",
+      "baseline": "『봄의 파편』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 52,
@@ -1312,7 +2605,10 @@
           3
         ],
         "japanese_hex": "B0 08 80 7B 4B 51 87 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FB 33 7B E4 08 FC 7B DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FB 33 7B E4 08 FC 7B DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『봄의 파편』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1320,12 +2616,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "053": {
       "japanese": "『エーテル』を手にいれた!",
-      "baseline": "「에텔」을 손에 넣었다!",
+      "baseline": "『에텔』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 53,
@@ -1335,7 +2631,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 6E FC 64 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 6E FC 64 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1343,12 +2642,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "054": {
       "japanese": "『ミメットの野菜』を手にいれた!",
-      "baseline": "「미매트의 야채」를 손에 넣었다!",
+      "baseline": "『미매트의 야채』를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 54,
@@ -1358,7 +2657,114 @@
           3
         ],
         "japanese_hex": "B0 7E 82 9C 66 7B FA C9 FA CA B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 62 B2 66 7B E4 7F FC 1C DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 62 B2 66 7B E4 7F FC 1C DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『미매트의 야채』를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5958,
+            "id": 1,
+            "before": [
+              58,
+              40,
+              197,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5958,
+            "id": 1,
+            "before": [
+              58,
+              40,
+              197,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5958,
+            "id": 1,
+            "before": [
+              58,
+              40,
+              197,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6628,
+            "id": 1,
+            "before": [
+              58,
+              40,
+              187,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6628,
+            "id": 1,
+            "before": [
+              58,
+              40,
+              187,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6628,
+            "id": 1,
+            "before": [
+              58,
+              40,
+              187,
+              25
+            ],
+            "after": [
+              199,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1366,12 +2772,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "055": {
       "japanese": "『怒りの指輪』を手にいれた!",
-      "baseline": "「분노의 반지」를 손에 넣었다!",
+      "baseline": "『분노의 반지』를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 55,
@@ -1381,7 +2787,10 @@
           3
         ],
         "japanese_hex": "B0 FA 0A 89 7B FB 76 FB 54 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 89 5F 7B E4 FB 1B 9B DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 89 5F 7B E4 FB 1B 9B DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『분노의 반지』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1389,12 +2798,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "056": {
       "japanese": "『てきよせ』のマテリアを手にいれた!",
-      "baseline": "「적 부름」마테리아를 손에 넣었다!",
+      "baseline": "『적 유인』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 56,
@@ -1404,7 +2813,114 @@
           3
         ],
         "japanese_hex": "B0 65 4D 95 5B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 65 E4 69 FA BA DE 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 65 E4 69 FA BA DE 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『적 유인』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6708,
+            "id": 1,
+            "before": [
+              48,
+              40,
+              208,
+              25
+            ],
+            "after": [
+              215,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6708,
+            "id": 1,
+            "before": [
+              48,
+              40,
+              208,
+              25
+            ],
+            "after": [
+              215,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6708,
+            "id": 1,
+            "before": [
+              48,
+              40,
+              208,
+              25
+            ],
+            "after": [
+              215,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7395,
+            "id": 1,
+            "before": [
+              48,
+              40,
+              208,
+              25
+            ],
+            "after": [
+              215,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7395,
+            "id": 1,
+            "before": [
+              48,
+              40,
+              208,
+              25
+            ],
+            "after": [
+              215,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7395,
+            "id": 1,
+            "before": [
+              48,
+              40,
+              208,
+              25
+            ],
+            "after": [
+              215,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1412,12 +2928,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "057": {
       "japanese": "『せんせんこうげき』のマテリアを\n      手にいれた!",
-      "baseline": "「선제공격」마테리아를\n    손에 넣었다!",
+      "baseline": "『선제 공격』 마테리아를\n      손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 57,
@@ -1427,7 +2943,11 @@
           3
         ],
         "japanese_hex": "B0 5B 99 5B 99 53 69 11 4D B1 7B 7C 64 88 6A 9B E7 3F 3F 3F 3F 3F 3F FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FB 50 56 FA 1E CA DE 5A A3 88 7A 0D E7 3F 3F 3F 3F FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FB 50 56 FA 1E CA DE 5A A3 88 7A 0D E7 3F 3F 3F 3F FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『선제 공격』 마테리아를",
+          "      손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1437,12 +2957,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "058": {
       "japanese": "『スピード』のマテリアを手にいれた!",
-      "baseline": "「스피드」마테리아를 손에 넣었다!",
+      "baseline": "『스피드』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 58,
@@ -1452,7 +2972,165 @@
           3
         ],
         "japanese_hex": "B0 58 2B D0 26 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 58 76 02 DE 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 58 76 02 DE 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『스피드』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6295,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6295,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6295,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7032,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7032,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7032,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7719,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7719,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7719,
+            "id": 1,
+            "before": [
+              50,
+              40,
+              204,
+              25
+            ],
+            "after": [
+              211,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1460,12 +3138,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "059": {
       "japanese": "『チャンピオンベルト』を手にいれた!",
-      "baseline": "「참피온 벨트」를 손에 넣었다!",
+      "baseline": "『챔피언 벨트』를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 59,
@@ -1475,7 +3153,10 @@
           3
         ],
         "japanese_hex": "B0 60 9E 98 2B 70 98 06 8A 66 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FC 18 76 FB A4 E4 FB 2B 66 DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FC 18 76 FB A4 E4 FB 2B 66 DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『챔피언 벨트』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1483,12 +3164,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "060": {
       "japanese": "『万能薬』を手にいれた!",
-      "baseline": "「만능약」을 손에 넣었다!",
+      "baseline": "『만능약』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 60,
@@ -1498,7 +3179,63 @@
           3
         ],
         "japanese_hex": "B0 FA 63 FA A2 FA A3 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 5C FA 5F FA 76 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 5C FA 5F FA 76 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『만능약』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 7314,
+            "id": 1,
+            "before": [
+              74,
+              40,
+              155,
+              25
+            ],
+            "after": [
+              159,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7314,
+            "id": 1,
+            "before": [
+              74,
+              40,
+              155,
+              25
+            ],
+            "after": [
+              159,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7314,
+            "id": 1,
+            "before": [
+              74,
+              40,
+              155,
+              25
+            ],
+            "after": [
+              159,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1506,12 +3243,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "061": {
       "japanese": "『巨鳥のハネ』を手にいれた!",
-      "baseline": "「큰 날개」를 손에 넣었다!",
+      "baseline": "『거대 새의 깃털』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 61,
@@ -1521,7 +3258,63 @@
           3
         ],
         "japanese_hex": "B0 FA C1 FA B8 7B 40 78 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FC 52 E4 FA 42 FC C0 DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FC 52 E4 FA 42 FC C0 DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『거대 새의 깃털』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6790,
+            "id": 1,
+            "before": [
+              64,
+              40,
+              195,
+              25
+            ],
+            "after": [
+              203,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6790,
+            "id": 1,
+            "before": [
+              64,
+              40,
+              195,
+              25
+            ],
+            "after": [
+              203,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6790,
+            "id": 1,
+            "before": [
+              64,
+              40,
+              195,
+              25
+            ],
+            "after": [
+              203,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1529,12 +3322,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "062": {
       "japanese": "『Sマイン』を手にいれた!",
-      "baseline": "「마인」을 손에 넣었다!",
+      "baseline": "『S마인』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 62,
@@ -1544,7 +3337,66 @@
           3
         ],
         "japanese_hex": "B0 C6 7C 6C 98 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 5A 8F DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 5A 8F DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『S마인』을 손에 넣었다!"
+        ],
+        "preserve_latin": [
+          "S"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6857,
+            "id": 1,
+            "before": [
+              74,
+              40,
+              155,
+              25
+            ],
+            "after": [
+              156,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6857,
+            "id": 1,
+            "before": [
+              74,
+              40,
+              155,
+              25
+            ],
+            "after": [
+              156,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6857,
+            "id": 1,
+            "before": [
+              74,
+              40,
+              155,
+              25
+            ],
+            "after": [
+              156,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1554,12 +3406,12 @@
       "latin": [
         "S"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "063": {
       "japanese": "『超究武神覇斬』を手にいれた!",
-      "baseline": "「초구무신패참」을 손에 넣었다!",
+      "baseline": "『초구무신패참』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 63,
@@ -1569,7 +3421,63 @@
           3
         ],
         "japanese_hex": "B0 FA 32 FA 33 FA 34 FA 35 FA 36 FA 0B B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FC 28 22 80 77 FC 75 FC 18 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FC 28 22 80 77 FC 75 FC 18 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『초구무신패참』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 7941,
+            "id": 1,
+            "before": [
+              55,
+              40,
+              194,
+              25
+            ],
+            "after": [
+              195,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7941,
+            "id": 1,
+            "before": [
+              55,
+              40,
+              194,
+              25
+            ],
+            "after": [
+              195,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7941,
+            "id": 1,
+            "before": [
+              55,
+              40,
+              194,
+              25
+            ],
+            "after": [
+              195,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1577,12 +3485,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "064": {
       "japanese": "『ボムの右腕』を手にいれた!",
-      "baseline": "「봄의 오른팔」을 손에 넣었다!",
+      "baseline": "『봄의 오른팔』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 64,
@@ -1592,7 +3500,10 @@
           3
         ],
         "japanese_hex": "B0 08 80 7B FA A8 FA A9 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FB 33 7B E4 83 FA B9 FC 74 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FB 33 7B E4 83 FA B9 FC 74 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『봄의 오른팔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1600,12 +3511,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "065": {
       "japanese": "『レイゲンの野菜』を手にいれた!",
-      "baseline": "「레이겐의 야채」를 손에 넣었다!",
+      "baseline": "『레이겐의 야채』를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 65,
@@ -1615,7 +3526,10 @@
           3
         ],
         "japanese_hex": "B0 8C 6C 10 98 7B FA C9 FA CA B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD DC 6C FC BF 7B E4 7F FC 1C DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD DC 6C FC BF 7B E4 7F FC 1C DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『레이겐의 야채』를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -1623,12 +3537,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "066": {
       "japanese": "『星の砂』を手にいれた!",
-      "baseline": "「별의 모래」를 손에 넣었다!",
+      "baseline": "『별의 모래』를 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 66,
@@ -1638,7 +3552,63 @@
           3
         ],
         "japanese_hex": "B0 FA 3F 7B FA AA B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD 06 7B E4 5E 4F DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD 06 7B E4 5E 4F DE 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『별의 모래』를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 7801,
+            "id": 1,
+            "before": [
+              75,
+              40,
+              173,
+              25
+            ],
+            "after": [
+              175,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7801,
+            "id": 1,
+            "before": [
+              75,
+              40,
+              173,
+              25
+            ],
+            "after": [
+              175,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7801,
+            "id": 1,
+            "before": [
+              75,
+              40,
+              173,
+              25
+            ],
+            "after": [
+              175,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1646,12 +3616,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "067": {
       "japanese": "『Wしょうかん』を手にいれた!",
-      "baseline": "「W소환」을 손에 넣었다!",
+      "baseline": "『W소환』을 손에 넣었다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 67,
@@ -1661,7 +3631,13 @@
           3
         ],
         "japanese_hex": "B0 CA 57 A3 69 4B 99 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "DD FA 10 73 FC A3 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "DD FA 10 73 FC A3 DE 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『W소환』을 손에 넣었다!"
+        ],
+        "preserve_latin": [
+          "W"
+        ]
       },
       "parts": [
         "",
@@ -1671,12 +3647,12 @@
       "latin": [
         "W"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "068": {
       "japanese": "『あなたはマテリアを\n これいじょう持てないようです』",
-      "baseline": "「당신은 마테리아를\n 이 이상 가질 수 없습니다」",
+      "baseline": "『마테리아를\n 더 지닐 수 없는 것 같습니다』",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 68,
@@ -1686,7 +3662,523 @@
           3
         ],
         "japanese_hex": "B0 6B 73 5F 41 7C 64 88 6A 9B E7 3F 53 8D 6D 17 A3 69 FA 70 65 73 6D 95 69 25 59 B1",
-        "patched_hex": "DD 00 77 8A E4 5A A3 88 7A 0D E7 3F 6C E4 6C 0A E4 13 FC 0B E4 BB E4 30 FC 66 32 79 DE"
+        "patched_hex": "DD 00 77 8A E4 5A A3 88 7A 0D E7 3F 6C E4 6C 0A E4 13 FC 0B E4 BB E4 30 FC 66 32 79 DE",
+        "rewrite_runs": [
+          "『마테리아를",
+          " 더 지닐 수 없는 것 같습니다』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6125,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6125,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6125,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6220,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6220,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6220,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6315,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6315,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6315,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6728,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6728,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6728,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6957,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6957,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6957,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7052,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7052,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7052,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7415,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7415,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7415,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7577,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7577,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7577,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7739,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7739,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7739,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 8070,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 8070,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 8070,
+            "id": 1,
+            "before": [
+              58,
+              10,
+              187,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1696,12 +4188,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "069": {
       "japanese": "参加した記念に\n『ポケットテッシュ』をもらった!",
-      "baseline": "참가 기념으로\n「포켓 티슈」를 받았다!",
+      "baseline": "참가한 기념으로\n『포켓 티슈』를 받았다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 69,
@@ -1711,7 +4203,11 @@
           3
         ],
         "japanese_hex": "FC 84 FC A4 57 5F FC 02 FD B0 75 E7 B0 31 50 9C 66 64 9C 56 A0 B1 9B 85 87 9D 5F AE",
-        "patched_hex": "FC 18 13 E4 71 FA 51 0B 8E E7 DD 48 FC 49 E4 07 FB 6C DE 0D E4 FB 1C 7E 79 AE"
+        "patched_hex": "FC 18 13 E4 71 FA 51 0B 8E E7 DD 48 FC 49 E4 07 FB 6C DE 0D E4 FB 1C 7E 79 AE",
+        "rewrite_runs": [
+          "참가한 기념으로",
+          "『포켓 티슈』를 받았다!"
+        ]
       },
       "parts": [
         "",
@@ -1721,12 +4217,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "070": {
       "japanese": "裏バトルを勝った記念に\n『リボン』をもらった!",
-      "baseline": "스페셜을 이긴 기념으로\n「리본」을 받았다!",
+      "baseline": "비밀 배틀에서 이긴 기념으로\n『리본』을 받았다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 70,
@@ -1736,7 +4232,64 @@
           3
         ],
         "japanese_hex": "FB 51 00 66 8A 9B FC 31 9D 5F FC 02 FD B0 75 E7 B0 88 08 98 B1 9B 85 87 9D 5F AE",
-        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD 88 FB 31 DE 8B E4 FB 1C 7E 79 AE"
+        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD 88 FB 31 DE 8B E4 FB 1C 7E 79 AE",
+        "rewrite_runs": [
+          "비밀 배틀에서 이긴 기념으로",
+          "『리본』을 받았다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2012,
+            "id": 1,
+            "before": [
+              81,
+              0,
+              161,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2012,
+            "id": 1,
+            "before": [
+              81,
+              0,
+              161,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2012,
+            "id": 1,
+            "before": [
+              81,
+              0,
+              161,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1746,12 +4299,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "071": {
       "japanese": "裏バトルを勝った記念に\n『サイン色紙』をもらった!",
-      "baseline": "스페셜을 이긴 기념으로\n「싸인 종이」를 받았다!",
+      "baseline": "비밀 배틀에서 이긴 기념으로\n『사인 색지』를 받았다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 71,
@@ -1761,7 +4314,115 @@
           3
         ],
         "japanese_hex": "FB 51 00 66 8A 9B FC 31 9D 5F FC 02 FD B0 75 E7 B0 54 6C 98 FA D0 FB 33 B1 9B 85 87 9D 5F AE",
-        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD FB 76 8F E4 CC 6C DE 0D E4 FB 1C 7E 79 AE"
+        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD FB 76 8F E4 CC 6C DE 0D E4 FB 1C 7E 79 AE",
+        "rewrite_runs": [
+          "비밀 배틀에서 이긴 기념으로",
+          "『사인 색지』를 받았다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1981,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1981,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1981,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2108,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2108,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2108,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              41
+            ],
+            "after": [
+              172,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1771,12 +4432,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "072": {
       "japanese": "裏バトルを勝った記念に\n『ディオ激闘日記』をもらった!",
-      "baseline": "스페셜을 이긴 기념으로\n「디오의 격투일기」를 받았다!",
+      "baseline": "비밀 배틀에서 이긴 기념으로\n『디오의 격투 일기』를 받았다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 72,
@@ -1786,7 +4447,64 @@
           3
         ],
         "japanese_hex": "FB 51 00 66 8A 9B FC 31 9D 5F FC 02 FD B0 75 E7 B0 24 A6 70 FC 63 FA 4D FC 30 FC 02 B1 9B 85 87 9D 5F AE",
-        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD FA 97 83 7B E4 CA FC 6A 90 71 DE 0D E4 FB 1C 7E 79 AE"
+        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD FA 97 83 7B E4 CA FC 6A 90 71 DE 0D E4 FB 1C 7E 79 AE",
+        "rewrite_runs": [
+          "비밀 배틀에서 이긴 기념으로",
+          "『디오의 격투 일기』를 받았다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2139,
+            "id": 1,
+            "before": [
+              63,
+              0,
+              178,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2139,
+            "id": 1,
+            "before": [
+              63,
+              0,
+              178,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2139,
+            "id": 1,
+            "before": [
+              63,
+              0,
+              178,
+              41
+            ],
+            "after": [
+              187,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1796,12 +4514,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "073": {
       "japanese": "裏バトルを勝った記念に\n『人生バクチ打ち』をもらった!",
-      "baseline": "스페셜을 이긴 기념으로\n「파이널 어택」을 받았다!",
+      "baseline": "비밀 배틀에서 이긴 기념으로\n『인생은 도박』을 받았다!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 73,
@@ -1811,7 +4529,11 @@
           3
         ],
         "japanese_hex": "FB 51 00 66 8A 9B FC 31 9D 5F FC 02 FD B0 75 E7 B0 FB 91 FA 15 00 4E 60 FA 48 61 B1 9B 85 87 9D 5F AE",
-        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD 08 6C FA 4E E4 09 FC 5C DE 8B E4 FB 1C 7E 79 AE"
+        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD 08 6C FA 4E E4 09 FC 5C DE 8B E4 FB 1C 7E 79 AE",
+        "rewrite_runs": [
+          "비밀 배틀에서 이긴 기념으로",
+          "『인생은 도박』을 받았다!"
+        ]
       },
       "parts": [
         "",
@@ -1821,12 +4543,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "074": {
       "japanese": "裏バトルを勝った記念に\n『ファイナルアタック』\nのマテリアを手にいれた!!",
-      "baseline": "스페셜을 이긴 기념으로\n「파이널 어택」\n마테리아를 손에 넣었다!",
+      "baseline": "비밀 배틀에서 이긴 기념으로\n『파이널 어택』\n마테리아를 손에 넣었다!!",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 74,
@@ -1836,7 +4558,65 @@
           3
         ],
         "japanese_hex": "FB 51 00 66 8A 9B FC 31 9D 5F FC 02 FD B0 75 E7 B0 44 A4 6C 72 8A 6A 5E 9C 4E B1 E7 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD 08 6C FA 4E E4 09 FC 5C DE E7 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "58 FC 78 FB 59 8B E4 6C FA 30 E4 71 FA 51 0B 8E E7 DD 08 6C FA 4E E4 09 FC 5C DE E7 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "비밀 배틀에서 이긴 기념으로",
+          "『파이널 어택』",
+          "마테리아를 손에 넣었다!!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1955,
+            "id": 1,
+            "before": [
+              76,
+              0,
+              151,
+              57
+            ],
+            "after": [
+              172,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1955,
+            "id": 1,
+            "before": [
+              76,
+              0,
+              151,
+              57
+            ],
+            "after": [
+              172,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1955,
+            "id": 1,
+            "before": [
+              76,
+              0,
+              151,
+              57
+            ],
+            "after": [
+              172,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1848,12 +4628,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "075": {
       "japanese": "{AERITH}\n「そんな場合じゃない、でしょ!?\n はやく、{CAIT SITH}、追いましょ!」",
-      "baseline": "{AERITH}\n「이럴 때가 아냐,잖아!?\n 얼른,{CAIT SITH},쫓아가자!」",
+      "baseline": "{AERITH}\n「이러고 있을 때가 아니지, 안 그래!?\n 얼른, {CAIT SITH}를 쫓아가자!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 75,
@@ -1863,7 +4643,65 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 99 73 FB 1A FA 4E 17 9F 73 6D 3D 25 57 A3 AE AF E7 3F 41 91 4F 3D F0 3D FC C9 6D 7D 57 A3 AE DE",
-        "patched_hex": "ED E7 DD 6C FA 9C E4 4D 13 E4 7A FB 3A 3D FB C8 7A AE AF E7 3F FB 92 FA B9 3D F0 3D FD 9A 7A 13 92 AE DE"
+        "patched_hex": "ED E7 DD 6C FA 9C E4 4D 13 E4 7A FB 3A 3D FB C8 7A AE AF E7 3F FB 92 FA B9 3D F0 3D FD 9A 7A 13 92 AE DE",
+        "rewrite_runs": [
+          "「이러고 있을 때가 아니지, 안 그래!?",
+          " 얼른, ",
+          "를 쫓아가자!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2327,
+            "id": 1,
+            "before": [
+              41,
+              20,
+              222,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2327,
+            "id": 1,
+            "before": [
+              41,
+              20,
+              222,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2327,
+            "id": 1,
+            "before": [
+              41,
+              20,
+              222,
+              57
+            ],
+            "after": [
+              225,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1875,12 +4713,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "076-D1": {
       "japanese": "{TIFA}\n「ゆっくりしてるヒマは無いわよ。\n はやく{CAIT SITH}を追いましょ!」",
-      "baseline": "{TIFA}\n「느긋이 있을 시간은 없다구.\n 얼른 {CAIT SITH}를 쫓자!」",
+      "baseline": "{TIFA}\n「느긋하게 있을 시간은 없어.\n 얼른 {CAIT SITH}를 쫓아가자!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 76,
@@ -1888,7 +4726,12 @@
           1
         ],
         "japanese_hex": "EC E7 DD 93 9D 4F 89 57 65 8B 42 7C 41 FB 1E 6D 97 95 3E E7 3F 41 91 4F F0 9B FC C9 6D 7D 57 A3 AE DE",
-        "patched_hex": "EC E7 DD FA 5D FD 08 6C E4 91 8B E4 B0 15 8A E4 30 79 22 3E E7 3F FB 92 FA B9 E4 F0 0D E4 FD 9A 92 AE DE"
+        "patched_hex": "EC E7 DD FA 5D FD 08 6C E4 91 8B E4 B0 15 8A E4 30 79 22 3E E7 3F FB 92 FA B9 E4 F0 0D E4 FD 9A 92 AE DE",
+        "rewrite_runs": [
+          "「느긋하게 있을 시간은 없어.",
+          " 얼른 ",
+          "를 쫓아가자!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1900,12 +4743,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "077": {
       "japanese": "{YUFFIE}\n「そんな、ゆっくりしてていいのか?\n {CAIT SITH}を追うんじゃないのか?」",
-      "baseline": "{YUFFIE}\n「그렇게 여유부려도 돼?\n {CAIT SITH}를 안 쫓을 거야?」",
+      "baseline": "{YUFFIE}\n「그렇게, 느긋하게 있어도 돼?\n {CAIT SITH}를 쫓아야 하잖아?」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 77,
@@ -1915,7 +4758,12 @@
           3
         ],
         "japanese_hex": "EF E7 DD 5D 99 73 3D 93 9D 4F 89 57 65 65 6D 6D 7B 4B AF E7 3F F0 9B FC C9 69 99 17 9F 73 6D 7B 4B AF DE",
-        "patched_hex": "EF E7 DD 24 53 1B E4 82 A9 69 70 45 E4 FC 7E AF E7 3F F0 0D E4 8D E4 FD 9A 8B E4 18 7F AF DE"
+        "patched_hex": "EF E7 DD 24 53 1B E4 82 A9 69 70 45 E4 FC 7E AF E7 3F F0 0D E4 8D E4 FD 9A 8B E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「그렇게, 느긋하게 있어도 돼?",
+          " ",
+          "를 쫓아야 하잖아?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -1927,12 +4775,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "078": {
       "japanese": "{BARRET}\n「何してんだ!\n はやく{CAIT SITH}を追うぞ」",
-      "baseline": "{BARRET}\n「뭐하는 거야!\n 빨리 {CAIT SITH}를 쫓자고」",
+      "baseline": "{BARRET}\n「뭐 하는 거야!\n 빨리 {CAIT SITH}를 쫓아가자고」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 78,
@@ -1942,7 +4790,65 @@
           3
         ],
         "japanese_hex": "EB E7 DD FB 27 57 65 99 1F AE E7 3F 41 91 4F F0 9B FC C9 69 1D DE",
-        "patched_hex": "EB E7 DD 61 A5 31 E4 18 7F AE E7 3F FC 6B 88 E4 F0 0D E4 FD 9A 92 1E DE"
+        "patched_hex": "EB E7 DD 61 A5 31 E4 18 7F AE E7 3F FC 6B 88 E4 F0 0D E4 FD 9A 92 1E DE",
+        "rewrite_runs": [
+          "「뭐 하는 거야!",
+          " 빨리 ",
+          "를 쫓아가자고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2400,
+            "id": 1,
+            "before": [
+              56,
+              20,
+              191,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2400,
+            "id": 1,
+            "before": [
+              56,
+              20,
+              191,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2400,
+            "id": 1,
+            "before": [
+              56,
+              20,
+              191,
+              57
+            ],
+            "after": [
+              221,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -1954,12 +4860,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "076-D2-3": {
       "japanese": "{TIFA}\n「ゆっくりしてるヒマは無いわよ。\n はやく{CAIT SITH}を追いましょ!」",
-      "baseline": "{TIFA}\n「느긋히 있을 시간은 없다구.\n 얼른 {CAIT SITH}를 쫓자!」",
+      "baseline": "{TIFA}\n「느긋하게 있을 시간은 없어.\n 얼른 {CAIT SITH}를 쫓아가자!」",
       "seed": {
         "field": "COLOIN1.DAT",
         "string_id": 76,
@@ -1968,7 +4874,12 @@
           3
         ],
         "japanese_hex": "EC E7 DD 93 9D 4F 89 57 65 8B 42 7C 41 FB 1E 6D 97 95 3E E7 3F 41 91 4F F0 9B FC C9 6D 7D 57 A3 AE DE",
-        "patched_hex": "EC E7 DD FA 5D FD 08 AD E4 91 8B E4 B0 15 8A E4 30 79 22 3E E7 3F FB 92 FA B9 E4 F0 0D E4 FD 9A 92 AE DE"
+        "patched_hex": "EC E7 DD FA 5D FD 08 AD E4 91 8B E4 B0 15 8A E4 30 79 22 3E E7 3F FB 92 FA B9 E4 F0 0D E4 FD 9A 92 AE DE",
+        "rewrite_runs": [
+          "「느긋하게 있을 시간은 없어.",
+          " 얼른 ",
+          "를 쫓아가자!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -1980,8 +4891,2156 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "006-D1": {
+      "japanese": "「ハハハッ!\n まぁ、がんばんな」",
+      "baseline": "「하하핫!\n 뭐, 힘내라고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 40 40 40 9C AE E7 3F 7D A5 3D 0B 99 01 99 73 DE",
+        "patched_hex": "DD A5 A5 FC 8F AE E7 3F 61 3D FC BB 6F A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하하핫!",
+          " 뭐, 힘내라고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D2": {
+      "japanese": "「ハハハッ!\n まぁ、がんばんな」",
+      "baseline": "「하하핫!\n 뭐, 힘내라고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 40 40 40 9C AE E7 3F 7D A5 3D 0B 99 01 99 73 DE",
+        "patched_hex": "DD A5 A5 FC 8F AE E7 3F 61 3D FC BB 6F A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하하핫!",
+          " 뭐, 힘내라고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "006-D3": {
+      "japanese": "「ハハハッ!\n まぁ、がんばんな」",
+      "baseline": "「하하핫!\n 뭐, 힘내라고」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 40 40 40 9C AE E7 3F 7D A5 3D 0B 99 01 99 73 DE",
+        "patched_hex": "DD A5 A5 FC 8F AE E7 3F 61 3D FC BB 6F A8 1E DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「하하핫!",
+          " 뭐, 힘내라고」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D1": {
+      "japanese": "「なんだ、あんたもかい?\n まったく、こんな世の中だってのに\n なにやってんかね、オレらは」{NEW}\n「ま、いまさらジタバタしてもしゃ〜ないし\n こうして、スキなことをやってるのが\n 1番だねオレは」{NEW}\n「そうそう、あんた知ってるかい?\n ここにはよ、最強と認められたもののみが\n 参加をゆるされるバトルが\n あるって話だぜ」{NEW}\n「しかし、最強ってのもあいまいだよな\n とりあえず、武器かな。\n それと、ここでの強さもコジしねぇとな。\n う〜ん、もう1つぐらい決め手がほしいか」",
+      "baseline": "「뭐야, 자네도 그래?\n 정말이지, 세상이 이런 판국인데\n 우리는 뭘 하는 건가 싶네」{NEW}\n「뭐, 이제 와서 발버둥 쳐도 어쩔 수 없고~\n 이렇게, 좋아하는 일을 하는 게\n 나는 제일 좋더라고」{NEW}\n「참, 자네 알고 있나?\n 여기에는 말이야, 최강으로 인정받은 자만\n 참가할 수 있는 배틀이\n 있다는 얘기야」{NEW}\n「하지만, 최강이라는 것도 애매하지\n 우선은, 무기인가.\n 그리고, 여기서 강함을 과시해야겠지.\n 으~음, 결정적인 게 하나쯤 더 있어야 하나」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 9,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 73 99 1F 3D 6B 99 5F 85 4B 6D AF E7 3F 7D 9D 5F 4F 3D 53 99 73 FA 58 7B FB 9F 1F 9D 65 7B 75 E7 3F 73 75 91 9D 65 99 4B 79 3D 70 8C 87 41 DE E8 DD 7D 3D 6D 7D 55 87 16 5E 00 5E 57 65 85 57 9F D1 73 6D 57 E7 3F 53 69 57 65 3D 58 4C 73 53 67 9B 91 9D 65 8B 7B 0B E7 3F 34 FC 05 1F 79 70 8C 41 DE E8 DD 5D 69 5D 69 3D 6B 99 5F FC 85 9D 65 8B 4B 6D AF E7 3F 53 53 75 41 95 3D FB 39 FB B3 67 FD 16 83 87 8D 5F 85 7B 7B 7F 0B E7 3F FC 84 FC A4 9B 93 8B 55 8D 8B 00 66 8A 0B E7 3F 6B 8B 9D 65 FC 9B 1F 1B DE E8 DD 57 4B 57 3D FB 39 FB B3 9D 65 7B 85 6B 6D 7D 6D 1F 95 73 E7 3F 67 89 6B 6F 19 3D FA 34 FA 67 4B 73 3E E7 3F 5D 8D 67 3D 53 53 25 7B FB B3 55 85 52 16 57 79 AB 67 73 3E E7 3F 69 D1 99 3D 85 69 34 63 0F 87 6D FA 7F 83 FA 72 0B 49 57 6D 4B DE",
+        "patched_hex": "DD 61 7F 3D 2D 45 FB 3A AF E7 3F 96 26 3D 6C 51 E4 72 0A 8F 44 E7 3F 61 A5 1E E4 91 31 E4 1A 27 3D 68 88 4B 8A DE E8 DD 61 3D 9B 25 84 54 E4 A7 FA 7A 18 70 FD 53 92 E4 06 E4 BB E4 30 1E E7 3F 6C 53 1B 3D 98 7A A5 31 E4 1A E4 A5 31 E4 1F 6C E7 3F FC 2B FB 50 6C 22 28 3D 28 31 DE E8 DD 7A E4 24 4F 3D 2D E4 E1 1E E4 91 09 AF E7 3F 82 71 6E 3D FC 2B BA 6C A8 1E E4 8F 96 FB 8B E4 92 4B 5C 6C E7 3F FC 18 13 13 E4 FC 93 13 47 31 E4 FB 21 FC 6E 6C E7 3F 91 79 31 E4 18 E4 26 7F DE E8 DD A5 9B 5C 3D FC 2B BA 6C A8 31 E4 1F 45 E4 5E AB 01 E7 3F 68 FB 50 8A 3D 80 71 6C 70 28 3E 24 18 FA 96 3D 82 71 7B E7 3F BA E3 7B E4 71 FB E4 45 E4 FC 18 1E 01 7F 1D 1E DE E8 DD 0B D1 8C 3D FB 11 13 E4 A6 13 9B E4 FA 13 96 65 8F E4 1F 8B E4 E7 3F FC C6 FC 2D 09 7F E4 47 70 28 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뭐야, 자네도 그래?",
+          " 정말이지, 세상이 이런 판국인데",
+          " 우리는 뭘 하는 건가 싶네」",
+          "「뭐, 이제 와서 발버둥 쳐도 어쩔 수 없고~",
+          " 이렇게, 좋아하는 일을 하는 게",
+          " 나는 제일 좋더라고」",
+          "「참, 자네 알고 있나?",
+          " 여기에는 말이야, 최강으로 인정받은 자만",
+          " 참가할 수 있는 배틀이",
+          " 있다는 얘기야」",
+          "「하지만, 최강이라는 것도 애매하지",
+          " 우선은, 무기인가.",
+          " 그리고, 여기서 강함을 과시해야겠지.",
+          " 으~음, 결정적인 게 하나쯤 더 있어야 하나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5010,
+            "id": 1,
+            "before": [
+              44,
+              30,
+              241,
+              73
+            ],
+            "after": [
+              271,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D2": {
+      "japanese": "「なんだ、あんたもかい?\n まったく、こんな世の中だってのに\n なにやってんかね、オレらは」{NEW}\n「ま、いまさらジタバタしてもしゃ〜ないし\n こうして、スキなことをやってるのが\n 1番だねオレは」{NEW}\n「そうそう、あんた知ってるかい?\n ここにはよ、最強と認められたもののみが\n 参加をゆるされるバトルが\n あるって話だぜ」{NEW}\n「しかし、最強ってのもあいまいだよな\n とりあえず、武器かな。\n それと、ここでの強さもコジしねぇとな。\n う〜ん、もう1つぐらい決め手がほしいか」",
+      "baseline": "「뭐야, 자네도 그래?\n 정말이지, 세상이 이런 판국인데\n 우리는 뭘 하는 건가 싶네」{NEW}\n「뭐, 이제 와서 발버둥 쳐도 어쩔 수 없고~\n 이렇게, 좋아하는 일을 하는 게\n 나는 제일 좋더라고」{NEW}\n「참, 자네 알고 있나?\n 여기에는 말이야, 최강으로 인정받은 자만\n 참가할 수 있는 배틀이\n 있다는 얘기야」{NEW}\n「하지만, 최강이라는 것도 애매하지\n 우선은, 무기인가.\n 그리고, 여기서 강함을 과시해야겠지.\n 으~음, 결정적인 게 하나쯤 더 있어야 하나」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 9,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 73 99 1F 3D 6B 99 5F 85 4B 6D AF E7 3F 7D 9D 5F 4F 3D 53 99 73 FA 58 7B FB 9F 1F 9D 65 7B 75 E7 3F 73 75 91 9D 65 99 4B 79 3D 70 8C 87 41 DE E8 DD 7D 3D 6D 7D 55 87 16 5E 00 5E 57 65 85 57 9F D1 73 6D 57 E7 3F 53 69 57 65 3D 58 4C 73 53 67 9B 91 9D 65 8B 7B 0B E7 3F 34 FC 05 1F 79 70 8C 41 DE E8 DD 5D 69 5D 69 3D 6B 99 5F FC 85 9D 65 8B 4B 6D AF E7 3F 53 53 75 41 95 3D FB 39 FB B3 67 FD 16 83 87 8D 5F 85 7B 7B 7F 0B E7 3F FC 84 FC A4 9B 93 8B 55 8D 8B 00 66 8A 0B E7 3F 6B 8B 9D 65 FC 9B 1F 1B DE E8 DD 57 4B 57 3D FB 39 FB B3 9D 65 7B 85 6B 6D 7D 6D 1F 95 73 E7 3F 67 89 6B 6F 19 3D FA 34 FA 67 4B 73 3E E7 3F 5D 8D 67 3D 53 53 25 7B FB B3 55 85 52 16 57 79 AB 67 73 3E E7 3F 69 D1 99 3D 85 69 34 63 0F 87 6D FA 7F 83 FA 72 0B 49 57 6D 4B DE",
+        "patched_hex": "DD 61 7F 3D 2D 45 FB 3A AF E7 3F 96 26 3D 6C 51 E4 72 0A 8F 44 E7 3F 61 A5 1E E4 91 31 E4 1A 27 3D 68 88 4B 8A DE E8 DD 61 3D 9B 25 84 54 E4 A7 FA 7A 18 70 FD 53 92 E4 06 E4 BB E4 30 1E E7 3F 6C 53 1B 3D 98 7A A5 31 E4 1A E4 A5 31 E4 1F 6C E7 3F FC 2B FB 50 6C 22 28 3D 28 31 DE E8 DD 7A E4 24 4F 3D 2D E4 E1 1E E4 91 09 AF E7 3F 82 71 6E 3D FC 2B BA 6C A8 1E E4 8F 96 FB 8B E4 92 4B 5C 6C E7 3F FC 18 13 13 E4 FC 93 13 47 31 E4 FB 21 FC 6E 6C E7 3F 91 79 31 E4 18 E4 26 7F DE E8 DD A5 9B 5C 3D FC 2B BA 6C A8 31 E4 1F 45 E4 5E AB 01 E7 3F 68 FB 50 8A 3D 80 71 6C 70 28 3E 24 18 FA 96 3D 82 71 7B E7 3F BA E3 7B E4 71 FB E4 45 E4 FC 18 1E 01 7F 1D 1E DE E8 DD 0B D1 8C 3D FB 11 13 E4 A6 13 9B E4 FA 13 96 65 8F E4 1F 8B E4 E7 3F FC C6 FC 2D 09 7F E4 47 70 28 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뭐야, 자네도 그래?",
+          " 정말이지, 세상이 이런 판국인데",
+          " 우리는 뭘 하는 건가 싶네」",
+          "「뭐, 이제 와서 발버둥 쳐도 어쩔 수 없고~",
+          " 이렇게, 좋아하는 일을 하는 게",
+          " 나는 제일 좋더라고」",
+          "「참, 자네 알고 있나?",
+          " 여기에는 말이야, 최강으로 인정받은 자만",
+          " 참가할 수 있는 배틀이",
+          " 있다는 얘기야」",
+          "「하지만, 최강이라는 것도 애매하지",
+          " 우선은, 무기인가.",
+          " 그리고, 여기서 강함을 과시해야겠지.",
+          " 으~음, 결정적인 게 하나쯤 더 있어야 하나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5010,
+            "id": 1,
+            "before": [
+              44,
+              30,
+              241,
+              73
+            ],
+            "after": [
+              271,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "009-D3": {
+      "japanese": "「なんだ、あんたもかい?\n まったく、こんな世の中だってのに\n なにやってんかね、オレらは」{NEW}\n「ま、いまさらジタバタしてもしゃ〜ないし\n こうして、スキなことをやってるのが\n 1番だねオレは」{NEW}\n「そうそう、あんた知ってるかい?\n ここにはよ、最強と認められたもののみが\n 参加をゆるされるバトルが\n あるって話だぜ」{NEW}\n「しかし、最強ってのもあいまいだよな\n とりあえず、武器かな。\n それと、ここでの強さもコジしねぇとな。\n う〜ん、もう1つぐらい決め手がほしいか」",
+      "baseline": "「뭐야, 자네도 그래?\n 정말이지, 세상이 이런 판국인데\n 우리는 뭘 하는 건가 싶네」{NEW}\n「뭐, 이제 와서 발버둥 쳐도 어쩔 수 없고~\n 이렇게, 좋아하는 일을 하는 게\n 나는 제일 좋더라고」{NEW}\n「참, 자네 알고 있나?\n 여기에는 말이야, 최강으로 인정받은 자만\n 참가할 수 있는 배틀이\n 있다는 얘기야」{NEW}\n「하지만, 최강이라는 것도 애매하지\n 우선은, 무기인가.\n 그리고, 여기서 강함을 과시해야겠지.\n 으~음, 결정적인 게 하나쯤 더 있어야 하나」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 9,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 73 99 1F 3D 6B 99 5F 85 4B 6D AF E7 3F 7D 9D 5F 4F 3D 53 99 73 FA 58 7B FB 9F 1F 9D 65 7B 75 E7 3F 73 75 91 9D 65 99 4B 79 3D 70 8C 87 41 DE E8 DD 7D 3D 6D 7D 55 87 16 5E 00 5E 57 65 85 57 9F D1 73 6D 57 E7 3F 53 69 57 65 3D 58 4C 73 53 67 9B 91 9D 65 8B 7B 0B E7 3F 34 FC 05 1F 79 70 8C 41 DE E8 DD 5D 69 5D 69 3D 6B 99 5F FC 85 9D 65 8B 4B 6D AF E7 3F 53 53 75 41 95 3D FB 39 FB B3 67 FD 16 83 87 8D 5F 85 7B 7B 7F 0B E7 3F FC 84 FC A4 9B 93 8B 55 8D 8B 00 66 8A 0B E7 3F 6B 8B 9D 65 FC 9B 1F 1B DE E8 DD 57 4B 57 3D FB 39 FB B3 9D 65 7B 85 6B 6D 7D 6D 1F 95 73 E7 3F 67 89 6B 6F 19 3D FA 34 FA 67 4B 73 3E E7 3F 5D 8D 67 3D 53 53 25 7B FB B3 55 85 52 16 57 79 AB 67 73 3E E7 3F 69 D1 99 3D 85 69 34 63 0F 87 6D FA 7F 83 FA 72 0B 49 57 6D 4B DE",
+        "patched_hex": "DD 61 7F 3D 2D 45 FB 3A AF E7 3F 96 26 3D 6C 51 E4 72 0A 8F 44 E7 3F 61 A5 1E E4 91 31 E4 1A 27 3D 68 88 4B 8A DE E8 DD 61 3D 9B 25 84 54 E4 A7 FA 7A 18 70 FD 53 92 E4 06 E4 BB E4 30 1E E7 3F 6C 53 1B 3D 98 7A A5 31 E4 1A E4 A5 31 E4 1F 6C E7 3F FC 2B FB 50 6C 22 28 3D 28 31 DE E8 DD 7A E4 24 4F 3D 2D E4 E1 1E E4 91 09 AF E7 3F 82 71 6E 3D FC 2B BA 6C A8 1E E4 8F 96 FB 8B E4 92 4B 5C 6C E7 3F FC 18 13 13 E4 FC 93 13 47 31 E4 FB 21 FC 6E 6C E7 3F 91 79 31 E4 18 E4 26 7F DE E8 DD A5 9B 5C 3D FC 2B BA 6C A8 31 E4 1F 45 E4 5E AB 01 E7 3F 68 FB 50 8A 3D 80 71 6C 70 28 3E 24 18 FA 96 3D 82 71 7B E7 3F BA E3 7B E4 71 FB E4 45 E4 FC 18 1E 01 7F 1D 1E DE E8 DD 0B D1 8C 3D FB 11 13 E4 A6 13 9B E4 FA 13 96 65 8F E4 1F 8B E4 E7 3F FC C6 FC 2D 09 7F E4 47 70 28 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「뭐야, 자네도 그래?",
+          " 정말이지, 세상이 이런 판국인데",
+          " 우리는 뭘 하는 건가 싶네」",
+          "「뭐, 이제 와서 발버둥 쳐도 어쩔 수 없고~",
+          " 이렇게, 좋아하는 일을 하는 게",
+          " 나는 제일 좋더라고」",
+          "「참, 자네 알고 있나?",
+          " 여기에는 말이야, 최강으로 인정받은 자만",
+          " 참가할 수 있는 배틀이",
+          " 있다는 얘기야」",
+          "「하지만, 최강이라는 것도 애매하지",
+          " 우선은, 무기인가.",
+          " 그리고, 여기서 강함을 과시해야겠지.",
+          " 으~음, 결정적인 게 하나쯤 더 있어야 하나」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5010,
+            "id": 1,
+            "before": [
+              44,
+              30,
+              241,
+              73
+            ],
+            "after": [
+              271,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "034-D1": {
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "baseline": " 현재 보유 GP\n {RNUM} GP",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{RNUM}",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP",
+        "GP"
+      ],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 34,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+        "patched_hex": "3F FC 9B FB CE E4 73 A9 E4 FB 9D C3 E7 3F FE E1 3F FB 9D C3",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " 현재 보유 GP",
+          " ",
+          " GP"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "034-D2": {
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "baseline": " 현재 보유 GP\n {RNUM} GP",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{RNUM}",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP",
+        "GP"
+      ],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 34,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+        "patched_hex": "3F FC 9B FB CE E4 73 A9 E4 FB 9D C3 E7 3F FE E1 3F FB 9D C3",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " 현재 보유 GP",
+          " ",
+          " GP"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "034-D3": {
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "baseline": " 현재 보유 GP\n {RNUM} GP",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{RNUM}",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP",
+        "GP"
+      ],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 34,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+        "patched_hex": "3F FC 9B FB CE E4 73 A9 E4 FB 9D C3 E7 3F FE E1 3F FB 9D C3",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          " 현재 보유 GP",
+          " ",
+          " GP"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "048-D1": {
+      "japanese": "『バトルポイントがたりません』\n",
+      "baseline": "『배틀 포인트가 부족합니다』\n",
+      "parts": [
+        "",
+        null,
+        "\n"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 48,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 00 66 8A 31 6C 98 66 0B 5F 89 7D 5B 99 B1 E7",
+        "patched_hex": "DD FB 21 FC 6E E4 48 8F 66 13 E4 69 FB DC FC 8E 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『배틀 포인트가 부족합니다』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5715,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5782,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5849,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5916,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5983,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6050,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6145,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6240,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6335,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6402,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6519,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6586,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6653,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6748,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6815,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6882,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6977,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7072,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7139,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7231,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7340,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7435,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7502,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7597,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7664,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7759,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7826,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7893,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 7985,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 8105,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "048-D2": {
+      "japanese": "『バトルポイントがたりません』\n",
+      "baseline": "『배틀 포인트가 부족합니다』\n",
+      "parts": [
+        "",
+        null,
+        "\n"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 48,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 00 66 8A 31 6C 98 66 0B 5F 89 7D 5B 99 B1 E7",
+        "patched_hex": "DD FB 21 FC 6E E4 48 8F 66 13 E4 69 FB DC FC 8E 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『배틀 포인트가 부족합니다』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5715,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5782,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5849,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5916,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5983,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6050,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6145,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6240,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6335,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6402,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6519,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6586,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6653,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6748,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6815,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6882,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6977,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7072,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7139,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7231,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7340,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7435,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7502,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7597,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7664,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7759,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7826,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7893,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 7985,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 8105,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "048-D3": {
+      "japanese": "『バトルポイントがたりません』\n",
+      "baseline": "『배틀 포인트가 부족합니다』\n",
+      "parts": [
+        "",
+        null,
+        "\n"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 48,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 00 66 8A 31 6C 98 66 0B 5F 89 7D 5B 99 B1 E7",
+        "patched_hex": "DD FB 21 FC 6E E4 48 8F 66 13 E4 69 FB DC FC 8E 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『배틀 포인트가 부족합니다』"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5715,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5782,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5849,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5916,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5983,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6050,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6145,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6240,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6335,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6402,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6519,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6586,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6653,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6748,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6815,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6882,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6977,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7072,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7139,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7231,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7340,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7435,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7502,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7597,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7664,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7759,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7826,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7893,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 7985,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 8105,
+            "id": 1,
+            "before": [
+              64,
+              0,
+              175,
+              41
+            ],
+            "after": [
+              177,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "049-D1": {
+      "japanese": "『こちらの商品は品切れです』\n",
+      "baseline": "『이 상품은 품절입니다』\n",
+      "parts": [
+        "",
+        null,
+        "\n"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 49,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 53 61 87 7B FB 10 FB 11 41 FB 11 FB E4 8D 25 59 B1 E7",
+        "patched_hex": "DD 24 E4 0A FC 85 8A E4 FC 85 FB D2 FB C2 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『이 상품은 품절입니다』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "049-D2": {
+      "japanese": "『こちらの商品は品切れです』\n",
+      "baseline": "『이 상품은 품절입니다』\n",
+      "parts": [
+        "",
+        null,
+        "\n"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 49,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 53 61 87 7B FB 10 FB 11 41 FB 11 FB E4 8D 25 59 B1 E7",
+        "patched_hex": "DD 24 E4 0A FC 85 8A E4 FC 85 FB D2 FB C2 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『이 상품은 품절입니다』"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "049-D3": {
+      "japanese": "『こちらの商品は品切れです』\n",
+      "baseline": "『이 상품은 품절입니다』\n",
+      "parts": [
+        "",
+        null,
+        "\n"
+      ],
+      "latin": [],
+      "seed": {
+        "field": "COLOIN1.DAT",
+        "string_id": 49,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 53 61 87 7B FB 10 FB 11 41 FB 11 FB E4 8D 25 59 B1 E7",
+        "patched_hex": "DD 24 E4 0A FC 85 8A E4 FC 85 FB D2 FB C2 32 79 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『이 상품은 품절입니다』"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

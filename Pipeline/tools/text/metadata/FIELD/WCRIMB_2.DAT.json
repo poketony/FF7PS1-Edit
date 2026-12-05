@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "プレート断面",
-      "baseline": "플레이트 단면 ",
+      "baseline": "플레이트 단면",
       "seed": {
         "field": "WCRIMB_2.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "2D 8C D0 66 FE 07 FA 4A",
-        "patched_hex": "7D DC 6C 66 E4 FA 65 59 E4"
+        "patched_hex": "7D DC 6C 66 E4 FA 65 59 E4",
+        "rewrite_runs": [
+          "플레이트 단면"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D1": {
       "japanese": "{CLOUD}\n「ここにもバッテリーが必要だな」",
-      "baseline": "{CLOUD}\n「여기도 배터리를 껴야겠군」",
+      "baseline": "{CLOUD}\n「여기에도 배터리가 필요하겠군」",
       "seed": {
         "field": "WCRIMB_2.DAT",
         "string_id": 9,
@@ -33,7 +36,29 @@
           1
         ],
         "japanese_hex": "EA E7 DD 53 53 75 85 00 9C 64 88 D0 0B FA 00 FC BE 1F 73 DE",
-        "patched_hex": "EA E7 DD 82 71 45 E4 FB 21 D9 88 0D E4 FC 86 7F 1D 23 DE"
+        "patched_hex": "EA E7 DD 82 71 45 E4 FB 21 D9 88 0D E4 FC 86 7F 1D 23 DE",
+        "rewrite_runs": [
+          "「여기에도 배터리가 필요하겠군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2329,
+            "id": 1,
+            "before": [
+              80,
+              20,
+              190,
+              41
+            ],
+            "after": [
+              199,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -41,12 +66,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D1": {
       "japanese": "{CLOUD}\n「しまった。\n もうバッテリーがない……」",
-      "baseline": "{CLOUD}\n「이런.\n 더는 배터리가 없어……」",
+      "baseline": "{CLOUD}\n「이런.\n 배터리가 다 떨어졌네……」",
       "seed": {
         "field": "WCRIMB_2.DAT",
         "string_id": 10,
@@ -54,7 +79,30 @@
           1
         ],
         "japanese_hex": "EA E7 DD 57 7D 9D 5F 3E E7 3F 85 69 00 9C 64 88 D0 0B 73 6D D2 D2 DE",
-        "patched_hex": "EA E7 DD 6C 51 3E E7 3F 55 31 E4 FB 21 D9 88 13 E4 30 09 D2 D2 DE"
+        "patched_hex": "EA E7 DD 6C 51 3E E7 3F 55 31 E4 FB 21 D9 88 13 E4 30 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「이런.",
+          " 배터리가 다 떨어졌네……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2410,
+            "id": 1,
+            "before": [
+              80,
+              20,
+              167,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -64,7 +112,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
@@ -79,7 +127,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -87,12 +138,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "プレート断面",
-      "baseline": "알레로트 단만",
+      "baseline": "플레이트 단면",
       "seed": {
         "field": "WCRIMB_2.DAT",
         "string_id": 0,
@@ -101,7 +152,10 @@
           3
         ],
         "japanese_hex": "2D 8C D0 66 FE 07 FA 4A",
-        "patched_hex": "E1 DC 8E 66 E4 FA 65 5C"
+        "patched_hex": "E1 DC 8E 66 E4 FA 65 5C",
+        "rewrite_runs": [
+          "플레이트 단면"
+        ]
       },
       "parts": [
         "",
@@ -109,12 +163,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D2-3": {
       "japanese": "{CLOUD}\n「ここにもバッテリーが必要だな」",
-      "baseline": "{CLOUD}\n「여기에도 배터리를 껴야겠군」",
+      "baseline": "{CLOUD}\n「여기에도 배터리가 필요하겠군」",
       "seed": {
         "field": "WCRIMB_2.DAT",
         "string_id": 9,
@@ -123,7 +177,46 @@
           3
         ],
         "japanese_hex": "EA E7 DD 53 53 75 85 00 9C 64 88 D0 0B FA 00 FC BE 1F 73 DE",
-        "patched_hex": "EA E7 DD 82 71 6E 45 E4 FB 21 D9 88 0D E4 FC 86 7F 1D 23 DE"
+        "patched_hex": "EA E7 DD 82 71 6E 45 E4 FB 21 D9 88 0D E4 FC 86 7F 1D 23 DE",
+        "rewrite_runs": [
+          "「여기에도 배터리가 필요하겠군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2329,
+            "id": 1,
+            "before": [
+              80,
+              20,
+              190,
+              41
+            ],
+            "after": [
+              199,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2329,
+            "id": 1,
+            "before": [
+              80,
+              20,
+              190,
+              41
+            ],
+            "after": [
+              199,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -131,12 +224,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D2-3": {
       "japanese": "{CLOUD}\n「しまった。\n もうバッテリーがない……」",
-      "baseline": "{CLOUD}\n「로런.\n 비는 배터리가 무어……」",
+      "baseline": "{CLOUD}\n「이런.\n 배터리가 다 떨어졌네……」",
       "seed": {
         "field": "WCRIMB_2.DAT",
         "string_id": 10,
@@ -145,7 +238,47 @@
           3
         ],
         "japanese_hex": "EA E7 DD 57 7D 9D 5F 3E E7 3F 85 69 00 9C 64 88 D0 0B 73 6D D2 D2 DE",
-        "patched_hex": "EA E7 DD 8E 51 3E E7 3F 43 31 E4 FB 21 D9 88 13 E4 80 09 D2 D2 DE"
+        "patched_hex": "EA E7 DD 8E 51 3E E7 3F 43 31 E4 FB 21 D9 88 13 E4 80 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「이런.",
+          " 배터리가 다 떨어졌네……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2410,
+            "id": 1,
+            "before": [
+              80,
+              20,
+              167,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2410,
+            "id": 1,
+            "before": [
+              80,
+              20,
+              167,
+              57
+            ],
+            "after": [
+              179,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -155,7 +288,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

@@ -1,13 +1,14 @@
 import csv
 import gzip
 import json
+import re
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from hashlib import sha256
 from struct import pack, pack_into, unpack_from
 from unicodedata import normalize
 
-from text.workspace import read_manifest
+from text.workspace import UNMAPPED, read_manifest
 
 from common.disc import Disc, image_path, open_base
 from text import command_font, field_edits, review
@@ -120,12 +121,32 @@ def tokens(data):
     offset = 0
     while offset < len(data):
         code = data[offset]
+        if code == 0xF8:
+            from font.name_runtime import decode_rare
+            if decode_rare(data[offset:offset + 3]) is not None:
+                yield data[offset:offset + 3], True
+                offset += 3
+                continue
         width = 3 if 0xEA <= code <= 0xF0 else 2 if code == 0xF8 or 0xFA <= code <= 0xFE else 1
         if offset + width > len(data):
             raise ValueError("truncated expanded kernel token")
         glyph = code < 0xE7 or 0xFA <= code <= 0xFE
         yield data[offset:offset + width], glyph
         offset += width
+
+
+def extended_ordinals(data):
+    from font.name_runtime import decode_rare
+    chunks = archive(data)
+    result = set()
+    for _, (index, count) in TABLES.items():
+        for entry in strings(chunks[index].data, count, index == TABLES["command"][0]):
+            if not entry.terminated:
+                continue
+            for raw, glyph in tokens(entry.raw):
+                if glyph and (ordinal := decode_rare(raw)) is not None:
+                    result.add(ordinal)
+    return tuple(sorted(result))
 
 
 def show(entry, reading, small=False):
@@ -151,16 +172,67 @@ def western(text):
     return bool(review.LATIN.search(normalize("NFKC", review.CONTROL.sub("", text))))
 
 
-def status(original, patched, japanese, small=False):
+def status(original, patched, japanese, small=False, *, allow_empty=False):
     if not original.terminated or not patched.terminated or japanese is None:
         return "unreadable"
     if western(japanese) and not review.JAPANESE.search(review.CONTROL.sub("", japanese)):
         return "protected_latin"
     if not review.JAPANESE.search(review.CONTROL.sub("", japanese)):
         return "no_japanese_text"
-    if not patched.raw or (not small and any(not glyph for e in (original, patched) for _, glyph in tokens(e.raw))):
+    if (not patched.raw and not allow_empty
+            or not small and any(not glyph for e in (original, patched) for _, glyph in tokens(e.raw))):
         return "control_or_empty"
-    return "editable"
+    return "editable" if patched.raw else "editable_empty"
+
+
+def table_status(table, index, original, patched, japanese, jp, ko):
+    # An offset into the pointer table can decode as text, e.g. command help 0
+    # points one byte before command help 1 in both source editions.
+    first_text = 2 * TABLES[table][1]
+    if original.start < first_text or patched.start < first_text:
+        return "pointer_table"
+    # The equipment/item description getter indexes the matching name table at
+    # the same index. A real item with a terminated empty description is editable.
+    # Battle text has an indexed getter even when its translated slot is FF.
+    allow_empty = table == "battle" and 0 < index < 128
+    if (table == "weapon_help" and japanese or
+            not patched.raw and table in ("item_help", "armor_help", "accessory_help")):
+        block, count = TABLES[table.removesuffix("_help")]
+        named_equipment = all((entry := strings(chunks[block].data, count)[index]).terminated
+                              and entry.raw for chunks in (jp, ko))
+        if table == "weapon_help" and not named_equipment:
+            return "unreadable"
+        allow_empty = named_equipment
+    state = status(original, patched, japanese, table == "command", allow_empty=allow_empty)
+    if (state == "control_or_empty" and original.raw and patched.raw
+            and table in ("ability", "ability_help", "battle")):
+        a, b = (tuple(raw for raw, glyph in tokens(entry.raw) if not glyph)
+                for entry in (original, patched))
+        if a and a == b and all(
+                raw == b"\xf8\x02" or table == "battle" and 0xEA <= raw[0] <= 0xF0 and len(raw) == 3
+                for raw in a):
+            return "editable_with_controls"
+    return state
+
+
+def editable_text(state, korean):
+    return state == "editable_empty" or (
+        state in ("editable", "editable_with_controls") and bool(korean) and not UNMAPPED.search(korean)
+    )
+
+
+def encode_with_controls(value, stock, codes, label):
+    controls = [(ff7text.decodeKernel(raw, japanese=True), raw)
+                for raw, glyph in tokens(stock) if not glyph]
+    parts = re.split(r"(\{[^{}]+\})", value)
+    if parts[1::2] != [name for name, _ in controls]:
+        raise ValueError(f"{label}: the kernel text controls differ from the original")
+    output = bytearray()
+    for index, part in enumerate(parts[::2]):
+        if index:
+            output.extend(controls[index - 1][1])
+        output.extend(b"".join(codes[char] for char in part))
+    return bytes(output)
 
 
 def original_text(entry):
@@ -170,11 +242,12 @@ def original_text(entry):
         return None
 
 
-def compact_dictionary_strings(values, reverse=False):
+def compact_dictionary_strings(values, reverse=False, *, order=None):
     first_text = len(values) * 2
     result = bytearray(first_text)
     addresses = {}
-    order = range(len(values) - 1, -1, -1) if reverse else range(len(values))
+    if order is None:
+        order = range(len(values) - 1, -1, -1) if reverse else range(len(values))
     for index in order:
         value = values[index]
         address = addresses.get(value)
@@ -208,7 +281,25 @@ def compact_dictionary_strings(values, reverse=False):
     return result
 
 
-def compact_strings(size, entries, changes, small=False):
+def nearby_dictionary_order(values, reverse=True):
+    # Group descriptions with matching four-byte fragments inside the F9 lookback window.
+    fragments = []
+    for value in values:
+        chunks = (value[start:start + 4] for start in range(len(value) - 4))
+        fragments.append({chunk for chunk in chunks if all(not 0xE7 <= byte < 0xFA for byte in chunk)})
+    remaining = list(range(len(values)))
+    if reverse:
+        remaining.reverse()
+    order, previous = [], set()
+    while remaining:
+        index = max(remaining, key=lambda i: len(previous & fragments[i]))
+        order.append(index)
+        remaining.remove(index)
+        previous = fragments[index]
+    return order
+
+
+def compact_strings(size, entries, changes, small=False, *, dictionary=True, grow_complete=False):
     incomplete = {i: entry for i, entry in enumerate(entries) if not entry.terminated}
     # The Korean key-item help table points its final placeholders at one
     # trailing 00 byte, without FF. Keep that byte and those pointers exactly.
@@ -227,7 +318,7 @@ def compact_strings(size, entries, changes, small=False):
             address = len(result)
             result.extend(raw)
         pack_into("<H", result, i * 2, address)
-    if len(result) > limit and not small:
+    if len(result) > limit and not small and dictionary:
         result = compact_dictionary_strings(values)
         if len(result) > limit:
             # The 64-byte dictionary window depends on physical string order.
@@ -235,8 +326,16 @@ def compact_strings(size, entries, changes, small=False):
             alternate = compact_dictionary_strings(values, reverse=True)
             if len(alternate) < len(result):
                 result = alternate
+        if len(result) > limit:
+            alternate = compact_dictionary_strings(values, order=nearby_dictionary_order(values))
+            if len(alternate) < len(result):
+                result = alternate
     if len(result) > limit:
-        raise ValueError("the edited kernel text does not fit in the original text block")
+        if not grow_complete or incomplete:
+            raise ValueError(f"the edited kernel text needs {len(result)} bytes in a {limit}-byte block")
+        # The native loader derives RAM offsets from each member's uncompressed size.
+        # Complete help and battle text tables can grow within the checked allocations.
+        size = (len(result) + 3) & ~3
     result = result.ljust(size, b"\xFF")
     if incomplete:
         result[-1] = 0
@@ -245,7 +344,7 @@ def compact_strings(size, entries, changes, small=False):
     return result
 
 
-def replacements(data, entries, changes, small=False):
+def replacements(data, entries, changes, small=False, *, dictionary=True, grow_complete=False):
     # Retain every byte that an untouched entry reads, including bytes used by its dictionary references.
     result = bytearray(data)
     start = 2 * len(entries)
@@ -264,7 +363,8 @@ def replacements(data, entries, changes, small=False):
             address = next((i for i in range(start, maximum + 1)
                             if held.isdisjoint(range(i, i + len(value)))), None)
         if address is None:
-            result = compact_strings(len(data), entries, changes, small)
+            result = compact_strings(len(data), entries, changes, small, dictionary=dictionary,
+                                     grow_complete=grow_complete)
             break
         pack_into("<H", result, 2 * index, address)
         result[address:address + len(value)] = value
@@ -335,9 +435,11 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
         original = Disc(stream)
         reference = archive(original.file("INIT", "KERNEL.BIN")[1])
         japanese_window = original.file("INIT", "WINDOW.BIN")[1]
-        from text.legacy_codebook import large_text_codes
-        codes = large_text_codes(window, japanese_window, font,
-            project / "Pipeline/원본자료/한글패치-인코딩/ff7K(PS).tbl")
+        from text.legacy_codebook import large_reading, large_text_codes
+
+        table_path = project / "Pipeline/원본자료/한글패치-인코딩/ff7K(PS).tbl"
+        codes = large_text_codes(window, japanese_window, font, table_path, extended=True)
+    legacy_reading = None
     chunks = archive(stock)
     updated = {}
     if scene_index is not None:
@@ -349,9 +451,10 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
         from text import default_names
 
         default_names.verify_roman(window, japanese_window)
+        _, initial = default_names.load(project)
         updated[3] = default_names.patch_slots(
             chunks[3].data, reference[3].data, default_names.PARTY_OFFSET, default_names.PARTY_STRIDE,
-            default_names.INIT, codes,
+            initial, codes,
         )
     ui_context = None
     for name, edits_for_table in edits.items():
@@ -378,30 +481,51 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
             label = f"Disc {number} {name} #{index}"
             if jp[index].raw != jp_guard or ko[index].raw != ko_guard:
                 raise ValueError(f"{label}: Japanese or Korean source text differs")
-            state = status(jp[index], ko[index], original_text(jp[index]), small)
+            japanese = original_text(jp[index])
+            state = table_status(name, index, jp[index], ko[index], japanese, reference, chunks)
             styled_limit = (name == "ability" and 128 <= index < 200
                             and jp[index].raw.startswith(b"\xf8\x02")
                             and ko[index].raw.startswith(b"\xf8\x02")
                             and all(glyph for entry in (jp[index], ko[index])
                                     for _, glyph in tokens(entry.raw[2:])))
-            if state != "editable" and not styled_limit and not (state == "protected_latin" and
+            if state not in ("editable", "editable_empty", "editable_with_controls") and not styled_limit and not (state == "protected_latin" and
                     kernel_ui.allow_latin(name, index, jp[index], ko[index], value)):
                 raise ValueError(f"{label}: the original Latin text, control codes or empty entry are protected")
-            if state == "editable":
-                original_words = review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", original_text(jp[index]))))
-                translated_words = review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", value)))
-                remaining = iter(translated_words)
-                if any(not any(word == candidate for candidate in remaining) for word in original_words):
-                    raise ValueError(f"{label}: preserve every original English fragment")
+            restore_period = False
+            if state in ("editable", "editable_empty", "editable_with_controls"):
+                language_pattern = review.LATIN
+                if name == "battle":
+                    language_pattern = re.compile(r"(?<![A-Za-z0-9])L[12]\+R[12]\+SELECT(?![A-Za-z0-9])|"
+                                                  + review.LATIN.pattern)
+                original_words = language_pattern.findall(normalize("NFKC", review.CONTROL.sub("", japanese)))
+                translated = normalize("NFKC", review.CONTROL.sub("", value))
+                position = 0
+                for word in original_words:
+                    match = re.search(rf"(?<![A-Za-z0-9]){re.escape(word)}(?![A-Za-z0-9])", translated[position:])
+                    if match is None:
+                        # Some original Korean descriptions already translate or omit an English fragment.
+                        # Allow their final period to be restored while keeping the entire old text byte-for-byte.
+                        if name.endswith("_help") and japanese.endswith("。") and value.endswith("."):
+                            if legacy_reading is None:
+                                legacy_reading = large_reading(window, japanese_window, font, table_path)
+                            restore_period = show(ko[index], legacy_reading) == value[:-1]
+                        if not restore_period:
+                            raise ValueError(f"{label}: preserve every original English fragment")
+                        break
+                    position += match.end()
             try:
-                if kernel_ui.is_ui(name, index):
+                if restore_period:
+                    encoded = ko[index].raw + glyphs["."]
+                elif kernel_ui.is_ui(name, index):
                     if original_text(jp[index]) != kernel_ui.ROWS[index][0]:
                         raise ValueError(f"{label}: the verified literal UI source differs")
                     if ui_context is None:
                         ui_context = kernel_ui.font_context(window, japanese_window, font)
                     encoded = kernel_ui.encode(index, value, *ui_context)
                 else:
-                    if styled_limit:
+                    if state == "editable_with_controls":
+                        encoded = encode_with_controls(value, ko[index].raw, glyphs, label)
+                    elif styled_limit:
                         prefix = "{COLOR 02}"
                         if not value.startswith(prefix) or review.CONTROL.search(value[len(prefix):]):
                             raise ValueError(f"{label}: preserve the original limit-name color")
@@ -414,7 +538,12 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
                 changes[index] = encoded
         if changes:
             try:
-                updated[chunk] = replacements(chunks[chunk].data, ko, changes, small)
+                # Name getters return a pointer to raw glyphs; only description
+                # and battle text getters expand newly written F9 references.
+                help_table = name.endswith("_help")
+                updated[chunk] = replacements(chunks[chunk].data, ko, changes, small,
+                                              dictionary=help_table or name == "battle",
+                                              grow_complete=help_table or name == "battle")
             except ValueError as exc:
                 raise ValueError(f"Disc {number} {name}: {exc}") from exc
     return "INIT", "KERNEL.BIN", replace_archive(stock, chunks, updated) if updated else stock
@@ -487,7 +616,7 @@ def export(project, output, tables, font, references=review.REFERENCE):
                     row_small = small or name == "battle" and i in (43, 44, 45)
                     japanese = original_text(first)
                     korean = show(second, small_map if row_small else table_reading, row_small)
-                    verdict = status(first, second, japanese, small)
+                    verdict = table_status(name, i, first, second, japanese, jp, ko)
                     key = normalize("NFC", japanese or "").strip()
                     candidates = modern[name, key]
                     row = {
@@ -501,7 +630,7 @@ def export(project, output, tables, font, references=review.REFERENCE):
                     }
                     stream.write(json.dumps(row, ensure_ascii=False) + "\n")
                     counts[verdict] += 1
-                    if verdict == "editable" and candidates:
+                    if editable_text(verdict, korean):
                         draft.append({**row, "text": ""})
     (output / "kernel-edits.json").write_text(json.dumps(draft, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     summary = {

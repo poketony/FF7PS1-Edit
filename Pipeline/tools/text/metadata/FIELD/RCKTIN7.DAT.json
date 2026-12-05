@@ -106,7 +106,7 @@
     },
     "153-D1": {
       "japanese": "シエラ\n「急いで。\n 脱出ポッドを切りはなすわよ」",
-      "baseline": "시에라\n「서둘러요.\n 탈출 포드를 분리할게요」",
+      "baseline": "시에라\n「서둘러.\n 탈출 포드를 분리할게」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -117,8 +117,8 @@
         "patched_hex": "56 6E 86 E7 DD FC 4C 6D 25 3E E7 3F FD A4 FA 6F 31 9C 26 9B FB E4 89 41 73 59 97 95 DE",
         "rewrite_runs": [
           "시에라",
-          "「서둘러요.",
-          " 탈출 포드를 분리할게요」"
+          "「서둘러.",
+          " 탈출 포드를 분리할게」"
         ]
       },
       "parts": [
@@ -136,7 +136,7 @@
     },
     "154-D1": {
       "japanese": "{CID}\n「おい、シエラ!\n このヘッポコポッドは動くのか?」",
-      "baseline": "{CID}\n「야, 시에라!\n 이 고물 포드, 멀쩡한 거야?」",
+      "baseline": "{CID}\n「야, 시에라!\n 이 고물 포드가 작동은 하는 거야?」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -147,7 +147,26 @@
         "patched_hex": "F2 E7 DD 71 6D 3D 56 6E 86 AE E7 3F 53 7B 46 9C 31 52 31 9C 26 41 FA 44 4F 7B 4B AF DE",
         "rewrite_runs": [
           "「야, 시에라!",
-          " 이 고물 포드, 멀쩡한 거야?」"
+          " 이 고물 포드가 작동은 하는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2324,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              193,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -163,7 +182,7 @@
     },
     "155-D1": {
       "japanese": "シエラ\n「だいじょうぶ」{NEW}\n「ついさっきまで\n 私がチェックしていたから」",
-      "baseline": "시에라\n「괜찮아요」{NEW}\n「방금 전까지\n 제가 점검했거든요」",
+      "baseline": "시에라\n「괜찮아」{NEW}\n「방금 전까지\n 내가 점검했으니까」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -174,9 +193,9 @@
         "patched_hex": "56 6E 86 E7 DD 1F 6D 17 A3 69 05 DE E8 DD 63 6D 55 9D 4D 7D 25 E7 3F FC B5 0B 60 AA 9C 4E 57 65 6D 5F 4B 87 DE",
         "rewrite_runs": [
           "시에라",
-          "「괜찮아요」",
+          "「괜찮아」",
           "「방금 전까지",
-          " 제가 점검했거든요」"
+          " 내가 점검했으니까」"
         ]
       },
       "parts": [
@@ -223,7 +242,7 @@
     },
     "157-D1": {
       "japanese": "シエラ\n「……ありがとう」",
-      "baseline": "시에라\n「……고마워요」",
+      "baseline": "시에라\n「……고마워」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -234,7 +253,7 @@
         "patched_hex": "56 6E 86 E7 DD D2 D2 6B 89 0B 67 69 DE",
         "rewrite_runs": [
           "시에라",
-          "「……고마워요」"
+          "「……고마워」"
         ]
       },
       "parts": [
@@ -356,7 +375,7 @@
     },
     "153-D2-3": {
       "japanese": "シエラ\n「急いで。\n 脱出ポッドを切りはなすわよ」",
-      "baseline": "시에라\n「서둘러요.\n 탈출 포드를 분리할게요」",
+      "baseline": "시에라\n「서둘러.\n 탈출 포드를 분리할게」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -368,8 +387,8 @@
         "patched_hex": "B0 6E A8 E7 DD 54 FA 79 50 85 3E E7 3F 22 FB 08 E4 48 02 0D E4 FA 8D 09 FA 48 E4 18 FB A2 85 DE",
         "rewrite_runs": [
           "시에라",
-          "「서둘러요.",
-          " 탈출 포드를 분리할게요」"
+          "「서둘러.",
+          " 탈출 포드를 분리할게」"
         ]
       },
       "parts": [
@@ -387,7 +406,7 @@
     },
     "154-D2-3": {
       "japanese": "{CID}\n「おい、シエラ!\n このヘッポコポッドは動くのか?」",
-      "baseline": "{CID}\n「야, 시에라!\n 이 고물 포드, 멀쩡한 거야?」",
+      "baseline": "{CID}\n「야, 시에라!\n 이 고물 포드가 작동은 하는 거야?」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -399,7 +418,43 @@
         "patched_hex": "F2 E7 DD 09 6C 3D B0 6E A8 AE E4 6C E4 1E FB 10 E4 48 02 31 E7 3F FB B4 9C 90 E4 BB E4 91 31 E4 18 FB 3A AF DE",
         "rewrite_runs": [
           "「야, 시에라!",
-          " 이 고물 포드, 멀쩡한 거야?」"
+          " 이 고물 포드가 작동은 하는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2324,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              193,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2324,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              193,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -415,7 +470,7 @@
     },
     "155-D2-3": {
       "japanese": "シエラ\n「だいじょうぶ」{NEW}\n「ついさっきまで\n 私がチェックしていたから」",
-      "baseline": "시에라\n「괜찮아요」{NEW}\n「방금 전까지\n 제가 점검했거든요」",
+      "baseline": "시에라\n「괜찮아」{NEW}\n「방금 전까지\n 내가 점검했으니까」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -427,9 +482,9 @@
         "patched_hex": "B0 6E A8 E7 DD FA 21 FD 0E 7A 85 DE E8 DD FB 20 25 E4 95 27 9B E7 3F 56 13 E4 BD 4E E4 0E 0B 32 27 85 DE",
         "rewrite_runs": [
           "시에라",
-          "「괜찮아요」",
+          "「괜찮아」",
           "「방금 전까지",
-          " 제가 점검했거든요」"
+          " 내가 점검했으니까」"
         ]
       },
       "parts": [
@@ -477,7 +532,7 @@
     },
     "157-D2-3": {
       "japanese": "シエラ\n「……ありがとう」",
-      "baseline": "시에라\n「……고마워요」",
+      "baseline": "시에라\n「……고마워」",
       "seed": {
         "field": "RCKTIN7.DAT",
         "discs": [
@@ -489,7 +544,7 @@
         "patched_hex": "B0 6E A8 E7 DD D2 D2 1E 5A FB B7 85 DE",
         "rewrite_runs": [
           "시에라",
-          "「……고마워요」"
+          "「……고마워」"
         ]
       },
       "parts": [

@@ -4,7 +4,7 @@
   "rows": {
     "004": {
       "japanese": "神羅屋敷2階",
-      "baseline": "신라저택 2층  ",
+      "baseline": "신라 저택 2층",
       "seed": {
         "field": "SININ2_2.DAT",
         "string_id": 4,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FB 0F FD 78 35 FB 15",
-        "patched_hex": "77 A8 94 FC 5C E4 35 FC 37 E4 E4"
+        "patched_hex": "77 A8 94 FC 5C E4 35 FC 37 E4 E4",
+        "rewrite_runs": [
+          "신라 저택 2층"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "B0 7C 16 9C 4E 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 B2 9C E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 B2 9C E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『매직 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「セフィロスさんの姿が見えないんだ。\n たしかに、この部屋に入っていったのを\n 見たんだけど……」",
-      "baseline": "「세피로스씨의 모습이 안보여.\n 확실히,이 방으로 들어간 걸\n 봤지만……」",
+      "baseline": "「세피로스 씨가 안 보여.\n 분명히 이 방으로 들어가는 걸\n 봤는데……」",
       "seed": {
         "field": "SININ2_2.DAT",
         "string_id": 18,
@@ -60,7 +66,12 @@
           3
         ],
         "japanese_hex": "DD 5A 44 A6 8E 58 55 99 7B FD 81 0B FB CF 6F 73 6D 99 1F 3E E7 3F 5F 57 4B 75 3D 53 7B FB 18 FB 0F 75 FB 0A 9D 65 6D 9D 5F 7B 9B E7 3F FB CF 5F 99 1F 51 27 D2 D2 DE",
-        "patched_hex": "DD 72 76 8E 58 FB 7E 7B E4 5E FC 66 6C E4 8D 67 82 3E E7 3F FC A2 78 AD 3D 6C E4 FB 20 0B 8E E4 4B 09 15 E4 1A E7 3F FD 53 9B 5C D2 D2 DE"
+        "patched_hex": "DD 72 76 8E 58 FB 7E 7B E4 5E FC 66 6C E4 8D 67 82 3E E7 3F FC A2 78 AD 3D 6C E4 FB 20 0B 8E E4 4B 09 15 E4 1A E7 3F FD 53 9B 5C D2 D2 DE",
+        "rewrite_runs": [
+          "「세피로스 씨가 안 보여.",
+          " 분명히 이 방으로 들어가는 걸",
+          " 봤는데……」"
+        ]
       },
       "parts": [
         "",
@@ -72,12 +83,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "「セフィロスさんの\n ようすが変なんだ」",
-      "baseline": "「세피로스씨가\n 이상해보여」",
+      "baseline": "「세피로스 씨가\n 좀 이상해 보여」",
       "seed": {
         "field": "SININ2_2.DAT",
         "string_id": 19,
@@ -87,7 +98,11 @@
           3
         ],
         "japanese_hex": "DD 5A 44 A6 8E 58 55 99 7B E7 3F 95 69 59 0B FA 7A 73 99 1F DE",
-        "patched_hex": "DD 72 76 8E 58 FB 7E 13 E7 3F 6C 0A 01 67 82 DE"
+        "patched_hex": "DD 72 76 8E 58 FB 7E 13 E7 3F 6C 0A 01 67 82 DE",
+        "rewrite_runs": [
+          "「세피로스 씨가",
+          " 좀 이상해 보여」"
+        ]
       },
       "parts": [
         "",
@@ -97,12 +112,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "「ゆかに文字がきざまれている」\n        {GREEN}【3】 … 右 59",
-      "baseline": "「바닥에 문자가 새겨져있다」\n        {GREEN}【3】 … 우 59",
+      "baseline": "「바닥에 글자가 새겨져 있다」\n        {GREEN}【3】 … 오른쪽 59",
       "seed": {
         "field": "SININ2_2.DAT",
         "string_id": 24,
@@ -112,7 +127,12 @@
           3
         ],
         "japanese_hex": "DD 93 4B 75 FE 1D FB 50 0B 4D 15 7D 8D 65 6D 8B DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 D7 36 D8 3F D2 3F FA A8 3F 38 3C",
-        "patched_hex": "DD A7 FA 64 6E E4 60 92 13 E4 FB 4B FA 0F FB D8 91 79 DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 FD CB 36 FD CC 3F D2 3F 68 3F 38 3C"
+        "patched_hex": "DD A7 FA 64 6E E4 60 92 13 E4 FB 4B FA 0F FB D8 91 79 DE E7 3F 3F 3F 3F 3F 3F 3F 3F FE D6 FD CB 36 FD CC 3F D2 3F 68 3F 38 3C",
+        "rewrite_runs": [
+          "「바닥에 글자가 새겨져 있다」",
+          "        ",
+          "【3】 … 오른쪽 59"
+        ]
       },
       "parts": [
         "",
@@ -124,7 +144,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

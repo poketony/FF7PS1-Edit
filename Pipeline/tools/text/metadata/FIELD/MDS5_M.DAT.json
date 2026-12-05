@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "マテリア屋",
-      "baseline": "마테리아점   ",
+      "baseline": "마테리아점",
       "seed": {
         "field": "MDS5_M.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "7C 64 88 6A FB 0F",
-        "patched_hex": "5A A3 88 7A FB D3 E4 E4 E4"
+        "patched_hex": "5A A3 88 7A FB D3 E4 E4 E4",
+        "rewrite_runs": [
+          "마테리아점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「スクラップだろうが\n マテリアだろうが!\n このスラムで、手に入らないものはない!」{NEW}\n「いいマテリアがそろってるぜ。\n 見てってくんな!」",
-      "baseline": "「신문기사든,마테리아든!\n 이 슬럼가에서 흔하지 않은\n 것들이 모두 있지!」{NEW}\n「좋은 마테리아가 들어왔다고.\n 한번 보고 가라고!」",
+      "baseline": "「고철이든\n 마테리아든!\n 슬럼에서 못 구하는 물건은 없지!」{NEW}\n「좋은 마테리아가 많이 있어.\n 구경하고 가!」",
       "seed": {
         "field": "MDS5_M.DAT",
         "string_id": 1,
@@ -37,7 +40,14 @@
           3
         ],
         "japanese_hex": "DD 58 4E 86 9C 2D 1F 8F 69 0B E7 3F 7C 64 88 6A 1F 8F 69 0B AE E7 3F 53 7B 58 86 80 25 3D FA 72 75 FB 0A 87 73 6D 85 7B 41 73 6D AE DE E8 DD 6D 6D 7C 64 88 6A 0B 5D 8F 9D 65 8B 1B 3E E7 3F FB CF 65 9D 65 4F 99 73 AE DE",
-        "patched_hex": "DD 77 60 71 6D 4A 3D 5A A3 88 7A 4A AE E7 3F 6C E4 BF FB 3F 13 6E 54 E4 FE 73 A5 9B E4 7C 8A E7 3F 1F 4B 6C E4 5E 49 E4 91 9B AE DE E8 DD 98 8A E4 5A A3 88 7A 13 E4 4B 09 FB AB 79 1E 3E E7 3F A6 B1 E4 67 1E E4 13 A8 1E AE DE"
+        "patched_hex": "DD 77 60 71 6D 4A 3D 5A A3 88 7A 4A AE E7 3F 6C E4 BF FB 3F 13 6E 54 E4 FE 73 A5 9B E4 7C 8A E7 3F 1F 4B 6C E4 5E 49 E4 91 9B AE DE E8 DD 98 8A E4 5A A3 88 7A 13 E4 4B 09 FB AB 79 1E 3E E7 3F A6 B1 E4 67 1E E4 13 A8 1E AE DE",
+        "rewrite_runs": [
+          "「고철이든",
+          " 마테리아든!",
+          " 슬럼에서 못 구하는 물건은 없지!」",
+          "「좋은 마테리아가 많이 있어.",
+          " 구경하고 가!」"
+        ]
       },
       "parts": [
         "",
@@ -53,12 +63,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「こんなとこに住んでたら\n 命がいくつあっても足りないぜ!」{NEW}\n「さ、マテリア買ってくれマテリア!\n 金をつくってここから逃げ出すんだ!」",
-      "baseline": "「이런 곳에 산다면\n 목숨이 몇개 있어도 부족하지!」{NEW}\n「자,마테리아! 마테리아를 사라고,\n 돈을 벌어셔 여기서 나갈거라고!」",
+      "baseline": "「이런 곳에선\n 목숨이 몇 개라도 모자라!」{NEW}\n「자, 마테리아 좀 사 줘, 마테리아!\n 돈을 모아 여길 뜰 거야!」",
       "seed": {
         "field": "MDS5_M.DAT",
         "string_id": 2,
@@ -68,7 +78,13 @@
           3
         ],
         "japanese_hex": "DD 53 99 73 67 53 75 FB 35 99 25 5F 87 E7 3F FA 42 0B 6D 4F 63 6B 9D 65 85 FB BA 89 73 6D 1B AE DE E8 DD 55 3D 7C 64 88 6A FD 45 9D 65 4F 8D 7C 64 88 6A AE E7 3F FA 99 9B 63 4F 9D 65 53 53 4B 87 FB 84 11 FA 6F 59 99 1F AE DE",
-        "patched_hex": "DD 6C 51 E4 FA 1D 6E E4 FB 48 79 59 E7 3F FB 09 FB 62 6C E4 FC C4 FC C0 E4 91 09 45 E4 69 FB DC A5 9B AE DE E8 DD 92 3D 5A A3 88 7A AE E4 5A A3 88 7A 0D E4 6D A8 1E 3D E7 3F BE 8B E4 FB 26 09 FB 57 E4 82 71 54 E4 28 16 18 A8 1E AE DE"
+        "patched_hex": "DD 6C 51 E4 FA 1D 6E E4 FB 48 79 59 E7 3F FB 09 FB 62 6C E4 FC C4 FC C0 E4 91 09 45 E4 69 FB DC A5 9B AE DE E8 DD 92 3D 5A A3 88 7A AE E4 5A A3 88 7A 0D E4 6D A8 1E 3D E7 3F BE 8B E4 FB 26 09 FB 57 E4 82 71 54 E4 28 16 18 A8 1E AE DE",
+        "rewrite_runs": [
+          "「이런 곳에선",
+          " 목숨이 몇 개라도 모자라!」",
+          "「자, 마테리아 좀 사 줘, 마테리아!",
+          " 돈을 모아 여길 뜰 거야!」"
+        ]
       },
       "parts": [
         "",
@@ -82,12 +98,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「せっかくここから逃げ出す\n お金ができたのに……」{NEW}\n「これじゃどこへ行っても\n 同じじゃないか!\n トホホ……」",
-      "baseline": "「겨우 여기서 나갈\n 돈을 벌었는데……」{NEW}\n「이래선 어딜가도\n 마찬가지잖아!\n 으흐흑……」",
+      "baseline": "「겨우 여기서 떠날\n 돈을 마련했는데……」{NEW}\n「이래선 어디를 가도\n 다 마찬가지잖아!\n 아이고……」",
       "seed": {
         "field": "MDS5_M.DAT",
         "string_id": 3,
@@ -97,7 +113,14 @@
           3
         ],
         "japanese_hex": "DD 5B 9D 4B 4F 53 53 4B 87 FB 84 11 FA 6F 59 E7 3F 71 FA 99 0B 25 4D 5F 7B 75 D2 D2 DE E8 DD 53 8D 17 9F 27 53 47 FA 7E 9D 65 85 E7 3F FB 81 17 17 9F 73 6D 4B AE E7 3F 66 48 48 D2 D2 DE",
-        "patched_hex": "DD FA 0F 68 E4 82 71 54 E4 28 16 E7 3F BE 8B E4 FB 26 81 31 44 D2 D2 DE E8 DD 6C 4F FB 50 E4 09 FA 83 13 45 E7 3F 5A FC 15 13 9B FB C8 7A AE E7 3F 0B FC AF C8 D2 D2 DE"
+        "patched_hex": "DD FA 0F 68 E4 82 71 54 E4 28 16 E7 3F BE 8B E4 FB 26 81 31 44 D2 D2 DE E8 DD 6C 4F FB 50 E4 09 FA 83 13 45 E7 3F 5A FC 15 13 9B FB C8 7A AE E7 3F 0B FC AF C8 D2 D2 DE",
+        "rewrite_runs": [
+          "「겨우 여기서 떠날",
+          " 돈을 마련했는데……」",
+          "「이래선 어디를 가도",
+          " 다 마찬가지잖아!",
+          " 아이고……」"
+        ]
       },
       "parts": [
         "",
@@ -113,12 +136,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "「オットット!」{NEW}\n「ひとんちのフリーザーを\n 勝手に開けるなって、おっかさんに\n 言われなかったかい?」",
-      "baseline": "「어이어이!」{NEW}\n「남에 집의 냉장고를 마음대로\n 열지말라고 어머니께\n 못 들었어?」",
+      "baseline": "「어, 어이!」{NEW}\n「남의 집 냉동고는\n 함부로 열지 말라고\n 어머니께 못 들었어?」",
       "seed": {
         "field": "MDS5_M.DAT",
         "string_id": 4,
@@ -128,7 +151,13 @@
           3
         ],
         "japanese_hex": "DD 70 9C 66 9C 66 AE DE E8 DD 43 67 99 61 7B 44 88 D0 14 D0 9B E7 3F FC 31 FA 72 75 FB 79 51 8B 73 9D 65 3D 71 9D 4B 55 99 75 E7 3F FC 58 97 8D 73 4B 9D 5F 4B 6D AF DE",
-        "patched_hex": "DD 09 6C 09 6C AE DE E8 DD 2A 6E E4 FC 0D 7B E4 FA B4 93 1E 0D E4 5A 8C 42 8E E7 3F FB 9C 9B 26 A8 1E E4 09 FA CE 32 FA 37 E7 3F FB 0D E4 4B 81 09 AF DE"
+        "patched_hex": "DD 09 6C 09 6C AE DE E8 DD 2A 6E E4 FC 0D 7B E4 FA B4 93 1E 0D E4 5A 8C 42 8E E7 3F FB 9C 9B 26 A8 1E E4 09 FA CE 32 FA 37 E7 3F FB 0D E4 4B 81 09 AF DE",
+        "rewrite_runs": [
+          "「어, 어이!」",
+          "「남의 집 냉동고는",
+          " 함부로 열지 말라고",
+          " 어머니께 못 들었어?」"
+        ]
       },
       "parts": [
         "",
@@ -142,7 +171,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

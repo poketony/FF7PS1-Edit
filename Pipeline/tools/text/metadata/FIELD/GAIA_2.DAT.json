@@ -4,7 +4,7 @@
   "rows": {
     "001-D1": {
       "japanese": "{CLOUD}\n「行き止まりだ」",
-      "baseline": "{CLOUD}\n「막혔어」",
+      "baseline": "{CLOUD}\n「막다른 길이군」",
       "seed": {
         "field": "GAIA_2.DAT",
         "discs": [
@@ -14,7 +14,43 @@
         "japanese_hex": "EA E7 DD FA 7E 4D FA 54 7D 89 1F DE",
         "patched_hex": "EA E7 DD FA 7E 4D FA 54 7D 89 1F DE",
         "rewrite_runs": [
-          "「막혔어」"
+          "「막다른 길이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3038,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              108,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3090,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              108,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -28,7 +64,7 @@
     },
     "002-D1": {
       "japanese": "   上に進む\n   下に進む\n   右に進む",
-      "baseline": "     위로\n     아래로\n     오른쪽",
+      "baseline": "   위로 간다\n   아래로 간다\n   오른쪽으로 간다",
       "seed": {
         "field": "GAIA_2.DAT",
         "discs": [
@@ -38,9 +74,28 @@
         "japanese_hex": "3F 3F 3F FB 2B 75 FB 2C 81 E7 3F 3F 3F FB 08 75 FB 2C 81 E7 3F 3F 3F FA A8 75 FB 2C 81",
         "patched_hex": "3F 3F 3F FB 2B 75 FB 2C 81 E7 3F 3F 3F FB 08 75 FB 2C 81 E7 3F 3F 3F FA A8 75 FB 2C 81",
         "rewrite_runs": [
-          "     위로",
-          "     아래로",
-          "     오른쪽"
+          "   위로 간다",
+          "   아래로 간다",
+          "   오른쪽으로 간다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2583,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              91,
+              57
+            ],
+            "after": [
+              125,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -58,7 +113,7 @@
     },
     "003-D1": {
       "japanese": "   右に進む\n   下に進む",
-      "baseline": "     오른쪽\n     아래로",
+      "baseline": "   오른쪽으로 간다\n   아래로 간다",
       "seed": {
         "field": "GAIA_2.DAT",
         "discs": [
@@ -68,8 +123,27 @@
         "japanese_hex": "3F 3F 3F FA A8 75 FB 2C 81 E7 3F 3F 3F FB 08 75 FB 2C 81",
         "patched_hex": "3F 3F 3F FA A8 75 FB 2C 81 E7 3F 3F 3F FB 08 75 FB 2C 81",
         "rewrite_runs": [
-          "     오른쪽",
-          "     아래로"
+          "   오른쪽으로 간다",
+          "   아래로 간다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2747,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              91,
+              41
+            ],
+            "after": [
+              125,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -85,7 +159,7 @@
     },
     "001-D2-3": {
       "japanese": "{CLOUD}\n「行き止まりだ」",
-      "baseline": "{CLOUD}\n「막혔어」",
+      "baseline": "{CLOUD}\n「막다른 길이군」",
       "seed": {
         "field": "GAIA_2.DAT",
         "discs": [
@@ -96,7 +170,77 @@
         "japanese_hex": "EA E7 DD FA 7E 4D FA 54 7D 89 1F DE",
         "patched_hex": "EA E7 DD FA C2 79 97 23 DE",
         "rewrite_runs": [
-          "「막혔어」"
+          "「막다른 길이군」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3038,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              108,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3038,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              108,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3090,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              108,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3090,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              108,
+              41
+            ],
+            "after": [
+              110,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -110,7 +254,7 @@
     },
     "002-D2-3": {
       "japanese": "   上に進む\n   下に進む\n   右に進む",
-      "baseline": "     위로\n     아래로\n     오른쪽",
+      "baseline": "   위로 간다\n   아래로 간다\n   오른쪽으로 간다",
       "seed": {
         "field": "GAIA_2.DAT",
         "discs": [
@@ -121,9 +265,45 @@
         "japanese_hex": "3F 3F 3F FB 2B 75 FB 2C 81 E7 3F 3F 3F FB 08 75 FB 2C 81 E7 3F 3F 3F FA A8 75 FB 2C 81",
         "patched_hex": "3F 3F 3F 6A 8E E7 3F 3F 3F 7A 4F 8E E7 3F 3F 3F 83 FA B9 FC 12",
         "rewrite_runs": [
-          "     위로",
-          "     아래로",
-          "     오른쪽"
+          "   위로 간다",
+          "   아래로 간다",
+          "   오른쪽으로 간다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2583,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              91,
+              57
+            ],
+            "after": [
+              125,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2583,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              91,
+              57
+            ],
+            "after": [
+              125,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -141,7 +321,7 @@
     },
     "003-D2-3": {
       "japanese": "   右に進む\n   下に進む",
-      "baseline": "     오른쪽\n     아래로",
+      "baseline": "   오른쪽으로 간다\n   아래로 간다",
       "seed": {
         "field": "GAIA_2.DAT",
         "discs": [
@@ -152,8 +332,44 @@
         "japanese_hex": "3F 3F 3F FA A8 75 FB 2C 81 E7 3F 3F 3F FB 08 75 FB 2C 81",
         "patched_hex": "3F 3F 3F 83 FA B9 FC 12 E7 3F 3F 3F 7A 4F 8E",
         "rewrite_runs": [
-          "     오른쪽",
-          "     아래로"
+          "   오른쪽으로 간다",
+          "   아래로 간다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2747,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              91,
+              41
+            ],
+            "after": [
+              125,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2747,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              91,
+              41
+            ],
+            "after": [
+              125,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -169,7 +385,7 @@
     },
     "000-D1": {
       "japanese": "ガイアの絶壁",
-      "baseline": "상이위의챙챠",
+      "baseline": "가이아의 절벽",
       "seed": {
         "field": "GAIA_2.DAT",
         "string_id": 0,
@@ -177,7 +393,10 @@
           1
         ],
         "japanese_hex": "0A 6C 6A 7B FC 1E FC 1F",
-        "patched_hex": "0A 6C 6A 7B FC 1E FC 1F"
+        "patched_hex": "0A 6C 6A 7B FC 1E FC 1F",
+        "rewrite_runs": [
+          "가이아의 절벽"
+        ]
       },
       "parts": [
         "",
@@ -185,12 +404,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "      \n     度",
-      "baseline": "      \n     켕",
+      "baseline": "      \n     도",
       "seed": {
         "field": "GAIA_2.DAT",
         "string_id": 5,
@@ -198,7 +417,11 @@
           1
         ],
         "japanese_hex": "3F 3F 3F 3F 3F 3F E7 3F 3F 3F 3F 3F FE 8A",
-        "patched_hex": "3F 3F 3F 3F 3F 3F E7 3F 3F 3F 3F 3F FE 8A"
+        "patched_hex": "3F 3F 3F 3F 3F 3F E7 3F 3F 3F 3F 3F FE 8A",
+        "rewrite_runs": [
+          "      ",
+          "     도"
+        ]
       },
       "parts": [
         "",
@@ -208,12 +431,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
       "japanese": "ガイアの絶壁",
-      "baseline": "가이아 절벽",
+      "baseline": "가이아의 절벽",
       "seed": {
         "field": "GAIA_2.DAT",
         "string_id": 0,
@@ -222,7 +445,10 @@
           3
         ],
         "japanese_hex": "0A 6C 6A 7B FC 1E FC 1F",
-        "patched_hex": "13 6C 7A E4 FB D2 FB 2D"
+        "patched_hex": "13 6C 7A E4 FB D2 FB 2D",
+        "rewrite_runs": [
+          "가이아의 절벽"
+        ]
       },
       "parts": [
         "",
@@ -230,7 +456,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
@@ -244,7 +470,11 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 3F 3F E7 3F 3F 3F 3F 3F FE 8A",
-        "patched_hex": "3F 3F 3F 3F 3F 3F E7 3F 3F 3F 3F 3F 45"
+        "patched_hex": "3F 3F 3F 3F 3F 3F E7 3F 3F 3F 3F 3F 45",
+        "rewrite_runs": [
+          "      ",
+          "     도"
+        ]
       },
       "parts": [
         "",
@@ -254,7 +484,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

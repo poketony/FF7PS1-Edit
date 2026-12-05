@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "74 04 8A FA 69 FA 2B FB A7",
-        "patched_hex": "32 52 E4 5A FC A5 8E"
+        "patched_hex": "32 52 E4 5A FC A5 8E",
+        "rewrite_runs": [
+          "니블 마황로"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "{TIFA}\n「ついたわ。\n ずいぶん遠回り\n しちゃったけどね」",
-      "baseline": "{TIFA}\n「도착했어.\n 꽤 멀리 돌아온\n 것 같네」",
+      "baseline": "{TIFA}\n「도착했어.\n 한참이나 멀리\n 돌아오기는 했지만」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 28,
@@ -37,7 +40,65 @@
           3
         ],
         "japanese_hex": "EC E7 DD 63 6D 5F 97 3E E7 3F 19 6D 05 99 FC 54 FA 8E 89 E7 3F 57 61 9F 9D 5F 51 27 79 DE",
-        "patched_hex": "EC E7 DD 45 FC 14 0E 09 3E E7 3F FD 15 E4 FA D1 88 E4 E5 7A FB A4 E7 3F 1F E4 17 AA DE"
+        "patched_hex": "EC E7 DD 45 FC 14 0E 09 3E E7 3F FD 15 E4 FA D1 88 E4 E5 7A FB A4 E7 3F 1F E4 17 AA DE",
+        "rewrite_runs": [
+          "「도착했어.",
+          " 한참이나 멀리",
+          " 돌아오기는 했지만」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1374,
+            "id": 0,
+            "before": [
+              10,
+              90,
+              119,
+              73
+            ],
+            "after": [
+              140,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1374,
+            "id": 0,
+            "before": [
+              10,
+              90,
+              119,
+              73
+            ],
+            "after": [
+              140,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1374,
+            "id": 0,
+            "before": [
+              10,
+              90,
+              119,
+              73
+            ],
+            "after": [
+              140,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -49,12 +110,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "{CLOUD}\n「{TIFA}はここで待っていてくれ」",
-      "baseline": "{CLOUD}\n「{TIFA},넌 여기서 기다려줘」",
+      "baseline": "{CLOUD}\n「{TIFA}는 여기서 기다려 줘」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 29,
@@ -64,7 +125,11 @@
           3
         ],
         "japanese_hex": "EA E7 DD EC 41 53 53 25 FC AD 9D 65 6D 65 4F 8D DE",
-        "patched_hex": "EA E7 DD EC 3D FA 4D E4 82 71 54 E4 71 79 70 FC 02 DE"
+        "patched_hex": "EA E7 DD EC 3D FA 4D E4 82 71 54 E4 71 79 70 FC 02 DE",
+        "rewrite_runs": [
+          "「",
+          "는 여기서 기다려 줘」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -74,12 +139,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "{TIFA}\n「私も中へ行く!\n 見たい!」",
-      "baseline": "{TIFA}\n「나도 안에 들어갈래!\n 보고 싶어!」",
+      "baseline": "{TIFA}\n「나도 들어갈래!\n 보고 싶어!」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 30,
@@ -89,7 +154,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD FC B5 85 FB 9F 47 FA 7E 4F AE E7 3F FB CF 5F 6D AE DE",
-        "patched_hex": "EC E7 DD 28 45 E4 8D 6E E4 4B 09 16 4F AE E7 3F 67 1E E4 FA AF 09 AE DE"
+        "patched_hex": "EC E7 DD 28 45 E4 8D 6E E4 4B 09 16 4F AE E7 3F 67 1E E4 FA AF 09 AE DE",
+        "rewrite_runs": [
+          "「나도 들어갈래!",
+          " 보고 싶어!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -99,12 +168,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "セフィロス\n「この中は一般人立入禁止だ。\n 神羅の企業秘密で\n いっぱいだからな」",
-      "baseline": "세피로스\n「이 안은 일반인 출입금지다.\n 신라의 기밀로 가득 차\n 있으니까 말이지」",
+      "baseline": "세피로스\n「이 안은 일반인 출입 금지다.\n 신라의 기업 기밀로\n 가득하니까」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 31,
@@ -114,7 +183,13 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 53 7B FB 9F 41 FA 5D FB CE FB 91 FC AF FB 0A FD 54 FA 54 1F 3E E7 3F FA 35 FA 62 7B FE 0E FD 0D FB 23 FD 3D 25 E7 3F 6D 9D 2A 6D 1F 4B 87 73 DE",
-        "patched_hex": "72 76 8E 58 E7 DD 6C E4 8D 8A E4 90 FB 1B 8F E4 FC 30 FB C2 25 9B 79 3E E7 3F 77 A8 7B E4 71 FB 17 8E E4 13 FA 7E E4 FC 13 E7 3F 91 0B 32 27 E4 26 6C 9B DE"
+        "patched_hex": "72 76 8E 58 E7 DD 6C E4 8D 8A E4 90 FB 1B 8F E4 FC 30 FB C2 25 9B 79 3E E7 3F 77 A8 7B E4 71 FB 17 8E E4 13 FA 7E E4 FC 13 E7 3F 91 0B 32 27 E4 26 6C 9B DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「이 안은 일반인 출입 금지다.",
+          " 신라의 기업 기밀로",
+          " 가득하니까」"
+        ]
       },
       "parts": [
         "",
@@ -128,12 +203,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "{TIFA}\n「でも!」",
-      "baseline": "{TIFA}\n「그치만!」",
+      "baseline": "{TIFA}\n「그래도!」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 32,
@@ -143,7 +218,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 25 85 AE DE",
-        "patched_hex": "EC E7 DD 24 9E 5C AE DE"
+        "patched_hex": "EC E7 DD 24 9E 5C AE DE",
+        "rewrite_runs": [
+          "「그래도!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -151,12 +229,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "セフィロス\n「おじょうさんを守ってやりな」",
-      "baseline": "세피로스\n「아가씨를 잘 보살펴라」",
+      "baseline": "세피로스\n「아가씨를 지켜 줘」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 33,
@@ -166,7 +244,11 @@
           3
         ],
         "japanese_hex": "5A 44 A6 8E 58 E7 DD 71 17 A3 69 55 99 9B FA 40 9D 65 91 89 73 DE",
-        "patched_hex": "72 76 8E 58 E7 DD 7A 13 FB 7E 0D E4 FB C9 E4 67 FB 49 FC 7A A8 DE"
+        "patched_hex": "72 76 8E 58 E7 DD 7A 13 FB 7E 0D E4 FB C9 E4 67 FB 49 FC 7A A8 DE",
+        "rewrite_runs": [
+          "세피로스",
+          "「아가씨를 지켜 줘」"
+        ]
       },
       "parts": [
         "",
@@ -176,12 +258,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "{TIFA}\n「ん、もう!」",
-      "baseline": "{TIFA}\n「읏,정말!」",
+      "baseline": "{TIFA}\n「으, 진짜!」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 34,
@@ -191,7 +273,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 99 3D 85 69 AE DE",
-        "patched_hex": "EC E7 DD FE 04 3D 96 26 AE DE"
+        "patched_hex": "EC E7 DD FE 04 3D 96 26 AE DE",
+        "rewrite_runs": [
+          "「으, 진짜!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -199,12 +284,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "{TIFA}\n「しっかり守ってね!」",
-      "baseline": "{TIFA}\n「제대로 보살피라구요!」",
+      "baseline": "{TIFA}\n「잘 지켜 줘!」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 35,
@@ -214,7 +299,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 57 9D 4B 89 FA 40 9D 65 79 AE DE",
-        "patched_hex": "EC E7 DD 56 42 8E E4 67 FB 49 76 A8 22 85 AE DE"
+        "patched_hex": "EC E7 DD 56 42 8E E4 67 FB 49 76 A8 22 85 AE DE",
+        "rewrite_runs": [
+          "「잘 지켜 줘!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -222,12 +310,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "{TIFA}\n「うん、おぼえてる」",
-      "baseline": "{TIFA}\n「응,기억하고 있어」",
+      "baseline": "{TIFA}\n「응, 기억하고 있어」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 36,
@@ -237,7 +325,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 69 99 3D 71 09 6F 65 8B DE",
-        "patched_hex": "EC E7 DD FB BE 3D 71 FB 8F A5 1E E4 91 09 DE"
+        "patched_hex": "EC E7 DD FB BE 3D 71 FB 8F A5 1E E4 91 09 DE",
+        "rewrite_runs": [
+          "「응, 기억하고 있어」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -245,12 +336,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
       "japanese": "{TIFA}\n「そっか……{CLOUD}だったんだ」",
-      "baseline": "{TIFA}\n「그랬구나……{CLOUD}였었구나」",
+      "baseline": "{TIFA}\n「그랬구나……{CLOUD}였네」",
       "seed": {
         "field": "MTNVL6B.DAT",
         "string_id": 37,
@@ -260,7 +351,11 @@
           3
         ],
         "japanese_hex": "EC E7 DD 5D 9D 4B D2 D2 EA 1F 9D 5F 99 1F DE",
-        "patched_hex": "EC E7 DD 24 FD 4D 22 28 D2 D2 EA FB 9F 81 22 28 DE"
+        "patched_hex": "EC E7 DD 24 FD 4D 22 28 D2 D2 EA FB 9F 81 22 28 DE",
+        "rewrite_runs": [
+          "「그랬구나……",
+          "였네」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -270,7 +365,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

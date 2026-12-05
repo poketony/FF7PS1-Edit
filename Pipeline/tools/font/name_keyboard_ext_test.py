@@ -21,7 +21,7 @@ from text.field_edits import native_codes
 def verify_ui(menu, charset, characters, project=None):
     from font import name_keyboard, name_page_cache, name_render, name_runtime, name_build, name_small_cache
     from font.small_latin import encode_latin
-    from text import kernel, menu_catalog, menu_ui
+    from text import default_names, kernel, menu_catalog, menu_ui
 
     project = Path(project) if project is not None else Path(__file__).resolve().parents[3]
     font = read_glyph_source(dialogue_source(project / "Pipeline"))
@@ -55,7 +55,8 @@ def verify_ui(menu, charset, characters, project=None):
     large_draws = {keyboard.DRAW_STRING}
     small_draw = runtime["small_draw"]
     cache_code, cache_entries = name_small_cache.build(runtime, name_render.build(runtime)[1]["packet_room"])
-    bundle = keyboard.bundle(menu, charset, characters, runtime, protected)
+    names, initial = default_names.load(project)
+    bundle = keyboard.bundle(menu, charset, characters, runtime, protected, unnamed_name=initial[0][1])
     bundle = menu_catalog.apply_asset("NAMEMENU.MNU", bundle, japanese_menu, stock_menu,
                                       label_codes, metric, view, extras_only=True, current_small_draw=small_draw)
     assert len(bundle) == keyboard.LOAD_SIZE
@@ -359,16 +360,15 @@ def verify_ui(menu, charset, characters, project=None):
         cpu.mem_write(keyboard.NAME_BUFFER - cached, pending + b"\xff" + b"\xa5" * (15 - len(pending)) + b"\x06")
 
     # RESET must restore every party member and Chocobo from the default table.
-    from text import default_names
-
     name_at = keyboard.NAME_BUFFER - cached
-    for index, (_, label) in enumerate(default_names.NAMES):
+    for index, (_, label) in enumerate(names):
         cpu.mem_write(keyboard.MENU_RAM + 0x8FFC - cached, pack("<I", index))
         encoded = default_names.official_name(label, charset.codes)
         execute(keyboard.MENU_RAM + 0xE84, end=keyboard.MENU_RAM + 0xE8C, check_name=False)
         assert bytes(cpu.mem_read(name_at, len(encoded) + 1)) == encoded + b"\xFF"
         assert read_byte(keyboard.NAME_BYTES) == len(encoded)
-        assert bytes(cpu.mem_read(name_at + 7, 9)) == b"\xA5" * 9
+        tail = max(7, len(encoded) + 1)
+        assert bytes(cpu.mem_read(name_at + tail, 16 - tail)) == b"\xA5" * (16 - tail)
         cpu.mem_write(name_at, pending + b"\xff" + b"\xa5" * 9 + b"\x06")
 
     # Exercise native opening, space, and confirm call sites and their destinations.
@@ -376,10 +376,10 @@ def verify_ui(menu, charset, characters, project=None):
     mirror = slot + 6 * 0x84
     stable_temp = keyboard.RACE_NAME - cached
     cpu.mem_write(keyboard.NAME_TARGET - cached, bytes(4))
-    unnamed = default_names.official_name(default_names.INIT[0][1], charset.codes)
+    unnamed = default_names.official_name(initial[0][1], charset.codes)
     cpu.mem_write(slot, (unnamed + b"\xff").ljust(12, b"\xa5"))
     execute(keyboard.MENU_RAM + 0x5C0, end=keyboard.MENU_RAM + 0x5C8, check_name=False)
-    cloud = default_names.official_name(default_names.NAMES[0][1], charset.codes)
+    cloud = default_names.official_name(names[0][1], charset.codes)
     assert bytes(cpu.mem_read(name_at, len(cloud) + 1)) == cloud + b"\xff"
     for target, sample in ((0, b"ABCDEF"), (1, charset.codes["、"] + charset.codes[charset.rare[0]]),
                            (2, b"\xfa\x10" * 5), (9, b"\xfd\xcb" * 3)):

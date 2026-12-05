@@ -24,7 +24,7 @@ RARE_COUNT = 1180
 SCALAR_SYMBOLS = ("~",)  # Append only; existing saved-name and symbol IDs stay fixed.
 GLYPH_COUNT = RARE_COUNT + len(RESTORED_SYMBOLS) + len(SCALAR_SYMBOLS)
 RARE_REPERTOIRE_SHA256 = "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
-CACHE_SLOTS = 64
+CACHE_SLOTS = 65
 CACHE_STRIDE = 37
 KERNEL_RAM = 0x80063524
 KERNEL_CAPACITY = 0x5DEC
@@ -39,8 +39,8 @@ MENU_BACKUP_OFFSET = 0x19D00
 MENU_LOAD_LIMIT = 0x1C000
 HEADER_OFFSET = 0
 ORDINALS_OFFSET = 0x40
-RECORDS_OFFSET = 0xC0
-TILE_OFFSET = 0xA00
+RECORDS_OFFSET = (ORDINALS_OFFSET + CACHE_SLOTS * 2 + 3) & ~3
+TILE_OFFSET = (RECORDS_OFFSET + CACHE_SLOTS * CACHE_STRIDE + 3) & ~3
 DRAW_OFFSET = 0xA80
 DRAW_BYTES = 0x850
 CODE_OFFSET = 0x12D0
@@ -201,6 +201,8 @@ def _jal(address):
 def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=None, scalar_ordinals=()):
     if base & 3 or len(stock_tile) != 72 or len(draw_code) > DRAW_BYTES:
         raise ValueError("invalid resident name-runtime alignment, scratch tile or renderer size")
+    if TILE_OFFSET + 72 > DRAW_OFFSET:
+        raise ValueError("name cache overwrites the resident renderer reservation")
     p = Program()
     draw_bytes = 0x718 if small is not None else DRAW_BYTES
     if len(draw_code) > draw_bytes:
@@ -208,7 +210,7 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.emit(*([0] * ((DRAW_OFFSET + draw_bytes) // 4)))
     # Header: count, ready, bank LBA, repertoire count, version, magic.
     p.words[:6] = [0, 0, bank_lba, GLYPH_COUNT, 1, 0x4E374646]
-    p.words[ORDINALS_OFFSET // 4:RECORDS_OFFSET // 4] = [0xFFFFFFFF] * (CACHE_SLOTS // 2)
+    p.words[ORDINALS_OFFSET // 4:RECORDS_OFFSET // 4] = [0xFFFFFFFF] * ((CACHE_SLOTS + 1) // 2)
     p.words[TILE_OFFSET // 4:(TILE_OFFSET + 72) // 4] = unpack_from("<18I", stock_tile)
     padded_draw = draw_code.ljust((len(draw_code) + 3) & ~3, b"\0")
     p.words[DRAW_OFFSET // 4:(DRAW_OFFSET + len(padded_draw)) // 4] = unpack_from(f"<{len(padded_draw) // 4}I", padded_draw)

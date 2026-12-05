@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 34 FA 67 FB 0F",
-        "patched_hex": "80 71 FB D3"
+        "patched_hex": "80 71 FB D3",
+        "rewrite_runs": [
+          "무기점"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "061": {
       "japanese": "「え……何の用かしら?」\n    アクセサリーを買いたい\n    話を聞きたい\n    特に用事はない",
-      "baseline": "「어……무슨 용무이신지?」\n    악세사리를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "baseline": "「어……무슨 일이세요?」\n    액세서리를 사고 싶다\n    이야기를 듣고 싶다\n    별다른 볼일은 없다",
       "seed": {
         "field": "GON_WA1.DAT",
         "string_id": 61,
@@ -37,7 +40,13 @@
           3
         ],
         "japanese_hex": "DD 6F D2 D2 FB 27 7B FC 8C 4B 57 87 AF DE E7 3F 3F 3F 3F 6A 4E 5A 54 88 D0 9B FD 45 6D 5F 6D E7 3F 3F 3F 3F FC 9B 9B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB B0 75 FC 8C FB 2D 41 73 6D",
-        "patched_hex": "DD 09 D2 D2 80 FB 6D E4 FB B1 80 6C 77 9B AF DE E7 3F 3F 3F 3F FB 80 72 6D 88 0D E4 6D 1E FA AF 79 E7 3F 3F 3F 3F 6C 7F 71 0D E4 FA 7F 1E FA AF 79 E7 3F 3F 3F 3F FB 32 90 30 09"
+        "patched_hex": "DD 09 D2 D2 80 FB 6D E4 FB B1 80 6C 77 9B AF DE E7 3F 3F 3F 3F FB 80 72 6D 88 0D E4 6D 1E FA AF 79 E7 3F 3F 3F 3F 6C 7F 71 0D E4 FA 7F 1E FA AF 79 E7 3F 3F 3F 3F FB 32 90 30 09",
+        "rewrite_runs": [
+          "「어……무슨 일이세요?」",
+          "    액세서리를 사고 싶다",
+          "    이야기를 듣고 싶다",
+          "    별다른 볼일은 없다"
+        ]
       },
       "parts": [
         "",
@@ -51,12 +60,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "070": {
       "japanese": "「わたしたちゴンガガ村の住人は\n 魔晄炉の爆発事故があってからは\n 魔晄エネルギーの利用を止めて\n 自然とともに生きることを選んだの」",
-      "baseline": "「우리들 공가가 마을의 사람들은\n 마황로의 폭발사고가 일어난 후로\n 마황 에너지의 이용을 멈추고\n 자연과 함께 사는 것을 택했어요」",
+      "baseline": "「우리 곤가가 마을 사람들은\n 마황로 폭발 사고가 난 뒤로\n 마황 에너지 사용을 그만두고\n 자연과 함께 살아가기로 했어요」",
       "seed": {
         "field": "GON_WA1.DAT",
         "string_id": 70,
@@ -66,7 +75,66 @@
           3
         ],
         "japanese_hex": "DD 97 5F 57 5F 61 12 98 0A 0A FB 3B 7B FB 35 FB 91 41 E7 3F FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 0B 6B 9D 65 4B 87 41 E7 3F FA 69 FA 2B 6E 78 8A 0C D0 7B FD 4A FC 8C 9B FA 54 83 65 E7 3F FA 1F FC 92 67 67 85 75 FA 15 4D 8B 53 67 9B FC 04 99 1F 7B DE",
-        "patched_hex": "DD 68 88 4B E4 FA 1E 13 13 E4 5A 8B 7B E4 6D A1 4B 8A E7 3F 5A FC A5 8E 7B E4 FC 7F 63 6D 1E 13 E4 90 09 29 E4 FC A9 8E E7 3F 5A FC A5 E4 6E 2D 9B 7B E4 6C FB B1 8B E4 FB 00 FC 2D 1E E7 3F 92 CB 20 E4 E3 FA 37 E4 6D 31 E4 1F 8B E4 FC 5C 0E 09 85 DE"
+        "patched_hex": "DD 68 88 4B E4 FA 1E 13 13 E4 5A 8B 7B E4 6D A1 4B 8A E7 3F 5A FC A5 8E 7B E4 FC 7F 63 6D 1E 13 E4 90 09 29 E4 FC A9 8E E7 3F 5A FC A5 E4 6E 2D 9B 7B E4 6C FB B1 8B E4 FB 00 FC 2D 1E E7 3F 92 CB 20 E4 E3 FA 37 E4 6D 31 E4 1F 8B E4 FC 5C 0E 09 85 DE",
+        "rewrite_runs": [
+          "「우리 곤가가 마을 사람들은",
+          " 마황로 폭발 사고가 난 뒤로",
+          " 마황 에너지 사용을 그만두고",
+          " 자연과 함께 살아가기로 했어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1351,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              207,
+              73
+            ],
+            "after": [
+              209,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1351,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              207,
+              73
+            ],
+            "after": [
+              209,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1351,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              207,
+              73
+            ],
+            "after": [
+              209,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -80,7 +148,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "071": {
@@ -95,7 +163,64 @@
           3
         ],
         "japanese_hex": "DD FA 35 FA 62 7B FA 69 FA 2B FB A7 0B 73 4F 65 85 E7 3F FB 91 41 FA 15 4D 65 6D 51 8B 7B 95 DE",
-        "patched_hex": "DD 77 A8 7B E4 5A FC A5 8E 13 E4 30 09 45 E7 3F 6D A1 8A E4 FB 49 7A 16 E4 BB E4 91 31 1A 85 DE"
+        "patched_hex": "DD 77 A8 7B E4 5A FC A5 8E 13 E4 30 09 45 E7 3F 6D A1 8A E4 FB 49 7A 16 E4 BB E4 91 31 1A 85 DE",
+        "rewrite_runs": [
+          "「신라의 마황로가 없어도",
+          " 사람은 살아갈 수 있는걸요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1366,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              180,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1366,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              180,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1366,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              180,
+              41
+            ],
+            "after": [
+              183,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -105,12 +230,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "088": {
       "japanese": "「武器は、2階で売っているわ。\n そこの柱をのぼってちょうだい」",
-      "baseline": "「무기는 2층에서 팔고 있어요.\n 저쪽의 봉을 타고 올라가시길」",
+      "baseline": "「무기는, 2층에서 팔아요.\n 저기 있는 기둥을 타고 올라가세요」",
       "seed": {
         "field": "GON_WA1.DAT",
         "string_id": 88,
@@ -120,7 +245,64 @@
           3
         ],
         "japanese_hex": "DD FA 34 FA 67 41 3D 35 FB 15 25 FC A1 9D 65 6D 8B 97 3E E7 3F 5D 53 7B FC CD 9B 7B 09 9D 65 61 A3 69 1F 6D DE",
-        "patched_hex": "DD 80 71 31 E4 35 FC 37 6E 54 E4 FC 74 1E E4 91 09 85 3E E7 3F 94 FC 12 7B E4 FB 36 8B E4 A2 1E E4 FB A5 A8 13 B0 FA 31 DE"
+        "patched_hex": "DD 80 71 31 E4 35 FC 37 6E 54 E4 FC 74 1E E4 91 09 85 3E E7 3F 94 FC 12 7B E4 FB 36 8B E4 A2 1E E4 FB A5 A8 13 B0 FA 31 DE",
+        "rewrite_runs": [
+          "「무기는, 2층에서 팔아요.",
+          " 저기 있는 기둥을 타고 올라가세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1381,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              194,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1381,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              194,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1381,
+            "id": 1,
+            "before": [
+              8,
+              138,
+              194,
+              41
+            ],
+            "after": [
+              223,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -130,7 +312,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

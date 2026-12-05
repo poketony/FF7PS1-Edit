@@ -58,7 +58,10 @@ def freeze(project, last_batch):
         raise ValueError(f"existing translation snapshot is preserved: {path}")
     files = [p for p in (project / "번역 작업/outputs").glob("*.md")
              if int(p.name.split("-")[0]) <= last_batch]
-    for folder in ("편집할 파일/FIELD", "편집할 파일/INIT", "편집할 파일/BATTLE", "편집할 파일/WORLD",
+    from text.workspace import field_paths
+
+    files.extend(field_paths(project / "Pipeline/편집할 파일/FIELD"))
+    for folder in ("편집할 파일/INIT", "편집할 파일/BATTLE", "편집할 파일/WORLD",
                    "tools/text/metadata/FIELD", "tools/text/metadata/INIT",
                    "tools/text/metadata/BATTLE", "tools/text/metadata/WORLD"):
         files.extend((project / "Pipeline" / folder).glob("*.json"))
@@ -143,7 +146,8 @@ def scan(project, last_batch):
         name = path.name[:-5]
         metadata[name] = value
         for key, info in value["rows"].items():
-            index[name, info["seed"]["string_id"]].append((key, info))
+            if "string_id" in info["seed"]:
+                index[name, info["seed"]["string_id"]].append((key, info))
     counts, accepted, missing, mismatch, unknown, others = Counter(), {}, [], [], [], []
     for row in tables(project, last_batch):
         location = row["location"]
@@ -200,7 +204,7 @@ def scan(project, last_batch):
 def canonical_text(text):
     # User-approved menu terminology; source Japanese and original English stay untouched.
     return (normalize("NFC", text).replace("〜", "~").replace("～", "~")
-            .replace("세이브", "저장").replace("에텔", "에테르")
+            .replace("세이브", "저장").replace("에테르", "에텔").replace("에텔터보", "에텔 터보")
             .replace("리미트 기술", "리미트기").replace("「리미트」", "「리미트기」"))
 
 
@@ -561,6 +565,212 @@ def prepare_scalar(project, report):
     counts["world_keys_prepared"] = len(world_rows)
     return {"counts": dict(counts), "scene": scene_plan, "world": world_rows,
             "held": held, "conflicts": conflicts}
+
+
+def apply_prepared(project):
+    """Publish verified editor rows, retaining untouched user input and source columns."""
+    from copy import deepcopy
+    from text import workspace
+    plan = json.loads((Path(__file__).parent / "metadata/translation_import_173.json").read_text(encoding="utf-8"))
+    scalar = json.loads((Path(__file__).parent / "metadata/translation_scalar_173.json").read_text(encoding="utf-8"))
+    project = project.resolve()
+    updates, counts = {}, Counter()
+    snapshot = snapshot_path(project, plan["through"])
+    with ZipFile(snapshot) as archive:
+        def load(relative, kind):
+            public = project / "Pipeline/편집할 파일" / relative
+            internal = project / "Pipeline/tools/text/metadata" / relative
+            if kind == "field":
+                public = workspace.field_path(public.parent, public.stem)
+            for path in (public, internal):
+                key = path.relative_to(project).as_posix()
+                if path.suffix == ".toml" and key not in archive.namelist():
+                    key = Path(key).with_suffix(".json").as_posix()
+                if path.exists() and (key not in archive.namelist() or
+                        workspace.read_view(path) != workspace.parse_view(key, archive.read(key))):
+                    raise ValueError(f"editor input changed since the frozen source: {path}")
+            view = workspace.read_view(public) if public.exists() else {}
+            meta = json.loads(internal.read_text(encoding="utf-8-sig")) if internal.exists() else {"version": 1, "kind": kind, "rows": {}}
+            return public, internal, view, meta
+
+        fields = defaultdict(list)
+        for row in plan["fields"]:
+            fields[row["field"]].append(row)
+        for name, rows in fields.items():
+            public, internal, view, meta = load("FIELD/" + name + ".json", "field")
+            groups = defaultdict(list)
+            for row in rows:
+                for variant in row["variants"]:
+                    groups[variant["key"]].append(variant)
+            for key, variants in groups.items():
+                first = deepcopy(variants[0]["info"])
+                first["seed"]["discs"] = sorted(v["disc"] for v in variants)
+                for variant in variants:
+                    other = deepcopy(variant["info"])
+                    other["seed"]["discs"] = first["seed"]["discs"]
+                    if other != first or variant["value"] != variants[0]["value"]:
+                        raise ValueError(f"conflicting disc variants: {name} {key}")
+                if key in meta["rows"] and set(first["seed"]["discs"]) != set(meta["rows"][key]["seed"]["discs"]):
+                    raise ValueError(f"partial replacement of an existing disc group: {name} {key}")
+                meta["rows"][key], view[key] = first, variants[0]["value"]
+                counts["field_editor_rows"] += 1
+            workspace.compile_view(view, meta, name)
+            updates[public], updates[internal] = view, meta
+        for relative, kind, rows in (
+                ("INIT/KERNEL.BIN.json", "kernel", plan["kernel_limits"]["rows"]),
+                ("BATTLE/SCENE.BIN.json", "scene", scalar["scene"]),
+                ("WORLD/WORLD.BIN.json", "world", scalar["world"])):
+            public, internal, view, meta = load(relative, kind)
+            merge_scalar_rows(view, meta, rows)
+            workspace.compile_view(view, meta, relative)
+            updates[public], updates[internal] = view, meta
+            counts[kind + "_editor_rows"] = len(rows)
+        from text.field_notes import window_notes
+
+        with workspace.Sources(project) as sources:
+            notes = {path: window_notes(sources, path.stem, updates[workspace.metadata_path(path)], data)
+                     for path, data in updates.items() if path.suffix == ".toml"}
+        # Nothing is written until every proposed editor file passes its compiler.
+        for path, data in updates.items():
+            workspace.write_view(path, data, window_notes=notes.get(path))
+    counts["files_updated"] = len(updates)
+    return dict(counts)
+
+
+def merge_scalar_rows(view, meta, rows):
+    from copy import deepcopy
+    def identity(seed):
+        if meta["kind"] == "scene":
+            return tuple(seed.get(k) for k in ("scene", "kind", "slot", "actor", "script"))
+        if meta["kind"] == "kernel":
+            return seed["table"], seed["index"]
+        return seed["index"]
+    for key, row in rows.items():
+        info = row["info"]
+        wanted = set(info["seed"]["discs"])
+        covered = set()
+        for old_key, old in list(meta["rows"].items()):
+            if identity(old["seed"]) != identity(info["seed"]):
+                continue
+            discs = set(old["seed"]["discs"])
+            if not discs <= wanted:
+                raise ValueError(f"scalar edit partly overlaps an existing disc group: {old_key}")
+            if any(old["seed"][k] != info["seed"][k] for k in ("japanese_hex", "patched_hex")):
+                raise ValueError(f"scalar source guard differs: {old_key}")
+            replacement = deepcopy(info)
+            replacement["seed"]["discs"] = sorted(discs)
+            meta["rows"][old_key], view[old_key] = replacement, row["value"]
+            covered |= discs
+        if covered != wanted:
+            if key in meta["rows"]:
+                if identity(meta["rows"][key]["seed"]) != identity(info["seed"]):
+                    raise ValueError(f"new scalar editor key collides: {key}")
+                key += "-D" + "-".join(map(str, sorted(wanted - covered)))
+                if key in meta["rows"]:
+                    raise ValueError(f"new scalar disc key collides: {key}")
+            replacement = deepcopy(info)
+            replacement["seed"]["discs"] = sorted(wanted - covered)
+            meta["rows"][key], view[key] = replacement, row["value"]
+
+
+def prepare_tutorials(project, report):
+    from text import tutorial, workspace
+    from text.ff7tools import ff7text
+    from common.disc import Disc, image_path
+    proposed = defaultdict(dict)
+    for row in report["other_tables"]:
+        if row["kind"] != "tutorial":
+            continue
+        heading = " ".join(row["headings"])
+        match = re.search(r"TUTOR\s+(\d+)", heading)
+        number = int(re.search(r"\bT(\d+)", row["location"])[1])
+        if match:
+            block, fields = int(match[1]), ("MDS7_W2.DAT", "JUNPB_2.DAT")
+        elif "MDS7PB_1.DAT" in heading:
+            block, fields = 3, ("MDS7PB_1.DAT",)
+        else:
+            raise ValueError(f"unmapped tutorial table: {heading}")
+        for name in fields:
+            if number in proposed[name, block]:
+                raise ValueError("duplicate completed tutorial text")
+            proposed[name, block][number] = row
+    grouped = defaultdict(list)
+    for disc in (1, 2, 3):
+        with image_path(project / "OriginalROM", disc).open("rb") as k, image_path(project / "OriginalROM-JP", disc).open("rb") as j:
+            ko, jp = Disc(k), Disc(j)
+            for (name, block), rows in proposed.items():
+                ja = tutorial.extra_blocks(tutorial.review.read_field(jp.file("FIELD", name)[1]).raw)[3][block]
+                ka = tutorial.extra_blocks(tutorial.review.read_field(ko.file("FIELD", name)[1]).raw)[3][block]
+                texts = [arg for op, arg in tutorial.commands(ja) if op == tutorial.TEXT]
+                if set(rows) != set(range(len(texts))):
+                    raise ValueError(f"incomplete tutorial: {name} {block}")
+                for index, row in rows.items():
+                    source = ff7text.decodeKernel(texts[index], japanese=True)
+                    if comparable(source) != comparable(row["japanese"]):
+                        raise ValueError(f"tutorial source differs: {name} {block}/{index}")
+                    target = canonical_text(row["text"])
+                    seed = {"field": name, "tutorial_block": block, "tutorial_index": index,
+                        "discs": [disc], "japanese_hex": texts[index].hex(" ").upper(),
+                        "source_block_sha256": sha256(ja).hexdigest(), "patched_block_sha256": sha256(ka).hexdigest(),
+                        "text": target}
+                    info = {"japanese": source, "baseline": target, "seed": seed, "controls": [],
+                            "latin": workspace._preserved_latin(source, target), "editable": True}
+                    grouped[name, block, index].append(info)
+    result = defaultdict(dict)
+    for (name, block, index), variants in grouped.items():
+        by_info = defaultdict(list)
+        for info in variants:
+            disc = info["seed"]["discs"][0]
+            info["seed"]["discs"] = []
+            by_info[json.dumps(info, sort_keys=True, ensure_ascii=False)].append(disc)
+        for serialized, discs in by_info.items():
+            info = json.loads(serialized)
+            info["seed"]["discs"] = discs
+            key = f"튜토리얼-{block:02d}-T{index:02d}"
+            if len(by_info) > 1:
+                key += "-D" + "-".join(map(str, discs))
+            result[name][key] = {"info": info, "value": {"일본어": info["japanese"], "번역문": info["baseline"]}}
+    return dict(result)
+
+
+def prepare_menu_names(project):
+    import csv
+    from text import kernel, legacy_codebook, workspace, review
+    from common.disc import Disc, image_path
+    from font.psx_pages import dialogue_source, read_glyph_source
+    lookup = defaultdict(dict)
+    with (project / "Pipeline/원본자료/리메이크-리버스/Remake.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            if row["id"].startswith(("$item_", "$Item_", "$M_", "$CF_Materia_")) and "<" not in row["kr_text"]:
+                jp = normalize("NFKC", row["jp_text"]).strip()
+                lookup[jp][row["kr_text"].strip()] = {"file": row["file"], "id": row["id"]}
+    font = read_glyph_source(dialogue_source(project / "Pipeline"))
+    rows, evidence = {}, []
+    with image_path(project / "OriginalROM", 1).open("rb") as k, image_path(project / "OriginalROM-JP", 1).open("rb") as j:
+        ko, jp = Disc(k), Disc(j)
+        patched, original = (kernel.archive(d.file("INIT", "KERNEL.BIN")[1]) for d in (ko, jp))
+        reading = legacy_codebook.large_reading(ko.file("INIT", "WINDOW.BIN")[1], jp.file("INIT", "WINDOW.BIN")[1], font,
+                                               project / "Pipeline/원본자료/한글패치-인코딩/ff7K(PS).tbl")
+        for table in ("item", "weapon", "armor", "accessory", "materia", "ability"):
+            block, count = kernel.TABLES[table]
+            for index, (a, b) in enumerate(zip(kernel.strings(original[block].data, count), kernel.strings(patched[block].data, count), strict=True)):
+                source, current = kernel.original_text(a), kernel.show(b, reading)
+                if source is None or current is None or table == "ability" and 128 <= index < 200:
+                    continue
+                choices = lookup.get(normalize("NFKC", source), {})
+                if len(choices) != 1:
+                    continue
+                target, reference = next(iter(choices.items()))
+                if target == current:
+                    continue
+                seed = {"table": table, "index": index, "discs": [1, 2, 3], "japanese_hex": a.raw.hex(" ").upper(),
+                        "patched_hex": b.raw.hex(" ").upper(), "text": target}
+                info = workspace._scalar_info(seed, "kernel", None)
+                key = workspace._keys([seed], "kernel")[0]
+                rows[key] = {"info": info, "value": {"일본어": info["japanese"], "번역문": info["baseline"]}}
+                evidence.append({"table": table, "index": index, "japanese": source, "before": current,
+                                 "after": target, "official_reference": reference})
+    return {"rows": rows, "evidence": evidence}
 
 
 def main():

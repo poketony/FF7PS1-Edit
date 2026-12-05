@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ニブルヘイム",
-      "baseline": "니블헤임   ",
+      "baseline": "니블헤임",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "74 04 8A 46 6C 80",
-        "patched_hex": "32 52 46 FB C1 E4 E4 E4"
+        "patched_hex": "32 52 46 FB C1 E4 E4 E4",
+        "rewrite_runs": [
+          "니블헤임"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "{TIFA}\n「え〜っ!!」",
-      "baseline": "{TIFA}\n「에〜엣!!」",
+      "baseline": "{TIFA}\n「뭐~!!」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 1,
@@ -37,7 +40,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD 6F D1 9D AE AE DE",
-        "patched_hex": "EC E7 DD 6E D1 FC 9E AE AE DE"
+        "patched_hex": "EC E7 DD 6E D1 FC 9E AE AE DE",
+        "rewrite_runs": [
+          "「뭐~!!」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -45,12 +51,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "{TIFA}\n「燃えちゃったはず、だよね?」",
-      "baseline": "{TIFA}\n「불타 버렸을 터,이지?」",
+      "baseline": "{TIFA}\n「불타 버렸잖아, 그렇지?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 2,
@@ -60,7 +66,10 @@
           3
         ],
         "japanese_hex": "EC E7 DD FE A7 6F 61 9F 9D 5F 41 19 3D 1F 95 79 AF DE",
-        "patched_hex": "EC E7 DD 2C A2 E4 40 FA A7 8B E4 D9 3D 6C 9B AF DE"
+        "patched_hex": "EC E7 DD 2C A2 E4 40 FA A7 8B E4 D9 3D 6C 9B AF DE",
+        "rewrite_runs": [
+          "「불타 버렸잖아, 그렇지?」"
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -68,12 +77,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "{CLOUD}\n「……そのはずだ」",
-      "baseline": "{CLOUD}\n「……그랬을 테다」",
+      "baseline": "{CLOUD}\n「……그랬을 텐데」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 3,
@@ -83,7 +92,63 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 5D 7B 41 19 1F DE",
-        "patched_hex": "EA E7 DD D2 D2 24 FD 4D 8B E4 A3 79 DE"
+        "patched_hex": "EA E7 DD D2 D2 24 FD 4D 8B E4 A3 79 DE",
+        "rewrite_runs": [
+          "「……그랬을 텐데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1902,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              120,
+              41
+            ],
+            "after": [
+              122,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1902,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              120,
+              41
+            ],
+            "after": [
+              122,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1902,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              120,
+              41
+            ],
+            "after": [
+              122,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -91,12 +156,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{TIFA}\n「それなのに、どうして?\n 私の家もある……」",
-      "baseline": "{TIFA}\n「그런데,어째서?\n 우리집도 있어……」",
+      "baseline": "{TIFA}\n「그런데, 어째서?\n 우리 집도 있어……」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 4,
@@ -106,7 +171,64 @@
           3
         ],
         "japanese_hex": "EC E7 DD 5D 8D 73 7B 75 3D 27 69 57 65 AF E7 3F FC B5 7B FC 18 85 6B 8B D2 D2 DE",
-        "patched_hex": "EC E7 DD 24 51 44 3D 09 FC 11 54 AF E7 3F 68 88 FC 0D 45 E4 91 09 D2 D2 DE"
+        "patched_hex": "EC E7 DD 24 51 44 3D 09 FC 11 54 AF E7 3F 68 88 FC 0D 45 E4 91 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「그런데, 어째서?",
+          " 우리 집도 있어……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2045,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              142,
+              57
+            ],
+            "after": [
+              143,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2045,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              142,
+              57
+            ],
+            "after": [
+              143,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2045,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              142,
+              57
+            ],
+            "after": [
+              143,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -116,12 +238,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "{BARRET}\n「どうなってるんだよ!\n おまえ夢でも見てたのか?」",
-      "baseline": "{BARRET}\n「어떻게 된 거야!\n 네놈,꿈 꾼 거였냐?」",
+      "baseline": "{BARRET}\n「이게 어떻게 된 거야!\n 너는 꿈이라도 꾼 거냐?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 5,
@@ -131,7 +253,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 27 69 73 9D 65 8B 99 1F 95 AE E7 3F 71 7D 6F FC C8 25 85 FB CF 65 5F 7B 4B AF DE",
-        "patched_hex": "EB E7 DD 09 FA 8C 1B E4 FB 8B E4 18 7F AE E7 3F AA FA 55 3D FA 3C E4 FD 18 E4 18 FB 9F FB 3A AF DE"
+        "patched_hex": "EB E7 DD 09 FA 8C 1B E4 FB 8B E4 18 7F AE E7 3F AA FA 55 3D FA 3C E4 FD 18 E4 18 FB 9F FB 3A AF DE",
+        "rewrite_runs": [
+          "「이게 어떻게 된 거야!",
+          " 너는 꿈이라도 꾼 거냐?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -141,12 +267,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{AERITH}\n「……なんだか、変?」",
-      "baseline": "{AERITH}\n「……왠지,이상한데?」",
+      "baseline": "{AERITH}\n「……뭔가, 이상한데?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 6,
@@ -156,7 +282,63 @@
           3
         ],
         "japanese_hex": "ED E7 DD D2 D2 73 99 1F 4B 3D FA 7A AF DE",
-        "patched_hex": "ED E7 DD D2 D2 FD 85 9B 3D 6C 0A A6 44 AF DE"
+        "patched_hex": "ED E7 DD D2 D2 FD 85 9B 3D 6C 0A A6 44 AF DE",
+        "rewrite_runs": [
+          "「……뭔가, 이상한데?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2080,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              142,
+              41
+            ],
+            "after": [
+              153,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2080,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              142,
+              41
+            ],
+            "after": [
+              153,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2080,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              142,
+              41
+            ],
+            "after": [
+              153,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -164,12 +346,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{RED XIII}\n「どういうことなんだろう……」",
-      "baseline": "{RED XIII}\n「뭔 일인 거지……」",
+      "baseline": "{RED XIII}\n「어떻게 된 걸까……」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 7,
@@ -179,7 +361,10 @@
           3
         ],
         "japanese_hex": "EE E7 DD 27 69 6D 69 53 67 73 99 1F 8F 69 D2 D2 DE",
-        "patched_hex": "EE E7 DD FB 11 E4 90 8F E4 18 9B D2 D2 DE"
+        "patched_hex": "EE E7 DD FB 11 E4 90 8F E4 18 9B D2 D2 DE",
+        "rewrite_runs": [
+          "「어떻게 된 걸까……」"
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -187,12 +372,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "{CAIT SITH}\n「{CLOUD}さん、夢でも見とったんと\n ちゃいますか?」",
-      "baseline": "{CAIT SITH}\n「{CLOUD}씨,꿈을 꾼 거\n 아니에요?」",
+      "baseline": "{CAIT SITH}\n「{CLOUD} 씨, 꿈이라도 꾸신 거\n 아니에요?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 8,
@@ -202,7 +387,12 @@
           3
         ],
         "japanese_hex": "F0 E7 DD EA 55 99 3D FC C8 25 85 FB CF 67 9D 5F 99 67 E7 3F 61 9F 6D 7D 59 4B AF DE",
-        "patched_hex": "F0 E7 DD EA FB 7E 3D FA 3C 8B E4 FD 18 E4 18 E7 3F 7A 32 6E 85 AF DE"
+        "patched_hex": "F0 E7 DD EA FB 7E 3D FA 3C 8B E4 FD 18 E4 18 E7 3F 7A 32 6E 85 AF DE",
+        "rewrite_runs": [
+          "「",
+          " 씨, 꿈이라도 꾸신 거",
+          " 아니에요?」"
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -214,7 +404,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
@@ -229,7 +419,63 @@
           3
         ],
         "japanese_hex": "F2 E7 DD FC 86 6D 65 5F FC 9B 67 61 0B 69 1B AE DE",
-        "patched_hex": "F2 E7 DD 4B 8A E4 6C 7F 71 FA 96 E4 FC C9 CF 6C FB C8 7A AE DE"
+        "patched_hex": "F2 E7 DD 4B 8A E4 6C 7F 71 FA 96 E4 FC C9 CF 6C FB C8 7A AE DE",
+        "rewrite_runs": [
+          "「들은 이야기랑 딴판이잖아!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2544,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              159,
+              41
+            ],
+            "after": [
+              181,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2544,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              159,
+              41
+            ],
+            "after": [
+              181,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2544,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              159,
+              41
+            ],
+            "after": [
+              181,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -237,7 +483,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
@@ -252,7 +498,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 73 75 73 75 AE AF DE",
-        "patched_hex": "EF E7 DD 61 7F 61 7F AE AF DE"
+        "patched_hex": "EF E7 DD 61 7F 61 7F AE AF DE",
+        "rewrite_runs": [
+          "「뭐야뭐야!?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -260,12 +509,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "{BARRET}\n「おまえ、この村は\n 全部燃えちまったって\n 言ってたよな」",
-      "baseline": "{BARRET}\n「너,이 마을은\n 전부 타버렸다고\n 말했잖아」",
+      "baseline": "{BARRET}\n「너, 이 마을은\n 전부 타 버렸다고\n 말했잖아」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 11,
@@ -275,7 +524,12 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 7D 6F 3D 53 7B FB 3B 41 E7 3F FA 92 FB 18 FE A7 6F 61 7D 9D 5F 9D 65 E7 3F FC 58 9D 65 5F 95 73 DE",
-        "patched_hex": "EB E7 DD 2D 3D 6C E4 5A 8B 8A E7 3F 95 69 E4 A2 40 FA A7 79 1E E7 3F 26 0E FB C8 7A DE"
+        "patched_hex": "EB E7 DD 2D 3D 6C E4 5A 8B 8A E7 3F 95 69 E4 A2 40 FA A7 79 1E E7 3F 26 0E FB C8 7A DE",
+        "rewrite_runs": [
+          "「너, 이 마을은",
+          " 전부 타 버렸다고",
+          " 말했잖아」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -287,12 +541,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{AERITH}\n「ここ、ニブルヘイムだよね?\n 村、ちゃんとしてるよ」",
-      "baseline": "{AERITH}\n「여기,니블헤임이지?\n 마을,그대로있는걸」",
+      "baseline": "{AERITH}\n「여기, 니블헤임 맞지?\n 마을이, 멀쩡한걸」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 12,
@@ -302,7 +556,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 53 53 3D 74 04 8A 46 6C 80 1F 95 79 AF E7 3F FB 3B 3D 61 9F 99 67 57 65 8B 95 DE",
-        "patched_hex": "ED E7 DD 82 71 3D 32 52 46 FB C1 6C 9B AF E7 3F 5A 8B 3D 24 42 8E 91 31 1A DE"
+        "patched_hex": "ED E7 DD 82 71 3D 32 52 46 FB C1 6C 9B AF E7 3F 5A 8B 3D 24 42 8E 91 31 1A DE",
+        "rewrite_runs": [
+          "「여기, 니블헤임 맞지?",
+          " 마을이, 멀쩡한걸」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -312,12 +570,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "{RED XIII}\n「ここがニブルヘイム?\n 燃えて全滅って聞いてたけど」",
-      "baseline": "{RED XIII}\n「여기가 니블헤임?\n 불타서 모두 없어졌다고 들었는데」",
+      "baseline": "{RED XIII}\n「여기가 니블헤임?\n 완전히 불타 없어졌다고 들었는데」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 13,
@@ -327,7 +585,64 @@
           3
         ],
         "japanese_hex": "EE E7 DD 53 53 0B 74 04 8A 46 6C 80 AF E7 3F FE A7 6F 65 FA 92 FA 60 9D 65 FC 86 6D 65 5F 51 27 DE",
-        "patched_hex": "EE E7 DD 82 71 13 E4 32 52 46 FB C1 AF E7 3F 2C A2 54 E4 5E 49 E4 30 09 FB DA 79 1E E4 4B 81 31 44 DE"
+        "patched_hex": "EE E7 DD 82 71 13 E4 32 52 46 FB C1 AF E7 3F 2C A2 54 E4 5E 49 E4 30 09 FB DA 79 1E E4 4B 81 31 44 DE",
+        "rewrite_runs": [
+          "「여기가 니블헤임?",
+          " 완전히 불타 없어졌다고 들었는데」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2255,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2255,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2255,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              219,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -337,12 +652,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "{CAIT SITH}\n「セフィロスのせいで村は全滅。\n そう聞いてましたけど……」",
-      "baseline": "{CAIT SITH}\n「세피로스의 탓으로 마을은 전멸.\n 그렇게 듣었습니다만……」",
+      "baseline": "{CAIT SITH}\n「세피로스 때문에 마을은 초토화됐다.\n 그렇게 들었는데요……」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 14,
@@ -352,7 +667,115 @@
           3
         ],
         "japanese_hex": "F0 E7 DD 5A 44 A6 8E 58 7B 5B 6D 25 FB 3B 41 FA 92 FA 60 3E E7 3F 5D 69 FC 86 6D 65 7D 57 5F 51 27 D2 D2 DE",
-        "patched_hex": "F0 E7 DD 72 76 8E 58 7B E4 FE 76 0B 8E E4 5A 8B 8A E4 95 FB 07 3E E7 3F 24 53 1B E4 FA 7F 81 FC 66 32 79 5C D2 D2 DE"
+        "patched_hex": "F0 E7 DD 72 76 8E 58 7B E4 FE 76 0B 8E E4 5A 8B 8A E4 95 FB 07 3E E7 3F 24 53 1B E4 FA 7F 81 FC 66 32 79 5C D2 D2 DE",
+        "rewrite_runs": [
+          "「세피로스 때문에 마을은 초토화됐다.",
+          " 그렇게 들었는데요……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2411,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2411,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2411,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2489,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2489,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2489,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              183,
+              57
+            ],
+            "after": [
+              226,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CAIT SITH}\n",
@@ -362,12 +785,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{CID}\n「おめえ、故郷は燃えてなくなったとか\n 言ってなかったか?」",
-      "baseline": "{CID}\n「이봐,고향은 불타 없어졌다든가\n 말하지 않았어?」",
+      "baseline": "{CID}\n「너, 고향이 불타 없어졌다고\n 말하지 않았냐?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 15,
@@ -377,7 +800,11 @@
           3
         ],
         "japanese_hex": "F2 E7 DD 71 83 6F 3D FC A0 FC BC 41 FE A7 6F 65 73 4F 73 9D 5F 67 4B E7 3F FC 58 9D 65 73 4B 9D 5F 4B AF DE",
-        "patched_hex": "F2 E7 DD 6C 03 3D 1E FC 92 8A E4 2C A2 E4 30 09 FB DA 79 4A 13 E7 3F 26 A5 9B E4 7C 7E 09 AF DE"
+        "patched_hex": "F2 E7 DD 6C 03 3D 1E FC 92 8A E4 2C A2 E4 30 09 FB DA 79 4A 13 E7 3F 26 A5 9B E4 7C 7E 09 AF DE",
+        "rewrite_runs": [
+          "「너, 고향이 불타 없어졌다고",
+          " 말하지 않았냐?」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -387,12 +814,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{YUFFIE}\n「村、なくなったって\n 誰かから聞いたよ!」",
-      "baseline": "{YUFFIE}\n「마을,없어졌다고\n 누군가에게서 들었는데!」",
+      "baseline": "{YUFFIE}\n「마을이, 없어졌다고\n 누군가한테 들었어!」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 16,
@@ -402,7 +829,64 @@
           3
         ],
         "japanese_hex": "EF E7 DD FB 3B 3D 73 4F 73 9D 5F 9D 65 E7 3F FB 94 4B 4B 87 FC 86 6D 5F 95 AE DE",
-        "patched_hex": "EF E7 DD 5A 8B 3D 30 09 FB DA 79 1E E7 3F FA 58 23 13 6E 1B 54 E4 4B 81 31 44 AE DE"
+        "patched_hex": "EF E7 DD 5A 8B 3D 30 09 FB DA 79 1E E7 3F FA 58 23 13 6E 1B 54 E4 4B 81 31 44 AE DE",
+        "rewrite_runs": [
+          "「마을이, 없어졌다고",
+          " 누군가한테 들었어!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2333,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              136,
+              57
+            ],
+            "after": [
+              147,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2333,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              136,
+              57
+            ],
+            "after": [
+              147,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2333,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              136,
+              57
+            ],
+            "after": [
+              147,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -412,12 +896,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{CLOUD}\n「……ああ」",
-      "baseline": "{CLOUD}\n「……아아」",
+      "baseline": "{CLOUD}\n「……그래」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 17,
@@ -427,7 +911,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 6B 6B DE",
-        "patched_hex": "EA E7 DD D2 D2 7A 7A DE"
+        "patched_hex": "EA E7 DD D2 D2 7A 7A DE",
+        "rewrite_runs": [
+          "「……그래」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -435,12 +922,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "{BARRET}\n「おまえ、オレたちを\n だましやがったのか!?」",
-      "baseline": "{BARRET}\n「너,우리들을\n 속인 거냐!?」",
+      "baseline": "{BARRET}\n「너, 우리를\n 속여 먹은 거냐!?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 18,
@@ -450,7 +937,11 @@
           3
         ],
         "japanese_hex": "EB E7 DD 71 7D 6F 3D 70 8C 5F 61 9B E7 3F 1F 7D 57 91 0B 9D 5F 7B 4B AE AF DE",
-        "patched_hex": "EB E7 DD 2D 3D 68 88 4B 8B E7 3F 74 8F E4 18 FB 3A AE AF DE"
+        "patched_hex": "EB E7 DD 2D 3D 68 88 4B 8B E7 3F 74 8F E4 18 FB 3A AE AF DE",
+        "rewrite_runs": [
+          "「너, 우리를",
+          " 속여 먹은 거냐!?」"
+        ]
       },
       "parts": [
         "{BARRET}\n",
@@ -460,12 +951,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "{AERITH}\n「ね、どうなってんのかな?」",
-      "baseline": "{AERITH}\n「저기,어떻게 된 걸까?」",
+      "baseline": "{AERITH}\n「있지, 어떻게 된 걸까?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 19,
@@ -475,7 +966,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 79 3D 27 69 73 9D 65 99 7B 4B 73 AF DE",
-        "patched_hex": "ED E7 DD 94 71 3D 09 FA 8C 1B E4 FB 8B E4 1A 27 AF DE"
+        "patched_hex": "ED E7 DD 94 71 3D 09 FA 8C 1B E4 FB 8B E4 1A 27 AF DE",
+        "rewrite_runs": [
+          "「있지, 어떻게 된 걸까?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -483,12 +977,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "{RED XIII}\n「{CLOUD}……\n オイラたちにウソついた?」",
-      "baseline": "{RED XIII}\n「{CLOUD}……\n 우리들에게 거짓말한 거야?」",
+      "baseline": "{RED XIII}\n「{CLOUD}……\n 우리한테 거짓말했어?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 20,
@@ -498,7 +992,65 @@
           3
         ],
         "japanese_hex": "EE E7 DD EA D2 D2 E7 3F 70 6C 86 5F 61 75 68 5C 63 6D 5F AF DE",
-        "patched_hex": "EE E7 DD EA D2 D2 E7 3F 68 88 4B 6E 1B E4 18 FC 0E 26 A6 E4 18 7F AF DE"
+        "patched_hex": "EE E7 DD EA D2 D2 E7 3F 68 88 4B 6E 1B E4 18 FC 0E 26 A6 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「",
+          "……",
+          " 우리한테 거짓말했어?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2274,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              162,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2274,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              162,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2274,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              162,
+              57
+            ],
+            "after": [
+              163,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{RED XIII}\n",
@@ -510,12 +1062,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021-D1": {
       "japanese": "{CAIT SITH}\n「{CLOUD}さん\n 同情でもひこ思て、つくり話ですか?」",
-      "baseline": "{CAIT SITH}\n「{CLOUD}씨\n 동정을 얻으려한,만든 이야기예요?」",
+      "baseline": "{CAIT SITH}\n「{CLOUD} 씨\n 동정이라도 받으려고, 이야기를 꾸며 내신\n 건가요?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 21,
@@ -523,24 +1075,69 @@
           1
         ],
         "japanese_hex": "F0 E7 DD EA 55 99 E7 3F FB 81 FD 1F 25 85 43 53 FC 8D 65 3D 63 4F 89 FC 9B 25 59 4B AF DE",
-        "patched_hex": "F0 E7 DD EA FB 7E E7 3F FA 74 96 8B E4 FB 91 0B 70 A6 3D 5C 4A E4 6C 7F 71 FB A2 85 AF DE"
+        "patched_hex": "F0 E7 DD EA FB 7E E7 3F FA 74 96 8B E4 FB 91 0B 70 A6 3D 5C 4A E4 6C 7F 71 FB A2 85 AF DE",
+        "rewrite_runs": [
+          "",
+          "\n「",
+          " 씨\n 동정이라도 받으려고, 이야기를 꾸며 내신\n 건가요?」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 2430,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              222,
+              57
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              222,
+              57
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
-        "{CAIT SITH}\n",
+        "",
+        null,
+        "{CAIT SITH}",
         null,
         "{CLOUD}",
-        null,
-        "\n",
         null,
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "{CID}\n「{CLOUD}よう。\n ウソはいけねえぜ」",
-      "baseline": "{CID}\n「{CLOUD}여.\n 거짓말은 못쓴다고」",
+      "baseline": "{CID}\n「{CLOUD} 너 인마.\n 거짓말은 하면 안 되지」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 22,
@@ -550,7 +1147,65 @@
           3
         ],
         "japanese_hex": "F2 E7 DD EA 95 69 3E E7 3F 68 5C 41 6D 51 79 6F 1B DE",
-        "patched_hex": "F2 E7 DD EA 82 3E E7 3F 18 FC 0E 26 8A E4 FB 0D FB 7C 79 1E DE"
+        "patched_hex": "F2 E7 DD EA 82 3E E7 3F 18 FC 0E 26 8A E4 FB 0D FB 7C 79 1E DE",
+        "rewrite_runs": [
+          "「",
+          " 너 인마.",
+          " 거짓말은 하면 안 되지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2582,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              138,
+              57
+            ],
+            "after": [
+              160,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2582,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              138,
+              57
+            ],
+            "after": [
+              160,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2582,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              138,
+              57
+            ],
+            "after": [
+              160,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -562,12 +1217,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
       "japanese": "{YUFFIE}\n「どしたの?」",
-      "baseline": "{YUFFIE}\n「왜그래?」",
+      "baseline": "{YUFFIE}\n「왜 그래?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 23,
@@ -577,7 +1232,10 @@
           3
         ],
         "japanese_hex": "EF E7 DD 27 57 5F 7B AF DE",
-        "patched_hex": "EF E7 DD FB AD 24 4F AF DE"
+        "patched_hex": "EF E7 DD FB AD 24 4F AF DE",
+        "rewrite_runs": [
+          "「왜 그래?」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -585,12 +1243,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "{CLOUD}\n「俺はウソなんか言ってない」",
-      "baseline": "{CLOUD}\n「나는 거짓말 따윈 하지 않아」",
+      "baseline": "{CLOUD}\n「나는 거짓말 같은 건 안 했어」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 24,
@@ -600,7 +1258,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC B1 41 68 5C 73 99 4B FC 58 9D 65 73 6D DE",
-        "patched_hex": "EA E7 DD 28 31 E4 18 FC 0E 26 E4 FA 85 FC D1 E4 A5 9B E4 7C 7A DE"
+        "patched_hex": "EA E7 DD 28 31 E4 18 FC 0E 26 E4 FA 85 FC D1 E4 A5 9B E4 7C 7A DE",
+        "rewrite_runs": [
+          "「나는 거짓말 같은 건 안 했어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -608,7 +1269,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
@@ -623,7 +1284,64 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC B1 41 71 09 6F 65 8B D2 D2 E7 3F 6B 7B FA 06 7B FC 4A 55 9B D2 D2 DE",
-        "patched_hex": "EA E7 DD 28 31 E4 71 FB 8F A5 1E E4 91 09 D2 D2 E7 3F 24 E4 2C FA 31 7B E4 FB 9C 71 0D D2 D2 DE"
+        "patched_hex": "EA E7 DD 28 31 E4 71 FB 8F A5 1E E4 91 09 D2 D2 E7 3F 24 E4 2C FA 31 7B E4 FB 9C 71 0D D2 D2 DE",
+        "rewrite_runs": [
+          "「나는 기억하고 있어……",
+          " 그 불길의 열기를……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1966,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              154,
+              57
+            ],
+            "after": [
+              155,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1966,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              154,
+              57
+            ],
+            "after": [
+              155,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1966,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              154,
+              57
+            ],
+            "after": [
+              155,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -633,12 +1351,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
       "japanese": "「うぁぁぁあああ……\n 呼んで……る……セフィロスが……\n 呼んでる……」",
-      "baseline": "「우아아아아아아……\n 부른……다……세피로스가……\n 부른다……」",
+      "baseline": "「으아아아아아아……\n 부른……다……세피로스가……\n 부른다……」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 26,
@@ -648,7 +1366,12 @@
           3
         ],
         "japanese_hex": "DD 69 A5 A5 A5 6B 6B 6B D2 D2 E7 3F FA 6E 99 25 D2 D2 8B D2 D2 5A 44 A6 8E 58 0B D2 D2 E7 3F FA 6E 99 25 8B D2 D2 DE",
-        "patched_hex": "DD 68 7A 7A 7A 7A 7A 7A D2 D2 E7 3F 69 FA B9 D2 D2 79 D2 D2 72 76 8E 58 13 D2 D2 E7 3F 69 FA B9 79 D2 D2 DE"
+        "patched_hex": "DD 68 7A 7A 7A 7A 7A 7A D2 D2 E7 3F 69 FA B9 D2 D2 79 D2 D2 72 76 8E 58 13 D2 D2 E7 3F 69 FA B9 79 D2 D2 DE",
+        "rewrite_runs": [
+          "「으아아아아아아……",
+          " 부른……다……세피로스가……",
+          " 부른다……」"
+        ]
       },
       "parts": [
         "",
@@ -660,12 +1383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027-D1": {
       "japanese": "『マインドアップ』を手にいれた!",
-      "baseline": "『마인드 업』을 입수!",
+      "baseline": "『마인드 업』을 손에 넣었다!",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 27,
@@ -673,7 +1396,29 @@
           1
         ],
         "japanese_hex": "B0 7C 6C 98 26 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 5A 8F 02 E4 FB 95 FD C9 8B E4 FB C2 BB AE"
+        "patched_hex": "FD C8 5A 8F 02 E4 FB 95 FD C9 8B E4 FB C2 BB AE",
+        "rewrite_runs": [
+          "『마인드 업』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2890,
+            "id": 1,
+            "before": [
+              59,
+              10,
+              142,
+              25
+            ],
+            "after": [
+              175,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -681,12 +1426,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
       "japanese": "「セフィ……ロス……さま……\n ちかくに……いる……」{NEW}\n「……屋敷……の……なか……\n おおぉぉぉ……セフィ……ロス……さま」",
-      "baseline": "「세피……로스……님……\n 가까이에……있어……」{NEW}\n「……저택……의……안에……\n 오오오오오……세피……로스……님」",
+      "baseline": "「세피……로스……님……\n 가까이에……계셔……」{NEW}\n「……저택……안……에……\n 오오오오오……세피……로스……님」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 28,
@@ -696,7 +1441,13 @@
           3
         ],
         "japanese_hex": "DD 5A 44 A6 D2 D2 8E 58 D2 D2 55 7D D2 D2 E7 3F 61 4B 4F 75 D2 D2 6D 8B D2 D2 DE E8 DD D2 D2 FB 0F FD 78 D2 D2 7B D2 D2 73 4B D2 D2 E7 3F 71 71 AD AD AD D2 D2 5A 44 A6 D2 D2 8E 58 D2 D2 55 7D DE",
-        "patched_hex": "DD 72 76 D2 D2 8E 58 D2 D2 FA 63 D2 D2 E7 3F 13 27 6C 6E D2 D2 91 09 D2 D2 DE E8 DD D2 D2 94 FC 5C D2 D2 7B D2 D2 8D 6E D2 D2 E7 3F 83 83 83 83 83 D2 D2 72 76 D2 D2 8E 58 D2 D2 FA 63 DE"
+        "patched_hex": "DD 72 76 D2 D2 8E 58 D2 D2 FA 63 D2 D2 E7 3F 13 27 6C 6E D2 D2 91 09 D2 D2 DE E8 DD D2 D2 94 FC 5C D2 D2 7B D2 D2 8D 6E D2 D2 E7 3F 83 83 83 83 83 D2 D2 72 76 D2 D2 8E 58 D2 D2 FA 63 DE",
+        "rewrite_runs": [
+          "「세피……로스……님……",
+          " 가까이에……계셔……」",
+          "「……저택……안……에……",
+          " 오오오오오……세피……로스……님」"
+        ]
       },
       "parts": [
         "",
@@ -710,12 +1461,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "029": {
       "japanese": "「セフィ……ロス……さま……\n ……行って……しまった……」{NEW}\n「山……こえて……\n 行って……しまった……」",
-      "baseline": "「세피……로스……님……\n ……가……버렸다……」{NEW}\n「산……넘어……\n 가……버렸다……」  ",
+      "baseline": "「세피……로스……님……\n ……가……버리셨어……」{NEW}\n「산……넘어……\n 가……버리셨어……」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 29,
@@ -725,7 +1476,13 @@
           3
         ],
         "japanese_hex": "DD 5A 44 A6 D2 D2 8E 58 D2 D2 55 7D D2 D2 E7 3F D2 D2 FA 7E 9D 65 D2 D2 57 7D 9D 5F D2 D2 DE E8 DD FA 56 D2 D2 53 6F 65 D2 D2 E7 3F FA 7E 9D 65 D2 D2 57 7D 9D 5F D2 D2 DE",
-        "patched_hex": "DD 72 76 D2 D2 8E 58 D2 D2 FA 63 D2 D2 E7 3F D2 D2 13 D2 D2 40 FA A7 79 D2 D2 DE E8 DD FB 48 D2 D2 FA 4F 09 D2 D2 E7 3F 13 D2 D2 40 FA A7 79 D2 D2 DE E4 E4"
+        "patched_hex": "DD 72 76 D2 D2 8E 58 D2 D2 FA 63 D2 D2 E7 3F D2 D2 13 D2 D2 40 FA A7 79 D2 D2 DE E8 DD FB 48 D2 D2 FA 4F 09 D2 D2 E7 3F 13 D2 D2 40 FA A7 79 D2 D2 DE E4 E4",
+        "rewrite_runs": [
+          "「세피……로스……님……",
+          " ……가……버리셨어……」",
+          "「산……넘어……",
+          " 가……버리셨어……」"
+        ]
       },
       "parts": [
         "",
@@ -739,12 +1496,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021-D2-3": {
       "japanese": "{CAIT SITH}\n「{CLOUD}さん\n 同情でもひこ思て、つくり話ですか?」",
-      "baseline": "{CAIT SITH}\n「{CLOUD}씨\n 동정을 얻으려한,만든 이야기에요?」",
+      "baseline": "{CAIT SITH}\n「{CLOUD} 씨\n 동정이라도 받으려고, 이야기를 꾸며 내신\n 건가요?」",
       "seed": {
         "field": "NIVL_3.DAT",
         "string_id": 21,
@@ -753,19 +1510,98 @@
           3
         ],
         "japanese_hex": "F0 E7 DD EA 55 99 E7 3F FB 81 FD 1F 25 85 43 53 FC 8D 65 3D 63 4F 89 FC 9B 25 59 4B AF DE",
-        "patched_hex": "F0 E7 DD EA FB 7E E7 3F FA 74 96 8B E4 FB 91 0B 70 A6 3D 5C 4A E4 6C 7F 71 6E 85 AF DE"
+        "patched_hex": "F0 E7 DD EA FB 7E E7 3F FA 74 96 8B E4 FB 91 0B 70 A6 3D 5C 4A E4 6C 7F 71 6E 85 AF DE",
+        "rewrite_runs": [
+          "",
+          "\n「",
+          " 씨\n 동정이라도 받으려고, 이야기를 꾸며 내신\n 건가요?」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "allow_empty_runs": true,
+        "flexible_layout": true,
+        "window_sizes": [
+          {
+            "offset": 2430,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              222,
+              57
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2430,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              222,
+              57
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              222,
+              57
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 1,
+            "before": [
+              10,
+              150,
+              222,
+              57
+            ],
+            "after": [
+              257,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
-        "{CAIT SITH}\n",
+        "",
+        null,
+        "{CAIT SITH}",
         null,
         "{CLOUD}",
-        null,
-        "\n",
         null,
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027-D2-3": {
@@ -779,7 +1615,10 @@
           3
         ],
         "japanese_hex": "B0 7C 6C 98 26 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 5A 8F 02 E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 5A 8F 02 E4 FB 95 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『마인드 업』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -787,7 +1626,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

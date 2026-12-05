@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "プリシラの家",
-      "baseline": "프리실라의 집   ",
+      "baseline": "프리실라의 집",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 7B FC 18",
-        "patched_hex": "A4 88 78 A8 7B E4 FC 0D E4 E4 E4"
+        "patched_hex": "A4 88 78 A8 7B E4 FC 0D E4 E4 E4",
+        "rewrite_runs": [
+          "프리실라의 집"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "「あぁ〜ん\n くすぐったぁぃ……」",
-      "baseline": "「아〜앙\n 간지러워어……」",
+      "baseline": "「아~앙\n 간지러워어……」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 1,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "DD 6B A5 D1 99 E7 3F 4F 59 0F 9D 5F A5 A7 D2 D2 DE",
-        "patched_hex": "DD 7A D1 FB 85 E7 3F 15 9B 50 FB B7 09 D2 D2 DE"
+        "patched_hex": "DD 7A D1 FB 85 E7 3F 15 9B 50 FB B7 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「아~앙",
+          " 간지러워어……」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「いや〜ん、だめぇ……」",
-      "baseline": "「싫어엇〜,안 돼……」",
+      "baseline": "「싫어~, 안 돼……」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 2,
@@ -62,7 +69,10 @@
           3
         ],
         "japanese_hex": "DD 6D 91 D1 99 3D 1F 83 AB D2 D2 DE",
-        "patched_hex": "DD FB 72 09 FD 81 D1 3D 8D E4 FC 7E D2 D2 DE"
+        "patched_hex": "DD FB 72 09 FD 81 D1 3D 8D E4 FC 7E D2 D2 DE",
+        "rewrite_runs": [
+          "「싫어~, 안 돼……」"
+        ]
       },
       "parts": [
         "",
@@ -70,12 +80,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「イルカさぁん……」",
-      "baseline": "「돌고래씨……」",
+      "baseline": "「돌고래야아……」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 3,
@@ -85,7 +95,10 @@
           3
         ],
         "japanese_hex": "DD 6C 8A 4A 55 A5 99 D2 D2 DE",
-        "patched_hex": "DD E5 1E 4F FB 7E D2 D2 DE"
+        "patched_hex": "DD E5 1E 4F FB 7E D2 D2 DE",
+        "rewrite_runs": [
+          "「돌고래야아……」"
+        ]
       },
       "parts": [
         "",
@@ -93,12 +106,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "プリシラ\n「だれなの〜?」",
-      "baseline": "프리실라\n「누구야〜?」",
+      "baseline": "프리실라\n「누구야~?」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 4,
@@ -108,7 +121,11 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 1F 8D 73 7B D1 AF DE",
-        "patched_hex": "A4 88 78 A8 E7 DD FA 58 22 7F D1 AF DE"
+        "patched_hex": "A4 88 78 A8 E7 DD FA 58 22 7F D1 AF DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「누구야~?」"
+        ]
       },
       "parts": [
         "",
@@ -118,12 +135,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「レディの部屋に入る時は\n ノックぐらいしてよね!」",
-      "baseline": "「레이디의 방에 들어올 때는\n 노크 정도는 하세요!」",
+      "baseline": "「숙녀의 방에 들어올 때는\n 노크 정도는 해 줘야지!」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 5,
@@ -133,7 +150,64 @@
           3
         ],
         "japanese_hex": "DD 8C 24 A6 7B FB 18 FB 0F 75 FB 0A 8B FA AB 41 E7 3F 7A 9C 4E 0F 87 6D 57 65 95 79 AE DE",
-        "patched_hex": "DD DC 6C FA 97 7B E4 FB 20 6E E4 4B 09 FB A5 E4 4D 31 E7 3F 5F 4E E4 96 45 31 E4 A5 72 85 AE DE"
+        "patched_hex": "DD DC 6C FA 97 7B E4 FB 20 6E E4 4B 09 FB A5 E4 4D 31 E7 3F 5F 4E E4 96 45 31 E4 A5 72 85 AE DE",
+        "rewrite_runs": [
+          "「숙녀의 방에 들어올 때는",
+          " 노크 정도는 해 줘야지!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1970,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              152,
+              41
+            ],
+            "after": [
+              166,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1970,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              152,
+              41
+            ],
+            "after": [
+              166,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1970,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              152,
+              41
+            ],
+            "after": [
+              166,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -143,12 +217,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "プリシラ\n「ライフストリーム?」{NEW}\n「知ってるわよ!\n イルカさんの遊び場所だもん」",
-      "baseline": "프리실라\n「라이프 스트림?」{NEW}\n「알고 있어!\n 돌고래씨의 노는 장소인걸」",
+      "baseline": "프리실라\n「라이프 스트림?」{NEW}\n「알고 있어!\n 돌고래가 노는 곳인걸」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 6,
@@ -158,7 +232,13 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 86 6C 44 58 66 88 D0 80 AF DE E8 DD FC 85 9D 65 8B 97 95 AE E7 3F 6C 8A 4A 55 99 7B FD 35 03 FB 1A FB 1B 1F 85 99 DE",
-        "patched_hex": "A4 88 78 A8 E7 DD A8 6C A4 E4 58 66 FA BE AF DE E8 DD E1 1E E4 91 09 AE E7 3F E5 1E 4F FB 7E 7B E4 5F 31 E4 93 73 8F 1A DE"
+        "patched_hex": "A4 88 78 A8 E7 DD A8 6C A4 E4 58 66 FA BE AF DE E8 DD E1 1E E4 91 09 AE E7 3F E5 1E 4F FB 7E 7B E4 5F 31 E4 93 73 8F 1A DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「라이프 스트림?」",
+          "「알고 있어!",
+          " 돌고래가 노는 곳인걸」"
+        ]
       },
       "parts": [
         "",
@@ -172,12 +252,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「この{CYAN}【大陸の南に3本ツメの島】{WHITE}があるの。\n その島の下をライフストリームが\n 流れているらしいのよ」",
-      "baseline": "「이 {CYAN}【대륙 남쪽에 발자국있는 섬】{WHITE}이 있어.\n 그 섬의 아래에 라이프 스트림이\n 흐르고 있다고 해」",
+      "baseline": "「이 {CYAN}【대륙 남쪽에 발톱 세 개처럼 생긴 섬】{WHITE}이 있어.\n 그 섬 아래로 라이프 스트림이\n 흐르고 있대」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 7,
@@ -187,7 +267,118 @@
           3
         ],
         "japanese_hex": "DD 53 7B FE D7 D7 FA 09 FB 3E 7B FA B2 75 36 FB AA 62 82 7B FE 08 D8 FE D9 0B 6B 8B 7B 3E E7 3F 5D 7B FE 08 7B FB 08 9B 86 6C 44 58 66 88 D0 80 0B E7 3F FC A5 8D 65 6D 8B 87 57 6D 7B 95 DE",
-        "patched_hex": "DD 6C E4 FE D7 FD CB 42 FD 50 E4 2A FC 12 6E E4 63 92 FA 25 91 31 E4 CD FD CC FE D9 6C E4 91 09 3E E7 3F 24 E4 CD 7B E4 7A 4F 6E E4 A8 6C A4 E4 58 66 FA BE 6C E7 3F FC AF 97 1E E4 91 79 1E E4 01 DE"
+        "patched_hex": "DD 6C E4 FE D7 FD CB 42 FD 50 E4 2A FC 12 6E E4 63 92 FA 25 91 31 E4 CD FD CC FE D9 6C E4 91 09 3E E7 3F 24 E4 CD 7B E4 7A 4F 6E E4 A8 6C A4 E4 58 66 FA BE 6C E7 3F FC AF 97 1E E4 91 79 1E E4 01 DE",
+        "rewrite_runs": [
+          "「이 ",
+          "【대륙 남쪽에 발톱 세 개처럼 생긴 섬】",
+          "이 있어.",
+          " 그 섬 아래로 라이프 스트림이",
+          " 흐르고 있대」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1896,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              250,
+              57
+            ],
+            "after": [
+              294,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1896,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              250,
+              57
+            ],
+            "after": [
+              294,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1896,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              250,
+              57
+            ],
+            "after": [
+              294,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1952,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              240,
+              57
+            ],
+            "after": [
+              294,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1952,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              250,
+              57
+            ],
+            "after": [
+              294,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1952,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              250,
+              57
+            ],
+            "after": [
+              294,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -203,12 +394,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「でも、どうして\n ライフストリームのことなんか?」",
-      "baseline": "「그치만,무엇때문에\n 라이프 스트림을 알아보는 거야?」",
+      "baseline": "「그런데, 왜\n 라이프 스트림을 물어보는 거야?」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 8,
@@ -218,7 +409,64 @@
           3
         ],
         "japanese_hex": "DD 25 85 3D 27 69 57 65 E7 3F 86 6C 44 58 66 88 D0 80 7B 53 67 73 99 4B AF DE",
-        "patched_hex": "DD 24 9E 5C 3D 80 FD 81 4D 60 6E E7 3F A8 6C A4 E4 58 66 FA BE 8B E4 E1 7A 67 31 E4 18 7F AF DE"
+        "patched_hex": "DD 24 9E 5C 3D 80 FD 81 4D 60 6E E7 3F A8 6C A4 E4 58 66 FA BE 8B E4 E1 7A 67 31 E4 18 7F AF DE",
+        "rewrite_runs": [
+          "「그런데, 왜",
+          " 라이프 스트림을 물어보는 거야?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1915,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              216,
+              41
+            ],
+            "after": [
+              217,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1915,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              216,
+              41
+            ],
+            "after": [
+              217,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1915,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              216,
+              41
+            ],
+            "after": [
+              217,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -228,12 +476,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "プリシラ\n「えっ、{CLOUD}おにいちゃんがっ!?」{NEW}\n「早く、おにいちゃんを助けて!!\n おにいちゃんは、わたしの大事な人だもの」",
-      "baseline": "프리실라\n「엣,{CLOUD}오빠가!?」{NEW}\n「얼른,오빠를 구해줘!!\n 오빠는 나의 소중한 사람인걸」",
+      "baseline": "프리실라\n「뭐, {CLOUD} 오빠가!?」{NEW}\n「빨리, 오빠를 구해 줘!!\n 오빠는, 내 소중한 사람인걸」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 9,
@@ -243,7 +491,14 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 6F 9D 3D EA 71 75 6D 61 9F 99 0B 9D AE AF DE E8 DD FC 96 4F 3D 71 75 6D 61 9F 99 9B FC BD 51 65 AE AE E7 3F 71 75 6D 61 9F 99 41 3D 97 5F 57 7B FA 09 FB 2D 73 FB 91 1F 85 7B DE",
-        "patched_hex": "A4 88 78 A8 E7 DD FC 9E 3D EA 83 FB 46 13 AE AF DE E8 DD FB 92 FA B9 3D 83 FB 46 0D E4 22 01 FC 02 AE AE E7 3F 83 FB 46 31 E4 28 7B E4 73 FA C4 A6 E4 6D A1 8F 1A DE"
+        "patched_hex": "A4 88 78 A8 E7 DD FC 9E 3D EA 83 FB 46 13 AE AF DE E8 DD FB 92 FA B9 3D 83 FB 46 0D E4 22 01 FC 02 AE AE E7 3F 83 FB 46 31 E4 28 7B E4 73 FA C4 A6 E4 6D A1 8F 1A DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「뭐, ",
+          " 오빠가!?」",
+          "「빨리, 오빠를 구해 줘!!",
+          " 오빠는, 내 소중한 사람인걸」"
+        ]
       },
       "parts": [
         "",
@@ -259,7 +514,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
@@ -274,7 +529,11 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 71 75 6D 61 9F 99 AE AE DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 83 FB 46 AE AE DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 83 FB 46 AE AE DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「오빠!!」"
+        ]
       },
       "parts": [
         "",
@@ -284,12 +543,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「バカバカ! 心配したのよ!!\n やっぱりライフストリームに?」",
-      "baseline": "「바보바보! 걱정했다구!!\n 역시 라이프 스트림에?」",
+      "baseline": "「바보 바보! 걱정했잖아!!\n 역시 라이프 스트림에?」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 11,
@@ -299,7 +558,11 @@
           3
         ],
         "japanese_hex": "DD 00 4A 00 4A AE 3F FC 11 FC 99 57 5F 7B 95 AE AE E7 3F 91 9D 2A 89 86 6C 44 58 66 88 D0 80 75 AF DE",
-        "patched_hex": "DD A7 67 A7 67 AE E4 FA 0A 96 0E 79 22 AE AE E7 3F FB 9A B0 E4 A8 6C A4 E4 58 66 FA BE 6E AF DE"
+        "patched_hex": "DD A7 67 A7 67 AE E4 FA 0A 96 0E 79 22 AE AE E7 3F FB 9A B0 E4 A8 6C A4 E4 58 66 FA BE 6E AF DE",
+        "rewrite_runs": [
+          "「바보 바보! 걱정했잖아!!",
+          " 역시 라이프 스트림에?」"
+        ]
       },
       "parts": [
         "",
@@ -309,12 +572,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "プリシラ\n「もう、気をつけなきゃだめよ!\n わたしのおムコさんになる人なんだから」",
-      "baseline": "프리실라\n「정말,조심 좀 해!\n 나의 남편이 될 사람이니까」",
+      "baseline": "프리실라\n「정말, 조심해야지!\n 내 신랑이 될 사람이잖아」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 12,
@@ -324,7 +587,12 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 85 69 3D FA 3A 9B 63 51 73 4D 9F 1F 83 95 AE E7 3F 97 5F 57 7B 71 80 52 55 99 75 73 8B FB 91 73 99 1F 4B 87 DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 96 26 3D C4 FB 73 E4 FB DE E4 01 AE E7 3F 28 7B E4 2A FC 7B 6C E4 FA 77 E4 6D A1 6C 32 27 DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 96 26 3D C4 FB 73 E4 FB DE E4 01 AE E7 3F 28 7B E4 2A FC 7B 6C E4 FA 77 E4 6D A1 6C 32 27 DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「정말, 조심해야지!",
+          " 내 신랑이 될 사람이잖아」"
+        ]
       },
       "parts": [
         "",
@@ -336,12 +604,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "プリシラ\n「よかった〜!!\n わたし、{CLOUD}おにいちゃんの\n おヨメさんになるって決めてるの」",
-      "baseline": "프리실라\n「다행이야〜!!\n 나,{CLOUD}오빠의\n 신부가 되기로 정했단 말야」",
+      "baseline": "프리실라\n「다행이야~!!\n 나, {CLOUD} 오빠의\n 신부가 되기로 정했거든」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 13,
@@ -351,7 +619,14 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 95 4B 9D 5F D1 AE AE E7 3F 97 5F 57 3D EA 71 75 6D 61 9F 99 7B E7 3F 71 94 82 55 99 75 73 8B 9D 65 FA 7F 83 65 8B 7B DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 79 2E 6C 7F D1 AE AE E7 3F 28 3D EA 83 FB 46 7B E7 3F 77 69 13 E4 47 71 8E E4 96 0E FA 65 E4 26 7F DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 79 2E 6C 7F D1 AE AE E7 3F 28 3D EA 83 FB 46 7B E7 3F 77 69 13 E4 47 71 8E E4 96 0E FA 65 E4 26 7F DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「다행이야~!!",
+          " 나, ",
+          " 오빠의",
+          " 신부가 되기로 정했거든」"
+        ]
       },
       "parts": [
         "",
@@ -367,12 +642,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
       "japanese": "プリシラ\n「わたし、{CLOUD}おにいちゃんの\n おヨメさんになるって決めてるの」",
-      "baseline": "프리실라\n「나,{CLOUD}오빠의\n 신부가 되기로 정했단 말야」",
+      "baseline": "프리실라\n「나, {CLOUD} 오빠의\n 신부가 되기로 정했거든」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 14,
@@ -382,7 +657,13 @@
           3
         ],
         "japanese_hex": "2D 88 56 86 E7 DD 97 5F 57 3D EA 71 75 6D 61 9F 99 7B E7 3F 71 94 82 55 99 75 73 8B 9D 65 FA 7F 83 65 8B 7B DE",
-        "patched_hex": "A4 88 78 A8 E7 DD 28 3D EA 83 FB 46 7B E7 3F 77 69 13 E4 47 71 8E E4 96 0E FA 65 E4 26 7F DE"
+        "patched_hex": "A4 88 78 A8 E7 DD 28 3D EA 83 FB 46 7B E7 3F 77 69 13 E4 47 71 8E E4 96 0E FA 65 E4 26 7F DE",
+        "rewrite_runs": [
+          "프리실라",
+          "「나, ",
+          " 오빠의",
+          " 신부가 되기로 정했거든」"
+        ]
       },
       "parts": [
         "",
@@ -396,12 +677,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{CLOUD}\n「ああ、そうなんだ」",
-      "baseline": "{CLOUD}\n「아아,그래」",
+      "baseline": "{CLOUD}\n「아, 그렇구나」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 15,
@@ -411,7 +692,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 6B 6B 3D 5D 69 73 99 1F DE",
-        "patched_hex": "EA E7 DD 7A 7A 3D 24 4F DE"
+        "patched_hex": "EA E7 DD 7A 7A 3D 24 4F DE",
+        "rewrite_runs": [
+          "「아, 그렇구나」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -419,12 +703,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{TIFA}\n「{CLOUD}が北の大空洞から\n ライフストリームに落ちて\n 行方不明になっているの……」",
-      "baseline": "{TIFA}\n「{CLOUD}가 북의 대공동에서\n 라이프 스트림에 떨어져서\n 행방불명이 되었어……」",
+      "baseline": "{TIFA}\n「{CLOUD}가 북쪽 대공동에서\n 라이프 스트림에 떨어져서\n 행방불명이야……」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 16,
@@ -434,7 +718,66 @@
           3
         ],
         "japanese_hex": "EC E7 DD EA 0B FC 83 7B FA 09 FA C7 FB AC 4B 87 E7 3F 86 6C 44 58 66 88 D0 80 75 FC 28 61 65 E7 3F FA 7E FA 7D FB 0C FA 52 75 73 9D 65 6D 8B 7B D2 D2 DE",
-        "patched_hex": "EC E7 DD EA 13 E4 FB 39 7B E4 42 FA 1E FA 74 6E 54 E7 3F A8 6C A4 E4 58 66 FA BE 6E E4 FA 8B 09 FB D8 54 E7 3F 2E FB 20 2C FB 08 6C E4 47 81 09 D2 D2 DE"
+        "patched_hex": "EC E7 DD EA 13 E4 FB 39 7B E4 42 FA 1E FA 74 6E 54 E7 3F A8 6C A4 E4 58 66 FA BE 6E E4 FA 8B 09 FB D8 54 E7 3F 2E FB 20 2C FB 08 6C E4 47 81 09 D2 D2 DE",
+        "rewrite_runs": [
+          "「",
+          "가 북쪽 대공동에서",
+          " 라이프 스트림에 떨어져서",
+          " 행방불명이야……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1592,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              204,
+              73
+            ],
+            "after": [
+              206,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1592,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              204,
+              73
+            ],
+            "after": [
+              206,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1592,
+            "id": 0,
+            "before": [
+              8,
+              160,
+              204,
+              73
+            ],
+            "after": [
+              206,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{TIFA}\n",
@@ -448,7 +791,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D1": {
@@ -461,7 +804,11 @@
           1
         ],
         "japanese_hex": "F2 E7 DD EA 0B FB CF 63 4B 9D 5F 1B AE DE",
-        "patched_hex": "F2 E7 DD EA 0D E4 FC 1B 7E 79 1E AE DE"
+        "patched_hex": "F2 E7 DD EA 0D E4 FC 1B 7E 79 1E AE DE",
+        "rewrite_runs": [
+          "「",
+          "를 찾았다고!」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -471,12 +818,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "『シヴァ』のマテリアを手に入れた!",
-      "baseline": "『시바』마테리아를 손에 넣었다!",
+      "baseline": "『시바』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 18,
@@ -486,7 +833,10 @@
           3
         ],
         "japanese_hex": "B0 56 28 A4 B1 7B 7C 64 88 6A 9B FA 72 75 FB 0A 8D 5F AE",
-        "patched_hex": "FD C8 B0 A7 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 B0 A7 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『시바』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -494,12 +844,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D2-3": {
       "japanese": "{CID}\n「{CLOUD}が見つかったぜ!」",
-      "baseline": "{CID}\n「{CLOUD}를 찾았다구!」",
+      "baseline": "{CID}\n「{CLOUD}를 찾았다고!」",
       "seed": {
         "field": "PRISILA.DAT",
         "string_id": 17,
@@ -508,7 +858,11 @@
           3
         ],
         "japanese_hex": "F2 E7 DD EA 0B FB CF 63 4B 9D 5F 1B AE DE",
-        "patched_hex": "F2 E7 DD EA 0D E4 FC 1B 7E 79 22 AE DE"
+        "patched_hex": "F2 E7 DD EA 0D E4 FC 1B 7E 79 22 AE DE",
+        "rewrite_runs": [
+          "「",
+          "를 찾았다고!」"
+        ]
       },
       "parts": [
         "{CID}\n",
@@ -518,8 +872,95 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "019-D1": {
+      "japanese": "「これいじょうマテリアは持てません。\n なにかマテリアをすててください。」",
+      "baseline": "「마테리아를 더 지닐 수 없습니다.\n 마테리아를 하나 버려 주세요.」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "PRISILA.DAT",
+        "string_id": 19,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 3F 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E DE",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「마테리아를 더 지닐 수 없습니다.",
+          " 마테리아를 하나 버려 주세요.」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "019-D2": {
+      "japanese": "「これいじょうマテリアは持てません。\n なにかマテリアをすててください。」",
+      "baseline": "「마테리아를 더 지닐 수 없습니다.\n 마테리아를 하나 버려 주세요.」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "PRISILA.DAT",
+        "string_id": 19,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 3F 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E DE",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「마테리아를 더 지닐 수 없습니다.",
+          " 마테리아를 하나 버려 주세요.」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "019-D3": {
+      "japanese": "「これいじょうマテリアは持てません。\n なにかマテリアをすててください。」",
+      "baseline": "「마테리아를 더 지닐 수 없습니다.\n 마테리아를 하나 버려 주세요.」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "PRISILA.DAT",
+        "string_id": 19,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 3F 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E DE",
+        "patched_hex": "5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「마테리아를 더 지닐 수 없습니다.",
+          " 마테리아를 하나 버려 주세요.」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

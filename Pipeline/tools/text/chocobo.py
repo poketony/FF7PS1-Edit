@@ -18,7 +18,7 @@ TABLES = (
 )
 ASSET = ("MINI", "CHOCOBO.BIN")
 KERNEL = ("INIT", "KERNEL.BIN")
-PRIZES, RACERS = TABLES[1:]
+SPECIAL, PRIZES, RACERS = TABLES
 RACER_SPLITS = (3, 2, 4)
 PRIZE_ITEMS = (
     ("accessory", 16), ("materia", 13), ("materia", 25), ("armor", 30),
@@ -53,12 +53,26 @@ def racer_parts(index, name):
     return name[:split], name[split:]
 
 
+def eligible_racer(source, current, reading):
+    japanese, korean = render(source), render(current, reading)
+    return bool(review.JAPANESE.search(japanese) and not kernel.western(japanese)
+                and korean and "<" not in korean)
+
+
 def load_manifest(path):
     plan = {}
     items = read_manifest(path)
     if not isinstance(items, list):
         raise ValueError("the chocobo manifest must be a list of racer edits")
     for item in items:
+        if item.get("kind") == "special_name":
+            value = item["text"]
+            jp, ko = (bytes.fromhex(item[key]) for key in ("japanese_hex", "patched_hex"))
+            if ("special_name" in plan or item.get("index") != 0 or not isinstance(value, str)
+                    or not value.strip() or len(jp) != SPECIAL[4] or len(ko) != SPECIAL[4]):
+                raise ValueError("invalid or repeated chocobo special name")
+            plan["special_name"] = jp, ko, value
+            continue
         index = item["index"]
         parts = (item.get("first"), item.get("last"))
         if (type(index) is not int or not 0 <= index < RACERS[2] or index in plan
@@ -126,6 +140,21 @@ def edit_racers(raw, japanese, codes, plan):
         raw[at:at + size] = b"".join(fragments)
 
 
+def edit_special(raw, japanese, codes, change):
+    _, at, _, _, size = SPECIAL
+    jp, ko, text = change
+    if (japanese[at:at + size] != jp or raw[at:at + size] != ko
+            or not review.JAPANESE.search(render(jp)) or kernel.western(render(jp))):
+        raise ValueError("the original chocobo special name differs")
+    try:
+        value = b"".join(codes[character] for character in text)
+    except KeyError as error:
+        raise ValueError(f"chocobo special name: no native glyph for {error.args[0]!r}") from error
+    if len(value) >= size:
+        raise ValueError("the chocobo special name exceeds its 8-byte slot")
+    raw[at:at + size] = (value + b"\xff").ljust(size, b"\0")
+
+
 def edit_asset(project, number, disc, font, plan, current_kernel):
     stock = disc.file(*ASSET)[1]
     current = bytearray(overlay(stock))
@@ -137,6 +166,8 @@ def edit_asset(project, number, disc, font, plan, current_kernel):
         )
         sync_prizes(current, japanese, jp.file(*KERNEL)[1], current_kernel)
     edit_racers(current, japanese, codes, plan)
+    if "special_name" in plan:
+        edit_special(current, japanese, codes, plan["special_name"])
 
     # A smaller DEFLATE block buffer fits the Japanese loader's fixed read length.
     compressor = compressobj(9, DEFLATED, 31, memLevel=6)

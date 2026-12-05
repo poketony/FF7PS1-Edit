@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "定食屋",
-      "baseline": "음식점",
+      "baseline": "정식집",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 80 FC 6B FB 0F",
-        "patched_hex": "8C FB 71 FB D3"
+        "patched_hex": "8C FB 71 FB D3",
+        "rewrite_runs": [
+          "정식집"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "「いらっしゃい!\n どうぞ、お好きなところへ」",
-      "baseline": "「어서옵쇼!\n 모쪼록,편하신 자리에〜」",
+      "baseline": "「어서 오세요!\n 편하신 데 앉으세요」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 2,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "DD 6D 87 9D 57 9F 6D AE E7 3F 27 69 1D 3D 71 FC 94 4D 73 67 53 8F 47 DE",
-        "patched_hex": "DD 09 54 FB A7 FB 5E AE E7 3F 5E FD 98 FA AA 3D FC 7B A5 77 E4 92 88 6E D1 DE"
+        "patched_hex": "DD 09 54 FB A7 FB 5E AE E7 3F 5E FD 98 FA AA 3D FC 7B A5 77 E4 92 88 6E D1 DE",
+        "rewrite_runs": [
+          "「어서 오세요!",
+          " 편하신 데 앉으세요」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "「はい、何にしましょう?」",
-      "baseline": "「어떤걸로 하시겠어요?」",
+      "baseline": "「자, 무엇으로 드릴까요?」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 3,
@@ -62,7 +69,63 @@
           3
         ],
         "japanese_hex": "DD 41 6D 3D FB 27 75 57 7D 57 A3 69 AF DE",
-        "patched_hex": "DD 09 FA 8A 1A 8E E4 A5 B0 1D 09 85 AF DE"
+        "patched_hex": "DD 09 FA 8A 1A 8E E4 A5 B0 1D 09 85 AF DE",
+        "rewrite_runs": [
+          "「자, 무엇으로 드릴까요?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1850,
+            "id": 1,
+            "before": [
+              130,
+              20,
+              161,
+              25
+            ],
+            "after": [
+              168,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1850,
+            "id": 1,
+            "before": [
+              130,
+              20,
+              161,
+              25
+            ],
+            "after": [
+              168,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1850,
+            "id": 1,
+            "before": [
+              130,
+              20,
+              161,
+              25
+            ],
+            "after": [
+              168,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -70,12 +133,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{CLOUD}\n「そうだな………」\n    焼肉定食\n    さしみ定食\n    今日のおすすめ",
-      "baseline": "{CLOUD}\n「으음………」\n    고기정식\n    생선정식\n    오늘의 추천",
+      "baseline": "{CLOUD}\n「어디 보자………」\n    불고기 정식\n    생선회 정식\n    오늘의 추천 메뉴",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 4,
@@ -85,7 +148,66 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 69 1F 73 D2 D2 D2 DE E7 3F 3F 3F 3F FE 68 FE 28 FA 80 FC 6B E7 3F 3F 3F 3F 55 57 7F FA 80 FC 6B E7 3F 3F 3F 3F FB 92 FC 30 7B 71 59 59 83",
-        "patched_hex": "EA E7 DD 0B 8C D2 D2 D2 DE E7 3F 3F 3F 3F 1E 71 96 FB 71 E7 3F 3F 3F 3F 2B FB 50 96 FB 71 E7 3F 3F 3F 3F 83 FA 5E 7B E4 FC 2D FC 22"
+        "patched_hex": "EA E7 DD 0B 8C D2 D2 D2 DE E7 3F 3F 3F 3F 1E 71 96 FB 71 E7 3F 3F 3F 3F 2B FB 50 96 FB 71 E7 3F 3F 3F 3F 83 FA 5E 7B E4 FC 2D FC 22",
+        "rewrite_runs": [
+          "「어디 보자………」",
+          "    불고기 정식",
+          "    생선회 정식",
+          "    오늘의 추천 메뉴"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1865,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              131,
+              89
+            ],
+            "after": [
+              133,
+              89
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1865,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              131,
+              89
+            ],
+            "after": [
+              133,
+              89
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1865,
+            "id": 1,
+            "before": [
+              10,
+              10,
+              131,
+              89
+            ],
+            "after": [
+              133,
+              89
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -99,12 +221,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「焼肉定食でーす」",
-      "baseline": "「고기정식 하나요ー」",
+      "baseline": "「불고기 정식~!」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 5,
@@ -114,7 +236,10 @@
           3
         ],
         "japanese_hex": "DD FE 68 FE 28 FA 80 FC 6B 25 D0 59 DE",
-        "patched_hex": "DD 1E 71 96 FB 71 E4 A5 28 85 D0 DE"
+        "patched_hex": "DD 1E 71 96 FB 71 E4 A5 28 85 D0 DE",
+        "rewrite_runs": [
+          "「불고기 정식~!」"
+        ]
       },
       "parts": [
         "",
@@ -122,12 +247,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「さしみ定食でーす」",
-      "baseline": "「생선정식 하나요ー」",
+      "baseline": "「생선회 정식~!」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 6,
@@ -137,7 +262,10 @@
           3
         ],
         "japanese_hex": "DD 55 57 7F FA 80 FC 6B 25 D0 59 DE",
-        "patched_hex": "DD 2B FB 50 96 FB 71 E4 A5 28 85 D0 DE"
+        "patched_hex": "DD 2B FB 50 96 FB 71 E4 A5 28 85 D0 DE",
+        "rewrite_runs": [
+          "「생선회 정식~!」"
+        ]
       },
       "parts": [
         "",
@@ -145,12 +273,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「おすすめでーす」",
-      "baseline": "「추천 하나요ー」",
+      "baseline": "「추천 메뉴~!」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 7,
@@ -160,7 +288,10 @@
           3
         ],
         "japanese_hex": "DD 71 59 59 83 25 D0 59 DE",
-        "patched_hex": "DD FC 2D FC 22 E4 A5 28 85 D0 DE"
+        "patched_hex": "DD FC 2D FC 22 E4 A5 28 85 D0 DE",
+        "rewrite_runs": [
+          "「추천 메뉴~!」"
+        ]
       },
       "parts": [
         "",
@@ -168,12 +299,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「あいよー!」",
-      "baseline": "「네에ー!」",
+      "baseline": "「네에~!」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 8,
@@ -183,7 +314,10 @@
           3
         ],
         "japanese_hex": "DD 6B 6D 95 D0 AE DE",
-        "patched_hex": "DD AA 6E D0 AE DE"
+        "patched_hex": "DD AA 6E D0 AE DE",
+        "rewrite_runs": [
+          "「네에~!」"
+        ]
       },
       "parts": [
         "",
@@ -191,12 +325,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "「当店は、料金前払いになっております。\n お代は 70ギルになります」",
-      "baseline": "「저희 가게는 선불 방식입니다.\n 가격은 70길 되겠습니다.」",
+      "baseline": "「저희 가게는 선불이에요.\n 가격은 70길입니다」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 9,
@@ -206,7 +340,11 @@
           3
         ],
         "japanese_hex": "DD FB 95 FD 61 41 3D FB 29 FA 99 FA 83 FE 69 6D 75 73 9D 65 71 89 7D 59 3E E7 3F 71 FB 2F 41 3F 3A 33 0C 8A 75 73 89 7D 59 DE",
-        "patched_hex": "DD 94 FC B6 E4 13 1B 31 E4 FB 50 2C E4 FB 20 FB 71 FB C2 32 79 3E E7 3F 13 CA 8A E4 3A 33 FA 31 E4 47 1D FC 66 32 79 3E DE"
+        "patched_hex": "DD 94 FC B6 E4 13 1B 31 E4 FB 50 2C E4 FB 20 FB 71 FB C2 32 79 3E E7 3F 13 CA 8A E4 3A 33 FA 31 E4 47 1D FC 66 32 79 3E DE",
+        "rewrite_runs": [
+          "「저희 가게는 선불이에요.",
+          " 가격은 70길입니다」"
+        ]
       },
       "parts": [
         "",
@@ -216,12 +354,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "「ありがとうございます。\n 少々おまちください」",
-      "baseline": "「감사합니다.\n 조금만 기다려주세요」",
+      "baseline": "「감사합니다.\n 잠시 기다려 주세요」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 10,
@@ -231,7 +369,11 @@
           3
         ],
         "japanese_hex": "DD 6B 89 0B 67 69 13 15 6D 7D 59 3E E7 3F FC B2 FB 74 71 7D 61 4F 1F 55 6D DE",
-        "patched_hex": "DD FA 01 6D FC 8E 32 79 3E E7 3F C4 25 5C E4 71 79 70 9A 72 85 DE"
+        "patched_hex": "DD FA 01 6D FC 8E 32 79 3E E7 3F C4 25 5C E4 71 79 70 9A 72 85 DE",
+        "rewrite_runs": [
+          "「감사합니다.",
+          " 잠시 기다려 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -241,12 +383,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "「店長! オーダー取り消しです」{NEW}\n「お客さん!\n お金もないのに注文しちゃだめですよ。\n 次は、お金のある時にきてくださいね」",
-      "baseline": "「점장님! 주문취소요ー」{NEW}\n「손님!\n 돈도 없이 주문하는건 안됩니다.\n 다음에 돈이 있을때 오시라구요」",
+      "baseline": "「점장님! 주문 취소예요」{NEW}\n「손님!\n 돈이 없는데 주문하시면 안 되죠.\n 다음에는 돈이 있을 때 와 주세요」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 11,
@@ -256,7 +398,13 @@
           3
         ],
         "japanese_hex": "DD FD 61 FB C5 AE 3F 70 D0 1E D0 FB 8F 89 FA 98 57 25 59 DE E8 DD 71 FD 17 55 99 AE E7 3F 71 FA 99 85 73 6D 7B 75 FD 55 FE 1D 57 61 9F 1F 83 25 59 95 3E E7 3F FD 38 41 3D 71 FA 99 7B 6B 8B FA AB 75 4D 65 4F 1F 55 6D 79 DE",
-        "patched_hex": "DD FB D3 93 FA 63 AE E4 9A 60 FC 34 73 85 D0 DE E8 DD FB 5A FA 63 AE E7 3F BE 45 E4 30 6C E4 9A 60 A5 31 19 E4 8D FC CE 32 79 3E E7 3F 79 8C 6E E4 BE 6C E4 91 8B 4D E4 83 B0 A8 22 85 DE"
+        "patched_hex": "DD FB D3 93 FA 63 AE E4 9A 60 FC 34 73 85 D0 DE E8 DD FB 5A FA 63 AE E7 3F BE 45 E4 30 6C E4 9A 60 A5 31 19 E4 8D FC CE 32 79 3E E7 3F 79 8C 6E E4 BE 6C E4 91 8B 4D E4 83 B0 A8 22 85 DE",
+        "rewrite_runs": [
+          "「점장님! 주문 취소예요」",
+          "「손님!",
+          " 돈이 없는데 주문하시면 안 되죠.",
+          " 다음에는 돈이 있을 때 와 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -270,12 +418,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "「おまたせしました。\n どうぞ、ごゆっくり」",
-      "baseline": "「기다리셨습니다.\n 주문 나왔습니다」",
+      "baseline": "「오래 기다리셨죠?\n 천천히 드세요」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 12,
@@ -285,7 +433,11 @@
           3
         ],
         "japanese_hex": "DD 71 7D 5F 5B 57 7D 57 5F 3E E7 3F 27 69 1D 3D 13 93 9D 4F 89 DE",
-        "patched_hex": "DD 71 79 88 FC 2C FC 66 32 79 3E E7 3F 9A 60 E4 28 FB AB FC 66 32 79 DE"
+        "patched_hex": "DD 71 79 88 FC 2C FC 66 32 79 3E E7 3F 9A 60 E4 28 FB AB FC 66 32 79 DE",
+        "rewrite_runs": [
+          "「오래 기다리셨죠?",
+          " 천천히 드세요」"
+        ]
       },
       "parts": [
         "",
@@ -295,12 +447,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
       "japanese": "「ありがとうございました。\n 薬屋商品クーポンをどうぞ。\n 薬屋で、商品ひとつと交換できます」{NEW}\n「クーポンがなくなりましたので、このサービスは\n 終了させていただきます。\n 次なるサービスにご期待ください」",
-      "baseline": "「감사합니다.\n 약국 상품쿠폰을 받아가세요.\n 약국 상품 하나와 교환할 수 있습니다」{NEW}\n「쿠폰이 다 떨어졌기 때문에,이 서비스는\n 종료하도록 하겠습니다.\n 다음 서비스를 기대해주세요」",
+      "baseline": "「감사합니다.\n 약국 상품 쿠폰 받아 가세요.\n 약국에서 상품 하나와 바꿀 수 있어요」{NEW}\n「쿠폰이 다 떨어져서\n 이번 행사는 여기까지입니다.\n 다음 행사도 기대해 주세요」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 13,
@@ -310,7 +462,15 @@
           3
         ],
         "japanese_hex": "DD 6B 89 0B 67 69 13 15 6D 7D 57 5F 3E E7 3F FA A3 FB 0F FB 10 FB 11 4E D0 31 98 9B 27 69 1D 3E E7 3F FA A3 FB 0F 25 3D FB 10 FB 11 43 67 63 67 FB 13 FB 14 25 4D 7D 59 DE E8 DD 4E D0 31 98 0B 73 4F 73 89 7D 57 5F 7B 25 3D 53 7B 54 D0 02 58 41 E7 3F FB DA FB D4 55 5B 65 6D 5F 1F 4D 7D 59 3E E7 3F FD 38 73 8B 54 D0 02 58 75 13 FD 29 FC AD 4F 1F 55 6D DE",
-        "patched_hex": "DD FA 01 6D FC 8E 32 79 3E E7 3F FA 76 FA 25 E4 0A FC 85 57 FC 80 8B E4 FB 1C 7A 13 72 85 3E E7 3F FA 76 FA 25 E4 0A FC 85 E4 A5 28 84 E4 FA 24 FC A3 04 E4 BB E4 91 FC 66 32 79 DE E8 DD 57 FC 80 6C E4 79 E4 FA 8B 09 FB DA 71 E4 4D 60 6E 3D 6C E4 54 43 58 31 E7 3F CC FA B1 A5 45 FA AA E4 A5 1D FC 66 32 79 3E E7 3F 79 8C E4 54 43 58 0D E4 71 42 01 9A 72 85 DE"
+        "patched_hex": "DD FA 01 6D FC 8E 32 79 3E E7 3F FA 76 FA 25 E4 0A FC 85 57 FC 80 8B E4 FB 1C 7A 13 72 85 3E E7 3F FA 76 FA 25 E4 0A FC 85 E4 A5 28 84 E4 FA 24 FC A3 04 E4 BB E4 91 FC 66 32 79 DE E8 DD 57 FC 80 6C E4 79 E4 FA 8B 09 FB DA 71 E4 4D 60 6E 3D 6C E4 54 43 58 31 E7 3F CC FA B1 A5 45 FA AA E4 A5 1D FC 66 32 79 3E E7 3F 79 8C E4 54 43 58 0D E4 71 42 01 9A 72 85 DE",
+        "rewrite_runs": [
+          "「감사합니다.",
+          " 약국 상품 쿠폰 받아 가세요.",
+          " 약국에서 상품 하나와 바꿀 수 있어요」",
+          "「쿠폰이 다 떨어져서",
+          " 이번 행사는 여기까지입니다.",
+          " 다음 행사도 기대해 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -328,12 +488,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D1": {
       "japanese": "「お客さま、キッチンへは\n 入らないでください!」",
-      "baseline": "「손님, 부엌엔\n 들어오지 말아주세요!」",
+      "baseline": "「손님, 주방에는\n 들어오시면 안 돼요!」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 14,
@@ -341,7 +501,30 @@
           1
         ],
         "japanese_hex": "DD 71 FD 17 55 7D 3D 4C 9C 60 98 47 41 E7 3F FB 0A 87 73 6D 25 4F 1F 55 6D AE DE",
-        "patched_hex": "DD FB 5A FA 63 3D E4 69 FD 55 FB 98 E7 3F 4B 09 83 9B E4 26 7A 9A 72 85 AE DE"
+        "patched_hex": "DD FB 5A FA 63 3D E4 69 FD 55 FB 98 E7 3F 4B 09 83 9B E4 26 7A 9A 72 85 AE DE",
+        "rewrite_runs": [
+          "「손님, 주방에는",
+          " 들어오시면 안 돼요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1734,
+            "id": 1,
+            "before": [
+              80,
+              10,
+              148,
+              41
+            ],
+            "after": [
+              150,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -351,12 +534,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "「どうぞ、ここへおすわりください」\n    すわる\n    すわらない",
-      "baseline": "「부디,여기에 앉아주세요」\n    앉는다\n    앉지않는다",
+      "baseline": "「이쪽에 앉으세요」\n    앉는다\n    앉지 않는다",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 15,
@@ -366,7 +549,12 @@
           3
         ],
         "japanese_hex": "DD 27 69 1D 3D 53 53 47 71 59 97 89 4F 1F 55 6D DE E7 3F 3F 3F 3F 59 97 8B E7 3F 3F 3F 3F 59 97 87 73 6D",
-        "patched_hex": "DD 69 FA 97 3D 82 71 6E E4 FB 81 7A 9A 72 85 DE E7 3F 3F 3F 3F FB 81 31 79 E7 3F 3F 3F 3F FB 81 9B 7C 31 79"
+        "patched_hex": "DD 69 FA 97 3D 82 71 6E E4 FB 81 7A 9A 72 85 DE E7 3F 3F 3F 3F FB 81 31 79 E7 3F 3F 3F 3F FB 81 9B 7C 31 79",
+        "rewrite_runs": [
+          "「이쪽에 앉으세요」",
+          "    앉는다",
+          "    앉지 않는다"
+        ]
       },
       "parts": [
         "",
@@ -378,12 +566,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "キーアイテム『薬屋商品クーポン』を手にいれた!",
-      "baseline": "『약국 상품쿠폰』을 손에 넣었다!",
+      "baseline": "중요 아이템 『약국 상품 쿠폰』을 손에 넣었다!",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 16,
@@ -393,7 +581,63 @@
           3
         ],
         "japanese_hex": "4C D0 6A 6C 64 80 B0 FA A3 FB 0F FB 10 FB 11 4E D0 31 98 B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 FA 76 FA 25 E4 0A FC 85 57 FC 80 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 FA 76 FA 25 E4 0A FC 85 57 FC 80 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "중요 아이템 『약국 상품 쿠폰』을 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2220,
+            "id": 0,
+            "before": [
+              53,
+              10,
+              206,
+              25
+            ],
+            "after": [
+              271,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2220,
+            "id": 0,
+            "before": [
+              17,
+              10,
+              270,
+              25
+            ],
+            "after": [
+              271,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2220,
+            "id": 0,
+            "before": [
+              17,
+              10,
+              270,
+              25
+            ],
+            "after": [
+              271,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -401,12 +645,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
       "japanese": "{CLOUD}\n    ……………\n    まあまあだな\n    口にあわなかった",
-      "baseline": "{CLOUD}\n    ……………\n    그저그렇군\n    입에 안맞았다",
+      "baseline": "{CLOUD}\n    ……………\n    그럭저럭 괜찮군\n    입에 맞지 않았어",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 17,
@@ -416,7 +660,12 @@
           3
         ],
         "japanese_hex": "EA E7 3F 3F 3F 3F D2 D2 D2 D2 D2 E7 3F 3F 3F 3F 7D 6B 7D 6B 1F 73 E7 3F 3F 3F 3F FC 39 75 6B 97 73 4B 9D 5F",
-        "patched_hex": "EA E7 3F 3F 3F 3F D2 D2 D2 D2 D2 E7 3F 3F 3F 3F 24 94 24 53 23 E7 3F 3F 3F 3F FB C2 6E E4 8D FA C7 7E 79"
+        "patched_hex": "EA E7 3F 3F 3F 3F D2 D2 D2 D2 D2 E7 3F 3F 3F 3F 24 94 24 53 23 E7 3F 3F 3F 3F FB C2 6E E4 8D FA C7 7E 79",
+        "rewrite_runs": [
+          "    ……………",
+          "    그럭저럭 괜찮군",
+          "    입에 맞지 않았어"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -428,12 +677,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
       "japanese": "「ありがとうございました」",
-      "baseline": "「감사합니다〜」",
+      "baseline": "「감사합니다」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 18,
@@ -443,7 +692,10 @@
           3
         ],
         "japanese_hex": "DD 6B 89 0B 67 69 13 15 6D 7D 57 5F DE",
-        "patched_hex": "DD FA 01 6D FC 8E 32 79 D1 DE"
+        "patched_hex": "DD FA 01 6D FC 8E 32 79 D1 DE",
+        "rewrite_runs": [
+          "「감사합니다」"
+        ]
       },
       "parts": [
         "",
@@ -451,12 +703,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
       "japanese": "「ん…が…ぐふっ……\n 急に話しかけんなよ」",
-      "baseline": "「읍…가…푸흡……\n 갑자기 말걸지 말라고」",
+      "baseline": "「읍… 악… 푸흡……\n 갑자기 말 걸지 말라고」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 19,
@@ -466,7 +718,64 @@
           3
         ],
         "japanese_hex": "DD 99 D2 0B D2 0F 45 9D D2 D2 E7 3F FC 4C 75 FC 9B 57 4B 51 99 73 95 DE",
-        "patched_hex": "DD FB BD D2 13 D2 FC 83 FC B4 D2 D2 E7 3F FA 02 92 71 E4 26 1A 9B E4 26 A8 1E DE"
+        "patched_hex": "DD FB BD D2 13 D2 FC 83 FC B4 D2 D2 E7 3F FA 02 92 71 E4 26 1A 9B E4 26 A8 1E DE",
+        "rewrite_runs": [
+          "「읍… 악… 푸흡……",
+          " 갑자기 말 걸지 말라고」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2717,
+            "id": 0,
+            "before": [
+              40,
+              20,
+              139,
+              41
+            ],
+            "after": [
+              159,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2717,
+            "id": 0,
+            "before": [
+              40,
+              20,
+              139,
+              41
+            ],
+            "after": [
+              159,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2717,
+            "id": 0,
+            "before": [
+              40,
+              20,
+              139,
+              41
+            ],
+            "after": [
+              159,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -476,12 +785,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
       "japanese": "「今日もこれで\n 薬屋商品クーポンをゲットだぜ」",
-      "baseline": "「오늘도 이걸로\n 상품쿠폰 겟ー이라고!」",
+      "baseline": "「오늘도 이걸로\n 약국 상품 쿠폰을 받겠네」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 20,
@@ -491,7 +800,11 @@
           3
         ],
         "japanese_hex": "DD FB 92 FC 30 85 53 8D 25 E7 3F FA A3 FB 0F FB 10 FB 11 4E D0 31 98 9B 10 9C 66 1F 1B DE",
-        "patched_hex": "DD 83 FA 5E 45 E4 6C 1A 8E E7 3F 0A FC 85 57 FC 80 E4 FA 0E D0 6C A8 1E AE DE"
+        "patched_hex": "DD 83 FA 5E 45 E4 6C 1A 8E E7 3F 0A FC 85 57 FC 80 E4 FA 0E D0 6C A8 1E AE DE",
+        "rewrite_runs": [
+          "「오늘도 이걸로",
+          " 약국 상품 쿠폰을 받겠네」"
+        ]
       },
       "parts": [
         "",
@@ -501,12 +814,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "「俺はいつも\n おすすめ定食さ」",
-      "baseline": "「나는 언제나\n 추천정식이야」",
+      "baseline": "「난 늘\n 추천 메뉴를 먹어」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 21,
@@ -516,7 +829,64 @@
           3
         ],
         "japanese_hex": "DD FC B1 41 6D 63 85 E7 3F 71 59 59 83 FA 80 FC 6B 55 DE",
-        "patched_hex": "DD 28 31 E4 FB 90 56 28 E7 3F FC 2D FC 22 96 FB 71 6C 7F DE"
+        "patched_hex": "DD 28 31 E4 FB 90 56 28 E7 3F FC 2D FC 22 96 FB 71 6C 7F DE",
+        "rewrite_runs": [
+          "「난 늘",
+          " 추천 메뉴를 먹어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2854,
+            "id": 0,
+            "before": [
+              40,
+              20,
+              119,
+              41
+            ],
+            "after": [
+              131,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2854,
+            "id": 0,
+            "before": [
+              40,
+              20,
+              119,
+              41
+            ],
+            "after": [
+              131,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2854,
+            "id": 0,
+            "before": [
+              40,
+              20,
+              119,
+              41
+            ],
+            "after": [
+              131,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -526,12 +896,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "「こうやってメシが食えるのも\n ドンのおかげだよ」",
-      "baseline": "「이렇게 밥을 먹을 수\n 있는 것도 콜네오 덕분이라고」",
+      "baseline": "「이렇게 밥을 먹는 것도\n 코르네오 님 덕이야」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 22,
@@ -541,7 +911,11 @@
           3
         ],
         "japanese_hex": "DD 53 69 91 9D 65 82 56 0B FC 6B 6F 8B 7B 85 E7 3F 26 98 7B 71 4B 11 1F 95 DE",
-        "patched_hex": "DD 6C 53 1B E4 FB 1F 8B E4 FA CF 8B E4 BB E7 3F 91 31 E4 1F 45 E4 FC 4D AA 83 E4 FA 6B 89 6C A8 1E DE"
+        "patched_hex": "DD 6C 53 1B E4 FB 1F 8B E4 FA CF 8B E4 BB E7 3F 91 31 E4 1F 45 E4 FC 4D AA 83 E4 FA 6B 89 6C A8 1E DE",
+        "rewrite_runs": [
+          "「이렇게 밥을 먹는 것도",
+          " 코르네오 님 덕이야」"
+        ]
       },
       "parts": [
         "",
@@ -551,7 +925,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
@@ -566,7 +940,10 @@
           3
         ],
         "japanese_hex": "DD 84 0E 84 0E D2 D2 D2 DE",
-        "patched_hex": "DD FD 27 FD 27 FD 27 D2 D2 DE"
+        "patched_hex": "DD FD 27 FD 27 FD 27 D2 D2 DE",
+        "rewrite_runs": [
+          "「냠냠냠……」"
+        ]
       },
       "parts": [
         "",
@@ -574,12 +951,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
       "japanese": "「すいませーん。\n 今、満席なんです。\n また、来てください」",
-      "baseline": "「죄송합니다ー\n 지금 만원이라\n 다음에 다시 들러주세요」",
+      "baseline": "「죄송해요.\n 지금은 자리가 없어서요.\n 다음에 다시 와 주세요」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 24,
@@ -589,7 +966,12 @@
           3
         ],
         "japanese_hex": "DD 59 6D 7D 5B D0 99 3E E7 3F FB 92 3D FC CE FE 93 73 99 25 59 3E E7 3F 7D 5F 3D FC 87 65 4F 1F 55 6D DE",
-        "patched_hex": "DD FB E2 FB 5C FC 8E 32 79 D0 E7 3F 9B 25 E4 5C 87 6C A8 E7 3F 79 8C 6E E4 79 B0 E4 4B 50 9A 72 85 DE"
+        "patched_hex": "DD FB E2 FB 5C FC 8E 32 79 D0 E7 3F 9B 25 E4 5C 87 6C A8 E7 3F 79 8C 6E E4 79 B0 E4 4B 50 9A 72 85 DE",
+        "rewrite_runs": [
+          "「죄송해요.",
+          " 지금은 자리가 없어서요.",
+          " 다음에 다시 와 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -601,12 +983,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D2-3": {
       "japanese": "「お客さま、キッチンへは\n 入らないでください!」",
-      "baseline": "「손님, 부엌은\n 들어가지 말아주세요!」",
+      "baseline": "「손님, 주방에는\n 들어오시면 안 돼요!」",
       "seed": {
         "field": "MKT_S2.DAT",
         "string_id": 14,
@@ -615,7 +997,47 @@
           3
         ],
         "japanese_hex": "DD 71 FD 17 55 7D 3D 4C 9C 60 98 47 41 E7 3F FB 0A 87 73 6D 25 4F 1F 55 6D AE DE",
-        "patched_hex": "DD FB 5A FA 63 3D E4 69 FD 55 8A E7 3F 4B 09 13 9B E4 26 7A 9A 72 85 AE DE"
+        "patched_hex": "DD FB 5A FA 63 3D E4 69 FD 55 8A E7 3F 4B 09 13 9B E4 26 7A 9A 72 85 AE DE",
+        "rewrite_runs": [
+          "「손님, 주방에는",
+          " 들어오시면 안 돼요!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1734,
+            "id": 1,
+            "before": [
+              80,
+              10,
+              148,
+              41
+            ],
+            "after": [
+              150,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1734,
+            "id": 1,
+            "before": [
+              80,
+              10,
+              148,
+              41
+            ],
+            "after": [
+              150,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -625,7 +1047,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

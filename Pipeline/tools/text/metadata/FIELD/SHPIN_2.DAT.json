@@ -4,7 +4,7 @@
   "rows": {
     "000-D1": {
       "japanese": "運搬船",
-      "baseline": "운반선 ",
+      "baseline": "운반선",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 0,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "FC 0D FC 0E FC 0F",
-        "patched_hex": "FC AE FB 1B FB 50 E4"
+        "patched_hex": "FC AE FB 1B FB 50 E4",
+        "rewrite_runs": [
+          "운반선"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D1": {
       "japanese": "{YUFFIE}\n「ウ〜……\n これだから……船はイヤなんだ」{NEW}\n「ちょっと{CLOUD}。\n 『鎮静剤』持ってないの?」\n    ホラ、使えよ\n    ないね",
-      "baseline": "{YUFFIE}\n「우〜……\n 이러니까……배는 싫어」{NEW}\n「저기 {CLOUD}.\n 『진정제』갖고 있어?」\n    자,써라\n    없어",
+      "baseline": "{YUFFIE}\n「우~……\n 이래서…… 배가 싫다니까」{NEW}\n「저기 {CLOUD}.\n 『진정제』 안 가지고 있어?」\n    자, 써 봐\n    없어",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 1,
@@ -33,7 +36,16 @@
           1
         ],
         "japanese_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 53 8D 1F 4B 87 D2 D2 FC 0F 41 6C 90 73 99 1F DE E8 DD 61 A3 9D 67 EA 3E E7 3F B0 FA A0 FA A1 FA 9F B1 FA 70 9D 65 73 6D 7B AF DE E7 3F 3F 3F 3F 48 86 3D FA 21 6F 95 E7 3F 3F 3F 3F 73 6D 79",
-        "patched_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 6C 50 32 27 D2 D2 FB 21 31 E4 FB 72 09 DE E8 DD 94 71 E4 EA 3E E7 3F FD C8 9D 96 56 FD C9 FC C6 1E E4 91 09 AF DE E7 3F 3F 3F 3F 92 3D FB 78 A8 E7 3F 3F 3F 3F 30 09"
+        "patched_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 6C 50 32 27 D2 D2 FB 21 31 E4 FB 72 09 DE E8 DD 94 71 E4 EA 3E E7 3F FD C8 9D 96 56 FD C9 FC C6 1E E4 91 09 AF DE E7 3F 3F 3F 3F 92 3D FB 78 A8 E7 3F 3F 3F 3F 30 09",
+        "rewrite_runs": [
+          "「우~……",
+          " 이래서…… 배가 싫다니까」",
+          "「저기 ",
+          ".",
+          " 『진정제』 안 가지고 있어?」",
+          "    자, 써 봐",
+          "    없어"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -53,12 +65,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "{YUFFIE}\n「ありがと……\n うえ〜、にがい」",
-      "baseline": "{YUFFIE}\n「고마워……\n 우엑〜,써」",
+      "baseline": "{YUFFIE}\n「고마워……\n 우웩~, 써」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 2,
@@ -66,7 +78,11 @@
           1
         ],
         "japanese_hex": "EF E7 DD 6B 89 0B 67 D2 D2 E7 3F 69 6F D1 3D 75 0B 6D DE",
-        "patched_hex": "EF E7 DD 1E 5A FB B7 D2 D2 E7 3F 68 FB 96 D1 3D FB 78 DE"
+        "patched_hex": "EF E7 DD 1E 5A FB B7 D2 D2 E7 3F 68 FB 96 D1 3D FB 78 DE",
+        "rewrite_runs": [
+          "「고마워……",
+          " 우웩~, 써」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -76,12 +92,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{YUFFIE}\n「……用がないなら\n 向こう行っててよ」",
-      "baseline": "{YUFFIE}\n「……볼일 없다면\n 절로 가라구」",
+      "baseline": "{YUFFIE}\n「……볼일이 없으면\n 저쪽에 가 있어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 3,
@@ -89,7 +105,47 @@
           1
         ],
         "japanese_hex": "EF E7 DD D2 D2 FC 8C 0B 73 6D 73 87 E7 3F FD 33 53 69 FA 7E 9D 65 65 95 DE",
-        "patched_hex": "EF E7 DD D2 D2 FB 32 90 E4 30 79 59 E7 3F FB D2 8E E4 13 A8 22 DE"
+        "patched_hex": "EF E7 DD D2 D2 FB 32 90 E4 30 79 59 E7 3F FB D2 8E E4 13 A8 22 DE",
+        "rewrite_runs": [
+          "「……볼일이 없으면",
+          " 저쪽에 가 있어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1701,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              123,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1809,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              123,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -99,12 +155,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D1": {
       "japanese": "{YUFFIE}\n「チェッ、持ってないじゃないか」{NEW}\n「……用がないなら\n 向こう行っててよ」",
-      "baseline": "{YUFFIE}\n「쳇,없잖아」{NEW}\n「……볼일 없다면\n 절로 가라구」",
+      "baseline": "{YUFFIE}\n「쳇, 가지고 있지도 않잖아」{NEW}\n「……볼일이 없으면\n 저쪽에 가 있어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 4,
@@ -112,7 +168,12 @@
           1
         ],
         "japanese_hex": "EF E7 DD 60 AA 9C 3D FA 70 9D 65 73 6D 17 9F 73 6D 4B DE E8 DD D2 D2 FC 8C 0B 73 6D 73 87 E7 3F FD 33 53 69 FA 7E 9D 65 65 95 DE",
-        "patched_hex": "EF E7 DD FD A0 3D 30 FB C8 7A DE E8 DD D2 D2 FB 32 90 E4 30 79 59 E7 3F FB D2 8E E4 13 A8 22 DE"
+        "patched_hex": "EF E7 DD FD A0 3D 30 FB C8 7A DE E8 DD D2 D2 FB 32 90 E4 30 79 59 E7 3F FB D2 8E E4 13 A8 22 DE",
+        "rewrite_runs": [
+          "「쳇, 가지고 있지도 않잖아」",
+          "「……볼일이 없으면",
+          " 저쪽에 가 있어」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -124,12 +185,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "{YUFFIE}\n「他のれんちゅう?」{NEW}\n「さあ、そのへんに\n かくれてんじゃないの?」{NEW}\n「そんなのアタシが\n 知ってるわけ……\n ウ……プ……」",
-      "baseline": "{YUFFIE}\n「다른 녀석들?」{NEW}\n「글쎄,이 근처에\n 숨어있는거 아닐까?」{NEW}\n「그런 거 내가\n 알 리가……\n 으……웁……」",
+      "baseline": "{YUFFIE}\n「다른 녀석들?」{NEW}\n「글쎄, 이 근처에\n 숨어 있는 거 아니야?」{NEW}\n「그런 걸 내가\n 알 리가……\n 우…… 웁……」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 5,
@@ -137,7 +198,34 @@
           1
         ],
         "japanese_hex": "EF E7 DD FD 1A 7B 8D 99 61 A1 69 AF DE E8 DD 55 6B 3D 5D 7B 47 99 75 E7 3F 4B 4F 8D 65 99 17 9F 73 6D 7B AF DE E8 DD 5D 99 73 7B 6A 5E 56 0B E7 3F FC 85 9D 65 8B 97 51 D2 D2 E7 3F 68 D2 D2 2D D2 D2 DE",
-        "patched_hex": "EF E7 DD 79 FA B9 E4 2F 5B 4B AF DE E8 DD FA 2D FD 75 3D 6C E4 FA 2C FC 20 6E E7 3F FB 62 09 91 31 18 E4 7A FA 62 27 AF DE E8 DD 24 51 E4 18 E4 6F 13 E7 3F E1 E4 88 13 D2 D2 E7 3F 0B D2 D2 FE 66 D2 D2 DE"
+        "patched_hex": "EF E7 DD 79 FA B9 E4 2F 5B 4B AF DE E8 DD FA 2D FD 75 3D 6C E4 FA 2C FC 20 6E E7 3F FB 62 09 91 31 18 E4 7A FA 62 27 AF DE E8 DD 24 51 E4 18 E4 6F 13 E7 3F E1 E4 88 13 D2 D2 E7 3F 0B D2 D2 FE 66 D2 D2 DE",
+        "rewrite_runs": [
+          "「다른 녀석들?」",
+          "「글쎄, 이 근처에",
+          " 숨어 있는 거 아니야?」",
+          "「그런 걸 내가",
+          " 알 리가……",
+          " 우…… 웁……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1830,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              152,
+              57
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -155,12 +243,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D1": {
       "japanese": "「……機関室に……\n 不審……人物……」{NEW}\n「いや……ちが……う……\n あれ……人間じゃ……\n 人間なんかじゃ……な……」",
-      "baseline": "「……기관실에……\n 수상한……자가……」{NEW}\n「아니……아니……야……\n 저건……사람이……\n 사람같은 게……아……」",
+      "baseline": "「……기관실에……\n 수상한……인물……」{NEW}\n「아니……아니……야……\n 저건……인간이……\n 인간 같은 게……아……」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 6,
@@ -168,7 +256,14 @@
           1
         ],
         "japanese_hex": "DD D2 D2 FB A4 FC B7 FD 8E 75 D2 D2 E7 3F FB 0C FA 12 D2 D2 FB 91 FA 73 D2 D2 DE E8 DD 6D 91 D2 D2 61 0B D2 D2 69 D2 D2 E7 3F 6B 8D D2 D2 FB 91 FB 1D 17 9F D2 D2 E7 3F FB 91 FB 1D 73 99 4B 17 9F D2 D2 73 D2 D2 DE",
-        "patched_hex": "DD D2 D2 71 21 78 6E D2 D2 E7 3F BB 0A A6 D2 D2 92 13 D2 D2 DE E8 DD 7A 32 D2 D2 7A 32 D2 D2 7F D2 D2 E7 3F 94 19 D2 D2 6D A1 6C D2 D2 E7 3F 6D A1 17 8A E4 1B D2 D2 7A D2 D2 DE"
+        "patched_hex": "DD D2 D2 71 21 78 6E D2 D2 E7 3F BB 0A A6 D2 D2 92 13 D2 D2 DE E8 DD 7A 32 D2 D2 7A 32 D2 D2 7F D2 D2 E7 3F 94 19 D2 D2 6D A1 6C D2 D2 E7 3F 6D A1 17 8A E4 1B D2 D2 7A D2 D2 DE",
+        "rewrite_runs": [
+          "「……기관실에……",
+          " 수상한……인물……」",
+          "「아니……아니……야……",
+          " 저건……인간이……",
+          " 인간 같은 게……아……」"
+        ]
       },
       "parts": [
         "",
@@ -184,12 +279,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D1": {
       "japanese": "「コラ、きさまも\n キリキリはたらかんか!」{NEW}\n「いま、この船には\n ルーファウス新社長と\n 本社のハイデッガー統括が\n 乗船されている!」{NEW}\n「うまくすれば\n 昇進のチャンスだぞ!」",
-      "baseline": "「이봐,네놈도\n 빨랑 일하라고!」{NEW}\n「지금 이 배엔\n 루퍼스 신회장님과\n 본사의 하이데커 총괄이\n 타고있단 말이다!」{NEW}\n「잘만하면\n 승진의 찬스라고!」",
+      "baseline": "「이봐, 네놈도\n 꾸물대지 말고 일해!」{NEW}\n「지금, 이 배에는\n 루퍼스 신임 사장님과\n 본사의 하이데커 총괄님이\n 승선해 계신다!」{NEW}\n「잘만 하면\n 승진할 기회다!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 8,
@@ -197,7 +292,36 @@
           1
         ],
         "japanese_hex": "DD 52 86 3D 4D 55 7D 85 E7 3F 4C 88 4C 88 41 5F 87 4B 99 4B AE DE E8 DD 6D 7D 3D 53 7B FC 0F 75 41 E7 3F 8A D0 44 A4 68 58 FB A8 FC 21 FB C5 67 E7 3F FB AA FC 21 7B 40 6C 24 9C 0A D0 FD 82 FD 62 0B E7 3F FC 19 FC 0F 55 8D 65 6D 8B AE DE E8 DD 69 7D 4F 59 8D 01 E7 3F FD C6 FB 2C 7B 60 9E 98 58 1F 1D AE DE",
-        "patched_hex": "DD 6C 03 3D AA FA 55 45 E7 3F FC 6B FA 96 E4 90 A5 A8 1E AE DE E8 DD 9B 25 E4 6C E4 FB 21 FB 98 E7 3F FA B3 FC 77 58 E4 77 FC A6 93 FA 63 20 E7 3F FB 31 6D 7B E4 A5 6C 44 FC 45 E4 FC 2A FD 04 6C E7 3F A2 1E 91 FA 65 E4 26 6C 79 AE DE E8 DD FB C9 5C A5 59 E7 3F FB 70 9D 7B E4 FC 15 58 A8 1E AE DE"
+        "patched_hex": "DD 6C 03 3D AA FA 55 45 E7 3F FC 6B FA 96 E4 90 A5 A8 1E AE DE E8 DD 9B 25 E4 6C E4 FB 21 FB 98 E7 3F FA B3 FC 77 58 E4 77 FC A6 93 FA 63 20 E7 3F FB 31 6D 7B E4 A5 6C 44 FC 45 E4 FC 2A FD 04 6C E7 3F A2 1E 91 FA 65 E4 26 6C 79 AE DE E8 DD FB C9 5C A5 59 E7 3F FB 70 9D 7B E4 FC 15 58 A8 1E AE DE",
+        "rewrite_runs": [
+          "「이봐, 네놈도",
+          " 꾸물대지 말고 일해!」",
+          "「지금, 이 배에는",
+          " 루퍼스 신임 사장님과",
+          " 본사의 하이데커 총괄님이",
+          " 승선해 계신다!」",
+          "「잘만 하면",
+          " 승진할 기회다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2273,
+            "id": 2,
+            "before": [
+              16,
+              135,
+              167,
+              73
+            ],
+            "after": [
+              170,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -219,12 +343,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D1": {
       "japanese": "「フフフ……わたし。\n {AERITH}よ」{NEW}\n{AERITH}\n「ね、{CLOUD}。\n ジュノンで飛空艇、見た?」",
-      "baseline": "「후후후……나야.\n {AERITH}야」{NEW}\n{AERITH}\n「저기,{CLOUD}.\n 쥬논에서 비공정,봤어?」",
+      "baseline": "「후후후……바로 나.\n {AERITH}야」{NEW}\n{AERITH}\n「있잖아, {CLOUD}.\n 주논에서 비공정, 봤어?」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 9,
@@ -232,7 +356,34 @@
           1
         ],
         "japanese_hex": "DD 44 44 44 D2 D2 97 5F 57 3E E7 3F ED 95 DE E8 ED E7 DD 79 3D EA 3E E7 3F 16 A0 7A 98 25 FB 98 FA C7 FC 0B 3D FB CF 5F AF DE",
-        "patched_hex": "DD FC A9 FC A9 FC A9 D2 D2 28 7F 3E E7 3F ED 7F DE E8 ED E7 DD 94 71 3D EA 3E E7 3F FC 04 FE 08 6E 54 E4 43 FA 1E 96 3D FD 53 09 AF DE"
+        "patched_hex": "DD FC A9 FC A9 FC A9 D2 D2 28 7F 3E E7 3F ED 7F DE E8 ED E7 DD 94 71 3D EA 3E E7 3F FC 04 FE 08 6E 54 E4 43 FA 1E 96 3D FD 53 09 AF DE",
+        "rewrite_runs": [
+          "「후후후……바로 나.",
+          " ",
+          "야」",
+          "「있잖아, ",
+          ".",
+          " 주논에서 비공정, 봤어?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2073,
+            "id": 0,
+            "before": [
+              16,
+              135,
+              171,
+              57
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -250,12 +401,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D1": {
       "japanese": "{CLOUD}\n「……ウワサには聞いていたけど\n あれほど大きいとは\n 思ってなかったな」",
-      "baseline": "{CLOUD}\n「……소문만 들어봤지만\n 그정도로 클 줄은\n 생각지 못했다」",
+      "baseline": "{CLOUD}\n「……소문으로는 들었지만\n 그 정도로 클 줄은\n 몰랐어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 10,
@@ -263,7 +414,12 @@
           1
         ],
         "japanese_hex": "EA E7 DD D2 D2 68 96 54 75 41 FC 86 6D 65 6D 5F 51 27 E7 3F 6B 8D 49 27 FA 09 4D 6D 67 41 E7 3F FC 8D 9D 65 73 4B 9D 5F 73 DE",
-        "patched_hex": "EA E7 DD D2 D2 73 60 5C E4 4B 09 FD 53 9B 5C E7 3F 24 96 45 8E E4 41 E4 FB E5 8A E7 3F 2B 14 9B E4 FB 0D 0E 79 DE"
+        "patched_hex": "EA E7 DD D2 D2 73 60 5C E4 4B 09 FD 53 9B 5C E7 3F 24 96 45 8E E4 41 E4 FB E5 8A E7 3F 2B 14 9B E4 FB 0D 0E 79 DE",
+        "rewrite_runs": [
+          "「……소문으로는 들었지만",
+          " 그 정도로 클 줄은",
+          " 몰랐어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -275,12 +431,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D1": {
       "japanese": "{AERITH}\n「すっごいよね〜」{NEW}\n「ね、わたし、あれにのれるかな?」\n    いつか俺がのせてやるよ\n    さあな……",
-      "baseline": "{AERITH}\n「대〜단했지〜」{NEW}\n「저기,나,타볼 수 있을까?」\n    언젠가 내가 태워주지\n    글쎄……",
+      "baseline": "{AERITH}\n「정말 대단하지~」{NEW}\n「있잖아, 나, 저걸 탈 수 있을까?」\n    언젠가 내가 태워 줄게\n    글쎄……",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 11,
@@ -288,7 +444,32 @@
           1
         ],
         "japanese_hex": "ED E7 DD 59 9D 13 6D 95 79 D1 DE E8 DD 79 3D 97 5F 57 3D 6B 8D 75 7B 8D 8B 4B 73 AF DE E7 3F 3F 3F 3F 6D 63 4B FC B1 0B 7B 5B 65 91 8B 95 E7 3F 3F 3F 3F 55 6B 73 D2 D2",
-        "patched_hex": "ED E7 DD 42 D1 FA 65 0E 9B D1 DE E8 DD 94 71 3D 28 3D A2 FB 32 E4 BB E4 91 8B 27 AF DE E7 3F 3F 3F 3F FB 90 FB D6 13 E4 6F 13 E4 FC 5B FB B7 9A 9B E7 3F 3F 3F 3F FA 2D FD 75 D2 D2"
+        "patched_hex": "ED E7 DD 42 D1 FA 65 0E 9B D1 DE E8 DD 94 71 3D 28 3D A2 FB 32 E4 BB E4 91 8B 27 AF DE E7 3F 3F 3F 3F FB 90 FB D6 13 E4 6F 13 E4 FC 5B FB B7 9A 9B E7 3F 3F 3F 3F FA 2D FD 75 D2 D2",
+        "rewrite_runs": [
+          "「정말 대단하지~」",
+          "「있잖아, 나, 저걸 탈 수 있을까?」",
+          "    언젠가 내가 태워 줄게",
+          "    글쎄……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2089,
+            "id": 0,
+            "before": [
+              16,
+              135,
+              199,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -302,12 +483,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
       "japanese": "{CLOUD}\n「……あれは神羅の兵器だ。\n 破壊しといたほうが\n 良かったかもな」",
-      "baseline": "{CLOUD}\n「……그건 신라의 병기다.\n 파괴해뒀어야\n 했었을지 몰라」",
+      "baseline": "{CLOUD}\n「……그건 신라의 병기야.\n 부숴 두는 편이\n 나았을지도 모르겠군」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 12,
@@ -317,7 +498,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 6B 8D 41 FA 35 FA 62 7B FA CC FA 67 1F 3E E7 3F FA 2A FA 1C 57 67 6D 5F 49 69 0B E7 3F FC C5 4B 9D 5F 4B 85 73 DE",
-        "patched_hex": "EA E7 DD D2 D2 24 19 E4 77 A8 7B E4 FB 2F 71 79 3E E7 3F 08 FA 22 01 FD 3C 09 7F E7 3F 0E 81 8B 9B E4 FB 0B A8 DE"
+        "patched_hex": "EA E7 DD D2 D2 24 19 E4 77 A8 7B E4 FB 2F 71 79 3E E7 3F 08 FA 22 01 FD 3C 09 7F E7 3F 0E 81 8B 9B E4 FB 0B A8 DE",
+        "rewrite_runs": [
+          "「……그건 신라의 병기야.",
+          " 부숴 두는 편이",
+          " 나았을지도 모르겠군」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -329,12 +515,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013-D1": {
       "japanese": "{AERITH}\n「……そっかぁ。\n でも、一回でいいから\n のりたいなぁ」",
-      "baseline": "{AERITH}\n「……그렇구나.\n 그래도,한번이라도\n 좋으니 타보고 싶다〜」",
+      "baseline": "{AERITH}\n「……그렇구나.\n 그래도, 한 번만이라도\n 타 보고 싶어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 13,
@@ -342,7 +528,12 @@
           1
         ],
         "japanese_hex": "ED E7 DD D2 D2 5D 9D 4B A5 3E E7 3F 25 85 3D FA 5D FA 8E 25 6D 6D 4B 87 E7 3F 7B 89 5F 6D 73 A5 DE",
-        "patched_hex": "ED E7 DD D2 D2 24 53 22 28 3E E7 3F 24 4F 45 3D A6 B1 6C A8 45 E7 3F 98 0B 32 E4 A2 67 1E E4 FA AF 79 D1 DE"
+        "patched_hex": "ED E7 DD D2 D2 24 53 22 28 3E E7 3F 24 4F 45 3D A6 B1 6C A8 45 E7 3F 98 0B 32 E4 A2 67 1E E4 FA AF 79 D1 DE",
+        "rewrite_runs": [
+          "「……그렇구나.",
+          " 그래도, 한 번만이라도",
+          " 타 보고 싶어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -354,12 +545,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D1": {
       "japanese": "{AERITH}\n「一回でいいから\n のってみたいなぁ、飛空艇」",
-      "baseline": "{AERITH}\n「한번이라도 좋으니\n 타보고 싶다〜,비공정」",
+      "baseline": "{AERITH}\n「한 번만이라도\n 타 보고 싶어, 비공정」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 14,
@@ -367,7 +558,11 @@
           1
         ],
         "japanese_hex": "ED E7 DD FA 5D FA 8E 25 6D 6D 4B 87 E7 3F 7B 9D 65 7F 5F 6D 73 A5 3D FB 98 FA C7 FC 0B DE",
-        "patched_hex": "ED E7 DD A6 B1 6C A8 45 E4 98 0B 32 E7 3F A2 67 1E E4 FA AF 79 D1 3D 43 FA 1E 96 DE"
+        "patched_hex": "ED E7 DD A6 B1 6C A8 45 E4 98 0B 32 E7 3F A2 67 1E E4 FA AF 79 D1 3D 43 FA 1E 96 DE",
+        "rewrite_runs": [
+          "「한 번만이라도",
+          " 타 보고 싶어, 비공정」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -377,12 +572,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
       "japanese": "{CLOUD}\n「……期待しててくれ」",
-      "baseline": "{CLOUD}\n「……기대해두라고」",
+      "baseline": "{CLOUD}\n「……기대해도 좋아」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 15,
@@ -392,7 +587,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 FD 29 FC AD 57 65 65 4F 8D DE",
-        "patched_hex": "EA E7 DD D2 D2 71 42 01 49 A8 1E DE"
+        "patched_hex": "EA E7 DD D2 D2 71 42 01 49 A8 1E DE",
+        "rewrite_runs": [
+          "「……기대해도 좋아」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -400,12 +598,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
       "japanese": "{AERITH}\n「うわ〜!\n 楽しみにしてるからね!」",
-      "baseline": "{AERITH}\n「우와〜!\n 기대하고 있을 테니까!」",
+      "baseline": "{AERITH}\n「우와~!\n 기대하고 있을게!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 16,
@@ -415,7 +613,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 69 97 D1 AE E7 3F FB 38 57 7F 75 57 65 8B 4B 87 79 AE DE",
-        "patched_hex": "ED E7 DD 68 84 D1 AE E7 3F 71 42 A5 1E E4 91 8B E4 A3 32 27 AE DE"
+        "patched_hex": "ED E7 DD 68 84 D1 AE E7 3F 71 42 A5 1E E4 91 8B E4 A3 32 27 AE DE",
+        "rewrite_runs": [
+          "「우와~!",
+          " 기대하고 있을게!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -425,12 +627,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D1": {
       "japanese": "{AERITH}\n「一緒にのろうね、飛空艇。\n 約束、約束!」",
-      "baseline": "{AERITH}\n「함께 타는 거야,비공정.\n 약속,약속!」",
+      "baseline": "{AERITH}\n「함께 타는 거야, 비공정.\n 약속, 약속!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 17,
@@ -438,7 +640,11 @@
           1
         ],
         "japanese_hex": "ED E7 DD FA 5D FE 8E 75 7B 8F 69 79 3D FB 98 FA C7 FC 0B 3E E7 3F FC A6 FC A9 3D FC A6 FC A9 AE DE",
-        "patched_hex": "ED E7 DD E3 FA 37 E4 A2 31 E4 18 7F 3D 43 FA 1E 96 3E E7 3F FA 76 74 3D FA 76 74 AE DE"
+        "patched_hex": "ED E7 DD E3 FA 37 E4 A2 31 E4 18 7F 3D 43 FA 1E 96 3E E7 3F FA 76 74 3D FA 76 74 AE DE",
+        "rewrite_runs": [
+          "「함께 타는 거야, 비공정.",
+          " 약속, 약속!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -448,12 +654,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D1": {
       "japanese": "{AERITH}\n「ね、{CLOUD}。\n {BARRET}見なかった?」{NEW}\n「ムチャなこと、ひとりで\n してなきゃいいけど……」",
-      "baseline": "{AERITH}\n「저기,{CLOUD}.\n {BARRET} 못 봤어?」{NEW}\n「무모한 짓,혼자서\n 하지않았으면 좋겠는데……」",
+      "baseline": "{AERITH}\n「있잖아, {CLOUD}.\n {BARRET} 못 봤어?」{NEW}\n「무모한 짓을, 혼자서\n 벌이고 있는 건 아니겠지……」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 18,
@@ -461,7 +667,34 @@
           1
         ],
         "japanese_hex": "ED E7 DD 79 3D EA 3E E7 3F EB FB CF 73 4B 9D 5F AF DE E8 DD 80 60 9E 73 53 67 3D 43 67 89 25 E7 3F 57 65 73 4D 9F 6D 6D 51 27 D2 D2 DE",
-        "patched_hex": "ED E7 DD 94 71 3D EA 3E E7 3F EB E4 FB 0D E4 FD 53 09 AF DE E8 DD 80 5E A6 E4 FC 0E 3D C1 92 54 E7 3F A5 9B 7C 7E 0B 59 E4 98 1D 31 44 D2 D2 DE"
+        "patched_hex": "ED E7 DD 94 71 3D EA 3E E7 3F EB E4 FB 0D E4 FD 53 09 AF DE E8 DD 80 5E A6 E4 FC 0E 3D C1 92 54 E7 3F A5 9B 7C 7E 0B 59 E4 98 1D 31 44 D2 D2 DE",
+        "rewrite_runs": [
+          "「있잖아, ",
+          ".",
+          " ",
+          " 못 봤어?」",
+          "「무모한 짓을, 혼자서",
+          " 벌이고 있는 건 아니겠지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2012,
+            "id": 0,
+            "before": [
+              120,
+              135,
+              182,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -479,12 +712,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D1": {
       "japanese": "「オレを止めてもムダだぜ!」{NEW}\n「ヨッシャ、新社長に\n いいトコ見せたるぞ〜!」",
-      "baseline": "「나를 막아도 소용없어!」{NEW}\n「우옷,신회장에게\n 좋은 모습을 보여주겠어〜!」",
+      "baseline": "「나를 막아도 소용없어!」{NEW}\n「좋았어, 새 사장님께\n 멋진 모습을 보여 드리겠어~!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 19,
@@ -492,7 +725,31 @@
           1
         ],
         "japanese_hex": "DD 70 8C 9B FA 54 83 65 85 80 1E 1F 1B AE DE E8 DD 94 9C 56 9E 3D FB A8 FC 21 FB C5 75 E7 3F 6D 6D 66 52 FB CF 5B 5F 8B 1D D1 AE DE",
-        "patched_hex": "DD 28 0D E4 FA C2 7A 45 E4 73 FB B1 30 09 AE DE E8 DD 68 FB A8 3D 77 FC A6 93 6E 1B E7 3F 98 8A E4 5E FC 66 8B E4 67 82 9A 1D 09 D1 AE DE"
+        "patched_hex": "DD 28 0D E4 FA C2 7A 45 E4 73 FB B1 30 09 AE DE E8 DD 68 FB A8 3D 77 FC A6 93 6E 1B E7 3F 98 8A E4 5E FC 66 8B E4 67 82 9A 1D 09 D1 AE DE",
+        "rewrite_runs": [
+          "「나를 막아도 소용없어!」",
+          "「좋았어, 새 사장님께",
+          " 멋진 모습을 보여 드리겠어~!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2489,
+            "id": 2,
+            "before": [
+              10,
+              10,
+              178,
+              41
+            ],
+            "after": [
+              196,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -504,12 +761,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D1": {
       "japanese": "「フン……\n なにが昇進のチャンスだよ」{NEW}\n「どうせトクするのは\n あそこのチーフだけ」{NEW}\n「オレたちみたいなヒラには\n 関係ない話さ」",
-      "baseline": "「흥……\n 뭐가 승진의 찬스란 거야」{NEW}\n「어차피 득이 되는 건\n 저쪽의 대장뿐이고」{NEW}\n「우리들같은 잡졸은\n 관계없는 이야기지」",
+      "baseline": "「흥……\n 승진할 기회는 무슨」{NEW}\n「어차피 덕 보는 건\n 저기 있는 반장뿐이야」{NEW}\n「우리 같은 말단한테는\n 상관없는 이야기지」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 20,
@@ -517,7 +774,15 @@
           1
         ],
         "japanese_hex": "DD 44 98 D2 D2 E7 3F 73 75 0B FD C6 FB 2C 7B 60 9E 98 58 1F 95 DE E8 DD 27 69 5B 66 4E 59 8B 7B 41 E7 3F 6B 5D 53 7B 60 D0 44 1F 51 DE E8 DD 70 8C 5F 61 7F 5F 6D 73 42 86 75 41 E7 3F FC B7 FC C0 73 6D FC 9B 55 DE",
-        "patched_hex": "DD FC B5 D2 D2 E7 3F 61 13 E4 FB 70 9D 7B E4 FC 15 58 C2 E4 18 7F DE E8 DD 09 FC 13 76 E4 FA 7E 6C E4 47 31 E4 19 E7 3F 94 FC 12 7B E4 42 93 FD 66 6C 1E DE E8 DD 68 88 4B 17 8A E4 FB CB FE 2C 8A E7 3F 21 FA 17 30 31 E4 6C 7F 71 9B DE"
+        "patched_hex": "DD FC B5 D2 D2 E7 3F 61 13 E4 FB 70 9D 7B E4 FC 15 58 C2 E4 18 7F DE E8 DD 09 FC 13 76 E4 FA 7E 6C E4 47 31 E4 19 E7 3F 94 FC 12 7B E4 42 93 FD 66 6C 1E DE E8 DD 68 88 4B 17 8A E4 FB CB FE 2C 8A E7 3F 21 FA 17 30 31 E4 6C 7F 71 9B DE",
+        "rewrite_runs": [
+          "「흥……",
+          " 승진할 기회는 무슨」",
+          "「어차피 덕 보는 건",
+          " 저기 있는 반장뿐이야」",
+          "「우리 같은 말단한테는",
+          " 상관없는 이야기지」"
+        ]
       },
       "parts": [
         "",
@@ -535,12 +800,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021-D1": {
       "japanese": "「これだけ働いてるのに\n まだ働けってのか?」{NEW}\n「新社長だってどうせ同じだろ。\n 上からアレコレ命令するだけさ」",
-      "baseline": "「이만큼 일하고 있는데\n 더 일하라고?」{NEW}\n「신회장이라고 해봤자 어차피 똑같겠지.\n 위에서 이것저것 명령할 뿐이야」",
+      "baseline": "「이렇게 일하고 있는데\n 또 일하라는 거야?」{NEW}\n「새 사장도 어차피 똑같겠지.\n 위에서 이래라저래라 명령만 할 뿐이야」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 21,
@@ -548,7 +813,32 @@
           1
         ],
         "japanese_hex": "DD 53 8D 1F 51 FD B7 6D 65 8B 7B 75 E7 3F 7D 1F FD B7 51 9D 65 7B 4B AF DE E8 DD FB A8 FC 21 FB C5 1F 9D 65 27 69 5B FB 81 17 1F 8F 3E E7 3F FB 2B 4B 87 6A 8C 52 8C FA 42 FC 40 59 8B 1F 51 55 DE",
-        "patched_hex": "DD 6C 5C FD AC E4 90 A5 1E E4 91 31 44 E7 3F 55 E4 90 A5 A8 1E AF DE E8 DD 77 FC A6 93 6C A8 1E E4 01 FD 53 92 E4 09 FC 13 76 E4 FD 43 17 1D 9B 3E E7 3F 6A 6E 54 E4 6C 1F 94 1F E4 FB 08 FA A8 04 E4 FD 66 6C 7F DE"
+        "patched_hex": "DD 6C 5C FD AC E4 90 A5 1E E4 91 31 44 E7 3F 55 E4 90 A5 A8 1E AF DE E8 DD 77 FC A6 93 6C A8 1E E4 01 FD 53 92 E4 09 FC 13 76 E4 FD 43 17 1D 9B 3E E7 3F 6A 6E 54 E4 6C 1F 94 1F E4 FB 08 FA A8 04 E4 FD 66 6C 7F DE",
+        "rewrite_runs": [
+          "「이렇게 일하고 있는데",
+          " 또 일하라는 거야?」",
+          "「새 사장도 어차피 똑같겠지.",
+          " 위에서 이래라저래라 명령만 할 뿐이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2705,
+            "id": 2,
+            "before": [
+              54,
+              16,
+              235,
+              41
+            ],
+            "after": [
+              248,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -562,12 +852,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
       "japanese": "『ぜんたいか』のマテリアを手にいれた!",
-      "baseline": "『전체화』마테리아를 손에 넣었다!",
+      "baseline": "『전체화』 마테리아를 손에 넣었다!",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 22,
@@ -577,7 +867,10 @@
           3
         ],
         "japanese_hex": "B0 1B 99 5F 6D 4B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 95 BD AC FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 95 BD AC FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『전체화』 마테리아를 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -585,7 +878,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
@@ -600,7 +893,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!"
+        ]
       },
       "parts": [
         "",
@@ -608,12 +904,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D1": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "더이상 마테리아를 가질수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 24,
@@ -621,7 +917,30 @@
           1
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2847,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -631,7 +950,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "000-D2-3": {
@@ -645,7 +964,10 @@
           3
         ],
         "japanese_hex": "FC 0D FC 0E FC 0F",
-        "patched_hex": "FC AE FB 1B FB 50"
+        "patched_hex": "FC AE FB 1B FB 50",
+        "rewrite_runs": [
+          "운반선"
+        ]
       },
       "parts": [
         "",
@@ -653,12 +975,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001-D2-3": {
       "japanese": "{YUFFIE}\n「ウ〜……\n これだから……船はイヤなんだ」{NEW}\n「ちょっと{CLOUD}。\n 『鎮静剤』持ってないの?」\n    ホラ、使えよ\n    ないね",
-      "baseline": "{YUFFIE}\n「우〜……\n 로러니까……배는 싫어」{NEW}\n「저기 {CLOUD}.\n 『진정르』갖고 있어?」\n    자,써라\n    무어",
+      "baseline": "{YUFFIE}\n「우~……\n 이래서…… 배가 싫다니까」{NEW}\n「저기 {CLOUD}.\n 『진정제』 안 가지고 있어?」\n    자, 써 봐\n    없어",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 1,
@@ -667,7 +989,16 @@
           3
         ],
         "japanese_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 53 8D 1F 4B 87 D2 D2 FC 0F 41 6C 90 73 99 1F DE E8 DD 61 A3 9D 67 EA 3E E7 3F B0 FA A0 FA A1 FA 9F B1 FA 70 9D 65 73 6D 7B AF DE E7 3F 3F 3F 3F 48 86 3D FA 21 6F 95 E7 3F 3F 3F 3F 73 6D 79",
-        "patched_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 8E 50 32 27 D2 D2 FB 21 31 E4 FB 72 09 DE E8 DD 94 71 E4 EA 3E E7 3F FD C8 9D 96 97 FD C9 FC C6 1E E4 91 09 AF DE E7 3F 3F 3F 3F 92 3D FB 78 A8 E7 3F 3F 3F 3F 80 09"
+        "patched_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 8E 50 32 27 D2 D2 FB 21 31 E4 FB 72 09 DE E8 DD 94 71 E4 EA 3E E7 3F FD C8 9D 96 97 FD C9 FC C6 1E E4 91 09 AF DE E7 3F 3F 3F 3F 92 3D FB 78 A8 E7 3F 3F 3F 3F 80 09",
+        "rewrite_runs": [
+          "「우~……",
+          " 이래서…… 배가 싫다니까」",
+          "「저기 ",
+          ".",
+          " 『진정제』 안 가지고 있어?」",
+          "    자, 써 봐",
+          "    없어"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -687,12 +1018,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "{YUFFIE}\n「ありがと……\n うえ〜、にがい」",
-      "baseline": "{YUFFIE}\n「고마워……\n 우에〜,써」",
+      "baseline": "{YUFFIE}\n「고마워……\n 우웩~, 써」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 2,
@@ -701,7 +1032,11 @@
           3
         ],
         "japanese_hex": "EF E7 DD 6B 89 0B 67 D2 D2 E7 3F 69 6F D1 3D 75 0B 6D DE",
-        "patched_hex": "EF E7 DD 1E 5A FB B7 D2 D2 E7 3F 68 6E D1 3D FB 78 DE"
+        "patched_hex": "EF E7 DD 1E 5A FB B7 D2 D2 E7 3F 68 6E D1 3D FB 78 DE",
+        "rewrite_runs": [
+          "「고마워……",
+          " 우웩~, 써」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -711,12 +1046,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{YUFFIE}\n「……用がないなら\n 向こう行っててよ」",
-      "baseline": "{YUFFIE}\n「……볼일 무다만\n 절더 가라구」",
+      "baseline": "{YUFFIE}\n「……볼일이 없으면\n 저쪽에 가 있어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 3,
@@ -725,7 +1060,81 @@
           3
         ],
         "japanese_hex": "EF E7 DD D2 D2 FC 8C 0B 73 6D 73 87 E7 3F FD 33 53 69 FA 7E 9D 65 65 95 DE",
-        "patched_hex": "EF E7 DD D2 D2 FB 32 90 E4 80 79 5C E7 3F FB D2 55 E4 13 A8 22 DE"
+        "patched_hex": "EF E7 DD D2 D2 FB 32 90 E4 80 79 5C E7 3F FB D2 55 E4 13 A8 22 DE",
+        "rewrite_runs": [
+          "「……볼일이 없으면",
+          " 저쪽에 가 있어」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1701,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              123,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1701,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              123,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1809,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              123,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1809,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              123,
+              57
+            ],
+            "after": [
+              124,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -735,12 +1144,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004-D2-3": {
       "japanese": "{YUFFIE}\n「チェッ、持ってないじゃないか」{NEW}\n「……用がないなら\n 向こう行っててよ」",
-      "baseline": "{YUFFIE}\n「쳇,무잖아」{NEW}\n「……볼일 무다만\n 절더 가라구」",
+      "baseline": "{YUFFIE}\n「쳇, 가지고 있지도 않잖아」{NEW}\n「……볼일이 없으면\n 저쪽에 가 있어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 4,
@@ -749,7 +1158,12 @@
           3
         ],
         "japanese_hex": "EF E7 DD 60 AA 9C 3D FA 70 9D 65 73 6D 17 9F 73 6D 4B DE E8 DD D2 D2 FC 8C 0B 73 6D 73 87 E7 3F FD 33 53 69 FA 7E 9D 65 65 95 DE",
-        "patched_hex": "EF E7 DD FD A0 3D 80 FB C8 7A DE E8 DD D2 D2 FB 32 90 E4 80 79 5C E7 3F FB D2 55 E4 13 A8 22 DE"
+        "patched_hex": "EF E7 DD FD A0 3D 80 FB C8 7A DE E8 DD D2 D2 FB 32 90 E4 80 79 5C E7 3F FB D2 55 E4 13 A8 22 DE",
+        "rewrite_runs": [
+          "「쳇, 가지고 있지도 않잖아」",
+          "「……볼일이 없으면",
+          " 저쪽에 가 있어」"
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -761,12 +1175,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "{YUFFIE}\n「他のれんちゅう?」{NEW}\n「さあ、そのへんに\n かくれてんじゃないの?」{NEW}\n「そんなのアタシが\n 知ってるわけ……\n ウ……プ……」",
-      "baseline": "{YUFFIE}\n「다른 녀말들?」{NEW}\n「글쎄,로 근처에\n 숨어있는거 아닐까?」{NEW}\n「그런 거 내가\n 플 리가……\n 으……웁……」",
+      "baseline": "{YUFFIE}\n「다른 녀석들?」{NEW}\n「글쎄, 이 근처에\n 숨어 있는 거 아니야?」{NEW}\n「그런 걸 내가\n 알 리가……\n 우…… 웁……」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 5,
@@ -775,7 +1189,51 @@
           3
         ],
         "japanese_hex": "EF E7 DD FD 1A 7B 8D 99 61 A1 69 AF DE E8 DD 55 6B 3D 5D 7B 47 99 75 E7 3F 4B 4F 8D 65 99 17 9F 73 6D 7B AF DE E8 DD 5D 99 73 7B 6A 5E 56 0B E7 3F FC 85 9D 65 8B 97 51 D2 D2 E7 3F 68 D2 D2 2D D2 D2 DE",
-        "patched_hex": "EF E7 DD 79 FA B9 E4 2F 26 4B AF DE E8 DD FA 2D FD 75 3D 8E E4 FA 2C FC 20 6E E7 3F FB 62 09 91 31 18 E4 7A FA 62 27 AF DE E8 DD 24 51 E4 18 E4 6F 13 E7 3F 7D E4 88 13 D2 D2 E7 3F 0B D2 D2 FE 66 D2 D2 DE"
+        "patched_hex": "EF E7 DD 79 FA B9 E4 2F 26 4B AF DE E8 DD FA 2D FD 75 3D 8E E4 FA 2C FC 20 6E E7 3F FB 62 09 91 31 18 E4 7A FA 62 27 AF DE E8 DD 24 51 E4 18 E4 6F 13 E7 3F 7D E4 88 13 D2 D2 E7 3F 0B D2 D2 FE 66 D2 D2 DE",
+        "rewrite_runs": [
+          "「다른 녀석들?」",
+          "「글쎄, 이 근처에",
+          " 숨어 있는 거 아니야?」",
+          "「그런 걸 내가",
+          " 알 리가……",
+          " 우…… 웁……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1830,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              152,
+              57
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1830,
+            "id": 1,
+            "before": [
+              140,
+              16,
+              152,
+              57
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{YUFFIE}\n",
@@ -793,12 +1251,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006-D2-3": {
       "japanese": "「……機関室に……\n 不審……人物……」{NEW}\n「いや……ちが……う……\n あれ……人間じゃ……\n 人間なんかじゃ……な……」",
-      "baseline": "「……기관실에……\n H상한……자가……」{NEW}\n「아니……아니……야……\n 저건……사크로……\n 사크같은 게……아……」",
+      "baseline": "「……기관실에……\n 수상한……인물……」{NEW}\n「아니……아니……야……\n 저건……인간이……\n 인간 같은 게……아……」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 6,
@@ -807,7 +1265,14 @@
           3
         ],
         "japanese_hex": "DD D2 D2 FB A4 FC B7 FD 8E 75 D2 D2 E7 3F FB 0C FA 12 D2 D2 FB 91 FA 73 D2 D2 DE E8 DD 6D 91 D2 D2 61 0B D2 D2 69 D2 D2 E7 3F 6B 8D D2 D2 FB 91 FB 1D 17 9F D2 D2 E7 3F FB 91 FB 1D 73 99 4B 17 9F D2 D2 73 D2 D2 DE",
-        "patched_hex": "DD D2 D2 71 21 78 6E D2 D2 E7 3F DA 0A A6 D2 D2 92 13 D2 D2 DE E8 DD 7A 32 D2 D2 7A 32 D2 D2 7F D2 D2 E7 3F 94 19 D2 D2 6D 4E 8E D2 D2 E7 3F 6D 4E 17 8A E4 1B D2 D2 7A D2 D2 DE"
+        "patched_hex": "DD D2 D2 71 21 78 6E D2 D2 E7 3F DA 0A A6 D2 D2 92 13 D2 D2 DE E8 DD 7A 32 D2 D2 7A 32 D2 D2 7F D2 D2 E7 3F 94 19 D2 D2 6D 4E 8E D2 D2 E7 3F 6D 4E 17 8A E4 1B D2 D2 7A D2 D2 DE",
+        "rewrite_runs": [
+          "「……기관실에……",
+          " 수상한……인물……」",
+          "「아니……아니……야……",
+          " 저건……인간이……",
+          " 인간 같은 게……아……」"
+        ]
       },
       "parts": [
         "",
@@ -823,12 +1288,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008-D2-3": {
       "japanese": "「コラ、きさまも\n キリキリはたらかんか!」{NEW}\n「いま、この船には\n ルーファウス新社長と\n 本社のハイデッガー統括が\n 乗船されている!」{NEW}\n「うまくすれば\n 昇進のチャンスだぞ!」",
-      "baseline": "「로봐,행놈도\n 빨랑 일하라고!」{NEW}\n「지금 로 배엔\n 루퍼스 신회장님과\n 본사의 하로데커 총괄로\n 타고있단 석로다!」{NEW}\n「잘면하만\n 승진의 찬스라고!」",
+      "baseline": "「이봐, 네놈도\n 꾸물대지 말고 일해!」{NEW}\n「지금, 이 배에는\n 루퍼스 신임 사장님과\n 본사의 하이데커 총괄님이\n 승선해 계신다!」{NEW}\n「잘만 하면\n 승진할 기회다!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 8,
@@ -837,7 +1302,53 @@
           3
         ],
         "japanese_hex": "DD 52 86 3D 4D 55 7D 85 E7 3F 4C 88 4C 88 41 5F 87 4B 99 4B AE DE E8 DD 6D 7D 3D 53 7B FC 0F 75 41 E7 3F 8A D0 44 A4 68 58 FB A8 FC 21 FB C5 67 E7 3F FB AA FC 21 7B 40 6C 24 9C 0A D0 FD 82 FD 62 0B E7 3F FC 19 FC 0F 55 8D 65 6D 8B AE DE E8 DD 69 7D 4F 59 8D 01 E7 3F FD C6 FB 2C 7B 60 9E 98 58 1F 1D AE DE",
-        "patched_hex": "DD 8E 03 3D 2E FA 55 45 E7 3F FC 6B FA 96 E4 90 A5 A8 1E AE DE E8 DD 9B 25 E4 8E E4 FB 21 FB 98 E7 3F FA B3 FC 77 58 E4 77 FC A6 93 FA 63 20 E7 3F FB 31 6D 7B E4 A5 8E 44 FC 45 E4 FC 2A FD 04 8E E7 3F A2 1E 91 FA 65 E4 5B 8E 79 AE DE E8 DD FB C9 59 A5 5C E7 3F FB 70 9D 7B E4 FC 15 58 A8 1E AE DE"
+        "patched_hex": "DD 8E 03 3D 2E FA 55 45 E7 3F FC 6B FA 96 E4 90 A5 A8 1E AE DE E8 DD 9B 25 E4 8E E4 FB 21 FB 98 E7 3F FA B3 FC 77 58 E4 77 FC A6 93 FA 63 20 E7 3F FB 31 6D 7B E4 A5 8E 44 FC 45 E4 FC 2A FD 04 8E E7 3F A2 1E 91 FA 65 E4 5B 8E 79 AE DE E8 DD FB C9 59 A5 5C E7 3F FB 70 9D 7B E4 FC 15 58 A8 1E AE DE",
+        "rewrite_runs": [
+          "「이봐, 네놈도",
+          " 꾸물대지 말고 일해!」",
+          "「지금, 이 배에는",
+          " 루퍼스 신임 사장님과",
+          " 본사의 하이데커 총괄님이",
+          " 승선해 계신다!」",
+          "「잘만 하면",
+          " 승진할 기회다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2273,
+            "id": 2,
+            "before": [
+              16,
+              135,
+              167,
+              73
+            ],
+            "after": [
+              170,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2273,
+            "id": 2,
+            "before": [
+              16,
+              135,
+              167,
+              73
+            ],
+            "after": [
+              170,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -859,12 +1370,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009-D2-3": {
       "japanese": "「フフフ……わたし。\n {AERITH}よ」{NEW}\n{AERITH}\n「ね、{CLOUD}。\n ジュノンで飛空艇、見た?」",
-      "baseline": "「후후후……나야.\n {AERITH}야」{NEW}\n{AERITH}\n「저기,{CLOUD}.\n 쥬논에려 이공정,봤어?」",
+      "baseline": "「후후후……바로 나.\n {AERITH}야」{NEW}\n{AERITH}\n「있잖아, {CLOUD}.\n 주논에서 비공정, 봤어?」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 9,
@@ -873,7 +1384,51 @@
           3
         ],
         "japanese_hex": "DD 44 44 44 D2 D2 97 5F 57 3E E7 3F ED 95 DE E8 ED E7 DD 79 3D EA 3E E7 3F 16 A0 7A 98 25 FB 98 FA C7 FC 0B 3D FB CF 5F AF DE",
-        "patched_hex": "DD FC A9 FC A9 FC A9 D2 D2 28 7F 3E E7 3F ED 7F DE E8 ED E7 DD 94 71 3D EA 3E E7 3F FC 04 FE 08 6E 70 E4 6C FA 1E 96 3D FD 53 09 AF DE"
+        "patched_hex": "DD FC A9 FC A9 FC A9 D2 D2 28 7F 3E E7 3F ED 7F DE E8 ED E7 DD 94 71 3D EA 3E E7 3F FC 04 FE 08 6E 70 E4 6C FA 1E 96 3D FD 53 09 AF DE",
+        "rewrite_runs": [
+          "「후후후……바로 나.",
+          " ",
+          "야」",
+          "「있잖아, ",
+          ".",
+          " 주논에서 비공정, 봤어?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2073,
+            "id": 0,
+            "before": [
+              16,
+              135,
+              171,
+              57
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2073,
+            "id": 0,
+            "before": [
+              16,
+              135,
+              171,
+              57
+            ],
+            "after": [
+              173,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -891,12 +1446,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010-D2-3": {
       "japanese": "{CLOUD}\n「……ウワサには聞いていたけど\n あれほど大きいとは\n 思ってなかったな」",
-      "baseline": "{CLOUD}\n「……소문면 들어봤지면\n 그정도더 클 줄은\n 생각지 못했다」",
+      "baseline": "{CLOUD}\n「……소문으로는 들었지만\n 그 정도로 클 줄은\n 몰랐어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 10,
@@ -905,7 +1460,12 @@
           3
         ],
         "japanese_hex": "EA E7 DD D2 D2 68 96 54 75 41 FC 86 6D 65 6D 5F 51 27 E7 3F 6B 8D 49 27 FA 09 4D 6D 67 41 E7 3F FC 8D 9D 65 73 4B 9D 5F 73 DE",
-        "patched_hex": "EA E7 DD D2 D2 73 60 59 E4 4B 09 FD 53 9B 59 E7 3F 24 96 45 55 E4 41 E4 FB E5 8A E7 3F 2B 14 9B E4 FB 0D 0E 79 DE"
+        "patched_hex": "EA E7 DD D2 D2 73 60 59 E4 4B 09 FD 53 9B 59 E7 3F 24 96 45 55 E4 41 E4 FB E5 8A E7 3F 2B 14 9B E4 FB 0D 0E 79 DE",
+        "rewrite_runs": [
+          "「……소문으로는 들었지만",
+          " 그 정도로 클 줄은",
+          " 몰랐어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -917,12 +1477,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011-D2-3": {
       "japanese": "{AERITH}\n「すっごいよね〜」{NEW}\n「ね、わたし、あれにのれるかな?」\n    いつか俺がのせてやるよ\n    さあな……",
-      "baseline": "{AERITH}\n「대〜단했지〜」{NEW}\n「저기,나,타볼 H 있을까?」\n    언젠가 내가 태워주지\n    글쎄……",
+      "baseline": "{AERITH}\n「정말 대단하지~」{NEW}\n「있잖아, 나, 저걸 탈 수 있을까?」\n    언젠가 내가 태워 줄게\n    글쎄……",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 11,
@@ -931,7 +1491,49 @@
           3
         ],
         "japanese_hex": "ED E7 DD 59 9D 13 6D 95 79 D1 DE E8 DD 79 3D 97 5F 57 3D 6B 8D 75 7B 8D 8B 4B 73 AF DE E7 3F 3F 3F 3F 6D 63 4B FC B1 0B 7B 5B 65 91 8B 95 E7 3F 3F 3F 3F 55 6B 73 D2 D2",
-        "patched_hex": "ED E7 DD 42 D1 FA 65 0E 9B D1 DE E8 DD 94 71 3D 28 3D A2 FB 32 E4 DA E4 91 8B 27 AF DE E7 3F 3F 3F 3F FB 90 FB D6 13 E4 6F 13 E4 FC 5B FB B7 9A 9B E7 3F 3F 3F 3F FA 2D FD 75 D2 D2"
+        "patched_hex": "ED E7 DD 42 D1 FA 65 0E 9B D1 DE E8 DD 94 71 3D 28 3D A2 FB 32 E4 DA E4 91 8B 27 AF DE E7 3F 3F 3F 3F FB 90 FB D6 13 E4 6F 13 E4 FC 5B FB B7 9A 9B E7 3F 3F 3F 3F FA 2D FD 75 D2 D2",
+        "rewrite_runs": [
+          "「정말 대단하지~」",
+          "「있잖아, 나, 저걸 탈 수 있을까?」",
+          "    언젠가 내가 태워 줄게",
+          "    글쎄……"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2089,
+            "id": 0,
+            "before": [
+              16,
+              135,
+              199,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2089,
+            "id": 0,
+            "before": [
+              16,
+              135,
+              199,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -945,12 +1547,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013-D2-3": {
       "japanese": "{AERITH}\n「……そっかぁ。\n でも、一回でいいから\n のりたいなぁ」",
-      "baseline": "{AERITH}\n「……그렇구나.\n 그래도,한적로라도\n 좋으니 타보고 싶다〜」",
+      "baseline": "{AERITH}\n「……그렇구나.\n 그래도, 한 번만이라도\n 타 보고 싶어」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 13,
@@ -959,7 +1561,12 @@
           3
         ],
         "japanese_hex": "ED E7 DD D2 D2 5D 9D 4B A5 3E E7 3F 25 85 3D FA 5D FA 8E 25 6D 6D 4B 87 E7 3F 7B 89 5F 6D 73 A5 DE",
-        "patched_hex": "ED E7 DD D2 D2 24 53 22 28 3E E7 3F 24 4F 45 3D A6 65 8E A8 45 E7 3F 98 0B 32 E4 A2 67 1E E4 FA AF 79 D1 DE"
+        "patched_hex": "ED E7 DD D2 D2 24 53 22 28 3E E7 3F 24 4F 45 3D A6 65 8E A8 45 E7 3F 98 0B 32 E4 A2 67 1E E4 FA AF 79 D1 DE",
+        "rewrite_runs": [
+          "「……그렇구나.",
+          " 그래도, 한 번만이라도",
+          " 타 보고 싶어」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -971,12 +1578,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014-D2-3": {
       "japanese": "{AERITH}\n「一回でいいから\n のってみたいなぁ、飛空艇」",
-      "baseline": "{AERITH}\n「한적로라도 좋으니\n 타보고 싶다〜,이공정」",
+      "baseline": "{AERITH}\n「한 번만이라도\n 타 보고 싶어, 비공정」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 14,
@@ -985,7 +1592,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD FA 5D FA 8E 25 6D 6D 4B 87 E7 3F 7B 9D 65 7F 5F 6D 73 A5 3D FB 98 FA C7 FC 0B DE",
-        "patched_hex": "ED E7 DD A6 65 8E A8 45 E4 98 0B 32 E7 3F A2 67 1E E4 FA AF 79 D1 3D 6C FA 1E 96 DE"
+        "patched_hex": "ED E7 DD A6 65 8E A8 45 E4 98 0B 32 E7 3F A2 67 1E E4 FA AF 79 D1 3D 6C FA 1E 96 DE",
+        "rewrite_runs": [
+          "「한 번만이라도",
+          " 타 보고 싶어, 비공정」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -995,12 +1606,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017-D2-3": {
       "japanese": "{AERITH}\n「一緒にのろうね、飛空艇。\n 約束、約束!」",
-      "baseline": "{AERITH}\n「함께 타는 거야,이공정.\n 약속,약속!」",
+      "baseline": "{AERITH}\n「함께 타는 거야, 비공정.\n 약속, 약속!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 17,
@@ -1009,7 +1620,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD FA 5D FE 8E 75 7B 8F 69 79 3D FB 98 FA C7 FC 0B 3E E7 3F FC A6 FC A9 3D FC A6 FC A9 AE DE",
-        "patched_hex": "ED E7 DD E3 FA 37 E4 A2 31 E4 18 7F 3D 6C FA 1E 96 3E E7 3F FA 76 74 3D FA 76 74 AE DE"
+        "patched_hex": "ED E7 DD E3 FA 37 E4 A2 31 E4 18 7F 3D 6C FA 1E 96 3E E7 3F FA 76 74 3D FA 76 74 AE DE",
+        "rewrite_runs": [
+          "「함께 타는 거야, 비공정.",
+          " 약속, 약속!」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1019,12 +1634,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018-D2-3": {
       "japanese": "{AERITH}\n「ね、{CLOUD}。\n {BARRET}見なかった?」{NEW}\n「ムチャなこと、ひとりで\n してなきゃいいけど……」",
-      "baseline": "{AERITH}\n「저기,{CLOUD}.\n {BARRET} 못 봤어?」{NEW}\n「노모한 짓,N자려\n 하지않았으만 좋겠는데……」",
+      "baseline": "{AERITH}\n「있잖아, {CLOUD}.\n {BARRET} 못 봤어?」{NEW}\n「무모한 짓을, 혼자서\n 벌이고 있는 건 아니겠지……」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 18,
@@ -1033,7 +1648,51 @@
           3
         ],
         "japanese_hex": "ED E7 DD 79 3D EA 3E E7 3F EB FB CF 73 4B 9D 5F AF DE E8 DD 80 60 9E 73 53 67 3D 43 67 89 25 E7 3F 57 65 73 4D 9F 6D 6D 51 27 D2 D2 DE",
-        "patched_hex": "ED E7 DD 94 71 3D EA 3E E7 3F EB E4 FB 0D E4 FD 53 09 AF DE E8 DD 5F 5E A6 E4 FC 0E 3D FC A0 92 70 E7 3F A5 9B 7C 7E 0B 5C E4 98 1D 31 44 D2 D2 DE"
+        "patched_hex": "ED E7 DD 94 71 3D EA 3E E7 3F EB E4 FB 0D E4 FD 53 09 AF DE E8 DD 5F 5E A6 E4 FC 0E 3D FC A0 92 70 E7 3F A5 9B 7C 7E 0B 5C E4 98 1D 31 44 D2 D2 DE",
+        "rewrite_runs": [
+          "「있잖아, ",
+          ".",
+          " ",
+          " 못 봤어?」",
+          "「무모한 짓을, 혼자서",
+          " 벌이고 있는 건 아니겠지……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2012,
+            "id": 0,
+            "before": [
+              120,
+              135,
+              182,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2012,
+            "id": 0,
+            "before": [
+              120,
+              135,
+              182,
+              57
+            ],
+            "after": [
+              195,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -1051,12 +1710,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019-D2-3": {
       "japanese": "「オレを止めてもムダだぜ!」{NEW}\n「ヨッシャ、新社長に\n いいトコ見せたるぞ〜!」",
-      "baseline": "「나를 막아도 소용무어!」{NEW}\n「우옷,신회장에게\n 좋은 모습을 보여주겠어〜!」",
+      "baseline": "「나를 막아도 소용없어!」{NEW}\n「좋았어, 새 사장님께\n 멋진 모습을 보여 드리겠어~!」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 19,
@@ -1065,7 +1724,48 @@
           3
         ],
         "japanese_hex": "DD 70 8C 9B FA 54 83 65 85 80 1E 1F 1B AE DE E8 DD 94 9C 56 9E 3D FB A8 FC 21 FB C5 75 E7 3F 6D 6D 66 52 FB CF 5B 5F 8B 1D D1 AE DE",
-        "patched_hex": "DD 28 0D E4 FA C2 7A 45 E4 73 FB B1 80 09 AE DE E8 DD 68 FB A8 3D 77 FC A6 93 6E 1B E7 3F 98 8A E4 5E FC 66 8B E4 67 82 9A 1D 09 D1 AE DE"
+        "patched_hex": "DD 28 0D E4 FA C2 7A 45 E4 73 FB B1 80 09 AE DE E8 DD 68 FB A8 3D 77 FC A6 93 6E 1B E7 3F 98 8A E4 5E FC 66 8B E4 67 82 9A 1D 09 D1 AE DE",
+        "rewrite_runs": [
+          "「나를 막아도 소용없어!」",
+          "「좋았어, 새 사장님께",
+          " 멋진 모습을 보여 드리겠어~!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2489,
+            "id": 2,
+            "before": [
+              10,
+              10,
+              178,
+              41
+            ],
+            "after": [
+              196,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2489,
+            "id": 2,
+            "before": [
+              10,
+              10,
+              178,
+              41
+            ],
+            "after": [
+              196,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1077,12 +1777,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020-D2-3": {
       "japanese": "「フン……\n なにが昇進のチャンスだよ」{NEW}\n「どうせトクするのは\n あそこのチーフだけ」{NEW}\n「オレたちみたいなヒラには\n 関係ない話さ」",
-      "baseline": "「흥……\n 뭐가 승진의 찬스O 거야」{NEW}\n「어차피 득로 되는 건\n 저쪽의 대장뿐로고」{NEW}\n「우리들같은 잡졸은\n 관계무는 로야기지」",
+      "baseline": "「흥……\n 승진할 기회는 무슨」{NEW}\n「어차피 덕 보는 건\n 저기 있는 반장뿐이야」{NEW}\n「우리 같은 말단한테는\n 상관없는 이야기지」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 20,
@@ -1091,7 +1791,15 @@
           3
         ],
         "japanese_hex": "DD 44 98 D2 D2 E7 3F 73 75 0B FD C6 FB 2C 7B 60 9E 98 58 1F 95 DE E8 DD 27 69 5B 66 4E 59 8B 7B 41 E7 3F 6B 5D 53 7B 60 D0 44 1F 51 DE E8 DD 70 8C 5F 61 7F 5F 6D 73 42 86 75 41 E7 3F FC B7 FC C0 73 6D FC 9B 55 DE",
-        "patched_hex": "DD FC B5 D2 D2 E7 3F 61 13 E4 FB 70 9D 7B E4 FC 15 58 FA 92 E4 18 7F DE E8 DD 09 FC 13 76 E4 FA 7E 8E E4 47 31 E4 19 E7 3F 94 FC 12 7B E4 42 93 FD 66 8E 1E DE E8 DD 68 88 4B 17 8A E4 FB CB FE 2C 8A E7 3F 21 FA 17 80 31 E4 8E 7F 71 9B DE"
+        "patched_hex": "DD FC B5 D2 D2 E7 3F 61 13 E4 FB 70 9D 7B E4 FC 15 58 FA 92 E4 18 7F DE E8 DD 09 FC 13 76 E4 FA 7E 8E E4 47 31 E4 19 E7 3F 94 FC 12 7B E4 42 93 FD 66 8E 1E DE E8 DD 68 88 4B 17 8A E4 FB CB FE 2C 8A E7 3F 21 FA 17 80 31 E4 8E 7F 71 9B DE",
+        "rewrite_runs": [
+          "「흥……",
+          " 승진할 기회는 무슨」",
+          "「어차피 덕 보는 건",
+          " 저기 있는 반장뿐이야」",
+          "「우리 같은 말단한테는",
+          " 상관없는 이야기지」"
+        ]
       },
       "parts": [
         "",
@@ -1109,12 +1817,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021-D2-3": {
       "japanese": "「これだけ働いてるのに\n まだ働けってのか?」{NEW}\n「新社長だってどうせ同じだろ。\n 上からアレコレ命令するだけさ」",
-      "baseline": "「로면큼 일하고 있는데\n 비 일하라고?」{NEW}\n「신회장로라고 해봤자 어차피 똑같겠지.\n 분에려 로것저것 명령할 뿐로야」",
+      "baseline": "「이렇게 일하고 있는데\n 또 일하라는 거야?」{NEW}\n「새 사장도 어차피 똑같겠지.\n 위에서 이래라저래라 명령만 할 뿐이야」",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 21,
@@ -1123,7 +1831,49 @@
           3
         ],
         "japanese_hex": "DD 53 8D 1F 51 FD B7 6D 65 8B 7B 75 E7 3F 7D 1F FD B7 51 9D 65 7B 4B AF DE E8 DD FB A8 FC 21 FB C5 1F 9D 65 27 69 5B FB 81 17 1F 8F 3E E7 3F FB 2B 4B 87 6A 8C 52 8C FA 42 FC 40 59 8B 1F 51 55 DE",
-        "patched_hex": "DD 8E 59 FD AC E4 90 A5 1E E4 91 31 44 E7 3F 43 E4 90 A5 A8 1E AF DE E8 DD 77 FC A6 93 8E A8 1E E4 01 FD 53 92 E4 09 FC 13 76 E4 FD 43 17 1D 9B 3E E7 3F 89 6E 70 E4 8E 1F 94 1F E4 FB 08 FA A8 04 E4 FD 66 8E 7F DE"
+        "patched_hex": "DD 8E 59 FD AC E4 90 A5 1E E4 91 31 44 E7 3F 43 E4 90 A5 A8 1E AF DE E8 DD 77 FC A6 93 8E A8 1E E4 01 FD 53 92 E4 09 FC 13 76 E4 FD 43 17 1D 9B 3E E7 3F 89 6E 70 E4 8E 1F 94 1F E4 FB 08 FA A8 04 E4 FD 66 8E 7F DE",
+        "rewrite_runs": [
+          "「이렇게 일하고 있는데",
+          " 또 일하라는 거야?」",
+          "「새 사장도 어차피 똑같겠지.",
+          " 위에서 이래라저래라 명령만 할 뿐이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2705,
+            "id": 2,
+            "before": [
+              54,
+              16,
+              235,
+              41
+            ],
+            "after": [
+              248,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2705,
+            "id": 2,
+            "before": [
+              54,
+              16,
+              235,
+              41
+            ],
+            "after": [
+              248,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1137,12 +1887,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024-D2-3": {
       "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
-      "baseline": "비로상 마테리아를 가질H 무음.\n마테리아를 하나 로상 롱서주세요.",
+      "baseline": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
       "seed": {
         "field": "SHPIN_2.DAT",
         "string_id": 24,
@@ -1151,7 +1901,47 @@
           3
         ],
         "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
-        "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E"
+        "patched_hex": "43 8E 0A E4 5A A3 88 7A 0D E4 13 FC 0B DA E4 80 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 8E 0A E4 64 54 9A 72 85 3E",
+        "rewrite_runs": [
+          "마테리아를 더 지닐 수 없습니다.",
+          "마테리아를 하나 버려 주세요."
+        ],
+        "window_sizes": [
+          {
+            "offset": 2847,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2847,
+            "id": 0,
+            "before": [
+              54,
+              10,
+              196,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -1161,7 +1951,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

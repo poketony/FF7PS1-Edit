@@ -15,7 +15,9 @@ def main():
     edited=root/'Pipeline'/'편집할 파일'
     def pair(relative):
      path=edited/relative
-     return path,json.loads(path.read_text(encoding='utf-8-sig')),json.loads(workspace.metadata_path(path).read_text(encoding='utf-8'))
+     if path.parent==edited/'FIELD':
+      path=workspace.field_path(path.parent,path.stem)
+     return path,workspace.read_view(path),workspace.read_view(workspace.metadata_path(path))
     def rejected(action):
      try: action()
      except ValueError: return True
@@ -65,7 +67,7 @@ def main():
      results['patch_added_english_editable']=True
      # A concurrent user creation must never be overwritten by add_field.
      with TemporaryDirectory(prefix='ff7-text-concurrent-') as folder:
-      fake=Path(folder);user_path=fake/'Pipeline'/'편집할 파일'/'FIELD'/'4SBWY_22.DAT.json'
+      fake=Path(folder);user_path=fake/'Pipeline'/'편집할 파일'/'FIELD'/'4SBWY_22.DAT.toml'
       class Concurrent:
        written=False
        def __getattr__(self,name): return getattr(sources,name)
@@ -80,7 +82,7 @@ def main():
      with TemporaryDirectory(prefix='ff7-text-baseline-') as folder:
       temporary=Path(folder)
       prepared=workspace.add_field(temporary,'4SBWY_22.DAT',sources)
-      prepared_path=temporary/'Pipeline'/'편집할 파일'/'FIELD'/'4SBWY_22.DAT.json'
+      prepared_path=temporary/'Pipeline'/'편집할 파일'/'FIELD'/'4SBWY_22.DAT.toml'
       assert prepared['added_rows']>0
       assert workspace.read_manifest(prepared_path)==[]
       assert not field_edits.load_manifest(prepared_path)
@@ -89,7 +91,7 @@ def main():
       temporary=Path(folder)
       prepared=workspace.add_field(temporary,'MD1STIN.DAT',sources)
       assert prepared['skipped'].get('different_actor_script_reference')==2
-      prepared_path=temporary/'Pipeline'/'편집할 파일'/'FIELD'/'MD1STIN.DAT.json'
+      prepared_path=temporary/'Pipeline'/'편집할 파일'/'FIELD'/'MD1STIN.DAT.toml'
       meta=json.loads(workspace.metadata_path(prepared_path).read_text(encoding='utf-8'))
       assert not any(info['seed']['string_id']==30 and set(info['seed']['discs'])&{2,3}
                      for info in meta['rows'].values())

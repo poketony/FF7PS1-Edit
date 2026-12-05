@@ -28,7 +28,7 @@
     },
     "001-D1": {
       "japanese": "{CLOUD}\n「セフィローーース!!」",
-      "baseline": "{CLOUD}\n「세피로스——!!」",
+      "baseline": "{CLOUD}\n「세피로ーーー스!!」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -38,7 +38,7 @@
         "japanese_hex": "EA E7 DD 5A 44 A6 8E D0 D0 D0 58 AE AE DE",
         "patched_hex": "EA E7 DD 5A 44 A6 8E D0 D0 D0 58 AE AE DE",
         "rewrite_runs": [
-          "「세피로스——!!」"
+          "「세피로ーーー스!!」"
         ]
       },
       "parts": [
@@ -137,12 +137,27 @@
         "string_id": 6,
         "japanese_hex": "EA E7 DD FA 98 6F 5F AE AF DE",
         "patched_hex": "EA E7 DD FA 98 6F 5F AE AF DE",
-        "window_width": [
-          98,
-          108
-        ],
         "rewrite_runs": [
           "「사라졌어!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4096,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              98,
+              41
+            ],
+            "after": [
+              108,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -156,7 +171,7 @@
     },
     "007-D1": {
       "japanese": "{BARRET}\n「黒マテリアは、オレにまかせとけ!\n 何があっても、ここでじっとしてるからよ」",
-      "baseline": "{BARRET}\n「흑 마테리아는 내게 맡겨!\n 무슨 일이 있어도 여기 있을 테니까」",
+      "baseline": "{BARRET}\n「흑 마테리아는, 내게 맡겨 둬!\n 무슨 일이 있어도, 여기서 꼼짝 않고 있을 테니까」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -166,8 +181,27 @@
         "japanese_hex": "EB E7 DD FA 18 7C 64 88 6A 41 3D 70 8C 75 7D 4B 5B 67 51 AE E7 3F FB 27 0B 6B 9D 65 85 3D 53 53 25 17 9D 67 57 65 8B 4B 87 95 DE",
         "patched_hex": "EB E7 DD FA 18 7C 64 88 6A 41 3D 70 8C 75 7D 4B 5B 67 51 AE E7 3F FB 27 0B 6B 9D 65 85 3D 53 53 25 17 9D 67 57 65 8B 4B 87 95 DE",
         "rewrite_runs": [
-          "「흑 마테리아는 내게 맡겨!",
-          " 무슨 일이 있어도 여기 있을 테니까」"
+          "「흑 마테리아는, 내게 맡겨 둬!",
+          " 무슨 일이 있어도, 여기서 꼼짝 않고 있을 테니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4484,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              227,
+              57
+            ],
+            "after": [
+              303,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -231,7 +265,7 @@
     },
     "010-D1": {
       "japanese": "{RED XIII}\n「オイラ何があっても黒マテリアを\n 守ってみせるよ!」{NEW}\n「ここで、じっとしてるから\n 早くセフィロスを追いかけてよ。\n 安心して、{CLOUD}!!」",
-      "baseline": "{RED XIII}\n「무슨 일이 있어도 흑 마테리아는\n 내가 지켜 낼게!」{NEW}\n「난 여기서 기다릴 테니\n 어서 세피로스를 쫓아가.\n 안심해, {CLOUD}!」",
+      "baseline": "{RED XIII}\n「내가 무슨 일이 있어도 흑 마테리아를\n 지켜 낼게!」{NEW}\n「여기서, 꼼짝 않고 있을 테니까\n 어서 세피로스를 쫓아가.\n 안심해, {CLOUD}!!」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -240,17 +274,32 @@
         "string_id": 10,
         "japanese_hex": "EE E7 DD 70 6C 86 FB 27 0B 6B 9D 65 85 FA 18 7C 64 88 6A 9B E7 3F FA 40 9D 65 7F 5B 8B 95 AE DE E8 DD 53 53 25 3D 17 9D 67 57 65 8B 4B 87 E7 3F FC 96 4F 5A 44 A6 8E 58 9B FC C9 6D 4B 51 65 95 3E E7 3F FB 00 FC 11 57 65 3D EA AE AE DE",
         "patched_hex": "EE E7 DD 70 6C 86 FB 27 0B 6B 9D 65 85 FA 18 7C 64 88 6A 9B E7 3F FA 40 9D 65 7F 5B 8B 95 AE DE E8 DD 53 53 25 3D 17 9D 67 57 65 8B 4B 87 E7 3F FC 96 4F 5A 44 A6 8E 58 9B FC C9 6D 4B 51 65 95 3E E7 3F FB 00 FC 11 57 65 3D EA AE AE DE",
-        "window_width": [
-          189,
-          206
-        ],
         "rewrite_runs": [
-          "「무슨 일이 있어도 흑 마테리아는",
-          " 내가 지켜 낼게!」",
-          "「난 여기서 기다릴 테니",
+          "「내가 무슨 일이 있어도 흑 마테리아를",
+          " 지켜 낼게!」",
+          "「여기서, 꼼짝 않고 있을 테니까",
           " 어서 세피로스를 쫓아가.",
           " 안심해, ",
-          "!」"
+          "!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4716,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -283,12 +332,27 @@
         "string_id": 11,
         "japanese_hex": "EE E7 DD FA 01 FA 3A AF 3F FB 27 4B FC 9F 17 8B 95 D2 D2 DE",
         "patched_hex": "EE E7 DD FA 01 FA 3A AF 3F FB 27 4B FC 9F 17 8B 95 D2 D2 DE",
-        "window_width": [
-          175,
-          198
-        ],
         "rewrite_runs": [
           "「살기인가? 뭔가 느껴져……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3219,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              175,
+              41
+            ],
+            "after": [
+              198,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -302,7 +366,7 @@
     },
     "012-D1": {
       "japanese": "{CID}\n「オイオイ!\n どうなってんだぁ?」",
-      "baseline": "{CID}\n「아니,\n 어떻게 된 거야?」",
+      "baseline": "{CID}\n「이봐 이봐!\n 대체 어떻게 된 거냐?」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -312,8 +376,27 @@
         "japanese_hex": "F2 E7 DD 70 6C 70 6C AE E7 3F 27 69 73 9D 65 99 1F A5 AF DE",
         "patched_hex": "F2 E7 DD 70 6C 70 6C AE E7 3F 27 69 73 9D 65 99 1F A5 AF DE",
         "rewrite_runs": [
-          "「아니,",
-          " 어떻게 된 거야?」"
+          "「이봐 이봐!",
+          " 대체 어떻게 된 거냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3239,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              131,
+              57
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -338,12 +421,27 @@
         "string_id": 13,
         "japanese_hex": "EF E7 DD 5B 9D 4B 4F 90 8B FA 3A 75 73 9D 65 5F 7B 75 AE DE",
         "patched_hex": "EF E7 DD 5B 9D 4B 4F 90 8B FA 3A 75 73 9D 65 5F 7B 75 AE DE",
-        "window_width": [
-          192,
-          212
-        ],
         "rewrite_runs": [
           "「모처럼 한판 붙어 보려 했는데!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3259,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              192,
+              41
+            ],
+            "after": [
+              212,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -357,7 +455,7 @@
     },
     "014-D1": {
       "japanese": "{CAIT SITH}\n「き、きえてしまうなんて…\n そんなアホな!」",
-      "baseline": "{CAIT SITH}\n「사, 사라졌잖아……\n 말도 안 돼!」",
+      "baseline": "{CAIT SITH}\n「사, 사라져 버리다니…\n 말도 안 돼요!」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -367,8 +465,8 @@
         "japanese_hex": "F0 E7 DD 4D 3D 4D 6F 65 57 7D 69 73 99 65 D2 E7 3F 5D 99 73 6A 48 73 AE DE",
         "patched_hex": "F0 E7 DD 4D 3D 4D 6F 65 57 7D 69 73 99 65 D2 E7 3F 5D 99 73 6A 48 73 AE DE",
         "rewrite_runs": [
-          "「사, 사라졌잖아……",
-          " 말도 안 돼!」"
+          "「사, 사라져 버리다니…",
+          " 말도 안 돼요!」"
         ]
       },
       "parts": [
@@ -384,7 +482,7 @@
     },
     "015-D1": {
       "japanese": "{VINCENT}\n「セフィロスは\n いつ現れるのかわからない。\n 気をぬくなよ」",
-      "baseline": "{VINCENT}\n「세피로스가\n 언제 나타날지 몰라.\n 방심하지 마라」",
+      "baseline": "{VINCENT}\n「세피로스가\n 언제 나타날지 모른다.\n 방심하지 마라」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -395,7 +493,7 @@
         "patched_hex": "F1 E7 DD 5A 44 A6 8E 58 41 E7 3F 6D 63 FC 34 8D 8B 7B 4B 97 4B 87 73 6D 3E E7 3F FA 3A 9B 77 4F 73 95 DE",
         "rewrite_runs": [
           "「세피로스가",
-          " 언제 나타날지 몰라.",
+          " 언제 나타날지 모른다.",
           " 방심하지 마라」"
         ]
       },
@@ -423,13 +521,28 @@
         "string_id": 18,
         "japanese_hex": "DD 5D 69 3D 53 53 7D 25 1F 3E E7 3F 53 7B FB 9E FA 4F 7B FD 1D FA C2 41 73 DE",
         "patched_hex": "DD 5D 69 3D 53 53 7D 25 1F 3E E7 3F 53 7B FB 9E FA 4F 7B FD 1D FA C2 41 73 DE",
-        "window_width": [
-          140,
-          164
-        ],
         "rewrite_runs": [
           "「그래, 여기까지다.",
           " 이 몸의 역할은 말이지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4026,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              140,
+              41
+            ],
+            "after": [
+              164,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -454,13 +567,28 @@
         "string_id": 19,
         "japanese_hex": "3F FC BA 87 7B FD 1D FA C2 41 FA 18 7C 64 88 6A 9B E7 3F FC 43 FB 91 7B 85 67 47 FC 0D 05 53 67",
         "patched_hex": "3F FC BA 87 7B FD 1D FA C2 41 FA 18 7C 64 88 6A 9B E7 3F FC 43 FB 91 7B 85 67 47 FC 0D 05 53 67",
-        "window_width": [
-          161,
-          188
-        ],
         "rewrite_runs": [
           " 우리의 역할은 흑 마테리아를",
           " 주인에게 가져가는 것"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3554,
+            "id": 1,
+            "before": [
+              100,
+              100,
+              161,
+              41
+            ],
+            "after": [
+              188,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -500,7 +628,7 @@
     },
     "021-D1": {
       "japanese": " もちろん……セフィロス",
-      "baseline": " 물론…… 세피로스다",
+      "baseline": " 물론……세피로스",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -510,7 +638,7 @@
         "japanese_hex": "3F 85 61 8F 99 D2 D2 5A 44 A6 8E 58",
         "patched_hex": "3F 85 61 8F 99 D2 D2 5A 44 A6 8E 58",
         "rewrite_runs": [
-          " 물론…… 세피로스다"
+          " 물론……세피로스"
         ]
       },
       "parts": [
@@ -524,7 +652,7 @@
     },
     "022-D1": {
       "japanese": " クックックッ……",
-      "baseline": " 큭큭큭……",
+      "baseline": " 크크크……",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -534,7 +662,7 @@
         "japanese_hex": "3F 4E 9C 4E 9C 4E 9C D2 D2",
         "patched_hex": "3F 4E 9C 4E 9C 4E 9C D2 D2",
         "rewrite_runs": [
-          " 큭큭큭……"
+          " 크크크……"
         ]
       },
       "parts": [
@@ -548,7 +676,7 @@
     },
     "024-D1": {
       "japanese": "「おまえたちは、もう終わりだ…」",
-      "baseline": "「너희는 이제 끝이다……」",
+      "baseline": "「너희는, 이제 끝이다…」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -558,7 +686,7 @@
         "japanese_hex": "DD 71 7D 6F 5F 61 41 3D 85 69 FB DA 97 89 1F D2 DE",
         "patched_hex": "DD 71 7D 6F 5F 61 41 3D 85 69 FB DA 97 89 1F D2 DE",
         "rewrite_runs": [
-          "「너희는 이제 끝이다……」"
+          "「너희는, 이제 끝이다…」"
         ]
       },
       "parts": [
@@ -608,12 +736,27 @@
         "preserve_latin": [
           "MP"
         ],
-        "window_width": [
-          218,
-          228
-        ],
         "rewrite_runs": [
           "『MP 터보』 마테리아를 손에 넣었다!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5834,
+            "id": 0,
+            "before": [
+              43,
+              160,
+              218,
+              25
+            ],
+            "after": [
+              228,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -660,7 +803,7 @@
     },
     "029-D1": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -669,16 +812,31 @@
         "string_id": 29,
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
         "patched_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
-        "window_width": [
-          200,
-          212
-        ],
         "rewrite_runs": [
-          "【세이브 포인트】",
-          "메뉴를 열고 ",
-          "「세이브」",
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
           "를 선택하면",
-          "게임 상태를 저장할 수 있습니다."
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3853,
+            "id": 0,
+            "before": [
+              52,
+              100,
+              200,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -724,7 +882,7 @@
     },
     "001-D2-3": {
       "japanese": "{CLOUD}\n「セフィローーース!!」",
-      "baseline": "{CLOUD}\n「세피로스——!!」",
+      "baseline": "{CLOUD}\n「세피로ーーー스!!」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -735,7 +893,7 @@
         "japanese_hex": "EA E7 DD 5A 44 A6 8E D0 D0 D0 58 AE AE DE",
         "patched_hex": "EA E7 DD 72 76 8E D0 D0 D0 58 AE AE DE",
         "rewrite_runs": [
-          "「세피로스——!!」"
+          "「세피로ーーー스!!」"
         ]
       },
       "parts": [
@@ -849,7 +1007,7 @@
     },
     "007-D2-3": {
       "japanese": "{BARRET}\n「黒マテリアは、オレにまかせとけ!\n 何があっても、ここでじっとしてるからよ」",
-      "baseline": "{BARRET}\n「흑 마테리아는 내게 맡겨!\n 무슨 일이 있어도 여기 있을 테니까」",
+      "baseline": "{BARRET}\n「흑 마테리아는, 내게 맡겨 둬!\n 무슨 일이 있어도, 여기서 꼼짝 않고 있을 테니까」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -860,8 +1018,44 @@
         "japanese_hex": "EB E7 DD FA 18 7C 64 88 6A 41 3D 70 8C 75 7D 4B 5B 67 51 AE E7 3F FB 27 0B 6B 9D 65 85 3D 53 53 25 17 9D 67 57 65 8B 4B 87 95 DE",
         "patched_hex": "EB E7 DD C8 E4 5A A3 88 7A 31 3D 6F 1B E4 FA C8 FA 0F FA 7B AE E7 3F 80 FB 6D E4 90 6C E4 28 45 3D 6C FA 1D 6E E4 91 8B A3 32 27 DE",
         "rewrite_runs": [
-          "「흑 마테리아는 내게 맡겨!",
-          " 무슨 일이 있어도 여기 있을 테니까」"
+          "「흑 마테리아는, 내게 맡겨 둬!",
+          " 무슨 일이 있어도, 여기서 꼼짝 않고 있을 테니까」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4484,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              237,
+              57
+            ],
+            "after": [
+              303,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4484,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              237,
+              57
+            ],
+            "after": [
+              303,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -927,7 +1121,7 @@
     },
     "010-D2-3": {
       "japanese": "{RED XIII}\n「オイラ何があっても黒マテリアを\n 守ってみせるよ!」{NEW}\n「ここで、じっとしてるから\n 早くセフィロスを追いかけてよ。\n 安心して、{CLOUD}!!」",
-      "baseline": "{RED XIII}\n「무슨 일이 있어도 흑 마테리아는\n 내가 지켜 낼게!」{NEW}\n「난 여기서 기다릴 테니\n 어서 세피로스를 쫓아가.\n 안심해, {CLOUD}!」",
+      "baseline": "{RED XIII}\n「내가 무슨 일이 있어도 흑 마테리아를\n 지켜 낼게!」{NEW}\n「여기서, 꼼짝 않고 있을 테니까\n 어서 세피로스를 쫓아가.\n 안심해, {CLOUD}!!」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -937,17 +1131,49 @@
         "string_id": 10,
         "japanese_hex": "EE E7 DD 70 6C 86 FB 27 0B 6B 9D 65 85 FA 18 7C 64 88 6A 9B E7 3F FA 40 9D 65 7F 5B 8B 95 AE DE E8 DD 53 53 25 3D 17 9D 67 57 65 8B 4B 87 E7 3F FC 96 4F 5A 44 A6 8E 58 9B FC C9 6D 4B 51 65 95 3E E7 3F FB 00 FC 11 57 65 3D EA AE AE DE",
         "patched_hex": "EE E7 DD 28 3D 80 FB 6D E4 90 6C E4 91 09 45 E4 E7 3F C8 E4 5A A3 88 7A 0D E4 9B FC 4A FA 48 1B AE DE E8 DD 82 71 6E 3D 13 5C AD E4 91 8B A3 32 E7 3F FC 6B 88 E4 72 76 8E 58 0D E4 FA 7C FD 9A 7A 3E E7 3F 8D FB 73 01 3D EA AE DE",
-        "window_width": [
-          189,
-          206
-        ],
         "rewrite_runs": [
-          "「무슨 일이 있어도 흑 마테리아는",
-          " 내가 지켜 낼게!」",
-          "「난 여기서 기다릴 테니",
+          "「내가 무슨 일이 있어도 흑 마테리아를",
+          " 지켜 낼게!」",
+          "「여기서, 꼼짝 않고 있을 테니까",
           " 어서 세피로스를 쫓아가.",
           " 안심해, ",
-          "!」"
+          "!!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4716,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4716,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              189,
+              57
+            ],
+            "after": [
+              224,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -996,7 +1222,7 @@
     },
     "012-D2-3": {
       "japanese": "{CID}\n「オイオイ!\n どうなってんだぁ?」",
-      "baseline": "{CID}\n「아니,\n 어떻게 된 거야?」",
+      "baseline": "{CID}\n「이봐 이봐!\n 대체 어떻게 된 거냐?」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1007,8 +1233,44 @@
         "japanese_hex": "F2 E7 DD 70 6C 70 6C AE E7 3F 27 69 73 9D 65 99 1F A5 AF DE",
         "patched_hex": "F2 E7 DD 09 6C 09 6C AE E7 3F 09 FA 8C 1B E4 FB 8B E4 18 7F AF DE",
         "rewrite_runs": [
-          "「아니,",
-          " 어떻게 된 거야?」"
+          "「이봐 이봐!",
+          " 대체 어떻게 된 거냐?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3239,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              151,
+              57
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3239,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              151,
+              57
+            ],
+            "after": [
+              157,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1034,12 +1296,44 @@
         "string_id": 13,
         "japanese_hex": "EF E7 DD 5B 9D 4B 4F 90 8B FA 3A 75 73 9D 65 5F 7B 75 AE DE",
         "patched_hex": "EF E7 DD 5E FC 20 FB 3F E4 04 E4 5A 8C 6C E4 FA 45 19 5C AE DE",
-        "window_width": [
-          192,
-          212
-        ],
         "rewrite_runs": [
           "「모처럼 한판 붙어 보려 했는데!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3259,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              192,
+              41
+            ],
+            "after": [
+              212,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3259,
+            "id": 0,
+            "before": [
+              100,
+              8,
+              192,
+              41
+            ],
+            "after": [
+              212,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1053,7 +1347,7 @@
     },
     "014-D2-3": {
       "japanese": "{CAIT SITH}\n「き、きえてしまうなんて…\n そんなアホな!」",
-      "baseline": "{CAIT SITH}\n「사, 사라졌잖아……\n 말도 안 돼!」",
+      "baseline": "{CAIT SITH}\n「사, 사라져 버리다니…\n 말도 안 돼요!」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1064,8 +1358,8 @@
         "japanese_hex": "F0 E7 DD 4D 3D 4D 6F 65 57 7D 69 73 99 65 D2 E7 3F 5D 99 73 6A 48 73 AE DE",
         "patched_hex": "F0 E7 DD 6D 3D 6D A8 FB D8 40 88 79 32 D2 E7 3F 24 51 E4 A7 67 17 8A AE DE",
         "rewrite_runs": [
-          "「사, 사라졌잖아……",
-          " 말도 안 돼!」"
+          "「사, 사라져 버리다니…",
+          " 말도 안 돼요!」"
         ]
       },
       "parts": [
@@ -1081,7 +1375,7 @@
     },
     "015-D2-3": {
       "japanese": "{VINCENT}\n「セフィロスは\n いつ現れるのかわからない。\n 気をぬくなよ」",
-      "baseline": "{VINCENT}\n「세피로스가\n 언제 나타날지 몰라.\n 방심하지 마라」",
+      "baseline": "{VINCENT}\n「세피로스가\n 언제 나타날지 모른다.\n 방심하지 마라」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1093,7 +1387,7 @@
         "patched_hex": "F1 E7 DD 72 76 8E 58 31 E7 3F FB 90 56 E4 28 A2 FA 42 E4 9B E4 5E FA B9 79 3E E7 3F FA 30 93 8B E4 FD 34 FC 2D 9B E4 5A A8 DE",
         "rewrite_runs": [
           "「세피로스가",
-          " 언제 나타날지 몰라.",
+          " 언제 나타날지 모른다.",
           " 방심하지 마라」"
         ]
       },
@@ -1122,13 +1416,45 @@
         "string_id": 18,
         "japanese_hex": "DD 5D 69 3D 53 53 7D 25 1F 3E E7 3F 53 7B FB 9E FA 4F 7B FD 1D FA C2 41 73 DE",
         "patched_hex": "DD 24 4F 3D 82 71 27 9B 79 3E E7 3F 6C E4 FB 0C 7B E4 FB 9A 04 8A DE",
-        "window_width": [
-          140,
-          164
-        ],
         "rewrite_runs": [
           "「그래, 여기까지다.",
           " 이 몸의 역할은 말이지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4026,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              140,
+              41
+            ],
+            "after": [
+              164,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4026,
+            "id": 0,
+            "before": [
+              8,
+              8,
+              140,
+              41
+            ],
+            "after": [
+              164,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1197,7 +1523,7 @@
     },
     "021-D2-3": {
       "japanese": " もちろん……セフィロス",
-      "baseline": " 물론…… 세피로스다",
+      "baseline": " 물론……세피로스",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1208,7 +1534,7 @@
         "japanese_hex": "3F 85 61 8F 99 D2 D2 5A 44 A6 8E 58",
         "patched_hex": "3F FB 10 FA AB D2 D2 72 76 8E 58",
         "rewrite_runs": [
-          " 물론…… 세피로스다"
+          " 물론……세피로스"
         ]
       },
       "parts": [
@@ -1222,7 +1548,7 @@
     },
     "022-D2-3": {
       "japanese": " クックックッ……",
-      "baseline": " 큭큭큭……",
+      "baseline": " 크크크……",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1233,7 +1559,7 @@
         "japanese_hex": "3F 4E 9C 4E 9C 4E 9C D2 D2",
         "patched_hex": "3F FD AB FD AB FD AB D2 D2",
         "rewrite_runs": [
-          " 큭큭큭……"
+          " 크크크……"
         ]
       },
       "parts": [
@@ -1247,7 +1573,7 @@
     },
     "024-D2": {
       "japanese": "「おまえたちは、もう終わりだ…」",
-      "baseline": "「너희는 이제 끝이다……」",
+      "baseline": "「너희는, 이제 끝이다…」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1257,7 +1583,7 @@
         "japanese_hex": "DD 71 7D 6F 5F 61 41 3D 85 69 FB DA 97 89 1F D2 DE",
         "patched_hex": "DD 2D FC B6 4B 8A 3D 55 31 E4 FC 8A 85 30 09 D2 DE",
         "rewrite_runs": [
-          "「너희는 이제 끝이다……」"
+          "「너희는, 이제 끝이다…」"
         ]
       },
       "parts": [
@@ -1358,7 +1684,7 @@
     },
     "029-D2-3": {
       "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
-      "baseline": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "baseline": "【저장 포인트】\n메뉴를 열고{PURPLE}「저장」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1368,16 +1694,48 @@
         "string_id": 29,
         "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
         "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
-        "window_width": [
-          200,
-          212
-        ],
         "rewrite_runs": [
-          "【세이브 포인트】",
-          "메뉴를 열고 ",
-          "「세이브」",
+          "【저장 포인트】",
+          "메뉴를 열고",
+          "「저장」",
           "를 선택하면",
-          "게임 상태를 저장할 수 있습니다."
+          "게임의 상태를 저장할 수 있습니다."
+        ],
+        "window_sizes": [
+          {
+            "offset": 3853,
+            "id": 0,
+            "before": [
+              52,
+              100,
+              200,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3853,
+            "id": 0,
+            "before": [
+              52,
+              100,
+              200,
+              57
+            ],
+            "after": [
+              212,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1423,7 +1781,7 @@
     },
     "024-D3": {
       "japanese": "「おまえたちは、もう終わりだ…」",
-      "baseline": "「너희는 이제 끝이다……」",
+      "baseline": "「너희는, 이제 끝이다…」",
       "seed": {
         "field": "TRNAD_4.DAT",
         "discs": [
@@ -1433,7 +1791,7 @@
         "japanese_hex": "DD 71 7D 6F 5F 61 41 3D 85 69 FB DA 97 89 1F D2 DE",
         "patched_hex": "DD 2D FC B6 4B 8A 3D 6C 56 E4 FA 3F 6C 79 D2 DE",
         "rewrite_runs": [
-          "「너희는 이제 끝이다……」"
+          "「너희는, 이제 끝이다…」"
         ]
       },
       "parts": [

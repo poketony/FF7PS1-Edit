@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FC 14 FB 0F",
-        "patched_hex": "82 21"
+        "patched_hex": "82 21",
+        "rewrite_runs": [
+          "여관"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "宿屋\n「いらっしゃい。\n 50ギルだけど泊まるかいの?」\n    はい\n    いいえ",
-      "baseline": "주인\n「어서오시게.\n 50길 인데,묵겠나?」\n    예\n    아니오",
+      "baseline": "여관 주인\n「어서 오게.\n 50길인데 묵고 가겠나?」\n    예\n    아니오",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 1,
@@ -37,7 +40,14 @@
           3
         ],
         "japanese_hex": "FC 14 FB 0F E7 DD 6D 87 9D 57 9F 6D 3E E7 3F 38 33 0C 8A 1F 51 27 FD C8 7D 8B 4B 6D 7B AF DE E7 3F 3F 3F 3F 41 6D E7 3F 3F 3F 3F 6D 6D 6F",
-        "patched_hex": "9A 8F E7 DD 09 54 83 B0 1B 3E E7 3F 38 33 FA 31 E4 8F 44 3D C5 1D 28 AF DE E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83"
+        "patched_hex": "9A 8F E7 DD 09 54 83 B0 1B 3E E7 3F 38 33 FA 31 E4 8F 44 3D C5 1D 28 AF DE E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83",
+        "rewrite_runs": [
+          "여관 주인",
+          "「어서 오게.",
+          " 50길인데 묵고 가겠나?」",
+          "    예",
+          "    아니오"
+        ]
       },
       "parts": [
         "",
@@ -53,12 +63,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
       "japanese": "宿屋\n「ん〜お金がたりんな」",
-      "baseline": "주인\n「으음〜돈이 부족하군」",
+      "baseline": "여관 주인\n「음~ 돈이 부족하군」",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 2,
@@ -68,7 +78,11 @@
           3
         ],
         "japanese_hex": "FC 14 FB 0F E7 DD 99 D1 71 FA 99 0B 5F 89 99 73 DE",
-        "patched_hex": "9A 8F E7 DD 0B 8C D1 BE 6C E4 69 FB DC A5 23 DE"
+        "patched_hex": "9A 8F E7 DD 0B 8C D1 BE 6C E4 69 FB DC A5 23 DE",
+        "rewrite_runs": [
+          "여관 주인",
+          "「음~ 돈이 부족하군」"
+        ]
       },
       "parts": [
         "",
@@ -78,12 +92,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
       "japanese": "宿屋\n「ゆっくり休みなされ」",
-      "baseline": "주인\n「푹 쉬게나」",
+      "baseline": "여관 주인\n「푹 쉬게나」",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 3,
@@ -93,7 +107,11 @@
           3
         ],
         "japanese_hex": "FC 14 FB 0F E7 DD 93 9D 4F 89 FC B9 7F 73 55 8D DE",
-        "patched_hex": "9A 8F E7 DD FD B8 E4 FB 69 1B 28 DE"
+        "patched_hex": "9A 8F E7 DD FD B8 E4 FB 69 1B 28 DE",
+        "rewrite_runs": [
+          "여관 주인",
+          "「푹 쉬게나」"
+        ]
       },
       "parts": [
         "",
@@ -103,12 +121,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "宿屋\n「また来て下さいな」",
-      "baseline": "주인\n「또 오게」",
+      "baseline": "여관 주인\n「또 들러 주게」",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 4,
@@ -118,7 +136,11 @@
           3
         ],
         "japanese_hex": "FC 14 FB 0F E7 DD 7D 5F FC 87 65 FB 08 55 6D 73 DE",
-        "patched_hex": "9A 8F E7 DD FA 8E E4 83 1B DE"
+        "patched_hex": "9A 8F E7 DD FA 8E E4 83 1B DE",
+        "rewrite_runs": [
+          "여관 주인",
+          "「또 들러 주게」"
+        ]
       },
       "parts": [
         "",
@@ -128,7 +150,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
@@ -143,7 +165,10 @@
           3
         ],
         "japanese_hex": "DD 1F 6D 17 A3 69 05 4B 6D AF DE",
-        "patched_hex": "DD FA 21 FD 0E 28 AF DE"
+        "patched_hex": "DD FA 21 FD 0E 28 AF DE",
+        "rewrite_runs": [
+          "「괜찮나?」"
+        ]
       },
       "parts": [
         "",
@@ -151,12 +176,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "「町のみんながあんたたちを\n 神羅に気づかれないように\n ここに運んだんだ」",
-      "baseline": "「마을사람들이 자네들을\n 신라에게 들키지않게\n 여기로 옮겼네」",
+      "baseline": "「마을 사람들이 모두 자네들을\n 신라에 들키지 않도록\n 여기로 옮겼다네」",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 6,
@@ -166,7 +191,65 @@
           3
         ],
         "japanese_hex": "DD FB 34 7B 7F 99 73 0B 6B 99 5F 5F 61 9B E7 3F FA 35 FA 62 75 FA 3A 23 4B 8D 73 6D 95 69 75 E7 3F 53 53 75 FC 0D 99 1F 99 1F DE",
-        "patched_hex": "DD 5A 8B 6D A1 4B 6C E4 92 AA 4B 8B E7 3F 77 A8 6E 1B E4 4B FC 53 9B 7C 1B E7 3F 82 71 8E E4 FD 38 FC C8 AA DE"
+        "patched_hex": "DD 5A 8B 6D A1 4B 6C E4 92 AA 4B 8B E7 3F 77 A8 6E 1B E4 4B FC 53 9B 7C 1B E7 3F 82 71 8E E4 FD 38 FC C8 AA DE",
+        "rewrite_runs": [
+          "「마을 사람들이 모두 자네들을",
+          " 신라에 들키지 않도록",
+          " 여기로 옮겼다네」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1585,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              166,
+              57
+            ],
+            "after": [
+              180,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1585,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              166,
+              57
+            ],
+            "after": [
+              180,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1585,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              166,
+              57
+            ],
+            "after": [
+              180,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -178,12 +261,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "「神羅のやつらは\n どこまでこの町を壊せば\n 気がすむんだろうな!?」",
-      "baseline": "「신라 놈들은\n 얼마나 이 마을을 부수어야\n 직성이 풀리는 건지!」",
+      "baseline": "「신라 놈들은\n 이 마을을 얼마나 더 부숴야\n 직성이 풀리는 게야!?」",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 7,
@@ -193,7 +276,65 @@
           3
         ],
         "japanese_hex": "DD FA 35 FA 62 7B 91 63 87 41 E7 3F 27 53 7D 25 53 7B FB 34 9B FA 1C 5B 01 E7 3F FA 3A 0B 59 81 99 1F 8F 69 73 AE AF DE",
-        "patched_hex": "DD 77 A8 E4 FA 55 4B 8A E7 3F FB 92 5A 28 E4 6C E4 5A 8B 8B E4 69 BB 09 7F E7 3F 9C FA 11 6C E4 FC 84 88 31 E4 19 9B AE DE"
+        "patched_hex": "DD 77 A8 E4 FA 55 4B 8A E7 3F FB 92 5A 28 E4 6C E4 5A 8B 8B E4 69 BB 09 7F E7 3F 9C FA 11 6C E4 FC 84 88 31 E4 19 9B AE DE",
+        "rewrite_runs": [
+          "「신라 놈들은",
+          " 이 마을을 얼마나 더 부숴야",
+          " 직성이 풀리는 게야!?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1604,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              157,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1604,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              157,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1604,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              157,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -205,12 +346,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "「だれか神羅をこらしめてくれる\n 勇気のある者はおらんかの?」",
-      "baseline": "「누군가 신라를 혼내 줄 수 있는\n 용기있는 사람은 없는 걸까?」",
+      "baseline": "「신라를 혼내 줄 만한\n 용기 있는 사람은 없으려나?」",
       "seed": {
         "field": "NCOINN.DAT",
         "string_id": 8,
@@ -220,7 +361,64 @@
           3
         ],
         "japanese_hex": "DD 1F 8D 4B FA 35 FA 62 9B 53 87 57 83 65 4F 8D 8B E7 3F FD 96 FA 3A 7B 6B 8B FA 5F 41 71 87 99 4B 7B AF DE",
-        "patched_hex": "DD FA 58 23 13 E4 77 A8 0D E4 C1 6F E4 FB E5 E4 BB E4 91 31 E7 3F FB B1 71 91 31 E4 6D A1 8A E4 30 31 E4 1A 27 AF DE"
+        "patched_hex": "DD FA 58 23 13 E4 77 A8 0D E4 C1 6F E4 FB E5 E4 BB E4 91 31 E7 3F FB B1 71 91 31 E4 6D A1 8A E4 30 31 E4 1A 27 AF DE",
+        "rewrite_runs": [
+          "「신라를 혼내 줄 만한",
+          " 용기 있는 사람은 없으려나?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1520,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              186,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1520,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              186,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1520,
+            "id": 0,
+            "before": [
+              190,
+              8,
+              186,
+              41
+            ],
+            "after": [
+              193,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -230,7 +428,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

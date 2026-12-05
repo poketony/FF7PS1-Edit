@@ -4,7 +4,7 @@
   "rows": {
     "005": {
       "japanese": "神羅屋敷地下",
-      "baseline": "신라저택 지하  ",
+      "baseline": "신라 저택 지하",
       "seed": {
         "field": "SININB32.DAT",
         "string_id": 5,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "FA 35 FA 62 FB 0F FD 78 FA 03 FB 08",
-        "patched_hex": "77 A8 94 FC 5C E4 9B A5 E4 E4"
+        "patched_hex": "77 A8 94 FC 5C E4 9B A5 E4 E4",
+        "rewrite_runs": [
+          "신라 저택 지하"
+        ]
       },
       "parts": [
         "",
@@ -22,7 +25,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "064": {
@@ -37,7 +40,17 @@
           3
         ],
         "japanese_hex": "B6 D0 C3 C5 C2 BD E7 54 98 2D 8A 3F D0 3F B5 DF 52 D0 26 B6 E0",
-        "patched_hex": "B6 D0 C3 FC C1 FA 92 FC 26 E7 FB 4E 7D 3F D0 3F B5 DF 9F 02 B6 FC 05"
+        "patched_hex": "B6 D0 C3 FC C1 FA 92 FC 26 E7 FB 4E 7D 3F D0 3F B5 DF 9F 02 B6 FC 05",
+        "rewrite_runs": [
+          "CーPROJ",
+          "샘플 ー B(코드C)"
+        ],
+        "preserve_latin": [
+          "C",
+          "PROJ",
+          "B",
+          "C"
+        ]
       },
       "parts": [
         "",
@@ -52,7 +65,7 @@
         "B",
         "C"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "066": {
@@ -67,7 +80,17 @@
           3
         ],
         "japanese_hex": "B6 D0 C3 C5 C2 BD E7 54 98 2D 8A 3F D0 3F B4 DF 52 D0 26 CD E0",
-        "patched_hex": "B6 D0 C3 FC C1 FA 92 FC 26 E7 FB 4E 7D 3F D0 3F B4 DF 9F 02 FB 52 FC 05"
+        "patched_hex": "B6 D0 C3 FC C1 FA 92 FC 26 E7 FB 4E 7D 3F D0 3F B4 DF 9F 02 FB 52 FC 05",
+        "rewrite_runs": [
+          "CーPROJ",
+          "샘플 ー A(코드Z)"
+        ],
+        "preserve_latin": [
+          "C",
+          "PROJ",
+          "A",
+          "Z"
+        ]
       },
       "parts": [
         "",
@@ -82,8 +105,314 @@
         "A",
         "Z"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "065-D1": {
+      "japanese": "「ビーカーの内がわにツメで\n キズつけたあとが……\n 『ここから逃げよう……』」",
+      "baseline": "「비커 안쪽에 손톱으로\n 긁은 자국이……\n 『여기서 도망치자……』」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININB32.DAT",
+        "string_id": 65,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 02 D0 4A D0 7B FB AD 0B 97 75 62 82 25 E7 3F 4C 18 63 51 5F 6B 67 0B D2 D2 E7 3F B0 53 53 4B 87 FB 84 11 95 69 D2 D2 B1 DE",
+        "patched_hex": "DD 43 FC 45 7B E4 8D 6E E4 FB 5A C6 0B 8E E7 3F FD C6 FC B9 E4 92 FA 25 6C D2 D2 E7 3F FD C8 82 71 54 E4 45 FA C6 9E 92 D2 D2 FD C9 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「비커 안쪽에 손톱으로",
+          " 긁은 자국이……",
+          " 『여기서 도망치자……』」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1344,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              169,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "065-D2": {
+      "japanese": "「ビーカーの内がわにツメで\n キズつけたあとが……\n 『ここから逃げよう……』」",
+      "baseline": "「비커 안쪽에 손톱으로\n 긁은 자국이……\n 『여기서 도망치자……』」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININB32.DAT",
+        "string_id": 65,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 02 D0 4A D0 7B FB AD 0B 97 75 62 82 25 E7 3F 4C 18 63 51 5F 6B 67 0B D2 D2 E7 3F B0 53 53 4B 87 FB 84 11 95 69 D2 D2 B1 DE",
+        "patched_hex": "DD 43 FC 45 7B E4 8D 6E E4 FB 5A C6 0B 8E E7 3F FD C6 FC B9 E4 92 FA 25 6C D2 D2 E7 3F FD C8 82 71 54 E4 45 FA C6 9E 92 D2 D2 FD C9 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「비커 안쪽에 손톱으로",
+          " 긁은 자국이……",
+          " 『여기서 도망치자……』」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1344,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              169,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "065-D3": {
+      "japanese": "「ビーカーの内がわにツメで\n キズつけたあとが……\n 『ここから逃げよう……』」",
+      "baseline": "「비커 안쪽에 손톱으로\n 긁은 자국이……\n 『여기서 도망치자……』」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININB32.DAT",
+        "string_id": 65,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 02 D0 4A D0 7B FB AD 0B 97 75 62 82 25 E7 3F 4C 18 63 51 5F 6B 67 0B D2 D2 E7 3F B0 53 53 4B 87 FB 84 11 95 69 D2 D2 B1 DE",
+        "patched_hex": "DD 43 FC 45 7B E4 8D 6E E4 FB 5A C6 0B 8E E7 3F FD C6 FC B9 E4 92 FA 25 6C D2 D2 E7 3F FD C8 82 71 54 E4 45 FA C6 9E 92 D2 D2 FD C9 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「비커 안쪽에 손톱으로",
+          " 긁은 자국이……",
+          " 『여기서 도망치자……』」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1344,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              169,
+              57
+            ],
+            "after": [
+              171,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "067-D1": {
+      "japanese": "「ビーカーの内がわにツメで\n キズつけたあとが……\n 『エサの時間が…チャンスだ……』」",
+      "baseline": "「비커 안쪽에 손톱으로\n 긁은 자국이……\n 『먹이를 주는 시간이…기회다……』」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININB32.DAT",
+        "string_id": 67,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "DD 02 D0 4A D0 7B FB AD 0B 97 75 62 82 25 E7 3F 4C 18 63 51 5F 6B 67 0B D2 D2 E7 3F B0 6E 54 7B FA AB FB 1D 0B D2 60 9E 98 58 1F D2 D2 B1 DE",
+        "patched_hex": "DD 43 FC 45 7B E4 8D 6E E4 FB 5A C6 0B 8E E7 3F FD C6 FC B9 E4 92 FA 25 6C D2 D2 E7 3F FD C8 FA CF 6C E4 B0 15 6C D2 71 FC A6 79 D2 D2 FD C9 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「비커 안쪽에 손톱으로",
+          " 긁은 자국이……",
+          " 『먹이를 주는 시간이…기회다……』」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1405,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              220,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "067-D2": {
+      "japanese": "「ビーカーの内がわにツメで\n キズつけたあとが……\n 『エサの時間が…チャンスだ……』」",
+      "baseline": "「비커 안쪽에 손톱으로\n 긁은 자국이……\n 『먹이를 주는 시간이…기회다……』」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININB32.DAT",
+        "string_id": 67,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "DD 02 D0 4A D0 7B FB AD 0B 97 75 62 82 25 E7 3F 4C 18 63 51 5F 6B 67 0B D2 D2 E7 3F B0 6E 54 7B FA AB FB 1D 0B D2 60 9E 98 58 1F D2 D2 B1 DE",
+        "patched_hex": "DD 43 FC 45 7B E4 8D 6E E4 FB 5A C6 0B 8E E7 3F FD C6 FC B9 E4 92 FA 25 6C D2 D2 E7 3F FD C8 FA CF 6C E4 B0 15 6C D2 71 FC A6 79 D2 D2 FD C9 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「비커 안쪽에 손톱으로",
+          " 긁은 자국이……",
+          " 『먹이를 주는 시간이…기회다……』」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1405,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              220,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "067-D3": {
+      "japanese": "「ビーカーの内がわにツメで\n キズつけたあとが……\n 『エサの時間が…チャンスだ……』」",
+      "baseline": "「비커 안쪽에 손톱으로\n 긁은 자국이……\n 『먹이를 주는 시간이…기회다……』」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "SININB32.DAT",
+        "string_id": 67,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "DD 02 D0 4A D0 7B FB AD 0B 97 75 62 82 25 E7 3F 4C 18 63 51 5F 6B 67 0B D2 D2 E7 3F B0 6E 54 7B FA AB FB 1D 0B D2 60 9E 98 58 1F D2 D2 B1 DE",
+        "patched_hex": "DD 43 FC 45 7B E4 8D 6E E4 FB 5A C6 0B 8E E7 3F FD C6 FC B9 E4 92 FA 25 6C D2 D2 E7 3F FD C8 FA CF 6C E4 B0 15 6C D2 71 FC A6 79 D2 D2 FD C9 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "「비커 안쪽에 손톱으로",
+          " 긁은 자국이……",
+          " 『먹이를 주는 시간이…기회다……』」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1405,
+            "id": 0,
+            "before": [
+              10,
+              10,
+              220,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

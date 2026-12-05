@@ -4,7 +4,7 @@
   "rows": {
     "003-D1": {
       "japanese": "船内通路",
-      "baseline": "징왜빠짐",
+      "baseline": "선내 통로",
       "seed": {
         "field": "RCKTIN3.DAT",
         "string_id": 3,
@@ -12,7 +12,10 @@
           1
         ],
         "japanese_hex": "FC 0F FB AD FB 46 FC 0C",
-        "patched_hex": "FC 0F FB AD FB 46 FC 0C"
+        "patched_hex": "FC 0F FB AD FB 46 FC 0C",
+        "rewrite_runs": [
+          "선내 통로"
+        ]
       },
       "parts": [
         "",
@@ -20,12 +23,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "149-D1": {
       "japanese": "シエラ\n「脱出ポッドはこちらです。\n 急いで下さい」",
-      "baseline": "제에흉\n「칫덩는직말클렇뭐원금면.\n 콘사금명더사」",
+      "baseline": "시에라\n「탈출 포드는 이쪽이에요.\n 서둘러 주세요」",
       "seed": {
         "field": "RCKTIN3.DAT",
         "string_id": 149,
@@ -33,7 +36,31 @@
           1
         ],
         "japanese_hex": "56 6E 86 E7 DD FD A4 FA 6F 31 9C 26 41 53 61 87 25 59 3E E7 3F FC 4C 6D 25 FB 08 55 6D DE",
-        "patched_hex": "56 6E 86 E7 DD FD A4 FA 6F 31 9C 26 41 53 61 87 25 59 3E E7 3F FC 4C 6D 25 FB 08 55 6D DE"
+        "patched_hex": "56 6E 86 E7 DD FD A4 FA 6F 31 9C 26 41 53 61 87 25 59 3E E7 3F FC 4C 6D 25 FB 08 55 6D DE",
+        "rewrite_runs": [
+          "시에라",
+          "「탈출 포드는 이쪽이에요.",
+          " 서둘러 주세요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1408,
+            "id": 1,
+            "before": [
+              8,
+              18,
+              156,
+              57
+            ],
+            "after": [
+              162,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -45,7 +72,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
@@ -59,7 +86,10 @@
           3
         ],
         "japanese_hex": "FC 0F FB AD FB 46 FC 0C",
-        "patched_hex": "FB 50 6F E4 FC 69 8E"
+        "patched_hex": "FB 50 6F E4 FC 69 8E",
+        "rewrite_runs": [
+          "선내 통로"
+        ]
       },
       "parts": [
         "",
@@ -67,12 +97,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "149-D2-3": {
       "japanese": "シエラ\n「脱出ポッドはこちらです。\n 急いで下さい」",
-      "baseline": "시에라\n「구명 포드는 이쪽이에요.\n 서둘러주세요」",
+      "baseline": "시에라\n「탈출 포드는 이쪽이에요.\n 서둘러 주세요」",
       "seed": {
         "field": "RCKTIN3.DAT",
         "string_id": 149,
@@ -81,7 +111,12 @@
           3
         ],
         "japanese_hex": "56 6E 86 E7 DD FD A4 FA 6F 31 9C 26 41 53 61 87 25 59 3E E7 3F FC 4C 6D 25 FB 08 55 6D DE",
-        "patched_hex": "B0 6E A8 E7 DD 22 FB 08 E4 48 02 31 E4 6C FC 12 6C 6E 85 3E E7 3F 54 FA 79 50 9A 72 85 DE"
+        "patched_hex": "B0 6E A8 E7 DD 22 FB 08 E4 48 02 31 E4 6C FC 12 6C 6E 85 3E E7 3F 54 FA 79 50 9A 72 85 DE",
+        "rewrite_runs": [
+          "시에라",
+          "「탈출 포드는 이쪽이에요.",
+          " 서둘러 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -93,7 +128,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

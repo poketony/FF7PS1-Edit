@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "建物1F",
-      "baseline": "건물1층",
+      "baseline": "건물1F",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 0,
@@ -14,7 +14,13 @@
           3
         ],
         "japanese_hex": "FD 25 FA 73 34 B9",
-        "patched_hex": "19 FB 10 34 FC 37"
+        "patched_hex": "19 FB 10 34 FC 37",
+        "rewrite_runs": [
+          "건물1F"
+        ],
+        "preserve_latin": [
+          "F"
+        ]
       },
       "parts": [
         "",
@@ -24,12 +30,12 @@
       "latin": [
         "F"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "    やる\n    興味ない",
-      "baseline": "    한다\n    흥미없어",
+      "baseline": "    한다\n    관심 없어",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 6,
@@ -39,7 +45,11 @@
           3
         ],
         "japanese_hex": "3F 3F 3F 3F 91 8B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
-        "patched_hex": "3F 3F 3F 3F A6 79 E7 3F 3F 3F 3F FC B5 62 30 09"
+        "patched_hex": "3F 3F 3F 3F A6 79 E7 3F 3F 3F 3F FC B5 62 30 09",
+        "rewrite_runs": [
+          "    한다",
+          "    관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -49,12 +59,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "007": {
       "japanese": "{CLOUD}\n「ギルがたりない…」",
-      "baseline": "{CLOUD}\n「길이 부족하군…」",
+      "baseline": "{CLOUD}\n「길이 부족해…」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 7,
@@ -64,7 +74,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 0C 8A 0B 5F 89 73 6D D2 DE",
-        "patched_hex": "EA E7 DD FA 31 6C E4 69 FB DC A5 23 D2 DE"
+        "patched_hex": "EA E7 DD FA 31 6C E4 69 FB DC A5 23 D2 DE",
+        "rewrite_runs": [
+          "「길이 부족해…」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -72,12 +85,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "008": {
       "japanese": "『〇ボタンを連打してください』",
-      "baseline": "『〇버튼을 연타해주세요』",
+      "baseline": "『〇버튼을 연타해 주세요』",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 8,
@@ -87,7 +100,11 @@
           3
         ],
         "japanese_hex": "B0 F6 08 5E 98 9B FA 8F FA 48 57 65 4F 1F 55 6D B1",
-        "patched_hex": "FD C8 F6 40 FC 6D 8B E4 CB A2 01 9A 72 85 FD C9"
+        "patched_hex": "FD C8 F6 40 FC 6D 8B E4 CB A2 01 9A 72 85 FD C9",
+        "rewrite_runs": [
+          "『",
+          "버튼을 연타해 주세요』"
+        ]
       },
       "parts": [
         "",
@@ -97,12 +114,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "009": {
       "japanese": "『対戦レベルを選んでください』\n    すもう\n    レスラー",
-      "baseline": "『대전 레벨을 선택하세요』\n    씨름선수\n    레슬러",
+      "baseline": "『대전 레벨을 선택해 주세요』\n    스모 선수\n    레슬러",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 9,
@@ -112,7 +129,12 @@
           3
         ],
         "japanese_hex": "B0 FD 04 FA AE 8C 06 8A 9B FC 04 99 25 4F 1F 55 6D B1 E7 3F 3F 3F 3F 59 85 69 E7 3F 3F 3F 3F 8C 58 86 D0",
-        "patched_hex": "FD C8 42 95 E4 DC FB 2B 8B E4 FB 50 FC 5C A5 72 85 FD C9 E7 3F 3F 3F 3F FB 7E FA BA FB 50 BB E7 3F 3F 3F 3F DC BF 50"
+        "patched_hex": "FD C8 42 95 E4 DC FB 2B 8B E4 FB 50 FC 5C A5 72 85 FD C9 E7 3F 3F 3F 3F FB 7E FA BA FB 50 BB E7 3F 3F 3F 3F DC BF 50",
+        "rewrite_runs": [
+          "『대전 레벨을 선택해 주세요』",
+          "    스모 선수",
+          "    레슬러"
+        ]
       },
       "parts": [
         "",
@@ -124,12 +146,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "『ワンダーキャッチャー』\n1プレイ 100ギル",
-      "baseline": "『원더 캐쳐』\n1플레이 100길",
+      "baseline": "『원더 캐처』\n1플레이 100길",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 10,
@@ -139,7 +161,11 @@
           3
         ],
         "japanese_hex": "B0 96 98 1E D0 4C 9E 9C 60 9E D0 B1 E7 34 2D 8C 6C 3F 34 33 33 0C 8A",
-        "patched_hex": "FD C8 87 55 E4 FC 41 FC 27 FD C9 E7 34 7D DC 6C 3F 34 33 33 FA 31"
+        "patched_hex": "FD C8 87 55 E4 FC 41 FC 27 FD C9 E7 34 7D DC 6C 3F 34 33 33 FA 31",
+        "rewrite_runs": [
+          "『원더 캐처』",
+          "1플레이 100길"
+        ]
       },
       "parts": [
         "",
@@ -149,12 +175,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
       "japanese": "何も取れなかった…",
-      "baseline": "아무것도 못집었다…",
+      "baseline": "아무것도 뽑지 못했다…",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 11,
@@ -164,7 +190,114 @@
           3
         ],
         "japanese_hex": "FB 27 85 FB 8F 8D 73 4B 9D 5F D2",
-        "patched_hex": "7A 80 1F 45 E4 FB 0D FC 0D 81 79 D2"
+        "patched_hex": "7A 80 1F 45 E4 FB 0D FC 0D 81 79 D2",
+        "rewrite_runs": [
+          "아무것도 뽑지 못했다…"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2102,
+            "id": 1,
+            "before": [
+              91,
+              0,
+              122,
+              25
+            ],
+            "after": [
+              145,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2102,
+            "id": 1,
+            "before": [
+              91,
+              0,
+              122,
+              25
+            ],
+            "after": [
+              145,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2102,
+            "id": 1,
+            "before": [
+              91,
+              0,
+              122,
+              25
+            ],
+            "after": [
+              145,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 1,
+            "before": [
+              91,
+              0,
+              122,
+              25
+            ],
+            "after": [
+              145,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 1,
+            "before": [
+              91,
+              0,
+              122,
+              25
+            ],
+            "after": [
+              145,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2508,
+            "id": 1,
+            "before": [
+              91,
+              0,
+              122,
+              25
+            ],
+            "after": [
+              145,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -172,7 +305,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
@@ -187,7 +320,10 @@
           3
         ],
         "japanese_hex": "B0 31 D0 56 A2 98 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『포션』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -195,7 +331,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "013": {
@@ -210,7 +346,117 @@
           3
         ],
         "japanese_hex": "BA C3 9B 34 FA 30 FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FB 9D C3 0D E4 34 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FB 9D C3 0D E4 34 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "GP를 1점 손에 넣었다!!"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2159,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2159,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2159,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2565,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2565,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2565,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -220,7 +466,7 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "014": {
@@ -235,7 +481,10 @@
           3
         ],
         "japanese_hex": "B0 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『엘릭서』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -243,7 +492,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "015": {
@@ -258,7 +507,117 @@
           3
         ],
         "japanese_hex": "BA C3 9B 36 FA 30 FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FB 9D C3 0D E4 36 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FB 9D C3 0D E4 36 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "GP를 3점 손에 넣었다!!"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2196,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2196,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2196,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 2602,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2602,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2602,
+            "id": 1,
+            "before": [
+              82,
+              0,
+              139,
+              25
+            ],
+            "after": [
+              152,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -268,7 +627,7 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "016": {
@@ -283,7 +642,66 @@
           3
         ],
         "japanese_hex": "BA C3 9B 34 33 33 FA 30 FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FB 9D C3 0D E4 34 33 33 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FB 9D C3 0D E4 34 33 33 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "GP를 100점 손에 넣었다!!"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2298,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              25
+            ],
+            "after": [
+              168,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2298,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              25
+            ],
+            "after": [
+              168,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2298,
+            "id": 1,
+            "before": [
+              74,
+              0,
+              155,
+              25
+            ],
+            "after": [
+              168,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -293,7 +711,7 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "017": {
@@ -308,7 +726,66 @@
           3
         ],
         "japanese_hex": "BA C3 9B 3B 33 FA 30 FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FB 9D C3 0D E4 3B 33 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FB 9D C3 0D E4 3B 33 FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "GP를 80점 손에 넣었다!!"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2704,
+            "id": 1,
+            "before": [
+              78,
+              0,
+              147,
+              25
+            ],
+            "after": [
+              160,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2704,
+            "id": 1,
+            "before": [
+              78,
+              0,
+              147,
+              25
+            ],
+            "after": [
+              160,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2704,
+            "id": 1,
+            "before": [
+              78,
+              0,
+              147,
+              25
+            ],
+            "after": [
+              160,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -318,7 +795,7 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "018": {
@@ -333,7 +810,10 @@
           3
         ],
         "japanese_hex": "B0 44 AA 74 9C 4E 58 7B FA 96 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 76 FA 60 58 7B E4 FB 94 88 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 76 FA 60 58 7B E4 FB 94 88 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『피닉스의 꼬리』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -341,7 +821,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "019": {
@@ -356,7 +836,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -364,7 +847,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
@@ -379,7 +862,10 @@
           3
         ],
         "japanese_hex": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『라스트 엘릭서』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -387,7 +873,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "022": {
@@ -402,7 +888,118 @@
           3
         ],
         "japanese_hex": "BA C3 9B FE DE FA 30 FA 72 75 FB 0A 8D 5F AE AE",
-        "patched_hex": "FB 9D C3 0D E4 FE DE FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FB 9D C3 0D E4 FE DE FB D3 E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "GP를 ",
+          "점 손에 넣었다!!"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1839,
+            "id": 1,
+            "before": [
+              85,
+              0,
+              133,
+              25
+            ],
+            "after": [
+              189,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1839,
+            "id": 1,
+            "before": [
+              85,
+              0,
+              133,
+              25
+            ],
+            "after": [
+              189,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1839,
+            "id": 1,
+            "before": [
+              85,
+              0,
+              133,
+              25
+            ],
+            "after": [
+              189,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 8900,
+            "id": 2,
+            "before": [
+              61,
+              0,
+              181,
+              25
+            ],
+            "after": [
+              189,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 8900,
+            "id": 2,
+            "before": [
+              61,
+              0,
+              181,
+              25
+            ],
+            "after": [
+              189,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 8900,
+            "id": 2,
+            "before": [
+              61,
+              0,
+              181,
+              25
+            ],
+            "after": [
+              189,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -414,7 +1011,7 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "023": {
@@ -429,7 +1026,12 @@
           3
         ],
         "japanese_hex": "B0 FE DB 1E 04 8A 6A 9C 2D 60 9E 98 58 AE FE D9 B1",
-        "patched_hex": "FD C8 FE DB 55 52 E4 FB 95 E4 FC 15 58 AE FE D9 FD C9"
+        "patched_hex": "FD C8 FE DB 55 52 E4 FB 95 E4 FC 15 58 AE FE D9 FD C9",
+        "rewrite_runs": [
+          "『",
+          "더블 업 찬스!",
+          "』"
+        ]
       },
       "parts": [
         "",
@@ -441,12 +1043,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
       "japanese": "『{RAINBOW}ダブルアップ挑戦中{WHITE}』",
-      "baseline": "『{RAINBOW}더블 업 도전중{WHITE}』",
+      "baseline": "『{RAINBOW}더블 업 도전 중{WHITE}』",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 25,
@@ -456,7 +1058,12 @@
           3
         ],
         "japanese_hex": "B0 FE DB 1E 04 8A 6A 9C 2D FC 7C FA AE FB 9F FE D9 B1",
-        "patched_hex": "FD C8 FE DB 55 52 E4 FB 95 E4 45 95 FA C4 FE D9 FD C9"
+        "patched_hex": "FD C8 FE DB 55 52 E4 FB 95 E4 45 95 FA C4 FE D9 FD C9",
+        "rewrite_runs": [
+          "『",
+          "더블 업 도전 중",
+          "』"
+        ]
       },
       "parts": [
         "",
@@ -468,7 +1075,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
@@ -483,7 +1090,10 @@
           3
         ],
         "japanese_hex": "B0 1E 04 8A 6A 9C 2D AE AE B1",
-        "patched_hex": "FD C8 55 52 E4 FB 95 AE AE FD C9"
+        "patched_hex": "FD C8 55 52 E4 FB 95 AE AE FD C9",
+        "rewrite_runs": [
+          "『더블 업!!』"
+        ]
       },
       "parts": [
         "",
@@ -491,7 +1101,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "027": {
@@ -506,7 +1116,10 @@
           3
         ],
         "japanese_hex": "B0 7E 58 AE AE B1",
-        "patched_hex": "FD C8 78 FC 75 AE AE FD C9"
+        "patched_hex": "FD C8 78 FC 75 AE AE FD C9",
+        "rewrite_runs": [
+          "『실패!!』"
+        ]
       },
       "parts": [
         "",
@@ -514,7 +1127,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "028": {
@@ -529,7 +1142,10 @@
           3
         ],
         "japanese_hex": "B0 0C 04 6A 9C 2D AE B1",
-        "patched_hex": "FD C8 71 6B E4 FB 95 AE FD C9"
+        "patched_hex": "FD C8 71 6B E4 FB 95 AE FD C9",
+        "rewrite_runs": [
+          "『기브 업!』"
+        ]
       },
       "parts": [
         "",
@@ -537,12 +1153,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "030": {
       "japanese": "「新しい商品も入りましたよ\n 中身はナイショですけど」",
-      "baseline": "「새로운 상품을 넣었다구요\n 내용물은 비밀이지만요」",
+      "baseline": "「새 상품도 들어왔어요\n 내용물은 비밀이지만요」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 30,
@@ -552,7 +1168,11 @@
           3
         ],
         "japanese_hex": "DD FB A8 57 6D FB 10 FB 11 85 FB 0A 89 7D 57 5F 95 E7 3F FB 9F FB 9E 41 72 6C 56 A2 25 59 51 27 DE",
-        "patched_hex": "DD FB 4B 8E FC AE E4 0A FC 85 8B E4 FD 2B 81 79 22 85 E7 3F 6F FB B1 FB 10 8A E4 43 FB 17 6C 9B 5C 85 DE"
+        "patched_hex": "DD FB 4B 8E FC AE E4 0A FC 85 8B E4 FD 2B 81 79 22 85 E7 3F 6F FB B1 FB 10 8A E4 43 FB 17 6C 9B 5C 85 DE",
+        "rewrite_runs": [
+          "「새 상품도 들어왔어요",
+          " 내용물은 비밀이지만요」"
+        ]
       },
       "parts": [
         "",
@@ -562,12 +1182,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "031": {
       "japanese": "「あなたは\n GPを{NUM}点お持ちですね」",
-      "baseline": "「당신은\n GP을 {NUM}점 갖고 있습니다」",
+      "baseline": "「손님은\n GP를 {NUM}점 갖고 계시군요」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 31,
@@ -577,7 +1197,15 @@
           3
         ],
         "japanese_hex": "DD 6B 73 5F 41 E7 3F BA C3 9B FE DE FA 30 71 FA 70 61 25 59 79 DE",
-        "patched_hex": "DD 00 77 8A E7 3F FB 9D C3 8B E4 FE DE FB D3 E4 FC C6 1E E4 91 FC 66 32 79 DE"
+        "patched_hex": "DD 00 77 8A E7 3F FB 9D C3 8B E4 FE DE FB D3 E4 FC C6 1E E4 91 FC 66 32 79 DE",
+        "rewrite_runs": [
+          "「손님은",
+          " GP를 ",
+          "점 갖고 계시군요」"
+        ],
+        "preserve_latin": [
+          "GP"
+        ]
       },
       "parts": [
         "",
@@ -591,12 +1219,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "032": {
       "japanese": "「ここでは、GPを商品と交換することも\n できますが、いかがいたしますか?」\n    する\n    しない",
-      "baseline": "「여기선,GP를 상품으로 교환하는 게\n 가능합니다.하시겠습니까?」\n    한다\n    안한다",
+      "baseline": "「여기서는, GP를 상품으로 교환할 수도\n 있는데, 어떻게 하시겠어요?」\n    한다\n    안 한다",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 32,
@@ -606,7 +1234,69 @@
           3
         ],
         "japanese_hex": "DD 53 53 25 41 3D BA C3 9B FB 10 FB 11 67 FB 13 FB 14 59 8B 53 67 85 E7 3F 25 4D 7D 59 0B 3D 6D 4B 0B 6D 5F 57 7D 59 4B AF DE E7 3F 3F 3F 3F 59 8B E7 3F 3F 3F 3F 57 73 6D",
-        "patched_hex": "DD 82 71 FB 50 3D FB 9D C3 0D E4 0A FC 85 0B 8E E4 FA 24 FC A3 A5 31 E4 1B E7 3F 13 FA 5F FC 8E 32 79 3E A5 B0 1D FC 66 32 27 AF DE E7 3F 3F 3F 3F A6 79 E7 3F 3F 3F 3F 8D A6 79"
+        "patched_hex": "DD 82 71 FB 50 3D FB 9D C3 0D E4 0A FC 85 0B 8E E4 FA 24 FC A3 A5 31 E4 1B E7 3F 13 FA 5F FC 8E 32 79 3E A5 B0 1D FC 66 32 27 AF DE E7 3F 3F 3F 3F A6 79 E7 3F 3F 3F 3F 8D A6 79",
+        "rewrite_runs": [
+          "「여기서는, GP를 상품으로 교환할 수도",
+          " 있는데, 어떻게 하시겠어요?」",
+          "    한다",
+          "    안 한다"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3975,
+            "id": 2,
+            "before": [
+              43,
+              20,
+              227,
+              73
+            ],
+            "after": [
+              235,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3975,
+            "id": 2,
+            "before": [
+              43,
+              20,
+              227,
+              73
+            ],
+            "after": [
+              235,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3975,
+            "id": 2,
+            "before": [
+              43,
+              20,
+              227,
+              73
+            ],
+            "after": [
+              235,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -622,12 +1312,12 @@
       "latin": [
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "033": {
       "japanese": "{FIXED}  ポーション       1GP\n  エーテル       20GP\n  エクスポーション   80GP\n  エーテルターボ   100GP\n  ゴールドチケット  300GP\n  ????????  500GP\n  ???????? 1000GP\n  ???????? 2000GP\n  {FIXED}やっぱり取りかえない",
-      "baseline": "{FIXED}  포션          1GP\n  에텔         20GP\n  엑스포션       80GP\n  에텔터보      100GP\n  골드 티켓     300GP\n  ????????  500GP\n  ???????? 1000GP\n  ???????? 2000GP\n  {FIXED}역시 그만둔다",
+      "baseline": "{FIXED}  포션       1GP\n  에텔       20GP\n  엑스포션   80GP\n  에텔 터보   100GP\n  골드 티켓  300GP\n  ????????  500GP\n  ???????? 1000GP\n  ???????? 2000GP\n  {FIXED}역시 교환하지 않는다",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 33,
@@ -637,7 +1327,29 @@
           3
         ],
         "japanese_hex": "FE E9 3F 3F 31 D0 56 A2 98 3F 3F 3F 3F 3F 3F 3F 34 BA C3 E7 3F 3F 6E D0 64 8A 3F 3F 3F 3F 3F 3F 3F 35 33 BA C3 E7 3F 3F 6E 4E 58 31 D0 56 A2 98 3F 3F 3F 3B 33 BA C3 E7 3F 3F 6E D0 64 8A 5E D0 08 3F 3F 3F 34 33 33 BA C3 E7 3F 3F 12 D0 8A 26 60 50 9C 66 3F 3F 36 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 34 33 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 35 33 33 33 BA C3 E7 3F 3F FE E9 91 9D 2A 89 FB 8F 89 4B 6F 73 6D",
-        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 34 33 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 35 33 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 34 33 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 35 33 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "  포션       1GP",
+          "  에텔       20GP",
+          "  엑스포션   80GP",
+          "  에텔 터보   100GP",
+          "  골드 티켓  300GP",
+          "  ????????  500GP",
+          "  ???????? 1000GP",
+          "  ???????? 2000GP",
+          "  ",
+          "역시 교환하지 않는다"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP"
+        ]
       },
       "parts": [
         "{FIXED}",
@@ -672,12 +1384,12 @@
         "GP",
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "034": {
       "japanese": "{FIXED}  ポーション       1GP\n  エーテル       20GP\n  エクスポーション   80GP\n  エーテルターボ   100GP\n  ゴールドチケット  300GP\n  ????????  500GP\n  ???????? 2000GP\n  {FIXED}やっぱり取りかえない",
-      "baseline": "{FIXED}  포션          1GP\n  에텔         20GP\n  엑스포션       80GP\n  에텔터보      100GP\n  골드 티켓     300GP\n  ????????  500GP\n  ???????? 2000GP\n  {FIXED}역시 그만둔다",
+      "baseline": "{FIXED}  포션       1GP\n  에텔       20GP\n  엑스포션   80GP\n  에텔 터보   100GP\n  골드 티켓  300GP\n  ????????  500GP\n  ???????? 2000GP\n  {FIXED}역시 교환하지 않는다",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 34,
@@ -687,7 +1399,27 @@
           3
         ],
         "japanese_hex": "FE E9 3F 3F 31 D0 56 A2 98 3F 3F 3F 3F 3F 3F 3F 34 BA C3 E7 3F 3F 6E D0 64 8A 3F 3F 3F 3F 3F 3F 3F 35 33 BA C3 E7 3F 3F 6E 4E 58 31 D0 56 A2 98 3F 3F 3F 3B 33 BA C3 E7 3F 3F 6E D0 64 8A 5E D0 08 3F 3F 3F 34 33 33 BA C3 E7 3F 3F 12 D0 8A 26 60 50 9C 66 3F 3F 36 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 35 33 33 33 BA C3 E7 3F 3F FE E9 91 9D 2A 89 FB 8F 89 4B 6F 73 6D",
-        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 35 33 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 35 33 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "  포션       1GP",
+          "  에텔       20GP",
+          "  엑스포션   80GP",
+          "  에텔 터보   100GP",
+          "  골드 티켓  300GP",
+          "  ????????  500GP",
+          "  ???????? 2000GP",
+          "  ",
+          "역시 교환하지 않는다"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP"
+        ]
       },
       "parts": [
         "{FIXED}",
@@ -719,12 +1451,12 @@
         "GP",
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "035": {
       "japanese": "{FIXED}  ポーション       1GP\n  エーテル       20GP\n  エクスポーション   80GP\n  エーテルターボ   100GP\n  ゴールドチケット  300GP\n  ????????  500GP\n  ???????? 1000GP\n  {FIXED}やっぱり取りかえない",
-      "baseline": "{FIXED}  포션          1GP\n  에텔         20GP\n  엑스포션       80GP\n  에텔터보      100GP\n  골드 티켓     300GP\n  ????????  500GP\n  ???????? 1000GP\n  {FIXED}역시 그만둔다",
+      "baseline": "{FIXED}  포션       1GP\n  에텔       20GP\n  엑스포션   80GP\n  에텔 터보   100GP\n  골드 티켓  300GP\n  ????????  500GP\n  ???????? 1000GP\n  {FIXED}역시 교환하지 않는다",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 35,
@@ -734,7 +1466,27 @@
           3
         ],
         "japanese_hex": "FE E9 3F 3F 31 D0 56 A2 98 3F 3F 3F 3F 3F 3F 3F 34 BA C3 E7 3F 3F 6E D0 64 8A 3F 3F 3F 3F 3F 3F 3F 35 33 BA C3 E7 3F 3F 6E 4E 58 31 D0 56 A2 98 3F 3F 3F 3B 33 BA C3 E7 3F 3F 6E D0 64 8A 5E D0 08 3F 3F 3F 34 33 33 BA C3 E7 3F 3F 12 D0 8A 26 60 50 9C 66 3F 3F 36 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 34 33 33 33 BA C3 E7 3F 3F FE E9 91 9D 2A 89 FB 8F 89 4B 6F 73 6D",
-        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 34 33 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 3F 38 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 34 33 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "  포션       1GP",
+          "  에텔       20GP",
+          "  엑스포션   80GP",
+          "  에텔 터보   100GP",
+          "  골드 티켓  300GP",
+          "  ????????  500GP",
+          "  ???????? 1000GP",
+          "  ",
+          "역시 교환하지 않는다"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP"
+        ]
       },
       "parts": [
         "{FIXED}",
@@ -766,12 +1518,12 @@
         "GP",
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036": {
       "japanese": "{FIXED}  ポーション      1GP\n  エーテル      20GP\n  エクスポーション  80GP\n  エーテルターボ  100GP\n  ゴールドチケット 300GP\n  ???????? 500GP\n  {FIXED}やっぱり取りかえない",
-      "baseline": "{FIXED}  포션          1GP\n  에텔         20GP\n  엑스포션       80GP\n  에텔터보      100GP\n  골드 티켓     300GP\n  ????????  500GP\n  {FIXED}역시 그만둔다",
+      "baseline": "{FIXED}  포션      1GP\n  에텔      20GP\n  엑스포션  80GP\n  에텔 터보  100GP\n  골드 티켓 300GP\n  ???????? 500GP\n  {FIXED}역시 교환하지 않는다",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 36,
@@ -781,7 +1533,25 @@
           3
         ],
         "japanese_hex": "FE E9 3F 3F 31 D0 56 A2 98 3F 3F 3F 3F 3F 3F 34 BA C3 E7 3F 3F 6E D0 64 8A 3F 3F 3F 3F 3F 3F 35 33 BA C3 E7 3F 3F 6E 4E 58 31 D0 56 A2 98 3F 3F 3B 33 BA C3 E7 3F 3F 6E D0 64 8A 5E D0 08 3F 3F 34 33 33 BA C3 E7 3F 3F 12 D0 8A 26 60 50 9C 66 3F 36 33 33 BA C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F 38 33 33 BA C3 E7 3F 3F FE E9 91 9D 2A 89 FB 8F 89 4B 6F 73 6D",
-        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F E4 38 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79"
+        "patched_hex": "FE E9 3F 3F 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3F 3F 3F 34 FB 9D C3 E7 3F 3F 6E FC 64 3F 3F 3F 3F 3F 3F 3F 3F 3F 35 33 FB 9D C3 E7 3F 3F FB 96 58 48 FB 58 3F 3F 3F 3F 3F 3F 3F 3B 33 FB 9D C3 E7 3F 3F 6E FC 64 D9 67 3F 3F 3F 3F 3F 3F 34 33 33 FB 9D C3 E7 3F 3F FA 1B 02 E4 07 FC 49 3F 3F 3F 3F 3F 36 33 33 FB 9D C3 E7 3F 3F AF AF AF AF AF AF AF AF 3F E4 38 33 33 FB 9D C3 E7 3F 3F FE E9 FB 9A B0 E4 24 5C FA 78 79",
+        "rewrite_runs": [
+          "  포션      1GP",
+          "  에텔      20GP",
+          "  엑스포션  80GP",
+          "  에텔 터보  100GP",
+          "  골드 티켓 300GP",
+          "  ???????? 500GP",
+          "  ",
+          "역시 교환하지 않는다"
+        ],
+        "preserve_latin": [
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP",
+          "GP"
+        ]
       },
       "parts": [
         "{FIXED}",
@@ -810,7 +1580,7 @@
         "GP",
         "GP"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037": {
@@ -825,7 +1595,1695 @@
           3
         ],
         "japanese_hex": "DD 31 6C 98 66 0B FB BA 89 7D 5B 99 DE",
-        "patched_hex": "DD 48 8F 66 13 E4 69 FB DC FC 8E 32 79 DE"
+        "patched_hex": "DD 48 8F 66 13 E4 69 FB DC FC 8E 32 79 DE",
+        "rewrite_runs": [
+          "「포인트가 부족합니다」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4173,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4173,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4173,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4244,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4244,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4244,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4314,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4314,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4314,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4410,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4410,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4410,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4479,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4479,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4479,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4583,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4583,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4583,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4654,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4654,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4654,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4725,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4725,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4725,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4795,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4795,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4795,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4891,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4891,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4891,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 4960,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4960,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4960,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5046,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5046,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5046,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5117,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5117,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5117,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5188,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5188,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5188,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5259,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5259,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5259,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5356,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5356,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5356,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5425,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5425,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5425,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5526,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5526,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5526,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5619,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5619,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5619,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5690,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5690,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5690,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5761,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5761,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5761,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5832,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5832,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5832,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5929,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5929,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5929,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5998,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5998,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5998,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6099,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6099,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6099,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6185,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6185,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6185,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6256,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6256,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6256,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6327,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6327,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6327,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6398,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6398,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6398,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6496,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6496,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6496,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6566,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6566,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6566,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6667,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6667,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6667,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6768,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6768,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6768,
+            "id": 2,
+            "before": [
+              80,
+              20,
+              144,
+              25
+            ],
+            "after": [
+              147,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -833,12 +3291,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "038": {
       "japanese": "「バラしちゃうけど\n これ、マテリアなのよ\n けど、あなたいっぱいで\n 持てないわよ」",
-      "baseline": "「알려주면 안되지만\n 이거,마테리아에요\n 하지만 당신,가득 갖고 \n 있어서 가질 수 없어요」",
+      "baseline": "「비밀을 알려 드리자면\n 이거, 마테리아거든요\n 그런데, 이미 가득 갖고 계셔서\n 더는 지니실 수 없어요」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 38,
@@ -848,7 +3306,219 @@
           3
         ],
         "japanese_hex": "DD 00 86 57 61 9F 69 51 27 E7 3F 53 8D 3D 7C 64 88 6A 73 7B 95 E7 3F 51 27 3D 6B 73 5F 6D 9D 2A 6D 25 E7 3F FA 70 65 73 6D 97 95 DE",
-        "patched_hex": "DD E1 70 9A 59 E4 8D 47 9B 5C E7 3F 6C 18 3D 5A A3 88 7A 6E 85 E7 3F A5 9B 5C E4 00 77 3D 13 FA 7E E4 FC C6 1E E4 E7 3F 91 09 54 E4 13 FC 0B E4 BB E4 30 09 85 DE"
+        "patched_hex": "DD E1 70 9A 59 E4 8D 47 9B 5C E7 3F 6C 18 3D 5A A3 88 7A 6E 85 E7 3F A5 9B 5C E4 00 77 3D 13 FA 7E E4 FC C6 1E E4 E7 3F 91 09 54 E4 13 FC 0B E4 BB E4 30 09 85 DE",
+        "rewrite_runs": [
+          "「비밀을 알려 드리자면",
+          " 이거, 마테리아거든요",
+          " 그런데, 이미 가득 갖고 계셔서",
+          " 더는 지니실 수 없어요」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5506,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              167,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5506,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              167,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5506,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              167,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6079,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6079,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6079,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6647,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6647,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6647,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6748,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6748,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6748,
+            "id": 2,
+            "before": [
+              78,
+              0,
+              147,
+              73
+            ],
+            "after": [
+              197,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -862,7 +3532,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "039": {
@@ -877,7 +3547,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 6E FC 64 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『에텔』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -885,7 +3558,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "040": {
@@ -900,7 +3573,10 @@
           3
         ],
         "japanese_hex": "B0 6E 4E 58 31 D0 56 A2 98 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 FB 96 58 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 FB 96 58 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『엑스포션』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -908,7 +3584,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "041": {
@@ -923,7 +3599,10 @@
           3
         ],
         "japanese_hex": "B0 12 D0 8A 26 60 50 9C 66 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 FA 1B 02 E4 07 FC 49 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 FA 1B 02 E4 07 FC 49 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『골드 티켓』을 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -931,12 +3610,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "042": {
       "japanese": "『ギルアップ』のマテリアを手にいれた!!",
-      "baseline": "『길 업』마테리아를 손에 넣었다!!",
+      "baseline": "『GIL 증가』 마테리아를 손에 넣었다!!",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 42,
@@ -946,7 +3625,114 @@
           3
         ],
         "japanese_hex": "B0 0C 8A 6A 9C 2D B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 FA 31 E4 FB 95 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 FA 31 E4 FB 95 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『GIL 증가』 마테리아를 손에 넣었다!!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 6059,
+            "id": 2,
+            "before": [
+              38,
+              20,
+              228,
+              25
+            ],
+            "after": [
+              297,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6059,
+            "id": 2,
+            "before": [
+              38,
+              20,
+              228,
+              25
+            ],
+            "after": [
+              297,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6059,
+            "id": 2,
+            "before": [
+              38,
+              20,
+              228,
+              25
+            ],
+            "after": [
+              297,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6627,
+            "id": 2,
+            "before": [
+              38,
+              20,
+              228,
+              25
+            ],
+            "after": [
+              297,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6627,
+            "id": 2,
+            "before": [
+              38,
+              20,
+              228,
+              25
+            ],
+            "after": [
+              297,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6627,
+            "id": 2,
+            "before": [
+              38,
+              20,
+              228,
+              25
+            ],
+            "after": [
+              297,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -954,7 +3740,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "043": {
@@ -969,7 +3755,165 @@
           3
         ],
         "japanese_hex": "B0 4A 86 04 7B FA CB B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 A0 A8 69 7B E4 FB 9C B2 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 A0 A8 69 7B E4 FB 9C B2 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『카라부의 열매』를 손에 넣었다!!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4940,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 4940,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4940,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 5405,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 5405,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 5405,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6546,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6546,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6546,
+            "id": 2,
+            "before": [
+              62,
+              20,
+              179,
+              25
+            ],
+            "after": [
+              206,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "",
@@ -977,12 +3921,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "045": {
       "japanese": "『エーテルターボ』を手にいれた!!",
-      "baseline": "『에텔터보』를 손에 넣었다!!",
+      "baseline": "『에텔 터보』를 손에 넣었다!!",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 45,
@@ -992,7 +3936,10 @@
           3
         ],
         "japanese_hex": "B0 6E D0 64 8A 5E D0 08 B1 9B FA 72 75 6D 8D 5F AE AE",
-        "patched_hex": "FD C8 6E FC 64 D9 67 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE"
+        "patched_hex": "FD C8 6E FC 64 D9 67 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "rewrite_runs": [
+          "『에텔 터보』를 손에 넣었다!!"
+        ]
       },
       "parts": [
         "",
@@ -1000,12 +3947,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "046": {
       "japanese": "「『ゴールドチケット』はすでに\n お持ちのようですが…」",
-      "baseline": "「『골드 티켓』은 이미\n 갖고 계십니다만…」",
+      "baseline": "「『골드 티켓』은 이미\n 갖고 계신 것 같은데요…」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 46,
@@ -1015,7 +3962,11 @@
           3
         ],
         "japanese_hex": "DD B0 12 D0 8A 26 60 50 9C 66 B1 41 59 25 75 E7 3F 71 FA 70 61 7B 95 69 25 59 0B D2 DE",
-        "patched_hex": "DD FD C8 FA 1B 02 E4 07 FC 49 FD C9 8A E4 6C 62 E7 3F FC C6 1E E4 FA 17 FB 74 32 79 5C D2 DE"
+        "patched_hex": "DD FD C8 FA 1B 02 E4 07 FC 49 FD C9 8A E4 6C 62 E7 3F FC C6 1E E4 FA 17 FB 74 32 79 5C D2 DE",
+        "rewrite_runs": [
+          "「『골드 티켓』은 이미",
+          " 갖고 계신 것 같은데요…」"
+        ]
       },
       "parts": [
         "",
@@ -1025,12 +3976,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "049": {
       "japanese": "「もう、ちょっと……\n {NEW}\n あっ!\n {NEW}\n だめだった…」",
-      "baseline": "「조오금만,더……\n {NEW}\n 앗!\n {NEW}\n 실패했다…」",
+      "baseline": "「조금만, 더……\n {NEW}\n 앗!\n {NEW}\n 안 됐네…」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 49,
@@ -1040,7 +3991,14 @@
           3
         ],
         "japanese_hex": "DD 85 69 3D 61 A3 9D 67 D2 D2 E7 3F E8 3F 6B 9D AE E7 3F E8 3F 1F 83 1F 9D 5F D2 DE",
-        "patched_hex": "DD C4 83 25 5C 3D 55 D2 D2 E7 3F E8 3F FB 84 AE E7 3F E8 3F 78 FC 75 0E 79 D2 DE"
+        "patched_hex": "DD C4 83 25 5C 3D 55 D2 D2 E7 3F E8 3F FB 84 AE E7 3F E8 3F 78 FC 75 0E 79 D2 DE",
+        "rewrite_runs": [
+          "「조금만, 더……",
+          " ",
+          " 앗!",
+          " ",
+          " 안 됐네…」"
+        ]
       },
       "parts": [
         "",
@@ -1056,12 +4014,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "050": {
       "japanese": "「もう、ちょっと……」\n{NEW}\n「あっ!」\n{NEW}\n「やった!!!」",
-      "baseline": "「조오금만,더……」\n {NEW}\n「앗!」\n {NEW}\n「해냈어!!」",
+      "baseline": "「조금만, 더……」\n{NEW}\n「앗!」\n{NEW}\n「해냈다!!!」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 50,
@@ -1071,7 +4029,14 @@
           3
         ],
         "japanese_hex": "DD 85 69 3D 61 A3 9D 67 D2 D2 DE E7 E8 DD 6B 9D AE DE E7 E8 DD 91 9D 5F AE AE AE DE",
-        "patched_hex": "DD C4 83 25 5C 3D 55 D2 D2 DE E7 3F E8 DD FB 84 AE DE E7 3F E8 DD 01 FD 26 09 AE AE DE"
+        "patched_hex": "DD C4 83 25 5C 3D 55 D2 D2 DE E7 3F E8 DD FB 84 AE DE E7 3F E8 DD 01 FD 26 09 AE AE DE",
+        "rewrite_runs": [
+          "「조금만, 더……」",
+          "",
+          "「앗!」",
+          "",
+          "「해냈다!!!」"
+        ]
       },
       "parts": [
         "",
@@ -1087,7 +4052,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "051": {
@@ -1102,7 +4067,11 @@
           3
         ],
         "japanese_hex": "DD FA 58 FC 7A 0B 53 99 73 99 73 9D 65 85 E7 3F 91 83 87 8D 73 6D FE 0C 9D 65 D2 DE",
-        "patched_hex": "DD 72 FA 17 13 E4 6C 51 E4 FD 12 6C E4 47 09 45 E7 3F 24 5C FA 79 E4 BB E4 30 31 E4 28 C2 D2 DE"
+        "patched_hex": "DD 72 FA 17 13 E4 6C 51 E4 FD 12 6C E4 47 09 45 E7 3F 24 5C FA 79 E4 BB E4 30 31 E4 28 C2 D2 DE",
+        "rewrite_runs": [
+          "「세계가 이런 꼴이 되어도",
+          " 그만둘 수 없는 나란…」"
+        ]
       },
       "parts": [
         "",
@@ -1112,12 +4081,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "052": {
       "japanese": "「もう、こうなったら\n ここで、遊びまくって\n お金使いきってやるんだから!」",
-      "baseline": "「이제,이렇게 되었으니\n 여기서 마구 놀아서\n 돈 다 써주겠어!」",
+      "baseline": "「이왕, 이렇게 된 거\n 여기서, 실컷 놀고\n 돈을 다 써 버릴 거야!」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 52,
@@ -1127,7 +4096,12 @@
           3
         ],
         "japanese_hex": "DD 85 69 3D 53 69 73 9D 5F 87 E7 3F 53 53 25 3D FD 35 03 7D 4F 9D 65 E7 3F 71 FA 99 FA 21 6D 4D 9D 65 91 8B 99 1F 4B 87 AE DE",
-        "patched_hex": "DD 6C 56 3D 6C 53 1B E4 47 81 0B 32 E7 3F 82 71 54 E4 5A 22 E4 FA 54 7A 54 E7 3F BE E4 79 E4 FB 78 9A 1D 09 AE DE"
+        "patched_hex": "DD 6C 56 3D 6C 53 1B E4 47 81 0B 32 E7 3F 82 71 54 E4 5A 22 E4 FA 54 7A 54 E7 3F BE E4 79 E4 FB 78 9A 1D 09 AE DE",
+        "rewrite_runs": [
+          "「이왕, 이렇게 된 거",
+          " 여기서, 실컷 놀고",
+          " 돈을 다 써 버릴 거야!」"
+        ]
       },
       "parts": [
         "",
@@ -1139,12 +4113,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "053": {
       "japanese": "「いま、チョット\n 話しかけないでもらえます」",
-      "baseline": "「지금,쪼오금\n 말 걸지 말아주세요」",
+      "baseline": "「지금은, 좀\n 말 걸지 말아 주세요」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 53,
@@ -1154,7 +4128,11 @@
           3
         ],
         "japanese_hex": "DD 6D 7D 3D 60 A2 9C 66 E7 3F FC 9B 57 4B 51 73 6D 25 85 87 6F 7D 59 DE",
-        "patched_hex": "DD 9B 25 3D FD 98 83 25 E7 3F 26 E4 1A 9B E4 26 7A 9A 72 85 DE"
+        "patched_hex": "DD 9B 25 3D FD 98 83 25 E7 3F 26 E4 1A 9B E4 26 7A 9A 72 85 DE",
+        "rewrite_runs": [
+          "「지금은, 좀",
+          " 말 걸지 말아 주세요」"
+        ]
       },
       "parts": [
         "",
@@ -1164,12 +4142,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "054": {
       "japanese": "「ここって\n ほ〜んと金がかかるね」",
-      "baseline": "「여기는 정〜말\n 돈이 많이 들어가네」",
+      "baseline": "「여기는\n 정~말 돈이 많이 드네」",
       "seed": {
         "field": "GAMES_1.DAT",
         "string_id": 54,
@@ -1179,7 +4157,11 @@
           3
         ],
         "japanese_hex": "DD 53 53 9D 65 E7 3F 49 D1 99 67 FA 99 0B 4B 4B 8B 79 DE",
-        "patched_hex": "DD 82 71 31 E4 96 D1 26 E7 3F BE 6C E4 FA C3 6C E4 4B 09 13 AA DE"
+        "patched_hex": "DD 82 71 31 E4 96 D1 26 E7 3F BE 6C E4 FA C3 6C E4 4B 09 13 AA DE",
+        "rewrite_runs": [
+          "「여기는",
+          " 정~말 돈이 많이 드네」"
+        ]
       },
       "parts": [
         "",
@@ -1189,8 +4171,725 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "005-D1": {
+      "japanese": "『アームレスリング\n メガずもう   』\n1プレイ 100ギル",
+      "baseline": "『팔씨름\n 메가 스모   』\n1플레이 100길",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 5,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 6A D0 80 8C 58 88 98 0E E7 3F 82 0A 19 85 69 3F 3F 3F B1 E7 34 2D 8C 6C 3F 34 33 33 0C 8A",
+        "patched_hex": "FD C8 FC BB FA 0F FA B3 71 E7 3F 5D 13 E4 FC 74 FB 7E FA BA 3F FD C9 E7 34 7D DC 6C 3F 34 33 33 FA 31",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『팔씨름",
+          " 메가 스모   』",
+          "1플레이 100길"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D2": {
+      "japanese": "『アームレスリング\n メガずもう   』\n1プレイ 100ギル",
+      "baseline": "『팔씨름\n 메가 스모   』\n1플레이 100길",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 5,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 6A D0 80 8C 58 88 98 0E E7 3F 82 0A 19 85 69 3F 3F 3F B1 E7 34 2D 8C 6C 3F 34 33 33 0C 8A",
+        "patched_hex": "FD C8 FC BB FA 0F FA B3 71 E7 3F 5D 13 E4 FC 74 FB 7E FA BA 3F FD C9 E7 34 7D DC 6C 3F 34 33 33 FA 31",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『팔씨름",
+          " 메가 스모   』",
+          "1플레이 100길"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "005-D3": {
+      "japanese": "『アームレスリング\n メガずもう   』\n1プレイ 100ギル",
+      "baseline": "『팔씨름\n 메가 스모   』\n1플레이 100길",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 5,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 6A D0 80 8C 58 88 98 0E E7 3F 82 0A 19 85 69 3F 3F 3F B1 E7 34 2D 8C 6C 3F 34 33 33 0C 8A",
+        "patched_hex": "FD C8 FC BB FA 0F FA B3 71 E7 3F 5D 13 E4 FC 74 FB 7E FA BA 3F FD C9 E7 34 7D DC 6C 3F 34 33 33 FA 31",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『팔씨름",
+          " 메가 스모   』",
+          "1플레이 100길"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D1": {
+      "japanese": "『バスケットゲーム』\n1プレイ 200ギル{NEW}\n〇ボタンを押している間だけ\n力をため〇ボタンをはなすと\nシュートをうちます",
+      "baseline": "『농구 게임』\n1플레이 200길{NEW}\n〇버튼을 누르는 동안만\n힘을 모으고 〇버튼을 놓으면\n슛을 쏩니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n〇",
+        null,
+        "\n",
+        null,
+        "〇",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 21,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 00 58 50 9C 66 10 D0 80 B1 E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 F6 08 5E 98 9B FC 72 57 65 6D 8B FB 1D 1F 51 E7 FA C5 9B 5F 83 F6 08 5E 98 9B 41 73 59 67 E7 56 A0 D0 66 9B 69 61 7D 59",
+        "patched_hex": "FD C8 FA 56 22 E4 1B FB C1 FD C9 E7 34 7D DC 6C 3F 35 33 33 FA 31 E8 F6 40 FC 6D 8B E4 FA 58 97 1E E4 91 31 E4 5C FD AC E7 FC BB 8B E4 5E 7A E4 F6 8B E4 FA 8D 59 E7 FA 87 8B E4 FE 88 32 79",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『농구 게임』",
+          "1플레이 200길",
+          "버튼을 누르는 동안만",
+          "힘을 모으고 ",
+          "버튼을 놓으면",
+          "슛을 쏩니다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 8799,
+            "id": 1,
+            "before": [
+              68,
+              0,
+              167,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D2": {
+      "japanese": "『バスケットゲーム』\n1プレイ 200ギル{NEW}\n〇ボタンを押している間だけ\n力をため〇ボタンをはなすと\nシュートをうちます",
+      "baseline": "『농구 게임』\n1플레이 200길{NEW}\n〇버튼을 누르는 동안만\n힘을 모으고 〇버튼을 놓으면\n슛을 쏩니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n〇",
+        null,
+        "\n",
+        null,
+        "〇",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 21,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 00 58 50 9C 66 10 D0 80 B1 E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 F6 08 5E 98 9B FC 72 57 65 6D 8B FB 1D 1F 51 E7 FA C5 9B 5F 83 F6 08 5E 98 9B 41 73 59 67 E7 56 A0 D0 66 9B 69 61 7D 59",
+        "patched_hex": "FD C8 FA 56 22 E4 1B FB C1 FD C9 E7 34 7D DC 6C 3F 35 33 33 FA 31 E8 F6 40 FC 6D 8B E4 FA 58 97 1E E4 91 31 E4 5C FD AC E7 FC BB 8B E4 5E 7A E4 F6 8B E4 FA 8D 59 E7 FA 87 8B E4 FE 88 32 79",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『농구 게임』",
+          "1플레이 200길",
+          "버튼을 누르는 동안만",
+          "힘을 모으고 ",
+          "버튼을 놓으면",
+          "슛을 쏩니다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 8799,
+            "id": 1,
+            "before": [
+              68,
+              0,
+              167,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "021-D3": {
+      "japanese": "『バスケットゲーム』\n1プレイ 200ギル{NEW}\n〇ボタンを押している間だけ\n力をため〇ボタンをはなすと\nシュートをうちます",
+      "baseline": "『농구 게임』\n1플레이 200길{NEW}\n〇버튼을 누르는 동안만\n힘을 모으고 〇버튼을 놓으면\n슛을 쏩니다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n〇",
+        null,
+        "\n",
+        null,
+        "〇",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 21,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 00 58 50 9C 66 10 D0 80 B1 E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 F6 08 5E 98 9B FC 72 57 65 6D 8B FB 1D 1F 51 E7 FA C5 9B 5F 83 F6 08 5E 98 9B 41 73 59 67 E7 56 A0 D0 66 9B 69 61 7D 59",
+        "patched_hex": "FD C8 FA 56 22 E4 1B FB C1 FD C9 E7 34 7D DC 6C 3F 35 33 33 FA 31 E8 F6 40 FC 6D 8B E4 FA 58 97 1E E4 91 31 E4 5C FD AC E7 FC BB 8B E4 5E 7A E4 F6 8B E4 FA 8D 59 E7 FA 87 8B E4 FE 88 32 79",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『농구 게임』",
+          "1플레이 200길",
+          "버튼을 누르는 동안만",
+          "힘을 모으고 ",
+          "버튼을 놓으면",
+          "슛을 쏩니다"
+        ],
+        "window_sizes": [
+          {
+            "offset": 8799,
+            "id": 1,
+            "before": [
+              68,
+              0,
+              167,
+              57
+            ],
+            "after": [
+              177,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D1": {
+      "japanese": "『現在獲得のGPを倍に出来ます\n 失敗すると1点になります』{NEW}\n『成功するとダブルアップ後も\n ゲームを続けることが出来ます。\n ダブルアップに挑戦しますか?』{NEW}\n    ああ\n    やめとく",
+      "baseline": "『획득한 GP를 두 배로 늘릴 수 있습니다\n 실패하면 1점이 됩니다』{NEW}\n『성공하면 더블 업 후에도\n 게임을 계속할 수 있습니다.\n 더블 업에 도전하시겠습니까?』{NEW}\n    그래\n    그만둔다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP"
+      ],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 24,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 FC 34 FD 72 FB DB FB DC 7B BA C3 9B FB 8C 75 FA 6F FC 87 7D 59 E7 3F FC 60 FC 61 59 8B 67 34 FA 30 75 73 89 7D 59 B1 E8 B0 FB E1 FD C0 59 8B 67 1E 04 8A 6A 9C 2D FA 88 85 E7 3F 10 D0 80 9B FA 90 51 8B 53 67 0B FA 6F FC 87 7D 59 3E E7 3F 1E 04 8A 6A 9C 2D 75 FC 7C FA AE 57 7D 59 4B AF B1 E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 91 83 67 4F",
+        "patched_hex": "FD C8 FC 9B FB CE E4 FC A7 FA 7E 7B E4 FB 9D C3 0D E4 E7 3F FE AC FB D2 8E E4 04 E4 BB E4 91 FC 66 32 79 E7 3F 78 FC 75 A5 59 E4 34 FB D3 6C E4 FC CE 32 79 FD C9 E8 FD C8 FA 11 FA 1E A5 59 E4 55 52 E4 FB 95 E4 FC A9 6E 45 E7 3F 1B FB C1 8B E4 FA 17 74 04 E4 BB E4 91 FC 66 32 79 3E E7 3F 55 52 E4 FB 95 6E E4 45 95 FC 8E 32 27 AF E4 FD C9 E8 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 24 5C FA 78 79",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『획득한 GP를 두 배로 늘릴 수 있습니다",
+          " 실패하면 1점이 됩니다』",
+          "『성공하면 더블 업 후에도",
+          " 게임을 계속할 수 있습니다.",
+          " 더블 업에 도전하시겠습니까?』",
+          "    그래",
+          "    그만둔다"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2948,
+            "id": 1,
+            "before": [
+              53,
+              0,
+              197,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3260,
+            "id": 1,
+            "before": [
+              53,
+              0,
+              197,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D2": {
+      "japanese": "『現在獲得のGPを倍に出来ます\n 失敗すると1点になります』{NEW}\n『成功するとダブルアップ後も\n ゲームを続けることが出来ます。\n ダブルアップに挑戦しますか?』{NEW}\n    ああ\n    やめとく",
+      "baseline": "『획득한 GP를 두 배로 늘릴 수 있습니다\n 실패하면 1점이 됩니다』{NEW}\n『성공하면 더블 업 후에도\n 게임을 계속할 수 있습니다.\n 더블 업에 도전하시겠습니까?』{NEW}\n    그래\n    그만둔다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP"
+      ],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 24,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 FC 34 FD 72 FB DB FB DC 7B BA C3 9B FB 8C 75 FA 6F FC 87 7D 59 E7 3F FC 60 FC 61 59 8B 67 34 FA 30 75 73 89 7D 59 B1 E8 B0 FB E1 FD C0 59 8B 67 1E 04 8A 6A 9C 2D FA 88 85 E7 3F 10 D0 80 9B FA 90 51 8B 53 67 0B FA 6F FC 87 7D 59 3E E7 3F 1E 04 8A 6A 9C 2D 75 FC 7C FA AE 57 7D 59 4B AF B1 E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 91 83 67 4F",
+        "patched_hex": "FD C8 FC 9B FB CE E4 FC A7 FA 7E 7B E4 FB 9D C3 0D E4 E7 3F FE AC FB D2 8E E4 04 E4 BB E4 91 FC 66 32 79 E7 3F 78 FC 75 A5 59 E4 34 FB D3 6C E4 FC CE 32 79 FD C9 E8 FD C8 FA 11 FA 1E A5 59 E4 55 52 E4 FB 95 E4 FC A9 6E 45 E7 3F 1B FB C1 8B E4 FA 17 74 04 E4 BB E4 91 FC 66 32 79 3E E7 3F 55 52 E4 FB 95 6E E4 45 95 FC 8E 32 27 AF E4 FD C9 E8 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 24 5C FA 78 79",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『획득한 GP를 두 배로 늘릴 수 있습니다",
+          " 실패하면 1점이 됩니다』",
+          "『성공하면 더블 업 후에도",
+          " 게임을 계속할 수 있습니다.",
+          " 더블 업에 도전하시겠습니까?』",
+          "    그래",
+          "    그만둔다"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2948,
+            "id": 1,
+            "before": [
+              53,
+              0,
+              197,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3260,
+            "id": 1,
+            "before": [
+              53,
+              0,
+              197,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "024-D3": {
+      "japanese": "『現在獲得のGPを倍に出来ます\n 失敗すると1点になります』{NEW}\n『成功するとダブルアップ後も\n ゲームを続けることが出来ます。\n ダブルアップに挑戦しますか?』{NEW}\n    ああ\n    やめとく",
+      "baseline": "『획득한 GP를 두 배로 늘릴 수 있습니다\n 실패하면 1점이 됩니다』{NEW}\n『성공하면 더블 업 후에도\n 게임을 계속할 수 있습니다.\n 더블 업에 도전하시겠습니까?』{NEW}\n    그래\n    그만둔다",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "GP"
+      ],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 24,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 FC 34 FD 72 FB DB FB DC 7B BA C3 9B FB 8C 75 FA 6F FC 87 7D 59 E7 3F FC 60 FC 61 59 8B 67 34 FA 30 75 73 89 7D 59 B1 E8 B0 FB E1 FD C0 59 8B 67 1E 04 8A 6A 9C 2D FA 88 85 E7 3F 10 D0 80 9B FA 90 51 8B 53 67 0B FA 6F FC 87 7D 59 3E E7 3F 1E 04 8A 6A 9C 2D 75 FC 7C FA AE 57 7D 59 4B AF B1 E8 3F 3F 3F 3F 6B 6B E7 3F 3F 3F 3F 91 83 67 4F",
+        "patched_hex": "FD C8 FC 9B FB CE E4 FC A7 FA 7E 7B E4 FB 9D C3 0D E4 E7 3F FE AC FB D2 8E E4 04 E4 BB E4 91 FC 66 32 79 E7 3F 78 FC 75 A5 59 E4 34 FB D3 6C E4 FC CE 32 79 FD C9 E8 FD C8 FA 11 FA 1E A5 59 E4 55 52 E4 FB 95 E4 FC A9 6E 45 E7 3F 1B FB C1 8B E4 FA 17 74 04 E4 BB E4 91 FC 66 32 79 3E E7 3F 55 52 E4 FB 95 6E E4 45 95 FC 8E 32 27 AF E4 FD C9 E8 3F 3F 3F 3F 7A 7A E7 3F 3F 3F 3F 24 5C FA 78 79",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『획득한 GP를 두 배로 늘릴 수 있습니다",
+          " 실패하면 1점이 됩니다』",
+          "『성공하면 더블 업 후에도",
+          " 게임을 계속할 수 있습니다.",
+          " 더블 업에 도전하시겠습니까?』",
+          "    그래",
+          "    그만둔다"
+        ],
+        "preserve_latin": [
+          "GP"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2948,
+            "id": 1,
+            "before": [
+              53,
+              0,
+              197,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 3260,
+            "id": 1,
+            "before": [
+              53,
+              0,
+              197,
+              57
+            ],
+            "after": [
+              235,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "044-D1": {
+      "japanese": "『経験値アップ』のマテリアを手にいれた!!",
+      "baseline": "『경험치 증가』 마테리아를 손에 넣었다!!",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 44,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "B0 FB D7 FB D8 FB D9 6A 9C 2D B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE AE",
+        "patched_hex": "FD C8 FA 15 FC 96 9E E4 FB 95 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『경험치 증가』 마테리아를 손에 넣었다!!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5486,
+            "id": 2,
+            "before": [
+              29,
+              20,
+              245,
+              25
+            ],
+            "after": [
+              247,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 6728,
+            "id": 2,
+            "before": [
+              29,
+              20,
+              245,
+              25
+            ],
+            "after": [
+              247,
+              25
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "044-D2": {
+      "japanese": "『経験値アップ』のマテリアを手にいれた!!",
+      "baseline": "『경험치 증가』 마테리아를 손에 넣었다!!",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 44,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "B0 FB D7 FB D8 FB D9 6A 9C 2D B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE AE",
+        "patched_hex": "FD C8 FA 15 FC 96 9E E4 FB 95 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『경험치 증가』 마테리아를 손에 넣었다!!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5486,
+            "id": 2,
+            "before": [
+              29,
+              20,
+              245,
+              25
+            ],
+            "after": [
+              247,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 6728,
+            "id": 2,
+            "before": [
+              29,
+              20,
+              245,
+              25
+            ],
+            "after": [
+              247,
+              25
+            ],
+            "discs": [
+              2
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "044-D3": {
+      "japanese": "『経験値アップ』のマテリアを手にいれた!!",
+      "baseline": "『경험치 증가』 마테리아를 손에 넣었다!!",
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "GAMES_1.DAT",
+        "string_id": 44,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "B0 FB D7 FB D8 FB D9 6A 9C 2D B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE AE",
+        "patched_hex": "FD C8 FA 15 FC 96 9E E4 FB 95 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE AE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "『경험치 증가』 마테리아를 손에 넣었다!!"
+        ],
+        "window_sizes": [
+          {
+            "offset": 5486,
+            "id": 2,
+            "before": [
+              29,
+              20,
+              245,
+              25
+            ],
+            "after": [
+              247,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 6728,
+            "id": 2,
+            "before": [
+              29,
+              20,
+              245,
+              25
+            ],
+            "after": [
+              247,
+              25
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

@@ -4,7 +4,13 @@
   "rows": {
     "000": {
       "japanese": "{CLOUD}\n「どこの誰だか知らないが……」",
-      "baseline": "{CLOUD}\n「누군지는\n 모르겠지만……」",
+      "baseline": "{CLOUD}\n「네가 누군지 모르겠지만……」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -16,20 +22,13 @@
         "japanese_hex": "EA E7 DD 27 53 7B FB 94 1F 4B FC 85 87 73 6D 0B D2 D2 DE",
         "patched_hex": "EA E7 DD 09 FA 97 7B E4 FA 58 22 8F 9B 31 E7 3F 5E 97 1D 9B 5C D2 D2 DE",
         "rewrite_runs": [
-          "「누군지는",
-          " 모르겠지만……」"
-        ]
+          "「네가 누군지 모르겠지만……」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{CLOUD}\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "007": {
       "japanese": "「レノさん!\n やっちまいますか?」",
@@ -91,7 +90,7 @@
     },
     "010": {
       "japanese": "{AERITH}\n「ここで戦ってほしくない!\n お花、ふまないでほしいの!」",
-      "baseline": "{AERITH}\n「여기선 싸우면 안 돼!\n 꽃, 밟지 마!」",
+      "baseline": "{AERITH}\n「여기서 싸우지는 말아 줘!\n 꽃은 밟으면 안 돼!」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -110,8 +109,8 @@
           ]
         },
         "rewrite_runs": [
-          "「여기선 싸우면 안 돼!",
-          " 꽃, 밟지 마!」"
+          "「여기서 싸우지는 말아 줘!",
+          " 꽃은 밟으면 안 돼!」"
         ]
       },
       "parts": [
@@ -127,7 +126,7 @@
     },
     "012": {
       "japanese": "{AERITH}\n「出口、奥にあるから」",
-      "baseline": "{AERITH}\n「안쪽에 출구가 있어」",
+      "baseline": "{AERITH}\n「안쪽에 출구가 있으니까」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -139,7 +138,7 @@
         "japanese_hex": "ED E7 DD FA 6F FC 39 3D FB 36 75 6B 8B 4B 87 DE",
         "patched_hex": "ED E7 DD 8D FC 12 6E E4 FC 30 22 13 E4 91 0B 32 27 DE",
         "rewrite_runs": [
-          "「안쪽에 출구가 있어」"
+          "「안쪽에 출구가 있으니까」"
         ]
       },
       "parts": [
@@ -168,6 +167,59 @@
           "레노",
           "「봤어?",
           " 저 녀석 눈 말이야」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 1774,
+            "id": 1,
+            "before": [
+              100,
+              30,
+              133,
+              57
+            ],
+            "after": [
+              135,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 1774,
+            "id": 1,
+            "before": [
+              100,
+              30,
+              133,
+              57
+            ],
+            "after": [
+              135,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1774,
+            "id": 1,
+            "before": [
+              100,
+              30,
+              133,
+              57
+            ],
+            "after": [
+              135,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -225,7 +277,7 @@
     },
     "015": {
       "japanese": "レノ\n「ま、いいか。\n さ、お仕事お仕事、と」",
-      "baseline": "레노\n「뭐, 됐나.\n 자, 일하자고」",
+      "baseline": "레노\n「뭐, 됐어.\n 자, 일하자, 일하자」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -238,8 +290,8 @@
         "patched_hex": "",
         "rewrite_runs": [
           "레노",
-          "「뭐, 됐나.",
-          " 자, 일하자고」"
+          "「뭐, 됐어.",
+          " 자, 일하자, 일하자」"
         ]
       },
       "parts": [
@@ -257,7 +309,7 @@
     },
     "017": {
       "japanese": "「ヒーちゃんたちねえ\n ここのお花ねえ\n おせわしてんの」",
-      "baseline": "「우리 있잖아,\n 여기 있는 꽃들을\n 돌보고 있어」",
+      "baseline": "「우리 있잖아,\n 여기 있는 꽃을\n 돌보고 있어」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -270,7 +322,7 @@
         "patched_hex": "DD 68 88 4B E4 91 FB C8 7A 3D E7 3F 82 71 7B E4 FA 1A FA 63 4B 8B E7 3F 67 FB 49 FC 7A 9A 1E E4 91 09 DE",
         "rewrite_runs": [
           "「우리 있잖아,",
-          " 여기 있는 꽃들을",
+          " 여기 있는 꽃을",
           " 돌보고 있어」"
         ]
       },
@@ -289,7 +341,7 @@
     },
     "018": {
       "japanese": "「……ダメ?」\n   ぜんぜんかまわない\n   ダメ!",
-      "baseline": "「……안 돼?」\n   그래도 괜찮아\n   안 돼!",
+      "baseline": "「……안 돼?」\n   아무 문제 없어\n   안 돼!",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -302,7 +354,7 @@
         "patched_hex": "DD D2 D2 8D E4 FC 7E AF DE E7 3F 3F 3F 95 FC 9A E4 0A 21 30 09 E7 3F 3F 3F 8D FC 7E AE",
         "rewrite_runs": [
           "「……안 돼?」",
-          "   그래도 괜찮아",
+          "   아무 문제 없어",
           "   안 돼!"
         ]
       },
@@ -373,7 +425,7 @@
     },
     "028": {
       "japanese": "「あれっ?\n おねえちゃんは?」",
-      "baseline": "「어라?\n 언니는 어디에?」",
+      "baseline": "「어라?\n 언니는 어디 갔지?」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "discs": [
@@ -386,7 +438,60 @@
         "patched_hex": "",
         "rewrite_runs": [
           "「어라?",
-          " 언니는 어디에?」"
+          " 언니는 어디 갔지?」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2216,
+            "id": 1,
+            "before": [
+              120,
+              20,
+              124,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 2216,
+            "id": 1,
+            "before": [
+              120,
+              20,
+              124,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2216,
+            "id": 1,
+            "before": [
+              120,
+              20,
+              124,
+              41
+            ],
+            "after": [
+              141,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -438,7 +543,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 85 87 73 6D D2 D2 AF DE",
-        "patched_hex": "EA E7 DD 5E FA B9 79 1E D2 D2 AF DE"
+        "patched_hex": "EA E7 DD 5E FA B9 79 1E D2 D2 AF DE",
+        "rewrite_runs": [
+          "「모른다고……?」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -446,7 +554,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002": {
@@ -461,7 +569,10 @@
           3
         ],
         "japanese_hex": "B0 D2 D2 FC 85 9D 65 8B 95 B1",
-        "patched_hex": "FD C8 D2 D2 E1 1E E4 91 09 FD C9"
+        "patched_hex": "FD C8 D2 D2 E1 1E E4 91 09 FD C9",
+        "rewrite_runs": [
+          "『……알고 있어』"
+        ]
       },
       "parts": [
         "",
@@ -469,7 +580,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003": {
@@ -484,7 +595,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 69 1F D2 D2 FC B1 41 FC 85 9D 65 6D 8B DE",
-        "patched_hex": "EA E7 DD 24 4F D2 D2 29 E4 E1 1E E4 91 09 DE"
+        "patched_hex": "EA E7 DD 24 4F D2 D2 29 E4 E1 1E E4 91 09 DE",
+        "rewrite_runs": [
+          "「그래……난 알고 있어」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -492,7 +606,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
@@ -507,7 +621,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 5D 7B FB 1F FD 75 41 D2 D2 DE",
-        "patched_hex": "EA E7 DD 24 E4 56 FB 30 8A D2 D2 DE"
+        "patched_hex": "EA E7 DD 24 E4 56 FB 30 8A D2 D2 DE",
+        "rewrite_runs": [
+          "「그 제복은……」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -515,12 +632,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005": {
       "japanese": "「……おねえちゃん\n こいつ、なんだか変だぞ、と」",
-      "baseline": "「……아가씨\n 이 사람 좀 이상한 것 같다고」",
+      "baseline": "「……아가씨,\n 이 녀석 어딘가 이상하다고」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "string_id": 5,
@@ -530,7 +647,11 @@
           3
         ],
         "japanese_hex": "DD D2 D2 71 79 6F 61 9F 99 E7 3F 53 6D 63 3D 73 99 1F 4B FA 7A 1F 1D 3D 67 DE",
-        "patched_hex": "DD D2 D2 7A 13 FB 7E E7 3F 6C E4 6D A1 E4 FB DE E4 6C 0A A6 E4 1F E4 17 79 1E DE"
+        "patched_hex": "DD D2 D2 7A 13 FB 7E E7 3F 6C E4 6D A1 E4 FB DE E4 6C 0A A6 E4 1F E4 17 79 1E DE",
+        "rewrite_runs": [
+          "「……아가씨,",
+          " 이 녀석 어딘가 이상하다고」"
+        ]
       },
       "parts": [
         "",
@@ -540,12 +661,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "006": {
       "japanese": "{CLOUD}\n「だまれ! 神羅のイヌめ!」",
-      "baseline": "{CLOUD}\n「닥쳐! 신라의 개들!」",
+      "baseline": "{CLOUD}\n「닥쳐! 신라의 개!」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "string_id": 6,
@@ -555,7 +676,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 1F 7D 8D AE 3F FA 35 FA 62 7B 6C 76 83 AE DE",
-        "patched_hex": "EA E7 DD FA 64 FC 27 AE E4 77 A8 7B E4 FC C0 4B AE DE"
+        "patched_hex": "EA E7 DD FA 64 FC 27 AE E4 77 A8 7B E4 FC C0 4B AE DE",
+        "rewrite_runs": [
+          "「닥쳐! 신라의 개!」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -563,7 +687,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "020": {
@@ -578,7 +702,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD 52 26 84 75 41 FB 1E FB 80 1F 73 DE",
-        "patched_hex": "EA E7 DD 7A 6C 4B 6E FC BF E4 80 88 7F DE"
+        "patched_hex": "EA E7 DD 7A 6C 4B 6E FC BF E4 80 88 7F DE",
+        "rewrite_runs": [
+          "「아이들에겐 무리야」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -586,12 +713,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "021": {
       "japanese": "「ムリ? ムリってな〜に?\n わかんな〜い」",
-      "baseline": "「무리? 무리가 뭐야〜?\n 잘 모르겠어〜」",
+      "baseline": "「무리? 무리가 뭐어야?\n 잘 모르겠어~」",
       "seed": {
         "field": "CHRIN_1A.DAT",
         "string_id": 21,
@@ -601,7 +728,11 @@
           3
         ],
         "japanese_hex": "DD 80 88 AF 3F 80 88 9D 65 73 D1 75 AF E7 3F 97 4B 99 73 D1 6D DE",
-        "patched_hex": "DD 80 88 AF E4 80 88 13 E4 61 7F D1 AF E7 3F FB C9 E4 5E 97 1D 09 D1 DE"
+        "patched_hex": "DD 80 88 AF E4 80 88 13 E4 61 7F D1 AF E7 3F FB C9 E4 5E 97 1D 09 D1 DE",
+        "rewrite_runs": [
+          "「무리? 무리가 뭐어야?",
+          " 잘 모르겠어~」"
+        ]
       },
       "parts": [
         "",
@@ -611,7 +742,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "024": {
@@ -626,7 +757,10 @@
           3
         ],
         "japanese_hex": "DD 69 99 AE DE",
-        "patched_hex": "DD FB BE AE DE"
+        "patched_hex": "DD FB BE AE DE",
+        "rewrite_runs": [
+          "「응!」"
+        ]
       },
       "parts": [
         "",
@@ -634,7 +768,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "025": {
@@ -649,7 +783,10 @@
           3
         ],
         "japanese_hex": "DD 69 99 AE DE",
-        "patched_hex": "DD FB BE AE DE"
+        "patched_hex": "DD FB BE AE DE",
+        "rewrite_runs": [
+          "「응!」"
+        ]
       },
       "parts": [
         "",
@@ -657,7 +794,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "026": {
@@ -672,7 +809,10 @@
           3
         ],
         "japanese_hex": "DD 4D 8D 6D 1F 79 6F AE DE",
-        "patched_hex": "DD FB A2 FD 67 AA AE DE"
+        "patched_hex": "DD FB A2 FD 67 AA AE DE",
+        "rewrite_runs": [
+          "「예쁘네!」"
+        ]
       },
       "parts": [
         "",
@@ -680,7 +820,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

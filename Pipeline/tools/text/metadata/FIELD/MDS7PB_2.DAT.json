@@ -117,7 +117,7 @@
     },
     "004-D1": {
       "japanese": "{CLOUD}\n「もしソルジャーと戦っていたら\n あんたたちが生きてるはずないからな」",
-      "baseline": "{CLOUD}\n「솔저랑 싸웠으면\n 너희는 지금 살아 있지도 않아」",
+      "baseline": "{CLOUD}\n「솔저랑 싸웠으면\n 너희가 살아 있을 리 없으니까」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -128,7 +128,7 @@
         "patched_hex": "EA E7 DD 5C 90 E4 FB 5B FB D8 84 E4 5A 9A FD A1 79 59 E4 2D FC B6 4B 8A E7 3F FB 49 7A 2A 9B E4 FB 0D 0E 8B E4 A3 32 27 DE",
         "rewrite_runs": [
           "「솔저랑 싸웠으면",
-          " 너희는 지금 살아 있지도 않아」"
+          " 너희가 살아 있을 리 없으니까」"
         ]
       },
       "parts": [
@@ -237,7 +237,15 @@
     },
     "009-D1": {
       "japanese": "{CLOUD}\n「俺は上で待っている。\n 報酬の話がしたい」",
-      "baseline": "{CLOUD}\n「위에서 기다릴게.\n 보수 얘기를\n 하고 싶어」",
+      "baseline": "{CLOUD}\n「위에서 기다릴게.\n 보수 얘기 좀 하지」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -248,22 +256,13 @@
         "patched_hex": "EA E7 DD 29 E4 6A 6E 54 E4 71 79 88 9B 3E E7 3F 67 BB 6E E4 42 A6 E4 FD 54 71 0D E7 3F A5 1E E4 FA AF 79 DE",
         "rewrite_runs": [
           "「위에서 기다릴게.",
-          " 보수 얘기를",
-          " 하고 싶어」"
-        ]
+          " 보수 얘기 좀 하지」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{CLOUD}\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "010-D1": {
       "japanese": "{TIFA}\n「待って、{CLOUD}!」",
@@ -279,6 +278,25 @@
         "rewrite_runs": [
           "「기다려, ",
           "!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4192,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              164,
+              41
+            ],
+            "after": [
+              167,
+              41
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -294,7 +312,7 @@
     },
     "011-D1": {
       "japanese": "{BARRET}\n「{TIFA}!\n そんなヤツ放っておけ!」{NEW}\n「どうやら神羅に\n 未練タラタラらしいからな!」",
-      "baseline": "{BARRET}\n「{TIFA}!\n 그런 놈은 내버려 둬!」{NEW}\n「아직 신라에\n 미련이 남았나 보군!」",
+      "baseline": "{BARRET}\n「{TIFA}!\n 저런 놈은 내버려 둬!」{NEW}\n「아직도 신라에 미련이\n 철철 넘치나 본데!」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -306,9 +324,9 @@
         "rewrite_runs": [
           "「",
           "!",
-          " 그런 놈은 내버려 둬!」",
-          "「아직 신라에",
-          " 미련이 남았나 보군!」"
+          " 저런 놈은 내버려 둬!」",
+          "「아직도 신라에 미련이",
+          " 철철 넘치나 본데!」"
         ]
       },
       "parts": [
@@ -360,7 +378,7 @@
     },
     "013-D1": {
       "japanese": "「でも、かんちがいするな!」{NEW}\n「星の命にも\n おまえたちアバランチの活動にも\n 興味はない!」",
-      "baseline": "「그래도 착각은 하지 마!」{NEW}\n「별의 목숨에도\n 너희 아발란치가 하는 일에도\n 관심 없어!」",
+      "baseline": "「그래도 착각하진 마!」{NEW}\n「별의 생명에도\n 너희 아발란치가 하는 일에도\n 관심 없어!」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -370,8 +388,8 @@
         "japanese_hex": "DD 25 85 3D 4B 99 61 0B 6D 59 8B 73 AE DE E8 DD FA 3F 7B FA 42 75 85 E7 3F 71 7D 6F 5F 61 6A 00 86 98 60 7B FC 3F FA 44 75 85 E7 3F FA 9D FB 88 41 73 6D AE DE",
         "patched_hex": "DD A5 9B 5C E4 FC 14 14 A5 9B E4 5A A8 AE DE E8 DD 06 7B E4 2B FB 08 45 E7 3F 2D FC B6 4B E4 7A 63 C2 9E 7B E4 FC A4 FA 74 45 E7 3F FC B5 62 31 E4 30 09 AE DE",
         "rewrite_runs": [
-          "「그래도 착각은 하지 마!」",
-          "「별의 목숨에도",
+          "「그래도 착각하진 마!」",
+          "「별의 생명에도",
           " 너희 아발란치가 하는 일에도",
           " 관심 없어!」"
         ]
@@ -435,6 +453,59 @@
           "한테 얘기 들었다」",
           "「그렇게 참가하고 싶으면",
           " 다음 작전 때도 고용하지」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3740,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              198,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          },
+          {
+            "offset": 3740,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              198,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3740,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              198,
+              57
+            ],
+            "after": [
+              205,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -914,7 +985,7 @@
     },
     "039-D1": {
       "japanese": "ジェシー\n「うかつ……」{NEW}\n「見てよ、このニュース……。\n こんなに爆発してる」{NEW}\n「やっぱり、私の爆弾のせい?\n でも、このコンピューターの指示通り\n 作っただけなのに」{NEW}\n「やだ!\n どっかで計算まちがったかしら」",
-      "baseline": "제시\n「아차……」{NEW}\n「이 뉴스 좀 봐…….\n 폭발이 이렇게 컸어」{NEW}\n「역시 내 폭탄 때문인가?\n 컴퓨터의 지시대로\n 만들었을 뿐인데」{NEW}\n「어쩌지!\n 어디서 계산을 틀렸나?」",
+      "baseline": "제시\n「방심했어……」{NEW}\n「이 뉴스 좀 봐…….\n 폭발이 이렇게 컸어」{NEW}\n「역시 내 폭탄 때문일까?\n 컴퓨터의 지시대로\n 만들었을 뿐인데」{NEW}\n「어쩌지!\n 어디서 계산을 틀렸나?」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -925,10 +996,10 @@
         "patched_hex": "56 B0 E7 DD 6C 51 D2 D2 DE E8 DD 03 03 3D 6C E4 FA 5C 58 D2 D2 3E E7 3F 6C 53 1B 28 E4 FC 7F 63 0E 09 DE E8 DD FB 9A B0 3D 6F E4 FC 7F FC 57 E4 4D 60 6E AF E7 3F A5 9B 5C 3D FC 47 FC 87 D9 E4 FA 17 FB 48 42 8E E7 3F 5C 4B 81 8B E4 FD 66 8F 44 DE E8 DD 09 FD 00 AE E7 3F 09 FA 82 13 6E 54 E4 FA 17 FB 48 6C E4 FC 6E FA A7 75 1A 27 DE",
         "rewrite_runs": [
           "제시",
-          "「아차……」",
+          "「방심했어……」",
           "「이 뉴스 좀 봐…….",
           " 폭발이 이렇게 컸어」",
-          "「역시 내 폭탄 때문인가?",
+          "「역시 내 폭탄 때문일까?",
           " 컴퓨터의 지시대로",
           " 만들었을 뿐인데」",
           "「어쩌지!",
@@ -962,7 +1033,17 @@
     },
     "040-D1": {
       "japanese": "ジェシー\n「でも、私の爆弾の晴れぶたい。\n ちょっと、うれしいんだ」",
-      "baseline": "제시\n「그래도 내 폭탄의\n 첫 무대잖아.\n 조금은 기뻐」",
+      "baseline": "제시\n「그래도 내 폭탄의 첫 무대야.\n 조금은 기뻐」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -973,29 +1054,18 @@
         "patched_hex": "56 B0 E7 DD 24 4F 45 3D 6F E4 FC 7F FC 57 7B E7 3F AC 70 A6 E4 FC 24 E4 80 42 D2 E7 3F C4 25 8A 3D 71 FD 60 DE",
         "rewrite_runs": [
           "제시",
-          "「그래도 내 폭탄의",
-          " 첫 무대잖아.",
+          "「그래도 내 폭탄의 첫 무대야.",
           " 조금은 기뻐」"
-        ]
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "042-D1": {
       "japanese": "「やだ! {CLOUD}!\n 聞こえちゃったかしら」",
-      "baseline": "「어머! {CLOUD}!\n 들었어?」",
+      "baseline": "「어머! {CLOUD}!\n 들렸어?」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1007,7 +1077,7 @@
         "rewrite_runs": [
           "「어머! ",
           "!",
-          " 들었어?」"
+          " 들렸어?」"
         ]
       },
       "parts": [
@@ -1025,7 +1095,7 @@
     },
     "043-D1": {
       "japanese": "プレジデント神羅\n「……壱番魔晄炉破壊事件に関して\n アバランチと名乗る組織から\n 犯行声明が出されています」",
-      "baseline": "프레지던트 신라\n「……1번 마황로 폭파 사건에\n 아발란치라는 조직이\n 범행 성명을 냈습니다.」",
+      "baseline": "프레지던트 신라\n「……1번 마황로 폭파 사건에 관해\n 아발란치를 자처하는 조직이\n 범행 성명을 냈습니다」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1036,9 +1106,9 @@
         "patched_hex": "77 A8 FC A6 93 E7 DD D2 D2 34 B1 E4 5A FC A5 8E E4 08 FA 22 6D 19 6E E7 3F 7A 63 C2 9E A8 31 E4 6C FA BA 7B E4 C4 9C 6E 54 E7 3F FB 27 2E FA 11 FB 08 6C E4 28 FB AB FC 66 32 79 DE",
         "rewrite_runs": [
           "프레지던트 신라",
-          "「……1번 마황로 폭파 사건에",
-          " 아발란치라는 조직이",
-          " 범행 성명을 냈습니다.」"
+          "「……1번 마황로 폭파 사건에 관해",
+          " 아발란치를 자처하는 조직이",
+          " 범행 성명을 냈습니다」"
         ],
         "references": [
           {
@@ -1049,6 +1119,25 @@
             ],
             "matching_phrase": "프레지던트 신라",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2498,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              213,
+              57
+            ],
+            "after": [
+              213,
+              73
+            ],
+            "discs": [
+              1
+            ]
           }
         ]
       },
@@ -1069,7 +1158,7 @@
     },
     "044-D1": {
       "japanese": "「声明によるとアバランチは\n 今後も同様のテロを続けることを\n 予告しております」",
-      "baseline": "「성명에 따르면 아발란치는\n 앞으로도 같은 테러를\n 계속한다고 예고했습니다.」",
+      "baseline": "「성명에 따르면 아발란치는\n 앞으로도 같은 테러를\n 계속하겠다고 예고했습니다」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1081,7 +1170,7 @@
         "rewrite_runs": [
           "「성명에 따르면 아발란치는",
           " 앞으로도 같은 테러를",
-          " 계속한다고 예고했습니다.」"
+          " 계속하겠다고 예고했습니다」"
         ]
       },
       "parts": [
@@ -1115,6 +1204,25 @@
           " 시민 여러분을 지키기 위해",
           " 솔저 투입을 결정했습니다.",
           " 이제……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2524,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              218,
+              57
+            ],
+            "after": [
+              218,
+              73
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1138,7 +1246,7 @@
     },
     "046": {
       "japanese": "マリン\n「とうちゃ〜ん\n かっこいい!」",
-      "baseline": "마린\n「아빠,\n 멋있어!」",
+      "baseline": "마린\n「아빠아!\n 멋있어!」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1151,7 +1259,7 @@
         "patched_hex": "5A 0C E7 DD 7A FB 46 D1 E7 3F FD 00 91 09 D1 AE DE",
         "rewrite_runs": [
           "마린",
-          "「아빠,",
+          "「아빠아!",
           " 멋있어!」"
         ]
       },
@@ -1170,7 +1278,7 @@
     },
     "047-D1": {
       "japanese": "{BARRET}\n「チッ!!\n ……………ほ、報酬かよ…」",
-      "baseline": "{BARRET}\n「쳇!\n ……보, 보수 말이냐……」",
+      "baseline": "{BARRET}\n「쳇!!\n …………보, 보수라니……」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1180,8 +1288,27 @@
         "japanese_hex": "EB E7 DD 60 9C AE AE E7 3F D2 D2 D2 D2 D2 49 3D FB D0 FD 64 4B 95 D2 DE",
         "patched_hex": "EB E7 DD FD AB AE AE E7 3F D2 D2 D2 D2 D2 67 3D 67 BB FB 3A D2 DE",
         "rewrite_runs": [
-          "「쳇!",
-          " ……보, 보수 말이냐……」"
+          "「쳇!!",
+          " …………보, 보수라니……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3403,
+            "id": 1,
+            "before": [
+              8,
+              160,
+              177,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
         ]
       },
       "parts": [
@@ -1311,7 +1438,7 @@
     },
     "004-D2-3": {
       "japanese": "{CLOUD}\n「もしソルジャーと戦っていたら\n あんたたちが生きてるはずないからな」",
-      "baseline": "{CLOUD}\n「솔저랑 싸웠으면\n 너희는 지금 살아 있지도 않아」",
+      "baseline": "{CLOUD}\n「솔저랑 싸웠으면\n 너희가 살아 있을 리 없으니까」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1323,7 +1450,7 @@
         "patched_hex": "EA E7 DD 59 90 E4 FB 5B FB D8 84 E4 5A 9A FD A1 79 5C E4 2D FC B6 4B 8A E7 3F FB 49 7A 2A 9B E4 FB 0D 0E 8B E4 A3 32 27 E4 5B 8E 7F DE",
         "rewrite_runs": [
           "「솔저랑 싸웠으면",
-          " 너희는 지금 살아 있지도 않아」"
+          " 너희가 살아 있을 리 없으니까」"
         ]
       },
       "parts": [
@@ -1435,7 +1562,15 @@
     },
     "009-D2-3": {
       "japanese": "{CLOUD}\n「俺は上で待っている。\n 報酬の話がしたい」",
-      "baseline": "{CLOUD}\n「위에서 기다릴게.\n 보수 얘기를\n 하고 싶어」",
+      "baseline": "{CLOUD}\n「위에서 기다릴게.\n 보수 얘기 좀 하지」",
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1447,22 +1582,13 @@
         "patched_hex": "EA E7 DD 29 E4 89 6E 70 E4 71 79 88 9B 3E E7 3F 67 DA 6E E4 42 A6 E4 FD 54 71 0D E7 3F A5 1E E4 FA AF 79 DE",
         "rewrite_runs": [
           "「위에서 기다릴게.",
-          " 보수 얘기를",
-          " 하고 싶어」"
-        ]
+          " 보수 얘기 좀 하지」"
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "{CLOUD}\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "010-D2-3": {
       "japanese": "{TIFA}\n「待って、{CLOUD}!」",
@@ -1479,6 +1605,42 @@
         "rewrite_runs": [
           "「기다려, ",
           "!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 4192,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              164,
+              41
+            ],
+            "after": [
+              167,
+              41
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 4192,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              164,
+              41
+            ],
+            "after": [
+              167,
+              41
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1494,7 +1656,7 @@
     },
     "011-D2-3": {
       "japanese": "{BARRET}\n「{TIFA}!\n そんなヤツ放っておけ!」{NEW}\n「どうやら神羅に\n 未練タラタラらしいからな!」",
-      "baseline": "{BARRET}\n「{TIFA}!\n 그런 놈은 내버려 둬!」{NEW}\n「아직 신라에\n 미련이 남았나 보군!」",
+      "baseline": "{BARRET}\n「{TIFA}!\n 저런 놈은 내버려 둬!」{NEW}\n「아직도 신라에 미련이\n 철철 넘치나 본데!」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1507,9 +1669,9 @@
         "rewrite_runs": [
           "「",
           "!",
-          " 그런 놈은 내버려 둬!」",
-          "「아직 신라에",
-          " 미련이 남았나 보군!」"
+          " 저런 놈은 내버려 둬!」",
+          "「아직도 신라에 미련이",
+          " 철철 넘치나 본데!」"
         ]
       },
       "parts": [
@@ -1562,7 +1724,7 @@
     },
     "013-D2-3": {
       "japanese": "「でも、かんちがいするな!」{NEW}\n「星の命にも\n おまえたちアバランチの活動にも\n 興味はない!」",
-      "baseline": "「그래도 착각은 하지 마!」{NEW}\n「별의 목숨에도\n 너희 아발란치가 하는 일에도\n 관심 없어!」",
+      "baseline": "「그래도 착각하진 마!」{NEW}\n「별의 생명에도\n 너희 아발란치가 하는 일에도\n 관심 없어!」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1573,8 +1735,8 @@
         "japanese_hex": "DD 25 85 3D 4B 99 61 0B 6D 59 8B 73 AE DE E8 DD FA 3F 7B FA 42 75 85 E7 3F 71 7D 6F 5F 61 6A 00 86 98 60 7B FC 3F FA 44 75 85 E7 3F FA 9D FB 88 41 73 6D AE DE",
         "patched_hex": "DD A5 9B 59 E4 FC 14 14 A5 9B E4 5A A8 AE DE E8 DD 06 7B E4 2B FB 08 6E 45 E7 3F 2D FC B6 4B E4 7A 63 FA 92 9E 7B E4 FC A4 FA 74 6E 45 E7 3F FC B5 62 31 E4 80 09 AE DE",
         "rewrite_runs": [
-          "「그래도 착각은 하지 마!」",
-          "「별의 목숨에도",
+          "「그래도 착각하진 마!」",
+          "「별의 생명에도",
           " 너희 아발란치가 하는 일에도",
           " 관심 없어!」"
         ]
@@ -1735,7 +1897,7 @@
     },
     "039-D2-3": {
       "japanese": "ジェシー\n「うかつ……」{NEW}\n「見てよ、このニュース……。\n こんなに爆発してる」{NEW}\n「やっぱり、私の爆弾のせい?\n でも、このコンピューターの指示通り\n 作っただけなのに」{NEW}\n「やだ!\n どっかで計算まちがったかしら」",
-      "baseline": "제시\n「아차……」{NEW}\n「이 뉴스 좀 봐…….\n 폭발이 이렇게 컸어」{NEW}\n「역시 내 폭탄 때문인가?\n 컴퓨터의 지시대로\n 만들었을 뿐인데」{NEW}\n「어쩌지!\n 어디서 계산을 틀렸나?」",
+      "baseline": "제시\n「방심했어……」{NEW}\n「이 뉴스 좀 봐…….\n 폭발이 이렇게 컸어」{NEW}\n「역시 내 폭탄 때문일까?\n 컴퓨터의 지시대로\n 만들었을 뿐인데」{NEW}\n「어쩌지!\n 어디서 계산을 틀렸나?」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1747,10 +1909,10 @@
         "patched_hex": "97 B0 E7 DD 8E 51 D2 D2 DE E8 DD 03 03 3D 8E E4 FA 5C 58 D2 D2 3E E7 3F 8E 53 1B 28 E4 FC 7F 63 A5 1E 91 09 DE E8 DD FB 9A B0 3D 28 7B E4 FC 7F FC 57 E4 4D 60 6E AF E7 3F A5 9B 59 3D FC 47 FC 87 D9 7B E4 9B B0 42 55 E7 3F 59 4B 81 8B E4 FD 66 8F 44 DE E8 DD 09 FD 00 AE E7 3F 09 FA 82 13 6E 70 E4 FA 17 FB 48 8E E4 FC 6E FA A7 75 1A 27 DE",
         "rewrite_runs": [
           "제시",
-          "「아차……」",
+          "「방심했어……」",
           "「이 뉴스 좀 봐…….",
           " 폭발이 이렇게 컸어」",
-          "「역시 내 폭탄 때문인가?",
+          "「역시 내 폭탄 때문일까?",
           " 컴퓨터의 지시대로",
           " 만들었을 뿐인데」",
           "「어쩌지!",
@@ -1784,7 +1946,17 @@
     },
     "040-D2-3": {
       "japanese": "ジェシー\n「でも、私の爆弾の晴れぶたい。\n ちょっと、うれしいんだ」",
-      "baseline": "제시\n「그래도 내 폭탄의\n 첫 무대잖아.\n 조금은 기뻐」",
+      "baseline": "제시\n「그래도 내 폭탄의 첫 무대야.\n 조금은 기뻐」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1796,29 +1968,18 @@
         "patched_hex": "97 B0 E7 DD 24 4F 45 3D 28 7B E4 FC 7F FC 57 7B E7 3F AC 54 A6 E4 FC 24 5F 42 D2 E7 3F C4 25 8A 3D 71 FD 60 DE",
         "rewrite_runs": [
           "제시",
-          "「그래도 내 폭탄의",
-          " 첫 무대잖아.",
+          "「그래도 내 폭탄의 첫 무대야.",
           " 조금은 기뻐」"
-        ]
+        ],
+        "japanese_layout": true,
+        "japanese_parentheses": true
       },
-      "parts": [
-        "",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        "\n",
-        null,
-        ""
-      ],
-      "latin": [],
-      "emit": true,
-      "editable": true
+      "editable": true,
+      "emit": true
     },
     "042-D2-3": {
       "japanese": "「やだ! {CLOUD}!\n 聞こえちゃったかしら」",
-      "baseline": "「어머! {CLOUD}!\n 들었어?」",
+      "baseline": "「어머! {CLOUD}!\n 들렸어?」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1831,7 +1992,7 @@
         "rewrite_runs": [
           "「어머! ",
           "!",
-          " 들었어?」"
+          " 들렸어?」"
         ]
       },
       "parts": [
@@ -1849,7 +2010,7 @@
     },
     "043-D2-3": {
       "japanese": "プレジデント神羅\n「……壱番魔晄炉破壊事件に関して\n アバランチと名乗る組織から\n 犯行声明が出されています」",
-      "baseline": "프레지던트 신라\n「……1번 마황로 폭파 사건에\n 아발란치라는 조직이\n 범행 성명을 냈습니다.」",
+      "baseline": "프레지던트 신라\n「……1번 마황로 폭파 사건에 관해\n 아발란치를 자처하는 조직이\n 범행 성명을 냈습니다」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1861,9 +2022,9 @@
         "patched_hex": "77 A8 FC A6 93 E7 DD D2 D2 34 65 E4 5A FC A5 55 E4 08 FA 22 6D 19 6E E7 3F 7A 63 FA 92 9E A8 31 E4 8E FA BA 7B E4 C4 9C 6E 70 E7 3F FB 27 AA FA 11 FB 08 8E E4 28 FB AB FC 66 32 79 DE",
         "rewrite_runs": [
           "프레지던트 신라",
-          "「……1번 마황로 폭파 사건에",
-          " 아발란치라는 조직이",
-          " 범행 성명을 냈습니다.」"
+          "「……1번 마황로 폭파 사건에 관해",
+          " 아발란치를 자처하는 조직이",
+          " 범행 성명을 냈습니다」"
         ],
         "references": [
           {
@@ -1874,6 +2035,42 @@
             ],
             "matching_phrase": "프레지던트 신라",
             "column": "kr_text"
+          }
+        ],
+        "window_sizes": [
+          {
+            "offset": 2498,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              213,
+              57
+            ],
+            "after": [
+              213,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2498,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              213,
+              57
+            ],
+            "after": [
+              213,
+              73
+            ],
+            "discs": [
+              3
+            ]
           }
         ]
       },
@@ -1894,7 +2091,7 @@
     },
     "044-D2-3": {
       "japanese": "「声明によるとアバランチは\n 今後も同様のテロを続けることを\n 予告しております」",
-      "baseline": "「성명에 따르면 아발란치는\n 앞으로도 같은 테러를\n 계속한다고 예고했습니다.」",
+      "baseline": "「성명에 따르면 아발란치는\n 앞으로도 같은 테러를\n 계속하겠다고 예고했습니다」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1907,7 +2104,7 @@
         "rewrite_runs": [
           "「성명에 따르면 아발란치는",
           " 앞으로도 같은 테러를",
-          " 계속한다고 예고했습니다.」"
+          " 계속하겠다고 예고했습니다」"
         ]
       },
       "parts": [
@@ -1942,6 +2139,42 @@
           " 시민 여러분을 지키기 위해",
           " 솔저 투입을 결정했습니다.",
           " 이제……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 2524,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              214,
+              73
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 2524,
+            "id": 3,
+            "before": [
+              8,
+              8,
+              214,
+              57
+            ],
+            "after": [
+              214,
+              73
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -1965,7 +2198,7 @@
     },
     "047-D2-3": {
       "japanese": "{BARRET}\n「チッ!!\n ……………ほ、報酬かよ…」",
-      "baseline": "{BARRET}\n「쳇!\n ……보, 보수 말이냐……」",
+      "baseline": "{BARRET}\n「쳇!!\n …………보, 보수라니……」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "discs": [
@@ -1976,8 +2209,44 @@
         "japanese_hex": "EB E7 DD 60 9C AE AE E7 3F D2 D2 D2 D2 D2 49 3D FB D0 FD 64 4B 95 D2 DE",
         "patched_hex": "EB E7 DD FD AB AE AE E7 3F D2 D2 D2 D2 D2 67 3D 67 DA 2C D2 DE",
         "rewrite_runs": [
-          "「쳇!",
-          " ……보, 보수 말이냐……」"
+          "「쳇!!",
+          " …………보, 보수라니……」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 3403,
+            "id": 1,
+            "before": [
+              8,
+              160,
+              177,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 3403,
+            "id": 1,
+            "before": [
+              8,
+              160,
+              177,
+              57
+            ],
+            "after": [
+              183,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
         ]
       },
       "parts": [
@@ -2047,7 +2316,7 @@
     },
     "036-D1": {
       "japanese": "「{CLOUD}さん……\n ほんとは友だちほしいんっすよね」{NEW}\n「ね、そうなんでしょ?」\n    冗談じゃない\n    やっぱり興味ない",
-      "baseline": "「{CLOUD}씨……\n 사실은 친구가 필요한거 아님까?」{NEW}\n「그런거 아님까?」\n    농담하지마\n    역시 흥미없어",
+      "baseline": "「{CLOUD} 씨……\n 사실은 친구가 필요하죠?」{NEW}\n「제 말이 맞아요?」\n    농담하지 마\n    역시 관심 없어",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "string_id": 36,
@@ -2055,7 +2324,15 @@
           1
         ],
         "japanese_hex": "DD EA 55 99 D2 D2 E7 3F 49 99 67 41 FD 00 1F 61 49 57 6D 99 9D 59 95 79 DE E8 DD 79 3D 5D 69 73 99 25 57 A3 AF DE E7 3F 3F 3F 3F FE 3E FE 19 17 9F 73 6D E7 3F 3F 3F 3F 91 9D 2A 89 FA 9D FB 88 73 6D",
-        "patched_hex": "DD EA FB 7E D2 D2 E7 3F 6D 78 8A E4 FC 39 22 13 E4 FC 8A 85 A6 18 E4 7A FA 63 27 AF DE E8 DD 24 51 18 E4 7A FA 63 27 AF DE E7 3F 3F 3F 3F FA 56 FA 68 A5 9B 5A E7 3F 3F 3F 3F FB 9A B0 E4 FC B5 62 30 09"
+        "patched_hex": "DD EA FB 7E D2 D2 E7 3F 6D 78 8A E4 FC 39 22 13 E4 FC 8A 85 A6 18 E4 7A FA 63 27 AF DE E8 DD 24 51 18 E4 7A FA 63 27 AF DE E7 3F 3F 3F 3F FA 56 FA 68 A5 9B 5A E7 3F 3F 3F 3F FB 9A B0 E4 FC B5 62 30 09",
+        "rewrite_runs": [
+          "「",
+          " 씨……",
+          " 사실은 친구가 필요하죠?」",
+          "「제 말이 맞아요?」",
+          "    농담하지 마",
+          "    역시 관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -2073,12 +2350,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037-D1": {
       "japanese": "「そうかなあ。\n なんか、さびしそうなんだけど」{NEW}\n「俺みたいなのでよかったら\n いつでもOKっすから」",
-      "baseline": "「그렇슴까….\n 왠지 외로워 보이는데 말임다」{NEW}\n「저같은 걸로 괜찮다면\n 언제나 OK임다」",
+      "baseline": "「그런가요?\n 왠지 외로워 보이는데」{NEW}\n「저 같은 사람도 괜찮다면\n 전 언제든 OK예요」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "string_id": 37,
@@ -2086,7 +2363,16 @@
           1
         ],
         "japanese_hex": "DD 5D 69 4B 73 6B 3E E7 3F 73 99 4B 3D 55 03 57 5D 69 73 99 1F 51 27 DE E8 DD FC B1 7F 5F 6D 73 7B 25 95 4B 9D 5F 87 E7 3F 6D 63 25 85 C2 BE 9D 59 4B 87 DE",
-        "patched_hex": "DD 24 53 FB 6F 27 D2 3E E7 3F FD 85 9B E4 FB AE 8E FB B7 E4 67 6C 31 44 E4 26 FB C1 79 DE E8 DD 94 17 8A E4 1A 8E E4 FA 21 FD 0E 79 59 E7 3F FB 90 56 28 E4 FA 92 FA 72 FB C1 79 DE"
+        "patched_hex": "DD 24 53 FB 6F 27 D2 3E E7 3F FD 85 9B E4 FB AE 8E FB B7 E4 67 6C 31 44 E4 26 FB C1 79 DE E8 DD 94 17 8A E4 1A 8E E4 FA 21 FD 0E 79 59 E7 3F FB 90 56 28 E4 FA 92 FA 72 FB C1 79 DE",
+        "rewrite_runs": [
+          "「그런가요?",
+          " 왠지 외로워 보이는데」",
+          "「저 같은 사람도 괜찮다면",
+          " 전 언제든 OK예요」"
+        ],
+        "preserve_latin": [
+          "OK"
+        ]
       },
       "parts": [
         "",
@@ -2102,12 +2388,12 @@
       "latin": [
         "OK"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "036-D2-3": {
       "japanese": "「{CLOUD}さん……\n ほんとは友だちほしいんっすよね」{NEW}\n「ね、そうなんでしょ?」\n    冗談じゃない\n    やっぱり興味ない",
-      "baseline": "「{CLOUD}씨……\n 사실은 친구가 필요한거 아님까?」{NEW}\n「그런거 아님까?」\n    농담하지마\n    역시 흥미무어",
+      "baseline": "「{CLOUD} 씨……\n 사실은 친구가 필요하죠?」{NEW}\n「제 말이 맞아요?」\n    농담하지 마\n    역시 관심 없어",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "string_id": 36,
@@ -2116,7 +2402,15 @@
           3
         ],
         "japanese_hex": "DD EA 55 99 D2 D2 E7 3F 49 99 67 41 FD 00 1F 61 49 57 6D 99 9D 59 95 79 DE E8 DD 79 3D 5D 69 73 99 25 57 A3 AF DE E7 3F 3F 3F 3F FE 3E FE 19 17 9F 73 6D E7 3F 3F 3F 3F 91 9D 2A 89 FA 9D FB 88 73 6D",
-        "patched_hex": "DD EA FB 7E D2 D2 E7 3F 6D 78 8A E4 FC 39 22 13 E4 FC 8A 85 A6 18 E4 7A FA 63 27 AF DE E8 DD 24 51 18 E4 7A FA 63 27 AF DE E7 3F 3F 3F 3F FA 56 FA 68 A5 9B 5A E7 3F 3F 3F 3F FB 9A B0 E4 FC B5 62 80 09"
+        "patched_hex": "DD EA FB 7E D2 D2 E7 3F 6D 78 8A E4 FC 39 22 13 E4 FC 8A 85 A6 18 E4 7A FA 63 27 AF DE E8 DD 24 51 18 E4 7A FA 63 27 AF DE E7 3F 3F 3F 3F FA 56 FA 68 A5 9B 5A E7 3F 3F 3F 3F FB 9A B0 E4 FC B5 62 80 09",
+        "rewrite_runs": [
+          "「",
+          " 씨……",
+          " 사실은 친구가 필요하죠?」",
+          "「제 말이 맞아요?」",
+          "    농담하지 마",
+          "    역시 관심 없어"
+        ]
       },
       "parts": [
         "",
@@ -2134,12 +2428,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "037-D2-3": {
       "japanese": "「そうかなあ。\n なんか、さびしそうなんだけど」{NEW}\n「俺みたいなのでよかったら\n いつでもOKっすから」",
-      "baseline": "「그렇슴까….\n 왠지 외더워 보로는데 석임다」{NEW}\n「저같은 걸더 괜찮다만\n 언르나 란돈임다」",
+      "baseline": "「그런가요?\n 왠지 외로워 보이는데」{NEW}\n「저 같은 사람도 괜찮다면\n 전 언제든 OK예요」",
       "seed": {
         "field": "MDS7PB_2.DAT",
         "string_id": 37,
@@ -2148,7 +2442,16 @@
           3
         ],
         "japanese_hex": "DD 5D 69 4B 73 6B 3E E7 3F 73 99 4B 3D 55 03 57 5D 69 73 99 1F 51 27 DE E8 DD FC B1 7F 5F 6D 73 7B 25 95 4B 9D 5F 87 E7 3F 6D 63 25 85 C2 BE 9D 59 4B 87 DE",
-        "patched_hex": "DD 24 53 FB 6F 27 D2 3E E7 3F FD 85 9B E4 FB AE 55 FB B7 E4 67 8E 31 44 E4 5B FB C1 79 DE E8 DD 94 17 8A E4 1A 55 E4 FA 21 FD 0E 79 5C E7 3F FB 90 97 28 E4 C2 BE FB C1 79 DE"
+        "patched_hex": "DD 24 53 FB 6F 27 D2 3E E7 3F FD 85 9B E4 FB AE 55 FB B7 E4 67 8E 31 44 E4 5B FB C1 79 DE E8 DD 94 17 8A E4 1A 55 E4 FA 21 FD 0E 79 5C E7 3F FB 90 97 28 E4 C2 BE FB C1 79 DE",
+        "rewrite_runs": [
+          "「그런가요?",
+          " 왠지 외로워 보이는데」",
+          "「저 같은 사람도 괜찮다면",
+          " 전 언제든 OK예요」"
+        ],
+        "preserve_latin": [
+          "OK"
+        ]
       },
       "parts": [
         "",
@@ -2164,8 +2467,140 @@
       "latin": [
         "OK"
       ],
-      "emit": false,
+      "emit": true,
       "editable": true
+    },
+    "041-D1": {
+      "japanese": "ジェシー\n「報酬……」{NEW}\n「ああ、まいったわ。\n たしか、高額って約束よね」{NEW}\n「う〜ん!\n ま、いいか、口約束だし。\n さ、計算しなきゃ…」",
+      "baseline": "제시\n「보수……」{NEW}\n「아, 큰일 났네.\n 후하게 주기로 했었지」{NEW}\n「으음!\n 뭐, 말로만 약속했잖아.\n 자, 계산 좀 하자……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MDS7PB_2.DAT",
+        "string_id": 41,
+        "discs": [
+          1
+        ],
+        "japanese_hex": "16 AA 56 D0 E7 DD FB D0 FD 64 D2 D2 DE E8 DD 6B 6B 3D 7D 6D 9D 5F 97 3E E7 3F 5F 57 4B 3D FB 6B FE 22 9D 65 FC A6 FC A9 95 79 DE E8 DD 69 D1 99 AE E7 3F 7D 3D 6D 6D 4B 3D FC 39 FC A6 FC A9 1F 57 3E E7 3F 55 3D FA AC FD 2B 57 73 4D 9F D2 DE",
+        "patched_hex": "56 B0 E7 DD 67 BB D2 D2 DE E8 DD 7A 7A 3D FC 52 90 6C 7F 3E E7 3F FC A2 78 AD 3D 43 FB 76 1B E4 FA 76 74 0E 31 44 E7 3F 26 7F DE E8 DD 0B D1 FB BE AE E7 3F 61 3D FA 21 FD 0E 0B 70 28 3D 26 8E 5C E7 3F FA 76 74 0E 0B 32 E4 61 3E E7 3F 92 3D FA 17 FB 48 8B E4 01 FB 32 27 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "제시",
+          "「보수……」",
+          "「아, 큰일 났네.",
+          " 후하게 주기로 했었지」",
+          "「으음!",
+          " 뭐, 말로만 약속했잖아.",
+          " 자, 계산 좀 하자……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "041-D2": {
+      "japanese": "ジェシー\n「報酬……」{NEW}\n「ああ、まいったわ。\n たしか、高額って約束よね」{NEW}\n「う〜ん!\n ま、いいか、口約束だし。\n さ、計算しなきゃ…」",
+      "baseline": "제시\n「보수……」{NEW}\n「아, 큰일 났네.\n 후하게 주기로 했었지」{NEW}\n「으음!\n 뭐, 말로만 약속했잖아.\n 자, 계산 좀 하자……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MDS7PB_2.DAT",
+        "string_id": 41,
+        "discs": [
+          2
+        ],
+        "japanese_hex": "16 AA 56 D0 E7 DD FB D0 FD 64 D2 D2 DE E8 DD 6B 6B 3D 7D 6D 9D 5F 97 3E E7 3F 5F 57 4B 3D FB 6B FE 22 9D 65 FC A6 FC A9 95 79 DE E8 DD 69 D1 99 AE E7 3F 7D 3D 6D 6D 4B 3D FC 39 FC A6 FC A9 1F 57 3E E7 3F 55 3D FA AC FD 2B 57 73 4D 9F D2 DE",
+        "patched_hex": "97 B0 E7 DD 67 DA D2 D2 DE E8 DD 7A 7A 3D FC 52 90 8E 7F 3E E7 3F FC A2 78 AD 3D 6C FB 76 1B E4 FA 76 74 0E 31 44 E7 3F 5B 7F DE E8 DD 0B D1 FB BE AE E7 3F 61 3D FA 21 FD 0E 0B 54 28 3D 5B 55 59 E7 3F 0E 81 0B 32 E4 61 3E E7 3F 92 3D FA 17 FB 48 8B E4 01 FB 32 27 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "제시",
+          "「보수……」",
+          "「아, 큰일 났네.",
+          " 후하게 주기로 했었지」",
+          "「으음!",
+          " 뭐, 말로만 약속했잖아.",
+          " 자, 계산 좀 하자……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
+    },
+    "041-D3": {
+      "japanese": "ジェシー\n「報酬……」{NEW}\n「ああ、まいったわ。\n たしか、高額って約束よね」{NEW}\n「う〜ん!\n ま、いいか、口約束だし。\n さ、計算しなきゃ…」",
+      "baseline": "제시\n「보수……」{NEW}\n「아, 큰일 났네.\n 후하게 주기로 했었지」{NEW}\n「으음!\n 뭐, 말로만 약속했잖아.\n 자, 계산 좀 하자……」",
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "seed": {
+        "field": "MDS7PB_2.DAT",
+        "string_id": 41,
+        "discs": [
+          3
+        ],
+        "japanese_hex": "16 AA 56 D0 E7 DD FB D0 FD 64 D2 D2 DE E8 DD 6B 6B 3D 7D 6D 9D 5F 97 3E E7 3F 5F 57 4B 3D FB 6B FE 22 9D 65 FC A6 FC A9 95 79 DE E8 DD 69 D1 99 AE E7 3F 7D 3D 6D 6D 4B 3D FC 39 FC A6 FC A9 1F 57 3E E7 3F 55 3D FA AC FD 2B 57 73 4D 9F D2 DE",
+        "patched_hex": "97 B0 E7 DD 67 DA D2 D2 DE E8 DD 7A 7A 3D FC 52 90 8E 7F 3E E7 3F FC A2 78 AD 3D 6C FB 76 1B E4 FA 76 74 0E 31 44 E7 3F 5B 7F DE E8 DD 0B D1 FB BE AE E7 3F 61 3D FA 21 FD 0E 0B 54 28 3D 5B 55 59 E7 3F 0E 81 0B 32 E4 61 3E E7 3F 92 3D FA 17 FB 48 8B E4 01 FB 32 27 D2 DE",
+        "japanese_layout": true,
+        "japanese_parentheses": true,
+        "rewrite_runs": [
+          "제시",
+          "「보수……」",
+          "「아, 큰일 났네.",
+          " 후하게 주기로 했었지」",
+          "「으음!",
+          " 뭐, 말로만 약속했잖아.",
+          " 자, 계산 좀 하자……」"
+        ]
+      },
+      "editable": true,
+      "emit": true
     }
   }
 }

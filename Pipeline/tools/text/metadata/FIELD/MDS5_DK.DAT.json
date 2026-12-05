@@ -4,7 +4,7 @@
   "rows": {
     "000": {
       "japanese": "ドカン",
-      "baseline": "통",
+      "baseline": "파이프",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 0,
@@ -14,7 +14,10 @@
           3
         ],
         "japanese_hex": "26 4A 98",
-        "patched_hex": "FC 69"
+        "patched_hex": "FC 69",
+        "rewrite_runs": [
+          "파이프"
+        ]
       },
       "parts": [
         "",
@@ -22,12 +25,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "001": {
       "japanese": "みすぼらしい男\n「う……あ……あぁ……」",
-      "baseline": "빈약한 남자\n「우……아……아아……」",
+      "baseline": "초라한 남자\n「으…… 아…… 아아……」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 1,
@@ -37,7 +40,11 @@
           3
         ],
         "japanese_hex": "7F 59 09 87 57 6D FC AB E7 DD 69 D2 D2 6B D2 D2 6B A5 D2 D2 DE",
-        "patched_hex": "10 FA 76 A6 E4 2A 92 E7 DD 68 D2 D2 7A D2 D2 7A 7A D2 D2 DE"
+        "patched_hex": "10 FA 76 A6 E4 2A 92 E7 DD 68 D2 D2 7A D2 D2 7A 7A D2 D2 DE",
+        "rewrite_runs": [
+          "초라한 남자",
+          "「으…… 아…… 아아……」"
+        ]
       },
       "parts": [
         "",
@@ -47,12 +54,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D1": {
       "japanese": "{AERITH}\n「この人なの……\n ね、助けてあげられない?」",
-      "baseline": "{AERITH}\n「이 사람이야……\n 저기,도와 줄 순 없을까?」",
+      "baseline": "{AERITH}\n「이 사람이야……\n 혹시 도와줄 수 없을까?」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 2,
@@ -60,7 +67,11 @@
           1
         ],
         "japanese_hex": "ED E7 DD 53 7B FB 91 73 7B D2 D2 E7 3F 79 3D FC BD 51 65 6B 11 87 8D 73 6D AF DE",
-        "patched_hex": "ED E7 DD 6C E4 6D A1 6C 7F D2 D2 E7 3F 94 71 3D 45 84 E4 FB E5 E4 FB 60 E4 30 8B 27 AF DE"
+        "patched_hex": "ED E7 DD 6C E4 6D A1 6C 7F D2 D2 E7 3F 94 71 3D 45 84 E4 FB E5 E4 FB 60 E4 30 8B 27 AF DE",
+        "rewrite_runs": [
+          "「이 사람이야……",
+          " 혹시 도와줄 수 없을까?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -70,12 +81,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D1": {
       "japanese": "{CLOUD}\n「悪いが俺は医者じゃない」",
-      "baseline": "{CLOUD}\n「미안하지만 난 의사가 아냐」",
+      "baseline": "{CLOUD}\n「미안하지만 나는 의사가 아니야」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 3,
@@ -83,7 +94,10 @@
           1
         ],
         "japanese_hex": "EA E7 DD FC 8F 6D 0B FC B1 41 FD 9A FA 5F 17 9F 73 6D DE",
-        "patched_hex": "EA E7 DD 62 8D A5 9B 5C E4 29 E4 7B 6D 13 E4 7A FB 3A DE"
+        "patched_hex": "EA E7 DD 62 8D A5 9B 5C E4 29 E4 7B 6D 13 E4 7A FB 3A DE",
+        "rewrite_runs": [
+          "「미안하지만 나는 의사가 아니야」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -91,12 +105,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "004": {
       "japanese": "{AERITH}\n「そう……そうよね……」",
-      "baseline": "{AERITH}\n「그래……그렇지……」",
+      "baseline": "{AERITH}\n「그래…… 그렇지……」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 4,
@@ -106,7 +120,10 @@
           3
         ],
         "japanese_hex": "ED E7 DD 5D 69 D2 D2 5D 69 95 79 D2 D2 DE",
-        "patched_hex": "ED E7 DD 24 4F D2 D2 24 53 9B D2 D2 DE"
+        "patched_hex": "ED E7 DD 24 4F D2 D2 24 53 9B D2 D2 DE",
+        "rewrite_runs": [
+          "「그래…… 그렇지……」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -114,12 +131,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D1": {
       "japanese": "{AERITH}\n「あら? この人、イレズミしてる。\n 数字の2、かな」",
-      "baseline": "{AERITH}\n「어라? 이 사람,문신이\n 있어.숫자 2,려나」",
+      "baseline": "{AERITH}\n「어? 이 사람한테 문신이 있네.\n 숫자 2인가 봐」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 5,
@@ -127,7 +144,11 @@
           1
         ],
         "japanese_hex": "ED E7 DD 6B 87 AF 3F 53 7B FB 91 3D 6C 8C 18 7E 57 65 8B 3E E7 3F FB 8D FB 50 7B 35 3D 4B 73 DE",
-        "patched_hex": "ED E7 DD 09 A8 AF E4 6C E4 6D A1 3D 60 77 6C E7 3F 91 09 3E FB 63 92 E4 35 3D 70 28 DE"
+        "patched_hex": "ED E7 DD 09 A8 AF E4 6C E4 6D A1 3D 60 77 6C E7 3F 91 09 3E FB 63 92 E4 35 3D 70 28 DE",
+        "rewrite_runs": [
+          "「어? 이 사람한테 문신이 있네.",
+          " 숫자 2인가 봐」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -137,12 +158,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "002-D2-3": {
       "japanese": "{AERITH}\n「この人なの……\n ね、助けてあげられない?」",
-      "baseline": "{AERITH}\n「로 사크로야……\n 저기,도와 줄 순 무을까?」",
+      "baseline": "{AERITH}\n「이 사람이야……\n 혹시 도와줄 수 없을까?」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 2,
@@ -151,7 +172,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 53 7B FB 91 73 7B D2 D2 E7 3F 79 3D FC BD 51 65 6B 11 87 8D 73 6D AF DE",
-        "patched_hex": "ED E7 DD 8E E4 6D 4E 8E 7F D2 D2 E7 3F 94 71 3D 45 84 E4 FB E5 E4 FB 60 E4 80 8B 27 AF DE"
+        "patched_hex": "ED E7 DD 8E E4 6D 4E 8E 7F D2 D2 E7 3F 94 71 3D 45 84 E4 FB E5 E4 FB 60 E4 80 8B 27 AF DE",
+        "rewrite_runs": [
+          "「이 사람이야……",
+          " 혹시 도와줄 수 없을까?」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -161,12 +186,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "003-D2-3": {
       "japanese": "{CLOUD}\n「悪いが俺は医者じゃない」",
-      "baseline": "{CLOUD}\n「미안하지면 난 의사가 아불」",
+      "baseline": "{CLOUD}\n「미안하지만 나는 의사가 아니야」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 3,
@@ -175,7 +200,10 @@
           3
         ],
         "japanese_hex": "EA E7 DD FC 8F 6D 0B FC B1 41 FD 9A FA 5F 17 9F 73 6D DE",
-        "patched_hex": "EA E7 DD 62 8D A5 9B 59 E4 29 E4 7B 6D 13 E4 7A 2C DE"
+        "patched_hex": "EA E7 DD 62 8D A5 9B 59 E4 29 E4 7B 6D 13 E4 7A 2C DE",
+        "rewrite_runs": [
+          "「미안하지만 나는 의사가 아니야」"
+        ]
       },
       "parts": [
         "{CLOUD}\n",
@@ -183,12 +211,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "005-D2-3": {
       "japanese": "{AERITH}\n「あら? この人、イレズミしてる。\n 数字の2、かな」",
-      "baseline": "{AERITH}\n「어라? 로 사크,문신로\n 있어.숫자 2,서나」",
+      "baseline": "{AERITH}\n「어? 이 사람한테 문신이 있네.\n 숫자 2인가 봐」",
       "seed": {
         "field": "MDS5_DK.DAT",
         "string_id": 5,
@@ -197,7 +225,11 @@
           3
         ],
         "japanese_hex": "ED E7 DD 6B 87 AF 3F 53 7B FB 91 3D 6C 8C 18 7E 57 65 8B 3E E7 3F FB 8D FB 50 7B 35 3D 4B 73 DE",
-        "patched_hex": "ED E7 DD 09 A8 AF E4 8E E4 6D 4E 3D 60 77 8E E7 3F 91 09 3E FB 63 92 E4 35 3D 54 28 DE"
+        "patched_hex": "ED E7 DD 09 A8 AF E4 8E E4 6D 4E 3D 60 77 8E E7 3F 91 09 3E FB 63 92 E4 35 3D 54 28 DE",
+        "rewrite_runs": [
+          "「어? 이 사람한테 문신이 있네.",
+          " 숫자 2인가 봐」"
+        ]
       },
       "parts": [
         "{AERITH}\n",
@@ -207,7 +239,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

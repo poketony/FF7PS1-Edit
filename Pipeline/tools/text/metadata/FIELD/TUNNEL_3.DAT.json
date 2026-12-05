@@ -59,7 +59,7 @@
     },
     "013": {
       "japanese": "「警備兵の増援が来るようだ。\n このままでは、危ない」\n    逃げる\n    ふみ止まる",
-      "baseline": "「경비병이 더 올 것 같아.\n 이대로는 위험해」\n       물러난다\n       맞선다",
+      "baseline": "「경비병이 더 오는 모양이야.\n 이대로 있으면 위험해」\n    물러난다\n    맞선다",
       "seed": {
         "field": "TUNNEL_3.DAT",
         "discs": [
@@ -71,10 +71,10 @@
         "japanese_hex": "DD FB AF FA 66 FA CC 7B FE 36 FC 7D 0B FC 87 8B 95 69 1F 3E E7 3F 53 7B 7D 7D 25 41 3D FC 52 73 6D DE E7 3F 3F 3F 3F FB 84 11 8B E7 3F 3F 3F 3F 45 7F FA 54 7D 8B",
         "patched_hex": "DD FA 15 43 FB 2F 7B E4 FC 0A 87 6C E4 83 1E E4 91 79 3E E7 3F 6C 42 8E 31 E4 6A FC 96 01 DE E7 3F 3F 3F 3F FB 10 50 29 79 E7 3F 3F 3F 3F FA C7 FB 50 79",
         "rewrite_runs": [
-          "「경비병이 더 올 것 같아.",
-          " 이대로는 위험해」",
-          "       물러난다",
-          "       맞선다"
+          "「경비병이 더 오는 모양이야.",
+          " 이대로 있으면 위험해」",
+          "    물러난다",
+          "    맞선다"
         ]
       },
       "parts": [
@@ -104,7 +104,10 @@
           3
         ],
         "japanese_hex": "FB 5A FB A0 66 98 78 8A",
-        "patched_hex": "28 FB 50 E4 D9 FA 4E"
+        "patched_hex": "28 FB 50 E4 D9 FA 4E",
+        "rewrite_runs": [
+          "나선 터널"
+        ]
       },
       "parts": [
         "",
@@ -112,12 +115,12 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "010": {
       "japanese": "\n  「テロリストの襲撃だ!」",
-      "baseline": "\n  「테러리스트의 습격이다!」",
+      "baseline": "\n  「테러범의 습격이다!」",
       "seed": {
         "field": "TUNNEL_3.DAT",
         "string_id": 10,
@@ -127,7 +130,80 @@
           3
         ],
         "japanese_hex": "E7 3F 3F DD 64 8E 88 58 66 7B FD 36 FA 2C 1F AE DE",
-        "patched_hex": "E7 3F 3F DD A3 50 88 58 66 7B E4 FC 66 CA 6C 79 AE DE"
+        "patched_hex": "E7 3F 3F DD A3 50 88 58 66 7B E4 FC 66 CA 6C 79 AE DE",
+        "rewrite_runs": [
+          "  「테러범의 습격이다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 710,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 710,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          },
+          {
+            "offset": 1004,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              2
+            ]
+          },
+          {
+            "offset": 1004,
+            "id": 1,
+            "before": [
+              8,
+              8,
+              156,
+              57
+            ],
+            "after": [
+              158,
+              57
+            ],
+            "discs": [
+              3
+            ]
+          }
+        ]
       },
       "parts": [
         "\n",
@@ -135,7 +211,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "011": {
@@ -150,7 +226,29 @@
           3
         ],
         "japanese_hex": "E7 DD 6A 00 86 98 60 0B FD 36 9D 65 4D 5F 1D AE DE",
-        "patched_hex": "E7 DD 7A 63 C2 9E 13 E4 FC 27 4B 09 FB AB 79 AE DE"
+        "patched_hex": "E7 DD 7A 63 C2 9E 13 E4 FC 27 4B 09 FB AB 79 AE DE",
+        "rewrite_runs": [
+          "「아발란치가 쳐들어왔다!」"
+        ],
+        "window_sizes": [
+          {
+            "offset": 766,
+            "id": 3,
+            "before": [
+              8,
+              118,
+              164,
+              57
+            ],
+            "after": [
+              165,
+              57
+            ],
+            "discs": [
+              1
+            ]
+          }
+        ]
       },
       "parts": [
         "\n",
@@ -158,7 +256,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     },
     "012": {
@@ -173,7 +271,10 @@
           3
         ],
         "japanese_hex": "E7 3F 3F 3F 3F 3F DD FE 6A FB 0A FA 5F 1F AE DE",
-        "patched_hex": "E7 3F 3F 3F 3F 3F DD C9 FB C2 92 79 AE DE"
+        "patched_hex": "E7 3F 3F 3F 3F 3F DD C9 FB C2 92 79 AE DE",
+        "rewrite_runs": [
+          "     「침입자다!」"
+        ]
       },
       "parts": [
         "\n",
@@ -181,7 +282,7 @@
         ""
       ],
       "latin": [],
-      "emit": false,
+      "emit": true,
       "editable": true
     }
   }

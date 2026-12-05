@@ -124,7 +124,10 @@ WINDOW_STATE_BARRIERS = {0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x0E, 0x20, 0x21, 0
 MAX_WINDOW = (304, 217)
 ROW_HEIGHT = 16
 BODY_MARGIN = 16
+# The Japanese renderer starts each row at x=8 and wraps past window width - 3.
+WRAP_MARGIN = 11
 FRAME_HEIGHT = 9
+STYLE_WIDTH_ONLY = "특수 표시·닫힘 설정이 있는 창은 가로만 조정"
 
 
 def script_graph(layout):
@@ -132,8 +135,8 @@ def script_graph(layout):
     return event, script.buildCFG(event.scriptCode, event.scriptBaseAddress, event.scriptEntryAddresses)
 
 
-def window_usage(layout):
-    """Return ordinary size groups and exclusion reasons by script-call offset."""
+def window_usage(layout, *, include_choices=False):
+    """Return safe size groups and window notes by script-call offset."""
     calls = [(index, ref) for index, refs in layout.references.items() for ref in refs
              if ref["opcode"] in ("mes", "ask")]
     if not calls:
@@ -149,7 +152,8 @@ def window_usage(layout):
         definitions = window_definitions(layout, guarded=True, graph_data=(event, graph), observers=observers)
     except (AssertionError, IndexError, KeyError, ValueError, error):
         return {}, {28 + int(ref["script_offset"], 16):
-                    "선택지" if ref["opcode"] == "ask" else "창 설정 확인 불가" for _, ref in calls}
+                    "선택지" if ref["opcode"] == "ask" and not include_choices
+                    else "창 설정 확인 불가" for _, ref in calls}
 
     # A custom mode can be inherited even when another script defines the size.
     numeric = {code[offset + 1] for offset in offsets if code[offset] == 0x36 and code[offset + 2]}
@@ -180,12 +184,12 @@ def window_usage(layout):
         window = ref["window"]
         tokens = layout.strings[index] if index is not None and index < len(layout.strings) else None
         shared_reason = None
-        if ref["opcode"] == "ask":
+        if ref["opcode"] == "ask" and not include_choices:
             reasons[at] = "선택지"
             shared_reason = "선택지와 창 설정 공유"
         elif ref["opcode"] in ("wmove", "wrow"):
             shared_reason = "창 이동·행 수 설정과 공유"
-        elif tokens is not None and (b"\\xfe\\xe0", False) in tokens:
+        elif tokens is not None and (b"\xfe\xe0", False) in tokens:
             reasons[at] = "스크롤 제어"
             shared_reason = "스크롤 대사와 창 설정 공유"
 
@@ -204,7 +208,9 @@ def window_usage(layout):
             continue
         users[(window, sizes[0])].append((at, index))
 
-    unsafe_slots = numeric | styled | inherited
+    unsafe_slots = numeric | inherited
+    if not include_choices:
+        unsafe_slots |= styled
     groups = {}
     for (window, address), uses in users.items():
         for at, _ in uses:
@@ -212,12 +218,12 @@ def window_usage(layout):
                 reasons[at] = "숫자/시계 표시"
             elif window in numeric:
                 reasons[at] = "숫자/시계 설정 상속 가능"
-            elif window in styled:
-                reasons[at] = "특수 표시·닫힘 설정 상속 가능"
             elif window in inherited:
                 reasons[at] = "창 설정 상속 확인 불가"
             elif address in blocked:
                 reasons[at] = " · ".join(sorted(blocked[address]))
+            elif window in styled:
+                reasons[at] = STYLE_WIDTH_ONLY if include_choices else "특수 표시·닫힘 설정 상속 가능"
         if window not in unsafe_slots and address not in blocked:
             groups[address] = uses
     for at in direct_numbers:
@@ -289,12 +295,23 @@ def encoded_extent(tokens, advances, added, align_quotes):
     return max(widest, used) + BODY_MARGIN, most_rows * ROW_HEIGHT + FRAME_HEIGHT
 
 
-def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, align_quotes=False, line_edits=()):
+def width_only_group(layout, calls, notes):
+    # ASK uses explicit row numbers; WMODE changes appearance and close behavior.
+    return any(layout.raw[at] == script.Op.ASK or notes.get(at) == STYLE_WIDTH_ONLY for at, _ in calls)
+
+
+def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, align_quotes=False,
+                    line_edits=(), edited=()):
     result = {}
     locations = set()
     reported = set()
     dimensions = {}
-    for address, calls in ordinary_windows(layout, texts.keys() | set(line_edits)).items():
+    changed = texts.keys() | set(line_edits) | set(edited)
+    groups, notes = window_usage(layout, include_choices=True)
+    for address, calls in groups.items():
+        if not any(index in changed for _, index in calls):
+            continue
+        width_only = width_only_group(layout, calls, notes)
         for _, index in calls:
             if index not in dimensions:
                 raw = texts.get(index)
@@ -307,12 +324,15 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         geometry = ordinary_geometry(layout, address)
         if geometry is None:
             continue
-        locations.update(at for at, _ in calls)
+        if not width_only:
+            locations.update(at for at, _ in calls)
         width = manual.get(address + 6, geometry[0])
         height = manual.get(address + 8, geometry[1])
         limits = (width, height) if address in fixed else MAX_WINDOW
-        for index in sorted({index for _, index in calls} - reported):
-            needed_width, needed_height = dimensions[index]
+        sizes = {index: (dimensions[index][0] - (BODY_MARGIN - WRAP_MARGIN) if width_only
+                         else dimensions[index][0], dimensions[index][1]) for _, index in calls}
+        for index in sorted(sizes.keys() - reported):
+            needed_width, needed_height = sizes[index]
             if needed_width > limits[0] or needed_height > limits[1]:
                 print(f"{label} #{index}: 대사창에 {needed_width}×{needed_height}px 필요 "
                       f"(한도 {limits[0]}×{limits[1]}px). 기존 크기 설정을 유지합니다.", flush=True)
@@ -321,8 +341,8 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         # Legacy per-message overrides stay exact. Guarded batch dimensions are minimums.
         if address in fixed:
             continue
-        new_width = max(width, *(dimensions[index][0] for _, index in calls))
-        new_height = max(height, *(dimensions[index][1] for _, index in calls))
+        new_width = max(width, *(size[0] for size in sizes.values()))
+        new_height = height if width_only else max(height, *(size[1] for size in sizes.values()))
         if new_width > MAX_WINDOW[0] or new_height > MAX_WINDOW[1]:
             continue
         # FieldDialogSetSize keeps x/y unless it must shift the window back inside the screen.

@@ -7,6 +7,9 @@ from text import field_layout, review, workspace
 from text.field_edits import restore_split_messages
 
 
+WIDTH_ONLY = "가로만 자동 조정"
+
+
 def _disc_reasons(sources, number, name, manifest):
     try:
         _, ko, _, _, _, _, prepared = sources.disc(number)
@@ -17,7 +20,7 @@ def _disc_reasons(sources, number, name, manifest):
 
     if layout.warning:
         return None
-    groups, exclusions = field_layout.window_usage(layout)
+    groups, exclusions = field_layout.window_usage(layout, include_choices=True)
     fixed = {adjacent[0] for edit in manifest if number in edit["discs"] and "string_id" in edit and
              (edit.get("window_size") or edit.get("window_width"))
              for ref in layout.references.get(edit["string_id"], ())
@@ -30,6 +33,8 @@ def _disc_reasons(sources, number, name, manifest):
             reason = "수동 고정 크기"
         elif field_layout.ordinary_geometry(layout, address) is None:
             reason = "창 크기·위치 확인 불가"
+        elif field_layout.width_only_group(layout, uses, exclusions):
+            reason = WIDTH_ONLY
         for at, _ in uses:
             exclusions[at] = reason
     for index, refs in layout.references.items():
@@ -42,8 +47,10 @@ def _disc_reasons(sources, number, name, manifest):
 def _display(reasons):
     if reasons == {""}:
         return "자동 조정 가능"
-    excluded = " · ".join(sorted(reasons - {""}))
-    if "" in reasons:
+    excluded = " · ".join(sorted(reasons - {"", WIDTH_ONLY}))
+    if not excluded:
+        return WIDTH_ONLY if reasons == {WIDTH_ONLY} else "호출에 따라 가로만 자동 조정"
+    if reasons & {"", WIDTH_ONLY}:
         return "일부 호출만 자동 조정 (" + excluded + ")"
     return excluded + " · 자동 조정 제외"
 

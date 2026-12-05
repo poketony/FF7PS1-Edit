@@ -677,14 +677,16 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
             texts[i] = result
     if line_edits and advances is None:
         raise ValueError(f"Disc {number} {name}: editable line breaks require native FIELD metrics")
-    if advances is not None and (texts or line_edits):
+    if advances is not None and edits:
         from text.field_layout import resize_ordinary
         font_widths = dict(zip(font[0], font[2], strict=True)) if codes and 13 in font[2] else {}
         added = {code: char for char, code in codes.items()}
-        added_widths = {code: font_widths[char] for code, char in added.items()} if font_widths else {}
+        # FIELD glyph records carry the packed native bearing and glyph advance.
+        added_widths = {code: (width & 31) + (width >> 5)
+                        for code, char in added.items() if (width := font_widths.get(char)) is not None}
         window_edits.update(resize_ordinary(
             layout, texts, advances | added_widths, added, window_edits, fixed_windows,
-            f"Disc {number} {name}", align_quotes=align_quotes, line_edits=line_edits,
+            f"Disc {number} {name}", align_quotes=align_quotes, line_edits=line_edits, edited=edits,
         ))
     if not texts and not window_edits and not tutorial_edits:
         return current, None

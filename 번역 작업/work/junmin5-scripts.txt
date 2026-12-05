@@ -1,0 +1,139 @@
+02f0: mpnam 00
+02f2: akao 00 00 00 2a 40 27 00 00 00 00 00 00 00
+0300: ret
+0301: ret
+0302: ret
+0303: if2 20 00 00 96 01 00 07
+030b: reqew 04 c3
+030e: reqsw 07 c3
+0311: ret
+0312: ret
+0313: ret
+0314: ret
+0315: ret
+0316: ret
+0317: ret
+0318: ret
+0319: ret
+031a: ret
+031b: ret
+031c: char 00
+031e: pc 00
+0320: ret
+0321: ret
+0322: ret
+0323: ret
+0324: tlkon 01
+0326: solid 01
+0328: visi 00
+032a: ret
+032b: char 01
+032d: pc 02
+032f: ret
+0330: ret
+0331: ret
+0332: ret
+0333: char 02
+0335: pc 08
+0337: ret
+0338: ret
+0339: ret
+033a: ret
+033b: char 03
+033d: if2 20 00 00 96 01 00 0b
+0345: cc 07
+0347: tlkon 00
+0349: solid 00
+034b: visi 01
+034d: skip 07
+034f: tlkon 01
+0351: solid 01
+0353: visi 00
+0355: ret
+0356: ret
+0357: ret
+0358: ret
+0359: ret
+035a: char 04
+035c: talkR 00 c8
+035f: tlkon 01
+0361: solid 01
+0363: visi 00
+0365: ret
+0366: if2 20 00 00 f0 03 04 21
+036e: xyzi 00 00 97 00 bf 00 2e 00 05 00
+0379: dir 00 80
+037c: tlkon 00
+037e: solid 00
+0380: visi 01
+0382: canm! 00 1e 3b 01
+0387: wait 3c 00
+038a: back 08
+038c: skip 27
+038e: if2 20 00 00 96 01 00 1f
+0396: xyzi 00 00 97 00 bf 00 2e 00 05 00
+03a1: dir 00 80
+03a4: tlkon 00
+03a6: solid 00
+03a8: visi 01
+03aa: canm! 00 1e 3b 01
+03af: wait 3c 00
+03b2: back 08
+03b4: ret
+03b5: uc 01
+03b7: menu 01
+03b9: animw
+03ba: canm! 00 3b 59 01
+03bf: if2 20 00 00 f0 03 04 29
+03c7: if 50 11 01 00 10
+03cd: wsize 00 08 00 08 00 d3 00 29 00
+03d7: mes 00 04
+03da: skip 12
+03dc: wsize 00 08 00 08 00 f9 00 39 00
+03e6: mes 00 03
+03e9: set 50 11 01
+03ed: skip 27
+03ef: if 50 11 01 00 10
+03f5: wsize 00 08 00 08 00 90 00 39 00
+03ff: mes 00 02
+0402: skip 12
+0404: wsize 00 08 00 08 00 b0 00 29 00
+040e: mes 00 01
+0411: set 50 11 01
+0415: canm! 00 00 1d 01
+041a: uc 00
+041c: menu 00
+041e: ret
+041f: ret
+0420: char 05
+0422: tlkon 01
+0424: solid 01
+0426: visi 00
+0428: ret
+0429: if f0 76 06 09 09
+042f: tlkon 01
+0431: solid 01
+0433: visi 00
+0435: skip 17
+0437: xyzi 00 00 f5 ff da ff 28 00 10 00
+0442: dir 00 60
+0445: tlkon 00
+0447: solid 00
+0449: visi 01
+044b: blink 01
+044d: ret
+044e: ret
+044f: uc 01
+0451: menu 01
+0453: akao 00 00 00 28 40 68 01 00 00 00 00 00 00
+0461: stitm 00 5f 00 01
+0466: biton f0 76 06
+046a: wsizw 02 38 00 0a 00 c0 00 19 00
+0474: mes 02 05
+0477: tlkon 01
+0479: solid 01
+047b: visi 00
+047d: uc 00
+047f: menu 00
+0481: ret
+0482: ret

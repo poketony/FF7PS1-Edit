@@ -1,0 +1,7270 @@
+[
+  {
+    "scene": 139,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 146,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファニーフェイス",
+    "korean": "퍼니-페이스",
+    "status": "editable",
+    "japanese_hex": "44 A4 74 D0 44 AA 6C 58",
+    "patched_hex": "FC 77 32 D0 FC 78 6C 58",
+    "modern_candidates": [],
+    "formations": [
+      556,
+      557
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "퍼니-페이스",
+      "2": "퍼니-페이스",
+      "3": "퍼니-페이스"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "퍼니 페이스",
+    "reason": "장음 기호를 별도 하이픈으로 옮긴 현행 퍼니-페이스를 교정. 같은 적의 정식 한국어 전문은 직접 확인하지 못했다.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 149,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ギロフェルゴ",
+    "korean": "기로펠고",
+    "status": "editable",
+    "japanese_hex": "0C 8E 44 AA 8A 12",
+    "patched_hex": "71 8E FC 79 1E",
+    "modern_candidates": [],
+    "formations": [
+      558,
+      559
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "기로펠고",
+      "2": "기로펠고",
+      "3": "기로펠고"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "기로펠고",
+    "reason": "원문 음역인 현행 표기를 유지. 같은 적의 정식 한국어 직접 자료 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 150,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "鎖",
+    "korean": "사슬",
+    "status": "editable",
+    "japanese_hex": "FB B9",
+    "patched_hex": "6D BF",
+    "modern_candidates": [],
+    "formations": [
+      558,
+      559
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "사슬",
+      "2": "사슬",
+      "3": "사슬"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "사슬",
+    "reason": "매달리는 적과 같은 진형에 저장된 구성 요소명. 일반 명사 사슬을 유지하며 독립 몬스터의 설정을 덧붙이지 않는다.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 561,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "カッター",
+    "korean": "커터-",
+    "status": "editable",
+    "japanese_hex": "4A 9C 5E D0",
+    "patched_hex": "FC 45 D9 D0",
+    "modern_candidates": [],
+    "formations": [
+      556,
+      557
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "커터-",
+      "2": "커터-",
+      "3": "커터-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fe2",
+          "at": "0x0162"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x101d",
+          "at": "0x019d"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x105a",
+          "at": "0x01da"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "커터",
+    "reason": "현행의 장음 하이픈을 제거한 동작명. 같은 기술의 정식 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 562,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "のろいの言葉",
+    "korean": "저주의 말",
+    "status": "editable",
+    "japanese_hex": "7B 8F 6D 7B FC 58 FC 59",
+    "patched_hex": "94 9A 7B E4 26",
+    "modern_candidates": [],
+    "formations": [
+      556,
+      557
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "저주의 말",
+      "2": "저주의 말",
+      "3": "저주의 말"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fd1",
+          "at": "0x0151"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "저주의 말",
+    "reason": "원문의 저주를 담은 말이라는 뜻과 자연스러운 현행 명칭 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 563,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファニーのいき",
+    "korean": "퍼니-의 숨",
+    "status": "editable",
+    "japanese_hex": "44 A4 74 D0 7B 6D 4D",
+    "patched_hex": "FC 77 32 D0 7B E4 FB 62",
+    "modern_candidates": [],
+    "formations": [
+      556,
+      557
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "퍼니-의 숨",
+      "2": "퍼니-의 숨",
+      "3": "퍼니-의 숨"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x100c",
+          "at": "0x018c"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "퍼니의 숨결",
+    "reason": "앞의 퍼니 페이스 이름을 줄여 부르는 ファニー와 호흡의 いきを 살림. 원문에 없는 화염·독 속성을 이름에 추가하지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 564,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "じょうしょう",
+    "korean": "상승",
+    "status": "editable",
+    "japanese_hex": "17 A3 69 57 A3 69",
+    "patched_hex": "0A FB 70",
+    "modern_candidates": [],
+    "formations": [
+      556,
+      557
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "상승",
+      "2": "상승",
+      "3": "상승"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f97",
+          "at": "0x0117"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "상승",
+    "reason": "높이 올라가는 동작명. 원문에 없는 강화 효과나 공중 공격을 덧붙이지 않음. 실제 이름 표시 여부는 별도 검수.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 571,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ギロチン",
+    "korean": "길로틴",
+    "status": "editable",
+    "japanese_hex": "0C 8E 60 98",
+    "patched_hex": "FA 31 8E FA 2E",
+    "modern_candidates": [],
+    "formations": [
+      558,
+      559
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "길로틴",
+      "2": "길로틴",
+      "3": "길로틴"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x10e6",
+          "at": "0x0266"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "길로틴",
+    "reason": "현행 외래어 기술명을 유지. 같은 기술의 공식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 287,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "変形1(この字を見たらレポート)",
+    "korean": "둥충1(렇의선지잭노원음는-트즈",
+    "status": "debug_text",
+    "japanese_hex": "FA 7A FC 32 34 DF 53 7B FB 50 9B FB CF 5F 87 8C 31 D0 66 E0",
+    "patched_hex": "FA 7A FC 32 34 DF 53 7B FB 50 9B FB CF 5F 87 8C 31 D0 66 E0",
+    "modern_candidates": [],
+    "formations": [
+      558,
+      559
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "둥충1(렇의선지잭노원음는-트즈",
+      "2": "둥충1(렇의선지잭노원음는-트즈",
+      "3": "둥충1(렇의선지잭노원음는-트즈"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              2
+            ]
+          ],
+          "offset_in_scene": "0x1167",
+          "at": "0x02e7"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "변형1(이 글자가 보이면 보고)",
+    "reason": "개발자용으로 보이는 괄호 안 지시도 원문 일부로 번역. 숫자1과 괄호를 보존하고 일반 필살기처럼 새 이름을 붙이지 않음. 원본에서 실제 호출되지만 표시 여부는 미확인.",
+    "evidence_level": "internal",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (139, 'ability', 5, None, None): no native battle glyph for U+D615 / 디스크2: (139, 'ability', 5, None, None): no native battle glyph for U+D615 / 디스크3: (139, 'ability', 5, None, None): no native battle glyph for U+D615"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 572,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "鎖につかまる",
+    "korean": "웨던발들플을",
+    "status": "editable",
+    "japanese_hex": "FB B9 75 63 4B 7D 8B",
+    "patched_hex": "FB B9 75 63 4B 7D 8B",
+    "modern_candidates": [],
+    "formations": [
+      558,
+      559
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "웨던발들플을",
+      "2": "웨던발들플을",
+      "3": "웨던발들플을"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1116",
+          "at": "0x0296"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "사슬 붙잡기",
+    "reason": "사슬을 붙잡는 내부 동작을 이름 형식으로 번역. 아래 실패 동작과 같은 사슬 붙잡기를 되풀이.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 139,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 573,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "鎖につかまるけど失敗",
+    "korean": "웨던발들플을런까턴털",
+    "status": "editable",
+    "japanese_hex": "FB B9 75 63 4B 7D 8B 51 27 FC 60 FC 61",
+    "patched_hex": "FB B9 75 63 4B 7D 8B 51 27 FC 60 FC 61",
+    "modern_candidates": [],
+    "formations": [
+      558,
+      559
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "웨던발들플을런까턴털",
+      "2": "웨던발들플을런까턴털",
+      "3": "웨던발들플을런까턴털"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1130",
+          "at": "0x02b0"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "사슬 붙잡기 실패",
+    "reason": "위와 같은 행동의 실패 변형. 같은 일본어 공통 부분은 같은 한국어로 대응하며 실패라는 조건을 남김.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 145,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ミラージュ",
+    "korean": "미라쥬-",
+    "status": "editable",
+    "japanese_hex": "7E 86 D0 16 A0",
+    "patched_hex": "62 A8 FC 04 D0",
+    "modern_candidates": [],
+    "formations": [
+      561,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "미라쥬-",
+      "2": "미라쥬-",
+      "3": "미라쥬-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "미라주",
+    "reason": "ミラージュ의 외래어 표기를 미라주로 정리. 장음의 별도 하이픈은 제거. 같은 적의 정식 한국어 전문은 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 146,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファニーフェイス",
+    "korean": "퍼니-페이스",
+    "status": "editable",
+    "japanese_hex": "44 A4 74 D0 44 AA 6C 58",
+    "patched_hex": "FC 77 32 D0 FC 78 6C 58",
+    "modern_candidates": [],
+    "formations": [
+      560,
+      561
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "퍼니-페이스",
+      "2": "퍼니-페이스",
+      "3": "퍼니-페이스"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "퍼니 페이스",
+    "reason": "장음 기호를 별도 하이픈으로 옮긴 현행 퍼니-페이스를 교정. 같은 적의 정식 한국어 전문은 직접 확인하지 못했다.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 147,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ジャッジ",
+    "korean": "저울",
+    "status": "editable",
+    "japanese_hex": "16 9E 9C 16",
+    "patched_hex": "94 FB B3",
+    "modern_candidates": [],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "저울",
+      "2": "저울",
+      "3": "저울"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "저지",
+    "reason": "고유 적명 ジャッジ를 저지로 음역. 현행 저울은 적의 모양에 의존해 이름을 다른 명사로 바꾼 번역이라 교정. 현대판 저지먼트 레이는 다른 전체 명칭이므로 공식 적명 근거로 쓰지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 559,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スイングアタック",
+    "korean": "스윙 어택",
+    "status": "editable",
+    "japanese_hex": "58 6C 98 0E 6A 5E 9C 4E",
+    "patched_hex": "58 FA B5 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      561,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스윙 어택",
+      "2": "스윙 어택",
+      "3": "스윙 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0edd",
+          "at": "0x005d"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f12",
+          "at": "0x0092"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "스윙 어택",
+    "reason": "자연스러운 현행 음역 유지. 같은 기술의 정식 한국어 전문 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 561,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "カッター",
+    "korean": "커터-",
+    "status": "editable",
+    "japanese_hex": "4A 9C 5E D0",
+    "patched_hex": "FC 45 D9 D0",
+    "modern_candidates": [],
+    "formations": [
+      560,
+      561
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "커터-",
+      "2": "커터-",
+      "3": "커터-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1070",
+          "at": "0x01f0"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x10ab",
+          "at": "0x022b"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x10e8",
+          "at": "0x0268"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "커터",
+    "reason": "현행의 장음 하이픈을 제거한 동작명. 같은 기술의 정식 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 562,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "のろいの言葉",
+    "korean": "저주의 말",
+    "status": "editable",
+    "japanese_hex": "7B 8F 6D 7B FC 58 FC 59",
+    "patched_hex": "94 9A 7B E4 26",
+    "modern_candidates": [],
+    "formations": [
+      560,
+      561
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "저주의 말",
+      "2": "저주의 말",
+      "3": "저주의 말"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x105f",
+          "at": "0x01df"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "저주의 말",
+    "reason": "원문의 저주를 담은 말이라는 뜻과 자연스러운 현행 명칭 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 563,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファニーのいき",
+    "korean": "퍼니-의 숨",
+    "status": "editable",
+    "japanese_hex": "44 A4 74 D0 7B 6D 4D",
+    "patched_hex": "FC 77 32 D0 7B E4 FB 62",
+    "modern_candidates": [],
+    "formations": [
+      560,
+      561
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "퍼니-의 숨",
+      "2": "퍼니-의 숨",
+      "3": "퍼니-의 숨"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x109a",
+          "at": "0x021a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "퍼니의 숨결",
+    "reason": "앞의 퍼니 페이스 이름을 줄여 부르는 ファニー와 호흡의 いきを 살림. 원문에 없는 화염·독 속성을 이름에 추가하지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 564,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "じょうしょう",
+    "korean": "상승",
+    "status": "editable",
+    "japanese_hex": "17 A3 69 57 A3 69",
+    "patched_hex": "0A FB 70",
+    "modern_candidates": [],
+    "formations": [
+      560,
+      561
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "상승",
+      "2": "상승",
+      "3": "상승"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1025",
+          "at": "0x01a5"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "상승",
+    "reason": "높이 올라가는 동작명. 원문에 없는 강화 효과나 공중 공격을 덧붙이지 않음. 실제 이름 표시 여부는 별도 검수.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 565,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スピンアタック",
+    "korean": "스핀 어택",
+    "status": "editable",
+    "japanese_hex": "58 2B 98 6A 5E 9C 4E",
+    "patched_hex": "58 FC 89 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스핀 어택",
+      "2": "스핀 어택",
+      "3": "스핀 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x11be",
+          "at": "0x033e"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x11d5",
+          "at": "0x0355"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "스핀 어택",
+    "reason": "같은 원문 명칭이 두 기술ID에 있으므로 같은 현행 음역을 유지. 같은 기술의 공식 한국어 전문 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 88,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "????",
+    "korean": "????",
+    "status": "no_japanese_text",
+    "japanese_hex": "AF AF AF AF",
+    "patched_hex": "AF AF AF AF",
+    "modern_candidates": [],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "????",
+      "2": "????",
+      "3": "????"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x11ad",
+          "at": "0x032d"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "????",
+    "reason": "원문 네 개의 ASCII 물음표 자체가 기술명. 번역하거나 전각으로 바꾸지 않음.",
+    "evidence_level": "literal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 8,
+    "actor": null,
+    "script": null,
+    "entity_id": 566,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "左下へかたむく",
+    "korean": "입명되들노었래",
+    "status": "editable",
+    "japanese_hex": "FB C2 FB 08 47 4B 5F 81 4F",
+    "patched_hex": "FB C2 FB 08 47 4B 5F 81 4F",
+    "modern_candidates": [],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "입명되들노었래",
+      "2": "입명되들노었래",
+      "3": "입명되들노었래"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              4
+            ]
+          ],
+          "offset_in_scene": "0x12b4",
+          "at": "0x0434"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "왼쪽 아래로 기울기",
+    "reason": "방향과 기울어지는 동작을 모두 보존. 일반 공격명과 구별되는 내부 자세 이름이며 화면 표시 여부는 미확인.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 9,
+    "actor": null,
+    "script": null,
+    "entity_id": 567,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スピンアタック",
+    "korean": "스핀 어택",
+    "status": "editable",
+    "japanese_hex": "58 2B 98 6A 5E 9C 4E",
+    "patched_hex": "58 FC 89 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스핀 어택",
+      "2": "스핀 어택",
+      "3": "스핀 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1218",
+          "at": "0x0398"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x122f",
+          "at": "0x03af"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "스핀 어택",
+    "reason": "같은 원문 명칭이 두 기술ID에 있으므로 같은 현행 음역을 유지. 같은 기술의 공식 한국어 전문 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 10,
+    "actor": null,
+    "script": null,
+    "entity_id": 28,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファイラ",
+    "korean": "파이라",
+    "status": "editable",
+    "japanese_hex": "44 A4 6C 86",
+    "patched_hex": "08 6C A8",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_HedgehogPie_TripleFira",
+        "korean": "파이라",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "파이라",
+      "2": "파이라",
+      "3": "파이라"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1207",
+          "at": "0x0387"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "파이라",
+    "reason": "리메이크의 같은 마법명 정식 파이라 채택. 같은 원문 명칭과 기존 전투 표기를 유지.",
+    "evidence_level": "official_magic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "ファイラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_004_atk002",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ファイラ",
+        "kr_text": "파이라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "ファイラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_HedgehogPie_TripleFira",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ファイラ",
+        "kr_text": "파이라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      }
+    ]
+  },
+  {
+    "scene": 140,
+    "kind": "ability",
+    "slot": 11,
+    "actor": null,
+    "script": null,
+    "entity_id": 568,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "右下へかたむく",
+    "korean": "령명되들노었래",
+    "status": "editable",
+    "japanese_hex": "FA A8 FB 08 47 4B 5F 81 4F",
+    "patched_hex": "FA A8 FB 08 47 4B 5F 81 4F",
+    "modern_candidates": [],
+    "formations": [
+      562,
+      563
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "령명되들노었래",
+      "2": "령명되들노었래",
+      "3": "령명되들노었래"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              5
+            ]
+          ],
+          "offset_in_scene": "0x12f7",
+          "at": "0x0477"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "오른쪽 아래로 기울기",
+    "reason": "왼쪽 아래로 기울기와 공통 동작을 같게 옮기고 방향만 원문대로 구별.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 145,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ミラージュ",
+    "korean": "미라쥬-",
+    "status": "editable",
+    "japanese_hex": "7E 86 D0 16 A0",
+    "patched_hex": "62 A8 FC 04 D0",
+    "modern_candidates": [],
+    "formations": [
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "미라쥬-",
+      "2": "미라쥬-",
+      "3": "미라쥬-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "미라주",
+    "reason": "ミラージュ의 외래어 표기를 미라주로 정리. 장음의 별도 하이픈은 제거. 같은 적의 정식 한국어 전문은 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 146,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファニーフェイス",
+    "korean": "퍼니-페이스",
+    "status": "editable",
+    "japanese_hex": "44 A4 74 D0 44 AA 6C 58",
+    "patched_hex": "FC 77 32 D0 FC 78 6C 58",
+    "modern_candidates": [],
+    "formations": [
+      564,
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "퍼니-페이스",
+      "2": "퍼니-페이스",
+      "3": "퍼니-페이스"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "퍼니 페이스",
+    "reason": "장음 기호를 별도 하이픈으로 옮긴 현행 퍼니-페이스를 교정. 같은 적의 정식 한국어 전문은 직접 확인하지 못했다.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 148,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ブラックバット",
+    "korean": "블랙 배트",
+    "status": "editable",
+    "japanese_hex": "04 86 9C 4E 00 9C 66",
+    "patched_hex": "52 FA 6C E4 FB 21 66",
+    "modern_candidates": [],
+    "formations": [
+      564,
+      566,
+      567
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "블랙 배트",
+      "2": "블랙 배트",
+      "3": "블랙 배트"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "블랙 배트",
+    "reason": "자연스러운 현행 음역 유지. 같은 적의 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 559,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スイングアタック",
+    "korean": "스윙 어택",
+    "status": "editable",
+    "japanese_hex": "58 6C 98 0E 6A 5E 9C 4E",
+    "patched_hex": "58 FA B5 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스윙 어택",
+      "2": "스윙 어택",
+      "3": "스윙 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0edd",
+          "at": "0x005d"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f12",
+          "at": "0x0092"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "스윙 어택",
+    "reason": "자연스러운 현행 음역 유지. 같은 기술의 정식 한국어 전문 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 561,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "カッター",
+    "korean": "커터-",
+    "status": "editable",
+    "japanese_hex": "4A 9C 5E D0",
+    "patched_hex": "FC 45 D9 D0",
+    "modern_candidates": [],
+    "formations": [
+      564,
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "커터-",
+      "2": "커터-",
+      "3": "커터-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1070",
+          "at": "0x01f0"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x10ab",
+          "at": "0x022b"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x10e8",
+          "at": "0x0268"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "커터",
+    "reason": "현행의 장음 하이픈을 제거한 동작명. 같은 기술의 정식 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 562,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "のろいの言葉",
+    "korean": "저주의 말",
+    "status": "editable",
+    "japanese_hex": "7B 8F 6D 7B FC 58 FC 59",
+    "patched_hex": "94 9A 7B E4 26",
+    "modern_candidates": [],
+    "formations": [
+      564,
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "저주의 말",
+      "2": "저주의 말",
+      "3": "저주의 말"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x105f",
+          "at": "0x01df"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "저주의 말",
+    "reason": "원문의 저주를 담은 말이라는 뜻과 자연스러운 현행 명칭 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 563,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファニーのいき",
+    "korean": "퍼니-의 숨",
+    "status": "editable",
+    "japanese_hex": "44 A4 74 D0 7B 6D 4D",
+    "patched_hex": "FC 77 32 D0 7B E4 FB 62",
+    "modern_candidates": [],
+    "formations": [
+      564,
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "퍼니-의 숨",
+      "2": "퍼니-의 숨",
+      "3": "퍼니-의 숨"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x109a",
+          "at": "0x021a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 146
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "퍼니의 숨결",
+    "reason": "앞의 퍼니 페이스 이름을 줄여 부르는 ファニー와 호흡의 いきを 살림. 원문에 없는 화염·독 속성을 이름에 추가하지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 564,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "じょうしょう",
+    "korean": "상승",
+    "status": "editable",
+    "japanese_hex": "17 A3 69 57 A3 69",
+    "patched_hex": "0A FB 70",
+    "modern_candidates": [],
+    "formations": [
+      564,
+      565
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "상승",
+      "2": "상승",
+      "3": "상승"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1025",
+          "at": "0x01a5"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "상승",
+    "reason": "높이 올라가는 동작명. 원문에 없는 강화 효과나 공중 공격을 덧붙이지 않음. 실제 이름 표시 여부는 별도 검수.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 141,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 569,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "吸血",
+    "korean": "흡혈",
+    "status": "editable",
+    "japanese_hex": "FB 66 FA 59",
+    "patched_hex": "FC B4 FA 36",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_ChuseTank_Bloodsucking",
+        "korean": "흡혈",
+        "native_glyphs_available": false
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_Cripshay_CatchDrain",
+        "korean": "흡혈",
+        "native_glyphs_available": false
+      }
+    ],
+    "formations": [
+      564,
+      566,
+      567
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "흡혈",
+      "2": "흡혈",
+      "3": "흡혈"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1164",
+          "at": "0x02e4"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 2,
+          "enemy_id": 148
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "흡혈",
+    "reason": "원문의 동작명과 현행 표기를 유지. 리메이크의 같은 어휘 흡혈도 확인했으나 다른 적의 기술이므로 동일 개체·효과의 근거로 삼지 않음.",
+    "evidence_level": "generic",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (141, 'ability', 6, None, None): no native battle glyph for U+D608 / 디스크2: (141, 'ability', 6, None, None): no native battle glyph for U+D608 / 디스크3: (141, 'ability', 6, None, None): no native battle glyph for U+D608"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸血"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_ChuseTank_Bloodsucking",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸血",
+        "kr_text": "흡혈",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸血"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_Cripshay_CatchDrain",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸血",
+        "kr_text": "흡혈",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 142,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 148,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ブラックバット",
+    "korean": "블랙 배트",
+    "status": "editable",
+    "japanese_hex": "04 86 9C 4E 00 9C 66",
+    "patched_hex": "52 FA 6C E4 FB 21 66",
+    "modern_candidates": [],
+    "formations": [
+      568,
+      569,
+      570,
+      571
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "블랙 배트",
+      "2": "블랙 배트",
+      "3": "블랙 배트"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "블랙 배트",
+    "reason": "자연스러운 현행 음역 유지. 같은 적의 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 142,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 569,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "吸血",
+    "korean": "흡혈",
+    "status": "editable",
+    "japanese_hex": "FB 66 FA 59",
+    "patched_hex": "FC B4 FA 36",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_ChuseTank_Bloodsucking",
+        "korean": "흡혈",
+        "native_glyphs_available": false
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_Cripshay_CatchDrain",
+        "korean": "흡혈",
+        "native_glyphs_available": false
+      }
+    ],
+    "formations": [
+      568,
+      569,
+      570,
+      571
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "흡혈",
+      "2": "흡혈",
+      "3": "흡혈"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0eca",
+          "at": "0x004a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 148
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "흡혈",
+    "reason": "원문의 동작명과 현행 표기를 유지. 리메이크의 같은 어휘 흡혈도 확인했으나 다른 적의 기술이므로 동일 개체·효과의 근거로 삼지 않음.",
+    "evidence_level": "generic",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (142, 'ability', 0, None, None): no native battle glyph for U+D608 / 디스크2: (142, 'ability', 0, None, None): no native battle glyph for U+D608 / 디스크3: (142, 'ability', 0, None, None): no native battle glyph for U+D608"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸血"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_ChuseTank_Bloodsucking",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸血",
+        "kr_text": "흡혈",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸血"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_Cripshay_CatchDrain",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸血",
+        "kr_text": "흡혈",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 143,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 151,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "イン",
+    "korean": "음",
+    "status": "editable",
+    "japanese_hex": "6C 98",
+    "patched_hex": "8C",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "음",
+      "2": "음",
+      "3": "음"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "인",
+    "reason": "カタカナ 인명을 인으로 옮겨 뒤의 インパンチ와 대응시킨다. 음양의 뜻만으로 음이라는 한국 한자음을 확정하지 않음. 현대판 개별 머리 이름의 정식 한국어는 직접 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 152,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤン",
+    "korean": "양",
+    "status": "editable",
+    "japanese_hex": "90 98",
+    "patched_hex": "FB 8D",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "양",
+      "2": "양",
+      "3": "양"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "양",
+    "reason": "개별 머리의 이름과 메시지 주어를 양으로 통일. 정식 한국어 개별 이름 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 153,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "イン・ヤン",
+    "korean": "음ㆍ양",
+    "status": "editable",
+    "japanese_hex": "6C 98 CE 90 98",
+    "patched_hex": "8C CE FB 8D",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "음ㆍ양",
+      "2": "음ㆍ양",
+      "3": "음ㆍ양"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "인・양",
+    "reason": "두 개별 명칭을 결합하고 원문 이름 내부의 가운데점을 보존. 현대판 イン＆ヤン의 연결 부호와 한국어 전체 표기는 직접 미확인이라 앤이나 &를 임의로 추가하지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (143, 'enemy', 2, None, None): no native battle glyph for U+30FB / 디스크2: (143, 'enemy', 2, None, None): no native battle glyph for U+30FB / 디스크3: (143, 'enemy', 2, None, None): no native battle glyph for U+30FB"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 574,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "インパンチ",
+    "korean": "이좋난좋문",
+    "status": "editable",
+    "japanese_hex": "6C 98 29 98 60",
+    "patched_hex": "6C 98 29 98 60",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "이좋난좋문",
+      "2": "이좋난좋문",
+      "3": "이좋난좋문"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f0f",
+          "at": "0x008f"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "인 펀치",
+    "reason": "개별 적명 인을 그대로 사용한 펀치. 읽을 수 없는 현행 문자열을 교정하며 다른 주체의 공격으로 바꾸지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 575,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "サドインアタック",
+    "korean": "새디스틱 어택",
+    "status": "editable",
+    "japanese_hex": "54 26 6C 98 6A 5E 9C 4E",
+    "patched_hex": "FB 4B FA 97 58 FA 28 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "새디스틱 어택",
+      "2": "새디스틱 어택",
+      "3": "새디스틱 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0efe",
+          "at": "0x007e"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f25",
+          "at": "0x00a5"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "새디스틱 어택",
+    "reason": "サド와 イン을 겹친 조합으로 읽히는 기술명. 가학적 공격의 뉘앙스를 전하는 현행 표현을 유지. 공식 전문 및 조어 의도는 직접 미확인이라 해석 확정으로 기록하지 않음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 334,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "消える",
+    "korean": "램내을",
+    "status": "editable",
+    "japanese_hex": "FA 98 6F 8B",
+    "patched_hex": "FA 98 6F 8B",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "램내을",
+      "2": "램내을",
+      "3": "램내을"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              3
+            ]
+          ],
+          "offset_in_scene": "0x0f4a",
+          "at": "0x00ca"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              3
+            ]
+          ],
+          "offset_in_scene": "0x10ea",
+          "at": "0x026a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "사라지기",
+    "reason": "같은 기술ID334의 원문·원시 바이트와 앞선 주논/코스모 번역 사라지기가 일치. 사망 때의 내부 동작 호출과 실제 이름 표시 여부는 구별.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 34,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "サンダラ",
+    "korean": "선더라",
+    "status": "editable",
+    "japanese_hex": "54 98 1E 86",
+    "patched_hex": "FB 50 55 A8",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Fly_Thundara",
+        "korean": "선더라",
+        "native_glyphs_available": true
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Thundara",
+        "korean": "선더라",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "선더라",
+      "2": "선더라",
+      "3": "선더라"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1035",
+          "at": "0x01b5"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "선더라",
+    "reason": "리메이크의 같은 마법명 정식 선더라를 채택.",
+    "evidence_level": "official_magic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "サンダラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_006_atk002",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "サンダラ",
+        "kr_text": "선더라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "サンダラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Fly_Thundara",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "サンダラ",
+        "kr_text": "선더라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "サンダラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Thundara",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "サンダラ",
+        "kr_text": "선더라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      }
+    ]
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 31,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ブリザラ",
+    "korean": "할리각흉",
+    "status": "editable",
+    "japanese_hex": "04 88 14 86",
+    "patched_hex": "04 88 14 86",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "할리각흉",
+      "2": "할리각흉",
+      "3": "할리각흉"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x108c",
+          "at": "0x020c"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "블리자라",
+    "reason": "리메이크의 같은 마법명 정식 블리자라를 채택. 현행 미해석 문자열을 교정.",
+    "evidence_level": "official_magic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "ブリザラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_005_atk002",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ブリザラ",
+        "kr_text": "블리자라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      }
+    ]
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 576,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤン自爆",
+    "korean": "양 자폭",
+    "status": "editable",
+    "japanese_hex": "90 98 FA 1F FA 20",
+    "patched_hex": "FB 8D E4 92 FC 7F",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "양 자폭",
+      "2": "양 자폭",
+      "3": "양 자폭"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fe7",
+          "at": "0x0167"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1046",
+          "at": "0x01c6"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x109d",
+          "at": "0x021d"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "양 자폭",
+    "reason": "개별 적명 양과 자폭의 행위를 모두 보존. 원문에 없는 느낌표를 덧붙이지 않음.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 577,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤンよろこび",
+    "korean": "일좋전인렇봐",
+    "status": "editable",
+    "japanese_hex": "90 98 95 8F 53 03",
+    "patched_hex": "90 98 95 8F 53 03",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "일좋전인렇봐",
+      "2": "일좋전인렇봐",
+      "3": "일좋전인렇봐"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              4
+            ]
+          ],
+          "offset_in_scene": "0x1120",
+          "at": "0x02a0"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "양의 기쁨",
+    "reason": "주체 양과 기뻐하는 내부 반응명. 아래 표시 문장의 기뻐하고 있다와 의미를 맞춤.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 578,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤンこうこつ",
+    "korean": "일좋렇부렇발",
+    "status": "editable",
+    "japanese_hex": "90 98 53 69 53 63",
+    "patched_hex": "90 98 53 69 53 63",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "일좋렇부렇발",
+      "2": "일좋렇부렇발",
+      "3": "일좋렇부렇발"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              5
+            ]
+          ],
+          "offset_in_scene": "0x115f",
+          "at": "0x02df"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "양의 황홀경",
+    "reason": "こうこつ의 도취·황홀한 상태를 살린 내부 반응명. 아래 메시지 興奮과는 원문 어휘가 달라 억지로 같은 단어로 통일하지 않음.",
+    "evidence_level": "internal",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 1,
+    "script": 4,
+    "entity_id": 152,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤンはよろこんでいる。",
+    "korean": "양은 기쁜것 같다",
+    "status": "editable",
+    "japanese_hex": "90 98 41 95 8F 53 99 25 6D 8B 3E",
+    "patched_hex": "FB 8D 8A E4 71 FA 00 1F E4 17 79",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "양은 기쁜것 같다",
+      "2": "양은 기쁜것 같다",
+      "3": "양은 기쁜것 같다"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 1,
+      "script": 4,
+      "instruction_at_in_bank": "0x02c0",
+      "offset_in_scene": "0x1140",
+      "raw_93_instruction": "93 90 98 41 95 8F 53 99 25 6D 8B 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": false
+    },
+    "text": "양은 기뻐하고 있다.",
+    "reason": "원문은 기뻐한다고 직접 진술. 현행 기쁜 것 같다는 추측을 덜어 원문의 확신 정도로 맞춤. 문장부호는 한국어 마침표로 대응.",
+    "evidence_level": "message",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 143,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 1,
+    "script": 5,
+    "entity_id": 152,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤンは興奮している。",
+    "korean": "양은 흥분한것 같다",
+    "status": "editable",
+    "japanese_hex": "90 98 41 FA 9D FA 9E 57 65 6D 8B 3E",
+    "patched_hex": "FB 8D 8A E4 FC B5 89 A6 1F E4 17 79",
+    "modern_candidates": [],
+    "formations": [
+      572,
+      573,
+      574
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "양은 흥분한것 같다",
+      "2": "양은 흥분한것 같다",
+      "3": "양은 흥분한것 같다"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 1,
+      "script": 5,
+      "instruction_at_in_bank": "0x02ff",
+      "offset_in_scene": "0x117f",
+      "raw_93_instruction": "93 90 98 41 FA 9D FA 9E 57 65 6D 8B 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": false
+    },
+    "text": "양은 흥분하고 있다.",
+    "reason": "위와 같은 주체·서술 형식을 유지하고 원문의 상태 차이만 구별. 두 반응은 다른 스크립트라 종결형을 기계적으로 바꾸지 않음.",
+    "evidence_level": "message",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 154,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ロストナンバー",
+    "korean": "로스트 넘버-",
+    "status": "editable",
+    "japanese_hex": "8E 58 66 72 98 00 D0",
+    "patched_hex": "8E 58 66 E4 FA 4F 40 D0",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "로스트 넘버-",
+      "2": "로스트 넘버-",
+      "3": "로스트 넘버-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "로스트 넘버",
+    "reason": "현행 음역의 불필요한 끝 하이픈만 제거. 같은 이름의 세 적ID는 원본 변형 호출에 연결되므로 모두 같은 번역. 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 155,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ロストナンバー",
+    "korean": "로스트 넘버-",
+    "status": "editable",
+    "japanese_hex": "8E 58 66 72 98 00 D0",
+    "patched_hex": "8E 58 66 E4 FA 4F 40 D0",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "로스트 넘버-",
+      "2": "로스트 넘버-",
+      "3": "로스트 넘버-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "로스트 넘버",
+    "reason": "현행 음역의 불필요한 끝 하이픈만 제거. 같은 이름의 세 적ID는 원본 변형 호출에 연결되므로 모두 같은 번역. 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 156,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ロストナンバー",
+    "korean": "로스트 넘버-",
+    "status": "editable",
+    "japanese_hex": "8E 58 66 72 98 00 D0",
+    "patched_hex": "8E 58 66 E4 FA 4F 40 D0",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "로스트 넘버-",
+      "2": "로스트 넘버-",
+      "3": "로스트 넘버-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "로스트 넘버",
+    "reason": "현행 음역의 불필요한 끝 하이픈만 제거. 같은 이름의 세 적ID는 원본 변형 호출에 연결되므로 모두 같은 번역. 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 389,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "パンチ",
+    "korean": "난좋문",
+    "status": "editable",
+    "japanese_hex": "29 98 60",
+    "patched_hex": "29 98 60",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "난좋문",
+      "2": "난좋문",
+      "3": "난좋문"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0efa",
+          "at": "0x007a"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f11",
+          "at": "0x0091"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f41",
+          "at": "0x00c1"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f63",
+          "at": "0x00e3"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fbe",
+          "at": "0x013e"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1005",
+          "at": "0x0185"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x13f4",
+          "at": "0x0574"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x140a",
+          "at": "0x058a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "펀치",
+    "reason": "같은 일반 동작명 펀치. 앞선 코렐 열차 전투와 명칭은 같지만 기술ID는 달라 같은 기술 데이터라고 단정하지 않음.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 287,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "変形1(この字を見たらレポート)",
+    "korean": "둥충1(렇의선지잭노원음는-트즈",
+    "status": "debug_text",
+    "japanese_hex": "FA 7A FC 32 34 DF 53 7B FB 50 9B FB CF 5F 87 8C 31 D0 66 E0",
+    "patched_hex": "FA 7A FC 32 34 DF 53 7B FB 50 9B FB CF 5F 87 8C 31 D0 66 E0",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "둥충1(렇의선지잭노원음는-트즈",
+      "2": "둥충1(렇의선지잭노원음는-트즈",
+      "3": "둥충1(렇의선지잭노원음는-트즈"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              5
+            ]
+          ],
+          "offset_in_scene": "0x1193",
+          "at": "0x0313"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "변형1(이 글자가 보이면 보고)",
+    "reason": "개발자용으로 보이는 괄호 안 지시도 원문 일부로 번역. 숫자1과 괄호를 보존하고 일반 필살기처럼 새 이름을 붙이지 않음. 원본에서 실제 호출되지만 표시 여부는 미확인.",
+    "evidence_level": "internal",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (144, 'ability', 1, None, None): no native battle glyph for U+D615 / 디스크2: (144, 'ability', 1, None, None): no native battle glyph for U+D615 / 디스크3: (144, 'ability', 1, None, None): no native battle glyph for U+D615"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 288,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "変形2(この字を見たらレポート)",
+    "korean": "둥충2(렇의선지잭노원음는-트즈",
+    "status": "debug_text",
+    "japanese_hex": "FA 7A FC 32 35 DF 53 7B FB 50 9B FB CF 5F 87 8C 31 D0 66 E0",
+    "patched_hex": "FA 7A FC 32 35 DF 53 7B FB 50 9B FB CF 5F 87 8C 31 D0 66 E0",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "둥충2(렇의선지잭노원음는-트즈",
+      "2": "둥충2(렇의선지잭노원음는-트즈",
+      "3": "둥충2(렇의선지잭노원음는-트즈"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              4
+            ]
+          ],
+          "offset_in_scene": "0x1102",
+          "at": "0x0282"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "변형2(이 글자가 보이면 보고)",
+    "reason": "변형1과 같은 원문 괄호 지시·한국어 문구를 유지하고 숫자2만 원문대로 대응. 실제 호출과 화면 표시를 구별.",
+    "evidence_level": "internal",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (144, 'ability', 2, None, None): no native battle glyph for U+D615 / 디스크2: (144, 'ability', 2, None, None): no native battle glyph for U+D615 / 디스크3: (144, 'ability', 2, None, None): no native battle glyph for U+D615"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 34,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "サンダラ",
+    "korean": "선더라",
+    "status": "editable",
+    "japanese_hex": "54 98 1E 86",
+    "patched_hex": "FB 50 55 A8",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Fly_Thundara",
+        "korean": "선더라",
+        "native_glyphs_available": true
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Thundara",
+        "korean": "선더라",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "선더라",
+      "2": "선더라",
+      "3": "선더라"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fad",
+          "at": "0x012d"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ff4",
+          "at": "0x0174"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1301",
+          "at": "0x0481"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "선더라",
+    "reason": "리메이크의 같은 마법명 정식 선더라를 채택.",
+    "evidence_level": "official_magic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "サンダラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_006_atk002",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "サンダラ",
+        "kr_text": "선더라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "サンダラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Fly_Thundara",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "サンダラ",
+        "kr_text": "선더라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "サンダラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_VagidPolice_Thundara",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "サンダラ",
+        "kr_text": "선더라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      }
+    ]
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 391,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "触手",
+    "korean": "늘K",
+    "status": "editable",
+    "japanese_hex": "FA 5E FA 72",
+    "patched_hex": "FA 5E FA 72",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_DeepGroundCommander_Tentacle",
+        "korean": "촉수",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "늘K",
+      "2": "늘K",
+      "3": "늘K"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1222",
+          "at": "0x03a2"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x12bf",
+          "at": "0x043f"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1336",
+          "at": "0x04b6"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x13a8",
+          "at": "0x0528"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "촉수",
+    "reason": "원문의 신체 부위명. 리메이크의 같은 어휘 촉수를 참고하되 다른 적의 부위·기술을 로스트 넘버의 동일 기술 증거로 삼지 않음.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "触手"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_DeepGroundCommander_Tentacle",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "触手",
+        "kr_text": "촉수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "触手"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$en_JTentacle_Standard",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "触手",
+        "kr_text": "촉수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 392,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "アスピル",
+    "korean": "아스필",
+    "status": "editable",
+    "japanese_hex": "6A 58 2B 8A",
+    "patched_hex": "7A 58 FC 8A",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_PC0003_Burst001",
+        "korean": "아스필",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "아스필",
+      "2": "아스필",
+      "3": "아스필"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x12ae",
+          "at": "0x042e"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1325",
+          "at": "0x04a5"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1397",
+          "at": "0x0517"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "아스필",
+    "reason": "리메이크에서 확인한 정식 마법명 아스필. 에어리스의 현대판 무기 능력과 로스트 넘버의 행동을 같은 사건으로 취급하지 않음.",
+    "evidence_level": "official_vocabulary",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "アスピル"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_PC0003_Burst001",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "アスピル",
+        "kr_text": "아스필",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "アスピル"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$menu_Loading_WeaponAbility_SoulDrain_Title",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "アスピル",
+        "kr_text": "아스필",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 40,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "バイオラ",
+    "korean": "당이려흉",
+    "status": "editable",
+    "japanese_hex": "00 6C 70 86",
+    "patched_hex": "00 6C 70 86",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "당이려흉",
+      "2": "당이려흉",
+      "3": "당이려흉"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x128a",
+          "at": "0x040a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "바이오라",
+    "reason": "리메이크의 같은 마법명 정식 바이오라를 채택.",
+    "evidence_level": "official_magic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "バイオラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_008_atk002",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "バイオラ",
+        "kr_text": "바이오라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      }
+    ]
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 8,
+    "actor": null,
+    "script": null,
+    "entity_id": 37,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "クエイラ",
+    "korean": "크에이흉",
+    "status": "editable",
+    "japanese_hex": "4E 6E 6C 86",
+    "patched_hex": "4E 6E 6C 86",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "크에이흉",
+      "2": "크에이흉",
+      "3": "크에이흉"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1373",
+          "at": "0x04f3"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "퀘이라",
+    "reason": "クエイク 계열의 クエイラ를 퀘이라로 음역. 읽을 수 없는 현행 문자열 교정. 리메이크·리버스 로컬 자료와 이번 관련작 조사에서 같은 전체 마법명의 공식 한국어 직접 근거는 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 144,
+    "kind": "ability",
+    "slot": 11,
+    "actor": null,
+    "script": null,
+    "entity_id": 390,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ロストブロー",
+    "korean": "로스트 블로우",
+    "status": "editable",
+    "japanese_hex": "8E 58 66 04 8E D0",
+    "patched_hex": "8E 58 66 E4 52 8E 68",
+    "modern_candidates": [],
+    "formations": [
+      576
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "로스트 블로우",
+      "2": "로스트 블로우",
+      "3": "로스트 블로우"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x13e3",
+          "at": "0x0563"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "로스트 블로우",
+    "reason": "자연스러운 현행 음역 유지. 같은 보스 기술의 공식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 145,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 158,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スピードサウンド",
+    "korean": "스피드 사운드",
+    "status": "editable",
+    "japanese_hex": "58 2B D0 26 54 68 98 26",
+    "patched_hex": "58 76 02 E4 6D FC AE 02",
+    "modern_candidates": [],
+    "formations": [
+      582,
+      583
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스피드 사운드",
+      "2": "스피드 사운드",
+      "3": "스피드 사운드"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스피드 사운드",
+    "reason": "앞선33의 같은 위치·원문·번역을 유지. 동일 적의 정식 한국어 직접 자료는 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "enemy",
+      "slot": 0,
+      "actor": null,
+      "script": null,
+      "entity_id": 158,
+      "japanese": "スピードサウンド",
+      "text": "스피드 사운드",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "58 2B D0 26 54 68 98 26",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 145,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 161,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "キュビルデュヌス",
+    "korean": "큐빌던스",
+    "status": "editable",
+    "japanese_hex": "4C A0 02 8A 24 A0 76 58",
+    "patched_hex": "FC B8 FB 41 75 58",
+    "modern_candidates": [],
+    "formations": [
+      580,
+      581,
+      582
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "큐빌던스",
+      "2": "큐빌던스",
+      "3": "큐빌던스"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "큐빌듀누스",
+    "reason": "리버스 MAI의 같은 종 생태 설명에서 정식 큐빌듀누스를 확인. 앞선33과 같은 명칭. 종명 일치의 근거이며 설명 전체를 같은 원작 대사로 취급하지 않음.",
+    "evidence_level": "official_name_in_sentence",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "キュビルデュヌス"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_2000_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "キュビルデュヌスの希少種を<br>確認しました",
+        "kr_text": "큐빌듀누스의 희귀종을 확인했습니다",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "キュビルデュヌス"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_2300_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "キュビルデュヌスは<br>ノコギリ状に発達した上アゴで<br>獲物を突き刺して捕らえると<br>前脚で器用に切り刻み　口へと運びます",
+        "kr_text": "큐빌듀누스는<br>톱날 모양으로 발달한 위턱으로<br>사냥감을 찔러 꼼짝 못 하게 만든 후<br>앞발로 잘게 잘라 입으로 옮기죠",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "キュビルデュヌス"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_2400_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "キュビルデュヌスは雑食で<br>植物からモンスターの死骸まで<br>生息地でとれるものなら<br>なんでも食べてしまいます",
+        "kr_text": "큐빌듀누스는 잡식성이라<br>식물부터 몬스터 사체까지<br>서식지에서 사냥할 수 있는 거라면<br>뭐든 다 먹어 치워요",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      }
+    ],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "enemy",
+      "slot": 1,
+      "actor": null,
+      "script": null,
+      "entity_id": 161,
+      "japanese": "キュビルデュヌス",
+      "text": "큐빌듀누스",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "4C A0 02 8A 24 A0 76 58",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 145,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 581,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ソニックアタック",
+    "korean": "소닉 어택",
+    "status": "editable",
+    "japanese_hex": "5C 74 9C 4E 6A 5E 9C 4E",
+    "patched_hex": "73 FA 60 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      582,
+      583
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "소닉 어택",
+      "2": "소닉 어택",
+      "3": "소닉 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ec4",
+          "at": "0x0044"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0eda",
+          "at": "0x005a"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f08",
+          "at": "0x0088"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 158
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "소닉 어택",
+    "reason": "앞선33과 같은 원문·위치·번역 유지. 동일 기술의 정식 한국어 직접 자료 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "ability",
+      "slot": 0,
+      "actor": null,
+      "script": null,
+      "entity_id": 581,
+      "japanese": "ソニックアタック",
+      "text": "소닉 어택",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "5C 74 9C 4E 6A 5E 9C 4E",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 145,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 582,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ハリアー",
+    "korean": "해리어",
+    "status": "editable",
+    "japanese_hex": "40 88 6A D0",
+    "patched_hex": "01 88 09",
+    "modern_candidates": [],
+    "formations": [
+      582,
+      583
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "해리어",
+      "2": "해리어",
+      "3": "해리어"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ef7",
+          "at": "0x0077"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 158
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "해리어",
+    "reason": "앞선33의 같은 기술명 음역 유지. 발음을 새로 추정해 바꾸지 않으며 공식 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "ability",
+      "slot": 1,
+      "actor": null,
+      "script": null,
+      "entity_id": 582,
+      "japanese": "ハリアー",
+      "text": "해리어",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "40 88 6A D0",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 145,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 587,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "へばりつき",
+    "korean": "달라붙기",
+    "status": "editable",
+    "japanese_hex": "47 01 89 63 4D",
+    "patched_hex": "FA 66 A8 FB 3D 71",
+    "modern_candidates": [],
+    "formations": [
+      580,
+      581,
+      582
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "달라붙기",
+      "2": "달라붙기",
+      "3": "달라붙기"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1069",
+          "at": "0x01e9"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 161
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "달라붙기",
+    "reason": "앞선33과 같은 원문·위치·번역 유지. 대상에 달라붙는 동작을 이름으로 옮김.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "ability",
+      "slot": 2,
+      "actor": null,
+      "script": null,
+      "entity_id": 587,
+      "japanese": "へばりつき",
+      "text": "달라붙기",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "47 01 89 63 4D",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 145,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 1,
+    "script": 0,
+    "entity_id": 161,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "チョコボだ!",
+    "korean": "문타블파것!",
+    "status": "editable",
+    "japanese_hex": "60 A2 52 08 1F AE",
+    "patched_hex": "60 A2 52 08 1F AE",
+    "modern_candidates": [],
+    "formations": [
+      580,
+      581,
+      582
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "문타블파것!",
+      "2": "문타블파것!",
+      "3": "문타블파것!"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 1,
+      "script": 0,
+      "instruction_at_in_bank": "0x01d3",
+      "offset_in_scene": "0x1053",
+      "raw_93_instruction": "93 60 A2 52 08 1F AE FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": true
+    },
+    "text": "초코보다!",
+    "reason": "앞선33의 같은 저장 문구 후보를 유지. 선택 적의 공용 AI에서 초코보를 찾는 별도 조건 아래에 있으므로 이 진형의 일반 표시 대사로 확정하지 않음.",
+    "evidence_level": "conditional_message",
+    "review_status": "reprised_conditional_shared_AI_message_display_unconfirmed",
+    "new_coverage": false,
+    "checks": [
+      "33에서 이미 계수된 조건부 저장 메시지 재대조. 실제 니블 조우에서 표시된다는 뜻이 아니며 신규 계수0.",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "enemy_message",
+      "slot": 0,
+      "actor": 1,
+      "script": 0,
+      "entity_id": 161,
+      "japanese": "チョコボだ!",
+      "text": "초코보다!",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": true,
+      "japanese_hex": "60 A2 52 08 1F AE",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 145,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 1,
+    "script": 3,
+    "entity_id": 161,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "チョコボをつかまえた。",
+    "korean": "문타블파지발들플내노.",
+    "status": "editable",
+    "japanese_hex": "60 A2 52 08 9B 63 4B 7D 6F 5F 3E",
+    "patched_hex": "60 A2 52 08 9B 63 4B 7D 6F 5F 3E",
+    "modern_candidates": [],
+    "formations": [
+      580,
+      581,
+      582
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "문타블파지발들플내노.",
+      "2": "문타블파지발들플내노.",
+      "3": "문타블파지발들플내노."
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 1,
+      "script": 3,
+      "instruction_at_in_bank": "0x0220",
+      "offset_in_scene": "0x10a0",
+      "raw_93_instruction": "93 60 A2 52 08 9B 63 4B 7D 6F 5F 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": true
+    },
+    "text": "초코보를 잡았다.",
+    "reason": "앞선33의 같은 저장 문구 후보 유지. 공용 AI의 포획 조건과 현재 활성 진형을 구별하며 실제 표시 경로 미확인.",
+    "evidence_level": "conditional_message",
+    "review_status": "reprised_conditional_shared_AI_message_display_unconfirmed",
+    "new_coverage": false,
+    "checks": [
+      "33에서 이미 계수된 조건부 저장 메시지 재대조. 실제 니블 조우에서 표시된다는 뜻이 아니며 신규 계수0.",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 145,
+      "kind": "enemy_message",
+      "slot": 0,
+      "actor": 1,
+      "script": 3,
+      "entity_id": 161,
+      "japanese": "チョコボをつかまえた。",
+      "text": "초코보를 잡았다.",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": true,
+      "japanese_hex": "60 A2 52 08 9B 63 4B 7D 6F 5F 3E",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 146,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 158,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スピードサウンド",
+    "korean": "스피드 사운드",
+    "status": "editable",
+    "japanese_hex": "58 2B D0 26 54 68 98 26",
+    "patched_hex": "58 76 02 E4 6D FC AE 02",
+    "modern_candidates": [],
+    "formations": [
+      584,
+      585,
+      587
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스피드 사운드",
+      "2": "스피드 사운드",
+      "3": "스피드 사운드"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스피드 사운드",
+    "reason": "앞선33의 같은 위치·원문·번역을 유지. 동일 적의 정식 한국어 직접 자료는 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 146,
+      "kind": "enemy",
+      "slot": 0,
+      "actor": null,
+      "script": null,
+      "entity_id": 158,
+      "japanese": "スピードサウンド",
+      "text": "스피드 사운드",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "58 2B D0 26 54 68 98 26",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 146,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 160,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ズー",
+    "korean": "즈우-",
+    "status": "editable",
+    "japanese_hex": "18 D0",
+    "patched_hex": "E0 68 D0",
+    "modern_candidates": [],
+    "formations": [
+      586
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "즈우-",
+      "2": "즈우-",
+      "3": "즈우-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "즈",
+    "reason": "리버스 MAI가 ズー의 사회·생태를 설명하는 대조 행에서 정식 종명 즈를 확인. キングズー 전체를 이 적명으로 대체하지 않고 ズー 부분만 대응.",
+    "evidence_level": "official_name_in_sentence",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (146, 'enemy', 1, None, None): no native battle glyph for U+C988 / 디스크2: (146, 'enemy', 1, None, None): no native battle glyph for U+C988 / 디스크3: (146, 'enemy', 1, None, None): no native battle glyph for U+C988"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "ズー"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_0500_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "さすがはズーの王様　堂々たる姿ですね",
+        "kr_text": "역시 즈의 왕답게 위풍당당하네요",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "ズー"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_0600_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "ズーの社会では明確な序列が存在し<br>もっとも体の大きなオスが<br>『キング』と呼ばれる個体となります",
+        "kr_text": "즈 사회에는 명확한 서열이 존재하는데<br>가장 몸집이 큰 수컷이<br>『킹』이라고 불리는 개체가 되죠",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "ズー"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_0900_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "ズーの生態の謎を解明するためにも<br>討伐調査をお願いします",
+        "kr_text": "즈의 생태에 관한 비밀을 알아낼 수 있도록<br>토벌 조사를 부탁드려요",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      }
+    ]
+  },
+  {
+    "scene": 146,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 581,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ソニックアタック",
+    "korean": "소닉 어택",
+    "status": "editable",
+    "japanese_hex": "5C 74 9C 4E 6A 5E 9C 4E",
+    "patched_hex": "73 FA 60 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      584,
+      585,
+      587
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "소닉 어택",
+      "2": "소닉 어택",
+      "3": "소닉 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ec4",
+          "at": "0x0044"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0eda",
+          "at": "0x005a"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f08",
+          "at": "0x0088"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 158
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "소닉 어택",
+    "reason": "앞선33과 같은 원문·위치·번역 유지. 동일 기술의 정식 한국어 직접 자료 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 146,
+      "kind": "ability",
+      "slot": 0,
+      "actor": null,
+      "script": null,
+      "entity_id": 581,
+      "japanese": "ソニックアタック",
+      "text": "소닉 어택",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "5C 74 9C 4E 6A 5E 9C 4E",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 146,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 582,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ハリアー",
+    "korean": "해리어",
+    "status": "editable",
+    "japanese_hex": "40 88 6A D0",
+    "patched_hex": "01 88 09",
+    "modern_candidates": [],
+    "formations": [
+      584,
+      585,
+      587
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "해리어",
+      "2": "해리어",
+      "3": "해리어"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ef7",
+          "at": "0x0077"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 158
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "해리어",
+    "reason": "앞선33의 같은 기술명 음역 유지. 발음을 새로 추정해 바꾸지 않으며 공식 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 146,
+      "kind": "ability",
+      "slot": 1,
+      "actor": null,
+      "script": null,
+      "entity_id": 582,
+      "japanese": "ハリアー",
+      "text": "해리어",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "40 88 6A D0",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 146,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 585,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ツメ",
+    "korean": "발톱",
+    "status": "editable",
+    "japanese_hex": "62 82",
+    "patched_hex": "63 C6",
+    "modern_candidates": [],
+    "formations": [
+      586
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "발톱",
+      "2": "발톱",
+      "3": "발톱"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f62",
+          "at": "0x00e2"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f79",
+          "at": "0x00f9"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f9c",
+          "at": "0x011c"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fb3",
+          "at": "0x0133"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 160
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "발톱",
+    "reason": "일반 신체 부위와 공격 동작을 나타내는 자연스러운 현행 표현 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 146,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 586,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "大旋風",
+    "korean": "대선풍",
+    "status": "editable",
+    "japanese_hex": "FA 09 FB A0 FA 38",
+    "patched_hex": "42 FB 50 FA 38",
+    "modern_candidates": [],
+    "formations": [
+      586
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "대선풍",
+      "2": "대선풍",
+      "3": "대선풍"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fde",
+          "at": "0x015e"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 160
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "대선풍",
+    "reason": "원문 한자 명칭에 대응하는 현행 표현 유지. 같은 기술의 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 146,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 1,
+    "script": 2,
+    "entity_id": 160,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ズーはいかりをおぼえた。",
+    "korean": "즈우-는 분노했다.",
+    "status": "editable",
+    "japanese_hex": "18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E",
+    "patched_hex": "E0 68 D0 31 E4 89 5F 0E 79 3E",
+    "modern_candidates": [],
+    "formations": [
+      586
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "즈우-는 분노했다.",
+      "2": "즈우-는 분노했다.",
+      "3": "즈우-는 분노했다."
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 1,
+      "script": 2,
+      "instruction_at_in_bank": "0x018f",
+      "offset_in_scene": "0x100f",
+      "raw_93_instruction": "93 18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": false
+    },
+    "text": "즈가 분노했다.",
+    "reason": "공식 종명 즈를 문장 주어에 반영하고 분노가 생긴 상태를 간결한 전투 안내로 번역. 같은 문장이 한 AI의 다른 분기에 반복되므로 번역도 같게 유지.",
+    "evidence_level": "message",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (146, 'enemy_message', 0, 1, 2): no native battle glyph for U+C988 / 디스크2: (146, 'enemy_message', 0, 1, 2): no native battle glyph for U+C988 / 디스크3: (146, 'enemy_message', 0, 1, 2): no native battle glyph for U+C988",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 146,
+    "kind": "enemy_message",
+    "slot": 1,
+    "actor": 1,
+    "script": 2,
+    "entity_id": 160,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ズーはいかりをおぼえた。",
+    "korean": "즈우-는 분노했다.",
+    "status": "editable",
+    "japanese_hex": "18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E",
+    "patched_hex": "E0 68 D0 31 E4 89 5F 0E 79 3E",
+    "modern_candidates": [],
+    "formations": [
+      586
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "즈우-는 분노했다.",
+      "2": "즈우-는 분노했다.",
+      "3": "즈우-는 분노했다."
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 1,
+      "script": 2,
+      "instruction_at_in_bank": "0x01d1",
+      "offset_in_scene": "0x1051",
+      "raw_93_instruction": "93 18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": false
+    },
+    "text": "즈가 분노했다.",
+    "reason": "공식 종명 즈를 문장 주어에 반영하고 분노가 생긴 상태를 간결한 전투 안내로 번역. 같은 문장이 한 AI의 다른 분기에 반복되므로 번역도 같게 유지.",
+    "evidence_level": "message",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (146, 'enemy_message', 1, 1, 2): no native battle glyph for U+C988 / 디스크2: (146, 'enemy_message', 1, 1, 2): no native battle glyph for U+C988 / 디스크3: (146, 'enemy_message', 1, 1, 2): no native battle glyph for U+C988",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 147,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 158,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スピードサウンド",
+    "korean": "스피드 사운드",
+    "status": "editable",
+    "japanese_hex": "58 2B D0 26 54 68 98 26",
+    "patched_hex": "58 76 02 E4 6D FC AE 02",
+    "modern_candidates": [],
+    "formations": [
+      588,
+      590
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스피드 사운드",
+      "2": "스피드 사운드",
+      "3": "스피드 사운드"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스피드 사운드",
+    "reason": "앞선33의 같은 위치·원문·번역을 유지. 동일 적의 정식 한국어 직접 자료는 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 147,
+      "kind": "enemy",
+      "slot": 0,
+      "actor": null,
+      "script": null,
+      "entity_id": 158,
+      "japanese": "スピードサウンド",
+      "text": "스피드 사운드",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "58 2B D0 26 54 68 98 26",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 147,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 159,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ダブルブレイン",
+    "korean": "더블 브레인",
+    "status": "editable",
+    "japanese_hex": "1E 04 8A 04 8C 6C 98",
+    "patched_hex": "55 52 E4 6B DC 8F",
+    "modern_candidates": [],
+    "formations": [
+      588,
+      589
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "더블 브레인",
+      "2": "더블 브레인",
+      "3": "더블 브레인"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "더블 브레인",
+    "reason": "앞선33과 같은 원문·위치의 현행 음역 유지. 같은 적의 공식 한국어 전문은 직접 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 147,
+      "kind": "enemy",
+      "slot": 1,
+      "actor": null,
+      "script": null,
+      "entity_id": 159,
+      "japanese": "ダブルブレイン",
+      "text": "더블 브레인",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "1E 04 8A 04 8C 6C 98",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 147,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 160,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ズー",
+    "korean": "즈우-",
+    "status": "editable",
+    "japanese_hex": "18 D0",
+    "patched_hex": "E0 68 D0",
+    "modern_candidates": [],
+    "formations": [
+      591
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "즈우-",
+      "2": "즈우-",
+      "3": "즈우-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "즈",
+    "reason": "리버스 MAI가 ズー의 사회·생태를 설명하는 대조 행에서 정식 종명 즈를 확인. キングズー 전체를 이 적명으로 대체하지 않고 ズー 부분만 대응.",
+    "evidence_level": "official_name_in_sentence",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (147, 'enemy', 2, None, None): no native battle glyph for U+C988 / 디스크2: (147, 'enemy', 2, None, None): no native battle glyph for U+C988 / 디스크3: (147, 'enemy', 2, None, None): no native battle glyph for U+C988"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "ズー"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_0500_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "さすがはズーの王様　堂々たる姿ですね",
+        "kr_text": "역시 즈의 왕답게 위풍당당하네요",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "ズー"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_0600_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "ズーの社会では明確な序列が存在し<br>もっとも体の大きなオスが<br>『キング』と呼ばれる個体となります",
+        "kr_text": "즈 사회에는 명확한 서열이 존재하는데<br>가장 몸집이 큰 수컷이<br>『킹』이라고 불리는 개체가 되죠",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "ズー"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_0900_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "ズーの生態の謎を解明するためにも<br>討伐調査をお願いします",
+        "kr_text": "즈의 생태에 관한 비밀을 알아낼 수 있도록<br>토벌 조사를 부탁드려요",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      }
+    ]
+  },
+  {
+    "scene": 147,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 581,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ソニックアタック",
+    "korean": "소닉 어택",
+    "status": "editable",
+    "japanese_hex": "5C 74 9C 4E 6A 5E 9C 4E",
+    "patched_hex": "73 FA 60 E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      588,
+      590
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "소닉 어택",
+      "2": "소닉 어택",
+      "3": "소닉 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ec4",
+          "at": "0x0044"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0eda",
+          "at": "0x005a"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f08",
+          "at": "0x0088"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 158
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "소닉 어택",
+    "reason": "앞선33과 같은 원문·위치·번역 유지. 동일 기술의 정식 한국어 직접 자료 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 147,
+      "kind": "ability",
+      "slot": 0,
+      "actor": null,
+      "script": null,
+      "entity_id": 581,
+      "japanese": "ソニックアタック",
+      "text": "소닉 어택",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "5C 74 9C 4E 6A 5E 9C 4E",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 147,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 582,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ハリアー",
+    "korean": "해리어",
+    "status": "editable",
+    "japanese_hex": "40 88 6A D0",
+    "patched_hex": "01 88 09",
+    "modern_candidates": [],
+    "formations": [
+      588,
+      590
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "해리어",
+      "2": "해리어",
+      "3": "해리어"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ef7",
+          "at": "0x0077"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 158
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "해리어",
+    "reason": "앞선33의 같은 기술명 음역 유지. 발음을 새로 추정해 바꾸지 않으며 공식 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 147,
+      "kind": "ability",
+      "slot": 1,
+      "actor": null,
+      "script": null,
+      "entity_id": 582,
+      "japanese": "ハリアー",
+      "text": "해리어",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "40 88 6A D0",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 147,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 583,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "吸収",
+    "korean": "흡수",
+    "status": "editable",
+    "japanese_hex": "FB 66 FB 67",
+    "patched_hex": "FC B4 BB",
+    "modern_candidates": [],
+    "formations": [
+      588,
+      589
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "흡수",
+      "2": "흡수",
+      "3": "흡수"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0faa",
+          "at": "0x012a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 159
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "흡수",
+    "reason": "앞선33의 같은 원문·번역 유지. 리메이크 일반 상태 용어 흡수는 어휘 근거이며 같은 적의 동일 기술 근거는 아님.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸収"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$menu_Libra_0004_0005",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸収",
+        "kr_text": "흡수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸収"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_0008_0006",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸収",
+        "kr_text": "흡수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ],
+    "prior_translation": {
+      "scene": 147,
+      "kind": "ability",
+      "slot": 2,
+      "actor": null,
+      "script": null,
+      "entity_id": 583,
+      "japanese": "吸収",
+      "text": "흡수",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "FB 66 FB 67",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 147,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 584,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "にらみ",
+    "korean": "노려보기",
+    "status": "editable",
+    "japanese_hex": "75 87 7F",
+    "patched_hex": "5F 70 67 71",
+    "modern_candidates": [],
+    "formations": [
+      588,
+      589
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "노려보기",
+      "2": "노려보기",
+      "3": "노려보기"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f6f",
+          "at": "0x00ef"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 159
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "노려보기",
+    "reason": "앞선33과 같은 원문·위치·현행 동작명 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 147,
+      "kind": "ability",
+      "slot": 3,
+      "actor": null,
+      "script": null,
+      "entity_id": 584,
+      "japanese": "にらみ",
+      "text": "노려보기",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "75 87 7F",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 147,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 585,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ツメ",
+    "korean": "발톱",
+    "status": "editable",
+    "japanese_hex": "62 82",
+    "patched_hex": "63 C6",
+    "modern_candidates": [],
+    "formations": [
+      591
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "발톱",
+      "2": "발톱",
+      "3": "발톱"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ff8",
+          "at": "0x0178"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x100f",
+          "at": "0x018f"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1032",
+          "at": "0x01b2"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1049",
+          "at": "0x01c9"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 2,
+          "enemy_id": 160
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "발톱",
+    "reason": "일반 신체 부위와 공격 동작을 나타내는 자연스러운 현행 표현 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 147,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 586,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "大旋風",
+    "korean": "대선풍",
+    "status": "editable",
+    "japanese_hex": "FA 09 FB A0 FA 38",
+    "patched_hex": "42 FB 50 FA 38",
+    "modern_candidates": [],
+    "formations": [
+      591
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "대선풍",
+      "2": "대선풍",
+      "3": "대선풍"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1074",
+          "at": "0x01f4"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 2,
+          "enemy_id": 160
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "대선풍",
+    "reason": "원문 한자 명칭에 대응하는 현행 표현 유지. 같은 기술의 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 147,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 2,
+    "script": 2,
+    "entity_id": 160,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ズーはいかりをおぼえた。",
+    "korean": "즈우-는 분노했다.",
+    "status": "editable",
+    "japanese_hex": "18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E",
+    "patched_hex": "E0 68 D0 31 E4 89 5F 0E 79 3E",
+    "modern_candidates": [],
+    "formations": [
+      591
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "즈우-는 분노했다.",
+      "2": "즈우-는 분노했다.",
+      "3": "즈우-는 분노했다."
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 2,
+      "script": 2,
+      "instruction_at_in_bank": "0x0225",
+      "offset_in_scene": "0x10a5",
+      "raw_93_instruction": "93 18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": false
+    },
+    "text": "즈가 분노했다.",
+    "reason": "공식 종명 즈를 문장 주어에 반영하고 분노가 생긴 상태를 간결한 전투 안내로 번역. 같은 문장이 한 AI의 다른 분기에 반복되므로 번역도 같게 유지.",
+    "evidence_level": "message",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (147, 'enemy_message', 0, 2, 2): no native battle glyph for U+C988 / 디스크2: (147, 'enemy_message', 0, 2, 2): no native battle glyph for U+C988 / 디스크3: (147, 'enemy_message', 0, 2, 2): no native battle glyph for U+C988",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 147,
+    "kind": "enemy_message",
+    "slot": 1,
+    "actor": 2,
+    "script": 2,
+    "entity_id": 160,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ズーはいかりをおぼえた。",
+    "korean": "즈우-는 분노했다.",
+    "status": "editable",
+    "japanese_hex": "18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E",
+    "patched_hex": "E0 68 D0 31 E4 89 5F 0E 79 3E",
+    "modern_candidates": [],
+    "formations": [
+      591
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "즈우-는 분노했다.",
+      "2": "즈우-는 분노했다.",
+      "3": "즈우-는 분노했다."
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 2,
+      "script": 2,
+      "instruction_at_in_bank": "0x0267",
+      "offset_in_scene": "0x10e7",
+      "raw_93_instruction": "93 18 D0 41 6D 4B 89 9B 71 09 6F 5F 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": false
+    },
+    "text": "즈가 분노했다.",
+    "reason": "공식 종명 즈를 문장 주어에 반영하고 분노가 생긴 상태를 간결한 전투 안내로 번역. 같은 문장이 한 AI의 다른 분기에 반복되므로 번역도 같게 유지.",
+    "evidence_level": "message",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (147, 'enemy_message', 1, 2, 2): no native battle glyph for U+C988 / 디스크2: (147, 'enemy_message', 1, 2, 2): no native battle glyph for U+C988 / 디스크3: (147, 'enemy_message', 1, 2, 2): no native battle glyph for U+C988",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 159,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ダブルブレイン",
+    "korean": "더블 브레인",
+    "status": "editable",
+    "japanese_hex": "1E 04 8A 04 8C 6C 98",
+    "patched_hex": "55 52 E4 6B DC 8F",
+    "modern_candidates": [],
+    "formations": [
+      592
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "더블 브레인",
+      "2": "더블 브레인",
+      "3": "더블 브레인"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "더블 브레인",
+    "reason": "앞선33과 같은 원문·위치의 현행 음역 유지. 같은 적의 공식 한국어 전문은 직접 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 162,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スクリーマー",
+    "korean": "스트리머-",
+    "status": "editable",
+    "japanese_hex": "58 4E 88 D0 7C D0",
+    "patched_hex": "58 66 88 FA CE D0",
+    "modern_candidates": [],
+    "formations": [
+      592,
+      593,
+      594
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스트리머-",
+      "2": "스트리머-",
+      "3": "스트리머-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스크리머",
+    "reason": "원문 スクリーマー를 스크리머로 옮김. 현행 스트리머는 ストリーマー에 해당하므로 교정. 같은 적의 정식 한국어 전문은 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 163,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "マテリアキーパー",
+    "korean": "마테리아 키퍼-",
+    "status": "editable",
+    "japanese_hex": "7C 64 88 6A 4C D0 29 D0",
+    "patched_hex": "5A A3 88 7A E4 FC 53 FC 77 D0",
+    "modern_candidates": [],
+    "formations": [
+      595
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "마테리아 키퍼-",
+      "2": "마테리아 키퍼-",
+      "3": "마테리아 키퍼-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "마테리아 키퍼",
+    "reason": "원문 명칭의 현행 음역에서 끝 하이픈만 제거. 원작 재방문 보스의 이름이며 회상 시점에 새로 등장한다고 서술하지 않음. 리버스 한국어 UI 전문의 직접 검증은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 583,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "吸収",
+    "korean": "흡수",
+    "status": "editable",
+    "japanese_hex": "FB 66 FB 67",
+    "patched_hex": "FC B4 BB",
+    "modern_candidates": [],
+    "formations": [
+      592
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "흡수",
+      "2": "흡수",
+      "3": "흡수"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f1a",
+          "at": "0x009a"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 159
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "흡수",
+    "reason": "앞선33의 같은 원문·번역 유지. 리메이크 일반 상태 용어 흡수는 어휘 근거이며 같은 적의 동일 기술 근거는 아님.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸収"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$menu_Libra_0004_0005",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸収",
+        "kr_text": "흡수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸収"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_0008_0006",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸収",
+        "kr_text": "흡수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 584,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "にらみ",
+    "korean": "노려보기",
+    "status": "editable",
+    "japanese_hex": "75 87 7F",
+    "patched_hex": "5F 70 67 71",
+    "modern_candidates": [],
+    "formations": [
+      592
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "노려보기",
+      "2": "노려보기",
+      "3": "노려보기"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0edf",
+          "at": "0x005f"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 159
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "노려보기",
+    "reason": "앞선33과 같은 원문·위치·현행 동작명 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 443,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "鉄球",
+    "korean": "철구",
+    "status": "editable",
+    "japanese_hex": "FA 0C FA C6",
+    "patched_hex": "FC 23 22",
+    "modern_candidates": [],
+    "formations": [
+      592,
+      593,
+      594
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "철구",
+      "2": "철구",
+      "3": "철구"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0fa5",
+          "at": "0x0125"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1018",
+          "at": "0x0198"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 162
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "철구",
+    "reason": "같은 기술ID443의 원문·원시 바이트와 앞선 미스릴 광산 번역 철구를 맞춤. 리메이크의 다른 적 부위명은 어휘 참고만 함.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "鉄球"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$en_SmogFact_Subspecies_IronBall",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "鉄球",
+        "kr_text": "철구",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 588,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "鉄撃震",
+    "korean": "철격진",
+    "status": "editable",
+    "japanese_hex": "FA 0C FA 2C FC 5A",
+    "patched_hex": "FC 23 CA 9D",
+    "modern_candidates": [],
+    "formations": [
+      592,
+      593,
+      594
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "철격진",
+      "2": "철격진",
+      "3": "철격진"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              2
+            ]
+          ],
+          "offset_in_scene": "0x10b4",
+          "at": "0x0234"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 162
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "철격진",
+    "reason": "쇠의 타격·울림을 결합한 한자 조합명의 현행 음역 유지. 정식 한국어 전문과 조어 의도 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 589,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "雄叫び",
+    "korean": "포효",
+    "status": "editable",
+    "japanese_hex": "FA A5 FC 5B 03",
+    "patched_hex": "48 FC A8",
+    "modern_candidates": [],
+    "formations": [
+      592,
+      593,
+      594
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "포효",
+      "2": "포효",
+      "3": "포효"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1078",
+          "at": "0x01f8"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 162
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "포효",
+    "reason": "짐승의 큰 울음이라는 문맥을 전하는 자연스러운 현행 기술명 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 396,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "カギヅメ",
+    "korean": "든린구여",
+    "status": "editable",
+    "japanese_hex": "4A 0C 22 82",
+    "patched_hex": "4A 0C 22 82",
+    "modern_candidates": [],
+    "formations": [
+      595
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "든린구여",
+      "2": "든린구여",
+      "3": "든린구여"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1132",
+          "at": "0x02b2"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x11b8",
+          "at": "0x0338"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "갈고리 발톱",
+    "reason": "鉤爪의 굽은 갈고리 모양 발톱을 동작명으로 번역. 단순 발톱 ツメ와 원문 어휘 차이를 남김.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 590,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "大角",
+    "korean": "큰 뿔",
+    "status": "editable",
+    "japanese_hex": "FA 09 FA B9",
+    "patched_hex": "FC 52 E4 FB 93",
+    "modern_candidates": [],
+    "formations": [
+      595
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "큰 뿔",
+      "2": "큰 뿔",
+      "3": "큰 뿔"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1143",
+          "at": "0x02c3"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x11c9",
+          "at": "0x0349"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "큰 뿔",
+    "reason": "원문의 크기 수식과 신체 부위가 모두 있는 현행 이름 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 591,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヘルコンボ",
+    "korean": "헬 콤보",
+    "status": "editable",
+    "japanese_hex": "46 8A 52 98 08",
+    "patched_hex": "FC 98 E4 FC 4E 67",
+    "modern_candidates": [],
+    "formations": [
+      595
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "헬 콤보",
+      "2": "헬 콤보",
+      "3": "헬 콤보"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1119",
+          "at": "0x0299"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1199",
+          "at": "0x0319"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1202",
+          "at": "0x0382"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "헬 콤보",
+    "reason": "자연스러운 현행 외래어 이름 유지. 같은 기술의 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (148, 'ability', 7, None, None): no native battle glyph for U+D5EC / 디스크2: (148, 'ability', 7, None, None): no native battle glyph for U+D5EC / 디스크3: (148, 'ability', 7, None, None): no native battle glyph for U+D5EC"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 8,
+    "actor": null,
+    "script": null,
+    "entity_id": 86,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "トライン",
+    "korean": "트흉이좋",
+    "status": "editable",
+    "japanese_hex": "66 86 6C 98",
+    "patched_hex": "66 86 6C 98",
+    "modern_candidates": [],
+    "formations": [
+      595
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "트흉이좋",
+      "2": "트흉이좋",
+      "3": "트흉이좋"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x11f1",
+          "at": "0x0371"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "트라인",
+    "reason": "원문 トライン의 음역. 세 갈래라는 추정 어원을 확정 설정으로 덧붙이지 않으며 같은 정식 한국어 전문 직접 근거는 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 148,
+    "kind": "ability",
+    "slot": 9,
+    "actor": null,
+    "script": null,
+    "entity_id": 1,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ケアルラ",
+    "korean": "러위은흉",
+    "status": "editable",
+    "japanese_hex": "50 6A 8A 86",
+    "patched_hex": "50 6A 8A 86",
+    "modern_candidates": [],
+    "formations": [
+      595
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "러위은흉",
+      "2": "러위은흉",
+      "3": "러위은흉"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x1179",
+          "at": "0x02f9"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [],
+      "runtime_display_verified": false
+    },
+    "text": "케알라",
+    "reason": "리메이크의 같은 마법명 정식 케알라를 채택. 현행 미해석 문자열 교정.",
+    "evidence_level": "official_magic",
+    "review_status": "draft__needs_glyph_mapping",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 매핑 첫 실패: 디스크1: (148, 'ability', 9, None, None): no native battle glyph for U+C54C / 디스크2: (148, 'ability', 9, None, None): no native battle glyph for U+C54C / 디스크3: (148, 'ability', 9, None, None): no native battle glyph for U+C54C"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "ケアルラ"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_001_heal002",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ケアルラ",
+        "kr_text": "케알라",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "같은 마법명 전문 일치"
+      }
+    ]
+  },
+  {
+    "scene": 149,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 157,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ドラゴン",
+    "korean": "드래곤",
+    "status": "editable",
+    "japanese_hex": "26 86 12 98",
+    "patched_hex": "02 4F FA 19",
+    "modern_candidates": [],
+    "formations": [
+      599
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "드래곤",
+      "2": "드래곤",
+      "3": "드래곤"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "드래곤",
+    "reason": "원문의 보통 종명과 현행 표기를 유지.30 회상 드래곤과 같은 명칭이지만 적ID·진형은 달라 같은 개체라고 단정하지 않음.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 149,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 159,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ダブルブレイン",
+    "korean": "더블 브레인",
+    "status": "editable",
+    "japanese_hex": "1E 04 8A 04 8C 6C 98",
+    "patched_hex": "55 52 E4 6B DC 8F",
+    "modern_candidates": [],
+    "formations": [
+      597,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "더블 브레인",
+      "2": "더블 브레인",
+      "3": "더블 브레인"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "더블 브레인",
+    "reason": "앞선33과 같은 원문·위치의 현행 음역 유지. 같은 적의 공식 한국어 전문은 직접 미확인.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "enemy",
+      "slot": 1,
+      "actor": null,
+      "script": null,
+      "entity_id": 159,
+      "japanese": "ダブルブレイン",
+      "text": "더블 브레인",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "1E 04 8A 04 8C 6C 98",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 149,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 161,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "キュビルデュヌス",
+    "korean": "큐빌던스",
+    "status": "editable",
+    "japanese_hex": "4C A0 02 8A 24 A0 76 58",
+    "patched_hex": "FC B8 FB 41 75 58",
+    "modern_candidates": [],
+    "formations": [
+      596,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "큐빌던스",
+      "2": "큐빌던스",
+      "3": "큐빌던스"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "큐빌듀누스",
+    "reason": "리버스 MAI의 같은 종 생태 설명에서 정식 큐빌듀누스를 확인. 앞선33과 같은 명칭. 종명 일치의 근거이며 설명 전체를 같은 원작 대사로 취급하지 않음.",
+    "evidence_level": "official_name_in_sentence",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "キュビルデュヌス"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_2000_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "キュビルデュヌスの希少種を<br>確認しました",
+        "kr_text": "큐빌듀누스의 희귀종을 확인했습니다",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "キュビルデュヌス"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_2300_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "キュビルデュヌスは<br>ノコギリ状に発達した上アゴで<br>獲物を突き刺して捕らえると<br>前脚で器用に切り刻み　口へと運びます",
+        "kr_text": "큐빌듀누스는<br>톱날 모양으로 발달한 위턱으로<br>사냥감을 찔러 꼼짝 못 하게 만든 후<br>앞발로 잘게 잘라 입으로 옮기죠",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      },
+      {
+        "edition": "Rebirth",
+        "matched_terms": [
+          "キュビルデュヌス"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$WORLD_MGV_01_0700_2400_00_msg",
+        "jp_actor": "ＭＡＩ",
+        "kr_actor": "MAI",
+        "jp_text": "キュビルデュヌスは雑食で<br>植物からモンスターの死骸まで<br>生息地でとれるものなら<br>なんでも食べてしまいます",
+        "kr_text": "큐빌듀누스는 잡식성이라<br>식물부터 몬스터 사체까지<br>서식지에서 사냥할 수 있는 거라면<br>뭐든 다 먹어 치워요",
+        "exact_full_Japanese_text": false,
+        "same_original_event_utterance": false,
+        "scope": "같은 종명 직접 설명"
+      }
+    ],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "enemy",
+      "slot": 2,
+      "actor": null,
+      "script": null,
+      "entity_id": 161,
+      "japanese": "キュビルデュヌス",
+      "text": "큐빌듀누스",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "4C A0 02 8A 24 A0 76 58",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 149,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 579,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ドラゴンファング",
+    "korean": "드래곤 팡",
+    "status": "editable",
+    "japanese_hex": "26 86 12 98 44 A4 98 0E",
+    "patched_hex": "02 4F FA 19 E4 FC 4B",
+    "modern_candidates": [],
+    "formations": [
+      599
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "드래곤 팡",
+      "2": "드래곤 팡",
+      "3": "드래곤 팡"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ebb",
+          "at": "0x003b"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 157
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "드래곤 팡",
+    "reason": "자연스러운 현행 외래어 기술명 유지. 같은 기술의 정식 한국어 전문 직접 확인은 남음.",
+    "evidence_level": "provisional",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 149,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 80,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "火炎放射",
+    "korean": "화염방사",
+    "status": "editable",
+    "japanese_hex": "FA 05 FA 06 FA 22 FA 23",
+    "patched_hex": "AC FA 06 FB 20 6D",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_AirBuster_Vernier01",
+        "korean": "화염방사",
+        "native_glyphs_available": true
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_AirBuster_Vernier02",
+        "korean": "화염방사",
+        "native_glyphs_available": true
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_BigStunRay_FlameLinear",
+        "korean": "화염방사",
+        "native_glyphs_available": true
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_SecuritySoldier_Radiation",
+        "korean": "화염방사",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      599
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "화염방사",
+      "2": "화염방사",
+      "3": "화염방사"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0ecb",
+          "at": "0x004b"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 0,
+          "enemy_id": 157
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "화염방사",
+    "reason": "같은 기술ID80의 원문·원시 바이트와 앞선 미스릴 광산 번역 화염방사를 유지. 리메이크 다른 적의 같은 어휘와도 일치하나 같은 사건은 아님.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "火炎放射"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_AirBuster_Vernier01",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "火炎放射",
+        "kr_text": "화염방사",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "火炎放射"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_AirBuster_Vernier02",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "火炎放射",
+        "kr_text": "화염방사",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "火炎放射"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_BigStunRay_FlameLinear",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "火炎放射",
+        "kr_text": "화염방사",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "火炎放射"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_SecuritySoldier_Radiation",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "火炎放射",
+        "kr_text": "화염방사",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ]
+  },
+  {
+    "scene": 149,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 583,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "吸収",
+    "korean": "흡수",
+    "status": "editable",
+    "japanese_hex": "FB 66 FB 67",
+    "patched_hex": "FC B4 BB",
+    "modern_candidates": [],
+    "formations": [
+      597,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "흡수",
+      "2": "흡수",
+      "3": "흡수"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f62",
+          "at": "0x00e2"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 159
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "흡수",
+    "reason": "앞선33의 같은 원문·번역 유지. 리메이크 일반 상태 용어 흡수는 어휘 근거이며 같은 적의 동일 기술 근거는 아님.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸収"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$menu_Libra_0004_0005",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸収",
+        "kr_text": "흡수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      },
+      {
+        "edition": "Remake",
+        "matched_terms": [
+          "吸収"
+        ],
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_0008_0006",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "吸収",
+        "kr_text": "흡수",
+        "exact_full_Japanese_text": true,
+        "same_original_event_utterance": false,
+        "scope": "다른 대상의 같은 명칭/어휘 참고; 같은 기술·사건의 대응 근거 아님"
+      }
+    ],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "ability",
+      "slot": 2,
+      "actor": null,
+      "script": null,
+      "entity_id": 583,
+      "japanese": "吸収",
+      "text": "흡수",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "FB 66 FB 67",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 149,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 584,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "にらみ",
+    "korean": "노려보기",
+    "status": "editable",
+    "japanese_hex": "75 87 7F",
+    "patched_hex": "5F 70 67 71",
+    "modern_candidates": [],
+    "formations": [
+      597,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "노려보기",
+      "2": "노려보기",
+      "3": "노려보기"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x0f27",
+          "at": "0x00a7"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 1,
+          "enemy_id": 159
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "노려보기",
+    "reason": "앞선33과 같은 원문·위치·현행 동작명 유지.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "ability",
+      "slot": 3,
+      "actor": null,
+      "script": null,
+      "entity_id": 584,
+      "japanese": "にらみ",
+      "text": "노려보기",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "75 87 7F",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 149,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 587,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "へばりつき",
+    "korean": "달라붙기",
+    "status": "editable",
+    "japanese_hex": "47 01 89 63 4D",
+    "patched_hex": "FA 66 A8 FB 3D 71",
+    "modern_candidates": [],
+    "formations": [
+      596,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "달라붙기",
+      "2": "달라붙기",
+      "3": "달라붙기"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "offset_in_scene": "0x10b7",
+          "at": "0x0237"
+        }
+      ],
+      "selected_manipulate_berserk_entries": [
+        {
+          "actor": 2,
+          "enemy_id": 161
+        }
+      ],
+      "runtime_display_verified": false
+    },
+    "text": "달라붙기",
+    "reason": "앞선33과 같은 원문·위치·번역 유지. 대상에 달라붙는 동작을 이름으로 옮김.",
+    "evidence_level": "generic",
+    "review_status": "draft",
+    "new_coverage": false,
+    "checks": [],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "ability",
+      "slot": 4,
+      "actor": null,
+      "script": null,
+      "entity_id": 587,
+      "japanese": "へばりつき",
+      "text": "달라붙기",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": false,
+      "japanese_hex": "47 01 89 63 4D",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 149,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 2,
+    "script": 0,
+    "entity_id": 161,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "チョコボだ!",
+    "korean": "문타블파것!",
+    "status": "editable",
+    "japanese_hex": "60 A2 52 08 1F AE",
+    "patched_hex": "60 A2 52 08 1F AE",
+    "modern_candidates": [],
+    "formations": [
+      596,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "문타블파것!",
+      "2": "문타블파것!",
+      "3": "문타블파것!"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 2,
+      "script": 0,
+      "instruction_at_in_bank": "0x0221",
+      "offset_in_scene": "0x10a1",
+      "raw_93_instruction": "93 60 A2 52 08 1F AE FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": true
+    },
+    "text": "초코보다!",
+    "reason": "앞선33의 같은 저장 문구 후보를 유지. 선택 적의 공용 AI에서 초코보를 찾는 별도 조건 아래에 있으므로 이 진형의 일반 표시 대사로 확정하지 않음.",
+    "evidence_level": "conditional_message",
+    "review_status": "reprised_conditional_shared_AI_message_display_unconfirmed",
+    "new_coverage": false,
+    "checks": [
+      "33에서 이미 계수된 조건부 저장 메시지 재대조. 실제 니블 조우에서 표시된다는 뜻이 아니며 신규 계수0.",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "enemy_message",
+      "slot": 0,
+      "actor": 2,
+      "script": 0,
+      "entity_id": 161,
+      "japanese": "チョコボだ!",
+      "text": "초코보다!",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": true,
+      "japanese_hex": "60 A2 52 08 1F AE",
+      "source_reverified": true
+    }
+  },
+  {
+    "scene": 149,
+    "kind": "enemy_message",
+    "slot": 0,
+    "actor": 2,
+    "script": 3,
+    "entity_id": 161,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "チョコボをつかまえた。",
+    "korean": "문타블파지발들플내노.",
+    "status": "editable",
+    "japanese_hex": "60 A2 52 08 9B 63 4B 7D 6F 5F 3E",
+    "patched_hex": "60 A2 52 08 9B 63 4B 7D 6F 5F 3E",
+    "modern_candidates": [],
+    "formations": [
+      596,
+      598
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "문타블파지발들플내노.",
+      "2": "문타블파지발들플내노.",
+      "3": "문타블파지발들플내노."
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_message_evidence": {
+      "actor": 2,
+      "script": 3,
+      "instruction_at_in_bank": "0x026e",
+      "offset_in_scene": "0x10ee",
+      "raw_93_instruction": "93 60 A2 52 08 9B 63 4B 7D 6F 5F 3E FF",
+      "runtime_display_verified": false,
+      "conditional_chocobo_shared_AI": true
+    },
+    "text": "초코보를 잡았다.",
+    "reason": "앞선33의 같은 저장 문구 후보 유지. 공용 AI의 포획 조건과 현재 활성 진형을 구별하며 실제 표시 경로 미확인.",
+    "evidence_level": "conditional_message",
+    "review_status": "reprised_conditional_shared_AI_message_display_unconfirmed",
+    "new_coverage": false,
+    "checks": [
+      "33에서 이미 계수된 조건부 저장 메시지 재대조. 실제 니블 조우에서 표시된다는 뜻이 아니며 신규 계수0.",
+      "AI 메시지 길이는 가변. 스크립트 재배치/전체 뱅크 용량 및 실제 표시 폭 검수는 별도이며 번역 작업에서 ROM을 빌드하지 않음."
+    ],
+    "official_reference_rows": [],
+    "prior_translation": {
+      "scene": 149,
+      "kind": "enemy_message",
+      "slot": 0,
+      "actor": 2,
+      "script": 3,
+      "entity_id": 161,
+      "japanese": "チョコボをつかまえた。",
+      "text": "초코보를 잡았다.",
+      "prior_output": "33-니블헤임-회상-니블산과-마황로.md",
+      "conditional_message": true,
+      "japanese_hex": "60 A2 52 08 9B 63 4B 7D 6F 5F 3E",
+      "source_reverified": true
+    }
+  }
+]

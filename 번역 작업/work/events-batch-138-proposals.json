@@ -1,0 +1,6996 @@
+[
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "マテリアルーム",
+    "japanese_hex": "7C 64 88 6A 8A D0 80",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0556",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "않롱리위은-무",
+    "current_by_disc": {
+      "1": "않롱리위은-무",
+      "2": "마테리아 룸  ",
+      "3": "마테리아 룸  "
+    },
+    "current_hex_by_disc": {
+      "1": "7C 64 88 6A 8A D0 80",
+      "2": "5A A3 88 7A E4 FE A2 E4 E4",
+      "3": "5A A3 88 7A E4 FE A2 E4 E4"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0556",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0556",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0556",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "마테리아 룸",
+    "reason": "일반 장소명 マテリアルーム을 마테리아 룸으로 옮김. 현재 디스크2·3의 이름은 참고하되 원문에 없는 끝 공백 두 칸은 넣지 않음.",
+    "checks": [
+      "디스크1 현재는 다른 글자로 추출된다. 세 디스크의 본문·hex를 별도 보존하며 실제 화면 오류를 확인한 주장은 아님.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 6,
+    "japanese": "キーアイテム『ヒュージマテリア』を手にいれた!",
+    "japanese_hex": "4C D0 6A 6C 64 80 B0 42 A0 D0 16 7C 64 88 6A B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0d6d",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "materia",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "키 아이템 『휴지 마테리아』를 얻었다!",
+    "current_by_disc": {
+      "1": "키 아이템 『휴지 마테리아』를 얻었다!",
+      "2": "키 아이템 『휴지 마테리아』를 얻었다!",
+      "3": "키 아이템 『휴지 마테리아』를 얻었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "FC 53 E4 7A 6C FC 65 E4 FE D1 FC AD 9B E4 5A A3 88 7A FE D0 0D E4 FB 91 81 79 AE",
+      "2": "FC 53 E4 7A 6C FC 65 E4 FE D1 FC AD 9B E4 5A A3 88 7A FE D0 0D E4 FB 91 81 79 AE",
+      "3": "FC 53 E4 7A 6C FC 65 E4 FE D1 FC AD 9B E4 5A A3 88 7A FE D0 0D E4 FB 91 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0d6d",
+          "window": 3,
+          "x": 31,
+          "y": 16,
+          "width": 257,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0d6d",
+          "window": 3,
+          "x": 31,
+          "y": 16,
+          "width": 267,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0d6d",
+          "window": 3,
+          "x": 31,
+          "y": 16,
+          "width": 267,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0d6d",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "materia",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0d6d",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "materia",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0d6d",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "materia",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "키 아이템『휴지 마테리아』를 손에 넣었다!",
+    "reason": "정식 리버스7행의 휴지 마테리아 표기와 사용자 지정 획득 문구 손에 넣었다!를 적용. 원문 『』와 느낌표 유지.",
+    "checks": [
+      "키 아이템과 여는 괄호 사이에 원문에 없는 공백은 넣지 않음."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8200-JUNOE_TxtRes.csv",
+        "id": "$C2210_MAIN_0800_1200_00_rgs",
+        "jp_actor": "グレン",
+        "kr_actor": "글렌",
+        "jp_text": "次の時代のテーマは<br>ヒュージマテリアを巡る争い",
+        "kr_text": "다음 시대의 테마는<br>휴지 마테리아를 둘러싼 전쟁"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_0100_00_ruf",
+        "jp_actor": "ルーファウス",
+        "kr_actor": "루퍼스",
+        "jp_text": "続いて『ヒュージマテリアプロジェクト』の<br>話をしよう",
+        "kr_text": "다음으로<br>『휴지 마테리아 프로젝트』에 관해 이야기하지"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_1110_00_ruf",
+        "jp_actor": "ルーファウス",
+        "kr_actor": "루퍼스",
+        "jp_text": "ヒュージマテリアを　この手につかむのだからな",
+        "kr_text": "휴지 마테리아를 우리 손에 넣을 거니까"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_1300_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ヒュージマテリアの人工生成技術は<br>あとすこしで　実用化できるのよ",
+        "kr_text": "휴지 마테리아 인공생성기술은<br>실용화를 목전에 두고 있어요"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_0200_0700_00_tsu",
+        "jp_actor": "ツォン",
+        "kr_actor": "청",
+        "jp_text": "ヒュージマテリアより気になりますか？",
+        "kr_text": "휴지 마테리아보다<br>그쪽이 신경 쓰이십니까?"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5300_0100_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ほらほら　キリキリ働いて<br>ヒュージマテリアを回収するわよ",
+        "kr_text": "자, 부지런히 움직여<br>휴지 마테리아를 회수해야 하니까"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5500_0500_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ヒュージマテリアを回収して<br>すぐ戻らなくちゃ",
+        "kr_text": "휴지 마테리아를 회수해서<br>어서 돌아가야겠어"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 158,
+    "japanese": "{CLOUD}\n「ヒュージマテリア……\n やっと見つけたぞ」",
+    "japanese_hex": "EA E7 DD 42 A0 D0 16 7C 64 88 6A D2 D2 E7 3F 91 9D 67 FB CF 63 51 5F 1D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x098c",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「휴지 마테리아……\n 드디어 찾았군」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「휴지 마테리아……\n 드디어 찾았군」",
+      "2": "{CLOUD}\n「휴지 마테리아……\n 드디어 찾았군」",
+      "3": "{CLOUD}\n「휴지 마테리아……\n 드디어 찾았군」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD FC AD 9B E4 5A A3 88 7A D2 D2 E7 3F 02 FA 97 09 E4 FC 1B 7E 23 DE",
+      "2": "EA E7 DD FC AD 9B E4 5A A3 88 7A D2 D2 E7 3F 02 FA 97 09 E4 FC 1B 7E 23 DE",
+      "3": "EA E7 DD FC AD 9B E4 5A A3 88 7A D2 D2 E7 3F 02 FA 97 09 E4 FC 1B 7E 23 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x098c",
+          "window": 0,
+          "x": 171,
+          "y": 157,
+          "width": 133,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x098c",
+          "window": 0,
+          "x": 171,
+          "y": 157,
+          "width": 143,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x098c",
+          "window": 0,
+          "x": 171,
+          "y": 157,
+          "width": 143,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x098c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x098c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x098c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「휴지 마테리아……\n 드디어 찾았어」",
+    "reason": "마침내 발견한 클라우드의 짧은 반응. 정식 명칭과 말줄임·두 줄을 유지하며 원문에 없는 느낌표를 보태지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8200-JUNOE_TxtRes.csv",
+        "id": "$C2210_MAIN_0800_1200_00_rgs",
+        "jp_actor": "グレン",
+        "kr_actor": "글렌",
+        "jp_text": "次の時代のテーマは<br>ヒュージマテリアを巡る争い",
+        "kr_text": "다음 시대의 테마는<br>휴지 마테리아를 둘러싼 전쟁"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_0100_00_ruf",
+        "jp_actor": "ルーファウス",
+        "kr_actor": "루퍼스",
+        "jp_text": "続いて『ヒュージマテリアプロジェクト』の<br>話をしよう",
+        "kr_text": "다음으로<br>『휴지 마테리아 프로젝트』에 관해 이야기하지"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_1110_00_ruf",
+        "jp_actor": "ルーファウス",
+        "kr_actor": "루퍼스",
+        "jp_text": "ヒュージマテリアを　この手につかむのだからな",
+        "kr_text": "휴지 마테리아를 우리 손에 넣을 거니까"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_1300_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ヒュージマテリアの人工生成技術は<br>あとすこしで　実用化できるのよ",
+        "kr_text": "휴지 마테리아 인공생성기술은<br>실용화를 목전에 두고 있어요"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_0200_0700_00_tsu",
+        "jp_actor": "ツォン",
+        "kr_actor": "청",
+        "jp_text": "ヒュージマテリアより気になりますか？",
+        "kr_text": "휴지 마테리아보다<br>그쪽이 신경 쓰이십니까?"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5300_0100_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ほらほら　キリキリ働いて<br>ヒュージマテリアを回収するわよ",
+        "kr_text": "자, 부지런히 움직여<br>휴지 마테리아를 회수해야 하니까"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5500_0500_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ヒュージマテリアを回収して<br>すぐ戻らなくちゃ",
+        "kr_text": "휴지 마테리아를 회수해서<br>어서 돌아가야겠어"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 159,
+    "japanese": "{CID}\n「このコンソールパネルから\n パスコードを入力すれば\n ロックが解除される仕組みになってるぜ」",
+    "japanese_hex": "F2 E7 DD 53 7B 52 98 5C D0 8A 29 78 8A 4B 87 E7 3F 29 58 52 D0 26 9B FB 0A FA C5 59 8D 01 E7 3F 8E 9C 4E 0B FC 35 FC 36 55 8D 8B FC 88 FC 2A 7F 75 73 9D 65 8B 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ab0",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「렇의블좋만-은난실은들원\n 난스블-말지몬맛면안해\n 로직크으츠측더안을뺏총야던소진적을게」",
+    "current_by_disc": {
+      "1": "{CID}\n「렇의블좋만-은난실은들원\n 난스블-말지몬맛면안해\n 로직크으츠측더안을뺏총야던소진적을게」",
+      "2": "{CID}\n「이 콘솔 패널에서\n 패스코드를 입력하면\n 잠금이 해제되는 구조로 되어있다고」",
+      "3": "{CID}\n「이 콘솔 패널에서\n 패스코드를 입력하면\n 잠금이 해제되는 구조로 되어있다고」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 53 7B 52 98 5C D0 8A 29 78 8A 4B 87 E7 3F 29 58 52 D0 26 9B FB 0A FA C5 59 8D 01 E7 3F 8E 9C 4E 0B FC 35 FC 36 55 8D 8B FC 88 FC 2A 7F 75 73 9D 65 8B 1B DE",
+      "2": "F2 E7 DD 6C E4 FC 4C FB 5B E4 FC 75 FA 4E 6E 54 E7 3F FC 75 58 9F 02 0D E4 FB C2 FA A3 A5 59 E7 3F FB CA 25 6C E4 01 56 47 31 E4 22 C4 8E E4 47 09 91 79 1E DE",
+      "3": "F2 E7 DD 6C E4 FC 4C FB 5B E4 FC 75 FA 4E 6E 54 E7 3F FC 75 58 9F 02 0D E4 FB C2 FA A3 A5 59 E7 3F FB CA 25 6C E4 01 56 47 31 E4 22 C4 8E E4 47 09 91 79 1E DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0ab0",
+          "window": 3,
+          "x": 8,
+          "y": 141,
+          "width": 236,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0ab0",
+          "window": 3,
+          "x": 8,
+          "y": 141,
+          "width": 236,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0ab0",
+          "window": 3,
+          "x": 8,
+          "y": 141,
+          "width": 236,
+          "height": 73
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0ab0",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0ab0",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0ab0",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「이 콘솔 패널에서\n 암호를 입력하면\n 잠금이 풀리게 돼 있어」",
+    "reason": "장치 작동 방식을 시드의 구어로 설명. 원문의 콘솔 패널과 입력·잠금 해제의 인과를 남기고 문어적인 구조로 되어 있다고를 자연스럽게 풀어 옮김.",
+    "checks": [
+      "パスコード는 정식 리메이크3행에서 암호.160과167의 직접 인용도 같은 표현으로 연결한다.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 160,
+    "japanese": "{CID}\n「おい{CLOUD}、こいつの使い方は\n 知っているだろうな」{NEW}\n「『パスコードを入力せよ』と言われるたびに\n そこんとこにある〇✕△☐のボタンの\n どれかひとつを押せばいいのさ」{NEW}\n「正しいパスコードを打ちこめば\n ロックが外れてヒュージマテリアを\n 回収できるぜ」",
+    "japanese_hex": "F2 E7 DD 71 6D EA 3D 53 6D 63 7B FA 21 6D FA 7D 41 E7 3F FC 85 9D 65 6D 8B 1F 8F 69 73 DE E8 DD B0 29 58 52 D0 26 9B FB 0A FA C5 5B 95 B1 67 FC 58 97 8D 8B 5F 03 75 E7 3F 5D 53 99 67 53 75 6B 8B F6 F9 F7 F8 7B 08 5E 98 7B E7 3F 27 8D 4B 43 67 63 9B FC 72 5B 01 6D 6D 7B 55 DE E8 DD FB 5F 57 6D 29 58 52 D0 26 9B FA 48 61 53 83 01 E7 3F 8E 9C 4E 0B FB 9A 8D 65 42 A0 D0 16 7C 64 88 6A 9B E7 3F FA 8E FB 67 25 4D 8B 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0afb",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「이봐, {CLOUD}. 이걸 어떻게 쓰는지\n 알고 있겠지?」{NEW}\n「『암호를 입력하시오』가 뜰 때마다\n 저기 있는 〇✕△☐ 버튼 중\n 하나를 누르면 돼」{NEW}\n「암호를 맞히면\n 잠금이 풀려서 휴지 마테리아를\n 회수할 수 있다고」",
+    "current_by_disc": {
+      "1": "{CID}\n「이봐, {CLOUD}. 이걸 어떻게 쓰는지\n 알고 있겠지?」{NEW}\n「『암호를 입력하시오』가 뜰 때마다\n 저기 있는 〇✕△☐ 버튼 중\n 하나를 누르면 돼」{NEW}\n「암호를 맞히면\n 잠금이 풀려서 휴지 마테리아를\n 회수할 수 있다고」",
+      "2": "{CID}\n「이봐, {CLOUD}. 이걸 어떻게 쓰는지\n 알고 있겠지?」{NEW}\n「『암호를 입력하시오』가 뜰 때마다\n 저기 있는 〇✕△☐ 버튼 중\n 하나를 누르면 돼」{NEW}\n「암호를 맞히면\n 잠금이 풀려서 휴지 마테리아를\n 회수할 수 있다고」",
+      "3": "{CID}\n「이봐, {CLOUD}. 이걸 어떻게 쓰는지\n 알고 있겠지?」{NEW}\n「『암호를 입력하시오』가 뜰 때마다\n 저기 있는 〇✕△☐ 버튼 중\n 하나를 누르면 돼」{NEW}\n「암호를 맞히면\n 잠금이 풀려서 휴지 마테리아를\n 회수할 수 있다고」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 6C 03 3D E4 EA 3E E4 6C 1A E4 09 FA 8C 1B E4 FB 7B 31 9B E7 3F FE CF 1E E4 91 1D 9B AF DE E8 DD FE D1 C7 AB 0D E4 FB C2 FA A3 A5 B0 83 FE D0 13 E4 FE 85 E4 4D 5A 79 E7 3F 94 71 E4 91 31 E4 F6 F9 F7 F8 E4 40 FC 6D E4 FA C4 E7 3F A5 28 0D E4 FA 58 97 59 E4 FC 7E DE E8 DD C7 AB 0D E4 FA C7 AD 59 E7 3F FB CA 25 6C E4 FC 84 70 54 E4 FC AD 9B E4 5A A3 88 7A 0D E7 3F FC A6 BB 04 E4 BB E4 91 79 1E DE",
+      "2": "F2 E7 DD 6C 03 3D E4 EA 3E E4 6C 1A E4 09 FA 8C 1B E4 FB 7B 31 9B E7 3F E1 1E E4 91 1D 9B AF DE E8 DD FE D1 C7 AB 0D E4 FB C2 FA A3 A5 B0 83 FE D0 13 E4 FE 85 E4 4D 5A 79 E7 3F 94 71 E4 91 31 E4 F6 F9 F7 F8 E4 40 FC 6D E4 FA C4 E7 3F A5 28 0D E4 FA 58 97 59 E4 FC 7E DE E8 DD C7 AB 0D E4 FA C7 AD 59 E7 3F FB CA 25 6C E4 FC 84 70 54 E4 FC AD 9B E4 5A A3 88 7A 0D E7 3F FC A6 BB 04 E4 BB E4 91 79 1E DE",
+      "3": "F2 E7 DD 6C 03 3D E4 EA 3E E4 6C 1A E4 09 FA 8C 1B E4 FB 7B 31 9B E7 3F E1 1E E4 91 1D 9B AF DE E8 DD FE D1 C7 AB 0D E4 FB C2 FA A3 A5 B0 83 FE D0 13 E4 FE 85 E4 4D 5A 79 E7 3F 94 71 E4 91 31 E4 F6 F9 F7 F8 E4 40 FC 6D E4 FA C4 E7 3F A5 28 0D E4 FA 58 97 59 E4 FC 7E DE E8 DD C7 AB 0D E4 FA C7 AD 59 E7 3F FB CA 25 6C E4 FC 84 70 54 E4 FC AD 9B E4 5A A3 88 7A 0D E7 3F FC A6 BB 04 E4 BB E4 91 79 1E DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0afb",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 248,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0afb",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 278,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0afb",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 278,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0afb",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0afb",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0afb",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「이봐 {CLOUD}, 이걸 어떻게 쓰는지는\n 알고 있겠지」{NEW}\n「『암호를 입력하시오』라고 나올 때마다\n 거기 있는 〇✕△☐ 버튼 중에서\n 하나를 누르면 돼」{NEW}\n「암호를 올바르게 입력하면\n 잠금이 풀려서 휴지 마테리아를\n 회수할 수 있어」",
+    "reason": "시드가 사용법을 설명하는 구어. 인용된 입력 지시문을167과 글자 단위로 같게 쓰고 〇✕△☐의 순서·세 페이지·이름 삽입을 보존.",
+    "checks": [
+      "첫 페이지 원문에는 물음표가 없다. 현재의 물음표·마침표는 원문대로 제거하고 쉼표 한 개를 유지. 버튼마다 지정된 실제 입력 처리는 건드리지 않음."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "EA",
+      "E7",
+      "E8",
+      "E7",
+      "F6",
+      "F9",
+      "F7",
+      "F8",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8200-JUNOE_TxtRes.csv",
+        "id": "$C2210_MAIN_0800_1200_00_rgs",
+        "jp_actor": "グレン",
+        "kr_actor": "글렌",
+        "jp_text": "次の時代のテーマは<br>ヒュージマテリアを巡る争い",
+        "kr_text": "다음 시대의 테마는<br>휴지 마테리아를 둘러싼 전쟁"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_0100_00_ruf",
+        "jp_actor": "ルーファウス",
+        "kr_actor": "루퍼스",
+        "jp_text": "続いて『ヒュージマテリアプロジェクト』の<br>話をしよう",
+        "kr_text": "다음으로<br>『휴지 마테리아 프로젝트』에 관해 이야기하지"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_1110_00_ruf",
+        "jp_actor": "ルーファウス",
+        "kr_actor": "루퍼스",
+        "jp_text": "ヒュージマテリアを　この手につかむのだからな",
+        "kr_text": "휴지 마테리아를 우리 손에 넣을 거니까"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8300-CORLE_TxtRes.csv",
+        "id": "$C2510_MAIN_1500_1300_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ヒュージマテリアの人工生成技術は<br>あとすこしで　実用化できるのよ",
+        "kr_text": "휴지 마테리아 인공생성기술은<br>실용화를 목전에 두고 있어요"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_0200_0700_00_tsu",
+        "jp_actor": "ツォン",
+        "kr_actor": "청",
+        "jp_text": "ヒュージマテリアより気になりますか？",
+        "kr_text": "휴지 마테리아보다<br>그쪽이 신경 쓰이십니까?"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5300_0100_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ほらほら　キリキリ働いて<br>ヒュージマテリアを回収するわよ",
+        "kr_text": "자, 부지런히 움직여<br>휴지 마테리아를 회수해야 하니까"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5500_0500_00_scr",
+        "jp_actor": "スカーレット",
+        "kr_actor": "스칼렛",
+        "jp_text": "ヒュージマテリアを回収して<br>すぐ戻らなくちゃ",
+        "kr_text": "휴지 마테리아를 회수해서<br>어서 돌아가야겠어"
+      },
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 161,
+    "japanese": "{CID}\n「おっ、すげぇな!\n 一発でパスコードを探りあてやがった!」",
+    "japanese_hex": "F2 E7 DD 71 9D 3D 59 11 AB 73 AE E7 3F FA 5D FA 8D 25 29 58 52 D0 26 9B FD 03 89 6B 65 91 0B 9D 5F AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b28",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「기진,면센호소!\n 느떼금난스블-말지꼈분브적있으진노!」",
+    "current_by_disc": {
+      "1": "{CID}\n「기진,면센호소!\n 느떼금난스블-말지꼈분브적있으진노!」",
+      "2": "{CID}\n「이봐,대단한데!\n 단번에 패스코드를 맞췄어!」",
+      "3": "{CID}\n「이봐,대단한데!\n 단번에 패스코드를 맞췄어!」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 71 9D 3D 59 11 AB 73 AE E7 3F FA 5D FA 8D 25 29 58 52 D0 26 9B FD 03 89 6B 65 91 0B 9D 5F AE DE",
+      "2": "F2 E7 DD 6C 03 3D 42 FA 65 A6 44 AE E7 3F FA 65 B1 6E E4 FC 75 58 9F 02 0D E4 FA C7 FD A3 09 AE DE",
+      "3": "F2 E7 DD 6C 03 3D 42 FA 65 A6 44 AE E7 3F FA 65 B1 6E E4 FC 75 58 9F 02 0D E4 FA C7 FD A3 09 AE DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0b28",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 228,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0b28",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 228,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0b28",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 228,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b28",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              5
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b28",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              5
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b28",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「오, 대단한데!\n 단번에 암호를 알아맞히다니!」",
+    "reason": "한 번에 맞힌 것을 놀라워하는 시드. 형식적인 대단하다보다 감탄과 여운이 있는 말투로 옮기고 두 느낌표 보존.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 162,
+    "japanese": "{CID}\n「おまえさん、実は知ってたんじゃないのか?\n そうでもなきゃ、無理だぜ」",
+    "japanese_hex": "F2 E7 DD 71 7D 6F 55 99 3D FA CB 41 FC 85 9D 65 5F 99 17 9F 73 6D 7B 4B AF E7 3F 5D 69 25 85 73 4D 9F 3D FB 1E FB 80 1F 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b39",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「기플내더죠,맥클품진적노죠같코소사의들?\n 메부금요소때코,밤악것게」",
+    "current_by_disc": {
+      "1": "{CID}\n「기플내더죠,맥클품진적노죠같코소사의들?\n 메부금요소때코,밤악것게」",
+      "2": "{CID}\n「네녀석,사실은 알고있던 거 아냐?\n 그렇지 않다면,무리라고」",
+      "3": "{CID}\n「네녀석,사실은 알고있던 거 아냐?\n 그렇지 않다면,무리라고」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 71 7D 6F 55 99 3D FA CB 41 FC 85 9D 65 5F 99 17 9F 73 6D 7B 4B AF E7 3F 5D 69 25 85 73 4D 9F 3D FB 1E FB 80 1F 1B DE",
+      "2": "F2 E7 DD AA 2F 5B 3D 6D 78 8A E4 E1 1E 91 75 E4 18 E4 7A FB 3A AF E7 3F 24 53 9B E4 7C 79 59 3D 80 88 A8 1E DE",
+      "3": "F2 E7 DD AA 2F 5B 3D 6D 78 8A E4 E1 1E 91 75 E4 18 E4 7A FB 3A AF E7 3F 24 53 9B E4 7C 79 59 3D 80 88 A8 1E DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0b39",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 245,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0b39",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 245,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0b39",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 245,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b39",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              5
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b39",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              5
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b39",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「너, 사실은 알고 있었던 거 아냐?\n 그렇지 않고서야, 그럴 수는 없지」",
+    "reason": "처음부터 답을 알았던 것이 아니냐는 반문과 그런 일은 어렵다는 시드의 말. 두 쉼표·하나의 물음표를 유지하며 무리라고라는 직역투를 풀어 옮김.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 163,
+    "japanese": "       パスコード入力エラー{NEW}\n  不正規ユーザーによるアクセスと判断  \n   3分後にプロテクトシステム作動",
+    "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 29 58 52 D0 26 FB 0A FA C5 6E 86 D0 E8 3F 3F FB 0C FB 5F FE CC 92 D0 14 D0 75 95 8B 6A 4E 5A 58 67 FA 13 FE 07 3F 3F E7 3F 3F 3F 36 FA 81 FA 88 75 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0717",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "doing",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "       난스블-말몬맛에흉-{NEW}\n  몸숙　자-각-던전을위크마스보결뷰  \n   3등떠던너로롱크트제스롱무외솥",
+    "current_by_disc": {
+      "1": "       난스블-말몬맛에흉-{NEW}\n  몸숙　자-각-던전을위크마스보결뷰  \n   3등떠던너로롱크트제스롱무외솥",
+      "2": "       패스코드 입력 에러{NEW}\n   비정규 사용자의 접속이라 판단  \n    3분 후 시큐리티 시스템 기동",
+      "3": "       패스코드 입력 에러{NEW}\n   비정규 사용자의 접속이라 판단  \n    3분 후 시큐리티 시스템 기동"
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 3F 3F 3F 3F 3F 29 58 52 D0 26 FB 0A FA C5 6E 86 D0 E8 3F 3F FB 0C FB 5F FE CC 92 D0 14 D0 75 95 8B 6A 4E 5A 58 67 FA 13 FE 07 3F 3F E7 3F 3F 3F 36 FA 81 FA 88 75 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44",
+      "2": "3F 3F 3F 3F 3F 3F 3F FC 75 58 9F 02 E4 FB C2 FA A3 E4 6E 50 E8 3F 3F 3F 43 96 FD 07 E4 6D FB B1 92 7B E4 FB D4 74 6C A8 E4 CF FA 65 3F 3F E7 3F 3F 3F E4 36 89 E4 FC A9 E4 B0 FC B8 88 07 E4 B0 58 FC 65 E4 71 FA 74",
+      "3": "3F 3F 3F 3F 3F 3F 3F FC 75 58 9F 02 E4 FB C2 FA A3 E4 6E 50 E8 3F 3F 3F 43 96 FD 07 E4 6D FB B1 92 7B E4 FB D4 74 6C A8 E4 CF FA 65 3F 3F E7 3F 3F 3F E4 36 89 E4 FC A9 E4 B0 FC B8 88 07 E4 B0 58 FC 65 E4 71 FA 74"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0717",
+          "window": 2,
+          "x": 40,
+          "y": 8,
+          "width": 240,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0717",
+          "window": 2,
+          "x": 40,
+          "y": 8,
+          "width": 240,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0717",
+          "window": 2,
+          "x": 40,
+          "y": 8,
+          "width": 240,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0717",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0717",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0717",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "       암호 입력 오류{NEW}\n  비인가 사용자의 접근으로 판단  \n   3분 후 보호 시스템 작동",
+    "reason": "장치가 내보내는 간결한 경고. 입력 오류·미승인 접근 판정·3분 후 작동의 순서를 모두 남김. 프로텍트 시스템은 일반 기능명으로 보호 시스템이라 옮김.",
+    "checks": [
+      "첫7칸/둘째2칸/셋째3칸과 둘째 끝2칸 공백을 원문대로 보존. 현재 디스크2·3의 추가 들여쓰기를 그대로 답습하지 않음.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 164,
+    "japanese": "{CID}\n「ミスっちまったようだな!」{NEW}\n「プロテクトシステムが作動する前に\n 正しいパスコードを入力しないと\n マテリアを取りもどせないぜ!」",
+    "japanese_hex": "F2 E7 DD 7E 58 9D 61 7D 9D 5F 95 69 1F 73 AE DE E8 DD 2D 8E 64 4E 66 56 58 64 80 0B FB AE FA 44 59 8B FA 83 75 E7 3F FB 5F 57 6D 29 58 52 D0 26 9B FB 0A FA C5 57 73 6D 67 E7 3F 7C 64 88 6A 9B FB 8F 89 85 27 5B 73 6D 1B AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b63",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「았스진뭐플진노전부것소!」{NEW}\n「너로롱크트제스롱무으외솥면을딜던\n 숙쿠사난스블-말지몬맛쿠소사보\n 않롱리위지억분요까석소사게!」",
+    "current_by_disc": {
+      "1": "{CID}\n「았스진뭐플진노전부것소!」{NEW}\n「너로롱크트제스롱무으외솥면을딜던\n 숙쿠사난스블-말지몬맛쿠소사보\n 않롱리위지억분요까석소사게!」",
+      "2": "{CID}\n「실수한 것 같군!」{NEW}\n「시큐리티 시스템이 작동하기 전에\n 올바른 패스코드를 입력하지 않으면\n 마테리아를 되찾을 수 없다고!」",
+      "3": "{CID}\n「실수한 것 같군!」{NEW}\n「시큐리티 시스템이 작동하기 전에\n 올바른 패스코드를 입력하지 않으면\n 마테리아를 되찾을 수 없다고!」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 7E 58 9D 61 7D 9D 5F 95 69 1F 73 AE DE E8 DD 2D 8E 64 4E 66 56 58 64 80 0B FB AE FA 44 59 8B FA 83 75 E7 3F FB 5F 57 6D 29 58 52 D0 26 9B FB 0A FA C5 57 73 6D 67 E7 3F 7C 64 88 6A 9B FB 8F 89 85 27 5B 73 6D 1B AE DE",
+      "2": "F2 E7 DD 78 BB A6 E4 1F E4 17 23 AE DE E8 DD B0 FC B8 88 07 E4 B0 58 FC 65 6C E4 FB C6 FA 74 A5 71 E4 95 6E E7 3F FB A5 A7 FA B9 E4 FC 75 58 9F 02 0D E4 FB C2 FA A3 A5 9B E4 7C 0B 59 E7 3F 5A A3 88 7A 0D E4 47 FC 1B 8B E4 BB E4 30 79 1E AE DE",
+      "3": "F2 E7 DD 78 BB A6 E4 1F E4 17 23 AE DE E8 DD B0 FC B8 88 07 E4 B0 58 FC 65 6C E4 FB C6 FA 74 A5 71 E4 95 6E E7 3F FB A5 A7 FA B9 E4 FC 75 58 9F 02 0D E4 FB C2 FA A3 A5 9B E4 7C 0B 59 E7 3F 5A A3 88 7A 0D E4 47 FC 1B 8B E4 BB E4 30 79 1E AE DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0b63",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 203,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0b63",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 223,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0b63",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 223,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b63",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              6
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b63",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              6
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b63",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「실수한 모양인데!」{NEW}\n「보호 시스템이 작동하기 전에\n 올바른 암호를 입력하지 않으면\n 마테리아를 되찾을 수 없어!」",
+    "reason": "실수를 보고 다시 시도하라고 재촉하는 시드. 되찾기와 작동 전이라는 조건을 생략하지 않으며 시스템 명칭은163·186–189와 통일.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 165,
+    "japanese": "{CLOUD}\n「で、どういう順番で\n 打ちこんでやればいいんだ?」",
+    "japanese_hex": "EA E7 DD 25 3D 27 69 6D 69 FD AD FC 05 25 E7 3F FA 48 61 53 99 25 91 8D 01 6D 6D 99 1F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09db",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「금,까부사부썩)금\n 낼뭐렇죠금있안해사사죠것?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「금,까부사부썩)금\n 낼뭐렇죠금있안해사사죠것?」",
+      "2": "{CLOUD}\n「그래서,어떤 순서로\n 넣으면 되는 거지?」",
+      "3": "{CLOUD}\n「그래서,어떤 순서로\n 넣으면 되는 거지?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 25 3D 27 69 6D 69 FD AD FC 05 25 E7 3F FA 48 61 53 99 25 91 8D 01 6D 6D 99 1F AF DE",
+      "2": "EA E7 DD 24 4F 54 3D 09 FA 8A E4 FB 60 54 8E E7 3F FD 2B 0B 59 E4 47 31 E4 18 9B AF DE",
+      "3": "EA E7 DD 24 4F 54 3D 09 FA 8A E4 FB 60 54 8E E7 3F FD 2B 0B 59 E4 47 31 E4 18 9B AF DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x09db",
+          "window": 0,
+          "x": 121,
+          "y": 157,
+          "width": 183,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x09db",
+          "window": 0,
+          "x": 121,
+          "y": 157,
+          "width": 183,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x09db",
+          "window": 0,
+          "x": 121,
+          "y": 157,
+          "width": 183,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x09db",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x09db",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x09db",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「그래서, 어떤 순서로\n 입력하면 되는 거야?」",
+    "reason": "방법보다 입력 순서를 묻는 클라우드. 앞의 코드 설명과 이어지고 쉼표·의문·이름 삽입 유지.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 166,
+    "japanese": " コンソールパネルがある。\n 操作してみますか?\n    はい\n    いいえ",
+    "japanese_hex": "3F 52 98 5C D0 8A 29 78 8A 0B 6B 8B 3E E7 3F FB E0 FB AE 57 65 7F 7D 59 4B AF E7 3F 3F 3F 3F 41 6D E7 3F 3F 3F 3F 6D 6D 6F",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x08ce",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "consl",
+            1
+          ],
+          [
+            "consl",
+            2
+          ],
+          [
+            "consl",
+            3
+          ],
+          [
+            "consl",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": " 블좋만-은난실은으브을.\n Y외쿠적야플면들?\n    클사\n    사사내",
+    "current_by_disc": {
+      "1": " 블좋만-은난실은으브을.\n Y외쿠적야플면들?\n    클사\n    사사내",
+      "2": " 콘솔 패널이 있다.\n 조작해봅니까?\n    예\n    아니오",
+      "3": " 콘솔 패널이 있다.\n 조작해봅니까?\n    예\n    아니오"
+    },
+    "current_hex_by_disc": {
+      "1": "3F 52 98 5C D0 8A 29 78 8A 0B 6B 8B 3E E7 3F FB E0 FB AE 57 65 7F 7D 59 4B AF E7 3F 3F 3F 3F 41 6D E7 3F 3F 3F 3F 6D 6D 6F",
+      "2": "3F FC 4C FB 5B E4 FC 75 FA 4E 6C E4 91 79 3E E7 3F C4 FB C6 01 FB 34 32 27 AF E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83",
+      "3": "3F FC 4C FB 5B E4 FC 75 FA 4E 6C E4 91 79 3E E7 3F C4 FB C6 01 FB 34 32 27 AF E7 3F 3F 3F 3F FB A2 E7 3F 3F 3F 3F 7A 32 83"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x08ce",
+          "window": 0,
+          "x": 8,
+          "y": 135,
+          "width": 156,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x08ce",
+          "window": 0,
+          "x": 8,
+          "y": 135,
+          "width": 156,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x08ce",
+          "window": 0,
+          "x": 8,
+          "y": 135,
+          "width": 156,
+          "height": 73
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "ask",
+          "script_offset": "0x08ce",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "consl",
+              1
+            ],
+            [
+              "consl",
+              2
+            ],
+            [
+              "consl",
+              3
+            ],
+            [
+              "consl",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "ask",
+          "script_offset": "0x08ce",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "consl",
+              1
+            ],
+            [
+              "consl",
+              2
+            ],
+            [
+              "consl",
+              3
+            ],
+            [
+              "consl",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "ask",
+          "script_offset": "0x08ce",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "consl",
+              1
+            ],
+            [
+              "consl",
+              2
+            ],
+            [
+              "consl",
+              3
+            ],
+            [
+              "consl",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": " 콘솔 패널이 있다.\n 조작해 보겠습니까?\n    예\n    아니요",
+    "reason": "시스템 확인 질문은 등장인물 구어와 구별. 원문 앞 공백·선택지 네 칸·예/아니요 순서를 보존.",
+    "checks": [
+      "ASK 48 05 00 A6 02 03 08. 선택 행2–3과 이름 없는 안내를 유지.",
+      "ASK 48 05 00 A6 02 03 08.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [
+      {
+        "at": "0x08ce",
+        "bytes": "48 05 00 A6 02 03 08"
+      }
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 167,
+    "japanese": "     パスコードを入力せよ     ",
+    "japanese_hex": "3F 3F 3F 3F 3F 29 58 52 D0 26 9B FB 0A FA C5 5B 95 3F 3F 3F 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x05f2",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "doing",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "     난스블-말지몬맛석전     ",
+    "current_by_disc": {
+      "1": "     난스블-말지몬맛석전     ",
+      "2": "    패스코드를 입력하시오    ",
+      "3": "    패스코드를 입력하시오    "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 3F 3F 3F 29 58 52 D0 26 9B FB 0A FA C5 5B 95 3F 3F 3F 3F 3F",
+      "2": "3F 3F 3F 3F FC 75 58 9F 02 0D E4 FB C2 FA A3 A5 B0 83 3F 3F 3F 3F",
+      "3": "3F 3F 3F 3F FC 75 58 9F 02 0D E4 FB C2 FA A3 A5 B0 83 3F 3F 3F 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x05f2",
+          "window": 2,
+          "x": 57,
+          "y": 8,
+          "width": 206,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x05f2",
+          "window": 2,
+          "x": 57,
+          "y": 8,
+          "width": 206,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x05f2",
+          "window": 2,
+          "x": 57,
+          "y": 8,
+          "width": 206,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x05f2",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x05f2",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x05f2",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "     암호를 입력하시오     ",
+    "reason": "장치의 고정 입력 지시.160의 따옴표 속 문구와 그대로 연결.",
+    "checks": [
+      "원문 앞뒤5칸 공백을 그대로 보존.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 168,
+    "japanese": "  パスコード1を入力せよ  ",
+    "japanese_hex": "3F 3F 29 58 52 D0 26 34 9B FB 0A FA C5 5B 95 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0564",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "init",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "  난스블-말1지몬맛석전  ",
+    "current_by_disc": {
+      "1": "  난스블-말1지몬맛석전  ",
+      "2": " 패스코드 1을 입력하시오 ",
+      "3": " 패스코드 1을 입력하시오 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 29 58 52 D0 26 34 9B FB 0A FA C5 5B 95 3F 3F",
+      "2": "3F FC 75 58 9F 02 E4 34 8B E4 FB C2 FA A3 A5 B0 83 3F",
+      "3": "3F FC 75 58 9F 02 E4 34 8B E4 FB C2 FA A3 A5 B0 83 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0564",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0564",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0564",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "  암호 1을 입력하시오  ",
+    "reason": "첫 번째 입력칸 안내. 숫자1과 앞뒤2칸 공백을 보존하고167·169–171과 표현 통일.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 169,
+    "japanese": "  パスコード2を入力せよ  ",
+    "japanese_hex": "3F 3F 29 58 52 D0 26 35 9B FB 0A FA C5 5B 95 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0568",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "init",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "  난스블-말2지몬맛석전  ",
+    "current_by_disc": {
+      "1": "  난스블-말2지몬맛석전  ",
+      "2": " 패스코드 2를 입력하시오 ",
+      "3": " 패스코드 2를 입력하시오 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 29 58 52 D0 26 35 9B FB 0A FA C5 5B 95 3F 3F",
+      "2": "3F FC 75 58 9F 02 E4 35 0D E4 FB C2 FA A3 A5 B0 83 3F",
+      "3": "3F FC 75 58 9F 02 E4 35 0D E4 FB C2 FA A3 A5 B0 83 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0568",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0568",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0568",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "  암호 2를 입력하시오  ",
+    "reason": "두 번째 입력칸 안내. 숫자2와 앞뒤2칸 공백을 보존하고167·168·170–171과 표현 통일.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 170,
+    "japanese": "  パスコード3を入力せよ  ",
+    "japanese_hex": "3F 3F 29 58 52 D0 26 36 9B FB 0A FA C5 5B 95 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x056c",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "init",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "  난스블-말3지몬맛석전  ",
+    "current_by_disc": {
+      "1": "  난스블-말3지몬맛석전  ",
+      "2": " 패스코드 3을 입력하시오 ",
+      "3": " 패스코드 3을 입력하시오 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 29 58 52 D0 26 36 9B FB 0A FA C5 5B 95 3F 3F",
+      "2": "3F FC 75 58 9F 02 E4 36 8B E4 FB C2 FA A3 A5 B0 83 3F",
+      "3": "3F FC 75 58 9F 02 E4 36 8B E4 FB C2 FA A3 A5 B0 83 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x056c",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              5
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x056c",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              5
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x056c",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "  암호 3을 입력하시오  ",
+    "reason": "세 번째 입력칸 안내. 숫자3과 앞뒤2칸 공백을 보존하고167–169·171과 표현 통일.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 171,
+    "japanese": "  パスコード4を入力せよ  ",
+    "japanese_hex": "3F 3F 29 58 52 D0 26 37 9B FB 0A FA C5 5B 95 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0570",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "init",
+            6
+          ],
+          [
+            "init",
+            7
+          ],
+          [
+            "init",
+            8
+          ],
+          [
+            "init",
+            9
+          ],
+          [
+            "init",
+            10
+          ],
+          [
+            "init",
+            11
+          ],
+          [
+            "init",
+            12
+          ],
+          [
+            "init",
+            13
+          ],
+          [
+            "init",
+            14
+          ],
+          [
+            "init",
+            15
+          ],
+          [
+            "init",
+            16
+          ],
+          [
+            "init",
+            17
+          ],
+          [
+            "init",
+            18
+          ],
+          [
+            "init",
+            19
+          ],
+          [
+            "init",
+            20
+          ],
+          [
+            "init",
+            21
+          ],
+          [
+            "init",
+            22
+          ],
+          [
+            "init",
+            23
+          ],
+          [
+            "init",
+            24
+          ],
+          [
+            "init",
+            25
+          ],
+          [
+            "init",
+            26
+          ],
+          [
+            "init",
+            27
+          ],
+          [
+            "init",
+            28
+          ],
+          [
+            "init",
+            29
+          ],
+          [
+            "init",
+            30
+          ],
+          [
+            "init",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "  난스블-말4지몬맛석전  ",
+    "current_by_disc": {
+      "1": "  난스블-말4지몬맛석전  ",
+      "2": " 패스코드 4를 입력하시오 ",
+      "3": " 패스코드 4를 입력하시오 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 29 58 52 D0 26 37 9B FB 0A FA C5 5B 95 3F 3F",
+      "2": "3F FC 75 58 9F 02 E4 37 0D E4 FB C2 FA A3 A5 B0 83 3F",
+      "3": "3F FC 75 58 9F 02 E4 37 0D E4 FB C2 FA A3 A5 B0 83 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0570",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              6
+            ],
+            [
+              "init",
+              7
+            ],
+            [
+              "init",
+              8
+            ],
+            [
+              "init",
+              9
+            ],
+            [
+              "init",
+              10
+            ],
+            [
+              "init",
+              11
+            ],
+            [
+              "init",
+              12
+            ],
+            [
+              "init",
+              13
+            ],
+            [
+              "init",
+              14
+            ],
+            [
+              "init",
+              15
+            ],
+            [
+              "init",
+              16
+            ],
+            [
+              "init",
+              17
+            ],
+            [
+              "init",
+              18
+            ],
+            [
+              "init",
+              19
+            ],
+            [
+              "init",
+              20
+            ],
+            [
+              "init",
+              21
+            ],
+            [
+              "init",
+              22
+            ],
+            [
+              "init",
+              23
+            ],
+            [
+              "init",
+              24
+            ],
+            [
+              "init",
+              25
+            ],
+            [
+              "init",
+              26
+            ],
+            [
+              "init",
+              27
+            ],
+            [
+              "init",
+              28
+            ],
+            [
+              "init",
+              29
+            ],
+            [
+              "init",
+              30
+            ],
+            [
+              "init",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0570",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              6
+            ],
+            [
+              "init",
+              7
+            ],
+            [
+              "init",
+              8
+            ],
+            [
+              "init",
+              9
+            ],
+            [
+              "init",
+              10
+            ],
+            [
+              "init",
+              11
+            ],
+            [
+              "init",
+              12
+            ],
+            [
+              "init",
+              13
+            ],
+            [
+              "init",
+              14
+            ],
+            [
+              "init",
+              15
+            ],
+            [
+              "init",
+              16
+            ],
+            [
+              "init",
+              17
+            ],
+            [
+              "init",
+              18
+            ],
+            [
+              "init",
+              19
+            ],
+            [
+              "init",
+              20
+            ],
+            [
+              "init",
+              21
+            ],
+            [
+              "init",
+              22
+            ],
+            [
+              "init",
+              23
+            ],
+            [
+              "init",
+              24
+            ],
+            [
+              "init",
+              25
+            ],
+            [
+              "init",
+              26
+            ],
+            [
+              "init",
+              27
+            ],
+            [
+              "init",
+              28
+            ],
+            [
+              "init",
+              29
+            ],
+            [
+              "init",
+              30
+            ],
+            [
+              "init",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0570",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "init",
+              6
+            ],
+            [
+              "init",
+              7
+            ],
+            [
+              "init",
+              8
+            ],
+            [
+              "init",
+              9
+            ],
+            [
+              "init",
+              10
+            ],
+            [
+              "init",
+              11
+            ],
+            [
+              "init",
+              12
+            ],
+            [
+              "init",
+              13
+            ],
+            [
+              "init",
+              14
+            ],
+            [
+              "init",
+              15
+            ],
+            [
+              "init",
+              16
+            ],
+            [
+              "init",
+              17
+            ],
+            [
+              "init",
+              18
+            ],
+            [
+              "init",
+              19
+            ],
+            [
+              "init",
+              20
+            ],
+            [
+              "init",
+              21
+            ],
+            [
+              "init",
+              22
+            ],
+            [
+              "init",
+              23
+            ],
+            [
+              "init",
+              24
+            ],
+            [
+              "init",
+              25
+            ],
+            [
+              "init",
+              26
+            ],
+            [
+              "init",
+              27
+            ],
+            [
+              "init",
+              28
+            ],
+            [
+              "init",
+              29
+            ],
+            [
+              "init",
+              30
+            ],
+            [
+              "init",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "  암호 4를 입력하시오  ",
+    "reason": "네 번째 입력칸 안내. 숫자4와 앞뒤2칸 공백을 보존하고167–170과 표현 통일.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 172,
+    "japanese": "{CID}\n「確か最後のコードは△だったと思うぞ。\n いや、✕だったかな……」",
+    "japanese_hex": "F2 E7 DD FA 74 4B FB 39 FA 88 7B 52 D0 26 41 F7 1F 9D 5F 67 FC 8D 69 1D 3E E7 3F 6D 91 3D F9 1F 9D 5F 4B 73 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b9e",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「동들북떠의블-말클△것진노보엄부겠.\n 사있,✕것진노들소……」",
+    "current_by_disc": {
+      "1": "{CID}\n「동들북떠의블-말클△것진노보엄부겠.\n 사있,✕것진노들소……」",
+      "2": "{CID}\n「분명 마지막 코드는 △였을 거야.\n 아니,✕였나……」",
+      "3": "{CID}\n「분명 마지막 코드는 △였을 거야.\n 아니,✕였나……」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD FA 74 4B FB 39 FA 88 7B 52 D0 26 41 F7 1F 9D 5F 67 FC 8D 69 1D 3E E7 3F 6D 91 3D F9 1F 9D 5F 4B 73 D2 D2 DE",
+      "2": "F2 E7 DD 89 FB 08 E4 5A 9B FA C2 E4 9F 02 31 E4 F7 FB 9F 8B E4 18 7F 3E E7 3F 7A 32 3D F9 FB 9F 28 D2 D2 DE",
+      "3": "F2 E7 DD 89 FB 08 E4 5A 9B FA C2 E4 9F 02 31 E4 F7 FB 9F 8B E4 18 7F 3E E7 3F 7A 32 3D F9 FB 9F 28 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0b9e",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 231,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0b9e",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 231,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0b9e",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 231,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b9e",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b9e",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b9e",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「분명 마지막 코드는 △였던 것 같아.\n 아니, ✕였나……」",
+    "reason": "처음엔 △라 했다가 ✕였는지 망설이는 힌트. 기억의 불확실성과 스스로 고치는 흐름을 모두 남기고 버튼을 정답이라고 바꾸지 않음.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F7",
+      "E7",
+      "F9"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 173,
+    "japanese": "{CID}\n「2番目のコードは△じゃなかった。\n こいつはマチガイない!」",
+    "japanese_hex": "F2 E7 DD 35 FC 05 FA C2 7B 52 D0 26 41 F7 17 9F 73 4B 9D 5F 3E E7 3F 53 6D 63 41 7C 60 0A 6C 73 6D AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0bb6",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「2)막의블-말클△같코소들진노.\n 렇사발클않문상이소사!」",
+    "current_by_disc": {
+      "1": "{CID}\n「2)막의블-말클△같코소들진노.\n 렇사발클않문상이소사!」",
+      "2": "{CID}\n「2번째 코드는 △가 아니었어.\n 이건 틀림없다!」",
+      "3": "{CID}\n「2번째 코드는 △가 아니었어.\n 이건 틀림없다!」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 35 FC 05 FA C2 7B 52 D0 26 41 F7 17 9F 73 4B 9D 5F 3E E7 3F 53 6D 63 41 7C 60 0A 6C 73 6D AE DE",
+      "2": "F2 E7 DD 35 B1 FC 11 E4 9F 02 31 E4 F7 13 E4 7A 32 81 09 3E E7 3F 6C 19 E4 FC 6E FA BE 30 79 AE DE",
+      "3": "F2 E7 DD 35 B1 FC 11 E4 9F 02 31 E4 F7 13 E4 7A 32 81 09 3E E7 3F 6C 19 E4 FC 6E FA BE 30 79 AE DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0bb6",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 197,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0bb6",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 197,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0bb6",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 197,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bb6",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bb6",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bb6",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「2번째 코드는 △가 아니었어.\n 이것만은 틀림없지!」",
+    "reason": "앞의 불확실한 기억과 달리 이것은 확실하다는 시드의 주장. 숫자2·△·마침표·느낌표 유지.",
+    "checks": [
+      "기억이 확실하다고 말하는 화자의 태도를 옮긴 것이며 실제 퍼즐 정답을 검증한 서술은 아님.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 174,
+    "japanese": "{CID}\n「知らねぇ。適当に打ちこんでみれば\n いいんじゃないか?」",
+    "japanese_hex": "F2 E7 DD FC 85 87 79 AB 3E FE AE FB 95 75 FA 48 61 53 99 25 7F 8D 01 E7 3F 6D 6D 99 17 9F 73 6D 4B AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b14",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「품원다호.엎업던낼뭐렇죠금야안해\n 사사죠같코소사들?」",
+    "current_by_disc": {
+      "1": "{CID}\n「품원다호.엎업던낼뭐렇죠금야안해\n 사사죠같코소사들?」",
+      "2": "{CID}\n「아 몰라.대충 넣으면\n 되지 않겠냐?」",
+      "3": "{CID}\n「아 몰라.대충 넣으면\n 되지 않겠냐?」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD FC 85 87 79 AB 3E FE AE FB 95 75 FA 48 61 53 99 25 7F 8D 01 E7 3F 6D 6D 99 17 9F 73 6D 4B AF DE",
+      "2": "F2 E7 DD 7A E4 FB 0B A8 3E 42 FC 32 E4 FD 2B 0B 59 E7 3F 47 9B E4 7C 1D FB 3A AF DE",
+      "3": "F2 E7 DD 7A E4 FB 0B A8 3E 42 FC 32 E4 FD 2B 0B 59 E7 3F 47 9B E4 7C 1D FB 3A AF DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0b14",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 207,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0b14",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 207,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0b14",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 207,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b14",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b14",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b14",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「몰라. 대충 입력해 보면\n 되는 거 아니냐?」",
+    "reason": "知らねぇ라는 무책임한 대답과 일단 해 보라는 반문. 앞뒤에 원문 밖 감탄사를 보태지 않고 먼저 입력해 보라는 시도를 살림.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 175,
+    "japanese": "{CID}\n「最初のコードは☐じゃ\n なかったと思うんだが……」",
+    "japanese_hex": "F2 E7 DD FB 39 FB 3A 7B 52 D0 26 41 F8 17 9F E7 3F 73 4B 9D 5F 67 FC 8D 69 99 1F 0B D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0bce",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「북냐의블-말클☐같코\n 소들진노보엄부죠것으……」",
+    "current_by_disc": {
+      "1": "{CID}\n「북냐의블-말클☐같코\n 소들진노보엄부죠것으……」",
+      "2": "{CID}\n「맨 처음 코드는 ☐가\n 아니었다고 생각해……」",
+      "3": "{CID}\n「맨 처음 코드는 ☐가\n 아니었다고 생각해……」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD FB 39 FB 3A 7B 52 D0 26 41 F8 17 9F E7 3F 73 4B 9D 5F 67 FC 8D 69 99 1F 0B D2 D2 DE",
+      "2": "F2 E7 DD FA CC E4 FC 20 8C E4 9F 02 31 E4 F8 13 E7 3F 7A 32 81 79 1E E4 2B 14 01 D2 D2 DE",
+      "3": "F2 E7 DD FA CC E4 FC 20 8C E4 9F 02 31 E4 F8 13 E7 3F 7A 32 81 79 1E E4 2B 14 01 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0bce",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 172,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0bce",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 172,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0bce",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 172,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bce",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bce",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bce",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「첫 번째 코드는 ☐가\n 아니었던 것 같은데……」",
+    "reason": "기억이 어렴풋한 힌트.아니라고 확정하지 않고 두 줄과 버튼·말줄임 유지.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 176,
+    "japanese": "{CID}\n「2番目のコードは✕じゃ\n なかったと思うんだが……」",
+    "japanese_hex": "F2 E7 DD 35 FC 05 FA C2 7B 52 D0 26 41 F9 17 9F E7 3F 73 4B 9D 5F 67 FC 8D 69 99 1F 0B D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0be6",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「2)막의블-말클✕같코\n 소들진노보엄부죠것으……」",
+    "current_by_disc": {
+      "1": "{CID}\n「2)막의블-말클✕같코\n 소들진노보엄부죠것으……」",
+      "2": "{CID}\n「2번째 코드는 ✕가\n 아니었다고 생각하는데……」",
+      "3": "{CID}\n「2번째 코드는 ✕가\n 아니었다고 생각하는데……」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 35 FC 05 FA C2 7B 52 D0 26 41 F9 17 9F E7 3F 73 4B 9D 5F 67 FC 8D 69 99 1F 0B D2 D2 DE",
+      "2": "F2 E7 DD 35 B1 FC 11 E4 9F 02 31 E4 F9 13 E7 3F 7A 32 81 79 1E E4 2B 14 A5 31 44 D2 D2 DE",
+      "3": "F2 E7 DD 35 B1 FC 11 E4 9F 02 31 E4 F9 13 E7 3F 7A 32 81 79 1E E4 2B 14 A5 31 44 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0be6",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 172,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0be6",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 187,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0be6",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 187,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0be6",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0be6",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0be6",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「2번째 코드는 ✕가\n 아니었던 것 같은데……」",
+    "reason": "175와 같은 일본어 문장 틀을 같은 한국어로 연결. 실제로 다른 순번2와 버튼✕를 구별.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F9",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 177,
+    "japanese": "{CID}\n「3番目のコードは✕だった。\n ……ような気がする」",
+    "japanese_hex": "F2 E7 DD 36 FC 05 FA C2 7B 52 D0 26 41 F9 1F 9D 5F 3E E7 3F D2 D2 95 69 73 FA 3A 0B 59 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0bfe",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「3)막의블-말클✕것진노.\n ……전부소꽝으면을」",
+    "current_by_disc": {
+      "1": "{CID}\n「3)막의블-말클✕것진노.\n ……전부소꽝으면을」",
+      "2": "{CID}\n「3번 코드는 ✕였다.\n ……라는 느낌이 들어」",
+      "3": "{CID}\n「3번 코드는 ✕였다.\n ……라는 느낌이 들어」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 36 FC 05 FA C2 7B 52 D0 26 41 F9 1F 9D 5F 3E E7 3F D2 D2 95 69 73 FA 3A 0B 59 8B DE",
+      "2": "F2 E7 DD 36 B1 E4 9F 02 31 E4 F9 FB 9F 79 3E E7 3F D2 D2 A8 31 E4 FA 5D FD 21 6C E4 4B 09 DE",
+      "3": "F2 E7 DD 36 B1 E4 9F 02 31 E4 F9 FB 9F 79 3E E7 3F D2 D2 A8 31 E4 FA 5D FD 21 6C E4 4B 09 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0bfe",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 167,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0bfe",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 167,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0bfe",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 167,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bfe",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bfe",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0bfe",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「3번째 코드는 ✕였어.\n ……그런 것 같은데」",
+    "reason": "먼저 단정했다가 뒤늦게 확신을 거두는 두 줄의 익살을 살림. 원문 마침표·말줄임과 숫자3·버튼 보존.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F9",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 178,
+    "japanese": "{CID}\n「う〜ん、思い出せねぇ。\n もうちっと時間をくれ〜!」",
+    "japanese_hex": "F2 E7 DD 69 D1 99 3D FC 8D 6D FA 6F 5B 79 AB 3E E7 3F 85 69 61 9D 67 FA AB FB 1D 9B 4F 8D D1 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c58",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「부~죠,엄사덩석다호.\n 요부뭐진보론밝지래안~!」",
+    "current_by_disc": {
+      "1": "{CID}\n「부~죠,엄사덩석다호.\n 요부뭐진보론밝지래안~!」",
+      "2": "{CID}\n「으~음,생각이 안나.\n 조금만 더 시간을 줘~!」",
+      "3": "{CID}\n「으~음,생각이 안나.\n 조금만 더 시간을 줘~!」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 69 D1 99 3D FC 8D 6D FA 6F 5B 79 AB 3E E7 3F 85 69 61 9D 67 FA AB FB 1D 9B 4F 8D D1 AE DE",
+      "2": "F2 E7 DD 0B D1 8C 3D 2B 14 6C E4 8D 28 3E E7 3F C4 25 5C E4 55 E4 B0 15 8B E4 FC 02 D1 AE DE",
+      "3": "F2 E7 DD 0B D1 8C 3D 2B 14 6C E4 8D 28 3E E7 3F C4 25 5C E4 55 E4 B0 15 8B E4 FC 02 D1 AE DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0c58",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 160,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0c58",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 170,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0c58",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 170,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c58",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c58",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c58",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「으〜음, 생각이 안 나.\n 시간을 조금만 더 줘〜!」",
+    "reason": "기억을 더듬으며 시간을 달라는 시드의 투덜거림. 원문 두 물결·쉼표·마침표·느낌표를 보존.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 179,
+    "japanese": "{CID}\n「△って、使ったかな?\n 確か、使わなかったような……」",
+    "japanese_hex": "F2 E7 DD F7 9D 65 3D FA 21 9D 5F 4B 73 AF E7 3F FA 74 4B 3D FA 21 97 73 4B 9D 5F 95 69 73 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c16",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「△진적,괜진노들소?\n 동들,괜르소들진노전부소……」",
+    "current_by_disc": {
+      "1": "{CID}\n「△진적,괜진노들소?\n 동들,괜르소들진노전부소……」",
+      "2": "{CID}\n「△는,쓰던가?\n 분명,쓰지 않았던 것 같아……」",
+      "3": "{CID}\n「△는,쓰던가?\n 분명,쓰지 않았던 것 같아……」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD F7 9D 65 3D FA 21 9D 5F 4B 73 AF E7 3F FA 74 4B 3D FA 21 97 73 4B 9D 5F 95 69 73 D2 D2 DE",
+      "2": "F2 E7 DD F7 31 3D FB 7B 75 13 AF E7 3F 89 FB 08 3D FB 7B 9B E4 7C 7E 75 E4 1F E4 17 7A D2 D2 DE",
+      "3": "F2 E7 DD F7 31 3D FB 7B 75 13 AF E7 3F 89 FB 08 3D FB 7B 9B E4 7C 7E 75 E4 1F E4 17 7A D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0c16",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 195,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0c16",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 205,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0c16",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 205,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c16",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c16",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c16",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「△는, 썼던가?\n 분명, 안 썼던 것 같은데……」",
+    "reason": "썼는지 묻고 쓰지 않은 것 같다고 떠올리는 미심쩍은 기억.두 쉼표·물음표·말줄임과 버튼 보존.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 180,
+    "japanese": "{CID}\n「〇は一回しか押さなかった\n ような気がするんだが……」",
+    "japanese_hex": "F2 E7 DD F6 41 FA 5D FA 8E 57 4B FC 72 55 73 4B 9D 5F E7 3F 95 69 73 FA 3A 0B 59 8B 99 1F 0B D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c2e",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「〇클느또쿠들팅더소들진노\n 전부소꽝으면을죠것으……」",
+    "current_by_disc": {
+      "1": "{CID}\n「〇클느또쿠들팅더소들진노\n 전부소꽝으면을죠것으……」",
+      "2": "{CID}\n「〇는 한번만 눌렀던\n 것 같은 느낌이 들어……」",
+      "3": "{CID}\n「〇는 한번만 눌렀던\n 것 같은 느낌이 들어……」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD F6 41 FA 5D FA 8E 57 4B FC 72 55 73 4B 9D 5F E7 3F 95 69 73 FA 3A 0B 59 8B 99 1F 0B D2 D2 DE",
+      "2": "F2 E7 DD F6 31 E4 A6 B1 5C E4 FA 5A FD 4F 75 E7 3F 1F E4 17 8A E4 FA 5D FD 21 6C E4 4B 09 D2 D2 DE",
+      "3": "F2 E7 DD F6 31 E4 A6 B1 5C E4 FA 5A FD 4F 75 E7 3F 1F E4 17 8A E4 FA 5D FD 21 6C E4 4B 09 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0c2e",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 175,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0c2e",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 185,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0c2e",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 185,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c2e",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c2e",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c2e",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「〇는 한 번밖에 안 눌렀던\n 것 같은데……」",
+    "reason": "〇를 한 번만 눌렀다는 기억.원문 一回의 한 번과 확신하지 못하는 태도를 살림.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "F6",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 181,
+    "japanese": "{CID}\n「二回押すキーがあったような\n 記憶があるんだが……」",
+    "japanese_hex": "F2 E7 DD FD CD FA 8E FC 72 59 4C D0 0B 6B 9D 5F 95 69 73 E7 3F FC 02 FC 03 0B 6B 8B 99 1F 0B D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c46",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「♥또팅면독-으브진노전부소\n 줘쥐으브을죠것으……」",
+    "current_by_disc": {
+      "1": "{CID}\n「♥또팅면독-으브진노전부소\n 줘쥐으브을죠것으……」",
+      "2": "{CID}\n「두 번 누르는 키가 있었던 것 같은\n 기억이 있는데……」",
+      "3": "{CID}\n「두 번 누르는 키가 있었던 것 같은\n 기억이 있는데……」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD FD CD FA 8E FC 72 59 4C D0 0B 6B 9D 5F 95 69 73 E7 3F FC 02 FC 03 0B 6B 8B 99 1F 0B D2 D2 DE",
+      "2": "F2 E7 DD 49 E4 B1 E4 FA 58 97 31 E4 FC 53 13 E4 91 81 75 E4 1F E4 17 8A E7 3F 71 FB 8F 6C E4 91 31 44 D2 D2 DE",
+      "3": "F2 E7 DD 49 E4 B1 E4 FA 58 97 31 E4 FC 53 13 E4 91 81 75 E4 1F E4 17 8A E7 3F 71 FB 8F 6C E4 91 31 44 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0c46",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 174,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0c46",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 220,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0c46",
+          "window": 3,
+          "x": 8,
+          "y": 147,
+          "width": 220,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c46",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c46",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c46",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「두 번 누르는 키가 있었던 걸로\n 기억하는데……」",
+    "reason": "같은 키를 두 번 누른 기억을 말하는 힌트.원문 二回를 두 번으로 옮기고 회상하는 말투를 남김.",
+    "checks": [
+      "디스크1 현재의 ♥는 원문 버튼이 아니다. 일본어 二回에 없는 하트 기호를 번역안에 넣지 않음.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님.",
+      "기본 이름 기준 글꼴 추정 174px / 세 디스크 최소 현행 창 174px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 182,
+    "japanese": "{CID}\n「聞いたことがあるぜ。\n 神羅のえらいさんだけが知っている\n パスコードがあるって」{NEW}\n「多分、そいつを入力すればいいはずだ。\n 思いだしてみるから、その間にお前は\n いろいろコードを入力してみな!」",
+    "japanese_hex": "F2 E7 DD FC 86 6D 5F 53 67 0B 6B 8B 1B 3E E7 3F FA 35 FA 62 7B 6F 87 6D 55 99 1F 51 0B FC 85 9D 65 6D 8B E7 3F 29 58 52 D0 26 0B 6B 8B 9D 65 DE E8 DD FC 27 FA 81 3D 5D 6D 63 9B FB 0A FA C5 59 8D 01 6D 6D 41 19 1F 3E E7 3F FC 8D 6D 1F 57 65 7F 8B 4B 87 3D 5D 7B FB 1D 75 71 FA 83 41 E7 3F 6D 8F 6D 8F 52 D0 26 9B FB 0A FA C5 57 65 7F 73 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b80",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「껴사노렇보으브을게.\n 꺼닐의내원사더죠것런으품진적사을\n 난스블-말으브을진적」{NEW}\n「쳐등,메사발지몬맛면안해사사클건것.\n 엄사것쿠적야을들원,메의밝던기딜클\n 사인사인블-말지몬맛쿠적야소!」",
+    "current_by_disc": {
+      "1": "{CID}\n「껴사노렇보으브을게.\n 꺼닐의내원사더죠것런으품진적사을\n 난스블-말으브을진적」{NEW}\n「쳐등,메사발지몬맛면안해사사클건것.\n 엄사것쿠적야을들원,메의밝던기딜클\n 사인사인블-말지몬맛쿠적야소!」",
+      "2": "{CID}\n「들은 적이 있다고.\n 신라의 높은 사람만이 아는\n 패스코드가 있다고」{NEW}\n「아마,그걸 입력하면 될거야.\n 떠올려 볼테니,그동안 너는\n 이것저것 코드를 넣어봐!」",
+      "3": "{CID}\n「들은 적이 있다고.\n 신라의 높은 사람만이 아는\n 패스코드가 있다고」{NEW}\n「아마,그걸 입력하면 될거야.\n 떠올려 볼테니,그동안 너는\n 이것저것 코드를 넣어봐!」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD FC 86 6D 5F 53 67 0B 6B 8B 1B 3E E7 3F FA 35 FA 62 7B 6F 87 6D 55 99 1F 51 0B FC 85 9D 65 6D 8B E7 3F 29 58 52 D0 26 0B 6B 8B 9D 65 DE E8 DD FC 27 FA 81 3D 5D 6D 63 9B FB 0A FA C5 59 8D 01 6D 6D 41 19 1F 3E E7 3F FC 8D 6D 1F 57 65 7F 8B 4B 87 3D 5D 7B FB 1D 75 71 FA 83 41 E7 3F 6D 8F 6D 8F 52 D0 26 9B FB 0A FA C5 57 65 7F 73 AE DE",
+      "2": "F2 E7 DD 4B 8A E4 65 6C E4 91 79 1E 3E E7 3F 77 A8 7B E4 FD 2E 8A E4 6D A1 5C 6C E4 7A 31 E7 3F FC 75 58 9F 02 13 E4 91 79 1E DE E8 DD 7A 5A 3D 24 1A E4 FB C2 FA A3 A5 59 E4 FA 77 18 7F 3E E7 3F FA 88 FB A5 70 E4 FB 32 A3 32 3D 24 FA 74 8D E4 2D 31 E7 3F 6C 1F 94 1F E4 9F 02 0D E4 FD 2B 09 03 AE DE",
+      "3": "F2 E7 DD 4B 8A E4 65 6C E4 91 79 1E 3E E7 3F 77 A8 7B E4 FD 2E 8A E4 6D A1 5C 6C E4 7A 31 E7 3F FC 75 58 9F 02 13 E4 91 79 1E DE E8 DD 7A 5A 3D 24 1A E4 FB C2 FA A3 A5 59 E4 FA 77 18 7F 3E E7 3F FA 88 FB A5 70 E4 FB 32 A3 32 3D 24 FA 74 8D E4 2D 31 E7 3F 6C 1F 94 1F E4 9F 02 0D E4 FD 2B 09 03 AE DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0b80",
+          "window": 3,
+          "x": 8,
+          "y": 141,
+          "width": 233,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0b80",
+          "window": 3,
+          "x": 8,
+          "y": 141,
+          "width": 233,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0b80",
+          "window": 3,
+          "x": 8,
+          "y": 141,
+          "width": 233,
+          "height": 73
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b80",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b80",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b80",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「들은 적이 있어.\n 신라의 높으신 양반들만 아는\n 암호가 있다고」{NEW}\n「아마, 그걸 입력하면 될 거야.\n 떠올려 볼 테니까, 그동안 너는\n 이런저런 코드를 입력해 봐!」",
+    "reason": "신라 고위층만 아는 암호에 대한 전언과 아마 맞을 거라는 추측. 시드의 빈정거리는 친근한 어휘·기억을 더듬는 동안 해 보라는 두 행동을 남김.",
+    "checks": [
+      "앞의 암호/뒤의 개별 코드를 구별하며 이것저것 입력해 보라는 원문을 정답 지시로 바꾸지 않음.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 183,
+    "japanese": "{CID}\n「やったぜ、{CLOUD}!!\n ロックが外れたぞ」",
+    "japanese_hex": "F2 E7 DD 91 9D 5F 1B 3D EA AE AE E7 3F 8E 9C 4E 0B FB 9A 8D 5F 1D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c69",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            8
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「있진노게,{CLOUD}!!\n 로직크으역안노겠」",
+    "current_by_disc": {
+      "1": "{CID}\n「있진노게,{CLOUD}!!\n 로직크으역안노겠」",
+      "2": "{CID}\n「해냈어,{CLOUD}!!\n 잠금이 풀렸어」",
+      "3": "{CID}\n「해냈어,{CLOUD}!!\n 잠금이 풀렸어」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 91 9D 5F 1B 3D EA AE AE E7 3F 8E 9C 4E 0B FB 9A 8D 5F 1D DE",
+      "2": "F2 E7 DD 01 FD 26 09 3D EA AE AE E7 3F FB CA 25 6C E4 FC 84 FA A7 09 DE",
+      "3": "F2 E7 DD 01 FD 26 09 3D EA AE AE E7 3F FB CA 25 6C E4 FC 84 FA A7 09 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0c69",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 173,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0c69",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 173,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0c69",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 173,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c69",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              8
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c69",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              8
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c69",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「해냈다, {CLOUD}!!\n 잠금이 풀렸어」",
+    "reason": "성공을 함께 기뻐하는 외침. 연이은 해냈어/풀렸어 종결을 피하고 원문 쉼표·느낌표 두 개·이름 삽입 유지.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 184,
+    "japanese": "{CID}\n「やっぱ、オレ様のすんばらしい\n アドバイスがモノを言ったな」",
+    "japanese_hex": "F2 E7 DD 91 9D 2A 3D 70 8C FB 22 7B 59 99 01 87 57 6D E7 3F 6A 26 00 6C 58 0B 84 7A 9B FC 58 9D 5F 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c7a",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            8
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「있진남,려음백의면죠해원쿠사\n 위말당이스으와아지F진노소」",
+    "current_by_disc": {
+      "1": "{CID}\n「있진남,려음백의면죠해원쿠사\n 위말당이스으와아지F진노소」",
+      "2": "{CID}\n「역시,이 몸의 훌륭한\n 어드바이스가 빛을 발했군」",
+      "3": "{CID}\n「역시,이 몸의 훌륭한\n 어드바이스가 빛을 발했군」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 91 9D 2A 3D 70 8C FB 22 7B 59 99 01 87 57 6D E7 3F 6A 26 00 6C 58 0B 84 7A 9B FC 58 9D 5F 73 DE",
+      "2": "F2 E7 DD FB 9A B0 3D 6C E4 FB 0C 7B E4 FD C0 FD 51 A6 E7 3F 09 02 A7 6C 58 13 E4 FB 45 8B E4 63 0E 23 DE",
+      "3": "F2 E7 DD FB 9A B0 3D 6C E4 FB 0C 7B E4 FD C0 FD 51 A6 E7 3F 09 02 A7 6C 58 13 E4 FB 45 8B E4 63 0E 23 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0c7a",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 176,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0c7a",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 196,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0c7a",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 196,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c7a",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              8
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c7a",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              8
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0c7a",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「역시, 이 몸의 끝내주는\n 조언이 통했군」",
+    "reason": "すんばらしい의 의기양양함을 끝내주는으로 살림. 앞에서 틀린 기억과 모른다는 말까지 한 사람이 성공을 자기 공으로 돌리는 익살이며 조언이 실제 원인이었다는 서술자 판단은 아님.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 185,
+    "japanese": "         パスコード確認\n  正規ユーザーと認め、ロックを解除する ",
+    "japanese_hex": "3F 3F 3F 3F 3F 3F 3F 3F 3F 29 58 52 D0 26 FA 74 FD 16 E7 3F 3F FB 5F FE CC 92 D0 14 D0 67 FD 16 83 3D 8E 9C 4E 9B FC 35 FC 36 59 8B 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06eb",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "doing",
+            3
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0819",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "doing",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "         난스블-말동꾸\n  숙　자-각-보꾸오,로직크지츠측면을 ",
+    "current_by_disc": {
+      "1": "         난스블-말동꾸\n  숙　자-각-보꾸오,로직크지츠측면을 ",
+      "2": "         패스코드 확인\n   정규 유저로 인증,잠금을 해제함 ",
+      "3": "         패스코드 확인\n   정규 유저로 인증,잠금을 해제함 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 3F 3F 3F 3F 3F 3F 3F 29 58 52 D0 26 FA 74 FD 16 E7 3F 3F FB 5F FE CC 92 D0 14 D0 67 FD 16 83 3D 8E 9C 4E 9B FC 35 FC 36 59 8B 3F",
+      "2": "3F 3F 3F 3F 3F 3F 3F 3F 3F FC 75 58 9F 02 E4 FC A2 8F E7 3F 3F 3F 96 FD 07 E4 A9 94 8E E4 8F FC 0A 3D FB CA 25 8B E4 01 56 E3 3F",
+      "3": "3F 3F 3F 3F 3F 3F 3F 3F 3F FC 75 58 9F 02 E4 FC A2 8F E7 3F 3F 3F 96 FD 07 E4 A9 94 8E E4 8F FC 0A 3D FB CA 25 8B E4 01 56 E3 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06eb",
+          "window": 2,
+          "x": 41,
+          "y": 8,
+          "width": 238,
+          "height": 41
+        },
+        {
+          "message_offset": "0x0819",
+          "window": 2,
+          "x": 41,
+          "y": 8,
+          "width": 238,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06eb",
+          "window": 2,
+          "x": 41,
+          "y": 8,
+          "width": 238,
+          "height": 41
+        },
+        {
+          "message_offset": "0x0819",
+          "window": 2,
+          "x": 41,
+          "y": 8,
+          "width": 238,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06eb",
+          "window": 2,
+          "x": 41,
+          "y": 8,
+          "width": 238,
+          "height": 41
+        },
+        {
+          "message_offset": "0x0819",
+          "window": 2,
+          "x": 41,
+          "y": 8,
+          "width": 238,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x06eb",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x0819",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x06eb",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x0819",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x06eb",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x0819",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "doing",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "         암호 확인\n  인가된 사용자로 인정, 잠금을 해제한다 ",
+    "reason": "장치의 성공 판정.163의 비인가 사용자와 대비해 인가된 사용자라 옮김.",
+    "checks": [
+      "원문 첫9칸/둘째2칸과 둘째 끝1칸 공백을 그대로 보존. 원본MES 참조 두 곳 모두 같은 문구다.",
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님.",
+      "기본 이름 기준 글꼴 추정 229px / 세 디스크 최소 현행 창 238px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0200_0010_jec_0",
+        "jp_actor": "ジェシー",
+        "kr_actor": "제시",
+        "jp_text": "パスコードの情報は<br>分派の同志が手に入れたの",
+        "kr_text": "암호 정보는<br>분파의 동지가 입수했어",
+        "us_text": "It's a good thing I know someone who can get us the passcodes.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_4560_0090_blt_0",
+        "jp_actor": "バレット",
+        "kr_actor": "바레트",
+        "jp_text": "あちこちから　パスコードを<br>入手してくるやり手なんだが",
+        "kr_text": "여기저기에서 암호를<br>빼내는 실력 좋은 녀석인데",
+        "us_text": "He had these tricks for stealing codes I still don't understand.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$str010_MAKO1_Chapter01_Step030_990_d",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "事前入手したパスコードで順調に扉を解除。<br>魔晄炉内を進んでいく。",
+        "kr_text": "사전에 입수한 암호로 순조롭게 문을 열고<br>마황로 안으로 들어간다.",
+        "us_text": "With the passcode acquired earlier, the group opens the door and proceeds further into the facility.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 186,
+    "japanese": "  プロテクトシステム作動まで、あと2分  ",
+    "japanese_hex": "3F 3F 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44 7D 25 3D 6B 67 35 FA 81 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0868",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mes1",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "  너로롱크트제스롱무외솥플금,브보2등  ",
+    "current_by_disc": {
+      "1": "  너로롱크트제스롱무외솥플금,브보2등  ",
+      "2": "  시큐리티 시스템 작동까지,앞으로 2분 ",
+      "3": "  시큐리티 시스템 작동까지,앞으로 2분 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44 7D 25 3D 6B 67 35 FA 81 3F 3F",
+      "2": "3F 3F B0 FC B8 88 07 E4 B0 58 FC 65 E4 FB C6 FA 74 27 9B 3D FB 86 0B 8E E4 35 89 3F",
+      "3": "3F 3F B0 FC B8 88 07 E4 B0 58 FC 65 E4 FB C6 FA 74 27 9B 3D FB 86 0B 8E E4 35 89 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0868",
+          "window": 0,
+          "x": 38,
+          "y": 100,
+          "width": 243,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0868",
+          "window": 0,
+          "x": 38,
+          "y": 100,
+          "width": 243,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0868",
+          "window": 0,
+          "x": 38,
+          "y": 100,
+          "width": 243,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0868",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0868",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0868",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "  보호 시스템 작동까지, 앞으로 2분  ",
+    "reason": "남은 시간 안내. 원문2와 쉼표·앞뒤2칸 공백을 유지하고187과 시간만 다르게 연결.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 187,
+    "japanese": "  プロテクトシステム作動まで、あと1分  ",
+    "japanese_hex": "3F 3F 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44 7D 25 3D 6B 67 34 FA 81 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x087a",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mes1",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "  너로롱크트제스롱무외솥플금,브보1등  ",
+    "current_by_disc": {
+      "1": "  너로롱크트제스롱무외솥플금,브보1등  ",
+      "2": "  시큐리티 시스템 작동까지,앞으로 1분 ",
+      "3": "  시큐리티 시스템 작동까지,앞으로 1분 "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44 7D 25 3D 6B 67 34 FA 81 3F 3F",
+      "2": "3F 3F B0 FC B8 88 07 E4 B0 58 FC 65 E4 FB C6 FA 74 27 9B 3D FB 86 0B 8E E4 34 89 3F",
+      "3": "3F 3F B0 FC B8 88 07 E4 B0 58 FC 65 E4 FB C6 FA 74 27 9B 3D FB 86 0B 8E E4 34 89 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x087a",
+          "window": 0,
+          "x": 38,
+          "y": 100,
+          "width": 243,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x087a",
+          "window": 0,
+          "x": 38,
+          "y": 100,
+          "width": 243,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x087a",
+          "window": 0,
+          "x": 38,
+          "y": 100,
+          "width": 243,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x087a",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x087a",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x087a",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "  보호 시스템 작동까지, 앞으로 1분  ",
+    "reason": "186과 같은 일본어 틀에 따른 같은 한국어. 실제로 다른 숫자1만 구별하고 쉼표·앞뒤2칸 공백 보존.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 188,
+    "japanese": "      プロテクトシステム作動      ",
+    "japanese_hex": "3F 3F 3F 3F 3F 3F 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44 3F 3F 3F 3F 3F 3F",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0888",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mes1",
+            5
+          ],
+          [
+            "mes1",
+            6
+          ],
+          [
+            "mes1",
+            7
+          ],
+          [
+            "mes1",
+            8
+          ],
+          [
+            "mes1",
+            9
+          ],
+          [
+            "mes1",
+            10
+          ],
+          [
+            "mes1",
+            11
+          ],
+          [
+            "mes1",
+            12
+          ],
+          [
+            "mes1",
+            13
+          ],
+          [
+            "mes1",
+            14
+          ],
+          [
+            "mes1",
+            15
+          ],
+          [
+            "mes1",
+            16
+          ],
+          [
+            "mes1",
+            17
+          ],
+          [
+            "mes1",
+            18
+          ],
+          [
+            "mes1",
+            19
+          ],
+          [
+            "mes1",
+            20
+          ],
+          [
+            "mes1",
+            21
+          ],
+          [
+            "mes1",
+            22
+          ],
+          [
+            "mes1",
+            23
+          ],
+          [
+            "mes1",
+            24
+          ],
+          [
+            "mes1",
+            25
+          ],
+          [
+            "mes1",
+            26
+          ],
+          [
+            "mes1",
+            27
+          ],
+          [
+            "mes1",
+            28
+          ],
+          [
+            "mes1",
+            29
+          ],
+          [
+            "mes1",
+            30
+          ],
+          [
+            "mes1",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "      너로롱크트제스롱무외솥      ",
+    "current_by_disc": {
+      "1": "      너로롱크트제스롱무외솥      ",
+      "2": "      시큐리티 시스템 작동      ",
+      "3": "      시큐리티 시스템 작동      "
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 3F 3F 3F 3F 2D 8E 64 4E 66 56 58 64 80 FB AE FA 44 3F 3F 3F 3F 3F 3F",
+      "2": "3F 3F 3F 3F 3F 3F B0 FC B8 88 07 E4 B0 58 FC 65 E4 FB C6 FA 74 3F 3F 3F 3F 3F 3F",
+      "3": "3F 3F 3F 3F 3F 3F B0 FC B8 88 07 E4 B0 58 FC 65 E4 FB C6 FA 74 3F 3F 3F 3F 3F 3F"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0888",
+          "window": 0,
+          "x": 43,
+          "y": 100,
+          "width": 233,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0888",
+          "window": 0,
+          "x": 43,
+          "y": 100,
+          "width": 233,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0888",
+          "window": 0,
+          "x": 43,
+          "y": 100,
+          "width": 233,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0888",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              5
+            ],
+            [
+              "mes1",
+              6
+            ],
+            [
+              "mes1",
+              7
+            ],
+            [
+              "mes1",
+              8
+            ],
+            [
+              "mes1",
+              9
+            ],
+            [
+              "mes1",
+              10
+            ],
+            [
+              "mes1",
+              11
+            ],
+            [
+              "mes1",
+              12
+            ],
+            [
+              "mes1",
+              13
+            ],
+            [
+              "mes1",
+              14
+            ],
+            [
+              "mes1",
+              15
+            ],
+            [
+              "mes1",
+              16
+            ],
+            [
+              "mes1",
+              17
+            ],
+            [
+              "mes1",
+              18
+            ],
+            [
+              "mes1",
+              19
+            ],
+            [
+              "mes1",
+              20
+            ],
+            [
+              "mes1",
+              21
+            ],
+            [
+              "mes1",
+              22
+            ],
+            [
+              "mes1",
+              23
+            ],
+            [
+              "mes1",
+              24
+            ],
+            [
+              "mes1",
+              25
+            ],
+            [
+              "mes1",
+              26
+            ],
+            [
+              "mes1",
+              27
+            ],
+            [
+              "mes1",
+              28
+            ],
+            [
+              "mes1",
+              29
+            ],
+            [
+              "mes1",
+              30
+            ],
+            [
+              "mes1",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0888",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              5
+            ],
+            [
+              "mes1",
+              6
+            ],
+            [
+              "mes1",
+              7
+            ],
+            [
+              "mes1",
+              8
+            ],
+            [
+              "mes1",
+              9
+            ],
+            [
+              "mes1",
+              10
+            ],
+            [
+              "mes1",
+              11
+            ],
+            [
+              "mes1",
+              12
+            ],
+            [
+              "mes1",
+              13
+            ],
+            [
+              "mes1",
+              14
+            ],
+            [
+              "mes1",
+              15
+            ],
+            [
+              "mes1",
+              16
+            ],
+            [
+              "mes1",
+              17
+            ],
+            [
+              "mes1",
+              18
+            ],
+            [
+              "mes1",
+              19
+            ],
+            [
+              "mes1",
+              20
+            ],
+            [
+              "mes1",
+              21
+            ],
+            [
+              "mes1",
+              22
+            ],
+            [
+              "mes1",
+              23
+            ],
+            [
+              "mes1",
+              24
+            ],
+            [
+              "mes1",
+              25
+            ],
+            [
+              "mes1",
+              26
+            ],
+            [
+              "mes1",
+              27
+            ],
+            [
+              "mes1",
+              28
+            ],
+            [
+              "mes1",
+              29
+            ],
+            [
+              "mes1",
+              30
+            ],
+            [
+              "mes1",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0888",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mes1",
+              5
+            ],
+            [
+              "mes1",
+              6
+            ],
+            [
+              "mes1",
+              7
+            ],
+            [
+              "mes1",
+              8
+            ],
+            [
+              "mes1",
+              9
+            ],
+            [
+              "mes1",
+              10
+            ],
+            [
+              "mes1",
+              11
+            ],
+            [
+              "mes1",
+              12
+            ],
+            [
+              "mes1",
+              13
+            ],
+            [
+              "mes1",
+              14
+            ],
+            [
+              "mes1",
+              15
+            ],
+            [
+              "mes1",
+              16
+            ],
+            [
+              "mes1",
+              17
+            ],
+            [
+              "mes1",
+              18
+            ],
+            [
+              "mes1",
+              19
+            ],
+            [
+              "mes1",
+              20
+            ],
+            [
+              "mes1",
+              21
+            ],
+            [
+              "mes1",
+              22
+            ],
+            [
+              "mes1",
+              23
+            ],
+            [
+              "mes1",
+              24
+            ],
+            [
+              "mes1",
+              25
+            ],
+            [
+              "mes1",
+              26
+            ],
+            [
+              "mes1",
+              27
+            ],
+            [
+              "mes1",
+              28
+            ],
+            [
+              "mes1",
+              29
+            ],
+            [
+              "mes1",
+              30
+            ],
+            [
+              "mes1",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "      보호 시스템 작동      ",
+    "reason": "작동 개시의 짧은 장치 문구. 원문 앞뒤6칸 공백 유지.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 189,
+    "japanese": "{CID}\n「あちゃ〜\n プロテクトシステムが作動しちまったぜ」",
+    "japanese_hex": "F2 E7 DD 6B 61 9F D1 E7 3F 2D 8E 64 4E 66 56 58 64 80 0B FB AE FA 44 57 61 7D 9D 5F 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0caf",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            9
+          ],
+          [
+            "cid",
+            10
+          ],
+          [
+            "cid",
+            11
+          ],
+          [
+            "cid",
+            12
+          ],
+          [
+            "cid",
+            13
+          ],
+          [
+            "cid",
+            14
+          ],
+          [
+            "cid",
+            15
+          ],
+          [
+            "cid",
+            16
+          ],
+          [
+            "cid",
+            17
+          ],
+          [
+            "cid",
+            18
+          ],
+          [
+            "cid",
+            19
+          ],
+          [
+            "cid",
+            20
+          ],
+          [
+            "cid",
+            21
+          ],
+          [
+            "cid",
+            22
+          ],
+          [
+            "cid",
+            23
+          ],
+          [
+            "cid",
+            24
+          ],
+          [
+            "cid",
+            25
+          ],
+          [
+            "cid",
+            26
+          ],
+          [
+            "cid",
+            27
+          ],
+          [
+            "cid",
+            28
+          ],
+          [
+            "cid",
+            29
+          ],
+          [
+            "cid",
+            30
+          ],
+          [
+            "cid",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「브뭐코~\n 너로롱크트제스롱무으외솥쿠뭐플진노게」",
+    "current_by_disc": {
+      "1": "{CID}\n「브뭐코~\n 너로롱크트제스롱무으외솥쿠뭐플진노게」",
+      "2": "{CID}\n「이런~\n 시큐리티 시스템이 작동해버렸다고」",
+      "3": "{CID}\n「이런~\n 시큐리티 시스템이 작동해버렸다고」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD 6B 61 9F D1 E7 3F 2D 8E 64 4E 66 56 58 64 80 0B FB AE FA 44 57 61 7D 9D 5F 1B DE",
+      "2": "F2 E7 DD 6C 51 D1 E7 3F B0 FC B8 88 07 E4 B0 58 FC 65 6C E4 FB C6 FA 74 01 40 FA A7 79 1E DE",
+      "3": "F2 E7 DD 6C 51 D1 E7 3F B0 FC B8 88 07 E4 B0 58 FC 65 6C E4 FB C6 FA 74 01 40 FA A7 79 1E DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0caf",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 230,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0caf",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 230,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0caf",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 230,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0caf",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              9
+            ],
+            [
+              "cid",
+              10
+            ],
+            [
+              "cid",
+              11
+            ],
+            [
+              "cid",
+              12
+            ],
+            [
+              "cid",
+              13
+            ],
+            [
+              "cid",
+              14
+            ],
+            [
+              "cid",
+              15
+            ],
+            [
+              "cid",
+              16
+            ],
+            [
+              "cid",
+              17
+            ],
+            [
+              "cid",
+              18
+            ],
+            [
+              "cid",
+              19
+            ],
+            [
+              "cid",
+              20
+            ],
+            [
+              "cid",
+              21
+            ],
+            [
+              "cid",
+              22
+            ],
+            [
+              "cid",
+              23
+            ],
+            [
+              "cid",
+              24
+            ],
+            [
+              "cid",
+              25
+            ],
+            [
+              "cid",
+              26
+            ],
+            [
+              "cid",
+              27
+            ],
+            [
+              "cid",
+              28
+            ],
+            [
+              "cid",
+              29
+            ],
+            [
+              "cid",
+              30
+            ],
+            [
+              "cid",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0caf",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              9
+            ],
+            [
+              "cid",
+              10
+            ],
+            [
+              "cid",
+              11
+            ],
+            [
+              "cid",
+              12
+            ],
+            [
+              "cid",
+              13
+            ],
+            [
+              "cid",
+              14
+            ],
+            [
+              "cid",
+              15
+            ],
+            [
+              "cid",
+              16
+            ],
+            [
+              "cid",
+              17
+            ],
+            [
+              "cid",
+              18
+            ],
+            [
+              "cid",
+              19
+            ],
+            [
+              "cid",
+              20
+            ],
+            [
+              "cid",
+              21
+            ],
+            [
+              "cid",
+              22
+            ],
+            [
+              "cid",
+              23
+            ],
+            [
+              "cid",
+              24
+            ],
+            [
+              "cid",
+              25
+            ],
+            [
+              "cid",
+              26
+            ],
+            [
+              "cid",
+              27
+            ],
+            [
+              "cid",
+              28
+            ],
+            [
+              "cid",
+              29
+            ],
+            [
+              "cid",
+              30
+            ],
+            [
+              "cid",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0caf",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              9
+            ],
+            [
+              "cid",
+              10
+            ],
+            [
+              "cid",
+              11
+            ],
+            [
+              "cid",
+              12
+            ],
+            [
+              "cid",
+              13
+            ],
+            [
+              "cid",
+              14
+            ],
+            [
+              "cid",
+              15
+            ],
+            [
+              "cid",
+              16
+            ],
+            [
+              "cid",
+              17
+            ],
+            [
+              "cid",
+              18
+            ],
+            [
+              "cid",
+              19
+            ],
+            [
+              "cid",
+              20
+            ],
+            [
+              "cid",
+              21
+            ],
+            [
+              "cid",
+              22
+            ],
+            [
+              "cid",
+              23
+            ],
+            [
+              "cid",
+              24
+            ],
+            [
+              "cid",
+              25
+            ],
+            [
+              "cid",
+              26
+            ],
+            [
+              "cid",
+              27
+            ],
+            [
+              "cid",
+              28
+            ],
+            [
+              "cid",
+              29
+            ],
+            [
+              "cid",
+              30
+            ],
+            [
+              "cid",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「아차〜\n 보호 시스템이 작동해 버렸어」",
+    "reason": "때를 놓친 시드의 반응.작동해 버린 유감을 살리고 원문 물결을 유지.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "RCKTIN4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 190,
+    "japanese": "{CID}\n「……{CLOUD}、残念だが\n あきらめるしかねぇぜ」",
+    "japanese_hex": "F2 E7 DD D2 D2 EA 3D FC B0 FD B0 1F 0B E7 3F 6B 4D 87 83 8B 57 4B 79 AB 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ccc",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "cid",
+            9
+          ],
+          [
+            "cid",
+            10
+          ],
+          [
+            "cid",
+            11
+          ],
+          [
+            "cid",
+            12
+          ],
+          [
+            "cid",
+            13
+          ],
+          [
+            "cid",
+            14
+          ],
+          [
+            "cid",
+            15
+          ],
+          [
+            "cid",
+            16
+          ],
+          [
+            "cid",
+            17
+          ],
+          [
+            "cid",
+            18
+          ],
+          [
+            "cid",
+            19
+          ],
+          [
+            "cid",
+            20
+          ],
+          [
+            "cid",
+            21
+          ],
+          [
+            "cid",
+            22
+          ],
+          [
+            "cid",
+            23
+          ],
+          [
+            "cid",
+            24
+          ],
+          [
+            "cid",
+            25
+          ],
+          [
+            "cid",
+            26
+          ],
+          [
+            "cid",
+            27
+          ],
+          [
+            "cid",
+            28
+          ],
+          [
+            "cid",
+            29
+          ],
+          [
+            "cid",
+            30
+          ],
+          [
+            "cid",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「……{CLOUD},U튈것으\n 브때원오을쿠들다호게」",
+    "current_by_disc": {
+      "1": "{CID}\n「……{CLOUD},U튈것으\n 브때원오을쿠들다호게」",
+      "2": "{CID}\n「……{CLOUD},안됐지만\n 포기할 수 밖에 없어」",
+      "3": "{CID}\n「……{CLOUD},안됐지만\n 포기할 수 밖에 없어」"
+    },
+    "current_hex_by_disc": {
+      "1": "F2 E7 DD D2 D2 EA 3D FC B0 FD B0 1F 0B E7 3F 6B 4D 87 83 8B 57 4B 79 AB 1B DE",
+      "2": "F2 E7 DD D2 D2 EA 3D 8D FA 75 9B 5C E7 3F 48 71 04 E4 BB E4 FB 1A 6E E4 30 09 DE",
+      "3": "F2 E7 DD D2 D2 EA 3D 8D FA 75 9B 5C E7 3F 48 71 04 E4 BB E4 FB 1A 6E E4 30 09 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0ccc",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 190,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0ccc",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 190,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0ccc",
+          "window": 3,
+          "x": 8,
+          "y": 157,
+          "width": 190,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0ccc",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              9
+            ],
+            [
+              "cid",
+              10
+            ],
+            [
+              "cid",
+              11
+            ],
+            [
+              "cid",
+              12
+            ],
+            [
+              "cid",
+              13
+            ],
+            [
+              "cid",
+              14
+            ],
+            [
+              "cid",
+              15
+            ],
+            [
+              "cid",
+              16
+            ],
+            [
+              "cid",
+              17
+            ],
+            [
+              "cid",
+              18
+            ],
+            [
+              "cid",
+              19
+            ],
+            [
+              "cid",
+              20
+            ],
+            [
+              "cid",
+              21
+            ],
+            [
+              "cid",
+              22
+            ],
+            [
+              "cid",
+              23
+            ],
+            [
+              "cid",
+              24
+            ],
+            [
+              "cid",
+              25
+            ],
+            [
+              "cid",
+              26
+            ],
+            [
+              "cid",
+              27
+            ],
+            [
+              "cid",
+              28
+            ],
+            [
+              "cid",
+              29
+            ],
+            [
+              "cid",
+              30
+            ],
+            [
+              "cid",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0ccc",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              9
+            ],
+            [
+              "cid",
+              10
+            ],
+            [
+              "cid",
+              11
+            ],
+            [
+              "cid",
+              12
+            ],
+            [
+              "cid",
+              13
+            ],
+            [
+              "cid",
+              14
+            ],
+            [
+              "cid",
+              15
+            ],
+            [
+              "cid",
+              16
+            ],
+            [
+              "cid",
+              17
+            ],
+            [
+              "cid",
+              18
+            ],
+            [
+              "cid",
+              19
+            ],
+            [
+              "cid",
+              20
+            ],
+            [
+              "cid",
+              21
+            ],
+            [
+              "cid",
+              22
+            ],
+            [
+              "cid",
+              23
+            ],
+            [
+              "cid",
+              24
+            ],
+            [
+              "cid",
+              25
+            ],
+            [
+              "cid",
+              26
+            ],
+            [
+              "cid",
+              27
+            ],
+            [
+              "cid",
+              28
+            ],
+            [
+              "cid",
+              29
+            ],
+            [
+              "cid",
+              30
+            ],
+            [
+              "cid",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0ccc",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "cid",
+              9
+            ],
+            [
+              "cid",
+              10
+            ],
+            [
+              "cid",
+              11
+            ],
+            [
+              "cid",
+              12
+            ],
+            [
+              "cid",
+              13
+            ],
+            [
+              "cid",
+              14
+            ],
+            [
+              "cid",
+              15
+            ],
+            [
+              "cid",
+              16
+            ],
+            [
+              "cid",
+              17
+            ],
+            [
+              "cid",
+              18
+            ],
+            [
+              "cid",
+              19
+            ],
+            [
+              "cid",
+              20
+            ],
+            [
+              "cid",
+              21
+            ],
+            [
+              "cid",
+              22
+            ],
+            [
+              "cid",
+              23
+            ],
+            [
+              "cid",
+              24
+            ],
+            [
+              "cid",
+              25
+            ],
+            [
+              "cid",
+              26
+            ],
+            [
+              "cid",
+              27
+            ],
+            [
+              "cid",
+              28
+            ],
+            [
+              "cid",
+              29
+            ],
+            [
+              "cid",
+              30
+            ],
+            [
+              "cid",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CID}\n「……{CLOUD}, 안됐지만\n 포기하는 수밖에 없어」",
+    "reason": "실패 뒤의 체념을 자연스러운 구어로 옮김. 이름 삽입·말줄임·쉼표를 보존하고 할 수 밖에를 수밖에로 교정.",
+    "checks": [
+      "현재 디스크별 추출이 다름. current_by_disc/hex를 별도 보존하고 일본어 원문에 맞춰 번역. 실제 화면 오류를 본 확인은 아님."
+    ],
+    "controls": [
+      "F2",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/rocket-reading-plan-138.json",
+    "status": "draft",
+    "apply": false
+  }
+]

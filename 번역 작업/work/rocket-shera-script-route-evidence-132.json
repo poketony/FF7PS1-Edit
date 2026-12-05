@@ -1,0 +1,142 @@
+{
+  "scope": "현재집의회상시작→과거엔진부/통로/조종실→CG브리지→현재집복귀.모든동적경로를게임으로실행한검증은아님.",
+  "technical_map_ID_source": "https://wiki.ffrtt.ru/index.php/FF7/Field/Field_ID",
+  "mapping_read": {
+    "0x022e": "RKTSID.DAT",
+    "0x0234": "RCKTIN2.DAT",
+    "0x0235": "RCKTIN3.DAT",
+    "0x0237": "RCKTIN5.DAT",
+    "0x0238": "RCKTIN6.DAT",
+    "0x023a": "RCKTIN8.DAT",
+    "0x0067": "BLACKBGB.DAT"
+  },
+  "map_mapping_limitation": "원본명령대상수치와역공학의대응표를대조.실행파일에서필드ID명칭테이블을직접복원한것은아님.",
+  "all_involved_original_event_scripts_all3_equal": true,
+  "chains": [
+    {
+      "field": "RKTSID.DAT",
+      "at": "0x0b44",
+      "message_id": 171,
+      "after": [
+        "0x0b72 biton 30 83 01",
+        "0x0b7a mjump 38 02 ..."
+      ],
+      "target": "RCKTIN6.DAT"
+    },
+    {
+      "field": "RCKTIN6.DAT",
+      "at": "0x0f9d",
+      "message_id": 34,
+      "after": [
+        "0x0fa3 mjump 34 02 ..."
+      ],
+      "target": "RCKTIN2.DAT"
+    },
+    {
+      "field": "RCKTIN2.DAT",
+      "at": "0x050d",
+      "phase_check": "if 30 83 01 ...",
+      "included_messages": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "after": [
+        "0x05a3 mes 00 3d",
+        "0x05ad mjump 3a 02 ...",
+        "0x057d mjump 37 02 ..."
+      ],
+      "targets": [
+        "RCKTIN8.DAT",
+        "RCKTIN5.DAT"
+      ],
+      "note": "crew1/2/3の励ましとycidのお礼は同じ過去発射場面。メッセージ番号の単純昇順を画面表示順と断定しない。"
+    },
+    {
+      "field": "RCKTIN5.DAT",
+      "at": "0x1c01",
+      "phase_transition": [
+        "bitof 30 83 01",
+        "biton 30 83 02",
+        "0x1c09 mjump 38 02 ..."
+      ],
+      "target": "RCKTIN6.DAT"
+    },
+    {
+      "field": "RCKTIN6.DAT",
+      "at": "0x08bb",
+      "message_id": 49,
+      "after": [
+        "0x08cf mjump 37 02 ..."
+      ],
+      "target": "RCKTIN5.DAT"
+    },
+    {
+      "field": "RCKTIN5.DAT",
+      "at": "0x1a50",
+      "after": [
+        "mjump 67 00 ..."
+      ],
+      "target": "BLACKBGB.DAT"
+    },
+    {
+      "field": "BLACKBGB.DAT",
+      "at": "0x048e",
+      "phase_check": "if 30 83 02 ...",
+      "block": [
+        "048e: if 30 83 02 09 c1",
+        "0494: uc 01",
+        "0496: menu 01",
+        "0498: nfade 00 00 00 00 00 00 00 00",
+        "04a1: akao 00 00 00 a4 10 00 00 00 00 00 00 00 00",
+        "04af: akao 00 00 00 a5 10 00 00 00 00 00 00 00 00",
+        "04bd: akao 00 00 00 a3 10 00 00 00 00 00 00 00 00",
+        "04cb: akao 00 00 00 c1 10 00 00 00 00 00 00 00 00",
+        "04d9: wait 06 00",
+        "04dc: akao 00 00 00 28 40 00 00 00 00 00 00 00 00",
+        "04ea: akao 00 00 00 29 40 00 00 00 00 00 00 00 00",
+        "04f8: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00",
+        "0506: akao 00 00 00 a4 01 7f 00 00 00 00 00 00 00",
+        "0514: akao 00 00 00 a5 01 7f 00 00 00 00 00 00 00",
+        "0522: akao 00 00 00 a3 01 7f 00 00 00 00 00 00 00",
+        "0530: music 00",
+        "0532: akao 00 00 00 c1 01 7f 00 00 00 00 00 00 00",
+        "0540: pmvie 2d",
+        "0542: movie",
+        "0543: wait 03 00",
+        "0546: mulck 01",
+        "0548: mjump 2e 02 d7 ff 99 01 55 00 f0",
+        "0552: skip 3e"
+      ],
+      "message_commands_in_this_block": 0,
+      "movie_id": "0x2d",
+      "return": "0x0548 mjump 2e 02 ... → RKTSID.DAT",
+      "movie_pixels_audio_not_reviewed": true,
+      "stored_other_strings_not_injected_into_rocket_flashback": true
+    }
+  ],
+  "bridge_cache_files": [
+    "work/events-extraction-rocket-fmv-bridge-disc1.json",
+    "work/events-extraction-rocket-fmv-bridge-disc2.json",
+    "work/events-extraction-rocket-fmv-bridge-disc3.json"
+  ],
+  "bridge_human_prose_reading": "最初のstock出力は切れて全38文の独解に計上しない。今回ブリッジ分岐のスクリプトだけを読み、この分岐にMES/ASKなしを確認。",
+  "shared_UI_pending_from_previous_output27": [
+    "BLACKBGB.DAT/0 disc1終了",
+    "BLACKBGB.DAT/1共通セーブ",
+    "BLACKBGB.DAT/2 disc2終了"
+  ],
+  "shared_UI_note": "outputs27は0/1/2を明示保留。outputs検索で同位置の後発行は未発見。全区間最終照合で共通UIとして要処理。",
+  "source_bridge_hashes": {
+    "rocket-fmv-bridge-event-scripts-disc1-132.json": "2a2e91970f61225e93ed77fdc36e03b75b569e3807a94a8e054b754537d7e2f1",
+    "rocket-fmv-bridge-event-scripts-disc2-132.json": "2a2e91970f61225e93ed77fdc36e03b75b569e3807a94a8e054b754537d7e2f1",
+    "rocket-fmv-bridge-event-scripts-disc3-132.json": "2a2e91970f61225e93ed77fdc36e03b75b569e3807a94a8e054b754537d7e2f1"
+  },
+  "apply": false,
+  "runtime_checked": false,
+  "no_build_or_execution": true
+}

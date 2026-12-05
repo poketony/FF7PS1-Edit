@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FF7 그래픽 목록</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; color: #18231d; background: #f4f6f0; margin: 24px auto; max-width: 1200px; padding: 0 16px; }
+  h1 { margin-bottom: 0; }
+  header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 18px 0; }
+  input, select, button { font: inherit; padding: 5px 8px; }
+  input { flex: 1; min-width: 160px; }
+  main { display: grid; grid-template-columns: minmax(230px, 1fr) minmax(320px, 2fr); gap: 18px; }
+  #list { max-height: 73vh; overflow: auto; }
+  #list button { display: block; text-align: left; width: 100%; border: 1px solid #d5ded3; background: white; min-height: 38px; }
+  #list button[aria-current=true] { background: #dceadb; font-weight: 600; }
+  #detail { background: white; border: 1px solid #d5ded3; padding: 16px; min-height: 240px; }
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 10px 0; }
+  .pair img { max-width: 100%; height: auto; display: block; background: #26332b; image-rendering: pixelated; }
+  .name { overflow-wrap: anywhere; }
+  a { color: #174c31; }
+  @media (max-width: 700px) { main { grid-template-columns: 1fr; } #list { max-height: 30vh; } }
+</style>
+<h1>FF7 그래픽 목록</h1>
+<p>문자·간판 그래픽과 판본이 다른 이미지를 모았다. 두 원본을 비교하고 수정본 PNG를 지정된 폴더에 저장한 뒤 빌드.cmd를 실행한다.</p>
+<header>
+  <input id="search" type="search" placeholder="파일명 또는 폴더 검색" aria-label="파일명 또는 폴더 검색">
+  <select id="filter" aria-label="비교 상태">
+    <option value="all">전체</option>
+    <option value="changed">두 판본의 이미지가 다름</option>
+    <option value="same">같은 이미지 · 선별한 문자 그래픽</option>
+    <option value="existing">기존 수정 파일 있음</option>
+    <option value="editable">PNG 반영 가능</option>
+  </select>
+  <span id="count" aria-live="polite"></span>
+</header>
+<main><nav id="list" aria-label="그래픽 자산"></nav><section id="detail" aria-live="polite"></section></main>
+<script>
+const {assets, scanned} = @@LISTING@@;
+const priority = asset => 2 * Boolean(asset.existing.length) + Number(asset.changed);
+assets.sort((left, right) => priority(right) - priority(left));
+const sides = ['기존 한글판', '일판'];
+const list = document.getElementById('list');
+const detail = document.getElementById('detail');
+const query = document.getElementById('search');
+const filter = document.getElementById('filter');
+const count = document.getElementById('count');
+const relative = path => path.split('/').map(encodeURIComponent).join('/');
+const element = (tag, value) => Object.assign(document.createElement(tag), {textContent:value || ''});
+function link(value, path) {
+  const item = element('a', value);
+  item.href = relative(path);
+  return item;
+}
+function show(item, button) {
+  list.querySelector('[aria-current=true]')?.removeAttribute('aria-current');
+  button.setAttribute('aria-current', 'true');
+  const note = element('p');
+  detail.replaceChildren(element('h2', item.asset), element('p', `디스크 ${item.discs.join(', ')} · ${item.folder}`), note);
+  if (item.existing.length) {
+    note.append('수정할 파일이 이미 준비돼 있다. ');
+    for (const path of item.existing) note.append(link(path, '../' + path + '/'), ' ');
+  } else if (item.editable.length) {
+    note.append('기존 한글판 PNG를 수정한 뒤 같은 파일명으로 ', link('수정할 PNG', item.folder + '/수정할 PNG/'), '에 저장한다.');
+  } else {
+    note.textContent = '비교 자료';
+  }
+  for (const side of sides) {
+    const variant = item.variants[side];
+    if (variant.message || variant.unloaded) {
+      detail.append(element('p', side + ' · ' + (variant.message || `원본 MIM에서 읽지 못하는 타일 ${variant.unloaded}개`)));
+    }
+  }
+  const names = new Set(sides.flatMap(side => item.variants[side].files));
+  for (const name of names) {
+    const pair = element('div'); pair.className = 'pair';
+    for (const side of sides) {
+      const column = element('div');
+      if (item.variants[side].files.includes(name)) {
+        const path = [item.folder, side, name].join('/');
+        const preview = link('', path);
+        const img = element('img');
+        img.src = relative(path); img.alt = side + ' ' + name; img.loading = 'lazy';
+        preview.append(img);
+        column.append(link(side + ' · ' + name, path), preview);
+      }
+      pair.append(column);
+    }
+    detail.append(pair);
+  }
+}
+function update() {
+  const text = query.value.trim().toUpperCase();
+  const byMode = {
+    all: () => true,
+    changed: item => item.changed,
+    same: item => !item.changed && sides.every(side => item.variants[side].files.length),
+    existing: item => item.existing.length,
+    editable: item => item.editable.length || item.existing.length
+  };
+  const matched = assets.filter(item => item.asset.includes(text) && byMode[filter.value](item));
+  count.textContent = `${matched.length}개 표시 · 전체 ${assets.length}개`;
+  const buttons = matched.map(item => {
+    const button = element('button', item.asset + ' · ' + item.discs.join('·'));
+    button.className = 'name'; button.onclick = () => show(item, button); return button;
+  });
+  list.replaceChildren(...buttons);
+  if (buttons.length) show(matched[0], buttons[0]);
+  else detail.replaceChildren(element('p', '조건에 맞는 그래픽이 없다.'));
+}
+query.addEventListener('input', update);
+filter.addEventListener('change', update);
+update();
+</script>
+</html>

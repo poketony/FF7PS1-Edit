@@ -1,0 +1,702 @@
+[
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 5,
+    "opcode": "mpnam",
+    "at": "0x0619",
+    "excerpt": "0608: bmusc 03\n060a: btlmd 20 00\n060d: if2 20 00 00 fe 03 04 05\n0615: music 04\n0617: bmusc 01\n0619: mpnam 05\n061b: ret\n061c: if2 20 00 00 96 01 00 0f\n0624: uc 01\n0626: menu 01\n0628: reqew 01 c3"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 201,
+    "opcode": "mes",
+    "at": "0x0857",
+    "excerpt": "0846: ret\n0847: back 00\n0849: uc 01\n084b: menu 01\n084d: wsize 00 0a 00 0a 00 a7 00 19 00\n0857: mes 00 c9\n085a: uc 00\n085c: menu 00\n085e: ret\n085f: move 00 da ff 1f fd\n0865: tlkon 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 201,
+    "opcode": "mes",
+    "at": "0x08c5",
+    "excerpt": "08b4: ret\n08b5: back 00\n08b7: uc 01\n08b9: menu 01\n08bb: wsize 00 0a 00 0a 00 a7 00 19 00\n08c5: mes 00 c9\n08c8: uc 00\n08ca: menu 00\n08cc: ret\n08cd: char 09\n08cf: tlkon 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 201,
+    "opcode": "mes",
+    "at": "0x0926",
+    "excerpt": "0915: ret\n0916: back 00\n0918: uc 01\n091a: menu 01\n091c: wsize 00 0a 00 0a 00 a7 00 19 00\n0926: mes 00 c9\n0929: uc 00\n092b: menu 00\n092d: ret\n092e: char 0a\n0930: tlkon 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 201,
+    "opcode": "mes",
+    "at": "0x0987",
+    "excerpt": "0976: ret\n0977: back 00\n0979: uc 01\n097b: menu 01\n097d: wsize 00 0a 00 0a 00 a7 00 19 00\n0987: mes 00 c9\n098a: uc 00\n098c: menu 00\n098e: ret\n098f: line 69 fb cd fe a3 ff 74 fb 28 00 a3 ff\n099c: ret"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 202,
+    "opcode": "mes",
+    "at": "0x06da",
+    "excerpt": "06b6: ret\n06b7: msped 00 00 08\n06bb: move 00 d6 fb 80 ff\n06c1: split 00 00 00 9c fc 7b ff c0 19 fc 05 ff a0 14\n06d0: wsize 00 ab 00 0a 00 85 00 39 00\n06da: mes 00 ca\n06dd: join 14\n06df: ret\n06e0: msped 00 00 08\n06e4: move 00 c4 ff 54 00\n06ea: split 00 00 00 c4 ff 84 ff 80 1e ff 07 00 40 14"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 202,
+    "opcode": "mes",
+    "at": "0x0703",
+    "excerpt": "06df: ret\n06e0: msped 00 00 08\n06e4: move 00 c4 ff 54 00\n06ea: split 00 00 00 c4 ff 84 ff 80 1e ff 07 00 40 14\n06f9: wsize 00 ab 00 0a 00 85 00 39 00\n0703: mes 00 ca\n0706: join 14\n0708: ret\n0709: asped 00 20 00\n070d: anime 06 01\n0710: asped 00 10 00"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 203,
+    "opcode": "mes",
+    "at": "0x0756",
+    "excerpt": "073e: canm! 08 00 0e 01\n0743: anim! 09 01\n0746: anim! 0a 01\n0749: anim! 0b 01\n074c: wsize 00 0a 00 0a 00 a0 00 39 00\n0756: mes 00 cb\n0759: wmode 03 02 00\n075d: wsize 03 0a 00 99 00 e7 00 39 00\n0767: mes 03 cc\n076a: canm! 08 0e 1d 01\n076f: dfanm 00 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 204,
+    "opcode": "mes",
+    "at": "0x0767",
+    "excerpt": "0749: anim! 0b 01\n074c: wsize 00 0a 00 0a 00 a0 00 39 00\n0756: mes 00 cb\n0759: wmode 03 02 00\n075d: wsize 03 0a 00 99 00 e7 00 39 00\n0767: mes 03 cc\n076a: canm! 08 0e 1d 01\n076f: dfanm 00 01\n0772: wsize 03 0a 00 a9 00 8f 00 29 00\n077c: mes 03 cd\n077f: anime 0c 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 205,
+    "opcode": "mes",
+    "at": "0x077c",
+    "excerpt": "075d: wsize 03 0a 00 99 00 e7 00 39 00\n0767: mes 03 cc\n076a: canm! 08 0e 1d 01\n076f: dfanm 00 01\n0772: wsize 03 0a 00 a9 00 8f 00 29 00\n077c: mes 03 cd\n077f: anime 0c 01\n0782: wsize 00 0a 00 0a 00 77 00 29 00\n078c: mes 00 ce\n078f: tura 05 0f 02\n0793: wsize 00 40 00 0a 00 f0 00 39 00"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 206,
+    "opcode": "mes",
+    "at": "0x078c",
+    "excerpt": "076f: dfanm 00 01\n0772: wsize 03 0a 00 a9 00 8f 00 29 00\n077c: mes 03 cd\n077f: anime 0c 01\n0782: wsize 00 0a 00 0a 00 77 00 29 00\n078c: mes 00 ce\n078f: tura 05 0f 02\n0793: wsize 00 40 00 0a 00 f0 00 39 00\n079d: mes 00 cf\n07a0: move 00 e5 ff c8 fd\n07a6: canm! 0d 09 13 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 207,
+    "opcode": "mes",
+    "at": "0x079d",
+    "excerpt": "077f: anime 0c 01\n0782: wsize 00 0a 00 0a 00 77 00 29 00\n078c: mes 00 ce\n078f: tura 05 0f 02\n0793: wsize 00 40 00 0a 00 f0 00 39 00\n079d: mes 00 cf\n07a0: move 00 e5 ff c8 fd\n07a6: canm! 0d 09 13 01\n07ab: wsize 00 0a 00 99 00 20 01 39 00\n07b5: mes 00 d0\n07b8: canm! 0e 2d 35 01"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 208,
+    "opcode": "mes",
+    "at": "0x07b5",
+    "excerpt": "0793: wsize 00 40 00 0a 00 f0 00 39 00\n079d: mes 00 cf\n07a0: move 00 e5 ff c8 fd\n07a6: canm! 0d 09 13 01\n07ab: wsize 00 0a 00 99 00 20 01 39 00\n07b5: mes 00 d0\n07b8: canm! 0e 2d 35 01\n07bd: wsize 00 72 00 0a 00 be 00 39 00\n07c7: mes 00 d1\n07ca: join 14\n07cc: ret"
+  },
+  {
+    "field": "JUNIN2.DAT",
+    "string_id": 209,
+    "opcode": "mes",
+    "at": "0x07c7",
+    "excerpt": "07a6: canm! 0d 09 13 01\n07ab: wsize 00 0a 00 99 00 20 01 39 00\n07b5: mes 00 d0\n07b8: canm! 0e 2d 35 01\n07bd: wsize 00 72 00 0a 00 be 00 39 00\n07c7: mes 00 d1\n07ca: join 14\n07cc: ret\n07cd: char 04\n07cf: pc 06\n07d1: ret"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 0,
+    "opcode": "mpnam",
+    "at": "0x06bf",
+    "excerpt": "06b1: bgon 00 01 00\n06b5: ret\n06b6: bgoff 00 01 00\n06ba: bgon 00 01 01\n06be: ret\n06bf: mpnam 00\n06c1: bmusc 00\n06c3: btlon 01\n06c5: if2 20 00 00 f0 03 04 05\n06cd: music 01\n06cf: skip 03"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 1,
+    "opcode": "mes",
+    "at": "0x08ef",
+    "excerpt": "08d0: if 50 11 01 00 10\n08d6: wsize 00 08 00 08 00 e1 00 29 00\n08e0: mes 00 02\n08e3: skip 12\n08e5: wsize 00 08 00 08 00 b6 00 39 00\n08ef: mes 00 01\n08f2: set 50 11 01\n08f6: anim! 00 01\n08f9: turnr 00 c0 02 0a 01\n08ff: uc 00\n0901: menu 00"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 2,
+    "opcode": "mes",
+    "at": "0x08e0",
+    "excerpt": "08c8: animw\n08c9: anim! 01 01\n08cc: tura 0b 0a 02\n08d0: if 50 11 01 00 10\n08d6: wsize 00 08 00 08 00 e1 00 29 00\n08e0: mes 00 02\n08e3: skip 12\n08e5: wsize 00 08 00 08 00 b6 00 39 00\n08ef: mes 00 01\n08f2: set 50 11 01\n08f6: anim! 00 01"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 3,
+    "opcode": "mes",
+    "at": "0x097b",
+    "excerpt": "095e: wsize 00 08 00 08 00 9e 00 29 00\n0968: mes 00 04\n096b: set 50 12 00\n096f: skip 12\n0971: wsize 00 08 00 08 00 b4 00 29 00\n097b: mes 00 03\n097e: set 50 12 01\n0982: turnr 00 00 02 0a 01\n0988: uc 00\n098a: menu 00\n098c: ret"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 4,
+    "opcode": "mes",
+    "at": "0x0968",
+    "excerpt": "0949: wsize 00 08 00 08 00 fa 00 39 00\n0953: mes 00 08\n0956: skip 2b\n0958: if 50 12 01 00 14\n095e: wsize 00 08 00 08 00 9e 00 29 00\n0968: mes 00 04\n096b: set 50 12 00\n096f: skip 12\n0971: wsize 00 08 00 08 00 b4 00 29 00\n097b: mes 00 03\n097e: set 50 12 01"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 5,
+    "opcode": "mes",
+    "at": "0x09eb",
+    "excerpt": "09c7: anime 04 01\n09ca: turnr 00 80 02 19 01\n09d0: akao 00 00 00 28 40 93 01 00 00 00 00 00 00\n09de: anime 05 01\n09e1: wsize 00 08 00 08 00 ba 00 29 00\n09eb: mes 00 05\n09ee: reqsw 0e c5\n09f1: reqsw 0f c5\n09f4: reqsw 10 c5\n09f7: reqsw 11 c5\n09fa: reqsw 12 c5"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 6,
+    "opcode": "mes",
+    "at": "0x0a32",
+    "excerpt": "0a06: reqew 16 c5\n0a09: akao 00 00 00 28 40 93 01 00 00 00 00 00 00\n0a17: anime 06 01\n0a1a: akao 00 00 00 28 40 93 01 00 00 00 00 00 00\n0a28: wsize 00 08 00 08 00 97 00 19 00\n0a32: mes 00 06\n0a35: reqsw 0e c6\n0a38: reqsw 0f c6\n0a3b: reqsw 10 c6\n0a3e: reqsw 11 c6\n0a41: reqsw 12 c6"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 7,
+    "opcode": "mes",
+    "at": "0x0a94",
+    "excerpt": "0a67: akao 00 00 00 29 40 93 01 00 00 00 00 00 00\n0a75: asped 00 20 00\n0a79: anime 03 01\n0a7c: akao 00 00 00 29 40 93 01 00 00 00 00 00 00\n0a8a: wsize 00 08 00 08 00 9a 00 39 00\n0a94: mes 00 07\n0a97: msped 00 00 10\n0a9b: move 00 f4 fa 3b 04\n0aa1: tlkon 01\n0aa3: solid 01\n0aa5: visi 00"
+  },
+  {
+    "field": "JUNIN3.DAT",
+    "string_id": 8,
+    "opcode": "mes",
+    "at": "0x0953",
+    "excerpt": "0939: uc 01\n093b: menu 01\n093d: ptura 00 0a 02\n0941: if2 20 00 00 4e 04 04 10\n0949: wsize 00 08 00 08 00 fa 00 39 00\n0953: mes 00 08\n0956: skip 2b\n0958: if 50 12 01 00 14\n095e: wsize 00 08 00 08 00 9e 00 29 00\n0968: mes 00 04\n096b: set 50 12 00"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 0,
+    "opcode": "mpnam",
+    "at": "0x05b1",
+    "excerpt": "0599: ret\n059a: bgoff 00 01 00\n059e: bgon 00 01 01\n05a2: ret\n05a3: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00\n05b1: mpnam 00\n05b3: bmusc 00\n05b5: fmusc 01\n05b7: if2 20 00 00 e8 04 04 0f\n05bf: btlon 00\n05c1: idlck 00 00 01"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 1,
+    "opcode": "mes",
+    "at": "0x0764",
+    "excerpt": "0745: if 50 11 01 00 10\n074b: wsize 03 08 00 08 00 bd 00 39 00\n0755: mes 03 02\n0758: skip 12\n075a: wsize 03 08 00 08 00 e0 00 29 00\n0764: mes 03 01\n0767: set 50 11 01\n076b: anime 06 01\n076e: turnr 00 00 02 0a 01\n0774: uc 00\n0776: menu 00"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 2,
+    "opcode": "mes",
+    "at": "0x0755",
+    "excerpt": "073c: menu 01\n073e: anime 05 01\n0741: ptura 00 0a 02\n0745: if 50 11 01 00 10\n074b: wsize 03 08 00 08 00 bd 00 39 00\n0755: mes 03 02\n0758: skip 12\n075a: wsize 03 08 00 08 00 e0 00 29 00\n0764: mes 03 01\n0767: set 50 11 01\n076b: anime 06 01"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 3,
+    "opcode": "mes",
+    "at": "0x07dd",
+    "excerpt": "07c7: menu 01\n07c9: anime 09 01\n07cc: anime 05 01\n07cf: ptura 00 0a 02\n07d3: wsize 02 08 00 08 00 de 00 29 00\n07dd: mes 02 03\n07e0: turnr 00 c0 02 0a 01\n07e6: uc 00\n07e8: menu 00\n07ea: ret\n07eb: ret"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 4,
+    "opcode": "mes",
+    "at": "0x0627",
+    "excerpt": "060e: if2 20 00 00 e2 04 04 4e\n0616: uc 01\n0618: menu 01\n061a: reqsw 0e c3\n061d: wsize 00 be 00 08 00 84 00 29 00\n0627: mes 00 04\n062a: reqsw 0f c3\n062d: wsize 00 08 00 a0 00 a3 00 19 00\n0637: mes 00 05\n063a: wsize 00 08 00 08 00 85 00 19 00\n0644: mes 00 06"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 5,
+    "opcode": "mes",
+    "at": "0x0637",
+    "excerpt": "061a: reqsw 0e c3\n061d: wsize 00 be 00 08 00 84 00 29 00\n0627: mes 00 04\n062a: reqsw 0f c3\n062d: wsize 00 08 00 a0 00 a3 00 19 00\n0637: mes 00 05\n063a: wsize 00 08 00 08 00 85 00 19 00\n0644: mes 00 06\n0647: wait 04 00\n064a: bmusc 00\n064c: fmusc 01"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 6,
+    "opcode": "mes",
+    "at": "0x0644",
+    "excerpt": "0627: mes 00 04\n062a: reqsw 0f c3\n062d: wsize 00 08 00 a0 00 a3 00 19 00\n0637: mes 00 05\n063a: wsize 00 08 00 08 00 85 00 19 00\n0644: mes 00 06\n0647: wait 04 00\n064a: bmusc 00\n064c: fmusc 01\n064e: batle 00 fb 02\n0652: reqsw 0e a4"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 7,
+    "opcode": "mes",
+    "at": "0x06c3",
+    "excerpt": "06b3: ret\n06b4: ret\n06b5: ret\n06b6: anim! 03 01\n06b9: wsize 00 08 00 a0 00 b6 00 29 00\n06c3: mes 00 07\n06c6: ret\n06c7: char 01\n06c9: pc 01\n06cb: ret\n06cc: dfanm 03 01"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 8,
+    "opcode": "mes",
+    "at": "0x096c",
+    "excerpt": "0957: uc 01\n0959: menu 01\n095b: dfanm 00 01\n095e: ptura 00 0a 02\n0962: wsize 02 08 00 08 00 e7 00 39 00\n096c: mes 02 08\n096f: reqsw 12 c3\n0972: ret\n0973: ret\n0974: tlkon 01\n0976: solid 01"
+  },
+  {
+    "field": "JUNIN4.DAT",
+    "string_id": 9,
+    "opcode": "mes",
+    "at": "0x09ca",
+    "excerpt": "09b5: uc 01\n09b7: menu 01\n09b9: dfanm 00 01\n09bc: tura 06 0a 02\n09c0: wsize 02 08 00 08 00 84 00 29 00\n09ca: mes 02 09\n09cd: wait 04 00\n09d0: bmusc 00\n09d2: fmusc 01\n09d4: batle 00 fb 02\n09d8: biton 30 ec 07"
+  },
+  {
+    "field": "JUNIN5.DAT",
+    "string_id": 0,
+    "opcode": "mpnam",
+    "at": "0x0283",
+    "excerpt": "0275: bgon 00 01 00\n0279: ret\n027a: bgoff 00 01 00\n027e: bgon 00 01 01\n0282: ret\n0283: mpnam 00\n0285: bmusc 00\n0287: fmusc 01\n0289: music 01\n028b: ret\n028c: ret"
+  },
+  {
+    "field": "JUNIN6.DAT",
+    "string_id": 0,
+    "opcode": "mpnam",
+    "at": "0x0369",
+    "excerpt": "0351: ret\n0352: bgoff 00 01 00\n0356: bgon 00 01 01\n035a: ret\n035b: akao 00 00 00 c0 7f 00 00 00 00 00 00 00 00\n0369: mpnam 00\n036b: bmusc 00\n036d: music 01\n036f: ret\n0370: ret\n0371: ret"
+  },
+  {
+    "field": "JUNIN6.DAT",
+    "string_id": 1,
+    "opcode": "mes",
+    "at": "0x040d",
+    "excerpt": "03f9: ret\n03fa: se 00 67 01 40\n03ff: uc 01\n0401: menu 01\n0403: wsizw 03 34 00 0a 00 c8 00 39 00\n040d: mes 03 01\n0410: uc 00\n0412: menu 00\n0414: set2 20 1e 00 00\n0419: ret\n041a: set2 20 1e 00 03"
+  },
+  {
+    "field": "JUNIN7.DAT",
+    "string_id": 0,
+    "opcode": "mpnam",
+    "at": "0x039e",
+    "excerpt": "0393: ret\n0394: bgoff 00 02 00\n0398: ret\n0399: bgon 00 02 00\n039d: ret\n039e: mpnam 00\n03a0: akao 00 00 00 c0 40 00 00 00 00 00 00 00 00\n03ae: btlon 01\n03b0: menu 01\n03b2: arrow 01\n03b5: ret"
+  },
+  {
+    "field": "JUNSBD1.DAT",
+    "string_id": 0,
+    "opcode": "mpnam",
+    "at": "0x05ca",
+    "excerpt": "05bc: bgon 00 01 01\n05c0: wait 07 00\n05c3: bgoff 00 01 01\n05c7: back 3a\n05c9: ret\n05ca: mpnam 00\n05cc: music 00\n05ce: bmusc 01\n05d0: akao 00 00 00 2a 40 7d 01 00 00 00 00 00 00\n05de: idlck 33 00 01\n05e2: ret"
+  },
+  {
+    "field": "JUNSBD1.DAT",
+    "string_id": 1,
+    "opcode": "ask",
+    "at": "0x087d",
+    "excerpt": "0850: menu 01\n0852: akao 00 00 00 28 40 f8 00 00 00 00 00 00 00\n0860: split 00 00 00 bb 01 19 00 80 d2 01 91 ff 80 0a\n086f: set 50 0b 00\n0873: wsize 00 08 00 08 00 86 00 49 00\n087d: ask 05 00 01 02 03 0b\n0884: if 50 0b 02 00 47\n088a: wsize 00 08 00 08 00 ac 00 39 00\n0894: mes 00 02\n0897: solid 01\n0899: slidR 00 00"
+  },
+  {
+    "field": "JUNSBD1.DAT",
+    "string_id": 2,
+    "opcode": "mes",
+    "at": "0x0894",
+    "excerpt": "086f: set 50 0b 00\n0873: wsize 00 08 00 08 00 86 00 49 00\n087d: ask 05 00 01 02 03 0b\n0884: if 50 0b 02 00 47\n088a: wsize 00 08 00 08 00 ac 00 39 00\n0894: mes 00 02\n0897: solid 01\n0899: slidR 00 00\n089c: akao 00 00 00 28 40 ca 01 00 00 00 00 00 00\n08aa: anime 02 01\n08ad: jump 00 00 d2 01 d4 ff 4b 00 11 00"
+  },
+  {
+    "field": "JUNSBD1.DAT",
+    "string_id": 3,
+    "opcode": "mes",
+    "at": "0x08e0",
+    "excerpt": "08ca: join 0a\n08cc: uc 00\n08ce: menu 00\n08d0: if 50 0b 03 00 3c\n08d6: wsize 00 08 00 08 00 b3 00 39 00\n08e0: mes 00 03\n08e3: solid 01\n08e5: slidR 00 00\n08e8: akao 00 00 00 28 40 ca 01 00 00 00 00 00 00\n08f6: move 00 7c 00 e5 00\n08fc: tlkon 01"
+  },
+  {
+    "field": "JUNSBD1.DAT",
+    "string_id": 4,
+    "opcode": "mes",
+    "at": "0x07a0",
+    "excerpt": "077e: akao 00 00 00 28 40 ea 00 00 00 00 00 00 00\n078c: wait 14 00\n078f: ret\n0790: turnr 00 00 02 04 01\n0796: wsize 00 08 00 08 00 ca 00 29 00\n07a0: mes 00 04\n07a3: prtyq 04 04\n07a6: reqew 0d c3\n07a9: ret\n07aa: anime 03 01\n07ad: wait 0f 00"
+  },
+  {
+    "field": "SEMKIN_1.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x04e4",
+    "excerpt": "04cd: adpal 05 55 00 00 10 01 0d 0d 0d fe\n04d8: ldpal 00 10 07 ff\n04dd: set 50 0d fe\n04e1: back 56\n04e3: ret\n04e4: mpnam 09\n04e6: music 00\n04e8: bmusc 01\n04ea: biton f0 84 01\n04ee: if f0 84 00 09 11\n04f4: akao 00 00 00 a0 7f 00 00 00 00 00 00 00 00"
+  },
+  {
+    "field": "SEMKIN_2.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x0194",
+    "excerpt": "0194: mpnam 09\n0196: if f0 84 02 09 07\n019c: music 00\n019e: bmusc 00\n01a0: skip 05\n01a2: music 01"
+  },
+  {
+    "field": "SEMKIN_3.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x0430",
+    "excerpt": "0425: wait 01 00\n0428: dec 05 09\n042b: back 0c\n042d: back 8a\n042f: ret\n0430: mpnam 09\n0432: if f0 84 02 09 07\n0438: music 00\n043a: bmusc 00\n043c: skip 05\n043e: music 01"
+  },
+  {
+    "field": "SEMKIN_3.DAT",
+    "string_id": 12,
+    "opcode": "mes",
+    "at": "0x0590",
+    "excerpt": "057d: ret\n057e: uc 01\n0580: menu 01\n0582: ptura 00 0f 02\n0586: wsize 00 20 00 20 00 c1 00 29 00\n0590: mes 00 0c\n0593: wait 0a 00\n0596: btlmd 08 00\n0599: batle 00 00 03\n059d: fade 00 00 00 00 00 01 04 00\n05a6: tlkon 01"
+  },
+  {
+    "field": "SEMKIN_3.DAT",
+    "string_id": 13,
+    "opcode": "mes",
+    "at": "0x0655",
+    "excerpt": "063f: if f0 84 07 09 03\n0645: skip 79\n0647: uc 01\n0649: menu 01\n064b: wsize 00 80 00 90 00 78 00 39 00\n0655: mes 00 0d\n0658: if f0 84 06 09 28\n065e: reqsw 06 c3\n0661: reqew 07 c3\n0664: btlmd 08 00\n0667: batle 00 01 03"
+  },
+  {
+    "field": "SEMKIN_3.DAT",
+    "string_id": 14,
+    "opcode": "mes",
+    "at": "0x0601",
+    "excerpt": "05ed: uc 01\n05ef: menu 01\n05f1: reqsw 04 c3\n05f4: reqew 05 c3\n05f7: wsize 00 80 00 90 00 78 00 49 00\n0601: mes 00 0e\n0604: wait 0a 00\n0607: btlmd 08 00\n060a: batle 00 03 03\n060e: fade 00 00 00 00 00 01 04 00\n0617: reqew 04 c4"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x077e",
+    "excerpt": "076a: rtpal 00 05 20 30 0a a0\n0771: cppal 00 20 30 00\n0776: ldpal 00 30 09 ff\n077b: back 41\n077d: ret\n077e: mpnam 09\n0780: if f0 84 02 09 07\n0786: music 00\n0788: bmusc 00\n078a: skip 05\n078c: music 01"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 15,
+    "opcode": "mes",
+    "at": "0x0813",
+    "excerpt": "07f4: uc 01\n07f6: menu 01\n07f8: akao 00 00 00 c2 1e 7f 00 00 00 00 00 00 00\n0806: reqew 06 c4\n0809: wsize 00 20 00 10 00 88 00 39 00\n0813: mes 00 0f\n0816: split 00 00 00 01 00 9c fe 80 81 00 0c ff 80 0a\n0825: reqsw 06 c5\n0828: scr2dc 00 00 0b 00 2a 00 78 00\n0831: scrlw\n0832: reqew 10 c3"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 16,
+    "opcode": "mes",
+    "at": "0x0857",
+    "excerpt": "0838: reqew 0a c4\n083b: if 30 0a 05 00 0d\n0841: wsize 00 20 00 78 00 98 00 39 00\n084b: skip 0b\n084d: wsize 00 90 00 78 00 98 00 39 00\n0857: mes 00 10\n085a: akao 00 00 00 a1 00 00 00 00 00 00 00 00 00\n0868: akao 00 00 00 29 40 26 00 00 00 00 00 00 00\n0876: akao 00 00 00 a4 1e 00 00 00 00 00 00 00 00\n0884: akao 00 00 00 a5 1e 7f 00 00 00 00 00 00 00\n0892: reqew 01 41"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 17,
+    "opcode": "mes",
+    "at": "0x08e1",
+    "excerpt": "08c2: reqew 07 c4\n08c5: if 30 0a 01 00 0d\n08cb: wsize 00 20 00 10 00 90 00 29 00\n08d5: skip 0b\n08d7: wsize 00 a0 00 10 00 90 00 29 00\n08e1: mes 00 11\n08e4: prtyq 02 23\n08e7: reqew 08 c4\n08ea: if 30 0a 02 00 0d\n08f0: wsize 00 20 00 10 00 78 00 39 00\n08fa: skip 0b"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 18,
+    "opcode": "mes",
+    "at": "0x0906",
+    "excerpt": "08e7: reqew 08 c4\n08ea: if 30 0a 02 00 0d\n08f0: wsize 00 20 00 10 00 78 00 39 00\n08fa: skip 0b\n08fc: wsize 00 a0 00 10 00 78 00 39 00\n0906: mes 00 12\n0909: prtyq 08 23\n090c: reqew 0d c4\n090f: if 30 0a 08 00 0d\n0915: wsize 00 20 00 10 00 79 00 49 00\n091f: skip 0b"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 19,
+    "opcode": "mes",
+    "at": "0x092b",
+    "excerpt": "090c: reqew 0d c4\n090f: if 30 0a 08 00 0d\n0915: wsize 00 20 00 10 00 79 00 49 00\n091f: skip 0b\n0921: wsize 00 a0 00 10 00 79 00 49 00\n092b: mes 00 13\n092e: prtyq 07 20\n0931: if 30 0a 07 00 0d\n0937: wsize 00 20 00 10 00 7c 00 29 00\n0941: skip 0b\n0943: wsize 00 a0 00 10 00 7c 00 29 00"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 20,
+    "opcode": "mes",
+    "at": "0x094d",
+    "excerpt": "092e: prtyq 07 20\n0931: if 30 0a 07 00 0d\n0937: wsize 00 20 00 10 00 7c 00 29 00\n0941: skip 0b\n0943: wsize 00 a0 00 10 00 7c 00 29 00\n094d: mes 00 14\n0950: prtyq 06 23\n0953: reqew 0b c4\n0956: if 30 0a 06 00 0d\n095c: wsize 00 20 00 10 00 b1 00 39 00\n0966: skip 0b"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 21,
+    "opcode": "mes",
+    "at": "0x0972",
+    "excerpt": "0953: reqew 0b c4\n0956: if 30 0a 06 00 0d\n095c: wsize 00 20 00 10 00 b1 00 39 00\n0966: skip 0b\n0968: wsize 00 a0 00 10 00 b1 00 39 00\n0972: mes 00 15\n0975: prtyq 04 23\n0978: reqew 09 c4\n097b: if 30 0a 04 00 0d\n0981: wsize 00 20 00 10 00 89 00 39 00\n098b: skip 0b"
+  },
+  {
+    "field": "SEMKIN_4.DAT",
+    "string_id": 22,
+    "opcode": "mes",
+    "at": "0x0997",
+    "excerpt": "0978: reqew 09 c4\n097b: if 30 0a 04 00 0d\n0981: wsize 00 20 00 10 00 89 00 39 00\n098b: skip 0b\n098d: wsize 00 a0 00 10 00 89 00 39 00\n0997: mes 00 16\n099a: biton f0 84 02\n099e: join 0a\n09a0: uc 00\n09a2: menu 00\n09a4: ret"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x0684",
+    "excerpt": "0679: ret\n067a: bgon 00 04 01\n067e: ret\n067f: bgoff 00 04 01\n0683: ret\n0684: mpnam 09\n0686: music 00\n0688: bmusc 01\n068a: akao 00 00 00 28 40 25 00 00 00 00 00 00 00\n0698: ret\n0699: uc 01"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 23,
+    "opcode": "mes",
+    "at": "0x06cc",
+    "excerpt": "06af: reqew 0f c3\n06b2: fade 00 00 00 00 00 08 01 ff\n06bb: fadew\n06bc: if f0 86 06 0a 56\n06c2: wsize 00 40 00 10 00 7c 00 29 00\n06cc: mes 00 17\n06cf: reqew 04 c6\n06d2: scr2dc 00 00 21 00 41 00 a0 00\n06db: reqsw 0f c4\n06de: reqew 10 c4\n06e1: akao 00 00 00 2b 40 1b 01 00 00 00 00 00 00"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 24,
+    "opcode": "mes",
+    "at": "0x0735",
+    "excerpt": "071d: uc 01\n071f: menu 01\n0721: scr2dc 00 00 e6 ff ef ff 1e 00\n072a: scrlw\n072b: wsize 00 60 00 20 00 99 00 39 00\n0735: mes 00 18\n0738: reqew 0d c3\n073b: reqew 04 c5\n073e: wsize 00 60 00 20 00 87 00 29 00\n0748: mes 00 19\n074b: wait 1e 00"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 25,
+    "opcode": "mes",
+    "at": "0x0748",
+    "excerpt": "072b: wsize 00 60 00 20 00 99 00 39 00\n0735: mes 00 18\n0738: reqew 0d c3\n073b: reqew 04 c5\n073e: wsize 00 60 00 20 00 87 00 29 00\n0748: mes 00 19\n074b: wait 1e 00\n074e: prtyq 01 26\n0751: reqew 05 c3\n0754: if 30 0a 01 00 10\n075a: wsize 00 20 00 20 00 87 00 59 00"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 26,
+    "opcode": "mes",
+    "at": "0x0764",
+    "excerpt": "074b: wait 1e 00\n074e: prtyq 01 26\n0751: reqew 05 c3\n0754: if 30 0a 01 00 10\n075a: wsize 00 20 00 20 00 87 00 59 00\n0764: mes 00 1a\n0767: skip 0e\n0769: wsize 00 90 00 20 00 87 00 59 00\n0773: mes 00 1a\n0776: prtyq 07 26\n0779: reqew 0a c3"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 26,
+    "opcode": "mes",
+    "at": "0x0773",
+    "excerpt": "0754: if 30 0a 01 00 10\n075a: wsize 00 20 00 20 00 87 00 59 00\n0764: mes 00 1a\n0767: skip 0e\n0769: wsize 00 90 00 20 00 87 00 59 00\n0773: mes 00 1a\n0776: prtyq 07 26\n0779: reqew 0a c3\n077c: if 30 0a 07 00 10\n0782: wsize 00 20 00 20 00 63 00 29 00\n078c: mes 00 1c"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 27,
+    "opcode": "mes",
+    "at": "0x07b4",
+    "excerpt": "079b: mes 00 1c\n079e: prtyq 04 26\n07a1: reqew 07 c3\n07a4: if 30 0a 04 00 10\n07aa: wsize 00 20 00 20 00 69 00 29 00\n07b4: mes 00 1b\n07b7: skip 0e\n07b9: wsize 00 90 00 20 00 69 00 29 00\n07c3: mes 00 1b\n07c6: prtyq 08 26\n07c9: reqew 0b c3"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 27,
+    "opcode": "mes",
+    "at": "0x07c3",
+    "excerpt": "07a4: if 30 0a 04 00 10\n07aa: wsize 00 20 00 20 00 69 00 29 00\n07b4: mes 00 1b\n07b7: skip 0e\n07b9: wsize 00 90 00 20 00 69 00 29 00\n07c3: mes 00 1b\n07c6: prtyq 08 26\n07c9: reqew 0b c3\n07cc: if 30 0a 08 00 10\n07d2: wsize 00 20 00 20 00 8c 00 39 00\n07dc: mes 00 1d"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 28,
+    "opcode": "mes",
+    "at": "0x078c",
+    "excerpt": "0773: mes 00 1a\n0776: prtyq 07 26\n0779: reqew 0a c3\n077c: if 30 0a 07 00 10\n0782: wsize 00 20 00 20 00 63 00 29 00\n078c: mes 00 1c\n078f: skip 0e\n0791: wsize 00 90 00 20 00 63 00 29 00\n079b: mes 00 1c\n079e: prtyq 04 26\n07a1: reqew 07 c3"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 28,
+    "opcode": "mes",
+    "at": "0x079b",
+    "excerpt": "077c: if 30 0a 07 00 10\n0782: wsize 00 20 00 20 00 63 00 29 00\n078c: mes 00 1c\n078f: skip 0e\n0791: wsize 00 90 00 20 00 63 00 29 00\n079b: mes 00 1c\n079e: prtyq 04 26\n07a1: reqew 07 c3\n07a4: if 30 0a 04 00 10\n07aa: wsize 00 20 00 20 00 69 00 29 00\n07b4: mes 00 1b"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 29,
+    "opcode": "mes",
+    "at": "0x07dc",
+    "excerpt": "07c3: mes 00 1b\n07c6: prtyq 08 26\n07c9: reqew 0b c3\n07cc: if 30 0a 08 00 10\n07d2: wsize 00 20 00 20 00 8c 00 39 00\n07dc: mes 00 1d\n07df: skip 0e\n07e1: wsize 00 90 00 20 00 8c 00 39 00\n07eb: mes 00 1d\n07ee: prtyq 02 26\n07f1: reqew 06 c3"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 29,
+    "opcode": "mes",
+    "at": "0x07eb",
+    "excerpt": "07cc: if 30 0a 08 00 10\n07d2: wsize 00 20 00 20 00 8c 00 39 00\n07dc: mes 00 1d\n07df: skip 0e\n07e1: wsize 00 90 00 20 00 8c 00 39 00\n07eb: mes 00 1d\n07ee: prtyq 02 26\n07f1: reqew 06 c3\n07f4: if 30 0a 02 00 10\n07fa: wsize 00 20 00 20 00 8d 00 39 00\n0804: mes 00 1e"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 30,
+    "opcode": "mes",
+    "at": "0x0804",
+    "excerpt": "07eb: mes 00 1d\n07ee: prtyq 02 26\n07f1: reqew 06 c3\n07f4: if 30 0a 02 00 10\n07fa: wsize 00 20 00 20 00 8d 00 39 00\n0804: mes 00 1e\n0807: skip 0e\n0809: wsize 00 90 00 20 00 8d 00 39 00\n0813: mes 00 1e\n0816: prtyq 05 26\n0819: reqew 08 c3"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 30,
+    "opcode": "mes",
+    "at": "0x0813",
+    "excerpt": "07f4: if 30 0a 02 00 10\n07fa: wsize 00 20 00 20 00 8d 00 39 00\n0804: mes 00 1e\n0807: skip 0e\n0809: wsize 00 90 00 20 00 8d 00 39 00\n0813: mes 00 1e\n0816: prtyq 05 26\n0819: reqew 08 c3\n081c: if 30 0a 05 00 10\n0822: wsize 00 20 00 20 00 9d 00 39 00\n082c: mes 00 1f"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 31,
+    "opcode": "mes",
+    "at": "0x082c",
+    "excerpt": "0813: mes 00 1e\n0816: prtyq 05 26\n0819: reqew 08 c3\n081c: if 30 0a 05 00 10\n0822: wsize 00 20 00 20 00 9d 00 39 00\n082c: mes 00 1f\n082f: skip 0e\n0831: wsize 00 90 00 20 00 9d 00 39 00\n083b: mes 00 1f\n083e: wsize 00 40 00 20 00 ba 00 39 00\n0848: mes 00 20"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 31,
+    "opcode": "mes",
+    "at": "0x083b",
+    "excerpt": "081c: if 30 0a 05 00 10\n0822: wsize 00 20 00 20 00 9d 00 39 00\n082c: mes 00 1f\n082f: skip 0e\n0831: wsize 00 90 00 20 00 9d 00 39 00\n083b: mes 00 1f\n083e: wsize 00 40 00 20 00 ba 00 39 00\n0848: mes 00 20\n084b: reqew 04 c3\n084e: wsize 00 40 00 20 00 62 00 29 00\n0858: mes 00 21"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 32,
+    "opcode": "mes",
+    "at": "0x0848",
+    "excerpt": "082c: mes 00 1f\n082f: skip 0e\n0831: wsize 00 90 00 20 00 9d 00 39 00\n083b: mes 00 1f\n083e: wsize 00 40 00 20 00 ba 00 39 00\n0848: mes 00 20\n084b: reqew 04 c3\n084e: wsize 00 40 00 20 00 62 00 29 00\n0858: mes 00 21\n085b: wait 3c 00\n085e: reqew 0d c4"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 33,
+    "opcode": "mes",
+    "at": "0x0858",
+    "excerpt": "083b: mes 00 1f\n083e: wsize 00 40 00 20 00 ba 00 39 00\n0848: mes 00 20\n084b: reqew 04 c3\n084e: wsize 00 40 00 20 00 62 00 29 00\n0858: mes 00 21\n085b: wait 3c 00\n085e: reqew 0d c4\n0861: wsize 00 60 00 20 00 a5 00 39 00\n086b: mes 00 22\n086e: prqsw 00 c4"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 34,
+    "opcode": "mes",
+    "at": "0x086b",
+    "excerpt": "084e: wsize 00 40 00 20 00 62 00 29 00\n0858: mes 00 21\n085b: wait 3c 00\n085e: reqew 0d c4\n0861: wsize 00 60 00 20 00 a5 00 39 00\n086b: mes 00 22\n086e: prqsw 00 c4\n0871: preq 01 c4\n0874: prqew 02 c4\n0877: reqew 02 42\n087a: set 50 06 01"
+  },
+  {
+    "field": "SEMKIN_5.DAT",
+    "string_id": 35,
+    "opcode": "mes",
+    "at": "0x0892",
+    "excerpt": "087a: set 50 06 01\n087e: reqew 0e c3\n0881: set 50 06 00\n0885: reqsw 0d c4\n0888: wsize 00 60 00 20 00 91 00 39 00\n0892: mes 00 23\n0895: reqsw 0d c5\n0898: akao 00 00 00 2a 40 bb 01 00 00 00 00 00 00\n08a6: reqew 0e c4\n08a9: akao 00 00 00 2a 40 bb 01 00 00 00 00 00 00\n08b7: wait 1e 00"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x04d4",
+    "excerpt": "04c4: if 50 06 06 02 05\n04ca: set 50 06 01\n04ce: wait 05 00\n04d1: back 1d\n04d3: ret\n04d4: mpnam 09\n04d6: if f0 85 02 09 05\n04dc: music 00\n04de: skip 03\n04e0: music 01\n04e2: bmusc 00"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 15,
+    "opcode": "mes",
+    "at": "0x05cd",
+    "excerpt": "05ae: reqew 06 c4\n05b1: if 30 0a 05 00 0d\n05b7: wsize 00 20 00 20 00 88 00 39 00\n05c1: skip 0b\n05c3: wsize 00 90 00 20 00 88 00 39 00\n05cd: mes 00 0f\n05d0: reqew 06 c5\n05d3: prtyq 02 23\n05d6: reqew 04 c4\n05d9: if 30 0a 02 00 0d\n05df: wsize 00 20 00 20 00 90 00 29 00"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 36,
+    "opcode": "mes",
+    "at": "0x055b",
+    "excerpt": "0547: fadew\n0548: anim! 00 01\n054b: dir 00 40\n054e: anim! 03 01\n0551: wsize 00 40 00 20 00 aa 00 29 00\n055b: mes 00 24\n055e: prtyq 06 26\n0561: reqew 07 c4\n0564: if 30 0a 06 00 0d\n056a: wsize 00 20 00 20 00 88 00 39 00\n0574: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 37,
+    "opcode": "mes",
+    "at": "0x0580",
+    "excerpt": "0561: reqew 07 c4\n0564: if 30 0a 06 00 0d\n056a: wsize 00 20 00 20 00 88 00 39 00\n0574: skip 0b\n0576: wsize 00 90 00 20 00 88 00 39 00\n0580: mes 00 25\n0583: reqew 07 c5\n0586: prtyq 01 23\n0589: reqew 03 c4\n058c: if 30 0a 01 00 0d\n0592: wsize 00 20 00 20 00 aa 00 39 00"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 38,
+    "opcode": "mes",
+    "at": "0x05a8",
+    "excerpt": "0589: reqew 03 c4\n058c: if 30 0a 01 00 0d\n0592: wsize 00 20 00 20 00 aa 00 39 00\n059c: skip 0b\n059e: wsize 00 90 00 20 00 aa 00 39 00\n05a8: mes 00 26\n05ab: prtyq 05 26\n05ae: reqew 06 c4\n05b1: if 30 0a 05 00 0d\n05b7: wsize 00 20 00 20 00 88 00 39 00\n05c1: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 40,
+    "opcode": "mes",
+    "at": "0x05f5",
+    "excerpt": "05d6: reqew 04 c4\n05d9: if 30 0a 02 00 0d\n05df: wsize 00 20 00 20 00 90 00 29 00\n05e9: skip 0b\n05eb: wsize 00 90 00 20 00 90 00 29 00\n05f5: mes 00 28\n05f8: prtyq 04 23\n05fb: reqew 05 c4\n05fe: if 30 0a 04 00 0d\n0604: wsize 00 20 00 20 00 75 00 39 00\n060e: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 41,
+    "opcode": "mes",
+    "at": "0x061a",
+    "excerpt": "05fb: reqew 05 c4\n05fe: if 30 0a 04 00 0d\n0604: wsize 00 20 00 20 00 75 00 39 00\n060e: skip 0b\n0610: wsize 00 90 00 20 00 75 00 39 00\n061a: mes 00 29\n061d: prtyq 07 23\n0620: reqew 08 c4\n0623: if 30 0a 07 00 0d\n0629: wsize 00 20 00 20 00 7f 00 39 00\n0633: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 42,
+    "opcode": "mes",
+    "at": "0x063f",
+    "excerpt": "0620: reqew 08 c4\n0623: if 30 0a 07 00 0d\n0629: wsize 00 20 00 20 00 7f 00 39 00\n0633: skip 0b\n0635: wsize 00 90 00 20 00 7f 00 39 00\n063f: mes 00 2a\n0642: prtyq 08 23\n0645: reqsw 09 c4\n0648: if 30 0a 08 00 0d\n064e: wsize 00 20 00 20 00 d6 00 39 00\n0658: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 43,
+    "opcode": "mes",
+    "at": "0x0664",
+    "excerpt": "0645: reqsw 09 c4\n0648: if 30 0a 08 00 0d\n064e: wsize 00 20 00 20 00 d6 00 39 00\n0658: skip 0b\n065a: wsize 00 90 00 20 00 d6 00 39 00\n0664: mes 00 2b\n0667: music 00\n0669: req 0b c4\n066c: req 0c c3\n066f: req 0d c3\n0672: req 0e c3"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 46,
+    "opcode": "mes",
+    "at": "0x07a3",
+    "excerpt": "0784: reqew 09 c5\n0787: if 30 0a 08 00 0d\n078d: wsize 00 20 00 30 00 97 00 39 00\n0797: skip 0b\n0799: wsize 00 60 00 20 00 97 00 39 00\n07a3: mes 00 2e\n07a6: prtyq 05 23\n07a9: reqew 06 c6\n07ac: if 30 0a 05 00 0d\n07b2: wsize 00 20 00 30 00 7d 00 49 00\n07bc: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 47,
+    "opcode": "mes",
+    "at": "0x07c8",
+    "excerpt": "07a9: reqew 06 c6\n07ac: if 30 0a 05 00 0d\n07b2: wsize 00 20 00 30 00 7d 00 49 00\n07bc: skip 0b\n07be: wsize 00 90 00 30 00 7d 00 49 00\n07c8: mes 00 2f\n07cb: prtyq 06 23\n07ce: reqew 07 c6\n07d1: if 30 0a 06 00 0d\n07d7: wsize 00 20 00 30 00 74 00 39 00\n07e1: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 48,
+    "opcode": "mes",
+    "at": "0x07ed",
+    "excerpt": "07ce: reqew 07 c6\n07d1: if 30 0a 06 00 0d\n07d7: wsize 00 20 00 30 00 74 00 39 00\n07e1: skip 0b\n07e3: wsize 00 90 00 30 00 74 00 39 00\n07ed: mes 00 30\n07f0: prtyq 02 23\n07f3: reqew 04 c5\n07f6: if 30 0a 02 00 0d\n07fc: wsize 00 20 00 30 00 93 00 39 00\n0806: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 49,
+    "opcode": "mes",
+    "at": "0x0812",
+    "excerpt": "07f3: reqew 04 c5\n07f6: if 30 0a 02 00 0d\n07fc: wsize 00 20 00 30 00 93 00 39 00\n0806: skip 0b\n0808: wsize 00 90 00 30 00 93 00 39 00\n0812: mes 00 31\n0815: prtyq 01 23\n0818: reqew 03 c5\n081b: if 30 0a 01 00 0d\n0821: wsize 00 20 00 30 00 aa 00 49 00\n082b: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 50,
+    "opcode": "mes",
+    "at": "0x0837",
+    "excerpt": "0818: reqew 03 c5\n081b: if 30 0a 01 00 0d\n0821: wsize 00 20 00 30 00 aa 00 49 00\n082b: skip 0b\n082d: wsize 00 90 00 30 00 aa 00 49 00\n0837: mes 00 32\n083a: prtyq 04 23\n083d: reqew 05 c5\n0840: if 30 0a 04 00 0d\n0846: wsize 00 20 00 30 00 9d 00 39 00\n0850: skip 0b"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 51,
+    "opcode": "mes",
+    "at": "0x085c",
+    "excerpt": "083d: reqew 05 c5\n0840: if 30 0a 04 00 0d\n0846: wsize 00 20 00 30 00 9d 00 39 00\n0850: skip 0b\n0852: wsize 00 90 00 30 00 9d 00 39 00\n085c: mes 00 33\n085f: reqew 02 c4\n0862: join 0a\n0864: uc 00\n0866: menu 00\n0868: ret"
+  },
+  {
+    "field": "SEMKIN_6.DAT",
+    "string_id": 162,
+    "opcode": "mes",
+    "at": "0x0a83",
+    "excerpt": "0a5b: wait 01 00\n0a5e: kawai 0a 02 00 00 00 00 00 00 01\n0a68: wait 01 00\n0a6b: akao 00 00 00 29 40 68 01 00 00 00 00 00 00\n0a79: wsize 00 41 00 0a 00 ae 00 19 00\n0a83: mes 00 a2\n0a86: biton f0 8e 00\n0a8a: stitm 00 ef 00 01\n0a8f: uc 00\n0a91: menu 00\n0a93: ret"
+  },
+  {
+    "field": "SEMKIN_7.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x0410",
+    "excerpt": "0405: ret\n0406: bgon 00 03 00\n040a: ret\n040b: bgoff 00 03 00\n040f: ret\n0410: mpnam 09\n0412: music 00\n0414: bmusc 00\n0416: akao 00 00 00 28 40 25 00 00 00 00 00 00 00\n0424: ret\n0425: uc 01"
+  },
+  {
+    "field": "SEMKIN_7.DAT",
+    "string_id": 44,
+    "opcode": "mes",
+    "at": "0x0648",
+    "excerpt": "0637: back 0d\n0639: ret\n063a: uc 01\n063c: menu 01\n063e: wsize 00 20 00 20 00 7d 00 29 00\n0648: mes 00 2c\n064b: wait 0a 00\n064e: btmd2 28 01 00 00\n0653: batle 00 01 03\n0657: biton f0 85 04\n065b: fade 00 00 00 00 00 01 04 00"
+  },
+  {
+    "field": "SEMKIN_7.DAT",
+    "string_id": 45,
+    "opcode": "mes",
+    "at": "0x050c",
+    "excerpt": "04f8: uc 01\n04fa: menu 01\n04fc: reqsw 05 c4\n04ff: reqew 06 c4\n0502: wsize 00 20 00 20 00 7f 00 29 00\n050c: mes 00 2d\n050f: wait 0a 00\n0512: btmd2 28 01 00 00\n0517: batle 00 01 03\n051b: biton f0 85 05\n051f: fade 00 00 00 00 00 01 04 00"
+  },
+  {
+    "field": "SEMKIN_7.DAT",
+    "string_id": 161,
+    "opcode": "mes",
+    "at": "0x06ff",
+    "excerpt": "06d7: wait 01 00\n06da: kawai 0a 02 00 00 00 00 00 00 01\n06e4: wait 01 00\n06e7: akao 00 00 00 29 40 68 01 00 00 00 00 00 00\n06f5: wsize 00 3f 00 0a 00 b2 00 19 00\n06ff: mes 00 a1\n0702: biton f0 8d 07\n0706: stitm 00 d3 00 01\n070b: uc 00\n070d: menu 00\n070f: ret"
+  },
+  {
+    "field": "SEMKIN_7.DAT",
+    "string_id": 163,
+    "opcode": "mes",
+    "at": "0x0794",
+    "excerpt": "076c: wait 01 00\n076f: kawai 0a 02 00 00 00 00 00 00 01\n0779: wait 01 00\n077c: akao 00 00 00 29 20 68 01 00 00 00 00 00 00\n078a: wsize 00 17 00 0a 00 01 01 19 00\n0794: mes 00 a3\n0797: biton f0 8d 00\n079b: biton 10 45 03\n079f: uc 00\n07a1: menu 00\n07a3: ret"
+  },
+  {
+    "field": "SEMKIN_8.DAT",
+    "string_id": 9,
+    "opcode": "mpnam",
+    "at": "0x034d",
+    "excerpt": "033b: ldpal 00 10 08 ff\n0340: set 50 09 ff\n0344: set 50 0a 00\n0348: wait 04 00\n034b: back 73\n034d: mpnam 09\n034f: if f0 84 02 09 07\n0355: music 00\n0357: bmusc 00\n0359: skip 05\n035b: music 01"
+  },
+  {
+    "field": "SEMKIN_8.DAT",
+    "string_id": 10,
+    "opcode": "mes",
+    "at": "0x0418",
+    "excerpt": "03f6: akao 00 00 00 29 7f 67 01 00 00 00 00 00 00\n0404: uc 01\n0406: menu 01\n0408: if d0 5b 01 0a 0e\n040e: wsize 00 34 00 0a 00 c8 00 39 00\n0418: mes 00 0a\n041b: biton d0 5b 01\n041f: uc 00\n0421: menu 00\n0423: set2 20 1e 00 00\n0428: ret"
+  }
+]

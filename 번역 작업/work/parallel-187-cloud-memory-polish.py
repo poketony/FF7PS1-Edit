@@ -1,0 +1,3 @@
+from pathlib import Path
+w=Path('work');p=w/'parallel-187-cloud-memory-plan.txt';s=p.read_text(encoding='utf-8-sig').replace('그·러·니·까!','그·러·니까!').replace('だ・か・ら의 세 가운데점을 한국어 네 음절 사이에 남겼다.','だ・か・ら의 두 가운데점을 한국어의 그·러·니까 세 강조 단위로 남겼다.').replace('「뭐라고 불렸더라」','「뭐라고, 불렸더라」').replace('어떤 일을, 말하는 거야?','무슨 얘기야, 그게?').replace('무슨 일을 가리키는지 아직 모르는 질문이다. 원래 쉼표와 마침표를 유지했다.','무슨 일을 가리키는지 몰라 되묻는 티파다. 한국어의 자연스러운 질문 호흡에 쉼표를 두고 앞의 사과로 조심스러운 태도를 살렸다.').replace('source에 없는','원문에 없는');p.write_text(s,encoding='utf8')
+a=w/'parallel-187-cloud-memory-audit.py';s=a.read_text(encoding='utf-8-sig').replace("'モンスター']","'モンスター','エネルギー']");a.write_text(s,encoding='utf8')

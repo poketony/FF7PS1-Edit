@@ -1,0 +1,1523 @@
+[
+  {
+    "field": "MD1STIN.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "1番街駅ホーム",
+    "japanese_hex": "34 FC 05 FC 06 FD 70 48 D0 80",
+    "patched_hex": "34 65 13 FB 9A E4 FE 03 E4",
+    "patched_display_partial": "1<65><13><FB9A> <FE03> ",
+    "patched_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x03c9",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "1<65><13><FB9A> <FE03> ",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1STIN.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 6,
+    "japanese": "『ポーション』を手にいれた!",
+    "japanese_hex": "B0 31 D0 56 A2 98 B1 9B FA 72 75 6D 8D 5F AE",
+    "patched_hex": "FD C8 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+    "patched_display_partial": "<FDC8><48><FB58><FDC9><8B> <FB5A><6E> <FD2B><81><79>!",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0721",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu0",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0744",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu0",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x07c5",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu1",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x07e8",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu1",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0865",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "guadd",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0888",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "guadd",
+            1
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FDC8><48><FB58><FDC9><8B> <FB5A><6E> <FD2B><81><79>!",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1STIN.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 30,
+    "japanese": "「行くぞ、新入り!\n オレに続け!」",
+    "japanese_hex": "DD FA 7E 4F 1D 3D FB A8 FB 0A 89 AE E7 3F 70 8C 75 FA 90 51 AE DE",
+    "patched_hex": "DD 15 79 3D 77 FC 18 AE E4 E7 3F FA 42 E4 FA 85 A8 84 AE DE",
+    "patched_display_partial": "「<15><79><3D><77><FC18>! \n <FA42> <FA85><A8><84>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x054c",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "ba",
+            4
+          ],
+          [
+            "ba",
+            5
+          ],
+          [
+            "ba",
+            6
+          ],
+          [
+            "ba",
+            7
+          ],
+          [
+            "ba",
+            8
+          ],
+          [
+            "ba",
+            9
+          ],
+          [
+            "ba",
+            10
+          ],
+          [
+            "ba",
+            11
+          ],
+          [
+            "ba",
+            12
+          ],
+          [
+            "ba",
+            13
+          ],
+          [
+            "ba",
+            14
+          ],
+          [
+            "ba",
+            15
+          ],
+          [
+            "ba",
+            16
+          ],
+          [
+            "ba",
+            17
+          ],
+          [
+            "ba",
+            18
+          ],
+          [
+            "ba",
+            19
+          ],
+          [
+            "ba",
+            20
+          ],
+          [
+            "ba",
+            21
+          ],
+          [
+            "ba",
+            22
+          ],
+          [
+            "ba",
+            23
+          ],
+          [
+            "ba",
+            24
+          ],
+          [
+            "ba",
+            25
+          ],
+          [
+            "ba",
+            26
+          ],
+          [
+            "ba",
+            27
+          ],
+          [
+            "ba",
+            28
+          ],
+          [
+            "ba",
+            29
+          ],
+          [
+            "ba",
+            30
+          ],
+          [
+            "ba",
+            31
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0020_0130_blt_0",
+        "japanese_speaker": "バレット",
+        "korean_speaker": "바레트",
+        "japanese": "行くぞ　新入り！",
+        "korean": "간다, 신참!",
+        "matched_key": "行くぞ新入り",
+        "match_scope": "sentence"
+      },
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ba_mako1_5010_4060_0010_blt_0",
+        "japanese_speaker": "バレット",
+        "korean_speaker": "바레트",
+        "japanese": "オレに続け",
+        "korean": "나를 따라라!",
+        "matched_key": "オレに続け",
+        "match_scope": "sentence"
+      }
+    ],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<15><79><3D><77><FC18>! ",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <FA42> <FA85><A8><84>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1STIN.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 0,
+    "japanese": "1番街駅ホーム",
+    "japanese_hex": "34 FC 05 FC 06 FD 70 48 D0 80",
+    "patched_hex": "34 B1 13 FB 9A E4 FE 03",
+    "patched_display_partial": "1<B1><13><FB9A> <FE03>",
+    "patched_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x03c9",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "1<B1><13><FB9A> <FE03>",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1STIN.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 6,
+    "japanese": "『ポーション』を手にいれた!",
+    "japanese_hex": "B0 31 D0 56 A2 98 B1 9B FA 72 75 6D 8D 5F AE",
+    "patched_hex": "FD C8 48 FB 58 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+    "patched_display_partial": "<FDC8><48><FB58><FDC9><8B> <FB5A><6E> <FD2B><81><79>!",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x071e",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu0",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0741",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu0",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x07c2",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu1",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x07e5",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "gu1",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0862",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "guadd",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0885",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "guadd",
+            1
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FDC8><48><FB58><FDC9><8B> <FB5A><6E> <FD2B><81><79>!",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1STIN.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 30,
+    "japanese": "「行くぞ、新入り!\n オレに続け!」",
+    "japanese_hex": "DD FA 7E 4F 1D 3D FB A8 FB 0A 89 AE E7 3F 70 8C 75 FA 90 51 AE DE",
+    "patched_hex": "DD 15 79 3D 77 FC 18 AE E4 E7 3F FA 42 E4 FA 85 A8 84 AE DE",
+    "patched_display_partial": "「<15><79><3D><77><FC18>! \n <FA42> <FA85><A8><84>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x049c",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ev_mako1_0020_0130_blt_0",
+        "japanese_speaker": "バレット",
+        "korean_speaker": "바레트",
+        "japanese": "行くぞ　新入り！",
+        "korean": "간다, 신참!",
+        "matched_key": "行くぞ新入り",
+        "match_scope": "sentence"
+      },
+      {
+        "edition": "Remake",
+        "file": "010-MAKO1_TxtRes.csv",
+        "id": "$ba_mako1_5010_4060_0010_blt_0",
+        "japanese_speaker": "バレット",
+        "korean_speaker": "바레트",
+        "japanese": "オレに続け",
+        "korean": "나를 따라라!",
+        "matched_key": "オレに続け",
+        "match_scope": "sentence"
+      }
+    ],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<15><79><3D><77><FC18>! ",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <FA42> <FA85><A8><84>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 1,
+    "japanese": "1番街駅",
+    "japanese_hex": "34 FC 05 FC 06 FD 70",
+    "patched_hex": "34 B1 13 FB 9A E4",
+    "patched_display_partial": "1<B1><13><FB9A> ",
+    "patched_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x038f",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "1<B1><13><FB9A> ",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 31,
+    "japanese": "ビッグス\n「さすが、ソルジャー!\n でもよ、反神羅(しんら)グループ【アバランチ】に\n ソルジャーが参加するなんてスゲエよな!」",
+    "japanese_hex": "02 9C 0E 58 E7 DD 55 59 0B 3D 5C 8A 16 9E D0 AE E7 3F 25 85 95 3D FA C0 FA 35 FA 62 DF 57 99 87 E0 0E 8A D0 2D D7 6A 00 86 98 60 D8 75 E7 3F 5C 8A 16 9E D0 0B FC 84 FC A4 59 8B 73 99 65 58 10 6E 95 73 AE DE",
+    "patched_hex": "FB 40 58 E7 DD FB 9A B0 3D FB 5B 94 8E 23 AE E7 3F FA 2C 44 E4 26 6C 7F 3D FB 1B E4 77 A8 24 FE 09 FD C8 7A 63 C2 9E FD C9 6E E7 3F FB 5B 94 13 E4 FC 18 13 A5 79 32 3D 96 26 E4 FA 54 A8 FC AE 44 AE DE",
+    "patched_display_partial": "<FB40><58>\n「<FB9A><B0><3D><FB5B><94><8E><23>!\n <FA2C><44> <26><6C><7F><3D><FB1B> <77><A8><24><FE09><FDC8><7A><63><C2><9E><FDC9><6E>\n <FB5B><94><13> <FC18><13><A5><79><32><3D><96><26> <FA54><A8><FCAE><44>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0572",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<FB9A><B0><3D><FB5B><94><8E><23>!",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <FA2C><44> <26><6C><7F><3D><FB1B> <77><A8><24><FE09><FDC8><7A><63><C2><9E><FDC9><6E>",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": " <FB5B><94><13> <FC18><13><A5><79><32><3D><96><26> <FA54><A8><FCAE><44>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 32,
+    "japanese": "ジェシー\n「その話って本当だったの?\n ソルジャーって言ったら\n 私たちの敵でしょ?」",
+    "japanese_hex": "16 AA 56 D0 E7 DD 5D 7B FC 9B 9D 65 FB AA FB 95 1F 9D 5F 7B AF E7 3F 5C 8A 16 9E D0 9D 65 FC 58 9D 5F 87 E7 3F FC B5 5F 61 7B FA 91 25 57 A3 AF DE",
+    "patched_hex": "56 B0 E7 DD 24 E4 6C 7F 71 E4 9D FD 8E FB 9F 09 AF E7 3F FB 5B 94 A8 1E E4 A5 31 E4 19 E7 3F 68 88 4B 7B E4 65 6C FB C8 7A AF DE",
+    "patched_display_partial": "<56><B0>\n「<24> <6C><7F><71> <9D><FD8E><FB9F><09>?\n <FB5B><94><A8><1E> <A5><31> <19>\n <68><88><4B><7B> <65><6C><FBC8><7A>?」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0611",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "av_l",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<56><B0>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<24> <6C><7F><71> <9D><FD8E><FB9F><09>?",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <FB5B><94><A8><1E> <A5><31> <19>",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": " <68><88><4B><7B> <65><6C><FBC8><7A>?」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 33,
+    "japanese": "ジェシー\n「どうして、そのソルジャーが\n 私たちアバランチに協力するわけ?」",
+    "japanese_hex": "16 AA 56 D0 E7 DD 27 69 57 65 3D 5D 7B 5C 8A 16 9E D0 0B E7 3F FC B5 5F 61 6A 00 86 98 60 75 FD 9D FA C5 59 8B 97 51 AF DE",
+    "patched_hex": "56 B0 E7 DD 09 FC 11 54 3D 24 E4 FB 5B 94 13 E4 68 88 4B E7 3F 7A 63 C2 9E 6E E4 FC 9C FA A3 A5 31 E4 18 7F AF DE",
+    "patched_display_partial": "<56><B0>\n「<09><FC11><54><3D><24> <FB5B><94><13> <68><88><4B>\n <7A><63><C2><9E><6E> <FC9C><FAA3><A5><31> <18><7F>?」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x061e",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "av_l",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<56><B0>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<09><FC11><54><3D><24> <FB5B><94><13> <68><88><4B>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <7A><63><C2><9E><6E> <FC9C><FAA3><A5><31> <18><7F>?」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 34,
+    "japanese": "ビッグス\n「早とちりするな、ジェシー。\n 元、ソルジャーなんだってさ」{NEW}\n「今はもう神羅(しんら)をやめちまって\n 俺たちの仲間ってわけさ」",
+    "japanese_hex": "02 9C 0E 58 E7 DD FC 96 67 61 89 59 8B 73 3D 16 AA 56 D0 3E E7 3F FB D6 3D 5C 8A 16 9E D0 73 99 1F 9D 65 55 DE E8 DD FB 92 41 85 69 FA 35 FA 62 DF 57 99 87 E0 9B 91 83 61 7D 9D 65 E7 3F FC B1 5F 61 7B FB 1C FB 1D 9D 65 97 51 55 DE",
+    "patched_hex": "FB 40 58 E7 DD 9B DC FC 0C FB C6 E4 A5 9B E4 5A 3D 56 B0 3E E7 3F 95 9C DF FD C5 FC 05 FB 5B 94 A8 31 E4 18 7F DE E8 DD 9B 25 8A E4 55 6C 0A E4 77 A8 7B E4 FD 58 6C E4 7A FA 61 3D E7 3F 68 88 4B 7B E4 FA 74 FA B1 C2 E4 18 9B DE",
+    "patched_display_partial": "<FB40><58>\n「<9B><DC><FC0C><FBC6> <A5><9B> <5A><3D><56><B0><3E>\n <95><9C>(<FDC5><FC05><FB5B><94><A8><31> <18><7F>」{NEW}\n「<9B><25><8A> <55><6C><0A> <77><A8><7B> <FD58><6C> <7A><FA61><3D>\n <68><88><4B><7B> <FA74><FAB1><C2> <18><9B>」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0585",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<9B><DC><FC0C><FBC6> <A5><9B> <5A><3D><56><B0><3E>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <95><9C>(<FDC5><FC05><FB5B><94><A8><31> <18><7F>」",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": "「<9B><25><8A> <55><6C><0A> <77><A8><7B> <FD58><6C> <7A><FA61><3D>",
+        "text": ""
+      },
+      {
+        "run": 4,
+        "current": " <68><88><4B><7B> <FA74><FAB1><C2> <18><9B>」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 35,
+    "japanese": "ビッグス\n「まだ名前聞いてなかったよな。\n 教えてくれ」",
+    "japanese_hex": "02 9C 0E 58 E7 DD 7D 1F FB DD FA 83 FC 86 6D 65 73 4B 9D 5F 95 73 3E E7 3F FC 76 6F 65 4F 8D DE",
+    "patched_hex": "FB 40 58 E7 DD 7A 9C E4 6C FA BA 45 E4 FB 0D E4 4B 81 23 3E E7 3F E1 70 9A 9B E4 7C 1D 09 AF DE",
+    "patched_display_partial": "<FB40><58>\n「<7A><9C> <6C><FABA><45> <FB0D> <4B><81><23><3E>\n <E1><70><9A><9B> <7C><1D><09>?」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0597",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [
+      {
+        "edition": "Rebirth",
+        "file": "8800-FOREE_TxtRes.csv",
+        "id": "$C3330_MAIN_0200_0500_00_tsu",
+        "japanese_speaker": "ツォン",
+        "korean_speaker": "청",
+        "japanese": "教えてくれ",
+        "korean": "알려다오",
+        "matched_key": "教えてくれ",
+        "match_scope": "sentence"
+      }
+    ],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<7A><9C> <6C><FABA><45> <FB0D> <4B><81><23><3E>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " ",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": "<70><9A><9B> <7C><1D><09>?」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 36,
+    "japanese": "{CLOUD}\n「……{CLOUD}だ」",
+    "japanese_hex": "EA E7 DD D2 D2 EA 1F DE",
+    "patched_hex": "EA E7 DD D2 D2 EA 79 DE",
+    "patched_display_partial": "{CLOUD}\n「……{CLOUD}<79>」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0453",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cl",
+            5
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「……",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "<79>」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 37,
+    "japanese": "ビッグス\n「{CLOUD}か、おれは……」",
+    "japanese_hex": "02 9C 0E 58 E7 DD EA 4B 3D 71 8D 41 D2 D2 DE",
+    "patched_hex": "FB 40 58 E7 DD EA 8F 13 3D 29 D2 D2 DE",
+    "patched_display_partial": "<FB40><58>\n「{CLOUD}<8F><13><3D><29>……」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x05be",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": "<8F><13><3D><29>……」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 38,
+    "japanese": "{CLOUD}\n「あんたたちの名前なんて興味ないね。\n どうせこの仕事が終わったらお別れだ」",
+    "japanese_hex": "EA E7 DD 6B 99 5F 5F 61 7B FB DD FA 83 73 99 65 FA 9D FB 88 73 6D 79 3E E7 3F 27 69 5B 53 7B FC 88 FB 2D 0B FB DA 97 9D 5F 87 71 FC 89 8D 1F DE",
+    "patched_hex": "EA E7 DD 2D FC B6 4B E4 6C FA BA FB 98 E4 21 FB 73 E4 30 79 3E E7 3F FB C1 80 13 E4 FA 3F 28 59 E4 2A 6C 79 3E DE",
+    "patched_display_partial": "{CLOUD}\n「<2D><FCB6><4B> <6C><FABA><FB98> <21><FB73> <30><79><3E>\n <FBC1><80><13> <FA3F><28><59> <2A><6C><79><3E>」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0471",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cl",
+            6
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<2D><FCB6><4B> <6C><FABA><FB98> <21><FB73> <30><79><3E>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <FBC1><80><13> <FA3F><28><59> <2A><6C><79><3E>」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 39,
+    "japanese": "「なにやってんだオマエたち!\n かたまって行動するなって\n 言ってんだろ!」",
+    "japanese_hex": "DD 73 75 91 9D 65 99 1F 70 7C 6E 5F 61 AE E7 3F 4B 5F 7D 9D 65 FA 7E FA 44 59 8B 73 9D 65 E7 3F FC 58 9D 65 99 1F 8F AE DE",
+    "patched_hex": "DD 45 42 BD E4 FB 12 E4 A5 1E E4 91 31 E4 18 FB 3A 3D E7 3F 2D FC B6 4B AE E4 FB 0B 70 79 32 59 54 E7 3F 2E FA 74 A5 9B E4 26 A8 1E E4 0E FB C8 7A AE DE",
+    "patched_display_partial": "「<45><42><BD> <FB12> <A5><1E> <91><31> <18><FB3A><3D>\n <2D><FCB6><4B>! <FB0B><70><79><32><59><54>\n <2E><FA74><A5><9B> <26><A8><1E> <0E><FBC8><7A>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04dc",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "ba",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<45><42><BD> <FB12> <A5><1E> <91><31> <18><FB3A><3D>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <2D><FCB6><4B>! <FB0B><70><79><32><59><54>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <2E><FA74><A5><9B> <26><A8><1E> <0E><FBC8><7A>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 40,
+    "japanese": "「ターゲットは壱番魔晄炉(まこうろ)。\n 魔晄炉前のブリッジに集合だぞ」",
+    "japanese_hex": "DD 5E D0 10 9C 66 41 FE 5B FC 05 FA 69 FA 2B FB A7 DF 7D 53 69 8F E0 3E E7 3F FA 69 FA 2B FB A7 FA 83 7B 04 88 9C 16 75 FC 8A FA 4E 1F 1D DE",
+    "patched_hex": "DD A2 FA 0E 8A E4 34 B1 E4 5A FC A5 8E 79 3E E7 3F 5A FC A5 8E E4 79 88 E4 FB 86 6E 54 E4 FC 0D FC 8E 6C A8 1E AE DE",
+    "patched_display_partial": "「<A2><FA0E><8A> 1<B1> <5A><FCA5><8E><79><3E>\n <5A><FCA5><8E> <79><88> <FB86><6E><54> <FC0D><FC8E><6C><A8><1E>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04e9",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "ba",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<A2><FA0E><8A> 1<B1> <5A><FCA5><8E><79><3E>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <5A><FCA5><8E> <79><88> <FB86><6E><54> <FC0D><FC8E><6C><A8><1E>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 41,
+    "japanese": "「元ソルジャー……。\n チッ、信用できねえな」",
+    "japanese_hex": "DD FB D6 5C 8A 16 9E D0 D2 D2 3E E7 3F 60 9C 3D FC 8B FC 8C 25 4D 79 6F 73 DE",
+    "patched_hex": "DD 95 9C E4 FB 5B 94 D2 D2 3E E7 3F FD A0 3D FB 16 8C 6C E4 8D E4 13 31 22 5C DE",
+    "patched_display_partial": "「<95><9C> <FB5B><94>……<3E>\n <FDA0><3D><FB16><8C><6C> <8D> <13><31><22><5C>」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0510",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ba",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<95><9C> <FB5B><94>……<3E>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <FDA0><3D><FB16><8C><6C> <8D> <13><31><22><5C>」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      1
+    ],
+    "string_id": 42,
+    "japanese": "{BARRET}\n「【キャンセル】ボタン(初期状態では✕)を\n 押しながら【方向キー】を押せば速く走ることができる。\n 遅れずについてこい!」",
+    "japanese_hex": "EB E7 DD D7 4C 9E 98 5A 8A D8 08 5E 98 DF FB 3A FD 29 FB 6D FB 6E 25 41 F9 E0 9B E7 3F FC 72 57 73 0B 87 D7 FA 7D FD 33 4C D0 D8 9B FC 72 5B 01 FB 82 4F FC 4B 8B 53 67 0B 25 4D 8B 3E E7 3F FB 83 8D 19 75 63 6D 65 53 6D AE DE",
+    "patched_hex": "EB E7 DD FC 34 73 40 FC 6D DF FC 28 71 0A FC 5B 6E FB 50 F9 FC 05 8B E7 3F FA 58 97 59 54 E4 FD CB FB 20 FC 92 FC 53 FD CC 0D E4 FA 58 97 59 E4 FA 66 FA BD E4 BB E4 91 0B 32 E7 3F FD 34 9B 26 1E E4 FA 85 A8 E4 FB 3D 0B A8 1E AE DE",
+    "patched_display_partial": "{BARRET}\n「<FC34><73><40><FC6D>(<FC28><71><0A><FC5B><6E><FB50>✕<FC05><8B>\n <FA58><97><59><54> <FDCB><FB20><FC92><FC53><FDCC><0D> <FA58><97><59> <FA66><FABD> <BB> <91><0B><32>\n <FD34><9B><26><1E> <FA85><A8> <FB3D><0B><A8><1E>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0527",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ba",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<FC34><73><40><FC6D>(<FC28><71><0A><FC5B><6E><FB50>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "<FC05><8B>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <FA58><97><59><54> <FDCB><FB20><FC92><FC53><FDCC><0D> <FA58><97><59> <FA66><FABD> <BB> <91><0B><32>",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": " <FD34><9B><26><1E> <FA85><A8> <FB3D><0B><A8><1E>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 1,
+    "japanese": "1番街駅",
+    "japanese_hex": "34 FC 05 FC 06 FD 70",
+    "patched_hex": "34 65 13 FB 9A",
+    "patched_display_partial": "1<65><13><FB9A>",
+    "patched_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x038f",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "1<65><13><FB9A>",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 31,
+    "japanese": "ビッグス\n「さすが、ソルジャー!\n でもよ、反神羅(しんら)グループ【アバランチ】に\n ソルジャーが参加するなんてスゲエよな!」",
+    "japanese_hex": "02 9C 0E 58 E7 DD 55 59 0B 3D 5C 8A 16 9E D0 AE E7 3F 25 85 95 3D FA C0 FA 35 FA 62 DF 57 99 87 E0 0E 8A D0 2D D7 6A 00 86 98 60 D8 75 E7 3F 5C 8A 16 9E D0 0B FC 84 FC A4 59 8B 73 99 65 58 10 6E 95 73 AE DE",
+    "patched_hex": "FB 40 58 E7 DD FB 9A B0 3D FB 5B 94 55 23 AE E7 3F FA 2C 44 E4 5B 8E 7F 3D FB 1B E4 77 A8 24 FE 09 FD C8 7A 63 FA 92 9E FD C9 6E E7 3F FB 5B 94 13 E4 FC 18 13 A5 79 32 3D 96 5B E4 FA 54 A8 FC AE 44 AE DE",
+    "patched_display_partial": "<FB40><58>\n「<FB9A><B0><3D><FB5B><94><55><23>!\n <FA2C><44> <5B><8E><7F><3D><FB1B> <77><A8><24><FE09><FDC8><7A><63><FA92><9E><FDC9><6E>\n <FB5B><94><13> <FC18><13><A5><79><32><3D><96><5B> <FA54><A8><FCAE><44>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0572",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<FB9A><B0><3D><FB5B><94><55><23>!",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <FA2C><44> <5B><8E><7F><3D><FB1B> <77><A8><24><FE09><FDC8><7A><63><FA92><9E><FDC9><6E>",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": " <FB5B><94><13> <FC18><13><A5><79><32><3D><96><5B> <FA54><A8><FCAE><44>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 32,
+    "japanese": "ジェシー\n「その話って本当だったの?\n ソルジャーって言ったら\n 私たちの敵でしょ?」",
+    "japanese_hex": "16 AA 56 D0 E7 DD 5D 7B FC 9B 9D 65 FB AA FB 95 1F 9D 5F 7B AF E7 3F 5C 8A 16 9E D0 9D 65 FC 58 9D 5F 87 E7 3F FC B5 5F 61 7B FA 91 25 57 A3 AF DE",
+    "patched_hex": "97 B0 E7 DD 24 E4 8E 7F 71 E4 9D FD 8E FB 9F 09 AF E7 3F FB 5B 94 A8 1E E4 A5 31 E4 19 E7 3F 68 88 4B 7B E4 B1 8E FB C8 7A AF DE",
+    "patched_display_partial": "<97><B0>\n「<24> <8E><7F><71> <9D><FD8E><FB9F><09>?\n <FB5B><94><A8><1E> <A5><31> <19>\n <68><88><4B><7B> <B1><8E><FBC8><7A>?」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0611",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "av_l",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<97><B0>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<24> <8E><7F><71> <9D><FD8E><FB9F><09>?",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <FB5B><94><A8><1E> <A5><31> <19>",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": " <68><88><4B><7B> <B1><8E><FBC8><7A>?」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 33,
+    "japanese": "ジェシー\n「どうして、そのソルジャーが\n 私たちアバランチに協力するわけ?」",
+    "japanese_hex": "16 AA 56 D0 E7 DD 27 69 57 65 3D 5D 7B 5C 8A 16 9E D0 0B E7 3F FC B5 5F 61 6A 00 86 98 60 75 FD 9D FA C5 59 8B 97 51 AF DE",
+    "patched_hex": "97 B0 E7 DD 09 FC 11 70 3D 24 E4 FB 5B 94 13 E4 68 88 4B E7 3F 7A 63 FA 92 9E 6E E4 FC 9C FA A3 A5 31 E4 18 7F AF DE",
+    "patched_display_partial": "<97><B0>\n「<09><FC11><70><3D><24> <FB5B><94><13> <68><88><4B>\n <7A><63><FA92><9E><6E> <FC9C><FAA3><A5><31> <18><7F>?」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x061e",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "av_l",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<97><B0>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<09><FC11><70><3D><24> <FB5B><94><13> <68><88><4B>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <7A><63><FA92><9E><6E> <FC9C><FAA3><A5><31> <18><7F>?」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 34,
+    "japanese": "ビッグス\n「早とちりするな、ジェシー。\n 元、ソルジャーなんだってさ」{NEW}\n「今はもう神羅(しんら)をやめちまって\n 俺たちの仲間ってわけさ」",
+    "japanese_hex": "02 9C 0E 58 E7 DD FC 96 67 61 89 59 8B 73 3D 16 AA 56 D0 3E E7 3F FB D6 3D 5C 8A 16 9E D0 73 99 1F 9D 65 55 DE E8 DD FB 92 41 85 69 FA 35 FA 62 DF 57 99 87 E0 9B 91 83 61 7D 9D 65 E7 3F FC B1 5F 61 7B FB 1C FB 1D 9D 65 97 51 55 DE",
+    "patched_hex": "FB 40 58 E7 DD 9B DC FC 0C FB C6 E4 A5 9B E4 5A 3D 97 B0 3E E7 3F 95 9C DF FD C5 FC 05 FB 5B 94 A8 31 E4 18 7F DE E8 DD 9B 25 8A E4 43 8E 0A E4 77 A8 7B E4 FD 58 8E E4 7A FA 61 3D E7 3F 68 88 4B 7B E4 FA 74 FA B1 FA 92 E4 18 9B DE",
+    "patched_display_partial": "<FB40><58>\n「<9B><DC><FC0C><FBC6> <A5><9B> <5A><3D><97><B0><3E>\n <95><9C>(<FDC5><FC05><FB5B><94><A8><31> <18><7F>」{NEW}\n「<9B><25><8A> <43><8E><0A> <77><A8><7B> <FD58><8E> <7A><FA61><3D>\n <68><88><4B><7B> <FA74><FAB1><FA92> <18><9B>」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0585",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<9B><DC><FC0C><FBC6> <A5><9B> <5A><3D><97><B0><3E>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <95><9C>(<FDC5><FC05><FB5B><94><A8><31> <18><7F>」",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": "「<9B><25><8A> <43><8E><0A> <77><A8><7B> <FD58><8E> <7A><FA61><3D>",
+        "text": ""
+      },
+      {
+        "run": 4,
+        "current": " <68><88><4B><7B> <FA74><FAB1><FA92> <18><9B>」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 35,
+    "japanese": "ビッグス\n「まだ名前聞いてなかったよな。\n 教えてくれ」",
+    "japanese_hex": "02 9C 0E 58 E7 DD 7D 1F FB DD FA 83 FC 86 6D 65 73 4B 9D 5F 95 73 3E E7 3F FC 76 6F 65 4F 8D DE",
+    "patched_hex": "FB 40 58 E7 DD 7A 9C E4 8E FA BA 45 E4 FB 0D E4 4B 81 23 3E E7 3F 7D 54 9A 9B E4 7C 1D 09 AF DE",
+    "patched_display_partial": "<FB40><58>\n「<7A><9C> <8E><FABA><45> <FB0D> <4B><81><23><3E>\n <7D><54><9A><9B> <7C><1D><09>?」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0597",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [
+      {
+        "edition": "Rebirth",
+        "file": "8800-FOREE_TxtRes.csv",
+        "id": "$C3330_MAIN_0200_0500_00_tsu",
+        "japanese_speaker": "ツォン",
+        "korean_speaker": "청",
+        "japanese": "教えてくれ",
+        "korean": "알려다오",
+        "matched_key": "教えてくれ",
+        "match_scope": "sentence"
+      }
+    ],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「<7A><9C> <8E><FABA><45> <FB0D> <4B><81><23><3E>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <7D><54><9A><9B> <7C><1D><09>?」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 37,
+    "japanese": "ビッグス\n「{CLOUD}か、おれは……」",
+    "japanese_hex": "02 9C 0E 58 E7 DD EA 4B 3D 71 8D 41 D2 D2 DE",
+    "patched_hex": "FB 40 58 E7 DD EA 8F 13 3D 28 31 D2 D2 DE",
+    "patched_display_partial": "<FB40><58>\n「{CLOUD}<8F><13><3D><28><31>……」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x05be",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "av_m",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "<FB40><58>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "「",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": "<8F><13><3D><28><31>……」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 39,
+    "japanese": "「なにやってんだオマエたち!\n かたまって行動するなって\n 言ってんだろ!」",
+    "japanese_hex": "DD 73 75 91 9D 65 99 1F 70 7C 6E 5F 61 AE E7 3F 4B 5F 7D 9D 65 FA 7E FA 44 59 8B 73 9D 65 E7 3F FC 58 9D 65 99 1F 8F AE DE",
+    "patched_hex": "DD 45 42 BD E4 FB 12 E4 A5 1E E4 91 31 18 2C 3D E7 3F 2D FC B6 4B AE E4 FB 0B 54 79 32 5C 70 E7 3F AA FA 74 A5 9B E4 5B A8 1E E4 0E FB C8 7A AE DE",
+    "patched_display_partial": "「<45><42><BD> <FB12> <A5><1E> <91><31><18><2C><3D>\n <2D><FCB6><4B>! <FB0B><54><79><32><5C><70>\n <AA><FA74><A5><9B> <5B><A8><1E> <0E><FBC8><7A>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04dc",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "ba",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<45><42><BD> <FB12> <A5><1E> <91><31><18><2C><3D>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <2D><FCB6><4B>! <FB0B><54><79><32><5C><70>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <AA><FA74><A5><9B> <5B><A8><1E> <0E><FBC8><7A>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 40,
+    "japanese": "「ターゲットは壱番魔晄炉(まこうろ)。\n 魔晄炉前のブリッジに集合だぞ」",
+    "japanese_hex": "DD 5E D0 10 9C 66 41 FE 5B FC 05 FA 69 FA 2B FB A7 DF 7D 53 69 8F E0 3E E7 3F FA 69 FA 2B FB A7 FA 83 7B 04 88 9C 16 75 FC 8A FA 4E 1F 1D DE",
+    "patched_hex": "DD A2 FA 0E 8A E4 34 65 E4 5A FC A5 55 79 3E E7 3F 5A FC A5 55 E4 79 88 E4 FB 86 6E 70 E4 FC 0D FC 8E 8E A8 1E AE DE",
+    "patched_display_partial": "「<A2><FA0E><8A> 1<65> <5A><FCA5><55><79><3E>\n <5A><FCA5><55> <79><88> <FB86><6E><70> <FC0D><FC8E><8E><A8><1E>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04e9",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "ba",
+            3
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<A2><FA0E><8A> 1<65> <5A><FCA5><55><79><3E>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <5A><FCA5><55> <79><88> <FB86><6E><70> <FC0D><FC8E><8E><A8><1E>!」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 41,
+    "japanese": "「元ソルジャー……。\n チッ、信用できねえな」",
+    "japanese_hex": "DD FB D6 5C 8A 16 9E D0 D2 D2 3E E7 3F 60 9C 3D FC 8B FC 8C 25 4D 79 6F 73 DE",
+    "patched_hex": "DD 95 9C E4 FB 5B 94 D2 D2 3E E7 3F FD A0 3D 77 FA B0 13 E4 8D E4 13 31 22 59 DE",
+    "patched_display_partial": "「<95><9C> <FB5B><94>……<3E>\n <FDA0><3D><77><FAB0><13> <8D> <13><31><22><59>」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0510",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ba",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<95><9C> <FB5B><94>……<3E>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": " <FDA0><3D><77><FAB0><13> <8D> <13><31><22><59>」",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "field": "MD1_1.DAT",
+    "discs": [
+      2,
+      3
+    ],
+    "string_id": 42,
+    "japanese": "{BARRET}\n「【キャンセル】ボタン(初期状態では✕)を\n 押しながら【方向キー】を押せば速く走ることができる。\n 遅れずについてこい!」",
+    "japanese_hex": "EB E7 DD D7 4C 9E 98 5A 8A D8 08 5E 98 DF FB 3A FD 29 FB 6D FB 6E 25 41 F9 E0 9B E7 3F FC 72 57 73 0B 87 D7 FA 7D FD 33 4C D0 D8 9B FC 72 5B 01 FB 82 4F FC 4B 8B 53 67 0B 25 4D 8B 3E E7 3F FB 83 8D 19 75 63 6D 65 53 6D AE DE",
+    "patched_hex": "EB E7 DD FC 34 73 64 FC 6D DF FC 28 71 0A FC 5B 6E FB 50 F9 FC 05 8B E7 3F FA 58 56 5C 70 E4 FD CB FB 20 FC 92 FC 53 FD CC 0D E4 FA 58 56 5C E4 FA 66 FA BD E4 DA E4 91 0B 32 E7 3F FD 34 9B 5B 1E E4 FA 85 A8 E4 FB 3D 0B A8 1E AE DE",
+    "patched_display_partial": "{BARRET}\n「<FC34><73><64><FC6D>(<FC28><71><0A><FC5B><6E><FB50>✕<FC05><8B>\n <FA58><56><5C><70> <FDCB><FB20><FC92><FC53><FDCC><0D> <FA58><56><5C> <FA66><FABD> <DA> <91><0B><32>\n <FD34><9B><5B><1E> <FA85><A8> <FB3D><0B><A8><1E>!」",
+    "patched_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0527",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ba",
+            4
+          ]
+        ]
+      }
+    ],
+    "modern_candidates": [],
+    "replace_runs": [
+      {
+        "run": 0,
+        "current": "「<FC34><73><64><FC6D>(<FC28><71><0A><FC5B><6E><FB50>",
+        "text": ""
+      },
+      {
+        "run": 1,
+        "current": "<FC05><8B>",
+        "text": ""
+      },
+      {
+        "run": 2,
+        "current": " <FA58><56><5C><70> <FDCB><FB20><FC92><FC53><FDCC><0D> <FA58><56><5C> <FA66><FABD> <DA> <91><0B><32>",
+        "text": ""
+      },
+      {
+        "run": 3,
+        "current": " <FD34><9B><5B><1E> <FA85><A8> <FB3D><0B><A8><1E>!」",
+        "text": ""
+      }
+    ]
+  }
+]

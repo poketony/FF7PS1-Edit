@@ -1,0 +1,88 @@
+{
+  "source": "원본일본판3디스크필드동일바이트/114번분해캐시.원본은수정하지않음.",
+  "selected_maps": [
+    "NIV_CL.DAT",
+    "NIV_TI1.DAT",
+    "NIV_TI2.DAT",
+    "NVMIN1_1.DAT",
+    "NVMIN1_2.DAT"
+  ],
+  "script_excerpts": {
+    "NIV_TI2.DAT": [
+      "0a0a: uc 01\n0a0c: menu 01\n0a0e: if2 20 00 00 1c 03 04 62\n0a16: if 30 09 02 00 5c\n0a1c: wsize 00 0a 00 0a 00 b5 00 39 00\n0a26: mes 00 13\n0a29: if d0 01 01 09 49\n0a2f: if d0 01 02 0a 43\n0a35: reqsw 09 44\n0a38: wsize 00 0a 00 0a 00 8b 00 19 00\n0a42: mes 00 14\n0a45: smtra 00 00 1d 00 00 00\n0a4c: if d0 1f 01 00 10\n0a52: wsize 00 0a 00 0a 00 db 00 19 00\n0a5c: mes 00 16\n0a5f: skip 17\n0a61: wsize 00 3b 00 14 00 ca 00 19 00\n0a6b: mes 00 15\n0a6e: biton d0 01 02\n0a72: se 00 ea 01 40\n0a77: uc 00",
+      "0b72: set 50 10 01\n0b76: if 50 15 01 00 aa\n0b7c: wsize 00 0a 00 0a 00 b3 00 29 00\n0b86: mes 00 18\n0b89: if2 20 00 00 1c 03 04 95\n0b91: prtyq 02 92\n0b94: if d0 01 00 0a 8c\n0b9a: split 00 00 00 e7 fe 08 ff 40 ec fe 93 fe 70 1e\n0ba9: reqsw 09 24\n0bac: wsize 00 0a 00 0a 00 be 00 29 00\n0bb6: mes 00 19\n0bb9: music 01\n0bbb: nfade 00 00 0c b2 b2 b2 1e 00\n0bc4: wmode 00 01 00\n0bc8: fadew\n0bc9: wsize 00 0a 00 0a 00 05 01 a9 00\n0bd3: mes 00 1a\n0bd6: wsize 00 0a 00 0a 00 10 01 89 00\n0be0: mes 00 1b\n0be3: wsize 00 0a 00 0a 00 14 01 b9 00\n0bed: mes 00 1c\n0bf0: wrest 00\n0bf2: nfade 00 00 0c 00 00 00 1e 00\n0bfb: fadew\n0bfc: nfade 00 00 00 00 00 00 00 00\n0c05: se 00 ea 01 40\n0c0a: wsize 00 40 00 32 00 c0 00 29 00\n0c14: mes 00 1d\n0c17: biton d0 01 00\n0c1b: stitm 00 59 00 01\n0c20: reqew 09 25",
+      "0888: nfade 00 00 0c 80 80 80 1e 00\n0891: fadew\n0892: wmode 01 01 00\n0896: wsize 01 20 00 0a 00 f0 00 99 00\n08a0: mes 01 2a\n08a3: nfade 00 00 0c 00 00 00 1e 00\n08ac: fadew\n08ad: nfade 00 00 00 00 00 00 00 00"
+    ],
+    "NIV_TI1.DAT": [
+      "0801: if 30 19 00 0a 12\n0807: wsize 01 0a 00 0a 00 78 00 29 00\n0811: mes 01 05\n0814: biton 30 19 00\n0818: if 30 19 03 0a 3b\n081e: wsize 01 0a 00 0a 00 bb 00 29 00\n0828: mes 01 06\n082b: reqew 07 c4\n082e: se 00 68 01 40\n0833: wsize 01 39 00 0a 00 bd 00 19 00\n083d: mes 01 07\n0840: stitm 00 04 00 01",
+      "08bc: uc 01\n08be: menu 01\n08c0: tura 07 1e 02\n08c4: wsize 01 96 00 0a 00 e8 00 29 00\n08ce: mes 01 09\n08d1: if 30 1a 04 0a 15\n08d7: wsize 01 0a 00 0a 00 b5 00 29 00\n08e1: mes 01 0a\n08e4: reqew 07 c4\n08e7: biton 30 1a 04\n08eb: uc 00\n08ed: menu 00"
+    ],
+    "NVMIN1_1.DAT": [
+      "08d3: uc 01\n08d5: menu 01\n08d7: tura 07 08 02\n08db: if 30 12 02 09 14\n08e1: wsize 01 78 00 96 00 73 00 19 00\n08eb: mes 01 0f\n08ee: uc 00\n08f0: menu 00\n08f2: skip 8a\n08f4: if 30 13 06 0a 73\n08fa: wsize 01 78 00 96 00 b5 00 29 00\n0904: mes 01 01\n0907: anime 03 01\n090a: animw\n090b: wsize 01 78 00 96 00 bd 00 39 00\n0915: mes 01 03\n0918: reqew 10 c3"
+    ]
+  },
+  "identifications": {
+    "NIV_TI1/6": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0828",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "mant",
+            1
+          ]
+        ]
+      }
+    ],
+    "NIV_TI1/10": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08e1",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "mant2",
+            1
+          ]
+        ]
+      }
+    ],
+    "NVMIN1_1": "mama/girl/boy의개별MES와지도명姉弟를대조.과거선택방문장면.",
+    "NVMIN1_2": "mant/mant3의익명대사.과거남매의정체로확정하지않음."
+  },
+  "piano_conditions": "0x031c비교와prtyq02·상태플래그를직접확인.19~22와25~29를같은시점자동발생으로합치지않음.",
+  "final_heaven_reward": "mes00 1d뒤stitm00 59 00 01.기술습득이아닌오의아이템획득안내.",
+  "official_related_title_sources": [
+    {
+      "url": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/1e6473f5a6210bc7f81a6f41507095e2b939fa5d/",
+      "edition": "FF XIV 7.0 일본 공식 공지",
+      "name": "ファイナルヘヴン",
+      "use": "원작ファイナルヘブン과ブ/ヴ차이가있는명칭대응만참고.다른작품동일기술사건이라고주장안함."
+    },
+    {
+      "url": "https://ff14.game.naver.com/news/notice/view/2603",
+      "edition": "FF XIV 7.0 한국 공식 공지",
+      "name": "파이널 헤븐"
+    },
+    {
+      "url": "https://www.ff14.co.kr/shop/home/detail/141",
+      "edition": "FF XIV 한국 공식 상점 이다 의상 세트",
+      "name": "파이널 헤븐"
+    }
+  ],
+  "idiom_source": {
+    "url": "https://kotobank.jp/word/%E4%B8%80%E6%98%A8%E6%97%A5%E6%9D%A5%E3%81%84-453468",
+    "publisher": "쇼가쿠칸 디지털 다이지센",
+    "use": "おとといおいで가방문자를쫓아내는관용표현임을확인.두번다시오지마로옮김."
+  },
+  "proper_names_not_officially_proven": [
+    "プラチナフィスト 전체 동일 무기 한국어",
+    "ラックアップ 전체 아이템 한국어",
+    "연구 분류명 コピー의 세피로스 카피 전체 공식 한국어"
+  ],
+  "all3_current_read": true,
+  "proposed_glyph_encoding_checked": false,
+  "runtime_checked": false,
+  "no_build_or_execution": true
+}

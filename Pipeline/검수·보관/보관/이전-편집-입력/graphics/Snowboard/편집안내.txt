@@ -1,0 +1,28 @@
+골드 소서 스노보드 PNG 편집
+
+course-a-kr.png, course-b-kr.png, course-c-kr.png는 A·B·C 코스의
+시작 표지다. keep-out-kr.png는 출입 금지 표지다. 각 PNG는 128×64다.
+result-stamps-kr.png는 결과 화면에서 쓰는 도장 13종을 담은 436×192
+이미지다. 전인미답은 두 크기로 들어 있다. Reference에 일본판 PNG가 있다.
+
+PNG는 원래 크기와 팔레트를 유지한다. 섞인 영문 및 숫자와 도장 테두리는
+편집할 때 남겨 둔다. edits.json에 일본어와 한글 문구, 편집할 수 있는
+사각형이 적혀 있다. 영역 좌표는 왼쪽 위 기준 [x, y, 너비, 높이] 순이다.
+
+PNG를 편집한 뒤 Pipeline의 그래픽-반영.cmd를 실행하면 검수된 대사와
+다른 그래픽을 함께 담은 실행판을 만든다. 스노보드만 반영하려면 Pipeline
+폴더에서 다음 명령을 실행한다.
+
+  python run.py rebuild-graphics --graphics-edits graphics/Snowboard/edits.json
+
+원본을 다시 추출해 초기 편집 PNG를 만들 때는 다른 출력 폴더를 지정한다.
+
+  python run.py snowboard-graphics --out Work/Snowboard-PNG-next
+
+대상은 골드 소서판 MINI/TIM2.LZS다. 스노보드 결과 메뉴의 EXIT,
+TRY AGAIN, TOTAL 등은 일본판에도 영문으로 들어 있다. 본편의 첫
+스노보드 구간은 별도의 MINI/TIM.LZS를 읽는다.
+
+외부 자료
+https://github.com/cebix/ff7tools/blob/master/ff7/data.py
+https://github.com/Xeeynamo/ff7-decomp/blob/33ce78c94021b2e1705785347da58a2ca30ba705/src/main/110B8.c#L541-L560

@@ -1,0 +1,403 @@
+{
+  "scope": "기존 동일 표현 정합성 수정4곳. 신규 커버리지0. 원본·파이프라인·패치·진행률 파일은 수정하지 않음.",
+  "changes": [
+    {
+      "batch": 80,
+      "field": "GLDST.DAT",
+      "string_id": 40,
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+      "original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x150e",
+          "window": 2,
+          "preceding_entries": [
+            [
+              "gp",
+              1
+            ]
+          ]
+        }
+      ],
+      "current_unchanged": " 현재 소지한 GP\n {RNUM} GP",
+      "before": " 현재 소지한 GP\n {RNUM} GP",
+      "after": " 현재 보유 GP\n {RNUM} GP",
+      "reason": "88번 GHOTIN_1/15·91번 BIGWHEEL/36과 일본어·바이트가 같은 잔액 표시. 현재 보유 GP로 연결하고 두 줄 앞1칸·{RNUM}·GP를 보존.",
+      "JP_current_hex_refs_controls_unchanged": true
+    },
+    {
+      "batch": 81,
+      "field": "COLOIN1.DAT",
+      "string_id": 34,
+      "japanese": " 現在の持ちGP\n {RNUM} GP",
+      "japanese_hex": "3F FC 34 FD 72 7B FA 70 61 BA C3 E7 3F FE E1 3F BA C3",
+      "original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x1fd9",
+          "window": 3,
+          "preceding_entries": [
+            [
+              "gp",
+              1
+            ]
+          ]
+        }
+      ],
+      "current_unchanged": " 현재 소유 GP\n {RNUM} GP",
+      "before": " 현재 소지한 GP\n {RNUM} GP",
+      "after": " 현재 보유 GP\n {RNUM} GP",
+      "reason": "80번 GLDST/40·88번 GHOTIN_1/15와 일본어·바이트가 같은 잔액 표시. 같은 현재 보유 GP로 연결하고 원래 공백·제어를 보존.",
+      "JP_current_hex_refs_controls_unchanged": true
+    },
+    {
+      "batch": 88,
+      "field": "GHOTIN_1.DAT",
+      "string_id": 12,
+      "japanese": "{YUFFIE}\n「そんな、ゆっくりしててい〜の?\n {CAIT SITH}を追うんじゃないのか?」",
+      "japanese_hex": "EF E7 DD 5D 99 73 3D 93 9D 4F 89 57 65 65 6D D1 7B AF E7 3F F0 9B FC C9 69 99 17 9F 73 6D 7B 4B AF DE",
+      "original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x074c",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "yufi",
+              4
+            ],
+            [
+              "yufi",
+              5
+            ],
+            [
+              "yufi",
+              6
+            ],
+            [
+              "yufi",
+              7
+            ],
+            [
+              "yufi",
+              8
+            ],
+            [
+              "yufi",
+              9
+            ],
+            [
+              "yufi",
+              10
+            ],
+            [
+              "yufi",
+              11
+            ],
+            [
+              "yufi",
+              12
+            ],
+            [
+              "yufi",
+              13
+            ],
+            [
+              "yufi",
+              14
+            ],
+            [
+              "yufi",
+              15
+            ],
+            [
+              "yufi",
+              16
+            ],
+            [
+              "yufi",
+              17
+            ],
+            [
+              "yufi",
+              18
+            ],
+            [
+              "yufi",
+              19
+            ],
+            [
+              "yufi",
+              20
+            ],
+            [
+              "yufi",
+              21
+            ],
+            [
+              "yufi",
+              22
+            ],
+            [
+              "yufi",
+              23
+            ],
+            [
+              "yufi",
+              24
+            ],
+            [
+              "yufi",
+              25
+            ],
+            [
+              "yufi",
+              26
+            ],
+            [
+              "yufi",
+              27
+            ],
+            [
+              "yufi",
+              28
+            ],
+            [
+              "yufi",
+              29
+            ],
+            [
+              "yufi",
+              30
+            ],
+            [
+              "yufi",
+              31
+            ]
+          ]
+        }
+      ],
+      "current_unchanged": "{YUFFIE}\n「그렇게 여유부려도 돼~?\n {CAIT SITH}를 안 쫓을 거야?」",
+      "before": "{YUFFIE}\n「그렇게, 느긋하게 있어도 돼〜?\n {CAIT SITH}를 쫓는 거 아니었어?」",
+      "after": "{YUFFIE}\n「그렇게, 느긋하게 있어도 돼〜?\n {CAIT SITH}를 쫓아야 하잖아?」",
+      "reason": "유피의 놀리듯 재촉하는 말투와 첫 질문의 물결표를 유지. 둘째 문장은80·81·91번과 실제 일본어·바이트가 같아 기존 쫓아야 하잖아?로 연결.",
+      "JP_current_hex_refs_controls_unchanged": true
+    },
+    {
+      "batch": 91,
+      "field": "BIGWHEEL.DAT",
+      "string_id": 33,
+      "japanese": "{YUFFIE}\n「そんな、ゆっくりしてていいのか?\n {CAIT SITH}を追うんじゃないのか?」",
+      "japanese_hex": "EF E7 DD 5D 99 73 3D 93 9D 4F 89 57 65 65 6D 6D 7B 4B AF E7 3F F0 9B FC C9 69 99 17 9F 73 6D 7B 4B AF DE",
+      "original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0b39",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "yufi",
+              5
+            ]
+          ]
+        }
+      ],
+      "current_unchanged": "{YUFFIE}\n「그렇게 여유부려도 돼~?\n {CAIT SITH}를 안 쫓을 거야?」",
+      "before": "{YUFFIE}\n「그렇게, 느긋하게 있어도 돼?\n {CAIT SITH}를 쫓는 거 아니었어?」",
+      "after": "{YUFFIE}\n「그렇게, 느긋하게 있어도 돼?\n {CAIT SITH}를 쫓아야 하잖아?」",
+      "reason": "80번 GLDST/15·GAMES/43,81번 COLOIN1/77과 전체 일본어·바이트가 같아 같은 한국어로 연결.88번 호텔의 첫 질문 장단 차이는 보존하고 동일 둘째 문장도 같게 옮김.",
+      "JP_current_hex_refs_controls_unchanged": true
+    }
+  ],
+  "protected_fields_verified": "모든 제안의 일본어·현재·원문hex·MES/ASK참조·제어와 다른 제안은 그대로.4개 제안의 text/reason만 변경.",
+  "source_snapshots_all3_verified": {
+    "work\\events-extraction-gold-entry-disc1.json": "0c05af71f161060f0d0a225b5f00d6a6d9dd6cb14b2baa030a4778c1875b8b56",
+    "work\\events-extraction-gold-entry-disc2.json": "cef57ab7db052d1c37b243cc4bb4f193c816ce2351e469496c1422be5c962816",
+    "work\\events-extraction-gold-entry-disc3.json": "5cf0f2cab5c988502f3c2ace3ddd010061c5468f505bd6039b470a97e72a3592",
+    "work\\events-extraction-gold-battle-square-disc1.json": "9201912475f7f2bc74d929537c66c84445552060525ca276b2d11907eab8e867",
+    "work\\events-extraction-gold-battle-square-disc2.json": "940d1d563671a23706eb0d9699e5f0926cc0cd45c71bb9e83a8a5f272fe363a9",
+    "work\\events-extraction-gold-battle-square-disc3.json": "c4d8df181e361fed02e8cf43feb0c9439cdf7b62b3a8053eb62d0d35795a3717",
+    "work\\events-extraction-gold-night-disc1.json": "2d23bcfbe107ae0ce845032e0d1afc949366b7a84ccd345d9b2d8a4f39465d83",
+    "work\\events-extraction-gold-night-disc2.json": "5fd70fd4025fb1edded0961d24dd51414ed4cd819133dd24ae0b1c46d4dafa78",
+    "work\\events-extraction-gold-night-disc3.json": "c68cb3241e24dc3f4eb7a7cdca458f96ee590652c65a9c2b98ecedc901e1b0ad"
+  },
+  "GP_full_JP_hex_KO_same_locations": [
+    [
+      80,
+      "GLDST.DAT",
+      40
+    ],
+    [
+      81,
+      "COLOIN1.DAT",
+      34
+    ],
+    [
+      88,
+      "GHOTIN_1.DAT",
+      15
+    ],
+    [
+      91,
+      "BIGWHEEL.DAT",
+      36
+    ]
+  ],
+  "Yuffie_full_JP_hex_KO_same_locations": [
+    [
+      80,
+      "GLDST.DAT",
+      15
+    ],
+    [
+      80,
+      "GAMES.DAT",
+      43
+    ],
+    [
+      81,
+      "COLOIN1.DAT",
+      77
+    ],
+    [
+      91,
+      "BIGWHEEL.DAT",
+      33
+    ]
+  ],
+  "Yuffie88_actual_difference": "첫 질문い〜の 대いいのか와한국어〜는보존. 둘째 문장 JP/hex/Korean만 정확히 연결.",
+  "same_Yuffie_clause_Japanese": " {CAIT SITH}を追うんじゃないのか?」",
+  "same_Yuffie_clause_hex": "3F F0 9B FC C9 69 99 17 9F 73 6D 7B 4B AF DE",
+  "modern_reference_scope": "91번 공식 참고 자료의 유피 말투 및 직원 안내 일부를 다시 읽음. 이번 수정은 원작 동일 문구의 연결이며 새로운 공식판 문장 전재나 엄격 일치 판정을 주장하지 않음.",
+  "width_check": "새 폭 추정은 실행하지 않음. 기존 경계 확인 사항과 사용자 실제 표시 검수는 유지.",
+  "batch80_stats_after": {
+    "edit": 120,
+    "keep": 20,
+    "ask": 9
+  },
+  "progress_audit_not_written": true,
+  "new_field_rows": 0,
+  "no_build_or_runtime": true,
+  "changed_files": [
+    {
+      "path": "outputs\\80-골드-소서의-환대와-캐트시의-점괘.md",
+      "before_sha256": "41a2e93c157cde45189656f1927f4bd8385e50dd7a4635331811f7eea5812423",
+      "after_sha256": "2a7664998c90931c8c486cb5d96d09ea4e681a0b3c1c82ac97cd6fb44ec308f7"
+    },
+    {
+      "path": "outputs\\81-투기장-사건의-증언과-경품표.md",
+      "before_sha256": "871e41da2ac649070e416497d3df799958ebcaf8aada254db8f8f4fbd992685b",
+      "after_sha256": "89be4fa2e4cd2b0a5cb8125fc489e18e3d0144f07fd98ac434e240ea68944fa0"
+    },
+    {
+      "path": "outputs\\88-승강기의-에스트와-고스트-호텔.md",
+      "before_sha256": "1efb2a118843d570491c7e38e7844a4b10b1764afd9b671cd0f7bde580165dd2",
+      "after_sha256": "b7035033426ff4f80ac273722d813661998ed3dfb052f260a1f4a348546913e7"
+    },
+    {
+      "path": "outputs\\91-큰관람차-승강장과-돌아오는-길.md",
+      "before_sha256": "f456877b583083f8e9ac176cde959e0be57c22c0fd24b85a41c262e232825ebf",
+      "after_sha256": "1cc17cd8ad24b09c304f489ab9034037ac57f47b29df0957a46c5ce02295690e"
+    },
+    {
+      "path": "work\\events-batch-80-checks.json",
+      "before_sha256": "4556addca9e81ba9a294168b1ff69dceb64bf89e73580964fb8a8e10394cffa0",
+      "after_sha256": "b92d6f70f6dae7e525beb6a354dce7df8ea07170494592a44c9a76c0b43d8082"
+    },
+    {
+      "path": "work\\events-batch-80-proposals.json",
+      "before_sha256": "5e71308b76e5af6062f234e1ea5301ce469b53f80de9b09010caec80fd50e434",
+      "after_sha256": "646aa7bbc503e8fd656603954b128cc94f4237ee53c1087494d18ce5e4ebc189"
+    },
+    {
+      "path": "work\\events-batch-80-review.md",
+      "before_sha256": "41a2e93c157cde45189656f1927f4bd8385e50dd7a4635331811f7eea5812423",
+      "after_sha256": "2a7664998c90931c8c486cb5d96d09ea4e681a0b3c1c82ac97cd6fb44ec308f7"
+    },
+    {
+      "path": "work\\events-batch-80.txt",
+      "before_sha256": "9126510055951a58b88b6f7e6e71013fec472a706b599f7c45d63260e892e40b",
+      "after_sha256": "dc729fe7536e2cb9b7e2505c0e8140d325160d3ccc9db7e6e5b23ba6d145508e"
+    },
+    {
+      "path": "work\\events-batch-81-proposals.json",
+      "before_sha256": "c719cb9c7aa6809d2b8cf7b776f9352c65b1c27680ccc9f34a35c459d862696e",
+      "after_sha256": "8d207ff0030c99be3951e5cfa91400ae90b012eca61c3b2aab2c4b34b6bb2909"
+    },
+    {
+      "path": "work\\events-batch-81-review.md",
+      "before_sha256": "871e41da2ac649070e416497d3df799958ebcaf8aada254db8f8f4fbd992685b",
+      "after_sha256": "89be4fa2e4cd2b0a5cb8125fc489e18e3d0144f07fd98ac434e240ea68944fa0"
+    },
+    {
+      "path": "work\\events-batch-81.txt",
+      "before_sha256": "57732ef1093fefcd176b0e942791d17748690a155f9a89899a4d25de300f6613",
+      "after_sha256": "be629f4cc15f8c9dcdd7dd47e767542db0847aaf9b249955288501f2ae3401a8"
+    },
+    {
+      "path": "work\\events-batch-88-intro.md",
+      "before_sha256": "dd64dda5f745abe5e7ec7343e279ec3deabfff65a8951f2db9446b030bc7639d",
+      "after_sha256": "a18abe2578ea5c8ef1decadbdd26aad70b2314221f72a686db83edff9e2f2518"
+    },
+    {
+      "path": "work\\events-batch-88-proposals.json",
+      "before_sha256": "4fb15df9c8eacf03ff092979453c6388c9d5770ca4eae19def0a21878272c8f9",
+      "after_sha256": "7f73efdace47594b3f71a8bfe3fbd0f4ee0ed4a3c6d98b48153fe2a6c922937b"
+    },
+    {
+      "path": "work\\events-batch-88-review.md",
+      "before_sha256": "1efb2a118843d570491c7e38e7844a4b10b1764afd9b671cd0f7bde580165dd2",
+      "after_sha256": "b7035033426ff4f80ac273722d813661998ed3dfb052f260a1f4a348546913e7"
+    },
+    {
+      "path": "work\\events-batch-88.txt",
+      "before_sha256": "222cfe78c62f54dbcb376054414f11fee8aa3807eca060b22f7f190581d1c86f",
+      "after_sha256": "7ef98c17912db7d972c62c719d4f206d820ef6cd3fd4ec66a1632723b8cf99eb"
+    },
+    {
+      "path": "work\\events-batch-91-intro.md",
+      "before_sha256": "002dd99b0939be723c04ad23bfc3baa15cb4c738a4544dd4899b5aa498e1e5f7",
+      "after_sha256": "31523d0700ae590c2fb46a3cb305487e9681e5a2d1b8e10c4cdf3b3e264744f4"
+    },
+    {
+      "path": "work\\events-batch-91-proposals.json",
+      "before_sha256": "e2803de222eb7812e8a294a85f5cfa06e985893172e88e4771cf23b3aeb00d23",
+      "after_sha256": "cc348a501d9624e0a1e5ef91313b5fa88a922cc228d4b26100c0d5fbf486213e"
+    },
+    {
+      "path": "work\\events-batch-91-review.md",
+      "before_sha256": "f456877b583083f8e9ac176cde959e0be57c22c0fd24b85a41c262e232825ebf",
+      "after_sha256": "1cc17cd8ad24b09c304f489ab9034037ac57f47b29df0957a46c5ce02295690e"
+    },
+    {
+      "path": "work\\events-batch-91.txt",
+      "before_sha256": "093d277ca8659b261e1451195495c16c1bb4af60f142341017e348897a79c6c4",
+      "after_sha256": "e21ecc9d4bb09b4a02d1b9535d80d8bc6007cf89fb30777e71a5f4a20a18ca95"
+    }
+  ],
+  "progress_updates_for_parent": [
+    {
+      "path": "outputs[79].description",
+      "find": "수정119유지21",
+      "replace": "수정120유지20"
+    },
+    {
+      "path": "gold_entry_review",
+      "find": "119수정21유지",
+      "replace": "120수정20유지"
+    },
+    {
+      "path": "hotel_elevator_review_88.output_sha256",
+      "before_sha256": "1efb2a118843d570491c7e38e7844a4b10b1764afd9b671cd0f7bde580165dd2",
+      "after_sha256": "b7035033426ff4f80ac273722d813661998ed3dfb052f260a1f4a348546913e7",
+      "output": "outputs\\88-승강기의-에스트와-고스트-호텔.md"
+    },
+    {
+      "path": "gondola_platform_review_91.output_sha256",
+      "before_sha256": "f456877b583083f8e9ac176cde959e0be57c22c0fd24b85a41c262e232825ebf",
+      "after_sha256": "1cc17cd8ad24b09c304f489ab9034037ac57f47b29df0957a46c5ce02295690e",
+      "output": "outputs\\91-큰관람차-승강장과-돌아오는-길.md"
+    }
+  ]
+}

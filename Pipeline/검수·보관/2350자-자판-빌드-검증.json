@@ -1,0 +1,2189 @@
+{
+  "published": true,
+  "discs": [
+    {
+      "small_font": {
+        "record_count": 2486,
+        "record_bytes": 17,
+        "version": 2,
+        "header_words": [
+          944977734,
+          2,
+          2486,
+          17,
+          32,
+          0,
+          0,
+          42294
+        ],
+        "records_offset": 32,
+        "sidecar_offset": 0,
+        "sidecar_labels": [],
+        "sidecar_bytes": 0,
+        "used_bytes": 42294,
+        "load_bytes": 43008,
+        "native_slots": 1302,
+        "name_v1_rare_slots": 1180,
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b",
+        "name_v1_renumbered": false,
+        "record_flag_counts": {
+          "0": 2243,
+          "1": 238,
+          "2": 2,
+          "3": 3
+        },
+        "sources": {
+          "copied Emerald": 2221,
+          "native small": 204,
+          "Japanese symbol": 2,
+          "Japanese small": 17,
+          "native symbol alias": 32,
+          "edited PNG": 2,
+          "native fight glyph": 1,
+          "native restored J": 1,
+          "unsupported": 2,
+          "Japanese name symbol": 4
+        },
+        "unsupported_native": [
+          {
+            "id": 1079,
+            "code": "FDC5",
+            "label": "元"
+          },
+          {
+            "id": 1183,
+            "code": "FE5B",
+            "label": "봣"
+          }
+        ],
+        "exception_glyph_ids": [
+          175,
+          677,
+          946
+        ],
+        "native_marker_j_requires_existing_single_patch": true,
+        "reference_shadow_roundtrips": 2350,
+        "raw16_candidate_bytes": 39776,
+        "records_lzss_bytes": 11509,
+        "raw16_lzss_bytes": 14395,
+        "raw_data_sha256": "64fead4d3e1e3b491f0a56e9c148a27a8eba2be6649c5043eea58a517ac9e1eb",
+        "copied_reference_sha256": {
+          "font0_korean.png": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f",
+          "charmap.txt": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
+        }
+      },
+      "small_loader": {
+        "bank_ram": [
+          2149498880,
+          2149541888
+        ],
+        "bank_bytes": 43008,
+        "bios_init_heap_start": 2148136168,
+        "bios_init_heap_size": 1362708,
+        "bios_heap_end": 2149498876,
+        "explicit_bank_start": 2149498880,
+        "native_stack": [
+          2149548032,
+          2149580800
+        ],
+        "loader_hook": 2147619284,
+        "loader_entry": 2147897436,
+        "menu_only_bank": true,
+        "invalidate_menu_returns": [
+          2147634476,
+          2147634552,
+          2147634620,
+          2147634688,
+          2147634744,
+          2147634800
+        ],
+        "loads_during_render": false
+      },
+      "kernel_text_compaction": {
+        "raw_text_saved": 2036,
+        "members": [
+          {
+            "table": "command_help",
+            "member": 9,
+            "before": 478,
+            "after": 448,
+            "saved": 30
+          },
+          {
+            "table": "ability_help",
+            "member": 10,
+            "before": 3008,
+            "after": 2092,
+            "saved": 916
+          },
+          {
+            "table": "item_help",
+            "member": 11,
+            "before": 1576,
+            "after": 1444,
+            "saved": 132
+          },
+          {
+            "table": "weapon_help",
+            "member": 12,
+            "before": 598,
+            "after": 376,
+            "saved": 222
+          },
+          {
+            "table": "armor_help",
+            "member": 13,
+            "before": 218,
+            "after": 212,
+            "saved": 6
+          },
+          {
+            "table": "accessory_help",
+            "member": 14,
+            "before": 562,
+            "after": 512,
+            "saved": 50
+          },
+          {
+            "table": "command",
+            "member": 17,
+            "before": 198,
+            "after": 180,
+            "saved": 18
+          },
+          {
+            "table": "ability",
+            "member": 18,
+            "before": 2040,
+            "after": 1680,
+            "saved": 360
+          },
+          {
+            "table": "item",
+            "member": 19,
+            "before": 1102,
+            "after": 1032,
+            "saved": 70
+          },
+          {
+            "table": "weapon",
+            "member": 20,
+            "before": 1280,
+            "after": 1216,
+            "saved": 64
+          },
+          {
+            "table": "armor",
+            "member": 21,
+            "before": 362,
+            "after": 356,
+            "saved": 6
+          },
+          {
+            "table": "accessory",
+            "member": 22,
+            "before": 322,
+            "after": 308,
+            "saved": 14
+          },
+          {
+            "table": "materia",
+            "member": 23,
+            "before": 712,
+            "after": 644,
+            "saved": 68
+          },
+          {
+            "table": "key_item",
+            "member": 24,
+            "before": 556,
+            "after": 476,
+            "saved": 80
+          }
+        ],
+        "incomplete_members_preserved": [
+          "key_item_help"
+        ],
+        "all_tables_raw_text_identical": true,
+        "command_F9_added": false,
+        "new_F9_blocks": "description members9..16 only",
+        "encoded_allocation_preserved": 20312
+      },
+      "money_layout": {
+        "label_y": 180,
+        "amount_y": 188,
+        "time_y": 172,
+        "native_number_cells": 10,
+        "native_unsigned_value_preserved": true,
+        "fully_open_window": [
+          278,
+          164,
+          86,
+          36
+        ],
+        "native_display_width": 368,
+        "location_window_top": 200,
+        "frame_and_all_x_unchanged": true,
+        "party_limit_bar_geometry_unchanged": true,
+        "patch_sites": [
+          2147632316,
+          2147632288
+        ]
+      },
+      "battle_command_calls": {
+        "asset": "BATTLE.X",
+        "changed_calls": [
+          2148390848,
+          2148390892,
+          2148414404,
+          2148416988,
+          2148414228
+        ],
+        "current_small_command_calls": [
+          2148390848,
+          2148390892,
+          2148414404,
+          2148416988
+        ],
+        "special_native_limit_getter": 2148414228,
+        "rainbow_loop_unchanged": true,
+        "file_size_preserved": true,
+        "original_large_command_consumers_preserved": true
+      },
+      "disc": 1,
+      "save_name_bytes": 10,
+      "party_name_cells": 5,
+      "chocobo_name_bytes": 6,
+      "chocobo_name_cells": 3,
+      "keyboard_hangul": 1170,
+      "display_hangul": 2350,
+      "display_only_rare_hangul": 1180,
+      "hangul_pages": 13,
+      "latin_page": 14,
+      "original_name_symbols": {
+        "!": "AE",
+        "?": "AF",
+        "・": "CE",
+        "*": "FDCA",
+        "〜": "D1",
+        "…": "D2",
+        "%": "D3",
+        "/": "D4",
+        ":": "D5",
+        "&": "D6",
+        "【": "FDCB",
+        "】": "FDCC",
+        "♥": "FDCD",
+        "→": "FD40",
+        "α": "FD6E",
+        "β": "FDC7",
+        "(": "DF",
+        ")": "FC05",
+        "XIII": "E6"
+      },
+      "existing_expanded_symbols": [
+        "、",
+        "。",
+        "ー",
+        "．"
+      ],
+      "latin_keys": 58,
+      "latin_selectable_cells": 70,
+      "latin_space_cells": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "keyboard_y_shift": -2,
+      "order": "Hangul Unicode dictionary order",
+      "first_page": "가각간갇갈감갑값갓갔강갖같갚갛개객갸거걱건걷걸검겁것겉게겐겟겠겨격겪견결겸겹겼경곁계고곡곤곧골곰곱곳공과곽관괄광괘괜괴굉교구국군굳굴굼굿궁궂권궤귀귄귓규그극근글긁금급긋기긴길김깁깊",
+      "protected_prompt_slots": [],
+      "runtime": {
+        "header": 2147890916,
+        "ordinals": 2147890980,
+        "records": 2147891108,
+        "tile72": 2147893476,
+        "draw": 2147893604,
+        "lookup": 2147895420,
+        "collect": 2147895600,
+        "rebuild_blob": 2147896304,
+        "preload_cd": 2147896484,
+        "address": 2147890916,
+        "bytes": 9184,
+        "draw_bytes": 1816,
+        "small_mode": true,
+        "record_bytes": 37,
+        "record_width_offset": 36,
+        "cache_slots": 64,
+        "tile_x": 832,
+        "tile_y": 388,
+        "preview_range": 2147896944,
+        "preview_place_range": 2147896960,
+        "static_menu_ordinals": [
+          1021,
+          1105
+        ],
+        "preload_stack_bytes": 6848,
+        "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
+        "small_ready": 2147890940,
+        "small_load_menu": 2147897024,
+        "small_invalidate": 2147897000,
+        "small_invalidate_return": 2147897004,
+        "small_loader_complete": 2147897436,
+        "small_draw": 2147897492,
+        "small_code_bytes": 1428,
+        "small_fallback_count": 50,
+        "native_limit_getter": 2147898920,
+        "native_limit_label": 2147898936,
+        "equipment_mixed": 2147898944,
+        "custom_button_draw": 2147899012,
+        "preload_guard": 2147899044,
+        "field_entry": 2147899348,
+        "world_entry": 2147899380,
+        "menu_entry": 2147899412,
+        "name_entry": 2147899444,
+        "battle_entry": 2147899476,
+        "world_named_copy": 2147899520,
+        "world_party_copy": 2147899508,
+        "mode_bytes": 796,
+        "save_reset": 2147899840,
+        "save_header_loaded": 2147899880,
+        "save_slot_written": 2147899896,
+        "save_exit": 2147900052,
+        "kernel_member": 9,
+        "kernel_text_bytes": 23744,
+        "kernel_text_capacity": 24044,
+        "kernel_encoded_bytes": 22741,
+        "kernel_source_bytes": 20312,
+        "kernel_capacity_bytes": 24576,
+        "kernel_file_bytes": 22741,
+        "recompressed_members": [],
+        "compacted_members": [],
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
+      },
+      "renderer": {
+        "renderer_bytes": 1816,
+        "entries": {
+          "measure": 2147893604,
+          "menu": 2147893672,
+          "dialog": 2147893848,
+          "find": 2147894276,
+          "draw": 2147894484,
+          "packet_room": 2147894860
+        },
+        "scratch_vram_words": [
+          832,
+          388,
+          3,
+          12
+        ],
+        "primitive_buffer_bytes": 12288,
+        "chocobo_primitive_buffer_bytes": 4096,
+        "save_primitive_buffer_bytes": 20480,
+        "game_state_address": 2148121520,
+        "disc_reads": false
+      },
+      "mode_hooks": {
+        "hooks": [
+          {
+            "site": 2147555584,
+            "entry": 2147899348,
+            "mode": "field_entry"
+          },
+          {
+            "site": 2147554296,
+            "entry": 2147899380,
+            "mode": "world_entry"
+          },
+          {
+            "site": 2147554344,
+            "entry": 2147899380,
+            "mode": "world_entry"
+          },
+          {
+            "site": 2147567204,
+            "entry": 2147899476,
+            "mode": "battle_entry"
+          },
+          {
+            "site": 2147633956,
+            "entry": 2147899412,
+            "mode": "menu_entry"
+          },
+          {
+            "site": 2147634532,
+            "entry": 2147899444,
+            "mode": "name_entry"
+          }
+        ],
+        "read_chain": 2147699340,
+        "resident_guard": 2147899044,
+        "loads_during_render": false
+      },
+      "name_loader": {
+        "table_address": 2147782144,
+        "original": [
+          54101,
+          51200
+        ],
+        "revised": [
+          317741,
+          114688
+        ],
+        "loader": 2147619236
+      },
+      "save_preview": {
+        "save_header_names": 2149464272,
+        "header_count": 15,
+        "header_stride": 84,
+        "preview_pool_bytes": 20480,
+        "name_renderer": 2147897492,
+        "save_file_layout_changed": false
+      },
+      "world_names": {
+        "code_bytes": 163984,
+        "bss_bytes": 320596,
+        "file_bytes": 66430,
+        "compressed_bytes": 63649,
+        "resident_named_copy": 2147899520,
+        "resident_party_copy": 2147899508,
+        "sha256": "749e78ee0fef524fbcad4dfac194cc1655a5e096a397c0a9b2dc0baacce539d2"
+      },
+      "resource": {
+        "bank_lba": 317797,
+        "bank_sectors": 10,
+        "menu_lba": 317741,
+        "menu_bytes": 114688,
+        "small_bank_lba": 317807,
+        "small_bank_sectors": 21,
+        "track_sectors": 87,
+        "track_sha256": "6059d9e3da0929f8a6de4beb274b94409120029bcd833bd66c81b00e76cccb23",
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
+      },
+      "kernel_sha256": "9eeab28c3ae988fff360ea656778b6cd67b68a35d02af52c4b3b77c98c3982c4",
+      "menu_catalog": [
+        {
+          "asset": "ROOT",
+          "slots": 20,
+          "editable_rows": 18,
+          "kernel_ui_calls": {
+            "asset": "ROOT",
+            "large_calls": [],
+            "small_calls": [
+              2147625136,
+              2147625172
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "ROOT",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "CNFGMENU.MNU",
+          "slots": 50,
+          "editable_rows": 41,
+          "kernel_ui_calls": {
+            "asset": "CNFGMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "CNFGMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "ITEMMENU.MNU",
+          "slots": 11,
+          "editable_rows": 11,
+          "kernel_ui_calls": {
+            "asset": "ITEMMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "ITEMMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "STATMENU.MNU",
+          "slots": 24,
+          "editable_rows": 24,
+          "kernel_ui_calls": {
+            "asset": "STATMENU.MNU",
+            "large_calls": [],
+            "small_calls": [
+              4472
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "STATMENU.MNU",
+            "changed_calls": [
+              2149389060
+            ],
+            "current_small_command_calls": [
+              2149389060
+            ],
+            "special_native_limit_getter": null,
+            "rainbow_loop_unchanged": false,
+            "file_size_preserved": true,
+            "original_large_command_consumers_preserved": true
+          }
+        },
+        {
+          "asset": "MGICMENU.MNU",
+          "slots": 12,
+          "editable_rows": 12,
+          "kernel_ui_calls": {
+            "asset": "MGICMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "MGICMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "LIMTMENU.MNU",
+          "slots": 7,
+          "editable_rows": 7,
+          "kernel_ui_calls": {
+            "asset": "LIMTMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "LIMTMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "slots": 66,
+          "editable_rows": 57,
+          "kernel_ui_calls": {
+            "asset": "SHOPMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "SHOPMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "slots": 54,
+          "editable_rows": 42,
+          "kernel_ui_calls": {
+            "asset": "EQIPMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "EQIPMENU.MNU",
+            "changed_calls": [
+              2149396124
+            ],
+            "current_small_command_calls": [
+              2149396124
+            ],
+            "special_native_limit_getter": null,
+            "rainbow_loop_unchanged": false,
+            "file_size_preserved": true,
+            "original_large_command_consumers_preserved": true
+          }
+        },
+        {
+          "asset": "FORMMENU.MNU",
+          "slots": 8,
+          "editable_rows": 8,
+          "kernel_ui_calls": {
+            "asset": "FORMMENU.MNU",
+            "large_calls": [],
+            "small_calls": [
+              2112
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "FORMMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "NAMEMENU.MNU",
+          "slots": 4,
+          "editable_rows": 4,
+          "kernel_ui_calls": {
+            "asset": "NAMEMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "NAMEMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "SAVEMENU.MNU",
+          "slots": 54,
+          "editable_rows": 34,
+          "kernel_ui_calls": {
+            "asset": "SAVEMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "SAVEMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "BGINMENU.MNU",
+          "slots": 1,
+          "editable_rows": 1,
+          "kernel_ui_calls": {
+            "asset": "BGINMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "BGINMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "CHNGMENU.MNU",
+          "slots": 1,
+          "editable_rows": 1,
+          "kernel_ui_calls": {
+            "asset": "CHNGMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "CHNGMENU.MNU",
+            "changed_calls": []
+          }
+        }
+      ]
+    },
+    {
+      "small_font": {
+        "record_count": 2486,
+        "record_bytes": 17,
+        "version": 2,
+        "header_words": [
+          944977734,
+          2,
+          2486,
+          17,
+          32,
+          0,
+          0,
+          42294
+        ],
+        "records_offset": 32,
+        "sidecar_offset": 0,
+        "sidecar_labels": [],
+        "sidecar_bytes": 0,
+        "used_bytes": 42294,
+        "load_bytes": 43008,
+        "native_slots": 1302,
+        "name_v1_rare_slots": 1180,
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b",
+        "name_v1_renumbered": false,
+        "record_flag_counts": {
+          "0": 2243,
+          "1": 238,
+          "2": 2,
+          "3": 3
+        },
+        "sources": {
+          "copied Emerald": 2221,
+          "native small": 204,
+          "Japanese symbol": 2,
+          "Japanese small": 17,
+          "native symbol alias": 32,
+          "edited PNG": 2,
+          "native fight glyph": 1,
+          "native restored J": 1,
+          "unsupported": 2,
+          "Japanese name symbol": 4
+        },
+        "unsupported_native": [
+          {
+            "id": 1079,
+            "code": "FDC5",
+            "label": "元"
+          },
+          {
+            "id": 1183,
+            "code": "FE5B",
+            "label": "봣"
+          }
+        ],
+        "exception_glyph_ids": [
+          175,
+          677,
+          946
+        ],
+        "native_marker_j_requires_existing_single_patch": true,
+        "reference_shadow_roundtrips": 2350,
+        "raw16_candidate_bytes": 39776,
+        "records_lzss_bytes": 11509,
+        "raw16_lzss_bytes": 14395,
+        "raw_data_sha256": "64fead4d3e1e3b491f0a56e9c148a27a8eba2be6649c5043eea58a517ac9e1eb",
+        "copied_reference_sha256": {
+          "font0_korean.png": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f",
+          "charmap.txt": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
+        }
+      },
+      "small_loader": {
+        "bank_ram": [
+          2149498880,
+          2149541888
+        ],
+        "bank_bytes": 43008,
+        "bios_init_heap_start": 2148136168,
+        "bios_init_heap_size": 1362708,
+        "bios_heap_end": 2149498876,
+        "explicit_bank_start": 2149498880,
+        "native_stack": [
+          2149548032,
+          2149580800
+        ],
+        "loader_hook": 2147619284,
+        "loader_entry": 2147897436,
+        "menu_only_bank": true,
+        "invalidate_menu_returns": [
+          2147634476,
+          2147634552,
+          2147634620,
+          2147634688,
+          2147634744,
+          2147634800
+        ],
+        "loads_during_render": false
+      },
+      "kernel_text_compaction": {
+        "raw_text_saved": 2036,
+        "members": [
+          {
+            "table": "command_help",
+            "member": 9,
+            "before": 478,
+            "after": 448,
+            "saved": 30
+          },
+          {
+            "table": "ability_help",
+            "member": 10,
+            "before": 3008,
+            "after": 2092,
+            "saved": 916
+          },
+          {
+            "table": "item_help",
+            "member": 11,
+            "before": 1576,
+            "after": 1444,
+            "saved": 132
+          },
+          {
+            "table": "weapon_help",
+            "member": 12,
+            "before": 598,
+            "after": 376,
+            "saved": 222
+          },
+          {
+            "table": "armor_help",
+            "member": 13,
+            "before": 218,
+            "after": 212,
+            "saved": 6
+          },
+          {
+            "table": "accessory_help",
+            "member": 14,
+            "before": 562,
+            "after": 512,
+            "saved": 50
+          },
+          {
+            "table": "command",
+            "member": 17,
+            "before": 198,
+            "after": 180,
+            "saved": 18
+          },
+          {
+            "table": "ability",
+            "member": 18,
+            "before": 2040,
+            "after": 1680,
+            "saved": 360
+          },
+          {
+            "table": "item",
+            "member": 19,
+            "before": 1102,
+            "after": 1032,
+            "saved": 70
+          },
+          {
+            "table": "weapon",
+            "member": 20,
+            "before": 1280,
+            "after": 1216,
+            "saved": 64
+          },
+          {
+            "table": "armor",
+            "member": 21,
+            "before": 362,
+            "after": 356,
+            "saved": 6
+          },
+          {
+            "table": "accessory",
+            "member": 22,
+            "before": 322,
+            "after": 308,
+            "saved": 14
+          },
+          {
+            "table": "materia",
+            "member": 23,
+            "before": 712,
+            "after": 644,
+            "saved": 68
+          },
+          {
+            "table": "key_item",
+            "member": 24,
+            "before": 556,
+            "after": 476,
+            "saved": 80
+          }
+        ],
+        "incomplete_members_preserved": [
+          "key_item_help"
+        ],
+        "all_tables_raw_text_identical": true,
+        "command_F9_added": false,
+        "new_F9_blocks": "description members9..16 only",
+        "encoded_allocation_preserved": 20312
+      },
+      "money_layout": {
+        "label_y": 180,
+        "amount_y": 188,
+        "time_y": 172,
+        "native_number_cells": 10,
+        "native_unsigned_value_preserved": true,
+        "fully_open_window": [
+          278,
+          164,
+          86,
+          36
+        ],
+        "native_display_width": 368,
+        "location_window_top": 200,
+        "frame_and_all_x_unchanged": true,
+        "party_limit_bar_geometry_unchanged": true,
+        "patch_sites": [
+          2147632316,
+          2147632288
+        ]
+      },
+      "battle_command_calls": {
+        "asset": "BATTLE.X",
+        "changed_calls": [
+          2148390848,
+          2148390892,
+          2148414404,
+          2148416988,
+          2148414228
+        ],
+        "current_small_command_calls": [
+          2148390848,
+          2148390892,
+          2148414404,
+          2148416988
+        ],
+        "special_native_limit_getter": 2148414228,
+        "rainbow_loop_unchanged": true,
+        "file_size_preserved": true,
+        "original_large_command_consumers_preserved": true
+      },
+      "disc": 2,
+      "save_name_bytes": 10,
+      "party_name_cells": 5,
+      "chocobo_name_bytes": 6,
+      "chocobo_name_cells": 3,
+      "keyboard_hangul": 1170,
+      "display_hangul": 2350,
+      "display_only_rare_hangul": 1180,
+      "hangul_pages": 13,
+      "latin_page": 14,
+      "original_name_symbols": {
+        "!": "AE",
+        "?": "AF",
+        "・": "CE",
+        "*": "FDCA",
+        "〜": "D1",
+        "…": "D2",
+        "%": "D3",
+        "/": "D4",
+        ":": "D5",
+        "&": "D6",
+        "【": "FDCB",
+        "】": "FDCC",
+        "♥": "FDCD",
+        "→": "FD40",
+        "α": "FD6E",
+        "β": "FDC7",
+        "(": "DF",
+        ")": "FC05",
+        "XIII": "E6"
+      },
+      "existing_expanded_symbols": [
+        "、",
+        "。",
+        "ー",
+        "．"
+      ],
+      "latin_keys": 58,
+      "latin_selectable_cells": 70,
+      "latin_space_cells": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "keyboard_y_shift": -2,
+      "order": "Hangul Unicode dictionary order",
+      "first_page": "가각간갇갈감갑값갓갔강갖같갚갛개객갸거걱건걷걸검겁것겉게겐겟겠겨격겪견결겸겹겼경곁계고곡곤곧골곰곱곳공과곽관괄광괘괜괴굉교구국군굳굴굼굿궁궂권궤귀귄귓규그극근글긁금급긋기긴길김깁깊",
+      "protected_prompt_slots": [],
+      "runtime": {
+        "header": 2147890916,
+        "ordinals": 2147890980,
+        "records": 2147891108,
+        "tile72": 2147893476,
+        "draw": 2147893604,
+        "lookup": 2147895420,
+        "collect": 2147895600,
+        "rebuild_blob": 2147896304,
+        "preload_cd": 2147896484,
+        "address": 2147890916,
+        "bytes": 9184,
+        "draw_bytes": 1816,
+        "small_mode": true,
+        "record_bytes": 37,
+        "record_width_offset": 36,
+        "cache_slots": 64,
+        "tile_x": 832,
+        "tile_y": 388,
+        "preview_range": 2147896944,
+        "preview_place_range": 2147896960,
+        "static_menu_ordinals": [
+          1021,
+          1105
+        ],
+        "preload_stack_bytes": 6848,
+        "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
+        "small_ready": 2147890940,
+        "small_load_menu": 2147897024,
+        "small_invalidate": 2147897000,
+        "small_invalidate_return": 2147897004,
+        "small_loader_complete": 2147897436,
+        "small_draw": 2147897492,
+        "small_code_bytes": 1428,
+        "small_fallback_count": 50,
+        "native_limit_getter": 2147898920,
+        "native_limit_label": 2147898936,
+        "equipment_mixed": 2147898944,
+        "custom_button_draw": 2147899012,
+        "preload_guard": 2147899044,
+        "field_entry": 2147899348,
+        "world_entry": 2147899380,
+        "menu_entry": 2147899412,
+        "name_entry": 2147899444,
+        "battle_entry": 2147899476,
+        "world_named_copy": 2147899520,
+        "world_party_copy": 2147899508,
+        "mode_bytes": 796,
+        "save_reset": 2147899840,
+        "save_header_loaded": 2147899880,
+        "save_slot_written": 2147899896,
+        "save_exit": 2147900052,
+        "kernel_member": 9,
+        "kernel_text_bytes": 23744,
+        "kernel_text_capacity": 24044,
+        "kernel_encoded_bytes": 22741,
+        "kernel_source_bytes": 20312,
+        "kernel_capacity_bytes": 24576,
+        "kernel_file_bytes": 22741,
+        "recompressed_members": [],
+        "compacted_members": [],
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
+      },
+      "renderer": {
+        "renderer_bytes": 1816,
+        "entries": {
+          "measure": 2147893604,
+          "menu": 2147893672,
+          "dialog": 2147893848,
+          "find": 2147894276,
+          "draw": 2147894484,
+          "packet_room": 2147894860
+        },
+        "scratch_vram_words": [
+          832,
+          388,
+          3,
+          12
+        ],
+        "primitive_buffer_bytes": 12288,
+        "chocobo_primitive_buffer_bytes": 4096,
+        "save_primitive_buffer_bytes": 20480,
+        "game_state_address": 2148121520,
+        "disc_reads": false
+      },
+      "mode_hooks": {
+        "hooks": [
+          {
+            "site": 2147555584,
+            "entry": 2147899348,
+            "mode": "field_entry"
+          },
+          {
+            "site": 2147554296,
+            "entry": 2147899380,
+            "mode": "world_entry"
+          },
+          {
+            "site": 2147554344,
+            "entry": 2147899380,
+            "mode": "world_entry"
+          },
+          {
+            "site": 2147567204,
+            "entry": 2147899476,
+            "mode": "battle_entry"
+          },
+          {
+            "site": 2147633956,
+            "entry": 2147899412,
+            "mode": "menu_entry"
+          },
+          {
+            "site": 2147634532,
+            "entry": 2147899444,
+            "mode": "name_entry"
+          }
+        ],
+        "read_chain": 2147699340,
+        "resident_guard": 2147899044,
+        "loads_during_render": false
+      },
+      "name_loader": {
+        "table_address": 2147782144,
+        "original": [
+          54101,
+          51200
+        ],
+        "revised": [
+          317741,
+          114688
+        ],
+        "loader": 2147619236
+      },
+      "save_preview": {
+        "save_header_names": 2149464272,
+        "header_count": 15,
+        "header_stride": 84,
+        "preview_pool_bytes": 20480,
+        "name_renderer": 2147897492,
+        "save_file_layout_changed": false
+      },
+      "world_names": {
+        "code_bytes": 163984,
+        "bss_bytes": 320596,
+        "file_bytes": 66430,
+        "compressed_bytes": 63649,
+        "resident_named_copy": 2147899520,
+        "resident_party_copy": 2147899508,
+        "sha256": "749e78ee0fef524fbcad4dfac194cc1655a5e096a397c0a9b2dc0baacce539d2"
+      },
+      "resource": {
+        "bank_lba": 317797,
+        "bank_sectors": 10,
+        "menu_lba": 317741,
+        "menu_bytes": 114688,
+        "small_bank_lba": 317807,
+        "small_bank_sectors": 21,
+        "track_sectors": 87,
+        "track_sha256": "6059d9e3da0929f8a6de4beb274b94409120029bcd833bd66c81b00e76cccb23",
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
+      },
+      "kernel_sha256": "9eeab28c3ae988fff360ea656778b6cd67b68a35d02af52c4b3b77c98c3982c4",
+      "menu_catalog": [
+        {
+          "asset": "ROOT",
+          "slots": 20,
+          "editable_rows": 18,
+          "kernel_ui_calls": {
+            "asset": "ROOT",
+            "large_calls": [],
+            "small_calls": [
+              2147625136,
+              2147625172
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "ROOT",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "CNFGMENU.MNU",
+          "slots": 50,
+          "editable_rows": 41,
+          "kernel_ui_calls": {
+            "asset": "CNFGMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "CNFGMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "ITEMMENU.MNU",
+          "slots": 11,
+          "editable_rows": 11,
+          "kernel_ui_calls": {
+            "asset": "ITEMMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "ITEMMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "STATMENU.MNU",
+          "slots": 24,
+          "editable_rows": 24,
+          "kernel_ui_calls": {
+            "asset": "STATMENU.MNU",
+            "large_calls": [],
+            "small_calls": [
+              4472
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "STATMENU.MNU",
+            "changed_calls": [
+              2149389060
+            ],
+            "current_small_command_calls": [
+              2149389060
+            ],
+            "special_native_limit_getter": null,
+            "rainbow_loop_unchanged": false,
+            "file_size_preserved": true,
+            "original_large_command_consumers_preserved": true
+          }
+        },
+        {
+          "asset": "MGICMENU.MNU",
+          "slots": 12,
+          "editable_rows": 12,
+          "kernel_ui_calls": {
+            "asset": "MGICMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "MGICMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "LIMTMENU.MNU",
+          "slots": 7,
+          "editable_rows": 7,
+          "kernel_ui_calls": {
+            "asset": "LIMTMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "LIMTMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "slots": 66,
+          "editable_rows": 57,
+          "kernel_ui_calls": {
+            "asset": "SHOPMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "SHOPMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "slots": 54,
+          "editable_rows": 42,
+          "kernel_ui_calls": {
+            "asset": "EQIPMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "EQIPMENU.MNU",
+            "changed_calls": [
+              2149396124
+            ],
+            "current_small_command_calls": [
+              2149396124
+            ],
+            "special_native_limit_getter": null,
+            "rainbow_loop_unchanged": false,
+            "file_size_preserved": true,
+            "original_large_command_consumers_preserved": true
+          }
+        },
+        {
+          "asset": "FORMMENU.MNU",
+          "slots": 8,
+          "editable_rows": 8,
+          "kernel_ui_calls": {
+            "asset": "FORMMENU.MNU",
+            "large_calls": [],
+            "small_calls": [
+              2112
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "FORMMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "NAMEMENU.MNU",
+          "slots": 4,
+          "editable_rows": 4,
+          "kernel_ui_calls": {
+            "asset": "NAMEMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "NAMEMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "SAVEMENU.MNU",
+          "slots": 54,
+          "editable_rows": 34,
+          "kernel_ui_calls": {
+            "asset": "SAVEMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "SAVEMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "BGINMENU.MNU",
+          "slots": 1,
+          "editable_rows": 1,
+          "kernel_ui_calls": {
+            "asset": "BGINMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "BGINMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "CHNGMENU.MNU",
+          "slots": 1,
+          "editable_rows": 1,
+          "kernel_ui_calls": {
+            "asset": "CHNGMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "CHNGMENU.MNU",
+            "changed_calls": []
+          }
+        }
+      ]
+    },
+    {
+      "small_font": {
+        "record_count": 2486,
+        "record_bytes": 17,
+        "version": 2,
+        "header_words": [
+          944977734,
+          2,
+          2486,
+          17,
+          32,
+          0,
+          0,
+          42294
+        ],
+        "records_offset": 32,
+        "sidecar_offset": 0,
+        "sidecar_labels": [],
+        "sidecar_bytes": 0,
+        "used_bytes": 42294,
+        "load_bytes": 43008,
+        "native_slots": 1302,
+        "name_v1_rare_slots": 1180,
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b",
+        "name_v1_renumbered": false,
+        "record_flag_counts": {
+          "0": 2243,
+          "1": 238,
+          "2": 2,
+          "3": 3
+        },
+        "sources": {
+          "copied Emerald": 2221,
+          "native small": 204,
+          "Japanese symbol": 2,
+          "Japanese small": 17,
+          "native symbol alias": 32,
+          "edited PNG": 2,
+          "native fight glyph": 1,
+          "native restored J": 1,
+          "unsupported": 2,
+          "Japanese name symbol": 4
+        },
+        "unsupported_native": [
+          {
+            "id": 1079,
+            "code": "FDC5",
+            "label": "元"
+          },
+          {
+            "id": 1183,
+            "code": "FE5B",
+            "label": "봣"
+          }
+        ],
+        "exception_glyph_ids": [
+          175,
+          677,
+          946
+        ],
+        "native_marker_j_requires_existing_single_patch": true,
+        "reference_shadow_roundtrips": 2350,
+        "raw16_candidate_bytes": 39776,
+        "records_lzss_bytes": 11509,
+        "raw16_lzss_bytes": 14395,
+        "raw_data_sha256": "64fead4d3e1e3b491f0a56e9c148a27a8eba2be6649c5043eea58a517ac9e1eb",
+        "copied_reference_sha256": {
+          "font0_korean.png": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f",
+          "charmap.txt": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
+        }
+      },
+      "small_loader": {
+        "bank_ram": [
+          2149498880,
+          2149541888
+        ],
+        "bank_bytes": 43008,
+        "bios_init_heap_start": 2148136168,
+        "bios_init_heap_size": 1362708,
+        "bios_heap_end": 2149498876,
+        "explicit_bank_start": 2149498880,
+        "native_stack": [
+          2149548032,
+          2149580800
+        ],
+        "loader_hook": 2147619284,
+        "loader_entry": 2147897436,
+        "menu_only_bank": true,
+        "invalidate_menu_returns": [
+          2147634476,
+          2147634552,
+          2147634620,
+          2147634688,
+          2147634744,
+          2147634800
+        ],
+        "loads_during_render": false
+      },
+      "kernel_text_compaction": {
+        "raw_text_saved": 2036,
+        "members": [
+          {
+            "table": "command_help",
+            "member": 9,
+            "before": 478,
+            "after": 448,
+            "saved": 30
+          },
+          {
+            "table": "ability_help",
+            "member": 10,
+            "before": 3008,
+            "after": 2092,
+            "saved": 916
+          },
+          {
+            "table": "item_help",
+            "member": 11,
+            "before": 1576,
+            "after": 1444,
+            "saved": 132
+          },
+          {
+            "table": "weapon_help",
+            "member": 12,
+            "before": 598,
+            "after": 376,
+            "saved": 222
+          },
+          {
+            "table": "armor_help",
+            "member": 13,
+            "before": 218,
+            "after": 212,
+            "saved": 6
+          },
+          {
+            "table": "accessory_help",
+            "member": 14,
+            "before": 562,
+            "after": 512,
+            "saved": 50
+          },
+          {
+            "table": "command",
+            "member": 17,
+            "before": 198,
+            "after": 180,
+            "saved": 18
+          },
+          {
+            "table": "ability",
+            "member": 18,
+            "before": 2040,
+            "after": 1680,
+            "saved": 360
+          },
+          {
+            "table": "item",
+            "member": 19,
+            "before": 1102,
+            "after": 1032,
+            "saved": 70
+          },
+          {
+            "table": "weapon",
+            "member": 20,
+            "before": 1280,
+            "after": 1216,
+            "saved": 64
+          },
+          {
+            "table": "armor",
+            "member": 21,
+            "before": 362,
+            "after": 356,
+            "saved": 6
+          },
+          {
+            "table": "accessory",
+            "member": 22,
+            "before": 322,
+            "after": 308,
+            "saved": 14
+          },
+          {
+            "table": "materia",
+            "member": 23,
+            "before": 712,
+            "after": 644,
+            "saved": 68
+          },
+          {
+            "table": "key_item",
+            "member": 24,
+            "before": 556,
+            "after": 476,
+            "saved": 80
+          }
+        ],
+        "incomplete_members_preserved": [
+          "key_item_help"
+        ],
+        "all_tables_raw_text_identical": true,
+        "command_F9_added": false,
+        "new_F9_blocks": "description members9..16 only",
+        "encoded_allocation_preserved": 20312
+      },
+      "money_layout": {
+        "label_y": 180,
+        "amount_y": 188,
+        "time_y": 172,
+        "native_number_cells": 10,
+        "native_unsigned_value_preserved": true,
+        "fully_open_window": [
+          278,
+          164,
+          86,
+          36
+        ],
+        "native_display_width": 368,
+        "location_window_top": 200,
+        "frame_and_all_x_unchanged": true,
+        "party_limit_bar_geometry_unchanged": true,
+        "patch_sites": [
+          2147632316,
+          2147632288
+        ]
+      },
+      "battle_command_calls": {
+        "asset": "BATTLE.X",
+        "changed_calls": [
+          2148390848,
+          2148390892,
+          2148414404,
+          2148416988,
+          2148414228
+        ],
+        "current_small_command_calls": [
+          2148390848,
+          2148390892,
+          2148414404,
+          2148416988
+        ],
+        "special_native_limit_getter": 2148414228,
+        "rainbow_loop_unchanged": true,
+        "file_size_preserved": true,
+        "original_large_command_consumers_preserved": true
+      },
+      "disc": 3,
+      "save_name_bytes": 10,
+      "party_name_cells": 5,
+      "chocobo_name_bytes": 6,
+      "chocobo_name_cells": 3,
+      "keyboard_hangul": 1170,
+      "display_hangul": 2350,
+      "display_only_rare_hangul": 1180,
+      "hangul_pages": 13,
+      "latin_page": 14,
+      "original_name_symbols": {
+        "!": "AE",
+        "?": "AF",
+        "・": "CE",
+        "*": "FDCA",
+        "〜": "D1",
+        "…": "D2",
+        "%": "D3",
+        "/": "D4",
+        ":": "D5",
+        "&": "D6",
+        "【": "FDCB",
+        "】": "FDCC",
+        "♥": "FDCD",
+        "→": "FD40",
+        "α": "FD6E",
+        "β": "FDC7",
+        "(": "DF",
+        ")": "FC05",
+        "XIII": "E6"
+      },
+      "existing_expanded_symbols": [
+        "、",
+        "。",
+        "ー",
+        "．"
+      ],
+      "latin_keys": 58,
+      "latin_selectable_cells": 70,
+      "latin_space_cells": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "keyboard_y_shift": -2,
+      "order": "Hangul Unicode dictionary order",
+      "first_page": "가각간갇갈감갑값갓갔강갖같갚갛개객갸거걱건걷걸검겁것겉게겐겟겠겨격겪견결겸겹겼경곁계고곡곤곧골곰곱곳공과곽관괄광괘괜괴굉교구국군굳굴굼굿궁궂권궤귀귄귓규그극근글긁금급긋기긴길김깁깊",
+      "protected_prompt_slots": [],
+      "runtime": {
+        "header": 2147890916,
+        "ordinals": 2147890980,
+        "records": 2147891108,
+        "tile72": 2147893476,
+        "draw": 2147893604,
+        "lookup": 2147895420,
+        "collect": 2147895600,
+        "rebuild_blob": 2147896304,
+        "preload_cd": 2147896484,
+        "address": 2147890916,
+        "bytes": 9184,
+        "draw_bytes": 1816,
+        "small_mode": true,
+        "record_bytes": 37,
+        "record_width_offset": 36,
+        "cache_slots": 64,
+        "tile_x": 832,
+        "tile_y": 388,
+        "preview_range": 2147896944,
+        "preview_place_range": 2147896960,
+        "static_menu_ordinals": [
+          1021,
+          1105
+        ],
+        "preload_stack_bytes": 6848,
+        "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
+        "small_ready": 2147890940,
+        "small_load_menu": 2147897024,
+        "small_invalidate": 2147897000,
+        "small_invalidate_return": 2147897004,
+        "small_loader_complete": 2147897436,
+        "small_draw": 2147897492,
+        "small_code_bytes": 1428,
+        "small_fallback_count": 50,
+        "native_limit_getter": 2147898920,
+        "native_limit_label": 2147898936,
+        "equipment_mixed": 2147898944,
+        "custom_button_draw": 2147899012,
+        "preload_guard": 2147899044,
+        "field_entry": 2147899348,
+        "world_entry": 2147899380,
+        "menu_entry": 2147899412,
+        "name_entry": 2147899444,
+        "battle_entry": 2147899476,
+        "world_named_copy": 2147899520,
+        "world_party_copy": 2147899508,
+        "mode_bytes": 796,
+        "save_reset": 2147899840,
+        "save_header_loaded": 2147899880,
+        "save_slot_written": 2147899896,
+        "save_exit": 2147900052,
+        "kernel_member": 9,
+        "kernel_text_bytes": 23744,
+        "kernel_text_capacity": 24044,
+        "kernel_encoded_bytes": 22741,
+        "kernel_source_bytes": 20312,
+        "kernel_capacity_bytes": 24576,
+        "kernel_file_bytes": 22741,
+        "recompressed_members": [],
+        "compacted_members": [],
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
+      },
+      "renderer": {
+        "renderer_bytes": 1816,
+        "entries": {
+          "measure": 2147893604,
+          "menu": 2147893672,
+          "dialog": 2147893848,
+          "find": 2147894276,
+          "draw": 2147894484,
+          "packet_room": 2147894860
+        },
+        "scratch_vram_words": [
+          832,
+          388,
+          3,
+          12
+        ],
+        "primitive_buffer_bytes": 12288,
+        "chocobo_primitive_buffer_bytes": 4096,
+        "save_primitive_buffer_bytes": 20480,
+        "game_state_address": 2148121520,
+        "disc_reads": false
+      },
+      "mode_hooks": {
+        "hooks": [
+          {
+            "site": 2147555584,
+            "entry": 2147899348,
+            "mode": "field_entry"
+          },
+          {
+            "site": 2147554296,
+            "entry": 2147899380,
+            "mode": "world_entry"
+          },
+          {
+            "site": 2147554344,
+            "entry": 2147899380,
+            "mode": "world_entry"
+          },
+          {
+            "site": 2147567204,
+            "entry": 2147899476,
+            "mode": "battle_entry"
+          },
+          {
+            "site": 2147633956,
+            "entry": 2147899412,
+            "mode": "menu_entry"
+          },
+          {
+            "site": 2147634532,
+            "entry": 2147899444,
+            "mode": "name_entry"
+          }
+        ],
+        "read_chain": 2147699340,
+        "resident_guard": 2147899044,
+        "loads_during_render": false
+      },
+      "name_loader": {
+        "table_address": 2147782144,
+        "original": [
+          54101,
+          51200
+        ],
+        "revised": [
+          317741,
+          114688
+        ],
+        "loader": 2147619236
+      },
+      "save_preview": {
+        "save_header_names": 2149464272,
+        "header_count": 15,
+        "header_stride": 84,
+        "preview_pool_bytes": 20480,
+        "name_renderer": 2147897492,
+        "save_file_layout_changed": false
+      },
+      "world_names": {
+        "code_bytes": 163984,
+        "bss_bytes": 320596,
+        "file_bytes": 66430,
+        "compressed_bytes": 63649,
+        "resident_named_copy": 2147899520,
+        "resident_party_copy": 2147899508,
+        "sha256": "749e78ee0fef524fbcad4dfac194cc1655a5e096a397c0a9b2dc0baacce539d2"
+      },
+      "resource": {
+        "bank_lba": 317797,
+        "bank_sectors": 10,
+        "menu_lba": 317741,
+        "menu_bytes": 114688,
+        "small_bank_lba": 317807,
+        "small_bank_sectors": 21,
+        "track_sectors": 87,
+        "track_sha256": "6059d9e3da0929f8a6de4beb274b94409120029bcd833bd66c81b00e76cccb23",
+        "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
+      },
+      "kernel_sha256": "9eeab28c3ae988fff360ea656778b6cd67b68a35d02af52c4b3b77c98c3982c4",
+      "menu_catalog": [
+        {
+          "asset": "ROOT",
+          "slots": 20,
+          "editable_rows": 18,
+          "kernel_ui_calls": {
+            "asset": "ROOT",
+            "large_calls": [],
+            "small_calls": [
+              2147625136,
+              2147625172
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "ROOT",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "CNFGMENU.MNU",
+          "slots": 50,
+          "editable_rows": 41,
+          "kernel_ui_calls": {
+            "asset": "CNFGMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "CNFGMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "ITEMMENU.MNU",
+          "slots": 11,
+          "editable_rows": 11,
+          "kernel_ui_calls": {
+            "asset": "ITEMMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "ITEMMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "STATMENU.MNU",
+          "slots": 24,
+          "editable_rows": 24,
+          "kernel_ui_calls": {
+            "asset": "STATMENU.MNU",
+            "large_calls": [],
+            "small_calls": [
+              4472
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "STATMENU.MNU",
+            "changed_calls": [
+              2149389060
+            ],
+            "current_small_command_calls": [
+              2149389060
+            ],
+            "special_native_limit_getter": null,
+            "rainbow_loop_unchanged": false,
+            "file_size_preserved": true,
+            "original_large_command_consumers_preserved": true
+          }
+        },
+        {
+          "asset": "MGICMENU.MNU",
+          "slots": 12,
+          "editable_rows": 12,
+          "kernel_ui_calls": {
+            "asset": "MGICMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "MGICMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "LIMTMENU.MNU",
+          "slots": 7,
+          "editable_rows": 7,
+          "kernel_ui_calls": {
+            "asset": "LIMTMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "LIMTMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "slots": 66,
+          "editable_rows": 57,
+          "kernel_ui_calls": {
+            "asset": "SHOPMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "SHOPMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "slots": 54,
+          "editable_rows": 42,
+          "kernel_ui_calls": {
+            "asset": "EQIPMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "EQIPMENU.MNU",
+            "changed_calls": [
+              2149396124
+            ],
+            "current_small_command_calls": [
+              2149396124
+            ],
+            "special_native_limit_getter": null,
+            "rainbow_loop_unchanged": false,
+            "file_size_preserved": true,
+            "original_large_command_consumers_preserved": true
+          }
+        },
+        {
+          "asset": "FORMMENU.MNU",
+          "slots": 8,
+          "editable_rows": 8,
+          "kernel_ui_calls": {
+            "asset": "FORMMENU.MNU",
+            "large_calls": [],
+            "small_calls": [
+              2112
+            ],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "FORMMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "NAMEMENU.MNU",
+          "slots": 4,
+          "editable_rows": 4,
+          "kernel_ui_calls": {
+            "asset": "NAMEMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "NAMEMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "SAVEMENU.MNU",
+          "slots": 54,
+          "editable_rows": 34,
+          "kernel_ui_calls": {
+            "asset": "SAVEMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "SAVEMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "BGINMENU.MNU",
+          "slots": 1,
+          "editable_rows": 1,
+          "kernel_ui_calls": {
+            "asset": "BGINMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "BGINMENU.MNU",
+            "changed_calls": []
+          }
+        },
+        {
+          "asset": "CHNGMENU.MNU",
+          "slots": 1,
+          "editable_rows": 1,
+          "kernel_ui_calls": {
+            "asset": "CHNGMENU.MNU",
+            "large_calls": [],
+            "small_calls": [],
+            "changed_calls": 0
+          },
+          "command_calls": {
+            "asset": "CHNGMENU.MNU",
+            "changed_calls": []
+          }
+        }
+      ]
+    }
+  ]
+}

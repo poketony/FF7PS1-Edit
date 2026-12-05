@@ -1,0 +1,64 @@
+01d8: music 00
+01da: uc 01
+01dc: menu 01
+01de: ret
+01df: fadew
+01e0: wsizw 01 41 00 00 00 ad 00 49 00
+01ea: ask 05 01 00 02 03 00
+01f1: fade 00 00 00 00 00 0c 02 00
+01fa: if 50 00 02 00 27
+0200: hmpmx
+0201: fadew
+0202: cmusc 01 00 14 00 00
+0208: ret
+0209: ret
+020a: chmst 05 01
+020d: if 50 01 00 00 06
+0213: chmst 05 01
+0216: back 09
+0218: chmst 05 01
+021b: if 50 01 00 01 06
+0221: chmst 05 01
+0224: back 09
+0226: wait 0f 00
+0229: mjump d9 01 4c ff 0a fb 49 01 e8
+0233: ret
+0234: ret
+0235: char 00
+0237: pc 00
+0239: xyzi 00 00 4c 00 89 ff f1 ff 0b 00
+0244: ret
+0245: dir 00 c0
+0248: ret
+0249: ret
+024a: char 01
+024c: pc 02
+024e: ret
+024f: ret
+0250: ret
+0251: char 02
+0253: pc 08
+0255: ret
+0256: ret
+0257: ret
+0258: bgon 00 02 00
+025c: ret
+025d: ret
+025e: bgclr 00 02
+0261: bgon 00 02 01
+0265: ret
+0266: bgclr 00 02
+0269: bgon 00 02 02
+026d: ret
+026e: bgclr 00 02
+0271: bgon 00 02 00
+0275: ret
+0276: bgon 00 01 00
+027a: ret
+027b: ret
+027c: bgoff 00 01 00
+0280: bgon 00 01 01
+0284: ret
+0285: bgoff 00 01 01
+0289: bgon 00 01 00
+028d: ret

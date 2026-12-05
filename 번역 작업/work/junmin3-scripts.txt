@@ -1,0 +1,244 @@
+0458: bgon 00 01 00
+045c: ret
+045d: ret
+045e: bgoff 00 01 00
+0462: bgon 00 01 01
+0466: ret
+0467: bgoff 00 01 01
+046b: bgon 00 01 00
+046f: ret
+0470: mpnam 00
+0472: vwoft 00 80 00 00 00 00
+0479: ret
+047a: ret
+047b: ret
+047c: if2 20 00 00 96 01 00 07
+0484: reqew 05 c3
+0487: reqsw 08 c3
+048a: ret
+048b: ret
+048c: ret
+048d: line 46 00 a8 00 00 00 46 00 ec 00 00 00
+049a: ret
+049b: ret
+049c: ret
+049d: linon 00
+049f: akao 00 00 00 28 40 7a 00 00 00 00 00 00 00
+04ad: reqew 00 c1
+04b0: ret
+04b1: ret
+04b2: ret
+04b3: ret
+04b4: ret
+04b5: char 00
+04b7: pc 00
+04b9: ret
+04ba: ret
+04bb: ret
+04bc: ret
+04bd: tlkon 01
+04bf: solid 01
+04c1: visi 00
+04c3: ret
+04c4: char 01
+04c6: pc 02
+04c8: ret
+04c9: ret
+04ca: ret
+04cb: ret
+04cc: char 02
+04ce: pc 08
+04d0: ret
+04d1: ret
+04d2: ret
+04d3: ret
+04d4: char 03
+04d6: if2 20 00 00 96 01 00 0b
+04de: cc 08
+04e0: tlkon 00
+04e2: solid 00
+04e4: visi 01
+04e6: skip 07
+04e8: tlkon 01
+04ea: solid 01
+04ec: visi 00
+04ee: ret
+04ef: ret
+04f0: ret
+04f1: ret
+04f2: ret
+04f3: char 04
+04f5: ret
+04f6: xyzi 00 00 ee ff 9a ff 00 00 1c 00
+0501: dir 00 c0
+0504: dfanm 03 01
+0507: ret
+0508: uc 01
+050a: menu 01
+050c: if2 20 00 00 f0 03 04 39
+0514: anim! 03 01
+0517: ptura 00 0a 02
+051b: if 50 11 01 00 10
+0521: wsize 00 08 00 08 00 05 01 39 00
+052b: mes 00 07
+052e: skip 12
+0530: wsize 00 08 00 08 00 de 00 29 00
+053a: mes 00 06
+053d: set 50 11 01
+0541: anime 03 01
+0544: turnr 00 c0 02 0a 01
+054a: skip 52
+054c: if2 20 00 00 96 01 00 3d
+0554: anim! 03 01
+0557: tura 08 0a 02
+055b: if 50 11 01 00 14
+0561: wsize 00 08 00 08 00 c4 00 39 00
+056b: mes 00 02
+056e: set 50 11 00
+0572: skip 12
+0574: wsize 00 08 00 08 00 d0 00 29 00
+057e: mes 00 01
+0581: set 50 11 01
+0585: anime 03 01
+0588: turnr 00 c0 02 0a 01
+058e: skip 0e
+0590: wsize 00 08 00 08 00 cd 00 29 00
+059a: mes 00 03
+059d: uc 00
+059f: menu 00
+05a1: ret
+05a2: ret
+05a3: char 05
+05a5: ret
+05a6: xyzi 00 00 b5 ff 79 00 00 00 1f 00
+05b1: dir 00 80
+05b4: ret
+05b5: anime 01 01
+05b8: if2 20 00 00 96 01 00 07
+05c0: tura 08 0a 02
+05c4: skip 05
+05c6: ptura 00 0a 02
+05ca: akao 00 00 00 29 40 f8 00 00 00 00 00 00 00
+05d8: ret
+05d9: ret
+05da: char 06
+05dc: tlkon 01
+05de: solid 01
+05e0: visi 00
+05e2: talkR 00 c8
+05e5: ret
+05e6: if2 20 00 00 96 01 00 09
+05ee: tlkon 01
+05f0: solid 01
+05f2: visi 00
+05f4: skip 2c
+05f6: xyzi 00 00 3a ff 5a 00 28 00 29 00
+0601: dir 00 80
+0604: tlkon 00
+0606: solid 00
+0608: visi 01
+060a: canm! 04 00 00 01
+060f: canm! 04 00 1d 01
+0614: wait 3c 00
+0617: canm! 04 3b 59 01
+061c: wait 3c 00
+061f: back 10
+0621: ret
+0622: akao 00 00 00 28 40 ff 01 00 00 00 00 00 00
+0630: wsize 01 be 00 08 00 6a 00 19 00
+063a: mes 01 04
+063d: akao 00 00 00 28 40 00 00 00 00 00 00 00 00
+064b: ret
+064c: ret
+064d: char 07
+064f: talkR 00 c8
+0652: tlkon 01
+0654: solid 01
+0656: visi 00
+0658: ret
+0659: if2 20 00 00 96 01 00 09
+0661: tlkon 01
+0663: solid 01
+0665: visi 00
+0667: skip 2c
+0669: xyzi 00 00 3d ff e8 00 28 00 2c 00
+0674: dir 00 80
+0677: tlkon 00
+0679: solid 00
+067b: visi 01
+067d: canm! 04 00 00 01
+0682: canm! 04 00 1d 01
+0687: wait 3c 00
+068a: canm! 04 3b 59 01
+068f: wait 3c 00
+0692: back 10
+0694: ret
+0695: akao 00 00 00 28 40 dc 00 00 00 00 00 00 00
+06a3: wait 0a 00
+06a6: wsize 02 08 00 08 00 68 00 19 00
+06b0: mes 02 05
+06b3: akao 00 00 00 28 40 00 00 00 00 00 00 00 00
+06c1: ret
+06c2: ret
+06c3: char 08
+06c5: if f0 76 01 09 09
+06cb: tlkon 01
+06cd: solid 01
+06cf: visi 00
+06d1: skip 18
+06d3: xyzi 00 00 cd ff 31 ff 00 00 04 00
+06de: dir 00 20
+06e1: tlkon 00
+06e3: solid 00
+06e5: visi 01
+06e7: slidR 00 0a
+06ea: ret
+06eb: kawai 05 0d 00 00
+06f0: wait 01 00
+06f3: kawai 04 0d 01
+06f7: ret
+06f8: uc 01
+06fa: menu 01
+06fc: akao 00 00 00 28 40 68 01 00 00 00 00 00 00
+070a: stitm 00 47 00 01
+070f: biton f0 76 01
+0713: wsizw 02 3e 00 0a 00 b4 00 19 00
+071d: mes 02 08
+0720: tlkon 01
+0722: solid 01
+0724: visi 00
+0726: uc 00
+0728: menu 00
+072a: ret
+072b: ret
+072c: char 09
+072e: if f0 76 02 09 09
+0734: tlkon 01
+0736: solid 01
+0738: visi 00
+073a: skip 18
+073c: xyzi 00 00 76 00 f4 00 00 00 17 00
+0747: dir 00 20
+074a: tlkon 00
+074c: solid 00
+074e: visi 01
+0750: slidR 00 0a
+0753: ret
+0754: kawai 05 0d 00 00
+0759: wait 01 00
+075c: kawai 04 0d 01
+0760: ret
+0761: uc 01
+0763: menu 01
+0765: akao 00 00 00 28 40 68 01 00 00 00 00 00 00
+0773: stitm 00 48 00 01
+0778: biton f0 76 02
+077c: wsizw 02 3f 00 0a 00 b1 00 19 00
+0786: mes 02 09
+0789: tlkon 01
+078b: solid 01
+078d: visi 00
+078f: uc 00
+0791: menu 00
+0793: ret
+0794: ret

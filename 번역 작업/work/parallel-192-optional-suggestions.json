@@ -1,0 +1,8236 @@
+[
+  {
+    "field": "ANFRST_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+    "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2bca",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+    "current_by_disc": {
+      "1": "렇안사같테부않롱리위클델적플석죠.\n소던들않롱리위지면적적래것더사.",
+      "2": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "3": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요."
+    },
+    "current_hex_by_disc": {
+      "1": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+      "2": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+      "3": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2bca",
+          "window": 0,
+          "x": 54,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2bca",
+          "window": 0,
+          "x": 54,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2bca",
+          "window": 0,
+          "x": 54,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2bca",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2bca",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2bca",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+    "reason": "기발행과 일본어 전문이 같은 소지 한도 안내. 조사·어미·줄 전환까지 동일 문안으로 유지.",
+    "checks": [
+      "기본 이름 글꼴 추정 182px / 원본·현행 최소 창 196px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      196
+    ],
+    "current_window_widths": [
+      196
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 1,
+    "japanese": "    ジャンプする\n    そのまま",
+    "japanese_hex": "3F 3F 3F 3F 16 9E 98 2D 59 8B E7 3F 3F 3F 3F 5D 7B 7D 7D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0e28",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cl",
+            4
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x14c4",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ti",
+            4
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x1b5b",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cid",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "    점프한다\n    가만히",
+    "current_by_disc": {
+      "1": "    갈치좋너면을\n    메의플플",
+      "2": "    점프한다\n    가만히",
+      "3": "    점프한다\n    가만히"
+    },
+    "current_hex_by_disc": {
+      "1": "3F 3F 3F 3F 16 9E 98 2D 59 8B E7 3F 3F 3F 3F 5D 7B 7D 7D",
+      "2": "3F 3F 3F 3F FB D3 A4 A6 79 E7 3F 3F 3F 3F 13 5C AD",
+      "3": "3F 3F 3F 3F FB D3 A4 A6 79 E7 3F 3F 3F 3F 13 5C AD"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0e28",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        },
+        {
+          "message_offset": "0x14c4",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1b5b",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0e28",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        },
+        {
+          "message_offset": "0x14c4",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1b5b",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0e28",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        },
+        {
+          "message_offset": "0x14c4",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1b5b",
+          "window": 0,
+          "x": 10,
+          "y": 10,
+          "width": 116,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "ask",
+          "script_offset": "0x0e28",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cl",
+              4
+            ]
+          ]
+        },
+        {
+          "opcode": "ask",
+          "script_offset": "0x14c4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "ti",
+              4
+            ]
+          ]
+        },
+        {
+          "opcode": "ask",
+          "script_offset": "0x1b5b",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "ask",
+          "script_offset": "0x0e28",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cl",
+              4
+            ]
+          ]
+        },
+        {
+          "opcode": "ask",
+          "script_offset": "0x14c4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "ti",
+              4
+            ]
+          ]
+        },
+        {
+          "opcode": "ask",
+          "script_offset": "0x1b5b",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "ask",
+          "script_offset": "0x0e28",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cl",
+              4
+            ]
+          ]
+        },
+        {
+          "opcode": "ask",
+          "script_offset": "0x14c4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "ti",
+              4
+            ]
+          ]
+        },
+        {
+          "opcode": "ask",
+          "script_offset": "0x1b5b",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cid",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "    점프한다\n    그대로 있는다",
+    "reason": "점프 여부의 두 선택. 네 칸 들여쓰기와 순서 보존.",
+    "checks": [
+      "ASK 범위와 원래 조작 위치 유지."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [
+      {
+        "at": "0x0e28",
+        "bytes": "48 05 00 01 00 01 02"
+      },
+      {
+        "at": "0x14c4",
+        "bytes": "48 05 00 01 00 01 02"
+      },
+      {
+        "at": "0x1b5b",
+        "bytes": "48 05 00 01 00 01 02"
+      }
+    ],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      116
+    ],
+    "current_window_widths": [
+      116
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "古えの森",
+    "japanese_hex": "FB 2E 6F 7B FA 61",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0cc6",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "고대의 숲",
+    "current_by_disc": {
+      "1": "I내의닌",
+      "2": "고대의 숲",
+      "3": "고대의 숲"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 2E 6F 7B FA 61",
+      "2": "1E 42 7B E4 FB 66",
+      "3": "1E 42 7B E4 FB 66"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0cc6",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0cc6",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0cc6",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "고대의 숲",
+    "reason": "古え의 오랜 옛 숲이라는 맵 이름. 현재 참고판 표기를 유지.",
+    "checks": [
+      "원작 지명의 직접 정식 한국어 근거 전 잠정."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 11,
+    "japanese": "『ミネルバブレス』を手にいれた!",
+    "japanese_hex": "B0 7E 78 8A 00 04 8C 58 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2b55",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『미네르바 브레스』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시았실은당할음스번지K던사안노!",
+      "2": "『미네르바 브레스』를 손에 넣었다!",
+      "3": "『미네르바 브레스』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 7E 78 8A 00 04 8C 58 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 62 AA 97 A7 E4 6B DC 58 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 62 AA 97 A7 E4 6B DC 58 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2b55",
+          "window": 0,
+          "x": 57,
+          "y": 10,
+          "width": 190,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2b55",
+          "window": 0,
+          "x": 57,
+          "y": 10,
+          "width": 215,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2b55",
+          "window": 0,
+          "x": 57,
+          "y": 10,
+          "width": 215,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2b55",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2b55",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2b55",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『미네르바 브레스』를 손에 넣었다!",
+    "reason": "手にいれた! 고정 획득 문구를 적용. 아이템 이름은 현재 참고판의 음역을 잠정 유지.",
+    "checks": [
+      "관련 정식 한국어에서 이 방어구의 이름 직접 미확인.",
+      "기본 이름 글꼴 추정 199px / 원본·현행 최소 창 190px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      190
+    ],
+    "current_window_widths": [
+      190,
+      215
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 12,
+    "japanese": "『ぜんたいぎり』のマテリアを手にいれた!",
+    "japanese_hex": "B0 1B 99 5F 6D 0D 89 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2bb5",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『전체베기』마테리아를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시게죠노사를분번의않롱리위지K던사안노!",
+      "2": "『전체베기』마테리아를 손에 넣었다!",
+      "3": "『전체베기』마테리아를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 1B 99 5F 6D 0D 89 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 95 BD D8 71 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 95 BD D8 71 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2bb5",
+          "window": 0,
+          "x": 35,
+          "y": 10,
+          "width": 233,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2bb5",
+          "window": 0,
+          "x": 35,
+          "y": 10,
+          "width": 233,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2bb5",
+          "window": 0,
+          "x": 35,
+          "y": 10,
+          "width": 233,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2bb5",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2bb5",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2bb5",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『전체베기』마테리아를 손에 넣었다!",
+    "reason": "범위 공격 마테리아의 원래 이름을 잠정 유지. の를 기계적으로 의로 붙이지 않음.",
+    "checks": [
+      "전체화·범위화와 다른 마테리아. 관련 정식 이름 직접 확인 필요."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      233
+    ],
+    "current_window_widths": [
+      233
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+    "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08c4",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+    "current_by_disc": {
+      "1": "렇안사같테부않롱리위클델적플석죠.\n소던들않롱리위지면적적래것더사.",
+      "2": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "3": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요."
+    },
+    "current_hex_by_disc": {
+      "1": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+      "2": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+      "3": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x08c4",
+          "window": 0,
+          "x": 54,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x08c4",
+          "window": 0,
+          "x": 54,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x08c4",
+          "window": 0,
+          "x": 54,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08c4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08c4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08c4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+    "reason": "동일 일본어의 소지 한도 안내를 기발행과 일치.",
+    "checks": [
+      "기본 이름 글꼴 추정 182px / 원본·현행 최소 창 196px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      196
+    ],
+    "current_window_widths": [
+      196
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "古えの森",
+    "japanese_hex": "FB 2E 6F 7B FA 61",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x034e",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "고대의 숲",
+    "current_by_disc": {
+      "1": "I내의닌",
+      "2": "고대의 숲",
+      "3": "고대의 숲"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 2E 6F 7B FA 61",
+      "2": "1E 42 7B E4 FB 66",
+      "3": "1E 42 7B E4 FB 66"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x034e",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x034e",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x034e",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "고대의 숲",
+    "reason": "동일 맵 이름 원문을 같은 표기로 유지.",
+    "checks": [
+      "직접 정식 지명 근거 전 잠정."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 13,
+    "japanese": "『テュポーン』のマテリアを手にいれた!",
+    "japanese_hex": "B0 64 A0 31 D0 98 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08af",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『듀폰』마테리아를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시롱카는-좋번의않롱리위지K던사안노!",
+      "2": "『듀폰』마테리아를 손에 넣었다!",
+      "3": "『듀폰』마테리아를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 64 A0 31 D0 98 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 FA 7D FC 80 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 FA 7D FC 80 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x08af",
+          "window": 0,
+          "x": 43,
+          "y": 10,
+          "width": 217,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x08af",
+          "window": 0,
+          "x": 43,
+          "y": 10,
+          "width": 217,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x08af",
+          "window": 0,
+          "x": 43,
+          "y": 10,
+          "width": 217,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08af",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08af",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08af",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『티폰』마테리아를 손에 넣었다!",
+    "reason": "テュポーン의 계열 정식 이름을 FF14 일본어·한국어 공식 골드 소서 가이드에서 대조해 티폰을 채택. 고정 획득 문구 적용.",
+    "checks": [
+      "FF14의 등장 개체·콘텐츠와 FF7 소환 마테리아는 구분. FF7 물품 자체의 공식 한국어 판본은 직접 미확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      217
+    ],
+    "current_window_widths": [
+      217
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "古えの森",
+    "japanese_hex": "FB 2E 6F 7B FA 61",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0996",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "고대의 숲",
+    "current_by_disc": {
+      "1": "I내의닌",
+      "2": "고대의 숲",
+      "3": "고대의 숲"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 2E 6F 7B FA 61",
+      "2": "1E 42 7B E4 FB 66",
+      "3": "1E 42 7B E4 FB 66"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0996",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0996",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0996",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "고대의 숲",
+    "reason": "앞선 같은 맵 이름과 일치.",
+    "checks": [
+      "직접 정식 지명 근거 전 잠정."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 8,
+    "japanese": "『ハイブロウST』を手にいれた!",
+    "japanese_hex": "B0 40 6C 04 8E 68 C6 C7 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2134",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『하이브로 ST』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시버이할로우톱암번지K던사안노!",
+      "2": "『하이브로 ST』를 손에 넣었다!",
+      "3": "『하이브로 ST』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 40 6C 04 8E 68 C6 C7 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 A5 6C 6B 8E E4 FC 68 FA 0D FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 A5 6C 6B 8E E4 FC 68 FA 0D FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2134",
+          "window": 0,
+          "x": 57,
+          "y": 10,
+          "width": 189,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2134",
+          "window": 0,
+          "x": 57,
+          "y": 10,
+          "width": 204,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2134",
+          "window": 0,
+          "x": 57,
+          "y": 10,
+          "width": 204,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2134",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2134",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2134",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『하이브로 ST』를 손에 넣었다!",
+    "reason": "원래 영어 ST의 대문자와 철자를 유지. 고정 획득 문구 적용.",
+    "checks": [
+      "하이브로의 직접 정식 무기 이름 미확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      189
+    ],
+    "current_window_widths": [
+      189,
+      204
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 9,
+    "japanese": "『スプリガンクリップ』を手にいれた!",
+    "japanese_hex": "B0 58 2D 88 0A 98 4E 88 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2187",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『스프리건 클립』을 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시스너리상좋크리직너번지K던사안노!",
+      "2": "『스프리건 클립』을 손에 넣었다!",
+      "3": "『스프리건 클립』을 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 58 2D 88 0A 98 4E 88 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 58 A4 88 19 E4 41 FA BF FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 58 A4 88 19 E4 41 FA BF FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2187",
+          "window": 0,
+          "x": 48,
+          "y": 10,
+          "width": 207,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2187",
+          "window": 0,
+          "x": 48,
+          "y": 10,
+          "width": 207,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2187",
+          "window": 0,
+          "x": 48,
+          "y": 10,
+          "width": 207,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2187",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2187",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x2187",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『스프리건 클립』을 손에 넣었다!",
+    "reason": "현재 참고판 음역을 잠정 유지하고 고정 획득 문구 적용.",
+    "checks": [
+      "관련 정식 한국어의 이 무기 이름 직접 미확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      207
+    ],
+    "current_window_widths": [
+      207
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 62,
+    "japanese": "一度つかんだ虫やカエルは{PURPLE}【決定ボタン】{WHITE}を\n押すことによって手放すことができます。\nはなした場所によってリアクションが違いますので\nいろんな場所でためしてください。",
+    "japanese_hex": "FA 5D FE 8A 63 4B 99 1F FB BF 91 4A 6E 8A 41 FE D5 D7 FA 7F FA 80 08 5E 98 D8 FE D9 9B E7 FC 72 59 53 67 75 95 9D 65 FA 72 FA 22 59 53 67 0B 25 4D 7D 59 3E E7 41 73 57 5F FB 1A FB 1B 75 95 9D 65 88 6A 4E 56 A2 98 0B FE 05 6D 7D 59 7B 25 E7 6D 8F 99 73 FB 1A FB 1B 25 5F 83 57 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x152f",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "bat0",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1695",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "bat1",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x17ee",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "bat2",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1947",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "fro0",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b13",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "fro1",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1cdf",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "fro0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "한 번 잡은 벌레나 개구리는{PURPLE}【확인버튼】{WHITE}을\n누르는 것으로 놓을 수 있습니다.\n장소에 따라 리액션이 다르기 때문에\n여러 장소에서 시험해보세요.",
+    "current_by_disc": {
+      "1": "느켕발들죠것익있든에은클{PURPLE}훔듣듭파모좋베{WHITE}지\n팅면렇보던전진적K괴면렇보으금때플면.\n클소쿠노밖반던전진적리위크제타좋으뜯사플면의금\n사인죠소밖반금노오쿠적래것더사.",
+      "2": "한 번 잡은 벌레나 개구리는{PURPLE}【확인버튼】{WHITE}을\n누르는 것으로 놓을 수 있습니다.\n장소에 따라 리액션이 다르기 때문에\n여러 장소에서 시험해보세요.",
+      "3": "한 번 잡은 벌레나 개구리는{PURPLE}【확인버튼】{WHITE}을\n누르는 것으로 놓을 수 있습니다.\n장소에 따라 리액션이 다르기 때문에\n여러 장소에서 시험해보세요."
+    },
+    "current_hex_by_disc": {
+      "1": "FA 5D FE 8A 63 4B 99 1F FB BF 91 4A 6E 8A 41 FE D5 D7 FA 7F FA 80 08 5E 98 D8 FE D9 9B E7 FC 72 59 53 67 75 95 9D 65 FA 72 FA 22 59 53 67 0B 25 4D 7D 59 3E E7 41 73 57 5F FB 1A FB 1B 75 95 9D 65 88 6A 4E 56 A2 98 0B FE 05 6D 7D 59 7B 25 E7 6D 8F 99 73 FB 1A FB 1B 25 5F 83 57 65 4F 1F 55 6D 3E",
+      "2": "A6 E4 B1 E4 FB CB 8A E4 FB 26 DC 28 E4 FC C0 22 88 31 FE D5 FD CB FC A2 8F 40 FC 6D FD CC FE D9 8B E7 FA 58 97 31 E4 1F 0B 8E E4 FD 2F 8B E4 BB E4 91 FC 66 32 79 3E E7 93 73 6E E4 FA 85 A8 E4 88 FB 88 FB 58 6C E4 79 97 71 E4 4D 60 6E E7 82 50 E4 93 73 6E 54 E4 B0 FC 96 01 67 72 85 3E",
+      "3": "A6 E4 B1 E4 FB CB 8A E4 FB 26 DC 28 E4 FC C0 22 88 31 FE D5 FD CB FC A2 8F 40 FC 6D FD CC FE D9 8B E7 FA 58 97 31 E4 1F 0B 8E E4 FD 2F 8B E4 BB E4 91 FC 66 32 79 3E E7 93 73 6E E4 FA 85 A8 E4 88 FB 88 FB 58 6C E4 79 97 71 E4 4D 60 6E E7 82 50 E4 93 73 6E 54 E4 B0 FC 96 01 67 72 85 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x152f",
+          "window": 0,
+          "x": 19,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1695",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x17ee",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1947",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1b13",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1cdf",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x152f",
+          "window": 0,
+          "x": 19,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1695",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x17ee",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1947",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1b13",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1cdf",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x152f",
+          "window": 0,
+          "x": 19,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1695",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x17ee",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1947",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1b13",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1cdf",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 266,
+          "height": 73
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x152f",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat0",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1695",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat1",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x17ee",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat2",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1947",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro0",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1b13",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro1",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1cdf",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x152f",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat0",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1695",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat1",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x17ee",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat2",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1947",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro0",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1b13",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro1",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1cdf",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x152f",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat0",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1695",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat1",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x17ee",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat2",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1947",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro0",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1b13",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro1",
+              1
+            ]
+          ]
+        },
+        {
+          "opcode": "mes",
+          "script_offset": "0x1cdf",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "fro0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "한 번 잡은 벌레나 개구리는{PURPLE}【결정 버튼】{WHITE}을\n눌러서 놓아줄 수 있습니다.\n놓아준 장소에 따라 반응이 달라지니\n여러 장소에서 시험해 보세요.",
+    "reason": "원작의 놓아주는 장소에 따른 반응을 안내. 결정 버튼 정식 프로젝트 조작명과 색 전환·네 줄 유지.",
+    "checks": [],
+    "controls": [
+      "FE D5",
+      "FE D9",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      266
+    ],
+    "current_window_widths": [
+      266
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 63,
+    "japanese": "ギブアップする時は☐ボタンを\n押してください。入口までもどされます。",
+    "japanese_hex": "0C 04 6A 9C 2D 59 8B FA AB 41 F8 08 5E 98 9B E7 FC 72 57 65 4F 1F 55 6D 3E FB 0A FC 39 7D 25 85 27 55 8D 7D 59 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x153c",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "bat0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "기브 업을 하고 싶을땐 ☐버튼을\n눌러주세요.출구로 되돌아갑니다.",
+    "current_by_disc": {
+      "1": "린할위직너면을론클☐파모좋지\n팅쿠적래것더사.몬친플금요까더안플면.",
+      "2": "기브 업을 하고 싶을땐 ☐버튼을\n눌러주세요.출구로 되돌아갑니다.",
+      "3": "기브 업을 하고 싶을땐 ☐버튼을\n눌러주세요.출구로 되돌아갑니다."
+    },
+    "current_hex_by_disc": {
+      "1": "0C 04 6A 9C 2D 59 8B FA AB 41 F8 08 5E 98 9B E7 FC 72 57 65 4F 1F 55 6D 3E FB 0A FC 39 7D 25 85 27 55 8D 7D 59 3E",
+      "2": "71 6B E4 FB 95 8B E4 A5 1E E4 FA AF 8B FE 2D E4 F8 40 FC 6D 8B E7 FA 5A 50 9A 72 85 3E FC 30 22 8E E4 47 E5 7A FA 02 32 79 3E",
+      "3": "71 6B E4 FB 95 8B E4 A5 1E E4 FA AF 8B FE 2D E4 F8 40 FC 6D 8B E7 FA 5A 50 9A 72 85 3E FC 30 22 8E E4 47 E5 7A FA 02 32 79 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x153c",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 227,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x153c",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 227,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x153c",
+          "window": 0,
+          "x": 38,
+          "y": 10,
+          "width": 227,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x153c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x153c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x153c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "bat0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "포기할 때는 ☐버튼을\n눌러 주세요. 입구로 되돌아갑니다.",
+    "reason": "ギブアップ를 상황에 맞는 포기로,入口를 입구로 명시. 현행의 출구 오역을 교정.",
+    "checks": [
+      "원래 버튼 기호 ☐ 보존."
+    ],
+    "controls": [
+      "F8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      227
+    ],
+    "current_window_widths": [
+      227
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "古えの森",
+    "japanese_hex": "FB 2E 6F 7B FA 61",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0d9a",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "고대의 숲",
+    "current_by_disc": {
+      "1": "I내의닌",
+      "2": "고대의 숲",
+      "3": "고대의 숲"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 2E 6F 7B FA 61",
+      "2": "1E 42 7B E4 FB 66",
+      "3": "1E 42 7B E4 FB 66"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0d9a",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0d9a",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0d9a",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "고대의 숲",
+    "reason": "동일 지명 표기 유지.",
+    "checks": [
+      "직접 정식 지명 근거 전 잠정."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_5.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "古えの森",
+    "japanese_hex": "FB 2E 6F 7B FA 61",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0224",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dir",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "고대의 숲",
+    "current_by_disc": {
+      "1": "I내의닌",
+      "2": "고대의 숲",
+      "3": "고대의 숲"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 2E 6F 7B FA 61",
+      "2": "1E 42 7B E4 FB 66",
+      "3": "1E 42 7B E4 FB 66"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0224",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0224",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0224",
+          "window": null,
+          "preceding_entries": [
+            [
+              "dir",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "고대의 숲",
+    "reason": "동일 지명 표기 유지.",
+    "checks": [
+      "직접 정식 지명 근거 전 잠정."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_5.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 10,
+    "japanese": "『アポカリプス』を手にいれた!",
+    "japanese_hex": "B0 6A 31 4A 88 2D 58 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x02b6",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box0",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『아포칼립스』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시위는든리너스번지K던사안노!",
+      "2": "『아포칼립스』를 손에 넣었다!",
+      "3": "『아포칼립스』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 6A 31 4A 88 2D 58 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 7A 48 FC 3F FA BF 58 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 7A 48 FC 3F FA BF 58 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x02b6",
+          "window": 0,
+          "x": 63,
+          "y": 10,
+          "width": 178,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x02b6",
+          "window": 0,
+          "x": 63,
+          "y": 10,
+          "width": 193,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x02b6",
+          "window": 0,
+          "x": 63,
+          "y": 10,
+          "width": 193,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x02b6",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x02b6",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x02b6",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box0",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『아포칼립스』를 손에 넣었다!",
+    "reason": "현재 음역과 고정 획득 문구 유지. 크라이시스 코어의 일본어 アポカリプス와도 같은 단어이나 서로 다른 무기/기술이다.",
+    "checks": [
+      "CC 리유니온의 실제 한국어 화면이나 대본 직접 대조 전 정식 근거로 확정하지 않음."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      178
+    ],
+    "current_window_widths": [
+      178,
+      193
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "ANFRST_5.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 14,
+    "japanese": "『エリクサー』を手にいれた!",
+    "japanese_hex": "B0 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0337",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "box1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『엘릭서』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시에리크서-번지K던사안노!",
+      "2": "『엘릭서』를 손에 넣었다!",
+      "3": "『엘릭서』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0337",
+          "window": 0,
+          "x": 69,
+          "y": 10,
+          "width": 165,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0337",
+          "window": 0,
+          "x": 69,
+          "y": 10,
+          "width": 175,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0337",
+          "window": 0,
+          "x": 69,
+          "y": 10,
+          "width": 175,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0337",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0337",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0337",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "box1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『엘릭서』를 손에 넣었다!",
+    "reason": "프로젝트의 기존 아이템 이름과 손에 넣었다! 고정 문안 유지.",
+    "checks": [],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 23356,
+        "file": "Resident_TxtRes.csv",
+        "id": "$item_elixir",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "エリクサー",
+        "kr_text": "엘릭서",
+        "us_text": "Elixir",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      165
+    ],
+    "current_window_widths": [
+      165,
+      175
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "神羅飛空艇・通路",
+    "japanese_hex": "FA 35 FA 62 FB 98 FA C7 FC 0B CE FB 46 FC 0C",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x038c",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "신라비공정ㆍ통로",
+    "current_by_disc": {
+      "1": "꺼닐엔맞질ㆍ빠짐",
+      "2": "신라비공정ㆍ통로",
+      "3": "신라비공정ㆍ통로"
+    },
+    "current_hex_by_disc": {
+      "1": "FA 35 FA 62 FB 98 FA C7 FC 0B CE FB 46 FC 0C",
+      "2": "77 A8 43 FA 1E 96 CE FC 69 8E",
+      "3": "77 A8 43 FA 1E 96 CE FC 69 8E"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x038c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x038c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x038c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "신라 비공정·통로",
+    "reason": "원작의 飛空艇와 시설 구획을 옮김. 일본어 중점 위치 유지.",
+    "checks": [
+      "현대 게르니카 수송선이라는 명칭만으로 원작 모든 구역의 공식 이름을 확정하지 않음."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 3,
+    "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+    "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x03e4",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "save",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+    "current_by_disc": {
+      "1": "훔마-할는이좋트베\n여속카-지턱사적{PURPLE}「마-할」{WHITE}지쥬렛보\n빈-무의슨L지높씸금때플면.",
+      "2": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "3": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다."
+    },
+    "current_hex_by_disc": {
+      "1": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
+      "2": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E",
+      "3": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x03e4",
+          "window": 0,
+          "x": 60,
+          "y": 16,
+          "width": 200,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x03e4",
+          "window": 0,
+          "x": 60,
+          "y": 16,
+          "width": 200,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x03e4",
+          "window": 0,
+          "x": 60,
+          "y": 16,
+          "width": 200,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03e4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "save",
+              5
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03e4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "save",
+              5
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03e4",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "save",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "【세이브 포인트】\n메뉴를 열고{PURPLE}「세이브」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
+    "reason": "183을 비롯한 기발행과 일본어·제어 코드가 같은 세이브 안내를 그대로 사용.",
+    "checks": [
+      "기본 이름 글꼴 추정 195px / 원본·현행 최소 창 200px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7",
+      "FE D5",
+      "FE D9",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      200
+    ],
+    "current_window_widths": [
+      200
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 8,
+    "japanese": "『天の叢雲』を手にいれた!",
+    "japanese_hex": "B0 FA 1A 7B FB 41 FB 42 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0876",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『천의 업운』을 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시꽃의빌빔번지K던사안노!",
+      "2": "『천의 업운』을 손에 넣었다!",
+      "3": "『천의 업운』을 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 FA 1A 7B FB 41 FB 42 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 FC 22 7B E4 FB 95 FC AE FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 FC 22 7B E4 FB 95 FC AE FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0876",
+          "window": 0,
+          "x": 77,
+          "y": 10,
+          "width": 166,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0876",
+          "window": 0,
+          "x": 77,
+          "y": 10,
+          "width": 181,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0876",
+          "window": 0,
+          "x": 77,
+          "y": 10,
+          "width": 181,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0876",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0876",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0876",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『아메노무라쿠모』를 손에 넣었다!",
+    "reason": "한자 이름을 천의 업운으로 읽은 현행을 교정. 계열 정식 FF14의 신검 아메노무라쿠모 표기를 검토해 채택. 고정 획득 문구 적용.",
+    "checks": [
+      "FF14의 아메노무라쿠모와 원작 유피 무기는 서로 다른 물품. 원작 天の叢雲 물품 직접 공식 한국어 대조는 미확인.",
+      "기본 이름 글꼴 추정 195px / 원본·현행 최소 창 166px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      166
+    ],
+    "current_window_widths": [
+      166,
+      181
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 14,
+    "japanese": "{CLOUD}\n「これは、神羅のゲルニカ型飛空艇……\n なぜこんなところに沈んでいるんだ?」",
+    "japanese_hex": "EA E7 DD 53 8D 41 3D FA 35 FA 62 7B 10 8A 74 4A FB 17 FB 98 FA C7 FC 0B D2 D2 E7 3F 73 1B 53 99 73 67 53 8F 75 FB 89 99 25 6D 8B 99 1F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07cd",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            4
+          ],
+          [
+            "cloud",
+            5
+          ],
+          [
+            "cloud",
+            6
+          ],
+          [
+            "cloud",
+            7
+          ],
+          [
+            "cloud",
+            8
+          ],
+          [
+            "cloud",
+            9
+          ],
+          [
+            "cloud",
+            10
+          ],
+          [
+            "cloud",
+            11
+          ],
+          [
+            "cloud",
+            12
+          ],
+          [
+            "cloud",
+            13
+          ],
+          [
+            "cloud",
+            14
+          ],
+          [
+            "cloud",
+            15
+          ],
+          [
+            "cloud",
+            16
+          ],
+          [
+            "cloud",
+            17
+          ],
+          [
+            "cloud",
+            18
+          ],
+          [
+            "cloud",
+            19
+          ],
+          [
+            "cloud",
+            20
+          ],
+          [
+            "cloud",
+            21
+          ],
+          [
+            "cloud",
+            22
+          ],
+          [
+            "cloud",
+            23
+          ],
+          [
+            "cloud",
+            24
+          ],
+          [
+            "cloud",
+            25
+          ],
+          [
+            "cloud",
+            26
+          ],
+          [
+            "cloud",
+            27
+          ],
+          [
+            "cloud",
+            28
+          ],
+          [
+            "cloud",
+            29
+          ],
+          [
+            "cloud",
+            30
+          ],
+          [
+            "cloud",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "{CLOUD}\n「이건,신라의 게르니카형 비공정……\n 왜 이런 곳에 가라앉은 거지?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「렇안클,꺼닐의빈은속든밀엔맞질……\n 소게렇죠소보렇인던닝죠금사을죠것?」",
+      "2": "{CLOUD}\n「이건,신라의 게르니카형 비공정……\n 왜 이런 곳에 가라앉은 거지?」",
+      "3": "{CLOUD}\n「이건,신라의 게르니카형 비공정……\n 왜 이런 곳에 가라앉은 거지?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 53 8D 41 3D FA 35 FA 62 7B 10 8A 74 4A FB 17 FB 98 FA C7 FC 0B D2 D2 E7 3F 73 1B 53 99 73 67 53 8F 75 FB 89 99 25 6D 8B 99 1F AF DE",
+      "2": "EA E7 DD 6C 19 3D 77 A8 7B E4 1B 97 32 A0 FC 9D E4 43 FA 1E 96 D2 D2 E7 3F FB AD E4 6C 51 E4 FA 1D 6E E4 13 A8 FB 81 8A E4 18 9B AF DE",
+      "3": "EA E7 DD 6C 19 3D 77 A8 7B E4 1B 97 32 A0 FC 9D E4 43 FA 1E 96 D2 D2 E7 3F FB AD E4 6C 51 E4 FA 1D 6E E4 13 A8 FB 81 8A E4 18 9B AF DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x07cd",
+          "window": 1,
+          "x": 54,
+          "y": 60,
+          "width": 226,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x07cd",
+          "window": 1,
+          "x": 54,
+          "y": 60,
+          "width": 236,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x07cd",
+          "window": 1,
+          "x": 54,
+          "y": 60,
+          "width": 236,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07cd",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07cd",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07cd",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「이건, 신라의 게르니카형 비공정……\n 왜 이런 곳에 가라앉아 있지?」",
+    "reason": "정식 리메이크/리버스의 게르니카 이름을 따름. 원작은 형식명 ゲルニカ型飛空艇이므로 현대판의 수송선 문장 전체를 덮어쓰지 않음.",
+    "checks": [
+      "기본 이름 글꼴 추정 211px / 원본·현행 최소 창 226px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 13451,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$tk_slu5b_45_0951_0010_mbn_0",
+        "jp_actor": "武器屋主人",
+        "kr_actor": "무기 상점 주인",
+        "jp_text": "神羅の輸送艇ゲルニカ……<br>あれ　欲しいな",
+        "kr_text": "신라의 수송선 게르니카……<br>그걸 갖고 싶어",
+        "us_text": "I'd kill to get my hands on Shinra's Relnikha... Now that's a ship.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 13973,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$tk_slu5b_45_2141_0010_mbn_0",
+        "jp_actor": "元武器屋",
+        "kr_actor": "무기 상점의 전 주인",
+        "jp_text": "神羅の輸送艇ゲルニカ……<br>あれ　欲しいな",
+        "kr_text": "신라의 수송선 게르니카……<br>그걸 갖고 싶어",
+        "us_text": "The Shinra Relnikha... Oh, what I wouldn't give to have that.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Rebirth",
+        "csv_record": 12810,
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5200_0700_00_cat",
+        "jp_actor": "ケット・シー",
+        "kr_actor": "캐트시",
+        "jp_text": "ななな　ゲルニカですとお～！",
+        "kr_text": "이이이, 이럴 수가! 게르니카~?"
+      },
+      {
+        "edition": "Rebirth",
+        "csv_record": 12837,
+        "file": "8500-GONGE_TxtRes.csv",
+        "id": "$C2710_MAIN_5600_0300_00_csn",
+        "jp_actor": "シスネ",
+        "kr_actor": "시스네",
+        "jp_text": "ゲルニカ……いつの間に！",
+        "kr_text": "게르니카…… 어느 틈에!"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      226
+    ],
+    "current_window_widths": [
+      226,
+      236
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "神羅飛空艇・通路",
+    "japanese_hex": "FA 35 FA 62 FB 98 FA C7 FC 0B CE FB 46 FC 0C",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0230",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "신라비공정ㆍ통로",
+    "current_by_disc": {
+      "1": "꺼닐엔맞질ㆍ빠짐",
+      "2": "신라비공정ㆍ통로",
+      "3": "신라비공정ㆍ통로"
+    },
+    "current_hex_by_disc": {
+      "1": "FA 35 FA 62 FB 98 FA C7 FC 0B CE FB 46 FC 0C",
+      "2": "77 A8 43 FA 1E 96 CE FC 69 8E",
+      "3": "77 A8 43 FA 1E 96 CE FC 69 8E"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0230",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0230",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x0230",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "신라 비공정·통로",
+    "reason": "Q1과 일본어 전문이 같은 구역 이름을 일치.",
+    "checks": [],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 18,
+    "japanese": "{CLOUD}\n「タークス!?」",
+    "japanese_hex": "EA E7 DD 5E D0 4E 58 AE AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0337",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "{CLOUD}\n「턱스!?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「모-크스!?」",
+      "2": "{CLOUD}\n「턱스!?」",
+      "3": "{CLOUD}\n「턱스!?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 5E D0 4E 58 AE AF DE",
+      "2": "EA E7 DD FB 79 58 AE AF DE",
+      "3": "EA E7 DD FB 79 58 AE AF DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0337",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0337",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0337",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0337",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0337",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0337",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「턱스!?」",
+    "reason": "정식 프로젝트의 턱스 표기와 원문 !? 보존.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 2289,
+        "file": "030-SLUM7_TxtRes.csv",
+        "id": "$ev_slum7_8010_0040_cld_0",
+        "jp_actor": "クラウド",
+        "kr_actor": "클라우드",
+        "jp_text": "タークス",
+        "kr_text": "턱스",
+        "us_text": "You!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      98
+    ],
+    "current_window_widths": [
+      98
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 19,
+    "japanese": "ルード\n「……またか」",
+    "japanese_hex": "8A D0 26 E7 DD D2 D2 7D 5F 4B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x044b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "lude",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "루드\n「……또인가」",
+    "current_by_disc": {
+      "1": "은-말\n「……플노들」",
+      "2": "루드\n「……또인가」",
+      "3": "루드\n「……또인가」"
+    },
+    "current_hex_by_disc": {
+      "1": "8A D0 26 E7 DD D2 D2 7D 5F 4B DE",
+      "2": "FA B3 02 E7 DD D2 D2 FA 8E 8F 13 DE",
+      "3": "FA B3 02 E7 DD D2 D2 FA 8E 8F 13 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x044b",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 99,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x044b",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 109,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x044b",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 109,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x044b",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x044b",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x044b",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "루드\n「……또인가」",
+    "reason": "寡默한 짧은 반응. 이름과 처음 침묵 유지.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 27870,
+        "file": "Resident_TxtRes.csv",
+        "id": "$name_lud",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ルード",
+        "kr_text": "루드",
+        "us_text": "Rude",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      99
+    ],
+    "current_window_widths": [
+      99,
+      109
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 20,
+    "japanese": "レノ\n「どうも最近\n いろいろと縁があるな、と」",
+    "japanese_hex": "8C 7A E7 DD 27 69 85 FB 39 FD 22 E7 3F 6D 8F 6D 8F 67 FB 6F 0B 6B 8B 73 3D 67 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x045e",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "lude",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "레노\n「아무래도 최근 여러모로\n 인연이 있구만,이라고」",
+    "current_by_disc": {
+      "1": "음아\n「까부요북꽂\n 사인사인보슴으브을소,보」",
+      "2": "레노\n「아무래도 최근 여러모로\n 인연이 있구만,이라고」",
+      "3": "레노\n「아무래도 최근 여러모로\n 인연이 있구만,이라고」"
+    },
+    "current_hex_by_disc": {
+      "1": "8C 7A E7 DD 27 69 85 FB 39 FD 22 E7 3F 6D 8F 6D 8F 67 FB 6F 0B 6B 8B 73 3D 67 DE",
+      "2": "DC 5F E7 DD 7A 80 4F 45 E4 FC 2B FA 2C E4 82 50 5E 8E E7 3F 8F CB 6C E4 91 22 5C 3D 6C A8 1E DE",
+      "3": "DC 5F E7 DD 7A 80 4F 45 E4 FC 2B FA 2C E4 82 50 5E 8E E7 3F 8F CB 6C E4 91 22 5C 3D 6C A8 1E DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x045e",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 165,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x045e",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 165,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x045e",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 165,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x045e",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              3
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x045e",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              3
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x045e",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "레노\n「요즘은 아무래도\n 이래저래 인연이 있는 모양이라고」",
+    "reason": "레노의 と를 이미 정식으로 반복되는 라고 말버릇과 연결. 독립 쉼표를 한국어 인용 어미에 흡수해 보네, 라고 식의 부자연스러운 중첩 종결을 피함.",
+    "checks": [
+      "이곳의 전문과 같은 현대판 사건은 미확인. 인용 말버릇을 독립 종결로 읽어야 함.",
+      "기본 이름 글꼴 추정 194px / 원본·현행 최소 창 165px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 8567,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_8020_0020_ren_0",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "出番だぞ　と！",
+        "kr_text": "내 차례라고!",
+        "us_text": "I'm damn good at it!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 8571,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_8030_0040_ren_0",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "プロフェッショナルだぞ　と！",
+        "kr_text": "진정한 프로라고!",
+        "us_text": "I'm a consummate professional!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 27880,
+        "file": "Resident_TxtRes.csv",
+        "id": "$name_ren",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "レノ",
+        "kr_text": "레노",
+        "us_text": "Reno",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Rebirth",
+        "csv_record": 19362,
+        "file": "8800-FOREE_TxtRes.csv",
+        "id": "$TEMPL_BOS_20_1100_1600_00_ren",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "飛ばすぞ　と！",
+        "kr_text": "시작해 보자고!"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": "레노의と앞쉼표를자연스러운한국어인용어미에흡수;147의동일구문선례",
+    "final_wording_held": false,
+    "original_window_widths": [
+      165
+    ],
+    "current_window_widths": [
+      165
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 21,
+    "japanese": "レノ\n「この飛空艇には、セフィロスに\n 対抗するために開発された武器や\n マテリアが積んであった」",
+    "japanese_hex": "8C 7A E7 DD 53 7B FB 98 FA C7 FC 0B 75 41 3D 5A 44 A6 8E 58 75 E7 3F FD 04 FE 04 59 8B 5F 83 75 FB 79 FA 8D 55 8D 5F FA 34 FA 67 91 E7 3F 7C 64 88 6A 0B FE CE 99 25 6B 9D 5F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x03c0",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "reno",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "레노\n「이 비공정엔,세피로스에\n 대항하기 위해 개발된 무기나\n 마테리아가 적재되어있지」",
+    "current_by_disc": {
+      "1": "음아\n「렇의엔맞질던클,마데한로스던\n 괄읏면을노오던턱떼더안노깥닮있\n 않롱리위으　죠금브진노」",
+      "2": "레노\n「이 비공정엔,세피로스에\n 대항하기 위해 개발된 무기나\n 마테리아가 적재되어있지」",
+      "3": "레노\n「이 비공정엔,세피로스에\n 대항하기 위해 개발된 무기나\n 마테리아가 적재되어있지」"
+    },
+    "current_hex_by_disc": {
+      "1": "8C 7A E7 DD 53 7B FB 98 FA C7 FC 0B 75 41 3D 5A 44 A6 8E 58 75 E7 3F FD 04 FE 04 59 8B 5F 83 75 FB 79 FA 8D 55 8D 5F FA 34 FA 67 91 E7 3F 7C 64 88 6A 0B FE CE 99 25 6B 9D 5F DE",
+      "2": "DC 5F E7 DD 6C E4 43 FA 1E 96 FB 98 3D 72 76 8E 58 6E E7 3F 42 FC 90 A5 71 E4 6A 01 E4 FC C0 63 FB 8B E4 80 71 28 E7 3F 5A A3 88 7A 13 E4 65 FB CE 47 09 91 9B DE",
+      "3": "DC 5F E7 DD 6C E4 43 FA 1E 96 FB 98 3D 72 76 8E 58 6E E7 3F 42 FC 90 A5 71 E4 6A 01 E4 FC C0 63 FB 8B E4 80 71 28 E7 3F 5A A3 88 7A 13 E4 65 FB CE 47 09 91 9B DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x03c0",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 202,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x03c0",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 202,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x03c0",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 202,
+          "height": 73
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03c0",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "reno",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03c0",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "reno",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03c0",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "reno",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "레노\n「이 비공정에는, 세피로스에\n 대항하려고 개발한 무기와\n 마테리아가 실려 있었어」",
+    "reason": "과거 적재 상태와 목적을 전달. 같은 종결을 23의 단호한 위협에 기계적으로 반복하지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 8567,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_8020_0020_ren_0",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "出番だぞ　と！",
+        "kr_text": "내 차례라고!",
+        "us_text": "I'm damn good at it!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 8571,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_8030_0040_ren_0",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "プロフェッショナルだぞ　と！",
+        "kr_text": "진정한 프로라고!",
+        "us_text": "I'm a consummate professional!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 27880,
+        "file": "Resident_TxtRes.csv",
+        "id": "$name_ren",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "レノ",
+        "kr_text": "레노",
+        "us_text": "Reno",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Rebirth",
+        "csv_record": 19362,
+        "file": "8800-FOREE_TxtRes.csv",
+        "id": "$TEMPL_BOS_20_1100_1600_00_ren",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "飛ばすぞ　と！",
+        "kr_text": "시작해 보자고!"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      202
+    ],
+    "current_window_widths": [
+      202
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 22,
+    "japanese": "ルード\n「……しかし、ウェポンに襲われて\n 海の底に沈んでしまった」",
+    "japanese_hex": "8A D0 26 E7 DD D2 D2 57 4B 57 3D 68 AA 31 98 75 FD 36 97 8D 65 E7 3F FA 0F 7B FC 07 75 FB 89 99 25 57 7D 9D 5F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0475",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "lude",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "루드\n「……허나,웨폰에게 습격당해\n 바다로 가라앉았다」",
+    "current_by_disc": {
+      "1": "은-말\n「……쿠들쿠,우네는좋던닙르안적\n 겨의핥던닝죠금쿠플진노」",
+      "2": "루드\n「……허나,웨폰에게 습격당해\n 바다로 가라앉았다」",
+      "3": "루드\n「……허나,웨폰에게 습격당해\n 바다로 가라앉았다」"
+    },
+    "current_hex_by_disc": {
+      "1": "8A D0 26 E7 DD D2 D2 57 4B 57 3D 68 AA 31 98 75 FD 36 97 8D 65 E7 3F FA 0F 7B FC 07 75 FB 89 99 25 57 7D 9D 5F DE",
+      "2": "FA B3 02 E7 DD D2 D2 FC 93 28 3D FB B9 FC 80 6E 1B E4 FC 66 CA 00 01 E7 3F A7 79 8E E4 13 A8 FB 81 7E 79 DE",
+      "3": "FA B3 02 E7 DD D2 D2 FC 93 28 3D FB B9 FC 80 6E 1B E4 FC 66 CA 00 01 E7 3F A7 79 8E E4 13 A8 FB 81 7E 79 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0475",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 188,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0475",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 188,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0475",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 188,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0475",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0475",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0475",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "루드\n「……하지만, 웨폰의 습격을 받아\n 바다 밑으로 가라앉아 버렸다」",
+    "reason": "웨폰의 공격과 침몰을 원문 발화대로 옮김. 어느 웨폰인지 이름을 추정해 추가하지 않음.",
+    "checks": [
+      "기본 이름 글꼴 추정 187px / 원본·현행 최소 창 188px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 27870,
+        "file": "Resident_TxtRes.csv",
+        "id": "$name_lud",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ルード",
+        "kr_text": "루드",
+        "us_text": "Rude",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      188
+    ],
+    "current_window_widths": [
+      188
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 23,
+    "japanese": "レノ\n「ここにあるものは渡せない。\n セフィロスは、我々が倒す」{NEW}\n「ゆえに、おまえたちとは\n ここで永遠のお別れになる、と」",
+    "japanese_hex": "8C 7A E7 DD 53 53 75 6B 8B 85 7B 41 FD 5D 5B 73 6D 3E E7 3F 5A 44 A6 8E 58 41 3D FC BA FB 74 0B FC B8 59 DE E8 DD 93 6F 75 3D 71 7D 6F 5F 61 67 41 E7 3F 53 53 25 FC 9D FC 54 7B 71 FC 89 8D 75 73 8B 3D 67 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x03d9",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "reno",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "레노\n「이곳에 있는 건 건네줄 수 없다.\n 세피로스는,우리가 쓰러트린다」{NEW}\n「이기에,너희들과는\n 여기서 영원히 작별이란 거다,라고」",
+    "current_by_disc": {
+      "1": "음아\n「렇렇던브을요의클쉽석소사.\n 마데한로스클,힐십으큐면」{NEW}\n「장내던,기플내노뭐보클\n 렇렇금형킨의기핀안던소을,보」",
+      "2": "레노\n「이곳에 있는 건 건네줄 수 없다.\n 세피로스는,우리가 쓰러트린다」{NEW}\n「이기에,너희들과는\n 여기서 영원히 작별이란 거다,라고」",
+      "3": "레노\n「이곳에 있는 건 건네줄 수 없다.\n 세피로스는,우리가 쓰러트린다」{NEW}\n「이기에,너희들과는\n 여기서 영원히 작별이란 거다,라고」"
+    },
+    "current_hex_by_disc": {
+      "1": "8C 7A E7 DD 53 53 75 6B 8B 85 7B 41 FD 5D 5B 73 6D 3E E7 3F 5A 44 A6 8E 58 41 3D FC BA FB 74 0B FC B8 59 DE E8 DD 93 6F 75 3D 71 7D 6F 5F 61 67 41 E7 3F 53 53 25 FC 9D FC 54 7B 71 FC 89 8D 75 73 8B 3D 67 DE",
+      "2": "DC 5F E7 DD 6C FA 1D 6E E4 91 31 E4 19 E4 19 AA FB E5 E4 BB E4 30 79 3E E7 3F 72 76 8E 58 31 3D 68 88 13 E4 FB 7B 50 66 0C 79 DE E8 DD 6C 71 6E 3D 2D FC B6 4B 20 31 E7 3F 82 71 54 E4 FB A0 87 AD E4 FB C6 06 6C C2 E4 18 79 3D A8 1E DE",
+      "3": "DC 5F E7 DD 6C FA 1D 6E E4 91 31 E4 19 E4 19 AA FB E5 E4 BB E4 30 79 3E E7 3F 72 76 8E 58 31 3D 68 88 13 E4 FB 7B 50 66 0C 79 DE E8 DD 6C 71 6E 3D 2D FC B6 4B 20 31 E7 3F 82 71 54 E4 FB A0 87 AD E4 FB C6 06 6C C2 E4 18 79 3D A8 1E DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x03d9",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 190,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x03d9",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 230,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x03d9",
+          "window": 1,
+          "x": 8,
+          "y": 137,
+          "width": 230,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03d9",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "reno",
+              4
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03d9",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "reno",
+              4
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x03d9",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "reno",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "레노\n「여기 있는 건 넘겨줄 수 없어.\n 세피로스는, 우리가 쓰러뜨린다」{NEW}\n「그러니, 너희와는\n 여기서 영원히 작별할 거라고」",
+    "reason": "ゆえに의 인과와 죽음을 빗댄 영원한 작별의 위협을 살림. と앞 쉼표를 한국어 인용 어미에 흡수해 미래와 인용 말버릇을 함께 유지.",
+    "checks": [
+      "전체 사건이 같은 정식 현대 문장 직접 미확인.",
+      "기본 이름 글꼴 추정 186px / 원본·현행 최소 창 190px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 8567,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_8020_0020_ren_0",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "出番だぞ　と！",
+        "kr_text": "내 차례라고!",
+        "us_text": "I'm damn good at it!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 8571,
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_8030_0040_ren_0",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "プロフェッショナルだぞ　と！",
+        "kr_text": "진정한 프로라고!",
+        "us_text": "I'm a consummate professional!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 27880,
+        "file": "Resident_TxtRes.csv",
+        "id": "$name_ren",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "レノ",
+        "kr_text": "레노",
+        "us_text": "Reno",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Rebirth",
+        "csv_record": 19362,
+        "file": "8800-FOREE_TxtRes.csv",
+        "id": "$TEMPL_BOS_20_1100_1600_00_ren",
+        "jp_actor": "レノ",
+        "kr_actor": "레노",
+        "jp_text": "飛ばすぞ　と！",
+        "kr_text": "시작해 보자고!"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": "레노의と앞쉼표를자연스러운한국어인용어미에흡수;147의동일구문선례",
+    "final_wording_held": false,
+    "original_window_widths": [
+      190
+    ],
+    "current_window_widths": [
+      190,
+      230
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 24,
+    "japanese": "ルード\n「邪魔は、させない」",
+    "japanese_hex": "8A D0 26 E7 DD FA 39 FA 69 41 3D 55 5B 73 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0487",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "lude",
+            5
+          ],
+          [
+            "lude",
+            6
+          ],
+          [
+            "lude",
+            7
+          ],
+          [
+            "lude",
+            8
+          ],
+          [
+            "lude",
+            9
+          ],
+          [
+            "lude",
+            10
+          ],
+          [
+            "lude",
+            11
+          ],
+          [
+            "lude",
+            12
+          ],
+          [
+            "lude",
+            13
+          ],
+          [
+            "lude",
+            14
+          ],
+          [
+            "lude",
+            15
+          ],
+          [
+            "lude",
+            16
+          ],
+          [
+            "lude",
+            17
+          ],
+          [
+            "lude",
+            18
+          ],
+          [
+            "lude",
+            19
+          ],
+          [
+            "lude",
+            20
+          ],
+          [
+            "lude",
+            21
+          ],
+          [
+            "lude",
+            22
+          ],
+          [
+            "lude",
+            23
+          ],
+          [
+            "lude",
+            24
+          ],
+          [
+            "lude",
+            25
+          ],
+          [
+            "lude",
+            26
+          ],
+          [
+            "lude",
+            27
+          ],
+          [
+            "lude",
+            28
+          ],
+          [
+            "lude",
+            29
+          ],
+          [
+            "lude",
+            30
+          ],
+          [
+            "lude",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "루드\n「방해는 받지,않겠다」",
+    "current_by_disc": {
+      "1": "은-말\n「낡답클,더석소사」",
+      "2": "루드\n「방해는 받지,않겠다」",
+      "3": "루드\n「방해는 받지,않겠다」"
+    },
+    "current_hex_by_disc": {
+      "1": "8A D0 26 E7 DD FA 39 FA 69 41 3D 55 5B 73 6D DE",
+      "2": "FA B3 02 E7 DD FB 20 01 31 E4 FB 1C 9B 3D 7C 1D 79 DE",
+      "3": "FA B3 02 E7 DD FB 20 01 31 E4 FB 1C 9B 3D 7C 1D 79 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0487",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 129,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0487",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 149,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0487",
+          "window": 1,
+          "x": 116,
+          "y": 120,
+          "width": 149,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0487",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              5
+            ],
+            [
+              "lude",
+              6
+            ],
+            [
+              "lude",
+              7
+            ],
+            [
+              "lude",
+              8
+            ],
+            [
+              "lude",
+              9
+            ],
+            [
+              "lude",
+              10
+            ],
+            [
+              "lude",
+              11
+            ],
+            [
+              "lude",
+              12
+            ],
+            [
+              "lude",
+              13
+            ],
+            [
+              "lude",
+              14
+            ],
+            [
+              "lude",
+              15
+            ],
+            [
+              "lude",
+              16
+            ],
+            [
+              "lude",
+              17
+            ],
+            [
+              "lude",
+              18
+            ],
+            [
+              "lude",
+              19
+            ],
+            [
+              "lude",
+              20
+            ],
+            [
+              "lude",
+              21
+            ],
+            [
+              "lude",
+              22
+            ],
+            [
+              "lude",
+              23
+            ],
+            [
+              "lude",
+              24
+            ],
+            [
+              "lude",
+              25
+            ],
+            [
+              "lude",
+              26
+            ],
+            [
+              "lude",
+              27
+            ],
+            [
+              "lude",
+              28
+            ],
+            [
+              "lude",
+              29
+            ],
+            [
+              "lude",
+              30
+            ],
+            [
+              "lude",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0487",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              5
+            ],
+            [
+              "lude",
+              6
+            ],
+            [
+              "lude",
+              7
+            ],
+            [
+              "lude",
+              8
+            ],
+            [
+              "lude",
+              9
+            ],
+            [
+              "lude",
+              10
+            ],
+            [
+              "lude",
+              11
+            ],
+            [
+              "lude",
+              12
+            ],
+            [
+              "lude",
+              13
+            ],
+            [
+              "lude",
+              14
+            ],
+            [
+              "lude",
+              15
+            ],
+            [
+              "lude",
+              16
+            ],
+            [
+              "lude",
+              17
+            ],
+            [
+              "lude",
+              18
+            ],
+            [
+              "lude",
+              19
+            ],
+            [
+              "lude",
+              20
+            ],
+            [
+              "lude",
+              21
+            ],
+            [
+              "lude",
+              22
+            ],
+            [
+              "lude",
+              23
+            ],
+            [
+              "lude",
+              24
+            ],
+            [
+              "lude",
+              25
+            ],
+            [
+              "lude",
+              26
+            ],
+            [
+              "lude",
+              27
+            ],
+            [
+              "lude",
+              28
+            ],
+            [
+              "lude",
+              29
+            ],
+            [
+              "lude",
+              30
+            ],
+            [
+              "lude",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0487",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "lude",
+              5
+            ],
+            [
+              "lude",
+              6
+            ],
+            [
+              "lude",
+              7
+            ],
+            [
+              "lude",
+              8
+            ],
+            [
+              "lude",
+              9
+            ],
+            [
+              "lude",
+              10
+            ],
+            [
+              "lude",
+              11
+            ],
+            [
+              "lude",
+              12
+            ],
+            [
+              "lude",
+              13
+            ],
+            [
+              "lude",
+              14
+            ],
+            [
+              "lude",
+              15
+            ],
+            [
+              "lude",
+              16
+            ],
+            [
+              "lude",
+              17
+            ],
+            [
+              "lude",
+              18
+            ],
+            [
+              "lude",
+              19
+            ],
+            [
+              "lude",
+              20
+            ],
+            [
+              "lude",
+              21
+            ],
+            [
+              "lude",
+              22
+            ],
+            [
+              "lude",
+              23
+            ],
+            [
+              "lude",
+              24
+            ],
+            [
+              "lude",
+              25
+            ],
+            [
+              "lude",
+              26
+            ],
+            [
+              "lude",
+              27
+            ],
+            [
+              "lude",
+              28
+            ],
+            [
+              "lude",
+              29
+            ],
+            [
+              "lude",
+              30
+            ],
+            [
+              "lude",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "루드\n「방해는, 못 하게 하겠다」",
+    "reason": "させない의 사역 부정을 지켜 너희가 방해하지 못하게 하겠다는 뜻으로. 쉼표를 없애거나 방해받지로 주어를 돌리지 않음.",
+    "checks": [
+      "기본 이름 글꼴 추정 150px / 원본·현행 최소 창 129px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 27870,
+        "file": "Resident_TxtRes.csv",
+        "id": "$name_lud",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "ルード",
+        "kr_text": "루드",
+        "us_text": "Rude",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      129
+    ],
+    "current_window_widths": [
+      129,
+      149
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 25,
+    "japanese": "{CLOUD}\n「この飛空艇には、神羅の新兵器が\n 積んであったのか……」",
+    "japanese_hex": "EA E7 DD 53 7B FB 98 FA C7 FC 0B 75 41 3D FA 35 FA 62 7B FB A8 FA CC FA 67 0B E7 3F FE CE 99 25 6B 9D 5F 7B 4B D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x034f",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            4
+          ],
+          [
+            "cloud",
+            5
+          ],
+          [
+            "cloud",
+            6
+          ],
+          [
+            "cloud",
+            7
+          ],
+          [
+            "cloud",
+            8
+          ],
+          [
+            "cloud",
+            9
+          ],
+          [
+            "cloud",
+            10
+          ],
+          [
+            "cloud",
+            11
+          ],
+          [
+            "cloud",
+            12
+          ],
+          [
+            "cloud",
+            13
+          ],
+          [
+            "cloud",
+            14
+          ],
+          [
+            "cloud",
+            15
+          ],
+          [
+            "cloud",
+            16
+          ],
+          [
+            "cloud",
+            17
+          ],
+          [
+            "cloud",
+            18
+          ],
+          [
+            "cloud",
+            19
+          ],
+          [
+            "cloud",
+            20
+          ],
+          [
+            "cloud",
+            21
+          ],
+          [
+            "cloud",
+            22
+          ],
+          [
+            "cloud",
+            23
+          ],
+          [
+            "cloud",
+            24
+          ],
+          [
+            "cloud",
+            25
+          ],
+          [
+            "cloud",
+            26
+          ],
+          [
+            "cloud",
+            27
+          ],
+          [
+            "cloud",
+            28
+          ],
+          [
+            "cloud",
+            29
+          ],
+          [
+            "cloud",
+            30
+          ],
+          [
+            "cloud",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "{CLOUD}\n「이 비공정에는,신라의 신병기가\n 실려있는 건가……」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「렇의엔맞질던클,꺼닐의옷맨닮으\n 　죠금브진노의들……」",
+      "2": "{CLOUD}\n「이 비공정에는,신라의 신병기가\n 실려있는 건가……」",
+      "3": "{CLOUD}\n「이 비공정에는,신라의 신병기가\n 실려있는 건가……」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 53 7B FB 98 FA C7 FC 0B 75 41 3D FA 35 FA 62 7B FB A8 FA CC FA 67 0B E7 3F FE CE 99 25 6B 9D 5F 7B 4B D2 D2 DE",
+      "2": "EA E7 DD 6C E4 43 FA 1E 96 6E 31 3D 77 A8 7B E4 77 FB 2F 71 13 E7 3F 78 70 91 31 E4 19 13 D2 D2 DE",
+      "3": "EA E7 DD 6C E4 43 FA 1E 96 6E 31 3D 77 A8 7B E4 77 FB 2F 71 13 E7 3F 78 70 91 31 E4 19 13 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x034f",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 206,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x034f",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 206,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x034f",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 206,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x034f",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x034f",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x034f",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「이 비공정에는, 신라의 신병기가\n 실려 있었던 건가……」",
+    "reason": "실려 있었다는 과거 상태와 뒤늦은 확인을 살림.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      206
+    ],
+    "current_window_widths": [
+      206
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 1,
+    "japanese": "神羅飛空艇・研究室",
+    "japanese_hex": "FA 35 FA 62 FB 98 FA C7 FC 0B CE FD 66 FA 33 FD 8E",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x038c",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "신라비공정ㆍ연구실",
+    "current_by_disc": {
+      "1": "꺼닐엔맞질ㆍ뿐깐짜",
+      "2": "신라비공정ㆍ연구실",
+      "3": "신라비공정ㆍ연구실"
+    },
+    "current_hex_by_disc": {
+      "1": "FA 35 FA 62 FB 98 FA C7 FC 0B CE FD 66 FA 33 FD 8E",
+      "2": "77 A8 43 FA 1E 96 CE CB 22 78",
+      "3": "77 A8 43 FA 1E 96 CE CB 22 78"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x038c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x038c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x038c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "신라 비공정·연구실",
+    "reason": "원작의 구획과 중점 보존.",
+    "checks": [],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 5,
+    "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+    "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0589",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mate",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+    "current_by_disc": {
+      "1": "렇안사같테부않롱리위클델적플석죠.\n소던들않롱리위지면적적래것더사.",
+      "2": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "3": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요."
+    },
+    "current_hex_by_disc": {
+      "1": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+      "2": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+      "3": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0589",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0589",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0589",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0589",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0589",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0589",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+    "reason": "동일 일본어 소지 한도 문구를 기발행과 일치.",
+    "checks": [
+      "기본 이름 글꼴 추정 182px / 원본·현행 최소 창 196px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      196
+    ],
+    "current_window_widths": [
+      196
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 7,
+    "japanese": "『エスコードガード』を手にいれた!",
+    "japanese_hex": "B0 6E 58 52 D0 26 0A D0 26 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x062c",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『에스코트 가드』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시에스블-말상-말번지K던사안노!",
+      "2": "『에스코트 가드』를 손에 넣었다!",
+      "3": "『에스코트 가드』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 6E 58 52 D0 26 0A D0 26 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 6E 58 9F 66 E4 13 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 6E 58 9F 66 E4 13 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x062c",
+          "window": 0,
+          "x": 63,
+          "y": 10,
+          "width": 193,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x062c",
+          "window": 0,
+          "x": 63,
+          "y": 10,
+          "width": 208,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x062c",
+          "window": 0,
+          "x": 63,
+          "y": 10,
+          "width": 208,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x062c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x062c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x062c",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『에스코트 가드』를 손에 넣었다!",
+    "reason": "현재 참고판의 장비 이름과 고정 획득 문구 유지. 일본어 エスコード의 끝 글자를 원문에서 바꾸지 않음.",
+    "checks": [
+      "세 장 실제 エスコードガード를 エスコートガード로 원문 교정하지 않음. 물품의 직접 정식 한국어 근거는 미확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      193
+    ],
+    "current_window_widths": [
+      193,
+      208
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 9,
+    "japanese": "『不倶戴天』を手にいれた!",
+    "japanese_hex": "B0 FB 0C FB 58 FB 59 FA 1A B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0772",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre3",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『불구대천』을 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시몸션셜꽃번지K던사안노!",
+      "2": "『불구대천』을 손에 넣었다!",
+      "3": "『불구대천』을 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 FB 0C FB 58 FB 59 FA 1A B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 2C 22 42 FC 22 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 2C 22 42 FC 22 FD C9 8B E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0772",
+          "window": 0,
+          "x": 76,
+          "y": 10,
+          "width": 168,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0772",
+          "window": 0,
+          "x": 76,
+          "y": 10,
+          "width": 183,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0772",
+          "window": 0,
+          "x": 76,
+          "y": 10,
+          "width": 183,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0772",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre3",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0772",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre3",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0772",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre3",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『불구대천』을 손에 넣었다!",
+    "reason": "원작 한자 이름의 현재 표기를 잠정 유지. 고정 획득 문구 적용.",
+    "checks": [
+      "같은 물품의 직접 정식 한국어 명칭 확인 필요."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      168
+    ],
+    "current_window_widths": [
+      168,
+      183
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 11,
+    "japanese": "『ラストエリクサー』を手にいれた!",
+    "japanese_hex": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06da",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『라스트 엘릭서』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시흉스트에리크서-번지K던사안노!",
+      "2": "『라스트 엘릭서』를 손에 넣었다!",
+      "3": "『라스트 엘릭서』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06da",
+          "window": 0,
+          "x": 64,
+          "y": 10,
+          "width": 191,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06da",
+          "window": 0,
+          "x": 64,
+          "y": 10,
+          "width": 206,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06da",
+          "window": 0,
+          "x": 64,
+          "y": 10,
+          "width": 206,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x06da",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre2",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x06da",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre2",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x06da",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre2",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『라스트 엘릭서』를 손에 넣었다!",
+    "reason": "기발행 잠정 이름과 획득 문구를 일치.",
+    "checks": [
+      "라스트 엘릭서의 직접 공식 한국어 물품명은 여전히 확인 필요."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 23356,
+        "file": "Resident_TxtRes.csv",
+        "id": "$item_elixir",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "エリクサー",
+        "kr_text": "엘릭서",
+        "us_text": "Elixir",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      191
+    ],
+    "current_window_widths": [
+      191,
+      206
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 12,
+    "japanese": "『れんぞくぎり』のマテリアを手にいれた!",
+    "japanese_hex": "B0 8D 99 1D 4F 0D 89 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0574",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mate",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『연속베기』마테리아를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시안죠겠래를분번의않롱리위지K던사안노!",
+      "2": "『연속베기』마테리아를 손에 넣었다!",
+      "3": "『연속베기』마테리아를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 8D 99 1D 4F 0D 89 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 CB 74 D8 71 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 CB 74 D8 71 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0574",
+          "window": 0,
+          "x": 45,
+          "y": 16,
+          "width": 229,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0574",
+          "window": 0,
+          "x": 45,
+          "y": 16,
+          "width": 229,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0574",
+          "window": 0,
+          "x": 45,
+          "y": 16,
+          "width": 229,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0574",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0574",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0574",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『연속베기』마테리아를 손에 넣었다!",
+    "reason": "원작 이름의 현재 잠정 표기 유지. の를 의로 풀어 붙이지 않고 획득 문구 일치.",
+    "checks": [
+      "현대판 연속 공격 기술과 동일한 마테리아로 단정하지 않음."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      229
+    ],
+    "current_window_widths": [
+      229
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_3.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 15,
+    "japanese": "{CLOUD}\n「なんだ、ここは……\n 魔晄ジェネレータがあるという事は\n なにかの研究施設なのか?」",
+    "japanese_hex": "EA E7 DD 73 99 1F 3D 53 53 41 D2 D2 E7 3F FA 69 FA 2B 16 AA 78 8C D0 5E 0B 6B 8B 67 6D 69 FB 2D 41 E7 3F 73 75 4B 7B FD 66 FA 33 FE 87 FD A0 73 7B 4B AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x050e",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "{CLOUD}\n「뭐지,여긴……\n 마황 제네레이터가 있다는 건\n 뭔가의 연구 시설인가?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「소죠것,렇렇클……\n 답극갈네실음-모으브을보사부벽클\n 소던들의뿐깐힛쳇소의들?」",
+      "2": "{CLOUD}\n「뭐지,여긴……\n 마황 제네레이터가 있다는 건\n 뭔가의 연구 시설인가?」",
+      "3": "{CLOUD}\n「뭐지,여긴……\n 마황 제네레이터가 있다는 건\n 뭔가의 연구 시설인가?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 73 99 1F 3D 53 53 41 D2 D2 E7 3F FA 69 FA 2B 16 AA 78 8C D0 5E 0B 6B 8B 67 6D 69 FB 2D 41 E7 3F 73 75 4B 7B FD 66 FA 33 FE 87 FD A0 73 7B 4B AF DE",
+      "2": "EA E7 DD 61 9B 3D 82 FA 30 D2 D2 E7 3F 5A FC A5 E4 56 AA DC 6C D9 13 E4 91 79 31 E4 19 E7 3F FB 11 13 7B E4 CB 22 E4 B0 FB 51 8F 13 AF DE",
+      "3": "EA E7 DD 61 9B 3D 82 FA 30 D2 D2 E7 3F 5A FC A5 E4 56 AA DC 6C D9 13 E4 91 79 31 E4 19 E7 3F FB 11 13 7B E4 CB 22 E4 B0 FB 51 8F 13 AF DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x050e",
+          "window": 1,
+          "x": 8,
+          "y": 60,
+          "width": 201,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x050e",
+          "window": 1,
+          "x": 8,
+          "y": 60,
+          "width": 201,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x050e",
+          "window": 1,
+          "x": 8,
+          "y": 60,
+          "width": 201,
+          "height": 73
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x050e",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x050e",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x050e",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「뭐지, 여긴……\n 마황 제너레이터가 있다는 건\n 뭔가를 연구하는 시설인가?」",
+    "reason": "리메이크의 魔晄ジェネレーター→마황 제너레이터를 실제 대조. 事は의 추론을 살리고 현대판 적의 심장 설명을 추가하지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 5923,
+        "file": "050-TNNL4_TxtRes.csv",
+        "id": "$ba_tnnl4_5010_1210_0020_cld_0",
+        "jp_actor": "クラウド",
+        "kr_actor": "클라우드",
+        "jp_text": "魔晄ジェネレーター　ヤツの心臓だ",
+        "kr_text": "마황 제너레이터, 녀석의 심장이다",
+        "us_text": "That's its heart─a mako generator.",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      },
+      {
+        "edition": "Remake",
+        "csv_record": 5925,
+        "file": "050-TNNL4_TxtRes.csv",
+        "id": "$ba_tnnl4_5010_1220_0010_cld_0",
+        "jp_actor": "クラウド",
+        "kr_actor": "클라우드",
+        "jp_text": "あれは　魔晄ジェネレーターか",
+        "kr_text": "저건 마황 제너레이터인가",
+        "us_text": "Is that...? A mako generator!",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      201
+    ],
+    "current_window_widths": [
+      201
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "神羅飛空艇・カーゴルーム",
+    "japanese_hex": "FA 35 FA 62 FB 98 FA C7 FC 0B CE 4A D0 12 8A D0 80",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x041c",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "신라비공정ㆍ적재함",
+    "current_by_disc": {
+      "1": "꺼닐엔맞질ㆍ든-케은-무",
+      "2": "신라비공정ㆍ적재함",
+      "3": "신라비공정ㆍ적재함"
+    },
+    "current_hex_by_disc": {
+      "1": "FA 35 FA 62 FB 98 FA C7 FC 0B CE 4A D0 12 8A D0 80",
+      "2": "77 A8 43 FA 1E 96 CE 65 FB CE E3",
+      "3": "77 A8 43 FA 1E 96 CE 65 FB CE E3"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x041c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x041c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mpnam",
+          "script_offset": "0x041c",
+          "window": null,
+          "preceding_entries": [
+            [
+              "init",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "신라 비공정·화물실",
+    "reason": "カーゴルーム의 구획을 한국어 화물실로 명확히 옮기고 중점 보존.",
+    "checks": [],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [],
+    "current_window_widths": [],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 4,
+    "japanese": "『ハーデス』のマテリアを手にいれた!",
+    "japanese_hex": "B0 40 D0 24 58 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07a6",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mate",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『하데스』마테리아를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시버-그스번의않롱리위지K던사안노!",
+      "2": "『하데스』마테리아를 손에 넣었다!",
+      "3": "『하데스』마테리아를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 40 D0 24 58 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 A5 44 58 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 A5 44 58 FD C9 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x07a6",
+          "window": 0,
+          "x": 55,
+          "y": 16,
+          "width": 210,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x07a6",
+          "window": 0,
+          "x": 55,
+          "y": 16,
+          "width": 220,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x07a6",
+          "window": 0,
+          "x": 55,
+          "y": 16,
+          "width": 220,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07a6",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07a6",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07a6",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『하데스』마테리아를 손에 넣었다!",
+    "reason": "현재 잠정 이름과 고정 획득 문안 유지.",
+    "checks": [
+      "관련 정식 한국어에서 FF7의 이 소환 마테리아를 직접 대조한 근거는 미확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      210
+    ],
+    "current_window_widths": [
+      210,
+      220
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 5,
+    "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+    "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07bb",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "mate",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+    "current_by_disc": {
+      "1": "렇안사같테부않롱리위클델적플석죠.\n소던들않롱리위지면적적래것더사.",
+      "2": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요.",
+      "3": "더이상 마테리아를 가질 수 없음.\n마테리아를 하나 이상 버려주세요."
+    },
+    "current_hex_by_disc": {
+      "1": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+      "2": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E",
+      "3": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x07bb",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x07bb",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x07bb",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 196,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07bb",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07bb",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x07bb",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "mate",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+    "reason": "동일 일본어 소지 한도 안내를 기발행과 일치.",
+    "checks": [
+      "기본 이름 글꼴 추정 182px / 원본·현행 최소 창 196px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      196
+    ],
+    "current_window_widths": [
+      196
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 6,
+    "japanese": "『アウトサイダー』を手にいれた!",
+    "japanese_hex": "B0 6A 68 66 54 6C 1E D0 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0851",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『아웃 사이더』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시위우트서이고-번지K던사안노!",
+      "2": "『아웃 사이더』를 손에 넣었다!",
+      "3": "『아웃 사이더』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 6A 68 66 54 6C 1E D0 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 7A FB B5 E4 6D 6C 55 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 7A FB B5 E4 6D 6C 55 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0851",
+          "window": 0,
+          "x": 67,
+          "y": 10,
+          "width": 185,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0851",
+          "window": 0,
+          "x": 67,
+          "y": 10,
+          "width": 195,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0851",
+          "window": 0,
+          "x": 67,
+          "y": 10,
+          "width": 195,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0851",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0851",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0851",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre1",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『아웃사이더』를 손에 넣었다!",
+    "reason": "불필요한 단어 내부 공백을 바로잡음. 정식 리버스의 별개 인물 별칭 아웃사이더는 어휘 표기만 참고.",
+    "checks": [
+      "비거의 별칭이 이 총의 공식 한국어 이름을 입증하는 것은 아님.",
+      "기본 이름 글꼴 추정 171px / 원본·현행 최소 창 185px. 표현·조사·반복을 줄이지 않고 표시 확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "csv_record": 20135,
+        "file": "Resident_TxtRes.csv",
+        "id": "$CARDG_QST_12_0500_0210_00_bga",
+        "jp_actor": "ビーガ",
+        "kr_actor": "비거",
+        "jp_text": "『アウトサイダーのビーガ』とは　オレのことよ！",
+        "kr_text": "『아웃사이더 비거』가 바로 나라고!"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      185
+    ],
+    "current_window_widths": [
+      185,
+      195
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 10,
+    "japanese": "『ロンギヌス』を手にいれた!",
+    "japanese_hex": "B0 8E 98 0C 76 58 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08ec",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『롱기누스』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시로좋린피스번지K던사안노!",
+      "2": "『롱기누스』를 손에 넣었다!",
+      "3": "『롱기누스』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 8E 98 0C 76 58 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 64 71 FA 58 58 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 64 71 FA 58 58 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x08ec",
+          "window": 0,
+          "x": 77,
+          "y": 10,
+          "width": 165,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x08ec",
+          "window": 0,
+          "x": 77,
+          "y": 10,
+          "width": 175,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x08ec",
+          "window": 0,
+          "x": 77,
+          "y": 10,
+          "width": 175,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08ec",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre2",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08ec",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre2",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x08ec",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre2",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『롱기누스』를 손에 넣었다!",
+    "reason": "현재 잠정 이름과 고정 획득 문구 유지.",
+    "checks": [
+      "관련 정식 한국어의 이 무기 이름 직접 확인 필요."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      165
+    ],
+    "current_window_widths": [
+      165,
+      175
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 11,
+    "japanese": "『ラストエリクサー』を手にいれた!",
+    "japanese_hex": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0987",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre3",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『라스트 엘릭서』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시흉스트에리크서-번지K던사안노!",
+      "2": "『라스트 엘릭서』를 손에 넣었다!",
+      "3": "『라스트 엘릭서』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 86 58 66 6E 88 4E 54 D0 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 A8 58 66 E4 FB 99 FB 8E 54 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0987",
+          "window": 0,
+          "x": 64,
+          "y": 10,
+          "width": 191,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0987",
+          "window": 0,
+          "x": 64,
+          "y": 10,
+          "width": 206,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0987",
+          "window": 0,
+          "x": 64,
+          "y": 10,
+          "width": 206,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0987",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre3",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0987",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre3",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0987",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre3",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『라스트 엘릭서』를 손에 넣었다!",
+    "reason": "Q3/11과 같은 일본어·한국어로 유지.",
+    "checks": [
+      "직접 공식 한국어 물품명 확인 필요."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "csv_record": 23356,
+        "file": "Resident_TxtRes.csv",
+        "id": "$item_elixir",
+        "jp_actor": "",
+        "kr_actor": "",
+        "jp_text": "エリクサー",
+        "kr_text": "엘릭서",
+        "us_text": "Elixir",
+        "source_sheet": "",
+        "match_status": "matched_id"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      191
+    ],
+    "current_window_widths": [
+      191,
+      206
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 13,
+    "japanese": "『ハイウインド』を手にいれた!",
+    "japanese_hex": "B0 40 6C 68 6C 98 26 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a22",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre4",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "『하이윈드』를 손에 넣었다!",
+    "current_by_disc": {
+      "1": "시버이우이좋말번지K던사안노!",
+      "2": "『하이윈드』를 손에 넣었다!",
+      "3": "『하이윈드』를 손에 넣었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "B0 40 6C 68 6C 98 26 B1 9B FA 72 75 6D 8D 5F AE",
+      "2": "FD C8 A5 6C FC D1 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE",
+      "3": "FD C8 A5 6C FC D1 02 FD C9 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a22",
+          "window": 0,
+          "x": 72,
+          "y": 10,
+          "width": 176,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a22",
+          "window": 0,
+          "x": 72,
+          "y": 10,
+          "width": 186,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a22",
+          "window": 0,
+          "x": 72,
+          "y": 10,
+          "width": 186,
+          "height": 25
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0a22",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre4",
+              1
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0a22",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre4",
+              1
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0a22",
+          "window": 0,
+          "preceding_entries": [
+            [
+              "tre4",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "『하이윈드』를 손에 넣었다!",
+    "reason": "정식 하이윈드 어휘와 획득 문구 유지.",
+    "checks": [
+      "이 행은 획득 물품이며 비공정 자체를 새로 얻는다는 뜻으로 해설하지 않음. 시드 리미트 물품의 직접 공식 명칭은 별도 확인점."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "csv_record": 3223,
+        "file": "8200-JUNOE_TxtRes.csv",
+        "id": "$C2210_MAIN_0500_0200_00_cld",
+        "jp_actor": "クラウド",
+        "kr_actor": "클라우드",
+        "jp_text": "ハイウインド",
+        "kr_text": "하이윈드"
+      }
+    ],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      176
+    ],
+    "current_window_widths": [
+      176,
+      186
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 16,
+    "japanese": "{CLOUD}\n「ひどいな……\n メチャメチャだ」",
+    "japanese_hex": "EA E7 DD 43 27 6D 73 D2 D2 E7 3F 82 60 9E 82 60 9E 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0741",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            3
+          ],
+          [
+            "cloud",
+            4
+          ],
+          [
+            "cloud",
+            5
+          ],
+          [
+            "cloud",
+            6
+          ],
+          [
+            "cloud",
+            7
+          ],
+          [
+            "cloud",
+            8
+          ],
+          [
+            "cloud",
+            9
+          ],
+          [
+            "cloud",
+            10
+          ],
+          [
+            "cloud",
+            11
+          ],
+          [
+            "cloud",
+            12
+          ],
+          [
+            "cloud",
+            13
+          ],
+          [
+            "cloud",
+            14
+          ],
+          [
+            "cloud",
+            15
+          ],
+          [
+            "cloud",
+            16
+          ],
+          [
+            "cloud",
+            17
+          ],
+          [
+            "cloud",
+            18
+          ],
+          [
+            "cloud",
+            19
+          ],
+          [
+            "cloud",
+            20
+          ],
+          [
+            "cloud",
+            21
+          ],
+          [
+            "cloud",
+            22
+          ],
+          [
+            "cloud",
+            23
+          ],
+          [
+            "cloud",
+            24
+          ],
+          [
+            "cloud",
+            25
+          ],
+          [
+            "cloud",
+            26
+          ],
+          [
+            "cloud",
+            27
+          ],
+          [
+            "cloud",
+            28
+          ],
+          [
+            "cloud",
+            29
+          ],
+          [
+            "cloud",
+            30
+          ],
+          [
+            "cloud",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "{CLOUD}\n「심하군……\n 엉망진창이다」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「비까사소……\n 여문치여문치것」",
+      "2": "{CLOUD}\n「심하군……\n 엉망진창이다」",
+      "3": "{CLOUD}\n「심하군……\n 엉망진창이다」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 43 27 6D 73 D2 D2 E7 3F 82 60 9E 82 60 9E 1F DE",
+      "2": "EA E7 DD FB 73 A5 23 D2 D2 E7 3F FD 82 FA C6 9D FC 1A 6C 79 DE",
+      "3": "EA E7 DD FB 73 A5 23 D2 D2 E7 3F FD 82 FA C6 9D FC 1A 6C 79 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0741",
+          "window": 1,
+          "x": 28,
+          "y": 40,
+          "width": 110,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0741",
+          "window": 1,
+          "x": 28,
+          "y": 40,
+          "width": 110,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0741",
+          "window": 1,
+          "x": 28,
+          "y": 40,
+          "width": 110,
+          "height": 57
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0741",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              3
+            ],
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0741",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              3
+            ],
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x0741",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              3
+            ],
+            [
+              "cloud",
+              4
+            ],
+            [
+              "cloud",
+              5
+            ],
+            [
+              "cloud",
+              6
+            ],
+            [
+              "cloud",
+              7
+            ],
+            [
+              "cloud",
+              8
+            ],
+            [
+              "cloud",
+              9
+            ],
+            [
+              "cloud",
+              10
+            ],
+            [
+              "cloud",
+              11
+            ],
+            [
+              "cloud",
+              12
+            ],
+            [
+              "cloud",
+              13
+            ],
+            [
+              "cloud",
+              14
+            ],
+            [
+              "cloud",
+              15
+            ],
+            [
+              "cloud",
+              16
+            ],
+            [
+              "cloud",
+              17
+            ],
+            [
+              "cloud",
+              18
+            ],
+            [
+              "cloud",
+              19
+            ],
+            [
+              "cloud",
+              20
+            ],
+            [
+              "cloud",
+              21
+            ],
+            [
+              "cloud",
+              22
+            ],
+            [
+              "cloud",
+              23
+            ],
+            [
+              "cloud",
+              24
+            ],
+            [
+              "cloud",
+              25
+            ],
+            [
+              "cloud",
+              26
+            ],
+            [
+              "cloud",
+              27
+            ],
+            [
+              "cloud",
+              28
+            ],
+            [
+              "cloud",
+              29
+            ],
+            [
+              "cloud",
+              30
+            ],
+            [
+              "cloud",
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「끔찍하군……\n 엉망진창이야」",
+    "reason": "참상을 먼저 보는 짧은 감탄과 뒤의 파괴 상태를 구분. 두 종결을 같은 다로 반복하지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      110
+    ],
+    "current_window_widths": [
+      110
+    ],
+    "root_authored": true,
+    "apply": false
+  },
+  {
+    "field": "Q_4.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 17,
+    "japanese": "{CLOUD}\n「ここはカーゴルームか……」",
+    "japanese_hex": "EA E7 DD 53 53 41 4A D0 12 8A D0 80 4B D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x071d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 2,
+    "current": "{CLOUD}\n「여기가 적재함이군……」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「렇렇클든-케은-무들……」",
+      "2": "{CLOUD}\n「여기가 적재함이군……」",
+      "3": "{CLOUD}\n「여기가 적재함이군……」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 53 53 41 4A D0 12 8A D0 80 4B D2 D2 DE",
+      "2": "EA E7 DD 82 71 13 E4 65 FB CE E3 6C 23 D2 D2 DE",
+      "3": "EA E7 DD 82 71 13 E4 65 FB CE E3 6C 23 D2 D2 DE"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x071d",
+          "window": 1,
+          "x": 28,
+          "y": 40,
+          "width": 167,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x071d",
+          "window": 1,
+          "x": 28,
+          "y": 40,
+          "width": 167,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x071d",
+          "window": 1,
+          "x": 28,
+          "y": 40,
+          "width": 167,
+          "height": 41
+        }
+      ]
+    },
+    "current_references_by_disc": {
+      "1": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x071d",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ],
+      "2": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x071d",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ],
+      "3": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x071d",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "cloud",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "text": "{CLOUD}\n「여긴 화물실인가……」",
+    "reason": "구획을 확인하는 か의 어조. Q4 맵 이름과 화물실을 일치.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "status": "draft",
+    "punctuation_exception": null,
+    "final_wording_held": false,
+    "original_window_widths": [
+      167
+    ],
+    "current_window_widths": [
+      167
+    ],
+    "root_authored": true,
+    "apply": false
+  }
+]

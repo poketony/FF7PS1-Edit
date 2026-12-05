@@ -1,0 +1,52 @@
+{
+  "all_selected_original_scripts_all3_equal": true,
+  "script_excerpts": [
+    {
+      "field": "RCKTBAS1.DAT",
+      "script": "0c7d: wsize 02 08 00 08 00 d5 00 39 00\n0c87: mes 02 46\n0c8a: anime 05 01\n0c8d: turnr 00 c0 02 0f 02\n0c93: anime 06 01\n0c96: wsize 02 08 00 08 00 ec 00 49 00\n0ca0: mes 02 47\n0ca3: move 00 79 fa 49 13\n0ca9: tlkon 01\n0cab: solid 01\n0cad: visi 00\n0caf: ret\n0cb0: xyzi 00 00 2e fa 61 15 07 01 5b 00\n0cbb: solid 01\n0cbd: slidR 00 01\n0cc0: tlkon 00\n0cc2: solid 00\n0cc4: visi 01\n0cc6: msped 00 80 07\n0cca: move 00 33 fa 13 14\n0cd0: wsize 02 08 00 08 00 b7 00 29 00\n0cda: mes 02 48\n0cdd: ret\n0cde: anime 04 01\n0ce1: wsize 02 08 00 08 00 0a 01 49 00\n0ceb: mes 02 49\n0cee: wait 04 00\n0cf1: prtye 00 fe fe\n0cf5: prtyp 08\n0cf7: mmblk 00\n0cf9: mmblk 08\n0cfb: menu 00 07 00\n0cff: wait 10 00\n0d02: req 02 c3\n0d05: wmode 01 02 01\n0d09: wsize 01 72 00 a7 00 be 00 39 00\n0d13: mes 01 0a\n0d16: wait 04 00\n0d19: anime 06 01\n0d1c: wsize 02 08 00 08 00 dd 00 39 00\n0d26: mes 02 4a\n0d29: move 00 79 fa 49 13\n0d2f: tlkon 01\n0d31: solid 01\n0d33: visi 00\n0d35: uc 00\n0d37: menu 00\n0d39: ret"
+    },
+    {
+      "field": "RCKTBAS2.DAT",
+      "script": "07c6: wsize 01 08 00 08 00 63 00 29 00\n07d0: mes 01 4f\n07d3: ret\n07d4: wsize 01 08 00 08 00 84 00 29 00\n07de: mes 01 4c\n07e1: move 00 6a fc e6 11\n07e7: tura 07 08 02\n07eb: anim! 04 01\n07ee: wsize 01 08 00 08 00 ac 00 39 00\n07f8: mes 01 4d\n07fb: req 0b c3\n07fe: req 0c c3\n0801: wait 04 00\n0804: akao 00 00 00 29 38 bd 01 00 00 00 00 00 00\n0812: wait 1a 00\n0815: btlmd 20 00\n0818: batle 00 32 03\n081c: fade 00 00 00 00 00 01 04 00\n0825: anime 00 01\n0828: req 0b c4\n082b: req 0c c4\n082e: fade 00 00 00 00 00 08 01 ff\n0837: fadew\n0838: wait 08 00\n083b: anim! 03 01\n083e: fmove 00 55 fc 0e 12\n0844: turnr 00 a0 02 04 02\n084a: wait 04 00\n084d: wsize 01 08 00 08 00 6a 00 29 00\n0857: mes 01 4e\n085a: ret"
+    },
+    {
+      "field": "RCKTIN2.DAT",
+      "script": "0dd7: wsize 03 67 00 08 00 c7 00 39 00\n0de1: mes 03 49\n0de4: reqew 06 c8\n0de7: wait 04 00\n0dea: anim! 04 01\n0ded: wsize 03 8a 00 08 00 a4 00 39 00\n0df7: mes 03 4b\n0dfa: wait 04 00\n0dfd: btlmd 20 00\n0e00: batle 00 33 03\n0e04: fade 00 00 00 00 00 01 04 00\n0e0d: blink 01\n0e0f: anim! 05 01\n0e12: wait 01 00\n0e15: fade 00 00 00 00 00 08 01 ff\n0e1e: fadew\n0e1f: uc 00\n0e21: menu 00\n0e23: skip 06\n0e25: blink 01\n0e27: dfanm 05 01\n0e2a: ret\n0e2b: wsize 03 dc 00 26 00 52 00 19 00\n0e35: mes 03 4c\n0e38: ret"
+    }
+  ],
+  "reference_owner_not_always_speaker": [
+    {
+      "field": "RCKTBAS1.DAT",
+      "string_id": 65,
+      "owner": "cloud/4",
+      "display_speaker": "警備兵"
+    },
+    {
+      "field": "RCKTBAS1.DAT",
+      "string_id": 69,
+      "owner": "cloud/4",
+      "display_speaker": "警備隊長"
+    },
+    {
+      "field": "RCKTBAS1.DAT",
+      "string_id": 75,
+      "owners": [
+        "line1/4",
+        "line2/4",
+        "line3/4",
+        "line4/4"
+      ],
+      "display_speaker": "{CID}"
+    },
+    {
+      "field": "RCKTBAS1.DAT",
+      "string_id": 10,
+      "owner": "cid/6..31",
+      "display_speaker": "none;system_button_hint"
+    }
+  ],
+  "party_hint_flow": "CIDお願い73→party関連prtye/prtyp/mmblk→menu00 07 00→名前なし操作案内10→CID74。数値ごとの詳細な編成制限を実機で確認したものではない。",
+  "battle_links": "BAS2/77の後0x0818はbatle818、TIN2/75の後0x0e00はbatle819。134で翻訳した同じ選択戦闘の続き。",
+  "runtime_checked": false,
+  "no_build_or_execution": true
+}

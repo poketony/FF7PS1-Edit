@@ -1,0 +1,4561 @@
+[
+  {
+    "field": "GON_I.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 4,
+    "japanese": "アイテム屋",
+    "japanese_hex": "6A 6C 64 80 FB 0F",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x03a2",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "아이템점",
+    "text": "아이템점",
+    "reason": "기존 아이템점은 상점의 기능을 정확히 보여 주므로 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "아이템점",
+      "2": "아이템점",
+      "3": "아이템점"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_I.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 63,
+    "japanese": "「おお……買いものにきたのか?」\n    アイテムを買いたい\n    話を聞きたい\n    特に用事はない",
+    "japanese_hex": "DD 71 71 D2 D2 FD 45 6D 85 7B 75 4D 5F 7B 4B AF DE E7 3F 3F 3F 3F 6A 6C 64 80 9B FD 45 6D 5F 6D E7 3F 3F 3F 3F FC 9B 9B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB B0 75 FC 8C FB 2D 41 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0414",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "item",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「오오……뭔가 사러온겐가?」\n    아이템을 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+    "text": "「오오……물건을 사러 왔나?」\n    아이템을 사고 싶다\n    이야기를 듣고 싶다\n    별다른 볼일은 없다",
+    "reason": "물건을 사러 왔는지 묻는 상인의 말. 사고싶다의 띄어쓰기와 볼일없어라는 갑작스러운 반말 응답을 선택지의 일관된 서술형으로 정리.",
+    "checks": [
+      "첫째·둘째·셋째 항목 순서와 네 칸 들여쓰기 유지. 다른 가게의 공통 뒤 두 항목과 연결.",
+      "ASK 48 05 01 3F 01 03 06."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「오오……뭔가 사러온겐가?」\n    아이템을 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "2": "「오오……뭔가 사러온겐가?」\n    아이템을 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "3": "「오오……뭔가 사러온겐가?」\n    아이템을 사고싶다\n    이야기를 듣고싶다\n    볼일없어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0414",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 196,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0414",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 196,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0414",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 196,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_I.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 67,
+    "japanese": "「神羅のやつらは、村の安全など\n 考えずに、魔晄炉を建設した。\n その結果が、これさ」",
+    "japanese_hex": "DD FA 35 FA 62 7B 91 63 87 41 3D FB 3B 7B FB 00 FA 92 73 27 E7 3F FC 91 6F 19 75 3D FA 69 FA 2B FB A7 9B FD 25 FD A0 57 5F 3E E7 3F 5D 7B FA B5 FA 95 0B 3D 53 8D 55 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0447",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "item",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+    "text": "「신라 놈들은, 마을의 안전 따위는\n 생각하지도 않고, 마황로를 지었지.\n 그 결과가, 이 꼴이야」",
+    "reason": "안전을 외면한 신라에 대한 주민의 분노. 마을의 처참한 현재를 가리키는 これさ를 이 꼴이야로 살리고 따윈·안하고라는 생략 대신 조사와 띄어쓰기 복원.",
+    "checks": [
+      "GON_WA2/67·GNINN/67과 실제 일본어·바이트·화법이 같은 주민 설명. 같은 번역을 사용."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "2": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "3": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0447",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 224,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0447",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 224,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0447",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 224,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_I.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 68,
+    "japanese": "「ある日、魔晄炉が大爆発を起こした。\n その事故に巻きこまれて\n 多くの村人が死んでしまった……」",
+    "japanese_hex": "DD 6B 8B FC 30 3D FA 69 FA 2B FB A7 0B FA 09 FA 20 FA 8D 9B FC 2E 53 57 5F 3E E7 3F 5D 7B FB 2D FC A0 75 FC 1B 4D 53 7D 8D 65 E7 3F FC 27 4F 7B FB 3B FB 91 0B FA 26 99 25 57 7D 9D 5F D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x045c",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "item",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+    "text": "「어느 날, 마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려\n 많은 마을 사람들이 죽고 말았지……」",
+    "reason": "대폭발과 마을 사람들의 죽음을 말하는 기억. 人が 아닌 村人를 마을 사람들로, しまった의 참담함을 죽고 말았지로.",
+    "checks": [
+      "GON_WA2/68·GNINN/68과 같은 원문 반복.",
+      "기본 이름 기준 글꼴 추정 224px / 현행 창 232px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "2": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "3": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x045c",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 232,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x045c",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 232,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x045c",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 232,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_I.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 69,
+    "japanese": "「魔晄炉の爆発事故が起こってから\n ずいぶんたつが、そのつめあとは\n いまだに村のあちこちに残っている」",
+    "japanese_hex": "DD FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 0B FC 2E 53 9D 65 4B 87 E7 3F 19 6D 05 99 5F 63 0B 3D 5D 7B 63 83 6B 67 41 E7 3F 6D 7D 1F 75 FB 3B 7B 6B 61 53 61 75 FC B0 9D 65 6D 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x046b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "item",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+    "text": "「마황로 폭발 사고가 일어난 지도\n 오래됐지만, 그 상처는\n 아직도 마을 곳곳에 남아 있지」",
+    "reason": "사고 뒤 오랜 시간과 남아 있는 피해를 함께 말함. 현행의 자연스러운 상처라는 비유를 살리고 조사·띄어쓰기 정리.",
+    "checks": [
+      "GON_WA2/69·GNINN/69와 같은 원문 반복."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "2": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "3": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x046b",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 210,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x046b",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 210,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x046b",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 210,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 3,
+    "japanese": "武器屋",
+    "japanese_hex": "FA 34 FA 67 FB 0F",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x03a2",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "무기점",
+    "text": "무기점",
+    "reason": "무기를 파는 두 층의 지도명은 같은 武器屋이므로 기존 무기점 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "무기점",
+      "2": "무기점",
+      "3": "무기점"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 61,
+    "japanese": "「え……何の用かしら?」\n    アクセサリーを買いたい\n    話を聞きたい\n    特に用事はない",
+    "japanese_hex": "DD 6F D2 D2 FB 27 7B FC 8C 4B 57 87 AF DE E7 3F 3F 3F 3F 6A 4E 5A 54 88 D0 9B FD 45 6D 5F 6D E7 3F 3F 3F 3F FC 9B 9B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB B0 75 FC 8C FB 2D 41 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0502",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "woman",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「어……무슨 용무이신지?」\n    악세사리를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+    "text": "「어……무슨 일이세요?」\n    액세서리를 사고 싶다\n    이야기를 듣고 싶다\n    별다른 볼일은 없다",
+    "reason": "머뭇거리는 첫말과 부드러운 상점 주인의 질문. 용무이신지라는 불완전한 격식을 자연스러운 질문으로, 악세사리는 액세서리로.",
+    "checks": [
+      "상품만 다르고 뒤 두 응답은60·62·63과 같은 일본어. 동일 한국어 유지.",
+      "ASK 48 05 01 3D 01 03 08."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「어……무슨 용무이신지?」\n    악세사리를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "2": "「어……무슨 용무이신지?」\n    악세사리를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "3": "「어……무슨 용무이신지?」\n    악세사리를 사고싶다\n    이야기를 듣고싶다\n    볼일없어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0502",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 167,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0502",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 167,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0502",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 167,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 70,
+    "japanese": "「わたしたちゴンガガ村の住人は\n 魔晄炉の爆発事故があってからは\n 魔晄エネルギーの利用を止めて\n 自然とともに生きることを選んだの」",
+    "japanese_hex": "DD 97 5F 57 5F 61 12 98 0A 0A FB 3B 7B FB 35 FB 91 41 E7 3F FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 0B 6B 9D 65 4B 87 41 E7 3F FA 69 FA 2B 6E 78 8A 0C D0 7B FD 4A FC 8C 9B FA 54 83 65 E7 3F FA 1F FC 92 67 67 85 75 FA 15 4D 8B 53 67 9B FC 04 99 1F 7B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0535",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "woman",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「우리들 공가가 마을의 사람들은\n 마황로의 폭발사고가 일어난 후로\n 마황 에너지의 이용을 멈추고\n 자연과 함께 사는 것을 택했어요」",
+    "text": "「우리 곤가가 마을 사람들은\n 마황로 폭발 사고가 난 뒤로\n 마황 에너지 사용을 그만두고\n 자연과 함께 살아가기로 했어요」",
+    "reason": "원작 주민이 직접 말하는 선택. 자연주의를 작품 전체의 단일 정답처럼 설명하지 않고 사고 뒤 이 마을이 택한 삶을 부드러운 해요체로.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「우리들 공가가 마을의 사람들은\n 마황로의 폭발사고가 일어난 후로\n 마황 에너지의 이용을 멈추고\n 자연과 함께 사는 것을 택했어요」",
+      "2": "「우리들 공가가 마을의 사람들은\n 마황로의 폭발사고가 일어난 후로\n 마황 에너지의 이용을 멈추고\n 자연과 함께 사는 것을 택했어요」",
+      "3": "「우리들 공가가 마을의 사람들은\n 마황로의 폭발사고가 일어난 후로\n 마황 에너지의 이용을 멈추고\n 자연과 함께 사는 것을 택했어요」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0535",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 207,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0535",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 207,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0535",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 207,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 71,
+    "japanese": "「神羅の魔晄炉がなくても\n 人は生きていけるのよ」",
+    "japanese_hex": "DD FA 35 FA 62 7B FA 69 FA 2B FB A7 0B 73 4F 65 85 E7 3F FB 91 41 FA 15 4D 65 6D 51 8B 7B 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0544",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "woman",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「신라의 마황로가 없어도\n 사람은 살아갈 수 있는걸요」",
+    "text": "「신라의 마황로가 없어도\n 사람은 살아갈 수 있는걸요」",
+    "reason": "사람은 살아갈 수 있는걸요라는 현행이 주민의 다정하지만 분명한 확신에 맞아 유지.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「신라의 마황로가 없어도\n 사람은 살아갈 수 있는걸요」",
+      "2": "「신라의 마황로가 없어도\n 사람은 살아갈 수 있는걸요」",
+      "3": "「신라의 마황로가 없어도\n 사람은 살아갈 수 있는걸요」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0544",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 180,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0544",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 180,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0544",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 180,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA1.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 88,
+    "japanese": "「武器は、2階で売っているわ。\n そこの柱をのぼってちょうだい」",
+    "japanese_hex": "DD FA 34 FA 67 41 3D 35 FB 15 25 FC A1 9D 65 6D 8B 97 3E E7 3F 5D 53 7B FC CD 9B 7B 09 9D 65 61 A3 69 1F 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0553",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "woman",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「무기는 2층에서 팔고 있어요.\n 저쪽의 봉을 타고 올라가시길」",
+    "text": "「무기는, 2층에서 팔아요.\n 저기 있는 기둥을 타고 올라가세요」",
+    "reason": "위층 상점으로 안내하는 말. 柱를 기둥으로 바로잡고 올라가시길이라는 끊긴 문서체를 자연스러운 권유로.",
+    "checks": [
+      "원래 숫자2와 쉼표·줄 유지. 실제 기둥의 화면 위치는 사용자 확인.",
+      "기본 이름 기준 글꼴 추정 198px / 현행 창 194px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「무기는 2층에서 팔고 있어요.\n 저쪽의 봉을 타고 올라가시길」",
+      "2": "「무기는 2층에서 팔고 있어요.\n 저쪽의 봉을 타고 올라가시길」",
+      "3": "「무기는 2층에서 팔고 있어요.\n 저쪽의 봉을 타고 올라가시길」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0553",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 194,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0553",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 194,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0553",
+          "window": 1,
+          "x": 8,
+          "y": 138,
+          "width": 194,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 3,
+    "japanese": "武器屋",
+    "japanese_hex": "FA 34 FA 67 FB 0F",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x02be",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "무기점",
+    "text": "무기점",
+    "reason": "GON_WA1과 같은 武器屋·무기점 지도명 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "무기점",
+      "2": "무기점",
+      "3": "무기점"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 60,
+    "japanese": "「ほお……何か用かい?」\n    武器を買いたい\n    話を聞きたい\n    特に用事はない",
+    "japanese_hex": "DD 49 71 D2 D2 FB 27 4B FC 8C 4B 6D AF DE E7 3F 3F 3F 3F FA 34 FA 67 9B FD 45 6D 5F 6D E7 3F 3F 3F 3F FC 9B 9B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB B0 75 FC 8C FB 2D 41 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0484",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「호오……뭐야?」\n    무기를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+    "text": "「호오……무슨 볼일이지?」\n    무기를 사고 싶다\n    이야기를 듣고 싶다\n    별다른 볼일은 없다",
+    "reason": "ほお라는 반응과 남성 상인의 친근하고 조금 무뚝뚝한 물음. 현행의 뭐야보다 실제 볼일을 묻는 뜻을 살림.",
+    "checks": [
+      "ASK 48 05 01 3C 01 03 07.",
+      "기본 이름 기준 글꼴 추정 154px / 현행 창 158px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「호오……뭐야?」\n    무기를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "2": "「호오……뭐야?」\n    무기를 사고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "3": "「호오……뭐야?」\n    무기를 사고싶다\n    이야기를 듣고싶다\n    볼일없어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0484",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 158,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0484",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 158,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0484",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 158,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 67,
+    "japanese": "「神羅のやつらは、村の安全など\n 考えずに、魔晄炉を建設した。\n その結果が、これさ」",
+    "japanese_hex": "DD FA 35 FA 62 7B 91 63 87 41 3D FB 3B 7B FB 00 FA 92 73 27 E7 3F FC 91 6F 19 75 3D FA 69 FA 2B FB A7 9B FD 25 FD A0 57 5F 3E E7 3F 5D 7B FA B5 FA 95 0B 3D 53 8D 55 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04b7",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+    "text": "「신라 놈들은, 마을의 안전 따위는\n 생각하지도 않고, 마황로를 지었지.\n 그 결과가, 이 꼴이야」",
+    "reason": "GON_I/67과 일본어·바이트가 같은 사고 설명. 같은 말투와 한국어를 사용.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "2": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "3": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04b7",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 224,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04b7",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 224,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04b7",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 224,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 68,
+    "japanese": "「ある日、魔晄炉が大爆発を起こした。\n その事故に巻きこまれて\n 多くの村人が死んでしまった……」",
+    "japanese_hex": "DD 6B 8B FC 30 3D FA 69 FA 2B FB A7 0B FA 09 FA 20 FA 8D 9B FC 2E 53 57 5F 3E E7 3F 5D 7B FB 2D FC A0 75 FC 1B 4D 53 7D 8D 65 E7 3F FC 27 4F 7B FB 3B FB 91 0B FA 26 99 25 57 7D 9D 5F D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04cc",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+    "text": "「어느 날, 마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려\n 많은 마을 사람들이 죽고 말았지……」",
+    "reason": "GON_I/68과 같은 원문. 피해자의 마을 사람들·마지막 탄식까지 연결.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 224px / 현행 창 232px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "2": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "3": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04cc",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 232,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04cc",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 232,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04cc",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 232,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GON_WA2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 69,
+    "japanese": "「魔晄炉の爆発事故が起こってから\n ずいぶんたつが、そのつめあとは\n いまだに村のあちこちに残っている」",
+    "japanese_hex": "DD FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 0B FC 2E 53 9D 65 4B 87 E7 3F 19 6D 05 99 5F 63 0B 3D 5D 7B 63 83 6B 67 41 E7 3F 6D 7D 1F 75 FB 3B 7B 6B 61 53 61 75 FC B0 9D 65 6D 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04db",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+    "text": "「마황로 폭발 사고가 일어난 지도\n 오래됐지만, 그 상처는\n 아직도 마을 곳곳에 남아 있지」",
+    "reason": "GON_I/69와 같은 원문. 오래됐다는 시간과 여전히 남은 상처를 같은 한국어로.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "2": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "3": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04db",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 210,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04db",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 210,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04db",
+          "window": 1,
+          "x": 8,
+          "y": 8,
+          "width": 210,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 5,
+    "japanese": "宿屋",
+    "japanese_hex": "FC 14 FB 0F",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0411",
+        "window": null,
+        "preceding_entries": [
+          [
+            "init",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "여관",
+    "text": "여관",
+    "reason": "원래 宿屋에 맞는 여관 지도명 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "여관",
+      "2": "여관",
+      "3": "여관"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 12,
+    "japanese": "『エクスポーション』を手にいれた!",
+    "japanese_hex": "B0 6E 4E 58 31 D0 56 A2 98 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a37",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "tre",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『엑스포션』을 손에 넣었다!",
+    "text": "『엑스포션』을 손에 넣었다!",
+    "reason": "지정 획득 문구 손에 넣었다!와 현행 물품명을 유지.",
+    "checks": [
+      "엑스포션은 이전42·94와 같은 잠정 표기. 로컬 정식 대조표에 없고 관련 작품의 같은 물품 한국어 직접 자료를 아직 확인하지 못했으므로 정식 확정이라고 쓰지 않음."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『엑스포션』을 손에 넣었다!",
+      "2": "『엑스포션』을 손에 넣었다!",
+      "3": "『엑스포션』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a37",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 195,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a37",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 195,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a37",
+          "window": 0,
+          "x": 62,
+          "y": 10,
+          "width": 195,
+          "height": 25
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 62,
+    "japanese": "「ああ……何か用か?」\n    宿泊したい\n    話を聞きたい\n    特に用事はない",
+    "japanese_hex": "DD 6B 6B D2 D2 FB 27 4B FC 8C 4B AF DE E7 3F 3F 3F 3F FC 14 FD C8 57 5F 6D E7 3F 3F 3F 3F FC 9B 9B FC 86 4D 5F 6D E7 3F 3F 3F 3F FB B0 75 FC 8C FB 2D 41 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x089e",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「아아……뭐야?」\n    묵고싶다\n    이야기를 듣고싶다\n    볼일없어",
+    "text": "「아아……무슨 볼일이지?」\n    묵고 싶다\n    이야기를 듣고 싶다\n    별다른 볼일은 없다",
+    "reason": "무뚝뚝한 여관 주인의 질문. 첫 응답은 숙박 뜻을 자연스럽게 유지하고 뒤 두 공통 선택지는 다른 가게와 똑같이 연결.",
+    "checks": [
+      "ASK 48 05 01 3E 01 03 06.",
+      "기본 이름 기준 글꼴 추정 154px / 현행 창 148px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「아아……뭐야?」\n    묵고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "2": "「아아……뭐야?」\n    묵고싶다\n    이야기를 듣고싶다\n    볼일없어",
+      "3": "「아아……뭐야?」\n    묵고싶다\n    이야기를 듣고싶다\n    볼일없어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x089e",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 148,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x089e",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 148,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x089e",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 148,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 67,
+    "japanese": "「神羅のやつらは、村の安全など\n 考えずに、魔晄炉を建設した。\n その結果が、これさ」",
+    "japanese_hex": "DD FA 35 FA 62 7B 91 63 87 41 3D FB 3B 7B FB 00 FA 92 73 27 E7 3F FC 91 6F 19 75 3D FA 69 FA 2B FB A7 9B FD 25 FD A0 57 5F 3E E7 3F 5D 7B FA B5 FA 95 0B 3D 53 8D 55 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x098d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+    "text": "「신라 놈들은, 마을의 안전 따위는\n 생각하지도 않고, 마황로를 지었지.\n 그 결과가, 이 꼴이야」",
+    "reason": "GON_I/67·GON_WA2/67과 같은 주민 설명. 어느 가게에서 듣더라도 같은 원문을 다르게 바꾸지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "2": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」",
+      "3": "「신라녀석들은,마을의 안전따윈\n 생각조차 안하고 마황로를 건설했지.\n 그 결과가 이거야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x098d",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 224,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x098d",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 224,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x098d",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 224,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 68,
+    "japanese": "「ある日、魔晄炉が大爆発を起こした。\n その事故に巻きこまれて\n 多くの村人が死んでしまった……」",
+    "japanese_hex": "DD 6B 8B FC 30 3D FA 69 FA 2B FB A7 0B FA 09 FA 20 FA 8D 9B FC 2E 53 57 5F 3E E7 3F 5D 7B FB 2D FC A0 75 FC 1B 4D 53 7D 8D 65 E7 3F FC 27 4F 7B FB 3B FB 91 0B FA 26 99 25 57 7D 9D 5F D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09a2",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+    "text": "「어느 날, 마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려\n 많은 마을 사람들이 죽고 말았지……」",
+    "reason": "GON_I/68·GON_WA2/68과 같은 원문 반복.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 224px / 현행 창 232px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "2": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」",
+      "3": "「어느 날,마황로가 대폭발을 일으켰어.\n 그 사고에 휘말려서\n 많은 사람들이 죽어버렸지……」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x09a2",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 232,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x09a2",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 232,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x09a2",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 232,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 69,
+    "japanese": "「魔晄炉の爆発事故が起こってから\n ずいぶんたつが、そのつめあとは\n いまだに村のあちこちに残っている」",
+    "japanese_hex": "DD FA 69 FA 2B FB A7 7B FA 20 FA 8D FB 2D FC A0 0B FC 2E 53 9D 65 4B 87 E7 3F 19 6D 05 99 5F 63 0B 3D 5D 7B 63 83 6B 67 41 E7 3F 6D 7D 1F 75 FB 3B 7B 6B 61 53 61 75 FC B0 9D 65 6D 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09b1",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+    "text": "「마황로 폭발 사고가 일어난 지도\n 오래됐지만, 그 상처는\n 아직도 마을 곳곳에 남아 있지」",
+    "reason": "GON_I/69·GON_WA2/69와 같은 원문 반복.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "2": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」",
+      "3": "「마황로의 폭발사고가 일어난 후\n 꽤나 지났지만,그 상처는\n 아직도 마을 곳곳에 남아있지」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x09b1",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 210,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x09b1",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 210,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x09b1",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 210,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 73,
+    "japanese": "「……金が足りないな。\n 金をためてから、来るんだな」",
+    "japanese_hex": "DD D2 D2 FA 99 0B FB BA 89 73 6D 73 3E E7 3F FA 99 9B 5F 83 65 4B 87 3D FC 87 8B 99 1F 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0907",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0923",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「……돈이 부족하군\n 돈을 좀 모으고 오라고」",
+    "text": "「……돈이 부족하군.\n 돈을 모아서, 다시 오라고」",
+    "reason": "부족한 숙박료에 관한 주인의 다소 무뚝뚝한 말. 빠진 마침표와 원래 쉼표를 복원.",
+    "checks": [
+      "80길·300길 분기의 부족 안내가 같은73을 공유. 금액을 이 줄에 새로 보충하지 않음."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「……돈이 부족하군\n 돈을 좀 모으고 오라고」",
+      "2": "「……돈이 부족하군\n 돈을 좀 모으고 오라고」",
+      "3": "「……돈이 부족하군\n 돈을 좀 모으고 오라고」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0907",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 180,
+          "height": 41
+        },
+        {
+          "message_offset": "0x0923",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 180,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0907",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 180,
+          "height": 41
+        },
+        {
+          "message_offset": "0x0923",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 180,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0907",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 180,
+          "height": 41
+        },
+        {
+          "message_offset": "0x0923",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 180,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 74,
+    "japanese": "「一泊80ギルだぜ」\n    80ギル払う\n    払わない",
+    "japanese_hex": "DD FA 5D FD C8 3B 33 0C 8A 1F 1B DE E7 3F 3F 3F 3F 3B 33 0C 8A FE 69 69 E7 3F 3F 3F 3F FE 69 97 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x08d4",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「하룻밤에 80길 이야」\n    80길 낸다\n    안낸다",
+    "text": "「하룻밤에 80길이야」\n    80길을 낸다\n    내지 않는다",
+    "reason": "하룻밤 요금과 지불 선택. 길 이야를 바로잡고 금액 뒤 목적격 조사 복원.",
+    "checks": [
+      "84와 같은 문구에 실제 숫자만 다르므로 다른 부분을 동일하게 사용. 선택지 순서·네 칸 들여쓰기 유지.",
+      "ASK 48 05 01 4A 01 02 06."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「하룻밤에 80길 이야」\n    80길 낸다\n    안낸다",
+      "2": "「하룻밤에 80길 이야」\n    80길 낸다\n    안낸다",
+      "3": "「하룻밤에 80길 이야」\n    80길 낸다\n    안낸다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x08d4",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 159,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x08d4",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 159,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x08d4",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 159,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 84,
+    "japanese": "「一泊300ギルだぜ」\n    300ギル払う\n    払わない",
+    "japanese_hex": "DD FA 5D FD C8 36 33 33 0C 8A 1F 1B DE E7 3F 3F 3F 3F 36 33 33 0C 8A FE 69 69 E7 3F 3F 3F 3F FE 69 97 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x08c1",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「하룻밤에 300길 이야」\n    300길 낸다\n    안낸다",
+    "text": "「하룻밤에 300길이야」\n    300길을 낸다\n    내지 않는다",
+    "reason": "후기 요금300길을 원래대로.74의 공통 문장과 선택지 표현을 연결.",
+    "checks": [
+      "요금 차이는 원래 이벤트의 진행값 조건으로 구별. 임의로80길로 통일하지 않음.",
+      "ASK 48 05 01 54 01 02 06."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「하룻밤에 300길 이야」\n    300길 낸다\n    안낸다",
+      "2": "「하룻밤에 300길 이야」\n    300길 낸다\n    안낸다",
+      "3": "「하룻밤에 300길 이야」\n    300길 낸다\n    안낸다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x08c1",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 137,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x08c1",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 137,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x08c1",
+          "window": 1,
+          "x": 98,
+          "y": 8,
+          "width": 137,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": []
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 159,
+    "japanese": "{BARRET}\n「うなされていたみたいだな」{NEW}\n「調子はどうだ?」\n    いいみたいだ\n    わるい\n    よくわからない",
+    "japanese_hex": "EB E7 DD 69 73 55 8D 65 6D 5F 7F 5F 6D 1F 73 DE E8 DD FD 05 FB 0D 41 27 69 1F AF DE E7 3F 3F 3F 3F 6D 6D 7F 5F 6D 1F E7 3F 3F 3F 3F 97 8B 6D E7 3F 3F 3F 3F 95 4F 97 4B 87 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0624",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「시달리는 것 같았어」{NEW}\n「상태는 어때?」\n    괜찮아\n    나빠\n    잘 모르겠어",
+    "text": "{BARRET}\n「악몽에 시달렸나 보군」{NEW}\n「상태는 어때?」\n    괜찮은 것 같아\n    안 좋아\n    잘 모르겠어",
+    "reason": "깨어난 클라우드에게 묻는 바레트. うなされる는 악몽에 시달리는 상태로, いいみたいだ의 불확정은 괜찮은 것 같아로 살림.",
+    "checks": [
+      "첫 선택160·둘째161·셋째162. 세 응답·순서·원래 페이지와 줄·들여쓰기 유지. 의학적 가위눌림이라고 좁히지 않음.",
+      "ASK 48 05 00 9F 01 03 06."
+    ],
+    "controls": [
+      "EB",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「시달리는 것 같았어」{NEW}\n「상태는 어때?」\n    괜찮아\n    나빠\n    잘 모르겠어",
+      "2": "{BARRET}\n「시달리는 것 같았어」{NEW}\n「상태는 어때?」\n    괜찮아\n    나빠\n    잘 모르겠어",
+      "3": "{BARRET}\n「시달리는 것 같았어」{NEW}\n「상태는 어때?」\n    괜찮아\n    나빠\n    잘 모르겠어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0624",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 173,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0624",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 173,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0624",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 173,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 160,
+    "japanese": "{BARRET}\n「そりゃ、良かったな。\n まったく、どうなることかと\n 思ったぜ」",
+    "japanese_hex": "EB E7 DD 5D 89 9F 3D FC C5 4B 9D 5F 73 3E E7 3F 7D 9D 5F 4F 3D 27 69 73 8B 53 67 4B 67 E7 3F FC 8D 9D 5F 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x063e",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「그럼,다행이군.\n 진짜,어떻게 되련지\n 했다고」",
+    "text": "{BARRET}\n「그럼, 다행이군.\n 정말, 어찌 되는 건가\n 싶었다고」",
+    "reason": "괜찮다는 답에 안도하는 말. 어떻게 되련지 했다고라는 현행을 한국어의 자연스러운 회상으로.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「그럼,다행이군.\n 진짜,어떻게 되련지\n 했다고」",
+      "2": "{BARRET}\n「그럼,다행이군.\n 진짜,어떻게 되련지\n 했다고」",
+      "3": "{BARRET}\n「그럼,다행이군.\n 진짜,어떻게 되련지\n 했다고」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x063e",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 157,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x063e",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 157,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x063e",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 157,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 161,
+    "japanese": "{BARRET}\n「そうか……\n でもよ、そうも言ってらんねえぜ」",
+    "japanese_hex": "EB E7 DD 5D 69 4B D2 D2 E7 3F 25 85 95 3D 5D 69 85 FC 58 9D 65 87 99 79 6F 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0653",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「그래……\n 그래도,그런 말 할 때가 아니야」",
+    "text": "{BARRET}\n「그래……\n 그래도, 이러고만 있을 수는 없잖아」",
+    "reason": "상태가 좋지 않다는 답을 받고도 움직여야 한다는 바레트. 말을 할 때가 아니라는 핀잔보다 そうも言ってらんねえ의 상황상 머무를 수 없다는 뜻으로.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 206px / 현행 창 205px. 창 경계 확인."
+    ],
+    "controls": [
+      "EB",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「그래……\n 그래도,그런 말 할 때가 아니야」",
+      "2": "{BARRET}\n「그래……\n 그래도,그런 말 할 때가 아니야」",
+      "3": "{BARRET}\n「그래……\n 그래도,그런 말 할 때가 아니야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0653",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 205,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0653",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 205,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0653",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 205,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 162,
+    "japanese": "{BARRET}\n「そんなとこだろうな。\n ま、あんまり悩まねえこった」",
+    "japanese_hex": "EB E7 DD 5D 99 73 67 53 1F 8F 69 73 3E E7 3F 7D 3D 6B 99 7D 89 FD C7 7D 79 6F 53 9D 5F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0662",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「그렇겠지.\n 뭐,심각하겐 고민말라고」",
+    "text": "{BARRET}\n「그렇겠지.\n 뭐, 너무 심각하게 생각하진 마」",
+    "reason": "상태를 모르겠다는 대답을 받아들이면서 과한 고민을 누그러뜨리는 바레트. 심각하겐 고민말라고라는 압축을 풀어 자연스럽게.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 184px / 현행 창 177px. 창 경계 확인."
+    ],
+    "controls": [
+      "EB",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「그렇겠지.\n 뭐,심각하겐 고민말라고」",
+      "2": "{BARRET}\n「그렇겠지.\n 뭐,심각하겐 고민말라고」",
+      "3": "{BARRET}\n「그렇겠지.\n 뭐,심각하겐 고민말라고」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0662",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 177,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0662",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 177,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0662",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 177,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 163,
+    "japanese": "{TIFA}\n「あのね、{CLOUD}。\n {AERITH}が\n いなくなっちゃったの」",
+    "japanese_hex": "EC E7 DD 6B 7B 79 3D EA 3E E7 3F ED 0B E7 3F 6D 73 4F 73 9D 61 9F 9D 5F 7B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0675",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「저기,{CLOUD}.\n {AERITH}가\n 없어져버렸어」",
+    "text": "{TIFA}\n「저기, {CLOUD}.\n {AERITH}가\n 없어져 버렸어」",
+    "reason": "조심스럽게 소식을 전하는 티파. 이 단계에서 알고 있는 부재만 말하고 행선지나 죽음을 대신 설명하지 않음.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "EA",
+      "E7",
+      "ED",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「저기,{CLOUD}.\n {AERITH}가\n 없어져버렸어」",
+      "2": "{TIFA}\n「저기,{CLOUD}.\n {AERITH}가\n 없어져버렸어」",
+      "3": "{TIFA}\n「저기,{CLOUD}.\n {AERITH}가\n 없어져버렸어」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0675",
+          "window": 1,
+          "x": 28,
+          "y": 58,
+          "width": 161,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0675",
+          "window": 1,
+          "x": 28,
+          "y": 58,
+          "width": 161,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0675",
+          "window": 1,
+          "x": 28,
+          "y": 58,
+          "width": 161,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 164,
+    "japanese": "{BARRET}\n「みんなは{AERITH}を\n 探しに行ってる」",
+    "japanese_hex": "EB E7 DD 7F 99 73 41 ED 9B E7 3F FD 03 57 75 FA 7E 9D 65 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0688",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「모두 {AERITH}를\n 찾으러 갔다」",
+    "text": "{BARRET}\n「다들 {AERITH}를\n 찾으러 나갔어」",
+    "reason": "다른 동료들이 찾으러 간 현재 상황을 구어로. 티파와 바레트가 방에 있는데 모든 인물이 사라졌다는 식으로 확대하지 않음.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "ED",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「모두 {AERITH}를\n 찾으러 갔다」",
+      "2": "{BARRET}\n「모두 {AERITH}를\n 찾으러 갔다」",
+      "3": "{BARRET}\n「모두 {AERITH}를\n 찾으러 갔다」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0688",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 164,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0688",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 164,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0688",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 164,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 165,
+    "japanese": "{CLOUD}\n「……古代種の都。\n {AERITH}はそこに向かっている。\n メテオを防ぐ手段があるらしいんだ」",
+    "japanese_hex": "EA E7 DD D2 D2 FB 2E FB 2F FB 30 7B FC 09 3E E7 3F ED 41 5D 53 75 FD 33 4B 9D 65 6D 8B 3E E7 3F 82 64 70 9B FA 8B 0F FA 72 FC 49 0B 6B 8B 87 57 6D 99 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0484",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「……고대종의 도시.\n {AERITH}는 그곳으로 향했어.\n 메테오를 막을 방법이 있는 것 같아」",
+    "text": "{CLOUD}\n「……고대종의 도시.\n {AERITH}는 그리로 향하고 있어.\n 메테오를 막을 방법이 있는 모양이야」",
+    "reason": "向かっている라는 현재 진행과 らしい의 전언을 살림. 꿈에서 얻은 정보를 여기서 모든 진실을 아는 말로 확정하지 않음.",
+    "checks": [
+      "정식 忘らるる都=잊혀진 도시는 별도 이름이다. 원문 古代種の都라는 묘사를 같은 장소라는 이유로 그 고유명으로 덮어쓰지 않음.",
+      "기본 이름 기준 글꼴 추정 210px / 현행 창 220px. 창 경계 확인."
+    ],
+    "controls": [
+      "EA",
+      "E7",
+      "E7",
+      "ED",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「……고대종의 도시.\n {AERITH}는 그곳으로 향했어.\n 메테오를 막을 방법이 있는 것 같아」",
+      "2": "{CLOUD}\n「……고대종의 도시.\n {AERITH}는 그곳으로 향했어.\n 메테오를 막을 방법이 있는 것 같아」",
+      "3": "{CLOUD}\n「……고대종의 도시.\n {AERITH}는 그곳으로 향했어.\n 메테오를 막을 방법이 있는 것 같아」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0484",
+          "window": 2,
+          "x": 84,
+          "y": 8,
+          "width": 220,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0484",
+          "window": 2,
+          "x": 84,
+          "y": 8,
+          "width": 220,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0484",
+          "window": 2,
+          "x": 84,
+          "y": 8,
+          "width": 220,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 166,
+    "japanese": "{BARRET}\n「{AERITH}が一人で!?\n なんだって一人で\n 行っちまうんだよ!」",
+    "japanese_hex": "EB E7 DD ED 0B FA 5D FB 91 25 AE AF E7 3F 73 99 1F 9D 65 FA 5D FB 91 25 E7 3F FA 7E 9D 61 7D 69 99 1F 95 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x069b",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「{AERITH}가 혼자서!?\n 그렇다고 혼자서\n 가버리다니!」",
+    "text": "{BARRET}\n「{AERITH}가 혼자서!?\n 왜 혼자서\n 가 버린 거야!」",
+    "reason": "놀람 뒤 혼자 간 이유를 따져 묻는 걱정. なんだって를 그렇다고라는 양보로 잘못 바꾼 현행을 왜로 복원.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "ED",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「{AERITH}가 혼자서!?\n 그렇다고 혼자서\n 가버리다니!」",
+      "2": "{BARRET}\n「{AERITH}가 혼자서!?\n 그렇다고 혼자서\n 가버리다니!」",
+      "3": "{BARRET}\n「{AERITH}가 혼자서!?\n 그렇다고 혼자서\n 가버리다니!」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x069b",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 175,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x069b",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 175,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x069b",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 175,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 167,
+    "japanese": "{BARRET}\n「おい、オレたちも行くぞ」",
+    "japanese_hex": "EB E7 DD 71 6D 3D 70 8C 5F 61 85 FA 7E 4F 1D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06ae",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「어이,우리들도 가자고」",
+    "text": "{BARRET}\n「어이, 우리도 가자고」",
+    "reason": "일행도 뒤쫓자는 바레트. 이름 삽입과 쉼표 유지.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「어이,우리들도 가자고」",
+      "2": "{BARRET}\n「어이,우리들도 가자고」",
+      "3": "{BARRET}\n「어이,우리들도 가자고」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06ae",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 154,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06ae",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 154,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06ae",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 154,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 168,
+    "japanese": "{CLOUD}\n「メテオを防ぐことができるのは\n 古代種……{AERITH}だけだ」",
+    "japanese_hex": "EA E7 DD 82 64 70 9B FA 8B 0F 53 67 0B 25 4D 8B 7B 41 E7 3F FB 2E FB 2F FB 30 D2 D2 ED 1F 51 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x049b",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「메테오를 막을 수 있는 건\n 고대종……{AERITH} 뿐이야」",
+    "text": "{CLOUD}\n「메테오를 막을 수 있는 건\n 고대종……{AERITH}뿐이야」",
+    "reason": "고대종과 에어리스를 말줄임으로 연결하는 원형. 뿐이야의 불필요한 앞 공백만 정리.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7",
+      "ED"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「메테오를 막을 수 있는 건\n 고대종……{AERITH} 뿐이야」",
+      "2": "{CLOUD}\n「메테오를 막을 수 있는 건\n 고대종……{AERITH} 뿐이야」",
+      "3": "{CLOUD}\n「메테오를 막을 수 있는 건\n 고대종……{AERITH} 뿐이야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x049b",
+          "window": 2,
+          "x": 90,
+          "y": 8,
+          "width": 214,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x049b",
+          "window": 2,
+          "x": 90,
+          "y": 8,
+          "width": 214,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x049b",
+          "window": 2,
+          "x": 90,
+          "y": 8,
+          "width": 214,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 169,
+    "japanese": "{TIFA}\n「それならなおさらよ。\n {AERITH}にもしものことがあったら\n どうするの?\n セフィロスが気づいたら大変よ」",
+    "japanese_hex": "EC E7 DD 5D 8D 73 87 73 71 55 87 95 3E E7 3F ED 75 85 57 85 7B 53 67 0B 6B 9D 5F 87 E7 3F 27 69 59 8B 7B AF E7 3F 5A 44 A6 8E 58 0B FA 3A 23 6D 5F 87 FA 09 FA 7A 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07c2",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "tifa",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「그렇기에 더욱이야.\n {AERITH}에게 무슨 일이 생기면\n 어떻게 할건데?\n 세피로스에게 들킨다면 큰일이야」",
+    "text": "{TIFA}\n「그러니까 더더욱 가야지.\n {AERITH}에게 무슨 일이라도 생기면\n 어떡해?\n 세피로스가 알아채면 큰일이잖아」",
+    "reason": "에어리스 혼자 맡을 수밖에 없다는 말이야말로 함께 가야 할 이유라는 티파. 현행 그렇기에 더욱이야를 자연스러운 구어로 풀고 다급한 걱정을 살림.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "E7",
+      "ED",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「그렇기에 더욱이야.\n {AERITH}에게 무슨 일이 생기면\n 어떻게 할건데?\n 세피로스에게 들킨다면 큰일이야」",
+      "2": "{TIFA}\n「그렇기에 더욱이야.\n {AERITH}에게 무슨 일이 생기면\n 어떻게 할건데?\n 세피로스에게 들킨다면 큰일이야」",
+      "3": "{TIFA}\n「그렇기에 더욱이야.\n {AERITH}에게 무슨 일이 생기면\n 어떻게 할건데?\n 세피로스에게 들킨다면 큰일이야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x07c2",
+          "window": 1,
+          "x": 28,
+          "y": 18,
+          "width": 226,
+          "height": 89
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x07c2",
+          "window": 1,
+          "x": 28,
+          "y": 18,
+          "width": 226,
+          "height": 89
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x07c2",
+          "window": 1,
+          "x": 28,
+          "y": 18,
+          "width": 226,
+          "height": 89
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 170,
+    "japanese": "{CLOUD}\n「セフィロスは……もう、知っている」",
+    "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 41 D2 D2 85 69 3D FC 85 9D 65 6D 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04b3",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「세피로스는……이미,알고 있어」",
+    "text": "{CLOUD}\n「세피로스는……이미, 알고 있어」",
+    "reason": "이미 알고 있다는 불길한 확신. 원래 말줄임과 쉼표 유지, 다른 판본의 세계 설정은 보충하지 않음.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 192px / 현행 창 203px. 창 경계 확인."
+    ],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「세피로스는……이미,알고 있어」",
+      "2": "{CLOUD}\n「세피로스는……이미,알고 있어」",
+      "3": "{CLOUD}\n「세피로스는……이미,알고 있어」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04b3",
+          "window": 2,
+          "x": 101,
+          "y": 8,
+          "width": 203,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04b3",
+          "window": 2,
+          "x": 101,
+          "y": 8,
+          "width": 203,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04b3",
+          "window": 2,
+          "x": 101,
+          "y": 8,
+          "width": 203,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 171,
+    "japanese": "{BARRET}\n「おい!\n おまえ、なんだってチンタラしてるんだ?」",
+    "japanese_hex": "EB E7 DD 71 6D AE E7 3F 71 7D 6F 3D 73 99 1F 9D 65 60 98 5E 86 57 65 8B 99 1F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06c3",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「어이!\n 이자식,뭘 망설이고 있는 거야?」",
+    "text": "{BARRET}\n「어이!\n 너, 왜 그렇게 꾸물대는 거냐?」",
+    "reason": "당장 가려는 바레트가 클라우드의 지체를 재촉. チンタラ의 꾸물거림을 살리고 원작에 없는 새 욕설은 보충하지 않음.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「어이!\n 이자식,뭘 망설이고 있는 거야?」",
+      "2": "{BARRET}\n「어이!\n 이자식,뭘 망설이고 있는 거야?」",
+      "3": "{BARRET}\n「어이!\n 이자식,뭘 망설이고 있는 거야?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06c3",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 237,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06c3",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 237,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06c3",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 237,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 172,
+    "japanese": "{TIFA}\n「行きましょ、{CLOUD}」",
+    "japanese_hex": "EC E7 DD FA 7E 4D 7D 57 A3 3D EA DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04c6",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「가자,{CLOUD}」",
+    "text": "{TIFA}\n「가자, {CLOUD}」",
+    "reason": "함께 가자고 권하는 티파. 기존 자연스러운 말에 원래 쉼표 뒤 공백 정리.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "EA"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「가자,{CLOUD}」",
+      "2": "{TIFA}\n「가자,{CLOUD}」",
+      "3": "{TIFA}\n「가자,{CLOUD}」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04c6",
+          "window": 1,
+          "x": 28,
+          "y": 58,
+          "width": 178,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04c6",
+          "window": 1,
+          "x": 28,
+          "y": 58,
+          "width": 178,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04c6",
+          "window": 1,
+          "x": 28,
+          "y": 58,
+          "width": 178,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 173,
+    "japanese": "{CLOUD}\n「いやだ」",
+    "japanese_hex": "EA E7 DD 6D 91 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04db",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「싫어」",
+    "text": "{CLOUD}\n「싫어」",
+    "reason": "짧고 분명한 싫어 유지.183의 반복 첫말과 연결.",
+    "checks": [
+      "같은 いやだ를 싫어로 연결.183의 말줄임은 별도 보존."
+    ],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「싫어」",
+      "2": "{CLOUD}\n「싫어」",
+      "3": "{CLOUD}\n「싫어」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04db",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04db",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04db",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 174,
+    "japanese": "{CLOUD}\n「俺、また\n おかしくなるかもしれない」",
+    "japanese_hex": "EA E7 DD FC B1 3D 7D 5F E7 3F 71 4B 57 4F 73 8B 4B 85 57 8D 73 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04ee",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「난,또다시\n 이상해질지도 몰라」",
+    "text": "{CLOUD}\n「난, 또\n 이상해질지도 몰라」",
+    "reason": "다시 자기 통제를 잃을지 모른다는 두려움. 원작의 불확정을 유지하고 정신 상태의 원인을 대사 밖에서 확정해 넣지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「난,또다시\n 이상해질지도 몰라」",
+      "2": "{CLOUD}\n「난,또다시\n 이상해질지도 몰라」",
+      "3": "{CLOUD}\n「난,또다시\n 이상해질지도 몰라」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04ee",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 166,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04ee",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 166,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04ee",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 166,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 175,
+    "japanese": "{CLOUD}\n「セフィロスがそばに来ると\n 俺はまた……」",
+    "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 0B 5D 01 75 FC 87 8B 67 E7 3F FC B1 41 7D 5F D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x04ff",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「세피로스의 근처에 간다면\n 나는 또다시……」",
+    "text": "{CLOUD}\n「세피로스가 가까이 오면\n 나는 또……」",
+    "reason": "そばに来る의 주체는 세피로스다. 현행의 세피로스 근처에 간다면이라는 행위 방향을 바로잡고 끊긴 자기 두려움은 완성하지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「세피로스의 근처에 간다면\n 나는 또다시……」",
+      "2": "{CLOUD}\n「세피로스의 근처에 간다면\n 나는 또다시……」",
+      "3": "{CLOUD}\n「세피로스의 근처에 간다면\n 나는 또다시……」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x04ff",
+          "window": 2,
+          "x": 135,
+          "y": 8,
+          "width": 169,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x04ff",
+          "window": 2,
+          "x": 135,
+          "y": 8,
+          "width": 169,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x04ff",
+          "window": 2,
+          "x": 135,
+          "y": 8,
+          "width": 169,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 176,
+    "japanese": "{BARRET}\n「ああ、そうだよ。\n おまえのせいでセフィロスは\n 黒マテリアを手に入れたんだ。\n 責任を取れ!」",
+    "japanese_hex": "EB E7 DD 6B 6B 3D 5D 69 1F 95 3E E7 3F 71 7D 6F 7B 5B 6D 25 5A 44 A6 8E 58 41 E7 3F FA 18 7C 64 88 6A 9B FA 72 75 FB 0A 8D 5F 99 1F 3E E7 3F FD 24 FC CC 9B FB 8F 8D AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0512",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「아아,그래.\n 너 때문에 세피로스는\n 흑 마테리아를 손에 넣었잖아.\n 책임을 지라고!」",
+    "text": "{BARRET}\n「그래, 맞아.\n 너 때문에 세피로스는\n 흑 마테리아를 손에 넣었지.\n 책임을 져!」",
+    "reason": "책임을 회피하지 말라는 바레트의 거친 요구. 원래 행위·대상·마침표와 느낌표를 유지하고 인물의 질책을 작품의 의학적·도덕적 최종 판정으로 확대하지 않음.",
+    "checks": [
+      "Rebirth $C3010_MAIN_2600_0900_00_ntk의 정식 흑 마테리아 참고. 이 줄은 플레이어 획득창이 아닌 인물의 서술이며 획득 건수에 추가하지 않음."
+    ],
+    "controls": [
+      "EB",
+      "E7",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「아아,그래.\n 너 때문에 세피로스는\n 흑 마테리아를 손에 넣었잖아.\n 책임을 지라고!」",
+      "2": "{BARRET}\n「아아,그래.\n 너 때문에 세피로스는\n 흑 마테리아를 손에 넣었잖아.\n 책임을 지라고!」",
+      "3": "{BARRET}\n「아아,그래.\n 너 때문에 세피로스는\n 흑 마테리아를 손에 넣었잖아.\n 책임을 지라고!」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0512",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 202,
+          "height": 89
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0512",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 202,
+          "height": 89
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0512",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 202,
+          "height": 89
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C3010_MAIN_2600_0900_00_ntk",
+        "japanese": "我々は　その漆黒の宝珠を<br>『黒マテリア』と呼んでいます",
+        "korean": "저희는 그 칠흑의 보주를<br>『흑 마테리아』라고 부릅니다",
+        "scope": "흑 마테리아 이름의 공식 근거. 같은 대화 장면으로 취급하지 않음."
+      }
+    ],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 177,
+    "japanese": "{CLOUD}\n「責任?」",
+    "japanese_hex": "EA E7 DD FD 24 FC CC AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0527",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「책임?」",
+    "text": "{CLOUD}\n「책임?」",
+    "reason": "직전 責任を取れ를 되받는 책임? 유지. 같은 핵심어를 새 동의어로 바꾸지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「책임?」",
+      "2": "{CLOUD}\n「책임?」",
+      "3": "{CLOUD}\n「책임?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0527",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0527",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0527",
+          "window": 2,
+          "x": 149,
+          "y": 8,
+          "width": 98,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 178,
+    "japanese": "{BARRET}\n「おまえはよ、なるほど\n いろんな問題を抱えてるんだろうさ。\n 自分のことよくわかんねえんだもんな」",
+    "japanese_hex": "EB E7 DD 71 7D 6F 41 95 3D 73 8B 49 27 E7 3F 6D 8F 99 73 FC BF FD 3B 9B FE 42 6F 65 8B 99 1F 8F 69 55 3E E7 3F FA 1F FA 81 7B 53 67 95 4F 97 4B 99 79 6F 99 1F 85 99 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06d8",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「너란 녀석은…,과연\n 여러 가지 문제를 갖고 있군.\n 자신에 대한 일도 잘 모르니까 말야」",
+    "text": "{BARRET}\n「하긴, 너도\n 이런저런 문제를 안고 있겠지.\n 자신에 대해서도 잘 모르니까」",
+    "reason": "클라우드가 안고 있는 문제를 인정하는 양보의 말. 과연 갖고 있군이라는 현행의 단정과 말야라는 과한 생략을 고치고 추측 だろうさ를 살림.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「너란 녀석은…,과연\n 여러 가지 문제를 갖고 있군.\n 자신에 대한 일도 잘 모르니까 말야」",
+      "2": "{BARRET}\n「너란 녀석은…,과연\n 여러 가지 문제를 갖고 있군.\n 자신에 대한 일도 잘 모르니까 말야」",
+      "3": "{BARRET}\n「너란 녀석은…,과연\n 여러 가지 문제를 갖고 있군.\n 자신에 대한 일도 잘 모르니까 말야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06d8",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 222,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06d8",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 222,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06d8",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 222,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 179,
+    "japanese": "{BARRET}\n「でもよ、{CLOUD}。\n オレたちが乗っちまった\n この列車はよ、途中下車はナシだぜ」",
+    "japanese_hex": "EB E7 DD 25 85 95 3D EA 3E E7 3F 70 8C 5F 61 0B FC 19 9D 61 7D 9D 5F E7 3F 53 7B FA 87 FB 52 41 95 3D FD 46 FB 9F FB 08 FB 52 41 72 56 1F 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06ec",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「그래도 말야,{CLOUD}.\n 우리들이 탄 이 열차엔\n 도중하차는 없다고」",
+    "text": "{BARRET}\n「그래도 말이야, {CLOUD}.\n 우리가 올라타 버린\n 이 열차에는, 중도 하차란 없다고」",
+    "reason": "한번 함께 시작한 여정을 떠날 수 없다는 열차 비유. 말야를 말이야로, 실제 この의 이를 보존하고 바레트의 구어를 살림.",
+    "checks": [
+      "후반 FSHIP_23/10·FSHIP_3/30·32의 실제 열차 대사를 원문 색인에서 대조. 거기는 できねえ/できない, 이번은 ナシ여서 말 전체의 완전 일치라고 하지는 않음. 로컬 Remake/Rebirth에서 같은 중도하차 일본어는 찾지 못함."
+    ],
+    "controls": [
+      "EB",
+      "E7",
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「그래도 말야,{CLOUD}.\n 우리들이 탄 이 열차엔\n 도중하차는 없다고」",
+      "2": "{BARRET}\n「그래도 말야,{CLOUD}.\n 우리들이 탄 이 열차엔\n 도중하차는 없다고」",
+      "3": "{BARRET}\n「그래도 말야,{CLOUD}.\n 우리들이 탄 이 열차엔\n 도중하차는 없다고」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06ec",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 222,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06ec",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 222,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06ec",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 222,
+          "height": 73
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 180,
+    "japanese": "{TIFA}\n「{CLOUD}、ここまで来たのよ……\n セフィロスと決着をつけるんでしょ?」",
+    "japanese_hex": "EC E7 DD EA 3D 53 53 7D 25 FC 87 5F 7B 95 D2 D2 E7 3F 5A 44 A6 8E 58 67 FA 7F FB 09 9B 63 51 8B 99 25 57 A3 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x053a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「{CLOUD},여기까지 와버린걸……\n 세피로스와 마무리를 지어야 하잖아?」",
+    "text": "{TIFA}\n「{CLOUD}, 여기까지 왔잖아……\n 세피로스와 결판을 낼 거지?」",
+    "reason": "같이 걸어온 길과 세피로스와의 결심을 상기시키는 티파. 여기까지 와버린걸이라는 과한 후회·완결 인상과 마무리라는 흐린 표현을 정리.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「{CLOUD},여기까지 와버린걸……\n 세피로스와 마무리를 지어야 하잖아?」",
+      "2": "{TIFA}\n「{CLOUD},여기까지 와버린걸……\n 세피로스와 마무리를 지어야 하잖아?」",
+      "3": "{TIFA}\n「{CLOUD},여기까지 와버린걸……\n 세피로스와 마무리를 지어야 하잖아?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x053a",
+          "window": 1,
+          "x": 28,
+          "y": 38,
+          "width": 227,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x053a",
+          "window": 1,
+          "x": 28,
+          "y": 38,
+          "width": 227,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x053a",
+          "window": 1,
+          "x": 28,
+          "y": 38,
+          "width": 227,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 181,
+    "japanese": "{BARRET}\n「しょうがねえやつだぜ……」{NEW}\n「あのな、考えてみろよ。\n 自分のこと、全部わかってるやつなんて\n 世の中に何人いると思ってんだ?」{NEW}\n「誰だって、わけわかんねえから\n あ〜だこ〜だ、なやむんだろ?」{NEW}\n「それでもみんななんとか生きてる。\n 逃げ出したりしないでよう。\n そういうもんじゃねえのか?」",
+    "japanese_hex": "EB E7 DD 57 A3 69 0B 79 6F 91 63 1F 1B D2 D2 DE E8 DD 6B 7B 73 3D FC 91 6F 65 7F 8F 95 3E E7 3F FA 1F FA 81 7B 53 67 3D FA 92 FB 18 97 4B 9D 65 8B 91 63 73 99 65 E7 3F FA 58 7B FB 9F 75 FB 27 FB 91 6D 8B 67 FC 8D 9D 65 99 1F AF DE E8 DD FB 94 1F 9D 65 3D 97 51 97 4B 99 79 6F 4B 87 E7 3F 6B D1 1F 53 D1 1F 3D 73 91 81 99 1F 8F AF DE E8 DD 5D 8D 25 85 7F 99 73 73 99 67 4B FA 15 4D 65 8B 3E E7 3F FB 84 11 FA 6F 57 5F 89 57 73 6D 25 95 69 3E E7 3F 5D 69 6D 69 85 99 17 9F 79 6F 7B 4B AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06fd",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「손 쓸 도리도 없는 녀석이구만……」{NEW}\n「이봐,생각해보라고.\n 자신에 대해 전부 아는 녀석따위\n 이 세상에 몇명이나 있다고 생각해?」{NEW}\n「누구던 간에,잘 모르니까\n 이것저것,고민하겠지?」{NEW}\n「그래도 모두들 어떻게든 살고 있어.\n 도망치지 않고서 말이지.\n 그런 거 아니겠어?」",
+    "text": "{BARRET}\n「못 말리는 녀석이군……」{NEW}\n「이봐, 생각해 봐.\n 자신에 대해, 전부 알고 있는 놈이\n 세상에 몇이나 된다고 생각하냐?」{NEW}\n「누구나, 잘 모르니까\n 이〜렇다 저〜렇다, 고민하는 거잖아?」{NEW}\n「그래도 다들 어떻게든 살아가.\n 도망치지 않고 말이야.\n 그런 거 아니냐?」",
+    "reason": "짜증 섞인 첫말에서 누구나 자신을 다 모르며 살아간다는 조언으로. しょうがねえ를 손 쓸 도리도 없다는 지나친 절망으로 만들지 않고 원래 あ〜だこ〜だ의 늘이는 리듬도 살림.",
+    "checks": [
+      "원래4페이지와 두 물결표 유지. 보편적 진리를 증명하는 서술이 아니라 당시 바레트가 전하는 삶의 조언. 계속 갈 책임과 실제 두려움의 긴장은 지우지 않음.",
+      "기본 이름 기준 글꼴 추정 227px / 현행 창 221px. 창 경계 확인."
+    ],
+    "controls": [
+      "EB",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「손 쓸 도리도 없는 녀석이구만……」{NEW}\n「이봐,생각해보라고.\n 자신에 대해 전부 아는 녀석따위\n 이 세상에 몇명이나 있다고 생각해?」{NEW}\n「누구던 간에,잘 모르니까\n 이것저것,고민하겠지?」{NEW}\n「그래도 모두들 어떻게든 살고 있어.\n 도망치지 않고서 말이지.\n 그런 거 아니겠어?」",
+      "2": "{BARRET}\n「손 쓸 도리도 없는 녀석이구만……」{NEW}\n「이봐,생각해보라고.\n 자신에 대해 전부 아는 녀석따위\n 이 세상에 몇명이나 있다고 생각해?」{NEW}\n「누구던 간에,잘 모르니까\n 이것저것,고민하겠지?」{NEW}\n「그래도 모두들 어떻게든 살고 있어.\n 도망치지 않고서 말이지.\n 그런 거 아니겠어?」",
+      "3": "{BARRET}\n「손 쓸 도리도 없는 녀석이구만……」{NEW}\n「이봐,생각해보라고.\n 자신에 대해 전부 아는 녀석따위\n 이 세상에 몇명이나 있다고 생각해?」{NEW}\n「누구던 간에,잘 모르니까\n 이것저것,고민하겠지?」{NEW}\n「그래도 모두들 어떻게든 살고 있어.\n 도망치지 않고서 말이지.\n 그런 거 아니겠어?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x06fd",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 221,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x06fd",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 221,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x06fd",
+          "window": 0,
+          "x": 8,
+          "y": 8,
+          "width": 221,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 182,
+    "japanese": "{TIFA}\n「{CLOUD}……来てくれるよね。\n 私、信じてるから」",
+    "japanese_hex": "EC E7 DD EA D2 D2 FC 87 65 4F 8D 8B 95 79 3E E7 3F FC B5 3D FC 8B 17 65 8B 4B 87 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07db",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "tifa",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「{CLOUD}……와줄 거지?\n 나,믿고 있으니까」",
+    "text": "{TIFA}\n「{CLOUD}……와 줄 거지.\n 난, 믿고 있으니까」",
+    "reason": "같이 와 주리라고 믿는 티파의 말. 현행의 물음표를 원래 마침표로 되돌리고 믿고 있다는 말을187의 되물음과 연결.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「{CLOUD}……와줄 거지?\n 나,믿고 있으니까」",
+      "2": "{TIFA}\n「{CLOUD}……와줄 거지?\n 나,믿고 있으니까」",
+      "3": "{TIFA}\n「{CLOUD}……와줄 거지?\n 나,믿고 있으니까」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x07db",
+          "window": 1,
+          "x": 28,
+          "y": 28,
+          "width": 216,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x07db",
+          "window": 1,
+          "x": 28,
+          "y": 28,
+          "width": 216,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x07db",
+          "window": 1,
+          "x": 28,
+          "y": 28,
+          "width": 216,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 183,
+    "japanese": "{CLOUD}\n「いやだ……」{NEW}\n「俺は、怖いんだ。\n このままじゃ、俺は俺で\n なくなってしまうかもしれない」{NEW}\n「怖いんだ……」",
+    "japanese_hex": "EA E7 DD 6D 91 1F D2 D2 DE E8 DD FC B1 41 3D FD 9B 6D 99 1F 3E E7 3F 53 7B 7D 7D 17 9F 3D FC B1 41 FC B1 25 E7 3F 73 4F 73 9D 65 57 7D 69 4B 85 57 8D 73 6D DE E8 DD FD 9B 6D 99 1F D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0437",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "init",
+            3
+          ],
+          [
+            "init",
+            4
+          ],
+          [
+            "init",
+            5
+          ],
+          [
+            "init",
+            6
+          ],
+          [
+            "init",
+            7
+          ],
+          [
+            "init",
+            8
+          ],
+          [
+            "init",
+            9
+          ],
+          [
+            "init",
+            10
+          ],
+          [
+            "init",
+            11
+          ],
+          [
+            "init",
+            12
+          ],
+          [
+            "init",
+            13
+          ],
+          [
+            "init",
+            14
+          ],
+          [
+            "init",
+            15
+          ],
+          [
+            "init",
+            16
+          ],
+          [
+            "init",
+            17
+          ],
+          [
+            "init",
+            18
+          ],
+          [
+            "init",
+            19
+          ],
+          [
+            "init",
+            20
+          ],
+          [
+            "init",
+            21
+          ],
+          [
+            "init",
+            22
+          ],
+          [
+            "init",
+            23
+          ],
+          [
+            "init",
+            24
+          ],
+          [
+            "init",
+            25
+          ],
+          [
+            "init",
+            26
+          ],
+          [
+            "init",
+            27
+          ],
+          [
+            "init",
+            28
+          ],
+          [
+            "init",
+            29
+          ],
+          [
+            "init",
+            30
+          ],
+          [
+            "init",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「싫어……」{NEW}\n「난,두려워.\n 이대론,나는 내가\n 아니게 될지도 몰라」{NEW}\n「두려워……」",
+    "text": "{CLOUD}\n「싫어……」{NEW}\n「난, 무서워.\n 이대로라면, 나는 내가\n 아니게 될지도 몰라」{NEW}\n「무서워……」",
+    "reason": "이유를 설명해도 다시 두려움으로 돌아오는 클라우드. 같은 怖い는 무서워로 그대로 되풀이하고 자신을 잃을지 모른다는 불확정을 살림.",
+    "checks": [
+      "init/3부터 같은 주소가 많아도 미사용이라고 판단하지 않음. cloud/5의0x0542 req03c3가 실제 호출하는183. 세 페이지·끊기는 문장 유지.",
+      "같은 いやだ를 싫어로 연결.183의 말줄임은 별도 보존.",
+      "怖い의 무서워/무서운 핵심어를 연결. 같은 장면의 의도적 반복은 남김."
+    ],
+    "controls": [
+      "EA",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「싫어……」{NEW}\n「난,두려워.\n 이대론,나는 내가\n 아니게 될지도 몰라」{NEW}\n「두려워……」",
+      "2": "{CLOUD}\n「싫어……」{NEW}\n「난,두려워.\n 이대론,나는 내가\n 아니게 될지도 몰라」{NEW}\n「두려워……」",
+      "3": "{CLOUD}\n「싫어……」{NEW}\n「난,두려워.\n 이대론,나는 내가\n 아니게 될지도 몰라」{NEW}\n「두려워……」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0437",
+          "window": 2,
+          "x": 120,
+          "y": 8,
+          "width": 184,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0437",
+          "window": 2,
+          "x": 120,
+          "y": 8,
+          "width": 184,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0437",
+          "window": 2,
+          "x": 120,
+          "y": 8,
+          "width": 184,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 184,
+    "japanese": "{CLOUD}\n「俺は……どうしたらいい?」{NEW}\n「ここから引き返す?」{NEW}\n「引き返す? ……どこへ?」",
+    "japanese_hex": "EA E7 DD FC B1 41 D2 D2 27 69 57 5F 87 6D 6D AF DE E8 DD 53 53 4B 87 FC 33 4D FB 90 59 AF DE E8 DD FC 33 4D FB 90 59 AF 3F D2 D2 27 53 47 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x056d",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「나는……어쩌면 좋지?」{NEW}\n「여기서 물러선다?」{NEW}\n「물러서? ……어디로?」",
+    "text": "{CLOUD}\n「나는……어떻게 해야 하지?」{NEW}\n「여기서 돌아가?」{NEW}\n「돌아가? ……어디로?」",
+    "reason": "돌아가는 선택을 생각하자마자 돌아갈 곳도 묻는 자기 대화. 두 引き返す?의 같은 핵심을 돌아가?로 연결하고 세 페이지·네 물음표 유지.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 171px / 현행 창 170px. 창 경계 확인."
+    ],
+    "controls": [
+      "EA",
+      "E7",
+      "E8",
+      "E8"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「나는……어쩌면 좋지?」{NEW}\n「여기서 물러선다?」{NEW}\n「물러서? ……어디로?」",
+      "2": "{CLOUD}\n「나는……어쩌면 좋지?」{NEW}\n「여기서 물러선다?」{NEW}\n「물러서? ……어디로?」",
+      "3": "{CLOUD}\n「나는……어쩌면 좋지?」{NEW}\n「여기서 물러선다?」{NEW}\n「물러서? ……어디로?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x056d",
+          "window": 2,
+          "x": 134,
+          "y": 28,
+          "width": 170,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x056d",
+          "window": 2,
+          "x": 134,
+          "y": 28,
+          "width": 170,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x056d",
+          "window": 2,
+          "x": 134,
+          "y": 28,
+          "width": 170,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 185,
+    "japanese": "{BARRET}\n「待ちな、{TIFA}。\n しばらく時間をやろうぜ」{NEW}\n「これは、あいつが自分自身で\n 決着をつけなきゃならねえことだ」",
+    "japanese_hex": "EB E7 DD FC AD 61 73 3D EC 3E E7 3F 57 01 87 4F FA AB FB 1D 9B 91 8F 69 1B DE E8 DD 53 8D 41 3D 6B 6D 63 0B FA 1F FA 81 FA 1F FB 9E 25 E7 3F FA 7F FB 09 9B 63 51 73 4D 9F 73 87 79 6F 53 67 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x074f",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「기다리자,{TIFA}.\n 조금 시간을 줘」{NEW}\n「이건,저녀석 스스로\n 정해야만 하는 거야」",
+    "text": "{BARRET}\n「기다려, {TIFA}.\n 잠깐 시간을 주자고」{NEW}\n「이건, 그 녀석 스스로\n 매듭을 지어야 할 일이야」",
+    "reason": "기다리라고 티파를 멈추고 클라우드에게 결정할 시간을 주는 바레트. 단순한 명령만 하는 사람으로 읽지 않도록 원래의 멈춤과 스스로 해결할 몫을 살림.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "EC",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「기다리자,{TIFA}.\n 조금 시간을 줘」{NEW}\n「이건,저녀석 스스로\n 정해야만 하는 거야」",
+      "2": "{BARRET}\n「기다리자,{TIFA}.\n 조금 시간을 줘」{NEW}\n「이건,저녀석 스스로\n 정해야만 하는 거야」",
+      "3": "{BARRET}\n「기다리자,{TIFA}.\n 조금 시간을 줘」{NEW}\n「이건,저녀석 스스로\n 정해야만 하는 거야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x074f",
+          "window": 0,
+          "x": 103,
+          "y": 18,
+          "width": 201,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x074f",
+          "window": 0,
+          "x": 103,
+          "y": 18,
+          "width": 201,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x074f",
+          "window": 0,
+          "x": 103,
+          "y": 18,
+          "width": 201,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 186,
+    "japanese": "{TIFA}\n「{CLOUD}……」",
+    "japanese_hex": "EC E7 DD EA D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0809",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "tifa",
+            6
+          ],
+          [
+            "tifa",
+            7
+          ],
+          [
+            "tifa",
+            8
+          ],
+          [
+            "tifa",
+            9
+          ],
+          [
+            "tifa",
+            10
+          ],
+          [
+            "tifa",
+            11
+          ],
+          [
+            "tifa",
+            12
+          ],
+          [
+            "tifa",
+            13
+          ],
+          [
+            "tifa",
+            14
+          ],
+          [
+            "tifa",
+            15
+          ],
+          [
+            "tifa",
+            16
+          ],
+          [
+            "tifa",
+            17
+          ],
+          [
+            "tifa",
+            18
+          ],
+          [
+            "tifa",
+            19
+          ],
+          [
+            "tifa",
+            20
+          ],
+          [
+            "tifa",
+            21
+          ],
+          [
+            "tifa",
+            22
+          ],
+          [
+            "tifa",
+            23
+          ],
+          [
+            "tifa",
+            24
+          ],
+          [
+            "tifa",
+            25
+          ],
+          [
+            "tifa",
+            26
+          ],
+          [
+            "tifa",
+            27
+          ],
+          [
+            "tifa",
+            28
+          ],
+          [
+            "tifa",
+            29
+          ],
+          [
+            "tifa",
+            30
+          ],
+          [
+            "tifa",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「{CLOUD}……」",
+    "text": "{TIFA}\n「{CLOUD}……」",
+    "reason": "티파가 이름을 부르며 멈추는 원형 유지. 같은 주소가 여러 스크립트에 걸렸다는 이유로31회 반복 대사라고 세지 않음.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "EA"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「{CLOUD}……」",
+      "2": "{TIFA}\n「{CLOUD}……」",
+      "3": "{TIFA}\n「{CLOUD}……」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0809",
+          "window": 1,
+          "x": 8,
+          "y": 38,
+          "width": 142,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0809",
+          "window": 1,
+          "x": 8,
+          "y": 38,
+          "width": 142,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0809",
+          "window": 1,
+          "x": 8,
+          "y": 38,
+          "width": 142,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 187,
+    "japanese": "{BARRET}\n「信じてるんだろ、{CLOUD}を」",
+    "japanese_hex": "EB E7 DD FC 8B 17 65 8B 99 1F 8F 3D EA 9B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0760",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "ballet",
+            8
+          ],
+          [
+            "ballet",
+            9
+          ],
+          [
+            "ballet",
+            10
+          ],
+          [
+            "ballet",
+            11
+          ],
+          [
+            "ballet",
+            12
+          ],
+          [
+            "ballet",
+            13
+          ],
+          [
+            "ballet",
+            14
+          ],
+          [
+            "ballet",
+            15
+          ],
+          [
+            "ballet",
+            16
+          ],
+          [
+            "ballet",
+            17
+          ],
+          [
+            "ballet",
+            18
+          ],
+          [
+            "ballet",
+            19
+          ],
+          [
+            "ballet",
+            20
+          ],
+          [
+            "ballet",
+            21
+          ],
+          [
+            "ballet",
+            22
+          ],
+          [
+            "ballet",
+            23
+          ],
+          [
+            "ballet",
+            24
+          ],
+          [
+            "ballet",
+            25
+          ],
+          [
+            "ballet",
+            26
+          ],
+          [
+            "ballet",
+            27
+          ],
+          [
+            "ballet",
+            28
+          ],
+          [
+            "ballet",
+            29
+          ],
+          [
+            "ballet",
+            30
+          ],
+          [
+            "ballet",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{BARRET}\n「믿자고,{CLOUD}를」",
+    "text": "{BARRET}\n「믿고 있는 거잖아, {CLOUD}를」",
+    "reason": "182에서 티파가 말한 믿음을 바레트가 되짚는 말. 원문 んだろ를 일행 전체에게 믿자고 명령하는 현행과 구별.",
+    "checks": [],
+    "controls": [
+      "EB",
+      "E7",
+      "EA"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{BARRET}\n「믿자고,{CLOUD}를」",
+      "2": "{BARRET}\n「믿자고,{CLOUD}를」",
+      "3": "{BARRET}\n「믿자고,{CLOUD}를」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0760",
+          "window": 0,
+          "x": 93,
+          "y": 18,
+          "width": 211,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0760",
+          "window": 0,
+          "x": 93,
+          "y": 18,
+          "width": 211,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0760",
+          "window": 0,
+          "x": 93,
+          "y": 18,
+          "width": 211,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 188,
+    "japanese": "「気がついたのかい?」{NEW}\n「あの人たち、えらく心配して\n あんたが気づくまで、ずっとそばにいたよ」{NEW}\n「いい友人を持ったね」",
+    "japanese_hex": "DD FA 3A 0B 63 6D 5F 7B 4B 6D AF DE E8 DD 6B 7B FB 91 5F 61 3D 6F 87 4F FC 11 FC 99 57 65 E7 3F 6B 99 5F 0B FA 3A 23 4F 7D 25 3D 19 9D 67 5D 01 75 6D 5F 95 DE E8 DD 6D 6D FD 00 FB 91 9B FA 70 9D 5F 79 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x088a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "oyaji",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「정신차렸나?」{NEW}\n「저 사람들,상당히 걱정하더군.\n 당신이 정신차리기 전까진,쭉 옆에 있었어」{NEW}\n「좋은 친구를 가졌구만」",
+    "text": "「정신이 들었나?」{NEW}\n「저 사람들, 무척 걱정하면서\n 자네가 깨어날 때까지, 계속 곁에 있었다네」{NEW}\n「좋은 친구들을 뒀구먼」",
+    "reason": "같은 여관 주인이 지켜본 동료들의 걱정과 간호. 좋은 친구를 가졌다는 번역투를 자연스러운 한국어로 바꾸고 깨어날 때까지 함께 있었다는 시간을 보존.",
+    "checks": [],
+    "controls": [
+      "E8",
+      "E7",
+      "E8"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「정신차렸나?」{NEW}\n「저 사람들,상당히 걱정하더군.\n 당신이 정신차리기 전까진,쭉 옆에 있었어」{NEW}\n「좋은 친구를 가졌구만」",
+      "2": "「정신차렸나?」{NEW}\n「저 사람들,상당히 걱정하더군.\n 당신이 정신차리기 전까진,쭉 옆에 있었어」{NEW}\n「좋은 친구를 가졌구만」",
+      "3": "「정신차렸나?」{NEW}\n「저 사람들,상당히 걱정하더군.\n 당신이 정신차리기 전까진,쭉 옆에 있었어」{NEW}\n「좋은 친구를 가졌구만」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x088a",
+          "window": 1,
+          "x": 35,
+          "y": 8,
+          "width": 269,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x088a",
+          "window": 1,
+          "x": 35,
+          "y": 8,
+          "width": 269,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x088a",
+          "window": 1,
+          "x": 35,
+          "y": 8,
+          "width": 269,
+          "height": 41
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  },
+  {
+    "field": "GNINN.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 197,
+    "japanese": "{CLOUD}\n「……俺は、真実を、知るのが、怖い……?\n でも……それは……なぜだ?」",
+    "japanese_hex": "EA E7 DD D2 D2 FC B1 41 3D FA 84 FA CB 9B 3D FC 85 8B 7B 0B 3D FD 9B 6D D2 D2 AF E7 3F 25 85 D2 D2 5D 8D 41 D2 D2 73 1B 1F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x05bb",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "cloud",
+            6
+          ],
+          [
+            "cloud",
+            7
+          ],
+          [
+            "cloud",
+            8
+          ],
+          [
+            "cloud",
+            9
+          ],
+          [
+            "cloud",
+            10
+          ],
+          [
+            "cloud",
+            11
+          ],
+          [
+            "cloud",
+            12
+          ],
+          [
+            "cloud",
+            13
+          ],
+          [
+            "cloud",
+            14
+          ],
+          [
+            "cloud",
+            15
+          ],
+          [
+            "cloud",
+            16
+          ],
+          [
+            "cloud",
+            17
+          ],
+          [
+            "cloud",
+            18
+          ],
+          [
+            "cloud",
+            19
+          ],
+          [
+            "cloud",
+            20
+          ],
+          [
+            "cloud",
+            21
+          ],
+          [
+            "cloud",
+            22
+          ],
+          [
+            "cloud",
+            23
+          ],
+          [
+            "cloud",
+            24
+          ],
+          [
+            "cloud",
+            25
+          ],
+          [
+            "cloud",
+            26
+          ],
+          [
+            "cloud",
+            27
+          ],
+          [
+            "cloud",
+            28
+          ],
+          [
+            "cloud",
+            29
+          ],
+          [
+            "cloud",
+            30
+          ],
+          [
+            "cloud",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「……나는,진실을,아는 것이,두렵다……?\n 하지만……그건……왜지?」",
+    "text": "{CLOUD}\n「……나는, 진실을, 아는 게, 무서운……건가?\n 하지만……그건……왜지?」",
+    "reason": "겉으로 이상해질 위험만이 아니라 진실을 아는 두려움을 스스로 묻는 대사.183의 무서워와 핵심어를 연결하고 한꺼번에 정체의 답을 밝히지 않음.",
+    "checks": [
+      "원래 쉼표3개·말줄임·두 물음표·한 페이지 유지. 사고·마황·제노바 등의 원인을 이 자기 물음에 추가하지 않음.",
+      "기본 이름 기준 글꼴 추정 264px / 현행 창 256px. 창 경계 확인.",
+      "怖い의 무서워/무서운 핵심어를 연결. 같은 장면의 의도적 반복은 남김."
+    ],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「……나는,진실을,아는 것이,두렵다……?\n 하지만……그건……왜지?」",
+      "2": "{CLOUD}\n「……나는,진실을,아는 것이,두렵다……?\n 하지만……그건……왜지?」",
+      "3": "{CLOUD}\n「……나는,진실을,아는 것이,두렵다……?\n 하지만……그건……왜지?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x05bb",
+          "window": 2,
+          "x": 48,
+          "y": 28,
+          "width": 256,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x05bb",
+          "window": 2,
+          "x": 48,
+          "y": 28,
+          "width": 256,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x05bb",
+          "window": 2,
+          "x": 48,
+          "y": 28,
+          "width": 256,
+          "height": 57
+        }
+      ]
+    },
+    "reading_evidence": "work/gongaga-reading-evidence-99.json",
+    "official_reference_rows": [],
+    "scene_phase": "고대종의 신전 사건 뒤 곤가가 여관. 앞선 잭스 부모의 집 첫 방문과 구별."
+  }
+]

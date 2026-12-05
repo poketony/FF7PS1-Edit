@@ -1,0 +1,234 @@
+{
+  "task": "공식 조직명 턱스 정정",
+  "error_acknowledgment": "GONJUN2/98 제안에서 기존의 올바른 턱스를 근거 없이 터크스로 바꾸고 공식 표기라고 설명한 판단이 잘못이었다. 명칭의 정식 표기를 원시 대조표로 다시 확인하여 바로잡았다.",
+  "authority": "사용자의 기존 동일 오류 분신 검토 요청과 전체 맥락 계승 조건에 따른 교정. fork_turns all로 부모의 원작·현대판·인물·번역 기준을 계승.",
+  "source_counts_scanned": [
+    {
+      "edition": "Remake",
+      "raw_rows_containing_Turks": 38,
+      "KR_contains_턱스": 37,
+      "KR_contains_터크스": 0,
+      "other_KR_rows": [
+        {
+          "file": "Resident_TxtRes.csv",
+          "id": "$jukebox_item_bgm007_title",
+          "jp_text": "07 タークスのテーマ",
+          "kr_text": "7. Turks' Theme"
+        }
+      ]
+    },
+    {
+      "edition": "Rebirth",
+      "raw_rows_containing_Turks": 61,
+      "KR_contains_턱스": 61,
+      "KR_contains_터크스": 0,
+      "other_KR_rows": []
+    }
+  ],
+  "raw_rows_read_saved": [
+    {
+      "edition": "Remake",
+      "file": "030-SLUM7_TxtRes.csv",
+      "id": "$ev_slum7_8010_0040_cld_0",
+      "jp_actor": "クラウド",
+      "kr_actor": "클라우드",
+      "jp_text": "タークス",
+      "kr_text": "턱스",
+      "us_text": "You!",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "file": "Resident_TxtRes.csv",
+      "id": "$bt_Reno_TrinityBall",
+      "jp_actor": "",
+      "kr_actor": "",
+      "jp_text": "タークス光線",
+      "kr_text": "턱스 광선",
+      "us_text": "EM Triple Shot",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "file": "Resident_TxtRes.csv",
+      "id": "$jukebox_item_bgm007_title",
+      "jp_actor": "",
+      "kr_actor": "",
+      "jp_text": "07 タークスのテーマ",
+      "kr_text": "7. Turks' Theme",
+      "us_text": "7. Turks' Theme",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Rebirth",
+      "file": "8100-GRASE_TxtRes.csv",
+      "id": "$C2110_MAIN_1600_0610_00_lud",
+      "jp_actor": "ルード",
+      "kr_actor": "루드",
+      "jp_text": "俺たちタークスにとっては　それがすべて",
+      "kr_text": "우리 턱스에게는 그게 전부야"
+    },
+    {
+      "edition": "Rebirth",
+      "file": "8100-GRASE_TxtRes.csv",
+      "id": "$C2110_MAIN_1600_1600_00_eln",
+      "jp_actor": "イリーナ",
+      "kr_actor": "이리나",
+      "jp_text": "わたしはタークス期待の新人　イリーナ",
+      "kr_text": "난 턱스의 촉망받는 신입, 이리나"
+    }
+  ],
+  "normalization_used_for_identity_proof": false,
+  "published_proposals_corrected": [
+    {
+      "output_number": 100,
+      "field": "GONJUN2.DAT",
+      "string_id": 98,
+      "discs": [
+        1,
+        2,
+        3
+      ],
+      "before": "{RED XIII}\n「있잖아, {CLOUD}.\n 터크스는 어떻게, 우리가 올 줄 알고\n 기다릴 수 있었을까」",
+      "after": "{RED XIII}\n「있잖아, {CLOUD}.\n 턱스는 어떻게, 우리가 올 줄 알고\n 기다릴 수 있었을까」",
+      "before_reason": "오이라·ねぇ·かな의 어린 목소리를 살리고 공식 터크스로.124의 어른스러운 말투와 한 가지 종결로 합치지 않음.",
+      "after_reason": "오이라·ねぇ·かな의 어린 목소리를 살리고 Remake $ev_slum7_8010_0040_cld_0의 정식 조직명 턱스를 유지.124의 어른스러운 말투와 한 가지 종결로 합치지 않음.",
+      "protected_fields_unchanged": true,
+      "before_width_warning": [
+        "GONJUN2.DAT",
+        98,
+        200,
+        188,
+        132
+      ],
+      "after_width_warning": [
+        "GONJUN2.DAT",
+        98,
+        188,
+        188,
+        132
+      ]
+    }
+  ],
+  "stale_work_input_proposals_corrected": [
+    {
+      "file": "work/events-batch-07-church-tail.txt",
+      "field": "CHURCH.DAT",
+      "string_id": 4,
+      "published09_already_correct": true
+    },
+    {
+      "file": "work/events-batch-07-church-tail.txt",
+      "field": "CHURCH.DAT",
+      "string_id": 6,
+      "published09_already_correct": true
+    }
+  ],
+  "stale_work_reason_only_corrected": [
+    {
+      "file": "work/events-batch-07-church-tail.txt",
+      "field": "CHURCH.DAT",
+      "string_id": 5
+    }
+  ],
+  "files_changed": [
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\100-공가가-터크스와-마황로-촌장의-물음.md",
+      "before_sha256": "af6b43beb447ea019e471371362d65109bb5e6019db47547b71a0d0379245e16",
+      "after_sha256": "25ff72769e8bf3f191d5f00aa7bc6efac572093f907c68040ee8f143e954c99e"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\events-batch-100-review.md",
+      "before_sha256": "af6b43beb447ea019e471371362d65109bb5e6019db47547b71a0d0379245e16",
+      "after_sha256": "25ff72769e8bf3f191d5f00aa7bc6efac572093f907c68040ee8f143e954c99e"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\events-batch-100-intro.md",
+      "before_sha256": "b00a6515dc39d4848a292065073160fd1aabf9a879c8f132f81f4d2164ce736c",
+      "after_sha256": "e18fb2656385befaf4fce1b2ecb563234c4bf4f50a7b58705bd07d1049f45cef"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\events-batch-100.txt",
+      "before_sha256": "011c63a9b800abd225dbb3075d95a2db362502e0bdd0ac3bd3d59bb54f2d9517",
+      "after_sha256": "f2a2c4371c7f857eb1bafddd8d2e5da651f94219cf15fface79c67134b858e2e"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\events-batch-100-proposals.json",
+      "before_sha256": "0e53cd050172a1e36dc2d4b5a85853361134a26031024ebd59a9f457dc0e9a14",
+      "after_sha256": "ecf359bddbd556811909e4a2930982e1fee7e6821258d4b1879988365a0b07d9"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\events-batch-100-checks.json",
+      "before_sha256": "69a74bb21b09d432da12bab51ef74a32eabecadab78d4320948a668a49324787",
+      "after_sha256": "e70a97db22a80707d64ce7fee8146f0d5bd3c3abe7429dc235d39b7b94d4d783"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\build-events-batch100.py",
+      "before_sha256": "5646b55189ed3b27583e0685e4a27391c55a04325b1cbe856e37e010a27b019a",
+      "after_sha256": "656f8f465f668923a88cc46b50ad6a54b70005eb243d1f7e80f13403f27dda97"
+    },
+    {
+      "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\events-batch-07-church-tail.txt",
+      "before_sha256": "b8162dbc8b44916a0c5ddac6e87fa898ec5dcfeb3973864e2caab5debc03f2c9",
+      "after_sha256": "b59e2aec073c8f34dca6992ea72a4e7cbbeb5ec43d344ce9cf28538b6c63f353"
+    }
+  ],
+  "new_reference_file": {
+    "path": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\turks-official-term-references-101.json",
+    "sha256": "12083cc79ccac2563b4ed6b8e7b17947189415820b81989b93ea842421b8cbd5"
+  },
+  "checks": {
+    "outputs_scanned": 100,
+    "other99_output_bytes_unchanged": true,
+    "all_other78_100_proposals_unchanged": true,
+    "source_current_hex_refs_discs_controls_phase_preserved": true,
+    "held916_unchanged": true,
+    "source_reference_files_and_caches_sha256_unchanged": {
+      "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Remake.csv": "0c52455a63e34a3ff5cd101019184878cb01d7393c8caf740a43f5bbe16e46b7",
+      "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Rebirth.csv": "972f4e54b0ddb7b599b3cbbd7d452305f710878177fb0cf34ee59644edffccf1",
+      "work\\events-extraction-gongaga-disc1.json": "075474c2cdf3f034eb3f793843b2ecfac391b2c5de74c9ebe1c5f3363cc346de",
+      "work\\events-extraction-gongaga-disc2.json": "7dccbda32dfe3b986d3e425be2ea640c46f0cdb379f8403cec6d0217e23a234b",
+      "work\\events-extraction-gongaga-disc3.json": "139920ae4664f580632ad557dbecbf562c5703e9eacb4166f3f418e239f628a4",
+      "work\\events-extraction-gongaga-extra-disc1.json": "39e3b7b63aaf3f12f0d443dd1af3cd91fa8ea15b6e613669e60f0933aabd1ab5",
+      "work\\events-extraction-gongaga-extra-disc2.json": "88f6db344e7ff51d25c902e4317b54d3e5fd595b74727a9e7073c4019b352eb7",
+      "work\\events-extraction-gongaga-extra-disc3.json": "c3966491679da2a61c7840cde48cc5ac0c1db1d9983dc32998ee5c0d012ff48f",
+      "work\\events-extraction-gongaga-house-disc1.json": "1637cd598cdbc9229e55cebdc261b866b407f49aacfec234cd4877d27687b9d3",
+      "work\\events-extraction-gongaga-house-disc2.json": "8d23d514529b17e6030004345b84f033283c78e9148aa028e51702e96c939bb4",
+      "work\\events-extraction-gongaga-house-disc3.json": "908ce947e49a3e00e616084007f34bde0c4b877f5fdce1b7f974b5c933ec9c59",
+      "work\\events-extraction-gongaga-mayor-disc1.json": "fdbf32dc8e35f5b99eadb87b4991bed89b3b45201866a15f1f6a8fb8ab11e284",
+      "work\\events-extraction-gongaga-mayor-disc2.json": "6fac90838eba03c0ea19b30cd9a371387dfef3d8344964713b5b7632a1483110",
+      "work\\events-extraction-gongaga-mayor-disc3.json": "c778d8ff5c25939f784e452b21618eca3c651eec16a8672517b482c7cfb929aa"
+    },
+    "width_warning_count_before": 24,
+    "width_warning_count_after": 24,
+    "stats_unchanged": {
+      "edit": 70,
+      "ask": 3,
+      "keep": 9
+    },
+    "original_raw119_record_unchanged": true,
+    "additional_term_refs_for100": 2,
+    "output_and_review_bytes_equal": true,
+    "new_field_coverage": 0,
+    "no_ROM_build_or_game_execution": true,
+    "no_source_ROM_pipeline_patch_edits": true,
+    "no_progress_audit_edit_or_rename": true
+  },
+  "excluded_or_remaining": {
+    "historical_publishers_not_rerun_or_modified": [
+      "work/publish-events-batch97.py",
+      "work/publish-events-batch99.py",
+      "work/publish-events-batch100.py"
+    ],
+    "parent_handles": [
+      "100 출력 파일명을 100-공가가-턱스와-마황로-촌장의-물음.md로 변경 여부 결정/실행",
+      "event-translation-progress outputs·unique_field_coverage.per_output 및 translation-progress-audit.per_output의100 파일명 키 정리",
+      "100 출력 SHA256 갱신: 아래 after_sha256 사용",
+      "메타·후속 계획에 남은 터크스 및100 퍼블리셔의 파일명/후속문구는 부모 소유로 정리"
+    ],
+    "not_changed": "원시CSV·추출캐시·현재한글 칸·다른 번역안·기존09 정식 표기·영어음악제목·ROM·Pipeline·패치. 정정보고의 과거 오류 인용은 보존."
+  }
+}

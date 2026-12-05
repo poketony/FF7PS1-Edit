@@ -1,0 +1,143 @@
+02a8: scr2d 00 00 00 00 00
+02ae: akao 00 00 00 28 40 00 00 00 00 00 00 00 00
+02bc: akao 00 00 00 29 40 00 00 00 00 00 00 00 00
+02ca: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00
+02d8: akao 00 00 00 2b 40 00 00 00 00 00 00 00 00
+02e6: mpnam 00
+02e8: ret
+02e9: fade 00 00 00 00 00 01 04 00
+02f2: pmvie 25
+02f4: reqsw 01 c1
+02f7: movie
+02f8: mjump 68 01 00 00 00 00 00 00 00
+0302: ret
+0303: ret
+0304: uc 01
+0306: menu 01
+0308: reqsw 06 c3
+030b: reqsw 07 c3
+030e: reqsw 08 c3
+0311: fade 00 00 00 00 00 08 01 ff
+031a: ret
+031b: wait 08 00
+031e: set2 60 11 00 00
+0323: mvief 06 11
+0326: if2 60 11 00 73 00 04 10
+032e: reqsw 06 a4
+0331: wait 0a 00
+0334: reqsw 07 a4
+0337: reqsw 08 a4
+033a: reqsw 05 c4
+033d: back 1a
+033f: ret
+0340: ret
+0341: ret
+0342: ret
+0343: ret
+0344: ret
+0345: ret
+0346: ret
+0347: ret
+0348: ret
+0349: ret
+034a: ret
+034b: ret
+034c: ret
+034d: char 00
+034f: ret
+0350: ret
+0351: ret
+0352: ret
+0353: xyzi 00 00 37 1b 4c fd 00 00 3a 00
+035e: ofstd 00 00 00 00 00 e0 ff 00 00 00 00
+036a: dir 00 c0
+036d: tlkon 00
+036f: solid 00
+0371: visi 01
+0373: msped 00 00 10
+0377: move 00 73 1a 4c fd
+037d: uc 00
+037f: menu 00
+0381: ret
+0382: tlkon 01
+0384: solid 01
+0386: visi 00
+0388: ret
+0389: char 01
+038b: tlkon 01
+038d: solid 01
+038f: visi 00
+0391: ret
+0392: ret
+0393: ret
+0394: ret
+0395: xyzi 00 00 ce 19 8e fb 00 00 06 00
+03a0: dir 00 c0
+03a3: ofstd 00 00 00 44 00 c2 02 00 00 00 00
+03af: tlkon 00
+03b1: solid 00
+03b3: visi 01
+03b5: dir 00 00
+03b8: asped 00 20 00
+03bc: anim! 03 01
+03bf: anime 04 01
+03c2: turnr 00 c0 02 19 01
+03c8: msped 00 00 10
+03cc: move 00 26 01 8a fb
+03d2: ret
+03d3: tlkon 01
+03d5: solid 01
+03d7: visi 00
+03d9: ret
+03da: char 02
+03dc: tlkon 01
+03de: solid 01
+03e0: visi 00
+03e2: ret
+03e3: ret
+03e4: ret
+03e5: ret
+03e6: xyzi 00 00 05 1a 61 fa 00 00 13 00
+03f1: ofstd 00 00 00 44 00 c2 02 00 00 00 00
+03fd: dir 00 80
+0400: tlkon 00
+0402: solid 00
+0404: visi 01
+0406: wait 1e 00
+0409: akao 00 00 00 28 40 cc 00 00 00 00 00 00 00
+0417: anime 04 01
+041a: turnr 00 c0 02 19 01
+0420: msped 00 00 0c
+0424: move 00 12 0c 46 f9
+042a: ret
+042b: tlkon 01
+042d: solid 01
+042f: visi 00
+0431: ret
+0432: char 03
+0434: tlkon 01
+0436: solid 01
+0438: visi 00
+043a: ret
+043b: ret
+043c: ret
+043d: ret
+043e: xyzi 00 00 14 19 ec fa 00 00 07 00
+0449: dir 00 c0
+044c: ofstd 00 00 00 44 00 a2 02 00 00 00 00
+0458: dir 00 80
+045b: tlkon 00
+045d: solid 00
+045f: visi 01
+0461: wait 1e 00
+0464: akao 00 00 00 29 40 cc 00 00 00 00 00 00 00
+0472: anime 04 01
+0475: turnr 00 c0 02 19 01
+047b: reqsw 05 c3
+047e: msped 00 00 0c
+0482: move 00 19 0c af f9
+0488: ret
+0489: tlkon 01
+048b: solid 01
+048d: visi 00
+048f: ret

@@ -1,0 +1,1588 @@
+{
+  "version": 1,
+  "kind": "field",
+  "rows": {
+    "000-D1": {
+      "japanese": "{TIFA}\n「ほら、村の給水塔」{NEW}\n「覚えてる?」",
+      "baseline": "{TIFA}\n「있잖아,」{NEW}\n{TIFA}\n「마을의 급수탑」{NEW}\n{TIFA}\n「기억나?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 0,
+        "japanese_hex": "EC E7 DD 49 87 3D FB 3B 7B FE 03 FA 49 FB C8 DE E8 DD FA 86 6F 65 8B AF DE",
+        "patched_hex": "EC E7 DD 91 FB C8 7A 3D DE E8 EC E7 DD 5A 8B 7B E4 FA 2F BB FC 59 DE E8 EC E7 DD 71 FB 8F E4 28 AF DE",
+        "rewrite_runs": [
+          "「있잖아,」",
+          "「마을의 급수탑」",
+          "「기억나?」"
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "001-D1": {
+      "japanese": "{CLOUD}\n「ああ……あの時か」",
+      "baseline": "{CLOUD}\n「아……\n 그때 말이구나」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 1,
+        "japanese_hex": "EA E7 DD 6B 6B D2 D2 6B 7B FA AB 4B DE",
+        "patched_hex": "EA E7 DD 7A 7A D2 D2 E7 3F 24 4D E4 26 6C 23 DE",
+        "rewrite_runs": [
+          "「아……",
+          " 그때 말이구나」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "002-D1": {
+      "japanese": "{CLOUD}\n「{TIFA}、なかなか来なくて\n ちょっと寒かったな」",
+      "baseline": "{CLOUD}\n「{TIFA}가 한참이나 안 와서\n 좀 추웠어」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 2,
+        "japanese_hex": "EA E7 DD EC 3D 73 4B 73 4B FC 87 73 4F 65 E7 3F 61 A3 9D 67 FE 24 4B 9D 5F 73 DE",
+        "patched_hex": "EA E7 DD EC 3D FD 15 28 E4 83 9B E4 7C 7A 54 E7 3F FB DE E4 FC 2D FD 86 81 9B DE",
+        "rewrite_runs": [
+          "「",
+          "가 한참이나 안 와서",
+          " 좀 추웠어」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{TIFA}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "003": {
+      "japanese": "{TIFA}\n「お・ま・た・せ」",
+      "baseline": "{TIFA}\n「기다렸지?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 3,
+        "japanese_hex": "EC E7 DD 71 CE 7D CE 5F CE 5B DE",
+        "patched_hex": "EC E7 DD 71 CE 79 CE FA A7 CE 9B DE",
+        "rewrite_runs": [
+          "「기다렸지?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0010_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "004-D1": {
+      "japanese": "{TIFA}\n「な〜に?\n 話があるって」",
+      "baseline": "{TIFA}\n「뭐야?」{NEW}\n{TIFA}\n「할 얘기라는\n 게?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 4,
+        "japanese_hex": "EC E7 DD 73 D1 75 AF E7 3F FC 9B 0B 6B 8B 9D 65 DE",
+        "patched_hex": "EC E7 DD 61 D1 7F AF DE E8 EC E7 DD 04 E4 26 6C E4 E7 3F 91 79 32 AF DE",
+        "rewrite_runs": [
+          "「뭐야?」",
+          "「할 얘기라는",
+          " 게?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0020_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "005-D1": {
+      "japanese": "{CLOUD}\n「俺……春になったら村を出て\n ミッドガルへ行くよ」",
+      "baseline": "{CLOUD}\n「나, 봄이 되면 마을을 떠나서\n 미드가르에 갈 거야」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 5,
+        "japanese_hex": "EA E7 DD FC B1 D2 D2 FD BF 75 73 9D 5F 87 FB 3B 9B FA 6F 65 E7 3F 7E 9C 26 0A 8A 47 FA 7E 4F 95 DE",
+        "patched_hex": "EA E7 DD 28 D2 D2 E4 FB 33 6C E4 47 59 E4 5A 8B 8B E7 3F FA 88 28 E4 62 02 16 8E E4 16 E4 18 7F DE",
+        "rewrite_runs": [
+          "「나, 봄이 되면 마을을 떠나서",
+          " 미드가르에 갈 거야」"
+        ],
+        "window_width": [
+          176,
+          190
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0030_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "006-D1": {
+      "japanese": "{TIFA}\n「……男の子たちって\n み〜んな村を出てっちゃうね」",
+      "baseline": "{TIFA}\n「남자애들은 하나같이\n 마을을 떠나네?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 6,
+        "japanese_hex": "EC E7 DD D2 D2 FC AB 7B FB 0D 5F 61 9D 65 E7 3F 7F D1 99 73 FB 3B 9B FA 6F 65 9D 61 9F 69 79 DE",
+        "patched_hex": "EC E7 DD D2 D2 2A 92 4B 8A E4 5E D1 49 E7 3F 5A 8B 8B E4 FA 88 28 31 E4 22 28 DE",
+        "rewrite_runs": [
+          "「남자애들은 하나같이",
+          " 마을을 떠나네?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0040_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "007-D1": {
+      "japanese": "{CLOUD}\n「俺はみんなとはちがう。\n ただ仕事をさがすだけじゃない」",
+      "baseline": "{CLOUD}\n「난 다른 녀석들과 달라.\n 단순히 일을 찾으려는 게 아니야」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 7,
+        "japanese_hex": "EA E7 DD FC B1 41 7F 99 73 67 41 61 0B 69 3E E7 3F 5F 1F FC 88 FB 2D 9B 55 0B 59 1F 51 17 9F 73 6D DE",
+        "patched_hex": "EA E7 DD 29 E4 79 FA B9 E4 6D A1 4B 20 31 E4 FA 66 A8 3E E7 3F FA 65 9B E4 90 8B E4 FC 1B 31 E4 1B E4 7A 32 7F DE",
+        "rewrite_runs": [
+          "「난 다른 녀석들과 달라.",
+          " 단순히 일을 찾으려는 게 아니야」"
+        ],
+        "window_width": [
+          194,
+          214
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0050_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "008": {
+      "japanese": "{CLOUD}\n「俺、ソルジャーになりたいんだ」",
+      "baseline": "{CLOUD}\n「솔저가 되고 싶어」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 8,
+        "japanese_hex": "EA E7 DD FC B1 3D 5C 8A 16 9E D0 75 73 89 5F 6D 99 1F DE",
+        "patched_hex": "EA E7 DD 29 E4 FB 5B FB D8 13 E4 47 1E E4 FA AF 09 DE",
+        "rewrite_runs": [
+          "「솔저가 되고 싶어」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0050_cld_1"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "009-D1": {
+      "japanese": "{CLOUD}\n「セフィロスみたいな\n 最高のソルジャーに」",
+      "baseline": "{CLOUD}\n「세피로스 같은\n 최고의 솔저가」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 9,
+        "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 7F 5F 6D 73 E7 3F FB 39 FB 6B 7B 5C 8A 16 9E D0 75 DE",
+        "patched_hex": "EA E7 DD 72 76 8E 58 17 8A E4 FC 2B 1E 7B E7 3F FB 5B FB D8 E4 26 6C 7F DE",
+        "rewrite_runs": [
+          "「세피로스 같은",
+          " 최고의 솔저가」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0050_cld_2"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "010-D1": {
+      "japanese": "{TIFA}\n「セフィロス……\n 英雄セフィロス、か」",
+      "baseline": "{TIFA}\n「세피로스……」{NEW}\n{TIFA}\n「영웅 세피로스라\n ……」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 10,
+        "japanese_hex": "EC E7 DD 5A 44 A6 8E 58 D2 D2 E7 3F FA A4 FA A5 5A 44 A6 8E 58 3D 4B DE",
+        "patched_hex": "EC E7 DD 72 76 8E 58 D2 D2 DE E8 EC E7 DD FB A0 FB B6 E4 72 76 8E 58 3D E7 3F 26 6C 9B DE",
+        "rewrite_runs": [
+          "「세피로스……」",
+          "「영웅 세피로스라",
+          "……」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0060_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "011-D1": {
+      "japanese": "{CLOUD}\n「あのころの俺は、ねてもさめても\n セフィロス、セフィロス……\n 母さんもあきれていたな」",
+      "baseline": "{CLOUD}\n「그때는 자나 깨나\n 세피로스, 세피로스……\n 엄마도 질릴 정도였지」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 11,
+        "japanese_hex": "EA E7 DD 6B 7B 53 8F 7B FC B1 41 3D 79 65 85 55 83 65 85 E7 3F 5A 44 A6 8E 58 3D 5A 44 A6 8E 58 D2 D2 E7 3F FC AA 55 99 85 6B 4D 8D 65 6D 5F 73 DE",
+        "patched_hex": "",
+        "rewrite_runs": [
+          "「그때는 자나 깨나",
+          " 세피로스, 세피로스……",
+          " 엄마도 질릴 정도였지」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "012": {
+      "japanese": "{TIFA}\n「私、{CLOUD}が\n そんなこと考えてたなんて\n ぜんぜん知らなかった……」",
+      "baseline": "{TIFA}\n「난 {CLOUD}가\n 그런 생각을 하는 줄\n 전혀 몰랐어……」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 12,
+        "japanese_hex": "EC E7 DD FC B5 3D EA 0B E7 3F 5D 99 73 53 67 FC 91 6F 65 5F 73 99 65 E7 3F 1B 99 1B 99 FC 85 87 73 4B 9D 5F D2 D2 DE",
+        "patched_hex": "",
+        "rewrite_runs": [
+          "「난 ",
+          "가",
+          " 그런 생각을 하는 줄",
+          " 전혀 몰랐어……」"
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "013": {
+      "japanese": "{TIFA}\n「ね、それより約束は?」",
+      "baseline": "{TIFA}\n「저기, 그보다 약속은?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 13,
+        "japanese_hex": "EC E7 DD 79 3D 5D 8D 95 89 FC A6 FC A9 41 AF DE",
+        "patched_hex": "",
+        "rewrite_runs": [
+          "「저기, 그보다 약속은?」"
+        ],
+        "window_width": [
+          146,
+          166
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "014-D1": {
+      "japanese": "{TIFA}\n「ソルジャーになるのって\n 難しいんでしょ?」",
+      "baseline": "{TIFA}\n「솔저가 되는 건\n 어렵지?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 14,
+        "japanese_hex": "EC E7 DD 5C 8A 16 9E D0 75 73 8B 7B 9D 65 E7 3F FD 2D 57 6D 99 25 57 A3 AF DE",
+        "patched_hex": "EC E7 DD FB 5B FB D8 13 E4 47 31 E4 19 E7 3F 09 70 FC AE E4 18 E4 1D 9B AF DE",
+        "rewrite_runs": [
+          "「솔저가 되는 건",
+          " 어렵지?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0060_tif_1"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "015-D1": {
+      "japanese": "{CLOUD}\n「……しばらくのあいだ\n 村にはもどれないな、きっと」",
+      "baseline": "{CLOUD}\n「한동안은 마을에\n 못 돌아올 거야」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 15,
+        "japanese_hex": "EA E7 DD D2 D2 57 01 87 4F 7B 6B 6D 1F E7 3F FB 3B 75 41 85 27 8D 73 6D 73 3D 4D 9D 67 DE",
+        "patched_hex": "EA E7 DD D2 D2 FB 92 5A FA 74 8D 8A E4 5A 8B 6E E7 3F E5 7A 83 9B E4 FB 0D 04 E4 18 7F D2 DE",
+        "rewrite_runs": [
+          "「한동안은 마을에",
+          " 못 돌아올 거야」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0070_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "016": {
+      "japanese": "{CLOUD}\n「……うん?」",
+      "baseline": "{CLOUD}\n「……응?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 16,
+        "japanese_hex": "EA E7 DD D2 D2 69 99 AF DE",
+        "patched_hex": "EA E7 DD D2 D2 FB BE AF DE",
+        "rewrite_runs": [
+          "「……응?」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "017-D1": {
+      "japanese": "{TIFA}\n「大活躍したら\n 新聞にものるかな?」",
+      "baseline": "{TIFA}\n「맹활약해서\n 신문에도 실릴까?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 17,
+        "japanese_hex": "EC E7 DD FA 09 FC 3F FD A6 57 5F 87 E7 3F FB A8 FC 86 75 85 7B 8B 4B 73 AF DE",
+        "patched_hex": "EC E7 DD FC 52 E4 FC A4 FA 76 8B E4 A5 1B E4 47 59 E7 3F 77 60 6E 45 E4 28 83 1D 9B AF DE",
+        "rewrite_runs": [
+          "「맹활약해서",
+          " 신문에도 실릴까?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0080_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "018-D1": {
+      "japanese": "{CLOUD}\n「がんばるよ」",
+      "baseline": "{CLOUD}\n「노력할게」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 18,
+        "japanese_hex": "EA E7 DD 0B 99 01 8B 95 DE",
+        "patched_hex": "EA E7 DD 5F FA A3 01 FB 32 1B DE",
+        "rewrite_runs": [
+          "「노력할게」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0090_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "019": {
+      "japanese": "{TIFA}\n「ね、約束しない?」",
+      "baseline": "{TIFA}\n「저기,」{NEW}\n{TIFA}\n「약속해 줄래?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 19,
+        "japanese_hex": "EC E7 DD 79 3D FC A6 FC A9 57 73 6D AF DE",
+        "patched_hex": "EC E7 DD 94 71 3D DE E8 EC E7 DD FA 76 74 A5 9B E4 7C 8B 4F AF DE",
+        "rewrite_runs": [
+          "「저기,」",
+          "「약속해 줄래?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0100_tif_0"
+            ]
+          },
+          {
+            "edition": "Rebirth",
+            "file": "8500-GONGE_TxtRes.csv",
+            "ids": [
+              "$C2810_MAIN_0700_0100_00_tif"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "020-D1": {
+      "japanese": "{TIFA}\n「あのね、{CLOUD}が有名になって\n その時、私が困ってたら……」{NEW}\n「{CLOUD}、私を助けに来てね」",
+      "baseline": "{TIFA}\n「있지, 나중에 {CLOUD}가 유명해졌을 때\n 혹시라도 내가 곤경에 처하면……」{NEW}\n「{CLOUD}가 구하러 와줘」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 20,
+        "japanese_hex": "EC E7 DD 6B 7B 79 3D EA 0B FA BA FB DD 75 73 9D 65 E7 3F 5D 7B FA AB 3D FC B5 0B FD 12 9D 65 5F 87 D2 D2 DE E8 DD EA 3D FC B5 9B FC BD 51 75 FC 87 65 79 DE",
+        "patched_hex": "EC E7 DD 91 FB C8 7A 3D EA 13 E4 A9 FB 08 01 9B 1B E4 47 59 3D E7 3F 24 4D 6E E4 6F 13 E4 6A 71 6E E4 FC 20 A5 59 D2 D2 DE E8 DD EA 13 E4 28 0D E4 22 A5 50 E4 83 31 E4 18 7F DE",
+        "rewrite_runs": [
+          "「있지, 나중에 ",
+          "가 유명해졌을 때",
+          " 혹시라도 내가 곤경에 처하면……」",
+          "「",
+          "가 구하러 와줘」"
+        ],
+        "window_width": [
+          229,
+          290
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0100_tif_1",
+              "$ev_town7_2250_0100_tif_2"
+            ]
+          },
+          {
+            "edition": "Rebirth",
+            "file": "8500-GONGE_TxtRes.csv",
+            "ids": [
+              "$C2810_MAIN_0700_0200_00_tif",
+              "$C2810_MAIN_0700_0210_00_tif"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CLOUD}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "021": {
+      "japanese": "{CLOUD}\n「はぁ?」",
+      "baseline": "{CLOUD}\n「뭐?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 21,
+        "japanese_hex": "EA E7 DD 41 A5 AF DE",
+        "patched_hex": "EA E7 DD A5 7A AF DE",
+        "rewrite_runs": [
+          "「뭐?」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "022-D1": {
+      "japanese": "{TIFA}\n「私がピンチのときに\n ヒーローがあらわれて助けてくれるの」{NEW}\n「一度くらい経験したいじゃない?」",
+      "baseline": "{TIFA}\n「위기의 순간에\n 히어로가 구해주는 거야」{NEW}\n「한 번쯤은 경험해 보고\n 싶지 않아?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 22,
+        "japanese_hex": "EC E7 DD FC B5 0B 2B 98 60 7B 67 4D 75 E7 3F 42 D0 8E D0 0B 6B 87 97 8D 65 FC BD 51 65 4F 8D 8B 7B DE E8 DD FA 5D FE 8A 4F 87 6D FB D7 FB D8 57 5F 6D 17 9F 73 6D AF DE",
+        "patched_hex": "EC E7 DD 6F 13 E4 6A 71 6E E4 FC 20 0E 8B E4 4D E4 AD 09 8E 13 E7 3F 28 A2 28 54 E4 22 01 9A 31 E4 18 7F DE E8 DD A6 B1 FD 9C E4 FB 55 09 67 1E E4 FA AF 8A E4 90 E7 3F 7A 32 1D 09 AF DE",
+        "rewrite_runs": [
+          "「위기의 순간에",
+          " 히어로가 구해주는 거야」",
+          "「한 번쯤은 경험해 보고",
+          " 싶지 않아?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0120_tif_0",
+              "$ev_town7_2250_0120_tif_1"
+            ]
+          },
+          {
+            "edition": "Rebirth",
+            "file": "8500-GONGE_TxtRes.csv",
+            "ids": [
+              "$C2810_MAIN_0700_0400_00_tif",
+              "$C2810_MAIN_0700_0410_00_tif"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "025-D1": {
+      "japanese": "{TIFA}\n「いいじゃないのよ〜!\n 約束しなさい〜!」",
+      "baseline": "{TIFA}\n「괜찮잖아!\n 약속해~」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 25,
+        "japanese_hex": "EC E7 DD 6D 6D 17 9F 73 6D 7B 95 D1 AE E7 3F FC A6 FC A9 57 73 55 6D D1 AE DE",
+        "patched_hex": "EC E7 DD 98 FB C8 7A D1 AE E7 3F FA 76 74 01 E4 FC 02 D1 AE DE",
+        "rewrite_runs": [
+          "「괜찮잖아!",
+          " 약속해~」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0140_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "026-D1": {
+      "japanese": "{CLOUD}\n「わかった……約束するよ」",
+      "baseline": "{CLOUD}\n「알았어, 약속할게」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          1
+        ],
+        "string_id": 26,
+        "japanese_hex": "EA E7 DD 97 4B 9D 5F D2 D2 FC A6 FC A9 59 8B 95 DE",
+        "patched_hex": "EA E7 DD E1 7E 09 D2 E4 FA 76 74 04 1B DE",
+        "rewrite_runs": [
+          "「알았어, 약속할게」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0150_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "000-D2-3": {
+      "japanese": "{TIFA}\n「ほら、村の給水塔」{NEW}\n「覚えてる?」",
+      "baseline": "{TIFA}\n「있잖아,」{NEW}\n{TIFA}\n「마을의 급수탑」{NEW}\n{TIFA}\n「기억나?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 0,
+        "japanese_hex": "EC E7 DD 49 87 3D FB 3B 7B FE 03 FA 49 FB C8 DE E8 DD FA 86 6F 65 8B AF DE",
+        "patched_hex": "EC E7 DD 91 FB C8 7A 3D DE E8 EC E7 DD 5A 8B 7B E4 FA 2F DA FC 59 DE E8 EC E7 DD 71 FB 8F E4 28 AF DE",
+        "rewrite_runs": [
+          "「있잖아,」",
+          "「마을의 급수탑」",
+          "「기억나?」"
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "001-D2-3": {
+      "japanese": "{CLOUD}\n「ああ……あの時か」",
+      "baseline": "{CLOUD}\n「아……\n 그때 말이구나」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 1,
+        "japanese_hex": "EA E7 DD 6B 6B D2 D2 6B 7B FA AB 4B DE",
+        "patched_hex": "EA E7 DD 7A 7A D2 D2 E7 3F 24 4D E4 5B 8E 23 DE",
+        "rewrite_runs": [
+          "「아……",
+          " 그때 말이구나」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "002-D2-3": {
+      "japanese": "{CLOUD}\n「{TIFA}、なかなか来なくて\n ちょっと寒かったな」",
+      "baseline": "{CLOUD}\n「{TIFA}가 한참이나 안 와서\n 좀 추웠어」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 2,
+        "japanese_hex": "EA E7 DD EC 3D 73 4B 73 4B FC 87 73 4F 65 E7 3F 61 A3 9D 67 FE 24 4B 9D 5F 73 DE",
+        "patched_hex": "EA E7 DD EC 3D FD 15 28 E4 83 9B E4 7C 7A 70 E7 3F FB DE E4 FC 2D FD 86 81 9B DE",
+        "rewrite_runs": [
+          "「",
+          "가 한참이나 안 와서",
+          " 좀 추웠어」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{TIFA}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "004-D2-3": {
+      "japanese": "{TIFA}\n「な〜に?\n 話があるって」",
+      "baseline": "{TIFA}\n「뭐야?」{NEW}\n{TIFA}\n「할 얘기라는\n 게?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 4,
+        "japanese_hex": "EC E7 DD 73 D1 75 AF E7 3F FC 9B 0B 6B 8B 9D 65 DE",
+        "patched_hex": "EC E7 DD 61 D1 7F AF DE E8 EC E7 DD 04 E4 5B 8E E4 E7 3F 91 79 32 AF DE",
+        "rewrite_runs": [
+          "「뭐야?」",
+          "「할 얘기라는",
+          " 게?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0020_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "005-D2-3": {
+      "japanese": "{CLOUD}\n「俺……春になったら村を出て\n ミッドガルへ行くよ」",
+      "baseline": "{CLOUD}\n「나, 봄이 되면 마을을 떠나서\n 미드가르에 갈 거야」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 5,
+        "japanese_hex": "EA E7 DD FC B1 D2 D2 FD BF 75 73 9D 5F 87 FB 3B 9B FA 6F 65 E7 3F 7E 9C 26 0A 8A 47 FA 7E 4F 95 DE",
+        "patched_hex": "EA E7 DD 28 D2 D2 E4 FB 33 8E E4 47 5C E4 5A 8B 8B E7 3F FA 88 28 E4 62 02 16 55 E4 16 E4 18 7F DE",
+        "rewrite_runs": [
+          "「나, 봄이 되면 마을을 떠나서",
+          " 미드가르에 갈 거야」"
+        ],
+        "window_width": [
+          176,
+          190
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0030_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "006-D2-3": {
+      "japanese": "{TIFA}\n「……男の子たちって\n み〜んな村を出てっちゃうね」",
+      "baseline": "{TIFA}\n「남자애들은 하나같이\n 마을을 떠나네?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 6,
+        "japanese_hex": "EC E7 DD D2 D2 FC AB 7B FB 0D 5F 61 9D 65 E7 3F 7F D1 99 73 FB 3B 9B FA 6F 65 9D 61 9F 69 79 DE",
+        "patched_hex": "EC E7 DD D2 D2 2A 92 4B 8A E4 5E D1 49 E7 3F 5A 8B 8B E4 FA 88 28 31 22 28 DE",
+        "rewrite_runs": [
+          "「남자애들은 하나같이",
+          " 마을을 떠나네?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0040_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "007-D2-3": {
+      "japanese": "{CLOUD}\n「俺はみんなとはちがう。\n ただ仕事をさがすだけじゃない」",
+      "baseline": "{CLOUD}\n「난 다른 녀석들과 달라.\n 단순히 일을 찾으려는 게 아니야」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 7,
+        "japanese_hex": "EA E7 DD FC B1 41 7F 99 73 67 41 61 0B 69 3E E7 3F 5F 1F FC 88 FB 2D 9B 55 0B 59 1F 51 17 9F 73 6D DE",
+        "patched_hex": "EA E7 DD 29 E4 79 FA B9 E4 6D 4E 4B 20 31 E4 FA 66 A8 3E E7 3F FA 65 9B E4 90 8B E4 FC 1B 31 E4 18 13 E4 7A 32 7F DE",
+        "rewrite_runs": [
+          "「난 다른 녀석들과 달라.",
+          " 단순히 일을 찾으려는 게 아니야」"
+        ],
+        "window_width": [
+          194,
+          214
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0050_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "009-D2-3": {
+      "japanese": "{CLOUD}\n「セフィロスみたいな\n 最高のソルジャーに」",
+      "baseline": "{CLOUD}\n「세피로스 같은\n 최고의 솔저가」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 9,
+        "japanese_hex": "EA E7 DD 5A 44 A6 8E 58 7F 5F 6D 73 E7 3F FB 39 FB 6B 7B 5C 8A 16 9E D0 75 DE",
+        "patched_hex": "EA E7 DD 72 76 55 58 17 8A E4 FC 2B 1E 7B E7 3F FB 5B FB D8 E4 5B 8E 7F DE",
+        "rewrite_runs": [
+          "「세피로스 같은",
+          " 최고의 솔저가」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0050_cld_2"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "010-D2-3": {
+      "japanese": "{TIFA}\n「セフィロス……\n 英雄セフィロス、か」",
+      "baseline": "{TIFA}\n「세피로스……」{NEW}\n{TIFA}\n「영웅 세피로스라\n ……」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 10,
+        "japanese_hex": "EC E7 DD 5A 44 A6 8E 58 D2 D2 E7 3F FA A4 FA A5 5A 44 A6 8E 58 3D 4B DE",
+        "patched_hex": "EC E7 DD 72 76 55 58 D2 D2 DE E8 EC E7 DD FB A0 FB B6 E4 72 76 55 58 3D E7 3F 5B 8E 9B DE",
+        "rewrite_runs": [
+          "「세피로스……」",
+          "「영웅 세피로스라",
+          "……」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0060_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{NEW}\n{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "011-D2-3": {
+      "japanese": "{CLOUD}\n「あのころの俺は、ねてもさめても\n セフィロス、セフィロス……\n 母さんもあきれていたな」",
+      "baseline": "{CLOUD}\n「그때는 자나 깨나\n 세피로스, 세피로스……\n 엄마도 질릴 정도였지」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 11,
+        "japanese_hex": "EA E7 DD 6B 7B 53 8F 7B FC B1 41 3D 79 65 85 55 83 65 85 E7 3F 5A 44 A6 8E 58 3D 5A 44 A6 8E 58 D2 D2 E7 3F FC AA 55 99 85 6B 4D 8D 65 6D 5F 73 DE",
+        "patched_hex": "E4 E4",
+        "rewrite_runs": [
+          "「그때는 자나 깨나",
+          " 세피로스, 세피로스……",
+          " 엄마도 질릴 정도였지」"
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "014-D2-3": {
+      "japanese": "{TIFA}\n「ソルジャーになるのって\n 難しいんでしょ?」",
+      "baseline": "{TIFA}\n「솔저가 되는 건\n 어렵지?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 14,
+        "japanese_hex": "EC E7 DD 5C 8A 16 9E D0 75 73 8B 7B 9D 65 E7 3F FD 2D 57 6D 99 25 57 A3 AF DE",
+        "patched_hex": "EC E7 DD FB 5B FB D8 13 E4 47 31 19 E7 3F 09 54 FC AE E4 18 E4 1D 9B AF DE",
+        "rewrite_runs": [
+          "「솔저가 되는 건",
+          " 어렵지?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0060_tif_1"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "015-D2-3": {
+      "japanese": "{CLOUD}\n「……しばらくのあいだ\n 村にはもどれないな、きっと」",
+      "baseline": "{CLOUD}\n「한동안은 마을에\n 못 돌아올 거야」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 15,
+        "japanese_hex": "EA E7 DD D2 D2 57 01 87 4F 7B 6B 6D 1F E7 3F FB 3B 75 41 85 27 8D 73 6D 73 3D 4D 9D 67 DE",
+        "patched_hex": "EA E7 DD D2 D2 FB 92 5A FA 74 8D 8A E4 5A 8B 6E E7 3F 46 7A 83 9B E4 FB 0D 04 E4 18 7F D2 DE",
+        "rewrite_runs": [
+          "「한동안은 마을에",
+          " 못 돌아올 거야」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0070_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "017-D2-3": {
+      "japanese": "{TIFA}\n「大活躍したら\n 新聞にものるかな?」",
+      "baseline": "{TIFA}\n「맹활약해서\n 신문에도 실릴까?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 17,
+        "japanese_hex": "EC E7 DD FA 09 FC 3F FD A6 57 5F 87 E7 3F FB A8 FC 86 75 85 7B 8B 4B 73 AF DE",
+        "patched_hex": "EC E7 DD FC 52 E4 FC A4 FA 76 8B E4 A5 1B E4 47 5C E7 3F 77 60 6E 45 E4 28 83 1D 9B AF DE",
+        "rewrite_runs": [
+          "「맹활약해서",
+          " 신문에도 실릴까?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0080_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "018-D2-3": {
+      "japanese": "{CLOUD}\n「がんばるよ」",
+      "baseline": "{CLOUD}\n「노력할게」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 18,
+        "japanese_hex": "EA E7 DD 0B 99 01 8B 95 DE",
+        "patched_hex": "EA E7 DD 30 FA A3 01 FB 32 1B DE",
+        "rewrite_runs": [
+          "「노력할게」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0090_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "020-D2-3": {
+      "japanese": "{TIFA}\n「あのね、{CLOUD}が有名になって\n その時、私が困ってたら……」{NEW}\n「{CLOUD}、私を助けに来てね」",
+      "baseline": "{TIFA}\n「있지, 나중에 {CLOUD}가 유명해졌을 때\n 혹시라도 내가 곤경에 처하면……」{NEW}\n「{CLOUD}가 구하러 와줘」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 20,
+        "japanese_hex": "EC E7 DD 6B 7B 79 3D EA 0B FA BA FB DD 75 73 9D 65 E7 3F 5D 7B FA AB 3D FC B5 0B FD 12 9D 65 5F 87 D2 D2 DE E8 DD EA 3D FC B5 9B FC BD 51 75 FC 87 65 79 DE",
+        "patched_hex": "EC E7 DD 91 FB C8 7A 3D EA 13 E4 A9 FB 08 01 9B 1B E4 47 5C E7 3F 24 4D 6E E4 6F 13 E4 89 71 6E E4 FC 20 A5 5C D2 D2 DE E8 DD EA 13 E4 28 0D E4 22 A5 50 E4 83 31 E4 18 7F DE",
+        "rewrite_runs": [
+          "「있지, 나중에 ",
+          "가 유명해졌을 때",
+          " 혹시라도 내가 곤경에 처하면……」",
+          "「",
+          "가 구하러 와줘」"
+        ],
+        "window_width": [
+          229,
+          290
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0100_tif_1",
+              "$ev_town7_2250_0100_tif_2"
+            ]
+          },
+          {
+            "edition": "Rebirth",
+            "file": "8500-GONGE_TxtRes.csv",
+            "ids": [
+              "$C2810_MAIN_0700_0200_00_tif",
+              "$C2810_MAIN_0700_0210_00_tif"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "{CLOUD}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CLOUD}",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "022-D2-3": {
+      "japanese": "{TIFA}\n「私がピンチのときに\n ヒーローがあらわれて助けてくれるの」{NEW}\n「一度くらい経験したいじゃない?」",
+      "baseline": "{TIFA}\n「위기의 순간에\n 히어로가 구해주는 거야」{NEW}\n「한 번쯤은 경험해 보고\n 싶지 않아?」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 22,
+        "japanese_hex": "EC E7 DD FC B5 0B 2B 98 60 7B 67 4D 75 E7 3F 42 D0 8E D0 0B 6B 87 97 8D 65 FC BD 51 65 4F 8D 8B 7B DE E8 DD FA 5D FE 8A 4F 87 6D FB D7 FB D8 57 5F 6D 17 9F 73 6D AF DE",
+        "patched_hex": "EC E7 DD 6F 13 E4 89 71 6E E4 FC 20 0E 8B E4 4D E4 AD 09 55 13 E7 3F 28 A2 28 70 E4 22 01 9A 31 E4 18 7F DE E8 DD A6 65 FD 9C E4 FB 55 09 67 1E E4 FA AF 8A E4 90 E7 3F 7A 32 1D 09 AF DE",
+        "rewrite_runs": [
+          "「위기의 순간에",
+          " 히어로가 구해주는 거야」",
+          "「한 번쯤은 경험해 보고",
+          " 싶지 않아?」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0120_tif_0",
+              "$ev_town7_2250_0120_tif_1"
+            ]
+          },
+          {
+            "edition": "Rebirth",
+            "file": "8500-GONGE_TxtRes.csv",
+            "ids": [
+              "$C2810_MAIN_0700_0400_00_tif",
+              "$C2810_MAIN_0700_0410_00_tif"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "025-D2-3": {
+      "japanese": "{TIFA}\n「いいじゃないのよ〜!\n 約束しなさい〜!」",
+      "baseline": "{TIFA}\n「괜찮잖아!\n 약속해~」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 25,
+        "japanese_hex": "EC E7 DD 6D 6D 17 9F 73 6D 7B 95 D1 AE E7 3F FC A6 FC A9 57 73 55 6D D1 AE DE",
+        "patched_hex": "EC E7 DD 98 FB C8 7A D1 AE E7 3F FA 76 74 01 FC 02 D1 AE DE",
+        "rewrite_runs": [
+          "「괜찮잖아!",
+          " 약속해~」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0140_tif_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{TIFA}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "026-D2-3": {
+      "japanese": "{CLOUD}\n「わかった……約束するよ」",
+      "baseline": "{CLOUD}\n「알았어, 약속할게」",
+      "seed": {
+        "field": "NIVL_E1.DAT",
+        "discs": [
+          2,
+          3
+        ],
+        "string_id": 26,
+        "japanese_hex": "EA E7 DD 97 4B 9D 5F D2 D2 FC A6 FC A9 59 8B 95 DE",
+        "patched_hex": "EA E7 DD 7D 7E 09 D2 E4 FA 76 74 04 1B DE",
+        "rewrite_runs": [
+          "「알았어, 약속할게」"
+        ],
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "040-TOWN7_TxtRes.csv",
+            "ids": [
+              "$ev_town7_2250_0150_cld_0"
+            ]
+          }
+        ]
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    }
+  }
+}

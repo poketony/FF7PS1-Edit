@@ -1,0 +1,114 @@
+0268: music 00
+026a: bmusc 01
+026c: lstmp 06 00
+026f: mpjpo 01
+0271: mpnam 00
+0273: ret
+0274: ret
+0275: ret
+0276: char 00
+0278: pc 00
+027a: ret
+027b: if2 60 00 00 d7 01 01 27
+0283: if2 60 00 00 de 01 01 1f
+028b: if2 60 00 00 e1 01 01 17
+0293: if2 60 00 00 e2 01 01 0f
+029b: xyzi 00 00 82 0f 71 fd fe ff 00 01
+02a6: dir 00 c0
+02a9: ret
+02aa: ret
+02ab: char 01
+02ad: pc 02
+02af: ret
+02b0: if2 60 00 00 d7 01 01 27
+02b8: if2 60 00 00 de 01 01 1f
+02c0: if2 60 00 00 e1 01 01 17
+02c8: if2 60 00 00 e2 01 01 0f
+02d0: xyzi 00 00 82 0f 71 fd fe ff 00 01
+02db: dir 00 c0
+02de: ret
+02df: ret
+02e0: char 02
+02e2: pc 08
+02e4: ret
+02e5: if2 60 00 00 d7 01 01 27
+02ed: if2 60 00 00 de 01 01 1f
+02f5: if2 60 00 00 e1 01 01 17
+02fd: if2 60 00 00 e2 01 01 0f
+0305: xyzi 00 00 82 0f 71 fd fe ff 00 01
+0310: dir 00 c0
+0313: ret
+0314: ret
+0315: line 92 10 4c ff 00 00 9a 0f a7 fb 00 00
+0322: ret
+0323: ret
+0324: ret
+0325: uc 01
+0327: menu 01
+0329: if2 60 00 00 e1 01 00 21
+0331: if2 20 00 00 cf 01 04 0d
+0339: mjump 10 00 00 00 00 00 00 00 00
+0343: skip 0b
+0345: mjump df 01 94 fe ca fd 1c 00 40
+034f: skip 1f
+0351: if2 20 00 00 cf 01 04 0d
+0359: mjump 10 00 00 00 00 00 00 00 00
+0363: skip 0b
+0365: mjump e1 01 12 09 b8 fd 01 00 40
+036f: ret
+0370: ret
+0371: line 1d 0f 0b fb 00 00 65 09 0d fb 00 00
+037e: ret
+037f: ret
+0380: ret
+0381: uc 01
+0383: menu 01
+0385: if2 60 00 00 d7 01 00 0d
+038d: mjump d7 01 5b fd b7 0d 06 01 00
+0397: skip 1f
+0399: if2 60 00 00 de 01 00 0d
+03a1: mjump d7 01 5b fd b7 0d 06 01 00
+03ab: skip 0b
+03ad: mjump e1 01 82 0c c2 14 95 00 00
+03b7: ret
+03b8: ret
+03b9: line 97 08 01 fe 06 00 14 09 fa fb fd ff
+03c6: ret
+03c7: ret
+03c8: ret
+03c9: uc 01
+03cb: menu 01
+03cd: if2 60 00 00 de 01 00 0d
+03d5: mjump de 01 96 01 ef ff 04 00 c0
+03df: skip 0b
+03e1: mjump e1 01 64 12 75 09 db 00 c0
+03eb: ret
+03ec: ret
+03ed: bgclr 00 01
+03f0: ret
+03f1: bgoff 00 01 07
+03f5: bgon 00 01 00
+03f9: wait 03 00
+03fc: bgoff 00 01 00
+0400: bgon 00 01 01
+0404: wait 03 00
+0407: bgoff 00 01 01
+040b: bgon 00 01 02
+040f: wait 03 00
+0412: bgoff 00 01 02
+0416: bgon 00 01 03
+041a: wait 03 00
+041d: bgoff 00 01 03
+0421: bgon 00 01 04
+0425: wait 03 00
+0428: bgoff 00 01 04
+042c: bgon 00 01 05
+0430: wait 03 00
+0433: bgoff 00 01 05
+0437: bgon 00 01 06
+043b: wait 03 00
+043e: bgoff 00 01 06
+0442: bgon 00 01 07
+0446: wait 02 00
+0449: back 58
+044b: ret

@@ -1,0 +1,13 @@
+{
+  "source_scripts_all3_equal": true,
+  "field": "RCKT32.DAT",
+  "Palmer_battle_call": {
+    "at": "0x0ce5",
+    "raw_bytes": "70 00 58 02",
+    "formation": 600
+  },
+  "script_excerpt": "0ccf: reqew 0b c5\n0cd2: wsize 00 9a 00 0a 00 96 00 29 00\n0cdc: mes 00 b2\n0cdf: wait 06 00\n0ce2: reqew 0b c3\n0ce5: batle 00 58 02\n0ce9: wait 1e 00\n0cec: preq 02 c8\n0cef: wait 14 00\n0cf2: reqew 02 ca\n0cf5: if 50 09 00 00 03\n0cfb: back 06\n0cfd: set 50 09 00\n0d01: reqew 02 cb\n0d04: uc 00\n0d06: menu 00\n0d08: preq 01 c9\n0d0b: akao 00 00 00 c1 3c 00 00 00 00 00 00 00 00\n0d19: wait 0f 00\n0d1c: pmvie 2e\n0d1e: req 01 c3\n0d21: movie\n0d22: mjump 57 00 08 00 16 de 14 00 00\n0d2c: ret",
+  "interpretation": "178の警備兵を呼ぶメッセージから原本batle600へ。後に186の乗り込めという呼びかけとmovie/mjumpがある。映像や実機を見た確認ではない。",
+  "runtime_checked": false,
+  "no_build_or_execution": true
+}

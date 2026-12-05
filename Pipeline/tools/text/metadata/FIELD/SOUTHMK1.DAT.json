@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "kind": "field",
+  "rows": {
+    "000": {
+      "japanese": "五番魔晄炉",
+      "baseline": "5번 마황로",
+      "seed": {
+        "field": "SOUTHMK1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 0,
+        "japanese_hex": "FE 81 FC 05 FA 69 FA 2B FB A7",
+        "patched_hex": "EB E7 DD 77 A8 FB 2F AE AF DE",
+        "rewrite_runs": [
+          "5번 마황로"
+        ],
+        "duplicate_of": 2,
+        "references": [
+          {
+            "edition": "Remake",
+            "file": "070-MAKO5_TxtRes.csv",
+            "ids": [
+              "$ev_mako5_0110_0100_fan_0"
+            ],
+            "matching_phrase": "5번 마황로",
+            "column": "kr_text"
+          }
+        ]
+      },
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "002": {
+      "japanese": "{BARRET}\n「神羅兵!?」",
+      "baseline": "{BARRET}\n「신라 경비병?!」",
+      "seed": {
+        "field": "SOUTHMK1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 2,
+        "japanese_hex": "EB E7 DD FA 35 FA 62 FA CC AE AF DE",
+        "patched_hex": "EB E7 DD 77 A8 FB 2F AE AF DE",
+        "rewrite_runs": [
+          "「신라 경비병?!」"
+        ]
+      },
+      "parts": [
+        "{BARRET}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "001": {
+      "japanese": "{BARRET}\n「こっちだ!」",
+      "baseline": "{BARRET}\n「여기다!」",
+      "seed": {
+        "field": "SOUTHMK1.DAT",
+        "string_id": 1,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EB E7 DD 53 9D 61 1F AE DE",
+        "patched_hex": "EB E7 DD 82 71 79 AE DE"
+      },
+      "parts": [
+        "{BARRET}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    }
+  }
+}

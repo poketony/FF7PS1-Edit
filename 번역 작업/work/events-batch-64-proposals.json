@@ -1,0 +1,1156 @@
+[
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "運搬船",
+    "japanese_hex": "FC 0D FC 0E FC 0F",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0517",
+        "window": null,
+        "preceding_entries": [
+          [
+            "directr",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "운반선 ",
+    "text": "운반선",
+    "reason": "원작 지도명. 현행 끝 공백은 원문에 없음.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 1,
+    "japanese": "{YUFFIE}\n「ウ〜……\n これだから……船はイヤなんだ」{NEW}\n「ちょっと{CLOUD}。\n 『鎮静剤』持ってないの?」\n    ホラ、使えよ\n    ないね",
+    "japanese_hex": "EF E7 DD 68 D1 D2 D2 E7 3F 53 8D 1F 4B 87 D2 D2 FC 0F 41 6C 90 73 99 1F DE E8 DD 61 A3 9D 67 EA 3E E7 3F B0 FA A0 FA A1 FA 9F B1 FA 70 9D 65 73 6D 7B AF DE E7 3F 3F 3F 3F 48 86 3D FA 21 6F 95 E7 3F 3F 3F 3F 73 6D 79",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x06a6",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "YUFI2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{YUFFIE}\n「우~……\n 이러니까……배는 싫어」{NEW}\n「저기 {CLOUD}.\n 『진정제』갖고 있어?」\n    자,써라\n    없어",
+    "text": "{YUFFIE}\n「우〜……\n 이래서…… 배가 싫다니까」{NEW}\n「저기 {CLOUD}.\n 『진정제』 안 가지고 있어?」\n    자, 써 봐\n    없어",
+    "reason": "Remake Resident $item_sedative 鎮静剤→진정제. 持ってないの의 부정 질문을 남김. 63번의 ウ는 같은 우로, 원래 물결표와 세 말줄임 유지. 선택지 앞4칸과 순서 보존.",
+    "checks": [
+      "ASK 48 05 01 01 02 03 05."
+    ],
+    "controls": [
+      "EF",
+      "E7",
+      "E7",
+      "E8",
+      "EA",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "{YUFFIE}\n「ありがと……\n うえ〜、にがい」",
+    "japanese_hex": "EF E7 DD 6B 89 0B 67 D2 D2 E7 3F 69 6F D1 3D 75 0B 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06cd",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "YUFI2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{YUFFIE}\n「고마워……\n 우엑~,써」",
+    "text": "{YUFFIE}\n「고마워……\n 우웩〜, 써」",
+    "reason": "실제 소지품 검사 후 진정제를 하나 소모할 때의 감사와 쓴맛.63번 ウエ의 우웩과 같은 발성 어휘. 원문 〜는 한 개.",
+    "checks": [],
+    "controls": [
+      "EF",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 3,
+    "japanese": "{YUFFIE}\n「……用がないなら\n 向こう行っててよ」",
+    "japanese_hex": "EF E7 DD D2 D2 FC 8C 0B 73 6D 73 87 E7 3F FD 33 53 69 FA 7E 9D 65 65 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0693",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "YUFI2",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x06ff",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "YUFI2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{YUFFIE}\n「……볼일 없다면\n 절로 가라구」",
+    "text": "{YUFFIE}\n「……볼일이 없으면\n 저쪽에 가 있어」",
+    "reason": "말을 계속하기 싫은 유피의 짜증. 원문 조사를 한국어에서 불필요하게 줄이지 않고4의 같은 뒷부분과 일치.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 110px / 현행 창 123px. 창 경계 확인."
+    ],
+    "controls": [
+      "EF",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 4,
+    "japanese": "{YUFFIE}\n「チェッ、持ってないじゃないか」{NEW}\n「……用がないなら\n 向こう行っててよ」",
+    "japanese_hex": "EF E7 DD 60 AA 9C 3D FA 70 9D 65 73 6D 17 9F 73 6D 4B DE E8 DD D2 D2 FC 8C 0B 73 6D 73 87 E7 3F FD 33 53 69 FA 7E 9D 65 65 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06e4",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "YUFI2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{YUFFIE}\n「쳇,없잖아」{NEW}\n「……볼일 없다면\n 절로 가라구」",
+    "text": "{YUFFIE}\n「쳇, 가지고 있지도 않잖아」{NEW}\n「……볼일이 없으면\n 저쪽에 가 있어」",
+    "reason": "준다고 골랐지만 실제 소지품이 없을 때의 타박.3과 같은 문구는 그대로 반복. 새로 진정제를 얻었다는 알림이 아님.",
+    "checks": [],
+    "controls": [
+      "EF",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 5,
+    "japanese": "{YUFFIE}\n「他のれんちゅう?」{NEW}\n「さあ、そのへんに\n かくれてんじゃないの?」{NEW}\n「そんなのアタシが\n 知ってるわけ……\n ウ……プ……」",
+    "japanese_hex": "EF E7 DD FD 1A 7B 8D 99 61 A1 69 AF DE E8 DD 55 6B 3D 5D 7B 47 99 75 E7 3F 4B 4F 8D 65 99 17 9F 73 6D 7B AF DE E8 DD 5D 99 73 7B 6A 5E 56 0B E7 3F FC 85 9D 65 8B 97 51 D2 D2 E7 3F 68 D2 D2 2D D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0714",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "YUFI2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{YUFFIE}\n「다른 녀석들?」{NEW}\n「글쎄,이 근처에\n 숨어있는거 아닐까?」{NEW}\n「그런 거 내가\n 알 리가……\n 으……웁……」",
+    "text": "{YUFFIE}\n「다른 녀석들?」{NEW}\n「글쎄, 이 근처에\n 숨어 있는 거 아니야?」{NEW}\n「그런 걸 내가\n 알 리가……\n 우…… 웁……」",
+    "reason": "다른 일행의 위치를 아느냐는 말에 짐작으로 답하다 멀미. ウ/プ로 끊기는 발성을 우/웁으로 나눔. 위로하거나 정확한 위치를 알려 주는 뜻으로 바꾸지 않음.",
+    "checks": [],
+    "controls": [
+      "EF",
+      "E7",
+      "E8",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 6,
+    "japanese": "「……機関室に……\n 不審……人物……」{NEW}\n「いや……ちが……う……\n あれ……人間じゃ……\n 人間なんかじゃ……な……」",
+    "japanese_hex": "DD D2 D2 FB A4 FC B7 FD 8E 75 D2 D2 E7 3F FB 0C FA 12 D2 D2 FB 91 FA 73 D2 D2 DE E8 DD 6D 91 D2 D2 61 0B D2 D2 69 D2 D2 E7 3F 6B 8D D2 D2 FB 91 FB 1D 17 9F D2 D2 E7 3F FB 91 FB 1D 73 99 4B 17 9F D2 D2 73 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08a8",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "HEI",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「……기관실에……\n 수상한……자가……」{NEW}\n「아니……아니……야……\n 저건……사람이……\n 사람같은 게……아……」",
+    "text": "「……기관실에……\n 수상한……인물……」{NEW}\n「아니……아니……야……\n 저건……인간이……\n 인간 같은 게……아……」",
+    "reason": "부상한 병사가 말을 고치다 끊기는 문장.63번의 수상한 인물과 인간 어휘를 연결하되, 괴물의 정체나 마지막 부정을 완성해 주지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 7,
+    "japanese": "「…………」",
+    "japanese_hex": "DD D2 D2 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08bb",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "HEI",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0994",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CREWA",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a63",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CREWB",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「…………」",
+    "text": "「…………」",
+    "reason": "병사와 두 승무원에서 같은 침묵이 반복 호출됨. 원문 침묵의 길이 그대로 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 8,
+    "japanese": "「コラ、きさまも\n キリキリはたらかんか!」{NEW}\n「いま、この船には\n ルーファウス新社長と\n 本社のハイデッガー統括が\n 乗船されている!」{NEW}\n「うまくすれば\n 昇進のチャンスだぞ!」",
+    "japanese_hex": "DD 52 86 3D 4D 55 7D 85 E7 3F 4C 88 4C 88 41 5F 87 4B 99 4B AE DE E8 DD 6D 7D 3D 53 7B FC 0F 75 41 E7 3F 8A D0 44 A4 68 58 FB A8 FC 21 FB C5 67 E7 3F FB AA FC 21 7B 40 6C 24 9C 0A D0 FD 82 FD 62 0B E7 3F FC 19 FC 0F 55 8D 65 6D 8B AE DE E8 DD 69 7D 4F 59 8D 01 E7 3F FD C6 FB 2C 7B 60 9E 98 58 1F 1D AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x08cf",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "HEI",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「이봐,네놈도\n 빨랑 일하라고!」{NEW}\n「지금 이 배엔\n 루퍼스 신회장님과\n 본사의 하이데커 총괄이\n 타고있단 말이다!」{NEW}\n「잘만하면\n 승진의 찬스라고!」",
+    "text": "「이봐, 네놈도\n 꾸물대지 말고 일해!」{NEW}\n「지금, 이 배에는\n 루퍼스 신임 사장님과\n 본사의 하이데커 총괄님이\n 승선해 계신다!」{NEW}\n「잘만 하면\n 승진할 기회다!」",
+    "reason": "같은 병사의 근무 독려와 상관에 대한 높임. 원작 ハイデッガー는 다른 등장인물로 나누지 않고 하이데커의 표기 변이로 기록. 原新社長는 신임 사장.19의 의욕과20의 불평이 이를 되받음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 9,
+    "japanese": "「フフフ……わたし。\n {AERITH}よ」{NEW}\n{AERITH}\n「ね、{CLOUD}。\n ジュノンで飛空艇、見た?」",
+    "japanese_hex": "DD 44 44 44 D2 D2 97 5F 57 3E E7 3F ED 95 DE E8 ED E7 DD 79 3D EA 3E E7 3F 16 A0 7A 98 25 FB 98 FA C7 FC 0B 3D FB CF 5F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0807",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "EARITH2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「후후후……나야.\n {AERITH}야」{NEW}\n{AERITH}\n「저기,{CLOUD}.\n 쥬논에서 비공정,봤어?」",
+    "text": "「후후후……바로 나.\n {AERITH}야」{NEW}\n{AERITH}\n「있잖아, {CLOUD}.\n 주논에서 비공정, 봤어?」",
+    "reason": "정체를 장난스럽게 밝히는 에어리스. 원작 첫 わたし의 명사구는 바로 나로 남겨 나야/이름야의 불필요한 반복 종결을 피함. 이름·페이지 배치와 공식 주논/비공정 보존.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "ED",
+      "E8",
+      "ED",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 10,
+    "japanese": "{CLOUD}\n「……ウワサには聞いていたけど\n あれほど大きいとは\n 思ってなかったな」",
+    "japanese_hex": "EA E7 DD D2 D2 68 96 54 75 41 FC 86 6D 65 6D 5F 51 27 E7 3F 6B 8D 49 27 FA 09 4D 6D 67 41 E7 3F FC 8D 9D 65 73 4B 9D 5F 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x05ed",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "CLOUD2",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「……소문만 들어봤지만\n 그정도로 클 줄은\n 생각지 못했다」",
+    "text": "{CLOUD}\n「……소문으로는 들었지만\n 그 정도로 클 줄은\n 몰랐어」",
+    "reason": "명성으로 듣던 크기와 직접 본 규모의 차이. 모두 알고 있던 솔저의 설명으로 확신을 더하지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 11,
+    "japanese": "{AERITH}\n「すっごいよね〜」{NEW}\n「ね、わたし、あれにのれるかな?」\n    いつか俺がのせてやるよ\n    さあな……",
+    "japanese_hex": "ED E7 DD 59 9D 13 6D 95 79 D1 DE E8 DD 79 3D 97 5F 57 3D 6B 8D 75 7B 8D 8B 4B 73 AF DE E7 3F 3F 3F 3F 6D 63 4B FC B1 0B 7B 5B 65 91 8B 95 E7 3F 3F 3F 3F 55 6B 73 D2 D2",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0817",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "EARITH2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{AERITH}\n「대~단했지~」{NEW}\n「저기,나,타볼 수 있을까?」\n    언젠가 내가 태워주지\n    글쎄……",
+    "text": "{AERITH}\n「정말 대단하지〜」{NEW}\n「있잖아, 나, 저걸 탈 수 있을까?」\n    언젠가 내가 태워 줄게\n    글쎄……",
+    "reason": "한 번 타고 싶은 기대와 가능성의 질문. 원래 〜 한 개만 남김. 첫 선택은 클라우드가 직접 태워 주겠다는 약속이며 아직 실현된 사실이 아님.",
+    "checks": [
+      "ASK 48 05 00 0B 01 02 04.",
+      "기본 이름 기준 글꼴 추정 198px / 현행 창 199px. 창 경계 확인."
+    ],
+    "controls": [
+      "ED",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 12,
+    "japanese": "{CLOUD}\n「……あれは神羅の兵器だ。\n 破壊しといたほうが\n 良かったかもな」",
+    "japanese_hex": "EA E7 DD D2 D2 6B 8D 41 FA 35 FA 62 7B FA CC FA 67 1F 3E E7 3F FA 2A FA 1C 57 67 6D 5F 49 69 0B E7 3F FC C5 4B 9D 5F 4B 85 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x05fe",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "CLOUD2",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「……그건 신라의 병기다.\n 파괴해뒀어야\n 했었을지 몰라」",
+    "text": "{CLOUD}\n「……그건 신라의 병기야.\n 부숴 두는 편이\n 나았을지도 모르겠군」",
+    "reason": "회의적인 선택 뒤의 대답. 파괴했어야 한다는 후회를 가능성 かも와 함께 남기고 실제로 파괴했다는 사건으로 바꾸지 않음. 두 문장 어미 구별.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 13,
+    "japanese": "{AERITH}\n「……そっかぁ。\n でも、一回でいいから\n のりたいなぁ」",
+    "japanese_hex": "ED E7 DD D2 D2 5D 9D 4B A5 3E E7 3F 25 85 3D FA 5D FA 8E 25 6D 6D 4B 87 E7 3F 7B 89 5F 6D 73 A5 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x060e",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "CLOUD2",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{AERITH}\n「……그렇구나.\n 그래도,한번이라도\n 좋으니 타보고 싶다~」",
+    "text": "{AERITH}\n「……그렇구나.\n 그래도, 한 번만이라도\n 타 보고 싶어」",
+    "reason": "클라우드의 병기 설명을 들으면서도 남는 소박한 바람.14와 같은 一回でいいから의 한 번만이라도 유지. 원문에 없는 물결표·말줄임을 말끝에 더하지 않음.",
+    "checks": [],
+    "controls": [
+      "ED",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 14,
+    "japanese": "{AERITH}\n「一回でいいから\n のってみたいなぁ、飛空艇」",
+    "japanese_hex": "ED E7 DD FA 5D FA 8E 25 6D 6D 4B 87 E7 3F 7B 9D 65 7F 5F 6D 73 A5 3D FB 98 FA C7 FC 0B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07f8",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "EARITH2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{AERITH}\n「한번이라도 좋으니\n 타보고 싶다~,비공정」",
+    "text": "{AERITH}\n「한 번만이라도\n 타 보고 싶어, 비공정」",
+    "reason": "13과 같은 바람의 재대화. のってみたい는 타 보고 싶어로 자연스럽게 이어 쓰고 마지막 비공정이라는 후치 명사도 남김.",
+    "checks": [],
+    "controls": [
+      "ED",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 15,
+    "japanese": "{CLOUD}\n「……期待しててくれ」",
+    "japanese_hex": "EA E7 DD D2 D2 FD 29 FC AD 57 65 65 4F 8D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x061f",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "CLOUD2",
+            6
+          ],
+          [
+            "CLOUD2",
+            7
+          ],
+          [
+            "CLOUD2",
+            8
+          ],
+          [
+            "CLOUD2",
+            9
+          ],
+          [
+            "CLOUD2",
+            10
+          ],
+          [
+            "CLOUD2",
+            11
+          ],
+          [
+            "CLOUD2",
+            12
+          ],
+          [
+            "CLOUD2",
+            13
+          ],
+          [
+            "CLOUD2",
+            14
+          ],
+          [
+            "CLOUD2",
+            15
+          ],
+          [
+            "CLOUD2",
+            16
+          ],
+          [
+            "CLOUD2",
+            17
+          ],
+          [
+            "CLOUD2",
+            18
+          ],
+          [
+            "CLOUD2",
+            19
+          ],
+          [
+            "CLOUD2",
+            20
+          ],
+          [
+            "CLOUD2",
+            21
+          ],
+          [
+            "CLOUD2",
+            22
+          ],
+          [
+            "CLOUD2",
+            23
+          ],
+          [
+            "CLOUD2",
+            24
+          ],
+          [
+            "CLOUD2",
+            25
+          ],
+          [
+            "CLOUD2",
+            26
+          ],
+          [
+            "CLOUD2",
+            27
+          ],
+          [
+            "CLOUD2",
+            28
+          ],
+          [
+            "CLOUD2",
+            29
+          ],
+          [
+            "CLOUD2",
+            30
+          ],
+          [
+            "CLOUD2",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「……기대해두라고」",
+    "text": "{CLOUD}\n「……기대해도 좋아」",
+    "reason": "약속 선택 뒤의 자신 있는 말. 아직 태운다는 사실을 넘어서 조종사 자격이나 구체적 방법까지 안다고 덧붙이지 않음.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 16,
+    "japanese": "{AERITH}\n「うわ〜!\n 楽しみにしてるからね!」",
+    "japanese_hex": "ED E7 DD 69 97 D1 AE E7 3F FB 38 57 7F 75 57 65 8B 4B 87 79 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x062f",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "CLOUD2",
+            6
+          ],
+          [
+            "CLOUD2",
+            7
+          ],
+          [
+            "CLOUD2",
+            8
+          ],
+          [
+            "CLOUD2",
+            9
+          ],
+          [
+            "CLOUD2",
+            10
+          ],
+          [
+            "CLOUD2",
+            11
+          ],
+          [
+            "CLOUD2",
+            12
+          ],
+          [
+            "CLOUD2",
+            13
+          ],
+          [
+            "CLOUD2",
+            14
+          ],
+          [
+            "CLOUD2",
+            15
+          ],
+          [
+            "CLOUD2",
+            16
+          ],
+          [
+            "CLOUD2",
+            17
+          ],
+          [
+            "CLOUD2",
+            18
+          ],
+          [
+            "CLOUD2",
+            19
+          ],
+          [
+            "CLOUD2",
+            20
+          ],
+          [
+            "CLOUD2",
+            21
+          ],
+          [
+            "CLOUD2",
+            22
+          ],
+          [
+            "CLOUD2",
+            23
+          ],
+          [
+            "CLOUD2",
+            24
+          ],
+          [
+            "CLOUD2",
+            25
+          ],
+          [
+            "CLOUD2",
+            26
+          ],
+          [
+            "CLOUD2",
+            27
+          ],
+          [
+            "CLOUD2",
+            28
+          ],
+          [
+            "CLOUD2",
+            29
+          ],
+          [
+            "CLOUD2",
+            30
+          ],
+          [
+            "CLOUD2",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{AERITH}\n「우와~!\n 기대하고 있을 테니까!」",
+    "text": "{AERITH}\n「우와〜!\n 기대하고 있을게!」",
+    "reason": "약속을 들은 기쁨과 기대.15와 같은 기대 어휘로 연결하고 원래 늘임 한 개·!두 개 유지.",
+    "checks": [],
+    "controls": [
+      "ED",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 17,
+    "japanese": "{AERITH}\n「一緒にのろうね、飛空艇。\n 約束、約束!」",
+    "japanese_hex": "ED E7 DD FA 5D FE 8E 75 7B 8F 69 79 3D FB 98 FA C7 FC 0B 3E E7 3F FC A6 FC A9 3D FC A6 FC A9 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07e3",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "EARITH2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{AERITH}\n「함께 타는 거야,비공정.\n 약속,약속!」",
+    "text": "{AERITH}\n「함께 타는 거야, 비공정.\n 약속, 약속!」",
+    "reason": "약속 쪽 선택 이후에만 반복하는 대화. 約束의 의도적인 두 번 반복은 그대로. 모든 진행에서 성립한 약속으로 해설하지 않음.",
+    "checks": [],
+    "controls": [
+      "ED",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 18,
+    "japanese": "{AERITH}\n「ね、{CLOUD}。\n {BARRET}見なかった?」{NEW}\n「ムチャなこと、ひとりで\n してなきゃいいけど……」",
+    "japanese_hex": "ED E7 DD 79 3D EA 3E E7 3F EB FB CF 73 4B 9D 5F AF DE E8 DD 80 60 9E 73 53 67 3D 43 67 89 25 E7 3F 57 65 73 4D 9F 6D 6D 51 27 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x07ca",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "EARITH2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{AERITH}\n「저기,{CLOUD}.\n {BARRET} 못 봤어?」{NEW}\n「무모한 짓,혼자서\n 하지않았으면 좋겠는데……」",
+    "text": "{AERITH}\n「있잖아, {CLOUD}.\n {BARRET} 못 봤어?」{NEW}\n「무모한 짓을, 혼자서\n 벌이고 있는 건 아니겠지……」",
+    "reason": "바레트를 걱정하는 에어리스. 무리한 행동을 이미 했다고 확정하지 않으며 원작의 염려를 자연스러운 확인형으로 남김.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 170px / 현행 창 182px. 창 경계 확인."
+    ],
+    "controls": [
+      "ED",
+      "E7",
+      "EA",
+      "E7",
+      "EB",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 19,
+    "japanese": "「オレを止めてもムダだぜ!」{NEW}\n「ヨッシャ、新社長に\n いいトコ見せたるぞ〜!」",
+    "japanese_hex": "DD 70 8C 9B FA 54 83 65 85 80 1E 1F 1B AE DE E8 DD 94 9C 56 9E 3D FB A8 FC 21 FB C5 75 E7 3F 6D 6D 66 52 FB CF 5B 5F 8B 1D D1 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09a7",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CREWA",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「나를 막아도 소용없어!」{NEW}\n「우옷,신회장에게\n 좋은 모습을 보여주겠어~!」",
+    "text": "「나를 막아도 소용없어!」{NEW}\n「좋았어, 새 사장님께\n 멋진 모습을 보여 드리겠어〜!」",
+    "reason": "새 사장에게 잘 보일 기회라 들뜬 승무원. 신회장 대신 새 사장님. 원문 見せたる를 특정 한국 지역 사투리로 만들지 않음.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 178px / 현행 창 178px. 창 경계 확인."
+    ],
+    "controls": [
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 20,
+    "japanese": "「フン……\n なにが昇進のチャンスだよ」{NEW}\n「どうせトクするのは\n あそこのチーフだけ」{NEW}\n「オレたちみたいなヒラには\n 関係ない話さ」",
+    "japanese_hex": "DD 44 98 D2 D2 E7 3F 73 75 0B FD C6 FB 2C 7B 60 9E 98 58 1F 95 DE E8 DD 27 69 5B 66 4E 59 8B 7B 41 E7 3F 6B 5D 53 7B 60 D0 44 1F 51 DE E8 DD 70 8C 5F 61 7F 5F 6D 73 42 86 75 41 E7 3F FC B7 FC C0 73 6D FC 9B 55 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a8e",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CREWB",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「흥……\n 뭐가 승진의 찬스란 거야」{NEW}\n「어차피 득이 되는 건\n 저쪽의 대장뿐이고」{NEW}\n「우리들같은 잡졸은\n 관계없는 이야기지」",
+    "text": "「흥……\n 승진할 기회는 무슨」{NEW}\n「어차피 덕 보는 건\n 저기 있는 반장뿐이야」{NEW}\n「우리 같은 말단한테는\n 상관없는 이야기지」",
+    "reason": "8의 승진할 기회를 그대로 되받는 냉소. チーフ는 작업 책임자로 읽어 반장 초안, 구체적 군 계급은 확정하지 않음. 히라는 평사원·말단의 뜻으로 잡졸과 구별.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E8",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 21,
+    "japanese": "「これだけ働いてるのに\n まだ働けってのか?」{NEW}\n「新社長だってどうせ同じだろ。\n 上からアレコレ命令するだけさ」",
+    "japanese_hex": "DD 53 8D 1F 51 FD B7 6D 65 8B 7B 75 E7 3F 7D 1F FD B7 51 9D 65 7B 4B AF DE E8 DD FB A8 FC 21 FB C5 1F 9D 65 27 69 5B FB 81 17 1F 8F 3E E7 3F FB 2B 4B 87 6A 8C 52 8C FA 42 FC 40 59 8B 1F 51 55 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a7f",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CREWB",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「이만큼 일하고 있는데\n 더 일하라고?」{NEW}\n「신회장이라고 해봤자 어차피 똑같겠지.\n 위에서 이것저것 명령할 뿐이야」",
+    "text": "「이렇게 일하고 있는데\n 또 일하라는 거야?」{NEW}\n「새 사장도 어차피 똑같겠지.\n 위에서 이래라저래라 명령만 할 뿐이야」",
+    "reason": "실제로 일하고 있는 말단의 불평. 회사 위계에 대한 불신과 대화하는 상대에게의 반말. 두 종결 어미를 구별.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 22,
+    "japanese": "『ぜんたいか』のマテリアを手にいれた!",
+    "japanese_hex": "B0 1B 99 5F 6D 4B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0afe",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "TAKARAA",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『전체화』마테리아를 손에 넣었다!",
+    "text": "『전체화』 마테리아를 손에 넣었다!",
+    "reason": "사용자 지정 획득 본문.58번의 원작 ぜんたいか와 같은 전체화 표기. 동일 원작 물품의 공식 한국어 직접 근거 미확보인 잠정 이름을 범위화 같은 다른 현대판 이름으로 바꾸지 않음.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 23,
+    "japanese": "『エーテル』を手にいれた!",
+    "japanese_hex": "B0 6E D0 64 8A B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b8a",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "TAKARAB",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『에텔』을 손에 넣었다!",
+    "text": "『에텔』을 손에 넣었다!",
+    "reason": "Remake Resident $item_atel의 에텔과 사용자 지정 손에 넣었다!가 이미 맞는 획득 알림.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "SHPIN_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 24,
+    "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+    "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b0d",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "TAKARAA",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "더이상 마테리아를 가질수 없음.\n마테리아를 하나 이상 버려주세요.",
+    "text": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+    "reason": "54번 JUNPB_2/38과 원문 바이트가 같은 소지 한도 안내. 기존 같은 문구13곳과 본문 일치. 사용자 대상 안내의 존대 유지.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false
+  }
+]

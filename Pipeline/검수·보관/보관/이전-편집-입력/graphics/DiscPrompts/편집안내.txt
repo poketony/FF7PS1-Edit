@@ -1,0 +1,22 @@
+디스크 교환 화면 PNG
+
+disc-1-kr.png, disc-2-kr.png, disc-3-kr.png가 실제 빌드 입력이다.
+Reference의 PNG는 일판 비교용이다.
+400×120 크기는 그대로 둔다. RGB와 RGBA PNG를 모두 사용할 수 있다.
+
+오른쪽 한국어 두 줄을 편집한다. 왼쪽 영문, 가운데 그림, 오른쪽 큰 숫자는
+원래 픽셀을 유지한다. 편집 가능 범위는 왼쪽 위를 0,0으로 세어
+위 문구 x=263~345, y=37~84이고 아래 문구 x=263~399, y=85~119다.
+범위 밖의 픽셀을 수정하거나 전체 이미지 크기를 바꾸면 빌드가 해당 위치를 알려 준다.
+
+편집하고 저장한 뒤 두 폴더 위의 그래픽-반영.cmd를 실행한다.
+검증을 마치면 Work 아래의 새 M3U 경로가 콘솔에 표시된다.
+
+다른 그래픽
+
+run.py graphics로 대상 리소스를 추출하면 PNG와 textures.json이 나온다.
+일판 PNG에서 일본어 영역을 확인한 뒤 상위 DiscPrompts/edits.json의
+형식을 사용해 새 매니페스트에 등록한다. TIM의 인덱스와 팔레트,
+PS1 파일 끝의 압축 또는 섹터 경계는 빌드에서 검사한다.
+
+  python run.py build --out Work/Graphics-next --graphics-edits 작업폴더/edits.json

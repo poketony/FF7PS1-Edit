@@ -1,0 +1,7 @@
+FILE "..\OriginalROM\파이널 판타지 VII (Disc 2).bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+FILE "FF7-Korean-Font.bin" BINARY
+  TRACK 02 MODE2/2352
+    PREGAP 01:23:72
+    INDEX 01 00:00:00

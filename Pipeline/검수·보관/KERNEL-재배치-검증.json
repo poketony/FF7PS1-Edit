@@ -1,0 +1,53 @@
+{
+  "scope": "Current PPF plus representative 21668-byte KERNEL payload; memory only",
+  "discs": [
+    {
+      "disc": 1,
+      "kernel_bytes": 21668,
+      "kernel_lba": 54300,
+      "converted_form1_sectors": 11,
+      "iso_entries_preserved": 3394,
+      "all_changed_sectors_checked": 2020,
+      "delta_record_bytes": 27034,
+      "kernel_sha256": "eb6831db209e5e800d692ac2515a0ed6bbb216780ae6c80a9c543cfd930cb4d5"
+    },
+    {
+      "disc": 2,
+      "kernel_bytes": 21668,
+      "kernel_lba": 54300,
+      "converted_form1_sectors": 11,
+      "iso_entries_preserved": 3401,
+      "all_changed_sectors_checked": 1932,
+      "delta_record_bytes": 27034,
+      "kernel_sha256": "eb6831db209e5e800d692ac2515a0ed6bbb216780ae6c80a9c543cfd930cb4d5"
+    },
+    {
+      "disc": 3,
+      "kernel_bytes": 21668,
+      "kernel_lba": 54300,
+      "converted_form1_sectors": 11,
+      "iso_entries_preserved": 3388,
+      "all_changed_sectors_checked": 1932,
+      "delta_record_bytes": 27034,
+      "kernel_sha256": "eb6831db209e5e800d692ac2515a0ed6bbb216780ae6c80a9c543cfd930cb4d5"
+    }
+  ],
+  "rejection_checks": {
+    "pristine_source_hash": true,
+    "occupied_file_system_and_path_table": true,
+    "nonempty_form2_with_valid_edc": true,
+    "invalid_form2_edc_bcd_duplicate_header": true,
+    "header_bytes_0_through_15": 16,
+    "outside_reserved_gap_and_capacity": true,
+    "maximum_12_sector_payload_roundtrip": true,
+    "incomplete_conversion": true,
+    "invalid_converted_edc": true,
+    "noncanonical_subheader_even_with_valid_checksums": true
+  },
+  "source_roms_and_release_ppfs_unchanged": true,
+  "release_ppf_sha256": {
+    "1": "226f135328c995f107286853f46e38c24d0c26f0e54f7c42aca13d5b76bf0684",
+    "2": "cee0a9d4c3e199ab656aac0496b4a34081872a740fa902a229b8f82132ba81ce",
+    "3": "24d540debf7833b735a3638014cd0526e1917e8fbe4061b8a20d1277191b30c9"
+  }
+}

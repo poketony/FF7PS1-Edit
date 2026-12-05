@@ -1,0 +1,995 @@
+{
+  "version": 1,
+  "kind": "field",
+  "rows": {
+    "002": {
+      "japanese": "「物知り元ソルジャーさんよ!\n 復讐……いや復習させてくれよ」",
+      "baseline": "「박식한 전직 솔져형씨!\n 복수……아니 복습시켜줘」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 2,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD FA 73 FC 85 89 FB D6 5C 8A 16 9E D0 55 99 95 AE E7 3F FB 7C FD 95 D2 D2 6D 91 FB 7C FE 8D 55 5B 65 4F 8D 95 DE",
+        "patched_hex": "DD FB 19 FB 71 A6 E4 95 9C E4 FB 5B FB D8 FC 9D FB 7E AE E7 3F FB 30 BB D2 D2 7A 32 E4 FB 30 FC 66 B0 FC 4A FC 02 DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "003": {
+      "japanese": "{CLOUD}\n「なにを復習したいんだ?」\n    【ATB】について\n    【飛び出す数字】について\n    【チェンジ】と【ぼうぎょ】について\n    【逃げる】について\n    【ゲージ】について\n    【ステータス】について\n    【属性】について\n    【ヘルプ】について\n    もう復習は終わりだ",
+      "baseline": "{CLOUD}\n「뭘 복습하고 싶지?」\n    【ATB】에 대하여\n    【표시되는 숫자】에 대하여\n    【전환】과 【방어】에 대하여\n    【도망】에 대하여\n    【게이지】에 대하여\n    【상태이상】에 대하여\n    【속성】에 대하여\n    【도움】에 대하여\n    더이상 시간때우기는 끝이다",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 3,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 73 75 9B FB 7C FE 8D 57 5F 6D 99 1F AF DE E7 3F 3F 3F 3F D7 B4 C7 B5 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 FB 98 03 FA 6F 59 FB 8D FB 50 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 60 AA 98 16 D8 67 D7 09 69 0D A3 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 FB 84 11 8B D8 75 63 6D 65 E7 3F 3F 3F 3F D7 10 D0 16 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 58 64 D0 5E 58 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 FB 64 FB 65 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 46 8A 2D D8 75 63 6D 65 E7 3F 3F 3F 3F 85 69 FB 7C FE 8D 41 FB DA 97 89 1F",
+        "patched_hex": "EA E7 DD FB 12 E4 FB 30 FC 66 A5 1E E4 FA AF 9B AF DE E7 3F 3F 3F 3F FD CB B4 FA 0D B5 FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB FC 82 B0 47 31 E4 FB 63 92 FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB 95 FC A3 FD CC 20 E4 FD CB FB 20 09 FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB 45 FA C6 FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB 1B 6C 9B FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB 0A FC 5B 6C 0A FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB 74 FA 11 FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F FD CB 45 FB B4 FD CC 6E E4 42 A5 82 E7 3F 3F 3F 3F 55 6C 0A E4 B0 15 4D 68 71 31 E4 FA 3F 6C 79"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "ATB"
+      ],
+      "emit": false,
+      "editable": true
+    },
+    "005": {
+      "japanese": "{CLOUD}\n「{CYAN}【ATB】{WHITE}、すなわち{CYAN}【アクティブタイムバトル】{WHITE}は\n 戦闘中、つねに時間が流れているシステムだ」{NEW}\n「メニューのコンフィグでATBを{CYAN}【ウェイト】{WHITE}にすると……\n 戦闘中、魔法やアイテムを選んでいる間\n 時間が止まる」{NEW}\n「コマンドをゆっくり選べるというわけだ。\n おまえたち、初心者にはおあつらえむきだな」{NEW}\n「同じくコンフィグでATBを{CYAN}【おすすめ】{WHITE}にすると……\n 戦闘中、魔法やアイテムのエフェクトが出ている間\n 時間が止まる」{NEW}\n「戦闘の様子をゆっくり見られるというわけだ。\n 落ちついて戦いたいときはこれだな」{NEW}\n「俺はいつでも{CYAN}【アクティブ】{WHITE}だが\n 気にするな、好きなものを選ぶといい。\n 以上だ」",
+      "baseline": "{CLOUD}\n「{CYAN}【ATB】{WHITE},정식명칭 {CYAN}【액티브 타임 배틀】{WHITE}은\n 전투중 항상 시간이 흘러가는 시스템이다」{NEW}\n「메뉴의 설정에서 ATB를 {CYAN}【WAIT】{WHITE}로 하면……\n 전투중,마법이나 아이템을 선택하고있는 동안엔\n 시간이 멈춘다」{NEW}\n「커맨드를 천천히 선택할 수 있는 것이다.\n 너희들,초심자에게는 안성맞춤이지」{NEW}\n「또한 설정에서 ATB를 {CYAN}【일반】{WHITE}로 하면……\n 전투중,마법이나 아이템의 효과가 나와있는 \n 동안엔 시간이 멈춘다」{NEW}\n「전투의 흐름을 천천히 볼 수 있지.\n 안정적으로 싸우고 싶을 때는 이게 좋다」{NEW}\n「난 항상 {CYAN}ACTIVE{WHITE}지만\n 신경쓰지마라,취향껏 택하면 좋다.\n 이상이다」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 5,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FE D7 D7 B4 C7 B5 D8 FE D9 3D 59 73 97 61 FE D7 D7 6A 4E 64 A6 04 5E 6C 80 00 66 8A D8 FE D9 41 E7 3F FA AE FA 4D FB 9F 3D 63 79 75 FA AB FB 1D 0B FC A5 8D 65 6D 8B 56 58 64 80 1F DE E8 DD 82 74 A0 D0 7B 52 98 44 A6 0E 25 B4 C7 B5 9B FE D7 D7 68 AA 6C 66 D8 FE D9 75 59 8B 67 D2 D2 E7 3F FA AE FA 4D FB 9F 3D FA 69 FA 6A 91 6A 6C 64 80 9B FC 04 99 25 6D 8B FB 1D E7 3F FA AB FB 1D 0B FA 54 7D 8B DE E8 DD 52 7C 98 26 9B 93 9D 4F 89 FC 04 07 8B 67 6D 69 97 51 1F 3E E7 3F 71 7D 6F 5F 61 3D FB 3A FC 11 FA 5F 75 41 71 6B 63 87 6F 81 4D 1F 73 DE E8 DD FB 81 17 4F 52 98 44 A6 0E 25 B4 C7 B5 9B FE D7 D7 71 59 59 83 D8 FE D9 75 59 8B 67 D2 D2 E7 3F FA AE FA 4D FB 9F 3D FA 69 FA 6A 91 6A 6C 64 80 7B 6E 44 AA 4E 66 0B FA 6F 65 6D 8B FB 1D E7 3F FA AB FB 1D 0B FA 54 7D 8B DE E8 DD FA AE FA 4D 7B FB 22 FB 0D 9B 93 9D 4F 89 FB CF 87 8D 8B 67 6D 69 97 51 1F 3E E7 3F FC 28 61 63 6D 65 FA AE 6D 5F 6D 67 4D 41 53 8D 1F 73 DE E8 DD FC B1 41 6D 63 25 85 FE D7 D7 6A 4E 64 A6 04 D8 FE D9 1F 0B E7 3F FA 3A 75 59 8B 73 3D FC 94 4D 73 85 7B 9B FC 04 05 67 6D 6D 3E E7 3F FB 99 FB 2B 1F DE",
+        "patched_hex": "EA E7 DD FE D7 FD CB B4 FA 0D B5 FD CC FE D9 3D 96 FB 71 FB 08 FC 3C E4 FE D7 FD CB FB 88 07 6B E4 A2 FB C1 E4 FB 21 FC 6E FD CC FE D9 8A E7 3F 95 FC 6A FA C4 E4 FC 90 0A E4 B0 15 6C E4 FC B2 50 13 31 E4 B0 58 FC 65 6C 79 DE E8 DD 5D FA 5C 7B E4 FB 51 96 6E 54 E4 B4 FA 0D B5 0D E4 FE D7 FD CB FA 10 B4 FB 2E FA 0D FD CC FE D9 8E E4 A5 59 D2 D2 E7 3F 95 FC 6A FA C4 3D 5A FB 28 6C 28 E4 7A 6C FC 65 8B E4 FB 50 FC 5C A5 1E 91 31 E4 FA 74 8D FB 98 E7 3F B0 15 6C E4 FB 00 FC 2F 79 DE E8 DD FC 45 FA CC 02 0D E4 FC 22 FC 22 AD E4 FB 50 FC 5C 04 E4 BB E4 91 31 E4 1F 6C 79 3E E7 3F 2D FC B6 4B 3D FC 28 FB 73 92 6E 1B 31 E4 8D FA 11 FA C7 FC 31 6C 9B DE E8 DD FA 8E A6 E4 FB 51 96 6E 54 E4 B4 FA 0D B5 0D E4 FE D7 FD CB 90 FB 1B FD CC FE D9 8E E4 A5 59 D2 D2 E7 3F 95 FC 6A FA C4 3D 5A FB 28 6C 28 E4 7A 6C FC 65 7B E4 FC A8 20 13 E4 28 84 91 31 E4 E7 3F FA 74 8D FB 98 E4 B0 15 6C E4 FB 00 FC 2F 79 DE E8 DD 95 FC 6A 7B E4 FC AF FA BA 8B E4 FC 22 FC 22 AD E4 FB 32 E4 BB E4 91 9B 3E E7 3F 8D 96 65 0B 8E E4 FB 76 68 1E E4 FA AF 8B E4 4D 31 E4 6C 1B E4 98 79 DE E8 DD 29 E4 FC 90 0A E4 FE D7 B4 B6 FA 0D FB 2E FC 3B B8 FE D9 9B 5C E7 3F 77 FA 15 FB 7B 9B 5A A8 3D FC 34 FC 92 FD 0F E4 FC 5C A5 59 E4 98 79 3E E7 3F 6C 0A 6C 79 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "ATB",
+        "ATB",
+        "ATB"
+      ],
+      "emit": false,
+      "editable": true
+    },
+    "006": {
+      "japanese": "{CLOUD}\n「バトルの時に、{CYAN}【ピロンと飛び出す数字】{WHITE}は\n 白がダメージ、{GREEN}緑{WHITE}が回復していることを\n 表している」{NEW}\n「全滅したくなければ\n 注意することだな」",
+      "baseline": "{CLOUD}\n「전투 시에,{CYAN}【표시되는 숫자】{WHITE}는\n 흰색이 데미지,{GREEN}녹색{WHITE}은 회복을\n 나타낸다」{NEW}\n「전멸하고 싶지않다면\n 주의하는 게 좋아」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 6,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 00 66 8A 7B FA AB 75 3D FE D7 D7 2B 8E 98 67 FB 98 03 FA 6F 59 FB 8D FB 50 D8 FE D9 41 E7 3F FE B3 0B 1E 82 D0 16 3D FE D6 FD C3 FE D9 0B FA 8E FB 7C 57 65 6D 8B 53 67 9B E7 3F FE 5E 57 65 6D 8B DE E8 DD FA 92 FA 60 57 5F 4F 73 51 8D 01 E7 3F FD 55 FC 81 59 8B 53 67 1F 73 DE",
+        "patched_hex": "EA E7 DD 95 FC 6A E4 B0 6E 3D FE D7 FD CB FC 82 B0 47 31 E4 FB 63 92 FD CC FE D9 31 E7 3F FC B7 FB 4C 6C E4 44 62 9B 3D FE D6 FA 52 FB 4C FE D9 8A E4 FC A6 FB 30 8B E7 3F 28 A2 FA 47 79 DE E8 DD 95 FB 07 A5 1E E4 FA AF 9B 7C 79 59 E7 3F 9A 7B A5 31 E4 1B E4 98 7A DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "008": {
+      "japanese": "{CLOUD}\n「俺は、戦闘中、{CYAN}【逃げる】{WHITE}ことなど\n めったにないから、くわしくは覚えていないが…\n おまえたちには必要だろう」{NEW}\n「{GREEN}L1ボタン{WHITE}と{GREEN}R1ボタン{WHITE}を押しっぱなしにしていると\n 逃げられたはずだ」",
+      "baseline": "{CLOUD}\n「나는 전투중,{CYAN}【도망】{WHITE}치는 일따윈\n 극히 드물기에,자세히 기억나지 않지만…\n 너희들에겐 필요하겠지」{NEW}\n「{GREEN}L1버튼{WHITE}과 {GREEN}R1버튼{WHITE}을 누르고 있으면\n 도망치는 걸 테다」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 8,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FC B1 41 3D FA AE FA 4D FB 9F 3D FE D7 D7 FB 84 11 8B D8 FE D9 53 67 73 27 E7 3F 83 9D 5F 75 73 6D 4B 87 3D 4F 97 57 4F 41 FA 86 6F 65 6D 73 6D 0B D2 E7 3F 71 7D 6F 5F 61 75 41 FA 00 FC BE 1F 8F 69 DE E8 DD FE D6 BF 34 08 5E 98 FE D9 67 FE D6 C5 34 08 5E 98 FE D9 9B FC 72 57 9D 2A 73 57 75 57 65 6D 8B 67 E7 3F FB 84 11 87 8D 5F 41 19 1F DE",
+        "patched_hex": "EA E7 DD 28 31 E4 95 FC 6A FA C4 3D FE D7 FD CB 45 FA C6 FD CC FE D9 9E 31 E4 90 FA 85 FC D1 E7 3F FA 2B AD E4 02 FB 10 71 6E 3D 92 72 AD E4 71 FB 8F 28 9B E4 7C 9B 5C D2 E7 3F 2D FC B6 4B 6E FC BF E4 FC 8A 85 A5 1D 9B DE E8 DD FE D6 FB 6E 34 40 FC 6D FE D9 20 E4 FE D6 FC C1 34 40 FC 6D FE D9 8B E4 FA 58 97 1E E4 91 0B 59 E7 3F 45 FA C6 9E 31 E4 1A E4 A3 79 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "L",
+        "R"
+      ],
+      "emit": false,
+      "editable": true
+    },
+    "010": {
+      "japanese": "{CLOUD}\n「この俺の説明でもわからんようならしかたない。\n おまえたちの理解する能力がたりないようだ」{NEW}\n「だが、安心しろ。\n そんなおまえたちは、戦闘中、{GREEN}セレクトボタン{WHITE}を\n 押してみるといいだろう」{NEW}\n「{CYAN}【ヘルプメッセージ】{WHITE}が、俺にかわって\n いろいろとコマンドの説明をしてくれるはずだ」{NEW}\n「敵のモンスター名なども表示されるから\n 俺も気分転換に見ることもある。\n はずかしがらずに使うといい」",
+      "baseline": "{CLOUD}\n「이 나의 설명으로도 이해할 수 없다면\n 너희들의 이해능력이 부족한 거겠지」{NEW}\n「하지만,안심해라.\n 그런 녀석들은 전투중,{GREEN}셀렉트 버튼{WHITE}을\n 눌러보면 좋을 거다」{NEW}\n「{CYAN}【도움 알리미】{WHITE}가,날 대신해\n 여러 가지 커맨드의 설명을 해줄 거다」{NEW}\n「적의 몬스터명 같은 것도 표시되기때문에\n 나도 심심풀이로 볼 때도 있다.\n 부끄러워말고 사용해봐라」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 10,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 53 7B FC B1 7B FC CA FA 52 25 85 97 4B 87 99 95 69 73 87 57 4B 5F 73 6D 3E E7 3F 71 7D 6F 5F 61 7B FB 80 FC 35 59 8B FA A2 FA C5 0B 5F 89 73 6D 95 69 1F DE E8 DD 1F 0B 3D FB 00 FC 11 57 8F 3E E7 3F 5D 99 73 71 7D 6F 5F 61 41 3D FA AE FA 4D FB 9F 3D FE D6 5A 8C 4E 66 08 5E 98 FE D9 9B E7 3F FC 72 57 65 7F 8B 67 6D 6D 1F 8F 69 DE E8 DD FE D7 D7 46 8A 2D 82 9C 5A D0 16 D8 FE D9 0B 3D FC B1 75 4B 97 9D 65 E7 3F 6D 8F 6D 8F 67 52 7C 98 26 7B FC CA FA 52 9B 57 65 4F 8D 8B 41 19 1F DE E8 DD FA 91 7B 84 98 58 5E D0 FB DD 73 27 85 FE 5E FD 86 55 8D 8B 4B 87 E7 3F FC B1 85 FA 3A FA 81 FA 14 FB 14 75 FB CF 8B 53 67 85 6B 8B 3E E7 3F 41 19 4B 57 0B 87 19 75 FA 21 69 67 6D 6D DE",
+        "patched_hex": "EA E7 DD 6C E4 28 7B E4 FB 51 FB 08 0B 8E 45 E4 6C 01 04 E4 BB E4 30 79 59 E7 3F 2D FC B6 4B 7B E4 6C 01 FA 5F FA A3 6C E4 69 FB DC A6 E4 18 1D 9B DE E8 DD A5 9B 5C 3D 8D FB 73 01 A8 3E E7 3F 24 51 E4 2F 5B 4B 8A E4 95 FC 6A FA C4 3D FE D6 FE 49 FA A0 66 E4 40 FC 6D FE D9 8B E7 3F FA 5A 50 67 59 E4 98 8B E4 18 79 DE E8 DD FE D7 FD CB 45 FB B4 E4 E1 88 62 FD CC FE D9 13 3D FA 42 E4 42 77 01 E7 3F 82 50 E4 13 9B E4 FC 45 FA CC 02 7B E4 FB 51 FB 08 8B E4 01 FB E5 E4 18 79 DE E8 DD 65 7B E4 FB 0A 58 D9 FB 08 E4 17 8A E4 1F 45 E4 FC 82 B0 47 71 4D 60 6E E7 3F 28 45 E4 FB 73 FB 73 FC 84 6C 8E E4 FB 32 E4 4D 45 E4 91 79 3E E7 3F 69 FA 3E 50 FB B7 26 1E E4 6D FB B1 01 03 A8 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "012": {
+      "japanese": "{CLOUD}\n「{CYAN}【ステータス】{WHITE}とはキャラクターの状態のことだ」{NEW}\n「これまで説明したことと重なるかもしれんが\n 代表的なものをまとめといてやる」",
+      "baseline": "{CLOUD}\n「{CYAN}【상태이상】{WHITE}은 캐릭터의 상태를 말한다」{NEW}\n「지금까지 설명한 것만큼 무거울지도 모르겠지만\n 대표적인 것을 정리하여 알려주지」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 12,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FE D7 D7 58 64 D0 5E 58 D8 FE D9 67 41 4C 9E 86 4E 5E D0 7B FB 6D FB 6E 7B 53 67 1F DE E8 DD 53 8D 7D 25 FC CA FA 52 57 5F 53 67 67 FA C4 73 8B 4B 85 57 8D 99 0B E7 3F FB 2F FE 5E FB 75 73 85 7B 9B 7D 67 83 67 6D 65 91 8B DE",
+        "patched_hex": "EA E7 DD FE D7 FD CB 0A FC 5B 6C 0A FD CC FE D9 8A E4 FC 41 FB 8E D9 7B E4 0A FC 5B 0D E4 26 A6 79 DE E8 DD 9B 25 27 9B E4 FB 51 FB 08 A6 E4 1F 5C FD AC E4 80 18 FB B3 9B 45 E4 5E 97 1D 9B 5C E7 3F 42 FC 82 65 8F E4 1F 8B E4 96 88 A5 82 E4 E1 70 9A 9B DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "015": {
+      "japanese": "{CLOUD}\n「{CYAN}【属性】{WHITE}は魔法や武器などに\n ついてくる特別な効果のことだ」{NEW}\n「有利に戦闘を進めるためには不可欠だが\n {CYAN}【属性】{WHITE}を気にして戦えるようになれば\n もう立派な中級者とよべるな」{NEW}\n「代表的なものの一例をまとめといてやる。\n あくまでも一例だ、うのみにするな」",
+      "baseline": "{CLOUD}\n「{CYAN}【속성】{WHITE}은 마법이나 \n 무기같은 거에 붙는 특별한 효과다」{NEW}\n「유리하게 전투를 진행시키기 위해 불가결하지만\n {CYAN}【속성】{WHITE}을 신경써서 싸울 수 있다면\n 이제 훌륭한 중급자라 부를 수 있겠군」{NEW}\n「대표적인 예를 정리하여 알려주지.\n 어디까지나 예이다,그대로 받아들이진 마라」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 15,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FE D7 D7 FB 64 FB 65 D8 FE D9 41 FA 69 FA 6A 91 FA 34 FA 67 73 27 75 E7 3F 63 6D 65 4F 8B FB B0 FC 89 73 FA 94 FA 95 7B 53 67 1F DE E8 DD FA BA FD 4A 75 FA AE FA 4D 9B FB 2C 83 8B 5F 83 75 41 FB 0C FD 34 FE 7D 1F 0B E7 3F FE D7 D7 FB 64 FB 65 D8 FE D9 9B FA 3A 75 57 65 FA AE 6F 8B 95 69 75 73 8D 01 E7 3F 85 69 FC AF FD 6B 73 FB 9F FB 6C FA 5F 67 95 07 8B 73 DE E8 DD FB 2F FE 5E FB 75 73 85 7B 7B FA 5D FE 27 9B 7D 67 83 67 6D 65 91 8B 3E E7 3F 6B 4F 7D 25 85 FA 5D FE 27 1F 3D 69 7B 7F 75 59 8B 73 DE",
+        "patched_hex": "EA E7 DD FE D7 FD CB 74 FA 11 FD CC FE D9 8A E4 5A FB 28 6C 28 E4 E7 3F 80 71 17 8A E4 18 6E E4 FB 3D 31 E4 FC 6C 06 A6 E4 FC A8 20 79 DE E8 DD A9 88 A5 1B E4 95 FC 6A 0D E4 9D 2E B0 FC 53 71 E4 6A 01 E4 2C 13 FA 13 A5 9B 5C E7 3F FE D7 FD CB 74 FA 11 FD CC FE D9 8B E4 77 FA 15 FB 78 54 E4 FB 76 FB B3 E4 BB E4 91 79 59 E7 3F 6C 56 E4 FD C0 FD 51 A6 E4 FA C4 FA 2F 92 A8 E4 69 0D E4 BB E4 91 1D 23 DE E8 DD 42 FC 82 65 8F E4 FB A2 0D E4 96 88 A5 82 E4 E1 70 9A 9B 3E E7 3F 09 FA 97 27 9B 28 E4 FB A2 6C 79 3D 24 42 8E E4 FB 1C 7A 4B 6C 9D E4 5A A8 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "017": {
+      "japanese": "{CLOUD}\n「相反する{CYAN}【属性】{WHITE}を\n 攻撃に使用することで大きな効果を得られる」{NEW}\n「また、同じ属性なら防御の効率があがる。\n だが……逆もまた真なり。\n 気をつけることだな」{NEW}\n「敵のもっている{CYAN}【属性】{WHITE}をみぬくためには\n {CYAN}【みやぶる】{WHITE}ことが必要だ。\n マテリアを手にいれたら、使ってみてくれ」",
+      "baseline": "{CLOUD}\n「상반되는 {CYAN}【속성】{WHITE}을\n 공격에 사용하는 거로 큰 효과를 얻을 수 있다」{NEW}\n「또 , 같은 속성이라면 방어효율이 오른다.\n 하지만……반대 또한 같다.\n 주의하는 게 좋아」{NEW}\n「적의 {CYAN}【속성】{WHITE}을 보기 위해선\n {CYAN}【간파하다】{WHITE}가 필요하다.\n 마테리아를 손에 넣으면,사용해봐라」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 17,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FA 71 FA C0 59 8B FE D7 D7 FB 64 FB 65 D8 FE D9 9B E7 3F FA 68 FA 2C 75 FA 21 FC 8C 59 8B 53 67 25 FA 09 4D 73 FA 94 FA 95 9B FB DC 87 8D 8B DE E8 DD 7D 5F 3D FB 81 17 FB 64 FB 65 73 87 FA 8B FA 8C 7B FA 94 FA 75 0B 6B 0B 8B 3E E7 3F 1F 0B D2 D2 FC 65 85 7D 5F FA 84 73 89 3E E7 3F FA 3A 9B 63 51 8B 53 67 1F 73 DE E8 DD FA 91 7B 85 9D 65 6D 8B FE D7 D7 FB 64 FB 65 D8 FE D9 9B 7F 77 4F 5F 83 75 41 E7 3F FE D7 D7 7F 91 05 8B D8 FE D9 53 67 0B FA 00 FC BE 1F 3E E7 3F 7C 64 88 6A 9B FA 72 75 6D 8D 5F 87 3D FA 21 9D 65 7F 65 4F 8D DE",
+        "patched_hex": "EA E7 DD 0A FB 1B 47 31 E4 FE D7 FD CB 74 FA 11 FD CC FE D9 8B E7 3F FA 1E CA 6E E4 6D FB B1 A5 31 E4 18 8E E4 FC 52 E4 FC A8 20 0D E4 FB 91 8B E4 BB E4 91 79 DE E8 DD FA 8E E4 3D E4 17 8A E4 74 FA 11 6C A8 59 E4 FB 20 09 FC A8 FB BB 6C E4 83 FA B9 79 3E E7 3F A5 9B 5C D2 D2 FB 1B 42 E4 FA 8E A6 E4 17 79 3E E7 3F 9A 7B A5 31 E4 1B E4 98 7A DE E8 DD 65 7B E4 FE D7 FD CB 74 FA 11 FD CC FE D9 8B E4 67 71 E4 6A 01 FB 50 E7 3F FE D7 FD CB 15 08 A5 79 FD CC FE D9 13 E4 FC 8A 85 A5 79 3E E7 3F 5A A3 88 7A 0D E4 FB 5A 6E E4 FD 2B 0B 59 3D 6D FB B1 01 03 A8 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "018": {
+      "japanese": "「まいどおなじみ\n 初心者の館(復活編)だよ〜ん!」{NEW}\n「あんたの説明が、むずかしすぎて\n 星に帰れなかったよ」{NEW}\n「もういちど、たのむ権利が\n オレにはあるよな」",
+      "baseline": "「어서오세요,친숙한\n 초심자의 집(부활편)이에용〜!」{NEW}\n「네 설명이,너무 어려워서\n 별로 돌아갈 수 없었다고」{NEW}\n「다시 한 번,부탁할 권리가\n 나에겐 있지」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 18,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 7D 6D 27 71 73 17 7F E7 3F FB 3A FC 11 FA 5F 7B FB 07 DF FB 7C FC 3F FE 15 E0 1F 95 D1 99 AE DE E8 DD 6B 99 5F 7B FC CA FA 52 0B 3D 81 19 4B 57 59 0D 65 E7 3F FA 3F 75 FC 9C 8D 73 4B 9D 5F 95 DE E8 DD 85 69 6D 61 27 3D 5F 7B 81 FD 67 FD 4A 0B E7 3F 70 8C 75 41 6B 8B 95 73 DE",
+        "patched_hex": "DD 09 54 83 72 85 3D FC 39 FB 5F A6 E7 3F FC 28 FB 73 92 7B E4 FC 0D DF 69 FC A4 FC 7B FC 05 6C 6E FB B1 D1 AE DE E8 DD AA E4 FB 51 FB 08 6C 3D 2D 80 E4 09 70 FB B7 54 E7 3F 06 8E E4 E5 7A 16 E4 BB E4 30 81 79 1E DE E8 DD 79 B0 E4 A6 E4 B1 3D 69 FC 56 04 E4 FD 05 88 13 E7 3F 28 6E FC BF E4 91 9B DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "020": {
+      "japanese": "{CLOUD}\n「説明にあたって、ポーションが必要だな」",
+      "baseline": "{CLOUD}\n「설명을 위해선,포션이 필요하군」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 20,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FC CA FA 52 75 6B 5F 9D 65 3D 31 D0 56 A2 98 0B FA 00 FC BE 1F 73 DE",
+        "patched_hex": "EA E7 DD FB 51 FB 08 8B E4 6A 01 FB 50 3D 48 FB 58 6C E4 FC 8A 85 A5 23 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "021": {
+      "japanese": "「せこいなあ、元ソルジャーさん。\n そらポーションの一個くらい、さしあげますぜ」",
+      "baseline": "「쩨쩨하구만,전직 솔져형씨.\n 자 포션 1개정돈,내어주지」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 21,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 5B 53 6D 73 6B 3D FB D6 5C 8A 16 9E D0 55 99 3E E7 3F 5D 87 31 D0 56 A2 98 7B FA 5D FE 1F 4F 87 6D 3D 55 57 6B 11 7D 59 1B DE",
+        "patched_hex": "DD FE 29 FE 29 A5 22 5C 3D 95 9C E4 FB 5B FB D8 FC 9D FB 7E 3E E7 3F 92 E4 48 FB 58 E4 34 FC C0 96 BE 3D 6F 09 9A 9B DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "022": {
+      "japanese": "「俺もポーションの手持ちがないよ。\n 買ってきたらどうだい?」",
+      "baseline": "「이제 나도 포션은 없다고.\n 사갖고 오는게 어때?」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 22,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD FC B1 85 31 D0 56 A2 98 7B FA 72 FA 70 61 0B 73 6D 95 3E E7 3F FD 45 9D 65 4D 5F 87 27 69 1F 6D AF DE",
+        "patched_hex": "DD 6C 56 E4 28 45 E4 48 FB 58 8A E4 30 79 1E 3E E7 3F 6D FC C6 1E E4 83 31 1B E4 09 4D AF DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "024": {
+      "japanese": "{CLOUD}\n「常識なのでわかっているとは思うが\n 念のため、言っておく」{NEW}\n「{YELLOW}指示があるまで、ディスクホルダーを開けたり\n 他のものと取りかえたりするな{WHITE}」{NEW}\n「{YELLOW}ディスクホルダーを開けた場合\n 後のことは保証できない。{WHITE}\n 以上」",
+      "baseline": "{CLOUD}\n「상식이니 알 거라 생각하지만\n 만일을 위해서 말해두지」{NEW}\n「{YELLOW}지시가 있을 때까지,디스크 홀더를 열거나\n 다른 것과 교체하지 마라{WHITE}」{NEW}\n「{YELLOW}디스크 홀더를 연 경우,\n 뒷일은 보장 못한다.{WHITE}\n 이상」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 24,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FB 45 FD 0C 73 7B 25 97 4B 9D 65 6D 8B 67 41 FC 8D 69 0B E7 3F FD B0 7B 5F 83 3D FC 58 9D 65 71 4F DE E8 DD FE D8 FB 76 FD 86 0B 6B 8B 7D 25 3D 24 A6 58 4E 48 8A 1E D0 9B FB 79 51 5F 89 E7 3F FD 1A 7B 85 7B 67 FB 8F 89 4B 6F 5F 89 59 8B 73 FE D9 DE E8 DD FE D8 24 A6 58 4E 48 8A 1E D0 9B FB 79 51 5F FB 1A FA 4E E7 3F FA 88 7B 53 67 41 FD 2E FD 59 25 4D 73 6D 3E FE D9 E7 3F FB 99 FB 2B DE",
+        "patched_hex": "EA E7 DD 0A FB 71 6C 32 E4 E1 E4 18 A8 E4 2B 14 A5 9B 5C E7 3F 5C 90 8B E4 6A 01 54 E4 26 01 49 9B DE E8 DD FE D8 9B B0 13 E4 91 8B E4 4D 27 9B 3D FA 97 58 4E E4 FC C5 55 0D E4 FB 9C 18 28 E7 3F 79 FA B9 E4 1F 20 E4 FA 24 BD A5 9B E4 5A A8 FE D9 DE E8 DD FE D8 FA 97 58 4E E4 FC C5 55 0D E4 CB E4 FA 15 68 3D E7 3F FD 3D 90 8A E4 67 93 E4 FB 0D A6 79 3E FE D9 E7 3F 6C 0A DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{YELLOW}",
+        null,
+        "\n",
+        null,
+        "{WHITE}",
+        null,
+        "{NEW}\n",
+        null,
+        "{YELLOW}",
+        null,
+        "\n",
+        null,
+        "{WHITE}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "025": {
+      "japanese": "「物知りさん、あんたのストレス解消に\n マテリアの話を聞いてあげるよ」",
+      "baseline": "「박식한 형씨,너의 스트레스 해소로\n 마테리아의 이야기를 들어줄게」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 25,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD FA 73 FC 85 89 55 99 3D 6B 99 5F 7B 58 66 8C 58 FC 35 FA 98 75 E7 3F 7C 64 88 6A 7B FC 9B 9B FC 86 6D 65 6B 11 8B 95 DE",
+        "patched_hex": "DD FB 19 FB 71 A6 E4 FC 9D FB 7E 3D 2D 7B E4 58 66 DC 58 E4 01 73 8E E7 3F 5A A3 88 7A 7B E4 6C 7F 71 0D E4 4B 09 FB E5 1B DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "026": {
+      "japanese": "{CLOUD}\n「そうだな……」\n    マテリアの成長\n    マテリアのしゅるい\n    マテリアの組み合わせ\n    マテリアのぶんれつ\n    もてるマテリアの数\n    あとは秘密だ",
+      "baseline": "{CLOUD}\n「그렇군……」\n    마테리아의 성장\n    마테리아의 종류\n    마테리아의 조합\n    마테리아의 분열\n    최대 마테리아 소지량\n    나머진 비밀이다",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 26,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 5D 69 1F 73 D2 D2 DE E7 3F 3F 3F 3F 7C 64 88 6A 7B FB E1 FB C5 E7 3F 3F 3F 3F 7C 64 88 6A 7B 57 A1 8B 6D E7 3F 3F 3F 3F 7C 64 88 6A 7B FC 2A 7F FA 4E 97 5B E7 3F 3F 3F 3F 7C 64 88 6A 7B 05 99 8D 63 E7 3F 3F 3F 3F 85 65 8B 7C 64 88 6A 7B FB 8D E7 3F 3F 3F 3F 6B 67 41 FB 23 FD 3D 1F",
+        "patched_hex": "EA E7 DD 24 53 23 D2 D2 DE E7 3F 3F 3F 3F 5A A3 88 7A 7B E4 FA 11 93 E7 3F 3F 3F 3F 5A A3 88 7A 7B E4 CC FA B8 E7 3F 3F 3F 3F 5A A3 88 7A 7B E4 C4 FC 8E E7 3F 3F 3F 3F 5A A3 88 7A 7B E4 89 FB 9C E7 3F 3F 3F 3F FC 2B 42 E4 5A A3 88 7A E4 73 9B FA 9A E7 3F 3F 3F 3F 28 FA CE 9D E4 43 FB 17 6C 79"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "027": {
+      "japanese": "{CLOUD}\n「単刀直入に要点からきりだそう」{NEW}\n「マテリアの成長には\n 魔法のように使える技が増えていくタイプ」{NEW}\n「召喚のように一回のバトルで使える\n 回数が増えてゆくもの」{NEW}\n「また、その効果が変わってゆくもの。\n ……など色々なしゅるいがある」{NEW}\n「中には、効果が変わらない物もあるが\n そういうマテリアもぶんれつさせるためには\n 成長させなければならない」{NEW}\n「……以上だな。\n なんだか、事務的だったかな」",
+      "baseline": "{CLOUD}\n「요점만 말하지」{NEW}\n「마테리아의 성장에는 마법과 같이\n 사용할 수 있는 기술이 증가하는 타입」{NEW}\n「소환과 같이 1회 전투 시 사용할 수 있는\n 횟수가 증가하는 것」{NEW}\n「또는,그 효과가 바뀌어 가는 것.\n ……같이 여러 가지 종류가 있다」{NEW}\n「개중엔,효과가 변함없는 것도 있지만\n 그러한 마테리아도 분열시키기 위해선\n 성장시켜야만 한다」{NEW}\n「……이상이다.\n 왠지,너무 딱딱했나」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 27,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FA CD FB 4D FA 82 FB 0A 75 FC BE FA 30 4B 87 4D 89 1F 5D 69 DE E8 DD 7C 64 88 6A 7B FB E1 FB C5 75 41 E7 3F FA 69 FA 6A 7B 95 69 75 FA 21 6F 8B FA 02 0B FE 36 6F 65 6D 4F 5E 6C 2D DE E8 DD FA 6B FA 6C 7B 95 69 75 FA 5D FA 8E 7B 00 66 8A 25 FA 21 6F 8B E7 3F FA 8E FB 8D 0B FE 36 6F 65 93 4F 85 7B DE E8 DD 7D 5F 3D 5D 7B FA 94 FA 95 0B FA 7A 97 9D 65 93 4F 85 7B 3E E7 3F D2 D2 73 27 FA D0 FB 74 73 57 A1 8B 6D 0B 6B 8B DE E8 DD FB 9F 75 41 3D FA 94 FA 95 0B FA 7A 97 87 73 6D FA 73 85 6B 8B 0B E7 3F 5D 69 6D 69 7C 64 88 6A 85 05 99 8D 63 55 5B 8B 5F 83 75 41 E7 3F FB E1 FB C5 55 5B 73 51 8D 01 73 87 73 6D DE E8 DD D2 D2 FB 99 FB 2B 1F 73 3E E7 3F 73 99 1F 4B 3D FB 2D FD 18 FB 75 1F 9D 5F 4B 73 DE",
+        "patched_hex": "EA E7 DD 85 FB D3 5C E4 26 A5 9B DE E8 DD 5A A3 88 7A 7B E4 FA 11 93 6E 31 E4 5A FB 28 20 E4 17 6C E7 3F 6D FB B1 04 E4 BB E4 91 31 E4 71 FB 61 6C E4 FC 0A 13 A5 31 E4 A2 FB C2 DE E8 DD 73 FC A3 20 E4 17 6C E4 34 FC A6 E4 95 FC 6A E4 B0 E4 6D FB B1 04 E4 BB E4 91 31 E7 3F FE 2A BB 13 E4 FC 0A 13 A5 31 E4 1F DE E8 DD FA 8E 31 3D 24 E4 FC A8 20 13 E4 A7 FD 1B 09 E4 13 31 E4 1F 3E E7 3F D2 D2 17 6C E4 82 50 E4 13 9B E4 CC FA B8 13 E4 91 79 DE E8 DD FC C0 FA C4 FB 98 3D FC A8 20 13 E4 BC E3 30 31 E4 1F 45 E4 91 9B 5C E7 3F 24 50 A6 E4 5A A3 88 7A 45 E4 89 FB 9C B0 FC 53 71 E4 6A 01 FB 50 E7 3F FA 11 93 B0 FC 4A 7F 5C E4 A6 79 DE E8 DD D2 D2 6C 0A 6C 79 3E E7 3F FD 85 9B 3D 2D 80 E4 FD 3F FD 3F 0E 28 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "028": {
+      "japanese": "{CLOUD}\n「マテリアのしゅるいか…\n 一気にいくぞ!」{NEW}\n {PURPLE}【独立マテリア】{WHITE}\n つけていればアビリティが機能するマテリア。{NEW}\n {CYAN}【支援マテリア】{WHITE}\n コマンドや魔法、召喚マテリアと\n 組にしてつかうマテリア。\n 連結穴にセットしないと何の意味もない。{NEW}\n {YELLOW}【コマンドマテリア】{WHITE}\n 新しいコマンドが使えるようになる。\n いろいろなものがあって楽しめるマテリアだ。\n 中には『たたかう』が、変化するものもある。{NEW}\n {GREEN}【魔法マテリア】{WHITE}\n これはおなじみだな。魔法が使えるようになる。\n レベルアップで新しい魔法をどんどん覚えていく。{NEW}\n {RED}【召喚マテリア】{WHITE}\n 召喚獣が使える。\n レベルアップで1回のバトルで使える回数が増える。\n 俺もお気に入りのマテリアだ。{NEW}\n「……以上の5しゅるい」",
+      "baseline": "{CLOUD}\n「마테리아의 종류인가…\n 단번에 말하지!」{NEW}\n {PURPLE}【독립 마테리아】{WHITE}\n 달면 어빌리티가 작동하는 마테리아.{NEW}\n {CYAN}【지원 마테리아】{WHITE}\n 커맨드나 마법,소환 마테리아와\n 조합하여 사용하는 마테리아.\n 연결구멍에 달지 않으면 아무 의미도 없다.{NEW}\n {YELLOW}【커맨드 마테리아】{WHITE}\n 새로운 커맨드를 사용할 수 있게 된다.\n 여러가지 종류가 있어 재밌는 마테리아다.\n 개중엔『전투』가,변화하는 것도 있다.{NEW}\n {GREEN}【마법 마테리아】{WHITE}\n 이건 친숙하다. 마법을 사용할 수 있게 된다.\n 레벨업으로 새로운 마법이 점점 늘어난다.{NEW}\n {RED}【소환 마테리아】{WHITE}\n 소환수를 사용할 수 있다.\n 레벨업으로 1회 전투 시 가능한 회수가 증가한다.\n 나도 좋아하는 마테리아다.{NEW}\n「……이상의 5종류다」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 28,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 7C 64 88 6A 7B 57 A1 8B 6D 4B D2 E7 3F FA 5D FA 3A 75 6D 4F 1D AE DE E8 3F FE D5 D7 FC 98 FC AF 7C 64 88 6A D8 FE D9 E7 3F 63 51 65 6D 8D 01 6A 02 88 64 A6 0B FB A4 FA A2 59 8B 7C 64 88 6A 3E E8 3F FE D7 D7 FC 20 FC 7D 7C 64 88 6A D8 FE D9 E7 3F 52 7C 98 26 91 FA 69 FA 6A 3D FA 6B FA 6C 7C 64 88 6A 67 E7 3F FC 2A 75 57 65 63 4B 69 7C 64 88 6A 3E E7 3F FA 8F FA B5 FB B4 75 5A 9C 66 57 73 6D 67 FB 27 7B FC 81 FB 88 85 73 6D 3E E8 3F FE D8 D7 52 7C 98 26 7C 64 88 6A D8 FE D9 E7 3F FB A8 57 6D 52 7C 98 26 0B FA 21 6F 8B 95 69 75 73 8B 3E E7 3F 6D 8F 6D 8F 73 85 7B 0B 6B 9D 65 FB 38 57 83 8B 7C 64 88 6A 1F 3E E7 3F FB 9F 75 41 B0 5F 5F 4B 69 B1 0B 3D FA 7A FA 7B 59 8B 85 7B 85 6B 8B 3E E8 3F FE D6 D7 FA 69 FA 6A 7C 64 88 6A D8 FE D9 E7 3F 53 8D 41 71 73 17 7F 1F 73 3E FA 69 FA 6A 0B FA 21 6F 8B 95 69 75 73 8B 3E E7 3F 8C 06 8A 6A 9C 2D 25 FB A8 57 6D FA 69 FA 6A 9B 27 99 27 99 FA 86 6F 65 6D 4F 3E E8 3F FE D4 D7 FA 6B FA 6C 7C 64 88 6A D8 FE D9 E7 3F FA 6B FA 6C FA 6D 0B FA 21 6F 8B 3E E7 3F 8C 06 8A 6A 9C 2D 25 34 FA 8E 7B 00 66 8A 25 FA 21 6F 8B FA 8E FB 8D 0B FE 36 6F 8B 3E E7 3F FC B1 85 71 FA 3A 75 FB 0A 89 7B 7C 64 88 6A 1F 3E E8 DD D2 D2 FB 99 FB 2B 7B 38 57 A1 8B 6D DE",
+        "patched_hex": "EA E7 DD 5A A3 88 7A 7B E4 CC FA B8 8F 13 D2 E7 3F FA 65 B1 6E E4 26 A5 9B AE DE E8 3F FE D5 FD CB 4C FA BF E4 5A A3 88 7A FD CC FE D9 E7 3F FA 66 59 E4 09 FB 41 88 07 13 E4 FB C6 FA 74 A5 31 E4 5A A3 88 7A 3E E8 3F FE D7 FD CB 9B 87 E4 5A A3 88 7A FD CC FE D9 E7 3F FC 45 FA CC 02 28 E4 5A FB 28 3D 73 FC A3 E4 5A A3 88 7A 84 E7 3F C4 FC 8E A5 82 E4 6D FB B1 A5 31 E4 5A A3 88 7A 3E E7 3F CB FA 13 22 FB 02 6E E4 FA 66 9B E4 7C 0B 59 E4 7A 80 E4 7B 62 45 E4 30 79 3E E8 3F FE D8 FD CB FC 45 FA CC 02 E4 5A A3 88 7A FD CC FE D9 E7 3F FB 4B 8E FC AE E4 FC 45 FA CC 02 0D E4 6D FB B1 04 E4 BB E4 91 1B E4 FB 8B 79 3E E7 3F 82 50 13 9B E4 CC FA B8 13 E4 91 09 E4 FB CE FD 57 31 E4 5A A3 88 7A 79 3E E7 3F FC C0 FA C4 FB 98 FD C8 95 FC 6A FD C9 13 3D BC AC A5 31 E4 1F 45 E4 91 79 3E E8 3F FE D6 FD CB 5A FB 28 E4 5A A3 88 7A FD CC FE D9 E7 3F 6C 19 E4 FC 39 FB 5F A5 79 3E E4 5A FB 28 8B E4 6D FB B1 04 E4 BB E4 91 1B E4 FB 8B 79 3E E7 3F DC FB 2B FB 95 0B 8E E4 FB 4B 8E FC AE E4 5A FB 28 6C E4 FB D3 FB D3 E4 FA 5E 09 29 79 3E E8 3F FE D4 FD CB 73 FC A3 E4 5A A3 88 7A FD CC FE D9 E7 3F 73 FC A3 BB 0D E4 6D FB B1 04 E4 BB E4 91 79 3E E7 3F DC FB 2B FB 95 0B 8E E4 34 FC A6 E4 95 FC 6A E4 B0 E4 13 FA 5F A6 E4 FC A6 BB 13 E4 FC 0A 13 A6 79 3E E7 3F 28 45 E4 98 7A A5 31 E4 5A A3 88 7A 79 3E E8 DD D2 D2 6C 0A 7B E4 38 CC FA B8 79 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{PURPLE}",
+        null,
+        "{WHITE}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{YELLOW}",
+        null,
+        "{WHITE}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{GREEN}",
+        null,
+        "{WHITE}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{RED}",
+        null,
+        "{WHITE}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "030": {
+      "japanese": "{CLOUD}\n「さらに続けるとしよう。\n 【追加効果】の支援マテリアの使い方だ」{NEW}\n「【追加効果】マテリアは、組み合わせた\n ステータス変化系のマテリアの効果を\n 武器や防具にはりつけるためのものだ」{NEW}\n「例えば、【追加効果】+【毒】を武器につければ\n 『たたかう』で攻撃したときに追加効果として\n 【毒】のステータス異常をひきおこすことが可能だ。\n もちろん、成功しないときもあるがな」{NEW}\n「【追加効果】のマテリアは【まどわす】や【時間】など\n ステータス変化系のマテリアと組み合わせなければ\n 意味がない」{NEW}\n「追加効果を細かく知りたければ\n 『メニュー』を開いて『ステータス』を\n チェックしろ」{NEW}\n「内容はハードだが\n 落ちついて考えれば、だいじょうぶだ」",
+      "baseline": "{CLOUD}\n「한층 더 알려주지.\n 【추가효과】의 지원 마테리아 사용법이다」{NEW}\n「【추가효과】마테리아는,조합한\n 상태이상계 마테리아의 효과를\n 무기나 방어구에 붙이기 위한 거다」{NEW}\n「예를 들면,【추가효과】+【독】을 무기에 달면\n 『전투』로 공격했을 때 추가효과로서\n 【독】의 상태이상을 일으키는게 가능하다.\n 물론,성공하지 않을 때도 있지만」{NEW}\n「【추가효과】마테리아는 【유혹】이나 \n 【시간】같은 상태이상계의 마테리아와\n  조합하지 않으면 의미가 없다」{NEW}\n「추가효과를 세세하게 알고 싶다면\n 『메뉴』를 열어 『스테이터스』를\n 체크해라」{NEW}\n「내용은 어렵지만\n 차근히 생각하면,좋아」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 30,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 55 87 75 FA 90 51 8B 67 57 95 69 3E E7 3F D7 FC C9 FC A4 FA 94 FA 95 D8 7B FC 20 FC 7D 7C 64 88 6A 7B FA 21 6D FA 7D 1F DE E8 DD D7 FC C9 FC A4 FA 94 FA 95 D8 7C 64 88 6A 41 3D FC 2A 7F FA 4E 97 5B 5F E7 3F 58 64 D0 5E 58 FA 7A FA 7B FC 2C 7B 7C 64 88 6A 7B FA 94 FA 95 9B E7 3F FA 34 FA 67 91 FA 8B FB 61 75 41 89 63 51 8B 5F 83 7B 85 7B 1F DE E8 DD FE 27 6F 01 3D D7 FC C9 FC A4 FA 94 FA 95 D8 B3 D7 FA 97 D8 9B FA 34 FA 67 75 63 51 8D 01 E7 3F B0 5F 5F 4B 69 B1 25 FA 68 FA 2C 57 5F 67 4D 75 FC C9 FC A4 FA 94 FA 95 67 57 65 E7 3F D7 FA 97 D8 7B 58 64 D0 5E 58 FB 44 FB 45 9B 43 4D 71 53 59 53 67 0B FD 34 FA A2 1F 3E E7 3F 85 61 8F 99 3D FB E1 FD C0 57 73 6D 67 4D 85 6B 8B 0B 73 DE E8 DD D7 FC C9 FC A4 FA 94 FA 95 D8 7B 7C 64 88 6A 41 D7 7D 27 97 59 D8 91 D7 FA AB FB 1D D8 73 27 E7 3F 58 64 D0 5E 58 FA 7A FA 7B FC 2C 7B 7C 64 88 6A 67 FC 2A 7F FA 4E 97 5B 73 51 8D 01 E7 3F FC 81 FB 88 0B 73 6D DE E8 DD FC C9 FC A4 FA 94 FA 95 9B FE 13 4B 4F FC 85 89 5F 51 8D 01 E7 3F B0 82 74 A0 D0 B1 9B FB 79 6D 65 B0 58 64 D0 5E 58 B1 9B E7 3F 60 AA 9C 4E 57 8F DE E8 DD FB AD FE 59 41 40 D0 26 1F 0B E7 3F FC 28 61 63 6D 65 FC 91 6F 8D 01 3D 1F 6D 17 A3 69 05 1F DE",
+        "patched_hex": "EA E7 DD A6 FC 37 E4 55 E4 E1 70 9A 9B 3E E7 3F FD CB FC 2D 13 FC A8 20 FD CC 7B E4 9B 87 E4 5A A3 88 7A E4 6D FB B1 FB 28 6C 79 DE E8 DD FD CB FC 2D 13 FC A8 20 FD CC 5A A3 88 7A 31 3D C4 FC 8E A6 E7 3F 0A FC 5B 6C 0A FA 17 E4 5A A3 88 7A 7B E4 FC A8 20 0D E7 3F 80 71 28 E4 FB 20 09 22 6E E4 FB 3D 6C 71 E4 6A A6 E4 18 79 DE E8 DD FB A2 0D E4 4B 59 3D FD CB FC 2D 13 FC A8 20 FD CC B3 FD CB 4C FD CC 8B E4 80 71 6E E4 FA 66 59 E7 3F FD C8 95 FC 6A FD C9 8E E4 FA 1E CA 0E 8B E4 4D E4 FC 2D 13 FC A8 20 8E 54 E7 3F FD CB 4C FD CC 7B E4 0A FC 5B 6C 0A 8B E4 90 0B FC 53 31 1B E4 13 FA 5F A5 79 3E E7 3F FB 10 FA AB 3D FA 11 FA 1E A5 9B E4 7C 8B E4 4D 45 E4 91 9B 5C DE E8 DD FD CB FC 2D 13 FC A8 20 FD CC 5A A3 88 7A 31 E4 FD CB A9 FC 9F FD CC 6C 28 E4 E7 3F FD CB B0 15 FD CC 17 8A E4 0A FC 5B 6C 0A FA 17 7B E4 5A A3 88 7A 84 E7 3F E4 C4 FC 8E A5 9B E4 7C 0B 59 E4 7B 62 13 E4 30 79 DE E8 DD FC 2D 13 FC A8 20 0D E4 72 72 A5 1B E4 E1 1E E4 FA AF 79 59 E7 3F FD C8 5D FA 5C FD C9 0D E4 FB 9C 09 E4 FD C8 58 A3 6C D9 58 FD C9 0D E7 3F BD 4E 01 A8 DE E8 DD 6F FB B1 8A E4 09 FA A6 9B 5C E7 3F FC 13 FA 2C AD E4 2B 14 A5 59 3D 98 7A DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "031": {
+      "japanese": "{CLOUD}\n「ぶんれつか…。\n 俺もこれが得意だな」{NEW}\n「俺は、よく性格がぶんれつしてるといわれる。\n 自分ではそのつもりはないが\n あるいは、いまもそうかもしれないな…」{NEW}\n「話を元にもどそう」{NEW}\n「マテリアは最高LVにたっするとぶんれつする。\n 元のマテリアは、もうそれ以上成長しなくなる。\n そうなったら、後はただ使うだけだ」{NEW}\n「新たに生まれたマテリアは\n APが0の状態なので\n こちらは、育てなければならない」{NEW}\n「もちろん、ぶんれつして生まれたマテリアも\n 最高レベルにたっするとまたぶんれつする。\n こうしてマテリアを増やしてゆくんだな」{NEW}\n「クックックッ……\n なんだか、俺もすっかりぶんれつ気分だよ」",
+      "baseline": "{CLOUD}\n「분열인가….\n 나도 이것이 특기다」{NEW}\n「나는,자주 성격이 분열한다고 말해지지.\n 난 그럴 생각이 없지만 말야\n 혹은,지금도 그런지 모르겠군…」{NEW}\n「얘기를 본론에 되돌리지」{NEW}\n「마테리아는 최고 LV이 되면 분열한다.\n 원본은 이제 더이상,성장하지 않게 된다.\n 그렇게 되면,다만 사용해질 뿐이다」{NEW}\n「새롭게 태어난 마테리아는\n AP가 0 상태이므로\n 이쪽은,키워야만 한다」{NEW}\n「물론,분열로 태어난 마테리아도\n 최고 레벨이 되면 또 분열한다.\n 이런식으로 마테리아를 늘려가는 거지」{NEW}\n「큭큭큭……\n 왠지,나도 완전히 분열할 기분이군」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 31,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 05 99 8D 63 4B D2 3E E7 3F FC B1 85 53 8D 0B FB DC FC 81 1F 73 DE E8 DD FC B1 41 3D 95 4F FB 65 FD 4C 0B 05 99 8D 63 57 65 8B 67 6D 97 8D 8B 3E E7 3F FA 1F FA 81 25 41 5D 7B 63 85 89 41 73 6D 0B E7 3F 6B 8B 6D 41 3D 6D 7D 85 5D 69 4B 85 57 8D 73 6D 73 D2 DE E8 DD FC 9B 9B FB D6 75 85 27 5D 69 DE E8 DD 7C 64 88 6A 41 FB 39 FB 6B BF C9 75 5F 9D 59 8B 67 05 99 8D 63 59 8B 3E E7 3F FB D6 7B 7C 64 88 6A 41 3D 85 69 5D 8D FB 99 FB 2B FB E1 FB C5 57 73 4F 73 8B 3E E7 3F 5D 69 73 9D 5F 87 3D FA 88 41 5F 1F FA 21 69 1F 51 1F DE E8 DD FB A8 5F 75 FA 15 7D 8D 5F 7C 64 88 6A 41 E7 3F B4 C3 0B 33 7B FB 6D FB 6E 73 7B 25 E7 3F 53 61 87 41 3D FB A3 65 73 51 8D 01 73 87 73 6D DE E8 DD 85 61 8F 99 3D 05 99 8D 63 57 65 FA 15 7D 8D 5F 7C 64 88 6A 85 E7 3F FB 39 FB 6B 8C 06 8A 75 5F 9D 59 8B 67 7D 5F 05 99 8D 63 59 8B 3E E7 3F 53 69 57 65 7C 64 88 6A 9B FE 36 91 57 65 93 4F 99 1F 73 DE E8 DD 4E 9C 4E 9C 4E 9C D2 D2 E7 3F 73 99 1F 4B 3D FC B1 85 59 9D 4B 89 05 99 8D 63 FA 3A FA 81 1F 95 DE",
+        "patched_hex": "EA E7 DD 89 FB 9C 8F 13 D2 3E E7 3F 28 45 E4 6C 1F 6C E4 FC 6C 71 79 DE E8 DD 28 31 3D 92 9A E4 FA 11 CA 6C E4 89 FB 9C A6 79 1E E4 26 01 9B 9B 3E E7 3F 29 E4 24 FA 9C E4 2B 14 6C E4 30 9B 5C E4 26 7F E7 3F FC 9F 8A 3D 9B 25 45 E4 24 51 9B E4 5E 97 1D 23 D2 DE E8 DD FD 54 71 0D E4 FB 31 FA AB 6E E4 47 E5 88 9B DE E8 DD 5A A3 88 7A 31 E4 FC 2B 1E E4 FB 6E FC 3B 6C E4 47 59 E4 89 FB 9C A6 79 3E E7 3F 87 FB 31 8A E4 6C 56 E4 55 6C 0A 3D FA 11 93 A5 9B E4 7C 1B E4 FB 8B 79 3E E7 3F 24 53 1B E4 47 59 3D 79 5C E4 6D FB B1 01 FC 0B E4 FD 66 6C 79 DE E8 DD FB 4B FA AD 1B E4 FC 5B 09 29 E4 5A A3 88 7A 31 E7 3F B4 C3 13 E4 33 E4 0A FC 5B 6C FB 13 8E E7 3F 6C FC 12 8A 3D FC 53 FB B7 7F 5C E4 A6 79 DE E8 DD FB 10 FA AB 3D 89 FB 9C 8E E4 FC 5B 09 29 E4 5A A3 88 7A 45 E7 3F FC 2B 1E E4 DC FB 2B 6C E4 47 59 E4 FA 8E E4 89 FB 9C A6 79 3E E7 3F 6C 51 FB 71 0B 8E E4 5A A3 88 7A 0D E4 FA 5E 70 13 31 E4 18 9B DE E8 DD FD AB FD AB FD AB D2 D2 E7 3F FD 85 9B 3D 28 45 E4 FB A9 95 AD E4 89 FB 9C 04 E4 71 89 6C 23 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [
+        "LV",
+        "AP"
+      ],
+      "emit": false,
+      "editable": true
+    },
+    "034": {
+      "japanese": "{CLOUD}\n「あまりないがな……」\n    リミットの育て方\n    リミット究極技\n    こんなところだ",
+      "baseline": "{CLOUD}\n「그리없지만……」\n    리미트의 성장법\n    리미트 궁극기\n    이런 거다",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 34,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 6B 7D 89 73 6D 0B 73 D2 D2 DE E7 3F 3F 3F 3F 88 7E 9C 66 7B FB A3 65 FA 7D E7 3F 3F 3F 3F 88 7E 9C 66 FA 33 FA B3 FA 02 E7 3F 3F 3F 3F 53 99 73 67 53 8F 1F",
+        "patched_hex": "EA E7 DD 24 88 30 9B 5C D2 D2 DE E7 3F 3F 3F 3F 88 62 66 7B E4 FA 11 93 FB 28 E7 3F 3F 3F 3F 88 62 66 E4 FA 27 FA 2B 71 E7 3F 3F 3F 3F 6C 51 E4 18 79"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "035": {
+      "japanese": "{CLOUD}\n「リミット技を育てる基本は、2つ。\n まずひとつは、ひたすらリミット技を使うことだ」{NEW}\n「もうひとつは、より多くの敵にとどめをさす!\n かんたんそうだが、意外とむずかしい」{NEW}\n「もはや常識だが、新たなレベルのリミット技を\n 覚えたら、メニューでリミットレベルを\n セットしなおさなければならない」{NEW}\n「……まさか、わすれてないだろうな。\n 各レベルの上級技はそのレベルの基本技を\n 使っていないとあみだすことはできないからな」{NEW}\n「リミット技の成長・種類には、個人差があるから\n 俺に言えることはこれくらいだ」",
+      "baseline": "{CLOUD}\n「리미트기를 성장시키는 방식은,2가지.\n 우선 하나는,오로지 리미트기를 쓰는 것이다」{NEW}\n「또 하나는,보다 많은 적을 쓰러트린다!\n 간단하지만,의외로 어렵다」{NEW}\n「이미 상식이지만,새로운 레벨의 리미트기를\n 기억하면,메뉴로 리미트 레벨을\n 리세트 해야만 한다」{NEW}\n「……설마,잊진 않았겠지.\n 각 레벨의 상급기술은 그 레벨의 기본기술을\n 사용하지 않으면 배울 수 없으니까」{NEW}\n「리미트기의 성장ㆍ종류에는,개인차가 \n 있기 때문에 내가 말할 수 있는 건 이 정도다」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 35,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD 88 7E 9C 66 FA 02 9B FB A3 65 8B FD 94 FB AA 41 3D 35 63 3E E7 3F 7D 19 43 67 63 41 3D 43 5F 59 87 88 7E 9C 66 FA 02 9B FA 21 69 53 67 1F DE E8 DD 85 69 43 67 63 41 3D 95 89 FC 27 4F 7B FA 91 75 67 27 83 9B 55 59 AE E7 3F 4B 99 5F 99 5D 69 1F 0B 3D FC 81 FB 9A 67 81 19 4B 57 6D DE E8 DD 85 41 91 FB 45 FD 0C 1F 0B 3D FB A8 5F 73 8C 06 8A 7B 88 7E 9C 66 FA 02 9B E7 3F FA 86 6F 5F 87 3D 82 74 A0 D0 25 88 7E 9C 66 8C 06 8A 9B E7 3F 5A 9C 66 57 73 71 55 73 51 8D 01 73 87 73 6D DE E8 DD D2 D2 7D 55 4B 3D 97 59 8D 65 73 6D 1F 8F 69 73 3E E7 3F FC 97 8C 06 8A 7B FB 2B FB 6C FA 02 41 5D 7B 8C 06 8A 7B FD 94 FB AA FA 02 9B E7 3F FA 21 9D 65 6D 73 6D 67 6B 7F 1F 59 53 67 41 25 4D 73 6D 4B 87 73 DE E8 DD 88 7E 9C 66 FA 02 7B FB E1 FB C5 CE FB 30 FE D1 75 41 3D FE 1F FB 91 FB 93 0B 6B 8B 4B 87 E7 3F FC B1 75 FC 58 6F 8B 53 67 41 53 8D 4F 87 6D 1F DE",
+        "patched_hex": "EA E7 DD 88 62 66 71 0D E4 FA 11 93 B0 FC 53 31 E4 FB 20 FB 71 8A 3D 35 13 9B 3E E7 3F 68 FB 50 E4 A5 28 31 3D 83 8E 9B E4 88 62 66 71 0D E4 FB 7B 31 E4 1F 6C 79 DE E8 DD FA 8E E4 A5 28 31 3D 67 79 E4 FA C3 8A E4 65 8B E4 FB 7B 50 66 0C 79 AE E7 3F 15 FA 65 A5 9B 5C 3D 7B FB AE 8E E4 09 FA A6 79 DE E8 DD 6C 62 E4 0A FB 71 6C 9B 5C 3D FB 4B 8E FC AE E4 DC FB 2B 7B E4 88 62 66 71 0D E7 3F 71 FB 8F A5 59 3D 5D FA 5C 8E E4 88 62 66 E4 DC FB 2B 8B E7 3F 88 72 66 E4 01 7F 5C E4 A6 79 DE E8 DD D2 D2 FB 51 5A 3D FB C5 9D E4 7C 7E 1D 9B 3E E7 3F 14 E4 DC FB 2B 7B E4 0A FA 2F 71 FB 61 8A E4 24 E4 DC FB 2B 7B E4 71 FB 31 71 FB 61 8B E7 3F 6D FB B1 A5 9B E4 7C 0B 59 E4 FB 21 FB B3 E4 BB E4 30 0B 32 27 DE E8 DD 88 62 66 71 7B E4 FA 11 93 CE CC FA B8 6E 31 3D FC C0 8F FC 13 13 E4 E7 3F 91 71 E4 4D 60 6E E4 6F 13 E4 26 04 E4 BB E4 91 31 E4 19 E4 6C E4 96 45 79 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "036": {
+      "japanese": "{CLOUD}\n「昔の話だが、うわさを聞いたことがある。\n リミット技には、究極の技が存在するという」{NEW}\n「だが、これはふつうの方法では\n 使えるようにならない。\n 俺の知っているのは、そこまでだ」",
+      "baseline": "{CLOUD}\n「옛날 얘기지만,들었던 적이 있다.\n 리미트기엔,궁극기가 있다고 한다」{NEW}\n「하지만,이건 보통의 방법으론\n 쓸 수는 없다고 하더군.\n 내가 알고 있는 건,여기까지다」",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 36,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "EA E7 DD FE 2C 7B FC 9B 1F 0B 3D 69 97 55 9B FC 86 6D 5F 53 67 0B 6B 8B 3E E7 3F 88 7E 9C 66 FA 02 75 41 3D FA 33 FA B3 7B FA 02 0B FE 0D FD 72 59 8B 67 6D 69 DE E8 DD 1F 0B 3D 53 8D 41 45 63 69 7B FA 7D FA 6A 25 41 E7 3F FA 21 6F 8B 95 69 75 73 87 73 6D 3E E7 3F FC B1 7B FC 85 9D 65 6D 8B 7B 41 3D 5D 53 7D 25 1F DE",
+        "patched_hex": "EA E7 DD FD 84 FA 42 E4 FD 54 71 9B 5C 3D 4B 81 75 E4 65 6C E4 91 79 3E E7 3F 88 62 66 71 FB 98 3D FA 27 FA 2B 71 13 E4 91 79 1E E4 A6 79 DE E8 DD A5 9B 5C 3D 6C 19 E4 67 FC 69 7B E4 FB 20 FB 28 0B FA AB E7 3F FB 7D E4 BB 31 E4 30 79 1E E4 A5 55 23 3E E7 3F 6F 13 E4 E1 1E E4 91 31 E4 19 3D 82 71 27 9B 79 DE"
+      },
+      "parts": [
+        "{CLOUD}\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "037": {
+      "japanese": "『てきのわざ』のマテリアを手にいれた!",
+      "baseline": "마테리아 세트를 손에 넣었다!",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 37,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "B0 65 4D 7B 97 15 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+        "patched_hex": "5A A3 88 7A E4 72 66 0D E4 FB 5A 6E E4 FD 2B 81 79 AE"
+      },
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "038": {
+      "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+      "baseline": "더이상 마테리아를 가질 수 없음. \n마테리아를 하나 이상 버려주세요.",
+      "seed": {
+        "field": "JUNPB_2.DAT",
+        "string_id": 38,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+        "patched_hex": "55 6C 0A E4 5A A3 88 7A 0D E4 13 FC 0B E4 BB E4 30 8C 3E E4 E7 5A A3 88 7A 0D E4 A5 28 E4 6C 0A E4 40 70 9A 72 85 3E"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    }
+  }
+}

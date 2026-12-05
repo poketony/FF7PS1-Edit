@@ -1,0 +1,367 @@
+{
+  "scope": "원본디스크1 FIELD의0x030d(MDS7ST33) 직접/준비이동코드만검색.일본어본문·현재한글독해나정상진행노출확인으로세지않음.",
+  "counts": {
+    "attempted_fields": 787,
+    "disassembled_fields": 702
+  },
+  "matches": [
+    {
+      "field": "BLACKBG2.DAT",
+      "original_field_sha256": "61e4af5e05a2563774b88d3cd97eaa7b5c60dd79ed24fbfe296afcb6262ee3ef",
+      "jump": "0ad4: mjump 0d 03 00 00 00 00 00 00 00",
+      "nearby_code": "0a82: set2 20 00 48 00\n0a87: set2 20 00 4e 00\n0a8c: set2 20 00 5a 00\n0a91: mjump 9a 00 e0 00 0c 00 2a 00 00\n0a9b: mjump 9b 00 e0 00 0c 00 2a 00 00\n0aa5: ret\n0aa6: ret\n0aa7: char 03\n0aa9: xyzi 00 00 f9 ff 92 fe 00 00 09 00\n0ab4: slidR 00 24\n0ab7: ret\n0ab8: wait 3c 00\n0abb: ret\n0abc: se 00 13 00 40\n0ac1: wsize 00 08 00 08 00 81 00 39 00\n0acb: mes 00 17\n0ace: anime 01 01\n0ad1: wait 0a 00\n0ad4: mjump 0d 03 00 00 00 00 00 00 00\n0ade: ret\n0adf: set2 20 00 6c 00\n0ae4: prtye 00 01 02",
+      "parse_warning": null
+    },
+    {
+      "field": "TRNAD_51.DAT",
+      "original_field_sha256": "7b4bbd052e81f5774e3501102aae032250d611da89bc7fd8514913446175d67a",
+      "jump": "0917: mjump 0d 03 00 00 00 00 00 00 00",
+      "nearby_code": "08df: movie\n08e0: scr2d 00 00 00 a2 ff\n08e6: scrlw\n08e7: req 02 c1\n08ea: shake 00 00 00 00 01 00 01\n08f2: mvcam 01\n08f4: pmvie 15\n08f6: movie\n08f7: mvcam 00\n08f9: pmvie 18\n08fb: movie\n08fc: se 00 00 00 40\n0901: prtye fe fe fe\n0905: mmb+- 00 00\n0908: mmb+- 01 01\n090b: mmb+- 01 04\n090e: prtye 02 01 fe\n0912: set2 20 00 e7 03\n0917: mjump 0d 03 00 00 00 00 00 00 00\n0921: ret\n0922: ret\n0923: ret",
+      "parse_warning": null
+    }
+  ],
+  "failed_fields": [
+    {
+      "field": "BLACKBGA.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "BLACKBGF.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "BLACKBGG.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "BLIN69_2.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "CONVIL_3.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "DUMMY.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "FALLP.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "FSHIP_26.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "HYOU14.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "JUNMON.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "M_ENDO.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "ONNA_1.DAT",
+      "error": "IndexError: bytearray index out of range"
+    },
+    {
+      "field": "ONNA_3.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "ONNA_6.DAT",
+      "error": "ValueError: invalid map section pointers"
+    },
+    {
+      "field": "PASS.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "Q_5.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "SUBIN_4.DAT",
+      "error": "ValueError: not a field LZSS stream"
+    },
+    {
+      "field": "TRAP.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WHITEBG1.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WHITEBG2.DAT",
+      "error": "IndexError: bytearray index out of range"
+    },
+    {
+      "field": "WM0.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM1.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM10.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM11.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM12.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM13.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM14.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM15.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM16.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM17.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM18.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM19.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM2.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM20.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM21.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM22.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM23.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM24.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM25.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM26.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM27.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM28.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM29.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM3.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM30.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM31.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM32.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM33.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM34.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM35.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM36.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM37.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM38.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM39.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM4.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM40.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM41.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM42.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM43.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM44.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM45.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM46.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM47.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM48.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM49.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM5.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM50.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM51.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM52.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM53.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM54.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM55.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM56.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM57.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM58.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM59.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM6.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM60.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM61.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM62.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM63.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM7.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM8.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "WM9.DAT",
+      "error": "IndexError: index out of range"
+    },
+    {
+      "field": "XMVTES.DAT",
+      "error": "ValueError: invalid map section pointers"
+    }
+  ],
+  "runtime_checked": false,
+  "no_build_or_execution": true
+}

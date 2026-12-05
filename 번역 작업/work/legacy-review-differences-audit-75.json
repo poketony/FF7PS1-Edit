@@ -1,0 +1,2227 @@
+{
+  "scope": "부모 요청의 기존 사본 네 차이에 대한 원본3디스크 읽기 전용 감사. 기존 본문은 수정하지 않음.",
+  "source_discs": {
+    "1": {
+      "EALIN_12.DAT": {
+        "compressed_field_sha256": "a793730b71c1a5afa9bb24fab5d2038687b5060c591a2fb808faa87a019c09c4",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 3,
+            "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD FA 4F 41 AE AF 3F 50 0A 41 73 6D 7B 4B 6D AE AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x051d",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 03",
+                "disassembly": "051d: mes 00 03"
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD 91 8D 91 8D 3E E7 3F FC 58 6D 1F 57 5F 87 FC 86 4B 73 6D 4B 87 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0722",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 18",
+                "disassembly": "0722: mes 00 18"
+              }
+            ]
+          }
+        ],
+        "candidate_address_checks": [
+          {
+            "script_offset": "0x051d",
+            "raw_three_bytes": "40 00 03",
+            "instruction_at_offset": "051d: mes 00 03"
+          },
+          {
+            "script_offset": "0x0561",
+            "raw_three_bytes": "00 40 01",
+            "instruction_at_offset": null
+          },
+          {
+            "script_offset": "0x0722",
+            "raw_three_bytes": "40 00 18",
+            "instruction_at_offset": "0722: mes 00 18"
+          },
+          {
+            "script_offset": "0x0694",
+            "raw_three_bytes": "1E 00 62",
+            "instruction_at_offset": null
+          }
+        ]
+      },
+      "EALIN_1.DAT": {
+        "compressed_field_sha256": "7eee10565e537d0ca4112995ee5a5bcb9886e3e69d4d69fb724646df6bd8a78a",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 3,
+            "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD FA 4F 41 AE AF 3F 50 0A 41 73 6D 7B 4B 6D AE AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0561",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 03",
+                "disassembly": "0561: mes 00 03"
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD 91 8D 91 8D 3E E7 3F FC 58 6D 1F 57 5F 87 FC 86 4B 73 6D 4B 87 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0694",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 18",
+                "disassembly": "0694: mes 00 18"
+              }
+            ]
+          }
+        ]
+      },
+      "MKTPB.DAT": {
+        "compressed_field_sha256": "cf89a70cf42a0704ef910610f236e1e026fd263d59139b8744fe2cb85ab8efcf",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 15,
+            "japanese": "「うわ! ととと」",
+            "japanese_hex": "DD 69 97 AE 3F 67 67 67 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x065b",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "065b: mes 02 0f"
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0676",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "0676: mes 02 0f"
+              }
+            ]
+          },
+          {
+            "string_id": 17,
+            "japanese": "「ふ〜\n うまくいかんもんだのう」",
+            "japanese_hex": "DD 45 D1 E7 3F 69 7D 4F 6D 4B 99 85 99 1F 7B 69 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c10",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 01 11",
+                "disassembly": "0c10: mes 01 11"
+              }
+            ]
+          }
+        ],
+        "context_rows": [
+          {
+            "string_id": 0,
+            "japanese": "酒場",
+            "japanese_hex": "FD CA FB 1A",
+            "original_references": [
+              {
+                "opcode": "mpnam",
+                "script_offset": "0x04ee",
+                "window": null,
+                "preceding_entries": [
+                  [
+                    "init",
+                    0
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 1,
+            "japanese": "酒場",
+            "japanese_hex": "FD CA FB 1A",
+            "original_references": []
+          },
+          {
+            "string_id": 2,
+            "japanese": "「う………あんたなに開けてんだよ……\n 見てんじゃねえよ…………」",
+            "japanese_hex": "DD 69 D2 D2 D2 6B 99 5F 73 75 FB 79 51 65 99 1F 95 D2 D2 E7 3F FB CF 65 99 17 9F 79 6F 95 D2 D2 D2 D2 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x068b",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 3,
+            "japanese": "「ねえ、あんたなんか薬もってないかい?\n はしゃぎ過ぎちゃってさ……う………」",
+            "japanese_hex": "DD 79 6F 3D 6B 99 5F 73 99 4B FA A3 85 9D 65 73 6D 4B 6D AF E7 3F 41 57 9F 0D FC 0A 0D 61 9F 9D 65 55 D2 D2 69 D2 D2 D2 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x090d",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 4,
+            "japanese": "「なんだよ………う………」",
+            "japanese_hex": "DD 73 99 1F 95 D2 D2 D2 69 D2 D2 D2 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x07e3",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 5,
+            "japanese": "    薬をわたす\n    薬をわたさない",
+            "japanese_hex": "3F 3F 3F 3F FA A3 9B 97 5F 59 E7 3F 3F 3F 3F FA A3 9B 97 5F 55 73 6D",
+            "original_references": [
+              {
+                "opcode": "ask",
+                "script_offset": "0x07f6",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 6,
+            "japanese": "「え?\n 本当にくれるのかい?\n ありがたくもらうよ」",
+            "japanese_hex": "DD 6F AF E7 3F FB AA FB 95 75 4F 8D 8B 7B 4B 6D AF E7 3F 6B 89 0B 5F 4F 85 87 69 95 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0810",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 7,
+            "japanese": "「ふー、すっきりしたよ。\n お礼に、これあげるよ」",
+            "japanese_hex": "DD 45 D0 3D 59 9D 4D 89 57 5F 95 3E E7 3F 71 FC A8 75 3D 53 8D 6B 11 8B 95 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x082c",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 8,
+            "japanese": "「なんだこりゃ………\n まあいいか」",
+            "japanese_hex": "DD 73 99 1F 53 89 9F D2 D2 D2 E7 3F 7D 6B 6D 6D 4B DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0861",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 9,
+            "japanese": "「役には立たなかったけど\n 気持ちはうれしかったよ。\n お礼に、これあげるよ」",
+            "japanese_hex": "DD FD 1D 75 41 FC AF 5F 73 4B 9D 5F 51 27 E7 3F FA 3A FA 70 61 41 69 8D 57 4B 9D 5F 95 3E E7 3F 71 FC A8 75 3D 53 8D 6B 11 8B 95 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0873",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 10,
+            "japanese": "{AERITH}「たしか、薬屋さん、あったよね?」",
+            "japanese_hex": "ED DD 5F 57 4B 3D FA A3 FB 0F 55 99 3D 6B 9D 5F 95 79 AF DE",
+            "original_references": []
+          },
+          {
+            "string_id": 11,
+            "japanese": "キーアイテム『コロン』を手にいれた!",
+            "japanese_hex": "4C D0 6A 6C 64 80 B0 52 8E 98 B1 9B FA 72 75 6D 8D 5F AE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x089d",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 12,
+            "japanese": "キーアイテム『フラワーコロン』を手にいれた!",
+            "japanese_hex": "4C D0 6A 6C 64 80 B0 44 86 96 D0 52 8E 98 B1 9B FA 72 75 6D 8D 5F AE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x08c3",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 13,
+            "japanese": "キーアイテム『セクシーコロン』を手にいれた!",
+            "japanese_hex": "4C D0 6A 6C 64 80 B0 5A 4E 56 D0 52 8E 98 B1 9B FA 72 75 6D 8D 5F AE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0850",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "woman2",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 14,
+            "japanese": "「おい、どうにかしてくれよ。\n 誰かが入ったきり出てこないんだ。\n もう、ガマンできないよ」",
+            "japanese_hex": "DD 71 6D 3D 27 69 75 4B 57 65 4F 8D 95 3E E7 3F FB 94 4B 0B FB 0A 9D 5F 4D 89 FA 6F 65 53 73 6D 99 1F 3E E7 3F 85 69 3D 0A 7C 98 25 4D 73 6D 95 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0999",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "man1",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 15,
+            "japanese": "「うわ! ととと」",
+            "japanese_hex": "DD 69 97 AE 3F 67 67 67 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x065b",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "065b: mes 02 0f"
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0676",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "0676: mes 02 0f"
+              }
+            ]
+          },
+          {
+            "string_id": 16,
+            "japanese": "「なんですか、お客さん。\n 注文ならカウンターごしに おねがいします」",
+            "japanese_hex": "DD 73 99 25 59 4B 3D 71 FD 17 55 99 3E E7 3F FD 55 FE 1D 73 87 4A 68 98 5E D0 13 57 75 3F 71 79 0B 6D 57 7D 59 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x09fa",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "tensyu",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 17,
+            "japanese": "「ふ〜\n うまくいかんもんだのう」",
+            "japanese_hex": "DD 45 D1 E7 3F 69 7D 4F 6D 4B 99 85 99 1F 7B 69 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c10",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 01 11",
+                "disassembly": "0c10: mes 01 11"
+              }
+            ]
+          },
+          {
+            "string_id": 18,
+            "japanese": "{AERITH}\n「あの〜、服屋の親父さん、ですよね?」",
+            "japanese_hex": "ED E7 DD 6B 7B D1 3D FD 75 FB 0F 7B FB C6 FB 48 55 99 3D 25 59 95 79 AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0aa1",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 19,
+            "japanese": "「確かに服屋だが\n あなたの親父ではないぞ」",
+            "japanese_hex": "DD FA 74 4B 75 FD 75 FB 0F 1F 0B E7 3F 6B 73 5F 7B FB C6 FB 48 25 41 73 6D 1D DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0ab9",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 20,
+            "japanese": "{AERITH}\n「そんなこと、言ってない……」",
+            "japanese_hex": "ED E7 DD 5D 99 73 53 67 3D FC 58 9D 65 73 6D D2 D2 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0acb",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 21,
+            "japanese": "{CLOUD}\n「服を作ってくれ」",
+            "japanese_hex": "EA E7 DD FD 75 9B FB AE 9D 65 4F 8D DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0add",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 22,
+            "japanese": "「わしは男物の服は作らんのだが?\n それに、あまり気乗りがせんしな」",
+            "japanese_hex": "DD 97 57 41 FC AB FA 73 7B FD 75 41 FB AE 87 99 7B 1F 0B AF E7 3F 5D 8D 75 3D 6B 7D 89 FA 3A FC 19 89 0B 5B 99 57 73 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0af3",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 23,
+            "japanese": "{AERITH}\n「{CLOUD}、すこ〜し、待ってて。\n わたし、話すから」{NEW}\n「向こうで、なにか飲んでていいよ」",
+            "japanese_hex": "ED E7 DD EA 3D 59 53 D1 57 3D FC AD 9D 65 65 3E E7 3F 97 5F 57 3D FC 9B 59 4B 87 DE E8 DD FD 33 53 69 25 3D 73 75 4B FE 32 99 25 65 6D 6D 95 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b07",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "{AERITH}\n「あのね、おじさん」{NEW}\n「あの彼がね、一度でいいから\n 女の子の格好したいって言うの」{NEW}\n「それでね、かわいいドレス\n 着せてあげたいんだけど……」",
+            "japanese_hex": "ED E7 DD 6B 7B 79 3D 71 17 55 99 DE E8 DD 6B 7B FD 51 0B 79 3D FA 5D FE 8A 25 6D 6D 4B 87 E7 3F FA 9C 7B FB 0D 7B FD 4C FC 94 57 5F 6D 9D 65 FC 58 69 7B DE E8 DD 5D 8D 25 79 3D 4B 97 6D 6D 26 8C 58 E7 3F FB 09 5B 65 6B 11 5F 6D 99 1F 51 27 D2 D2 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b21",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 25,
+            "japanese": "「なんと!\n あんな無愛想なやつがか?」",
+            "japanese_hex": "DD 73 99 67 AE E7 3F 6B 99 73 FB 1E FE 6C FC 24 73 91 63 0B 4B AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b35",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 26,
+            "japanese": "{AERITH}\n「ね、ね、どう?\n 作ってくれる?」",
+            "japanese_hex": "ED E7 DD 79 3D 79 3D 27 69 AF E7 3F FB AE 9D 65 4F 8D 8B AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b47",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 27,
+            "japanese": "「ふむ、なかなかおもしろそうだのう。\n 普通の服ばかり作っておったので\n ちょっとあきとったんだよ」",
+            "japanese_hex": "DD 45 81 3D 73 4B 73 4B 71 85 57 8F 5D 69 1F 7B 69 3E E7 3F FD 3C FB 46 7B FD 75 01 4B 89 FB AE 9D 65 71 9D 5F 7B 25 E7 3F 61 A3 9D 67 6B 4D 67 9D 5F 99 1F 95 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b5b",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 28,
+            "japanese": "{AERITH}\n「じゃあ、作ってくれる?」",
+            "japanese_hex": "ED E7 DD 17 9F 6B 3D FB AE 9D 65 4F 8D 8B AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b6a",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 29,
+            "japanese": "「ああ、よかろう。\n それで、どんなドレスがいいんじゃ?」",
+            "japanese_hex": "DD 6B 6B 3D 95 4B 8F 69 3E E7 3F 5D 8D 25 3D 27 99 73 26 8C 58 0B 6D 6D 99 17 9F AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0b7e",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 30,
+            "japanese": "{AERITH}\n「はだ触りは」\n    さらっとしたの\n    さわっとしたの",
+            "japanese_hex": "ED E7 DD 41 1F FA 5E 89 41 DE E7 3F 3F 3F 3F 55 87 9D 67 57 5F 7B E7 3F 3F 3F 3F 55 97 9D 67 57 5F 7B",
+            "original_references": [
+              {
+                "opcode": "ask",
+                "script_offset": "0x0b91",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 31,
+            "japanese": "「ふんふん、それで?」",
+            "japanese_hex": "DD 45 99 45 99 3D 5D 8D 25 AF DE",
+            "original_references": []
+          },
+          {
+            "string_id": 32,
+            "japanese": "{AERITH}\n「ひかり具合は」\n    きらきらしたの\n    つやつやしたの",
+            "japanese_hex": "ED E7 DD 43 4B 89 FB 61 FA 4E 41 DE E7 3F 3F 3F 3F 4D 87 4D 87 57 5F 7B E7 3F 3F 3F 3F 63 91 63 91 57 5F 7B",
+            "original_references": [
+              {
+                "opcode": "ask",
+                "script_offset": "0x0ba8",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 33,
+            "japanese": "「ふんふん、ようわかったわい。\n 知り合いにその手のことが趣味な奴が\n おるので、ちょっと聞いてくるわい」",
+            "japanese_hex": "DD 45 99 45 99 3D 95 69 97 4B 9D 5F 97 6D 3E E7 3F FC 85 89 FA 4E 6D 75 5D 7B FA 72 7B 53 67 0B FE 1A FB 88 73 FE 46 0B E7 3F 71 8B 7B 25 3D 61 A3 9D 67 FC 86 6D 65 4F 8B 97 6D DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0bbb",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 34,
+            "japanese": "「なんじゃ、そう急ぎなさんな。\n イメージがわくまで待たんとな。\n ゴクゴク ふー うまいのう」",
+            "japanese_hex": "DD 73 99 17 9F 3D 5D 69 FC 4C 0D 73 55 99 73 3E E7 3F 6C 82 D0 16 0B 97 4F 7D 25 FC AD 5F 99 67 73 3E E7 3F 12 4E 12 4E 3F 45 D0 3F 69 7D 6D 7B 69 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0bff",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 35,
+            "japanese": "「…それでね…」",
+            "japanese_hex": "DD D2 5D 8D 25 79 D2 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c65",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_m",
+                    1
+                  ]
+                ]
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0ce6",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_wm",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 36,
+            "japanese": "「ふふふ、へー」",
+            "japanese_hex": "DD 45 45 45 3D 47 D0 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c74",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_m",
+                    1
+                  ]
+                ]
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0cf5",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_wm",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 37,
+            "japanese": "「怖いよね。\n いつこの上のプレートが\n 落ちてくるかわからないね」",
+            "japanese_hex": "DD FD 9B 6D 95 79 3E E7 3F 6D 63 53 7B FB 2B 7B 2D 8C D0 66 0B E7 3F FC 28 61 65 4F 8B 4B 97 4B 87 73 6D 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c85",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_m",
+                    1
+                  ]
+                ]
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0d06",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_wm",
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "string_id": 38,
+            "japanese": "「そうよね。\n 上のプレートへ登れるなら\n 行ってみたいね」",
+            "japanese_hex": "DD 5D 69 95 79 3E E7 3F FB 2B 7B 2D 8C D0 66 47 FC 45 8D 8B 73 87 E7 3F FA 7E 9D 65 7F 5F 6D 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c94",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_m",
+                    1
+                  ]
+                ]
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0d15",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "abk_wm",
+                    1
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "target_script_context": [
+          "05f4: set 50 15 01",
+          "05f8: bgon 05 02 15",
+          "05fc: minus 50 15 01",
+          "0600: if 50 15 ff 00 05",
+          "0606: set 50 15 03",
+          "060a: back b2",
+          "060c: bgon 00 01 00",
+          "0610: ret",
+          "0611: ret",
+          "0612: bgoff 00 01 00",
+          "0616: ret",
+          "0617: bgon 00 01 00",
+          "061b: ret",
+          "061c: ret",
+          "061d: ret",
+          "061e: line 7d fd 63 01 00 00 c8 fd 7b 01 00 00",
+          "062b: ret",
+          "062c: slip 01",
+          "062e: ret",
+          "062f: if 50 0c 00 00 66",
+          "0635: uc 01",
+          "0637: menu 01",
+          "0639: se 00 7a 00 40",
+          "063e: reqew 02 41",
+          "0641: idlck 94 00 00",
+          "0645: idlck 95 00 00",
+          "0649: if2 20 00 00 c0 00 04 16",
+          "0651: wsizw 02 14 00 50 00 68 00 19 00",
+          "065b: mes 02 0f",
+          "065e: wrest 02",
+          "0660: set 50 0c 01",
+          "0664: skip 2f",
+          "0666: if 10 a0 07 06 16",
+          "066c: wsizw 02 14 00 50 00 68 00 19 00",
+          "0676: mes 02 0f",
+          "0679: wrest 02",
+          "067b: set 50 0c 01",
+          "067f: skip 14",
+          "0681: wsizw 02 14 00 50 00 df 00 29 00",
+          "068b: mes 02 02",
+          "068e: wrest 02",
+          "0690: set 50 0c 01",
+          "0694: uc 00",
+          "0696: menu 00",
+          "0698: skip 01",
+          "069a: ret",
+          "069b: ret",
+          "069c: ret",
+          "069d: ret",
+          "069e: ret",
+          "069f: if 50 0c 01 00 17",
+          "06a5: se 00 7a 00 40",
+          "06aa: reqew 02 42",
+          "06ad: set 50 0c 00",
+          "06b1: idlck 94 00 01",
+          "06b5: idlck 95 00 01",
+          "06b9: skip 01",
+          "06bb: ret",
+          "06bc: linon 01",
+          "06be: ret",
+          "06bf: linon 00",
+          "06c1: ret",
+          "06c2: char 00",
+          "06c4: if2 20 00 00 c0 00 00 09",
+          "06cc: tlkon 01",
+          "06ce: solid 01",
+          "06d0: visi 00",
+          "06d2: skip 09",
+          "06d4: tlkon 00",
+          "06d6: solid 00",
+          "06d8: visi 01",
+          "06da: pc 00",
+          "06dc: ret",
+          "06dd: slidR 00 22",
+          "06e0: ret",
+          "0bb1: wsizw 01 3c 00 14 00 dd 00 39 00",
+          "0bbb: mes 01 21",
+          "0bbe: wrest 01",
+          "0bc0: dir 00 30",
+          "0bc3: asped 00 05 00",
+          "0bc7: dfanm 03 01",
+          "0bca: or 10 a1 10",
+          "0bce: if 50 0f 02 00 07",
+          "0bd4: or 10 a1 20",
+          "0bd8: skip 11",
+          "0bda: if 50 10 02 00 07",
+          "0be0: or 10 a1 40",
+          "0be4: skip 05",
+          "0be6: or 10 a1 80",
+          "0bea: join 10",
+          "0bec: lskip 28 00",
+          "0bef: if 50 0e 02 00 12",
+          "0bf5: wsizw 01 3c 00 14 00 bf 00 39 00",
+          "0bff: mes 01 22",
+          "0c02: wrest 01",
+          "0c04: skip 10",
+          "0c06: wsizw 01 3c 00 14 00 9c 00 29 00",
+          "0c10: mes 01 11",
+          "0c13: wrest 01",
+          "0c15: uc 00",
+          "0c17: menu 00",
+          "0c19: ret",
+          "0c1a: ret",
+          "0c1b: char 0a",
+          "0c1d: ret",
+          "0c1e: tlkon 00",
+          "0c20: solid 00",
+          "0c22: visi 01",
+          "0c24: slidR 00 0a",
+          "0c27: xyzi 00 00 2f ff 39 00 2f 00 0a 00",
+          "0c32: dfanm 03 01",
+          "0c35: dir 00 70",
+          "0c38: asped 00 10 00",
+          "0c3c: anim! 03 01",
+          "0c3f: wait 32 00",
+          "0c42: asped 00 08 00",
+          "0c46: anim! 03 01",
+          "0c49: wait 50 00",
+          "0c4c: back 14",
+          "0c4e: ret",
+          "0c4f: uc 01",
+          "0c51: menu 01",
+          "0c53: if2 20 00 00 ec 00 03 21",
+          "0c5b: wsizw 02 14 00 5a 00 6d 00 19 00",
+          "0c65: mes 02 23",
+          "0c68: wrest 02",
+          "0c6a: wsizw 02 6e 00 46 00 69 00 19 00",
+          "0c74: mes 02 24",
+          "0c77: wrest 02",
+          "0c79: skip 1f",
+          "0c7b: wsizw 02 14 00 5a 00 a9 00 39 00"
+        ]
+      }
+    },
+    "2": {
+      "EALIN_12.DAT": {
+        "compressed_field_sha256": "a793730b71c1a5afa9bb24fab5d2038687b5060c591a2fb808faa87a019c09c4",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 3,
+            "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD FA 4F 41 AE AF 3F 50 0A 41 73 6D 7B 4B 6D AE AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x051d",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 03",
+                "disassembly": "051d: mes 00 03"
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD 91 8D 91 8D 3E E7 3F FC 58 6D 1F 57 5F 87 FC 86 4B 73 6D 4B 87 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0722",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 18",
+                "disassembly": "0722: mes 00 18"
+              }
+            ]
+          }
+        ],
+        "candidate_address_checks": [
+          {
+            "script_offset": "0x051d",
+            "raw_three_bytes": "40 00 03",
+            "instruction_at_offset": "051d: mes 00 03"
+          },
+          {
+            "script_offset": "0x0561",
+            "raw_three_bytes": "00 40 01",
+            "instruction_at_offset": null
+          },
+          {
+            "script_offset": "0x0722",
+            "raw_three_bytes": "40 00 18",
+            "instruction_at_offset": "0722: mes 00 18"
+          },
+          {
+            "script_offset": "0x0694",
+            "raw_three_bytes": "1E 00 62",
+            "instruction_at_offset": null
+          }
+        ]
+      },
+      "EALIN_1.DAT": {
+        "compressed_field_sha256": "7eee10565e537d0ca4112995ee5a5bcb9886e3e69d4d69fb724646df6bd8a78a",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 3,
+            "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD FA 4F 41 AE AF 3F 50 0A 41 73 6D 7B 4B 6D AE AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0561",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 03",
+                "disassembly": "0561: mes 00 03"
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD 91 8D 91 8D 3E E7 3F FC 58 6D 1F 57 5F 87 FC 86 4B 73 6D 4B 87 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0694",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 18",
+                "disassembly": "0694: mes 00 18"
+              }
+            ]
+          }
+        ]
+      },
+      "MKTPB.DAT": {
+        "compressed_field_sha256": "cf89a70cf42a0704ef910610f236e1e026fd263d59139b8744fe2cb85ab8efcf",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 15,
+            "japanese": "「うわ! ととと」",
+            "japanese_hex": "DD 69 97 AE 3F 67 67 67 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x065b",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "065b: mes 02 0f"
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0676",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "0676: mes 02 0f"
+              }
+            ]
+          },
+          {
+            "string_id": 17,
+            "japanese": "「ふ〜\n うまくいかんもんだのう」",
+            "japanese_hex": "DD 45 D1 E7 3F 69 7D 4F 6D 4B 99 85 99 1F 7B 69 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c10",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 01 11",
+                "disassembly": "0c10: mes 01 11"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "3": {
+      "EALIN_12.DAT": {
+        "compressed_field_sha256": "a793730b71c1a5afa9bb24fab5d2038687b5060c591a2fb808faa87a019c09c4",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 3,
+            "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD FA 4F 41 AE AF 3F 50 0A 41 73 6D 7B 4B 6D AE AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x051d",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 03",
+                "disassembly": "051d: mes 00 03"
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD 91 8D 91 8D 3E E7 3F FC 58 6D 1F 57 5F 87 FC 86 4B 73 6D 4B 87 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0722",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 18",
+                "disassembly": "0722: mes 00 18"
+              }
+            ]
+          }
+        ],
+        "candidate_address_checks": [
+          {
+            "script_offset": "0x051d",
+            "raw_three_bytes": "40 00 03",
+            "instruction_at_offset": "051d: mes 00 03"
+          },
+          {
+            "script_offset": "0x0561",
+            "raw_three_bytes": "00 40 01",
+            "instruction_at_offset": null
+          },
+          {
+            "script_offset": "0x0722",
+            "raw_three_bytes": "40 00 18",
+            "instruction_at_offset": "0722: mes 00 18"
+          },
+          {
+            "script_offset": "0x0694",
+            "raw_three_bytes": "1E 00 62",
+            "instruction_at_offset": null
+          }
+        ]
+      },
+      "EALIN_1.DAT": {
+        "compressed_field_sha256": "7eee10565e537d0ca4112995ee5a5bcb9886e3e69d4d69fb724646df6bd8a78a",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 3,
+            "japanese": "エルミナ\n「体は!? ケガはないのかい!?」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD FA 4F 41 AE AF 3F 50 0A 41 73 6D 7B 4B 6D AE AF DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0561",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 03",
+                "disassembly": "0561: mes 00 03"
+              }
+            ]
+          },
+          {
+            "string_id": 24,
+            "japanese": "エルミナ\n「やれやれ。\n 言いだしたら聞かないからね」",
+            "japanese_hex": "6E 8A 7E 72 E7 DD 91 8D 91 8D 3E E7 3F FC 58 6D 1F 57 5F 87 FC 86 4B 73 6D 4B 87 79 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0694",
+                "window": 0,
+                "preceding_entries": [
+                  [
+                    "dic",
+                    0
+                  ]
+                ],
+                "instruction_bytes": "40 00 18",
+                "disassembly": "0694: mes 00 18"
+              }
+            ]
+          }
+        ]
+      },
+      "MKTPB.DAT": {
+        "compressed_field_sha256": "cf89a70cf42a0704ef910610f236e1e026fd263d59139b8744fe2cb85ab8efcf",
+        "original_script_warning": null,
+        "target_rows": [
+          {
+            "string_id": 15,
+            "japanese": "「うわ! ととと」",
+            "japanese_hex": "DD 69 97 AE 3F 67 67 67 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x065b",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "065b: mes 02 0f"
+              },
+              {
+                "opcode": "mes",
+                "script_offset": "0x0676",
+                "window": 2,
+                "preceding_entries": [
+                  [
+                    "line00",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 02 0F",
+                "disassembly": "0676: mes 02 0f"
+              }
+            ]
+          },
+          {
+            "string_id": 17,
+            "japanese": "「ふ〜\n うまくいかんもんだのう」",
+            "japanese_hex": "DD 45 D1 E7 3F 69 7D 4F 6D 4B 99 85 99 1F 7B 69 DE",
+            "original_references": [
+              {
+                "opcode": "mes",
+                "script_offset": "0x0c10",
+                "window": 1,
+                "preceding_entries": [
+                  [
+                    "oldm3",
+                    1
+                  ]
+                ],
+                "instruction_bytes": "40 01 11",
+                "disassembly": "0c10: mes 01 11"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "file_versions": [
+    {
+      "path": "outputs/10-5번가-슬럼과-에어리스의-집.md",
+      "sha256": "85cc4645f713d9c026fc5b92d92562d136427d2f1d78254e989c8bd39fa70221",
+      "mtime_utc": "2026-12-04T01:27:48.823849+00:00",
+      "bytes": 78044,
+      "rows": [
+        {
+          "line_number": 151,
+          "field": "EALIN_12.DAT",
+          "string_id": 3,
+          "line": "| **3** · mes 0x051d | `エルミナ↵「体は!? ケガはないのかい!?」` | `엘미나↵「어디 다친 데는 없니!?」` | `엘미나↵「몸은 괜찮니!? 다친 데는 없어!?」` | EALIN_1/3과 같은 일본어와 어머니의 반응. | `E7` 문체 교정 후 표시 폭 재확인. |"
+        },
+        {
+          "line_number": 172,
+          "field": "EALIN_12.DAT",
+          "string_id": 24,
+          "line": "| **24** · mes 0x0722 | `エルミナ↵「やれやれ。↵␠言いだしたら聞かないからね」` | `엘미나↵「아이고.↵␠한다면 말을 안 듣는다니까」` | `엘미나↵「아이고.↵␠한번 하겠다고 하면 누구 말도 안 듣지」` | 엘미나는 에어리스의 고집을 이미 안다. 호통보다 익숙한 체념. | `E7 E7` 문체 교정 후 표시 폭 재확인. |"
+        }
+      ]
+    },
+    {
+      "path": "work/events-batch-08-review.md",
+      "sha256": "1d43ef32e21d20c20b3266ee9ac338df4e070714a6e7761621cadbfe3fd4e7fc",
+      "mtime_utc": "2026-12-04T01:27:48.823849+00:00",
+      "bytes": 78120,
+      "rows": [
+        {
+          "line_number": 151,
+          "field": "EALIN_12.DAT",
+          "string_id": 3,
+          "line": "| **3** · mes 0x0561 | `エルミナ↵「体は!? ケガはないのかい!?」` | `엘미나↵「어디 다친 데는 없니!?」` | `엘미나↵「몸은 괜찮니!? 다친 데는 없어!?」` | 딸을 붙잡고 몸 상태를 거듭 확인하는 엘미나. 두 물음의 다급함을 자연스러운 말로 이어 옮겼다. | `E7` 문체 교정 후 표시 폭 재확인. |"
+        },
+        {
+          "line_number": 172,
+          "field": "EALIN_12.DAT",
+          "string_id": 24,
+          "line": "| **24** · mes 0x0694 | `エルミナ↵「やれやれ。↵␠言いだしたら聞かないからね」` | `엘미나↵「아이고.↵␠한다면 말을 안 듣는다니까」` | `엘미나↵「아이고.↵␠한번 하겠다고 하면 누구 말도 안 듣지」` | 엘미나는 에어리스의 고집을 이미 안다. 호통보다 익숙한 체념. | `E7 E7` 문체 교정 후 표시 폭 재확인. |"
+        }
+      ]
+    },
+    {
+      "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+      "sha256": "5fb2b66c39d2734f26a3da0b96134c708da61367acfd9214daec78d963eefb50",
+      "mtime_utc": "2026-12-04T01:27:48.814888+00:00",
+      "bytes": 96284,
+      "rows": [
+        {
+          "line_number": 91,
+          "field": "MKTPB.DAT",
+          "string_id": 15,
+          "line": "| **15** · mes 0x065b · mes 0x0676 | `「うわ! ととと」` | `「으아악!」` | `「으앗! 어이쿠」` | 균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다. | — |"
+        },
+        {
+          "line_number": 93,
+          "field": "MKTPB.DAT",
+          "string_id": 17,
+          "line": "| **17** · mes 0x0c10 | `「ふ〜↵␠うまくいかんもんだのう」` | `「후〜↵␠답답〜하구먼」` | `「후우~↵␠일이 영 안 풀리는군」` | 드레스 제작자가 술집에서 처음 하는 푸념. | `E7` |"
+        }
+      ]
+    },
+    {
+      "path": "work/events-batch-11-review.md",
+      "sha256": "538afe4a4e92f609f18a0f0d50a702ca9abff236e1eed25329329044e6e80753",
+      "mtime_utc": "2026-12-04T01:27:48.821843+00:00",
+      "bytes": 96285,
+      "rows": [
+        {
+          "line_number": 91,
+          "field": "MKTPB.DAT",
+          "string_id": 15,
+          "line": "| **15** · mes 0x065b · mes 0x0676 | `「うわ! ととと」` | `「으아악!」` | `「으앗! 어어」` | 균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다. | — |"
+        },
+        {
+          "line_number": 93,
+          "field": "MKTPB.DAT",
+          "string_id": 17,
+          "line": "| **17** · mes 0x0c10 | `「ふ〜↵␠うまくいかんもんだのう」` | `「후〜↵␠답답〜하구먼」` | `「후우~↵␠일이 영 잘 안 풀리는군」` | 드레스 제작자가 술집에서 처음 하는 푸념. | `E7` |"
+        }
+      ]
+    },
+    {
+      "path": "work/events-batch-11.txt",
+      "sha256": "19521c6892bf274c75bcfe05596773ef3f4f6b34c0c45e138c2a61cbec77e683",
+      "mtime_utc": "2026-12-04T01:27:48.819844+00:00",
+      "bytes": 36821,
+      "rows": [
+        {
+          "line_number": 71,
+          "field": "MKTPB.DAT",
+          "string_id": 15,
+          "line": "15|「으앗! 어어」|균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다."
+        },
+        {
+          "line_number": 73,
+          "field": "MKTPB.DAT",
+          "string_id": 17,
+          "line": "17|「후우~↵ 일이 영 잘 안 풀리는군」|드레스 제작자가 술집에서 처음 하는 푸념."
+        }
+      ]
+    },
+    {
+      "path": "work/events-batch-11-dress.txt",
+      "sha256": "304f26230dfae004e547ca7bb245a41021a1feda588b0ed1d8acec3d2e8f10b5",
+      "mtime_utc": "2026-12-03T09:52:02.365690+00:00",
+      "bytes": 13978,
+      "rows": [
+        {
+          "line_number": 71,
+          "field": "MKTPB.DAT",
+          "string_id": 15,
+          "line": "15|「으앗! 어어」|균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다."
+        },
+        {
+          "line_number": 73,
+          "field": "MKTPB.DAT",
+          "string_id": 17,
+          "line": "17|「후우~↵ 일이 영 잘 안 풀리는군」|드레스 제작자가 술집에서 처음 하는 푸념."
+        }
+      ]
+    }
+  ],
+  "speaker_context": {
+    "MKTPB.DAT/15": {
+      "reference_actor_entry": [
+        [
+          "line00",
+          1
+        ]
+      ],
+      "actor_names": [
+        "init",
+        "TV",
+        "DOOR",
+        "BGanime",
+        "line00",
+        "cloud",
+        "earith",
+        "tifa",
+        "cid",
+        "f_cloud",
+        "fearith",
+        "woman2",
+        "man1",
+        "tensyu",
+        "oldm3",
+        "abk_m",
+        "abk_wm"
+      ],
+      "verified_trigger": [
+        "0639: se 00 7a 00 40",
+        "063e: reqew 02 41",
+        "065b: mes 02 0f",
+        "0676: mes 02 0f",
+        "068b: mes 02 02"
+      ],
+      "adjacent_scene": {
+        "2": "same line00/1: occupant objects to opening the door and looking",
+        "14": "man1/1 waiting for someone to leave the toilet",
+        "3-9": "woman2/1 asks for medicine, later gives cologne"
+      },
+      "speaker_status": "not explicitly named; line00 is a trigger and actor02 is DOOR, so not enough evidence to fix speaker as Cloud or toilet occupant",
+      "action_limit": "door sound/request verified; a literal stumble or balancing motion is not established by the inspected script",
+      "language_assessment": "어이쿠 naturally renders the startled, flustered second interjection; 어어 can also work as an unsettled voice. This is a preference, not an established source error.",
+      "candidate_only": "「으앗! 어이쿠」"
+    },
+    "MKTPB.DAT/17": {
+      "reference_actor_entry": [
+        [
+          "oldm3",
+          1
+        ]
+      ],
+      "speaker_confirmed_by_rows": [
+        18,
+        19,
+        21,
+        22,
+        27,
+        29,
+        34
+      ],
+      "speaker": "clothing-shop father/dressmaker in the pub; confirmed by the adjacent conversation identifying his shop and requesting clothing",
+      "context": "a sigh and resigned complaint in the branch before he agrees to make the dress, not a statement explaining a specific unseen failure",
+      "language_assessment": "Both 일이 영 안 풀리는군 and 일이 영 잘 안 풀리는군 are idiomatic. 잘 more explicitly retains うまく without unnecessary shortening; the old-fashioned ending is consistent with nearby わし/のう/じゃ, but this audit does not rewrite the ending.",
+      "candidate_only": "「후우~↵ 일이 영 잘 안 풀리는군」"
+    }
+  },
+  "source_address_basis": "script_offset은 이벤트 영역 시작 기준. 압축 해제 raw에서는28을 더한 주소. japanese_hex는 문자열 종료FF 제외.",
+  "completed_at_utc": "2026-12-04T01:43:59.344148+00:00",
+  "findings": [
+    {
+      "field": "EALIN_12.DAT",
+      "string_id": 3,
+      "output_address": "0x051d",
+      "work_address": "0x0561",
+      "verified_disc_addresses": {
+        "1": [
+          "0x051d"
+        ],
+        "2": [
+          "0x051d"
+        ],
+        "3": [
+          "0x051d"
+        ]
+      },
+      "work_address_belongs_to": "EALIN_1.DAT/3 on discs 1, 2, 3",
+      "candidate_only": "correct work08 review reference to EALIN_12 actual MES0x051d; no source/proposal changes"
+    },
+    {
+      "field": "EALIN_12.DAT",
+      "string_id": 24,
+      "output_address": "0x0722",
+      "work_address": "0x0694",
+      "verified_disc_addresses": {
+        "1": [
+          "0x0722"
+        ],
+        "2": [
+          "0x0722"
+        ],
+        "3": [
+          "0x0722"
+        ]
+      },
+      "work_address_belongs_to": "EALIN_1.DAT/24 on discs 1, 2, 3",
+      "candidate_only": "correct work08 review reference to EALIN_12 actual MES0x0722; no source/proposal changes"
+    },
+    {
+      "field": "MKTPB.DAT",
+      "string_id": 15,
+      "output_proposal": "「으앗! 어이쿠」",
+      "work_proposal": "「으앗! 어어」",
+      "candidate_only": "「으앗! 어이쿠」",
+      "applied": false
+    },
+    {
+      "field": "MKTPB.DAT",
+      "string_id": 17,
+      "output_proposal": "「후우~↵ 일이 영 안 풀리는군」",
+      "work_proposal": "「후우~↵ 일이 영 잘 안 풀리는군」",
+      "candidate_only": "「후우~↵ 일이 영 잘 안 풀리는군」",
+      "applied": false
+    }
+  ],
+  "ealina_reason_difference": {
+    "field": "EALIN_12.DAT",
+    "string_id": 3,
+    "output": "EALIN_1/3과 같은 일본어와 어머니의 반응.",
+    "work": "딸을 붙잡고 몸 상태를 거듭 확인하는 엘미나. 두 물음의 다급함을 자연스러운 말로 이어 옮겼다.",
+    "assessment": "Both preserve the same proposal; original strings of EALIN_1/3 and EALIN_12/3 are identical. The work reason has a stronger physical-action description, not independently established by this narrow address audit. No reason text changed."
+  },
+  "timestamp_limit": "File-level mtimes only. Five files were rewritten by the preceding authorized weapon-shop terminology audit; split dress plan retains an earlier timestamp. These facts neither date the particular four differences nor establish which wording a user approved.",
+  "user_approval_evidence": "No explicit user approval record for either of the two MKTPB wording variants was inspected or established.",
+  "verification": {
+    "existing_files": [
+      {
+        "path": "outputs/10-5번가-슬럼과-에어리스의-집.md",
+        "before_sha256": "85cc4645f713d9c026fc5b92d92562d136427d2f1d78254e989c8bd39fa70221",
+        "after_sha256": "85cc4645f713d9c026fc5b92d92562d136427d2f1d78254e989c8bd39fa70221",
+        "unchanged": true
+      },
+      {
+        "path": "work/events-batch-08-review.md",
+        "before_sha256": "1d43ef32e21d20c20b3266ee9ac338df4e070714a6e7761621cadbfe3fd4e7fc",
+        "after_sha256": "1d43ef32e21d20c20b3266ee9ac338df4e070714a6e7761621cadbfe3fd4e7fc",
+        "unchanged": true
+      },
+      {
+        "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+        "before_sha256": "5fb2b66c39d2734f26a3da0b96134c708da61367acfd9214daec78d963eefb50",
+        "after_sha256": "5fb2b66c39d2734f26a3da0b96134c708da61367acfd9214daec78d963eefb50",
+        "unchanged": true
+      },
+      {
+        "path": "work/events-batch-11-review.md",
+        "before_sha256": "538afe4a4e92f609f18a0f0d50a702ca9abff236e1eed25329329044e6e80753",
+        "after_sha256": "538afe4a4e92f609f18a0f0d50a702ca9abff236e1eed25329329044e6e80753",
+        "unchanged": true
+      },
+      {
+        "path": "work/events-batch-11.txt",
+        "before_sha256": "19521c6892bf274c75bcfe05596773ef3f4f6b34c0c45e138c2a61cbec77e683",
+        "after_sha256": "19521c6892bf274c75bcfe05596773ef3f4f6b34c0c45e138c2a61cbec77e683",
+        "unchanged": true
+      },
+      {
+        "path": "work/events-batch-11-dress.txt",
+        "before_sha256": "304f26230dfae004e547ca7bb245a41021a1feda588b0ed1d8acec3d2e8f10b5",
+        "after_sha256": "304f26230dfae004e547ca7bb245a41021a1feda588b0ed1d8acec3d2e8f10b5",
+        "unchanged": true
+      }
+    ],
+    "existing_files_all_unchanged": true,
+    "source_or_current_or_id_or_controls_or_plans_modified": false,
+    "existing_report_regenerated": false,
+    "writes_only": [
+      "work/legacy-review-differences-audit-75.json",
+      "work/legacy-review-differences-audit-75.md"
+    ],
+    "rom_build_or_game_execution": false
+  },
+  "application": {
+    "applied_at_utc": "2026-12-04T01:51:53.679914+00:00",
+    "basis": "이번 부모 세션의 명시적인 선택에 따른 좁은 반영. 과거 사용자 승인 이력을 주장하지 않음.",
+    "new_translation_progress_delta": 0,
+    "changed_files": [
+      {
+        "path": "work/events-batch-08-review.md",
+        "sha256_before": "1d43ef32e21d20c20b3266ee9ac338df4e070714a6e7761621cadbfe3fd4e7fc",
+        "sha256_after": "85cc4645f713d9c026fc5b92d92562d136427d2f1d78254e989c8bd39fa70221",
+        "changed_physical_lines": [
+          151,
+          172
+        ]
+      },
+      {
+        "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+        "sha256_before": "5fb2b66c39d2734f26a3da0b96134c708da61367acfd9214daec78d963eefb50",
+        "sha256_after": "d155657f583de4123d09e37ec05512f834d43c1aeb02b9fb21a00176b7ec589a",
+        "changed_physical_lines": [
+          91,
+          93
+        ]
+      },
+      {
+        "path": "work/events-batch-11-review.md",
+        "sha256_before": "538afe4a4e92f609f18a0f0d50a702ca9abff236e1eed25329329044e6e80753",
+        "sha256_after": "d155657f583de4123d09e37ec05512f834d43c1aeb02b9fb21a00176b7ec589a",
+        "changed_physical_lines": [
+          91,
+          93
+        ]
+      },
+      {
+        "path": "work/events-batch-11.txt",
+        "sha256_before": "19521c6892bf274c75bcfe05596773ef3f4f6b34c0c45e138c2a61cbec77e683",
+        "sha256_after": "0597f94693dc9083fa00828950409594d857389bf29a8e48bd6127882efaf3be",
+        "changed_physical_lines": [
+          71,
+          73
+        ]
+      },
+      {
+        "path": "work/events-batch-11-dress.txt",
+        "sha256_before": "304f26230dfae004e547ca7bb245a41021a1feda588b0ed1d8acec3d2e8f10b5",
+        "sha256_after": "16955506f8554050e574fa69a55d474d55dca0bd97d3b95ea1a838942734d43c",
+        "changed_physical_lines": [
+          71,
+          73
+        ]
+      }
+    ],
+    "row_changes": [
+      {
+        "path": "work/events-batch-08-review.md",
+        "line": 151,
+        "field": "EALIN_12.DAT",
+        "string_id": 3,
+        "before_line": "| **3** · mes 0x0561 | `エルミナ↵「体は!? ケガはないのかい!?」` | `엘미나↵「어디 다친 데는 없니!?」` | `엘미나↵「몸은 괜찮니!? 다친 데는 없어!?」` | 딸을 붙잡고 몸 상태를 거듭 확인하는 엘미나. 두 물음의 다급함을 자연스러운 말로 이어 옮겼다. | `E7` 문체 교정 후 표시 폭 재확인. |",
+        "after_line": "| **3** · mes 0x051d | `エルミナ↵「体は!? ケガはないのかい!?」` | `엘미나↵「어디 다친 데는 없니!?」` | `엘미나↵「몸은 괜찮니!? 다친 데는 없어!?」` | EALIN_1/3과 같은 일본어와 어머니의 반응. | `E7` 문체 교정 후 표시 폭 재확인. |",
+        "proposal_before": "엘미나\n「몸은 괜찮니!? 다친 데는 없어!?」",
+        "proposal_after": "엘미나\n「몸은 괜찮니!? 다친 데는 없어!?」"
+      },
+      {
+        "path": "work/events-batch-08-review.md",
+        "line": 172,
+        "field": "EALIN_12.DAT",
+        "string_id": 24,
+        "before_line": "| **24** · mes 0x0694 | `エルミナ↵「やれやれ。↵␠言いだしたら聞かないからね」` | `엘미나↵「아이고.↵␠한다면 말을 안 듣는다니까」` | `엘미나↵「아이고.↵␠한번 하겠다고 하면 누구 말도 안 듣지」` | 엘미나는 에어리스의 고집을 이미 안다. 호통보다 익숙한 체념. | `E7 E7` 문체 교정 후 표시 폭 재확인. |",
+        "after_line": "| **24** · mes 0x0722 | `エルミナ↵「やれやれ。↵␠言いだしたら聞かないからね」` | `엘미나↵「아이고.↵␠한다면 말을 안 듣는다니까」` | `엘미나↵「아이고.↵␠한번 하겠다고 하면 누구 말도 안 듣지」` | 엘미나는 에어리스의 고집을 이미 안다. 호통보다 익숙한 체념. | `E7 E7` 문체 교정 후 표시 폭 재확인. |",
+        "proposal_before": "엘미나\n「아이고.\n 한번 하겠다고 하면 누구 말도 안 듣지」",
+        "proposal_after": "엘미나\n「아이고.\n 한번 하겠다고 하면 누구 말도 안 듣지」"
+      },
+      {
+        "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+        "line": 91,
+        "field": "MKTPB.DAT",
+        "string_id": 15,
+        "before_line": "| **15** · mes 0x065b · mes 0x0676 | `「うわ! ととと」` | `「으아악!」` | `「으앗! 어이쿠」` | 균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다. | — |",
+        "after_line": "| **15** · mes 0x065b · mes 0x0676 | `「うわ! ととと」` | `「으아악!」` | `「으앗! 어이쿠」` | 문을 여는 트리거 뒤의 두 감탄. 이름표가 없어 화자·실제 동작은 화면 확인. | — |",
+        "proposal_before": "「으앗! 어이쿠」",
+        "proposal_after": "「으앗! 어이쿠」"
+      },
+      {
+        "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+        "line": 93,
+        "field": "MKTPB.DAT",
+        "string_id": 17,
+        "before_line": "| **17** · mes 0x0c10 | `「ふ〜↵␠うまくいかんもんだのう」` | `「후〜↵␠답답〜하구먼」` | `「후우~↵␠일이 영 안 풀리는군」` | 드레스 제작자가 술집에서 처음 하는 푸념. | `E7` |",
+        "after_line": "| **17** · mes 0x0c10 | `「ふ〜↵␠うまくいかんもんだのう」` | `「후〜↵␠답답〜하구먼」` | `「후우〜↵␠일이 영 잘 안 풀리는군」` | 드레스 제작자가 술집에서 처음 하는 푸념. | `E7` |",
+        "proposal_before": "「후우~\n 일이 영 안 풀리는군」",
+        "proposal_after": "「후우〜\n 일이 영 잘 안 풀리는군」"
+      },
+      {
+        "path": "work/events-batch-11-review.md",
+        "line": 91,
+        "field": "MKTPB.DAT",
+        "string_id": 15,
+        "before_line": "| **15** · mes 0x065b · mes 0x0676 | `「うわ! ととと」` | `「으아악!」` | `「으앗! 어어」` | 균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다. | — |",
+        "after_line": "| **15** · mes 0x065b · mes 0x0676 | `「うわ! ととと」` | `「으아악!」` | `「으앗! 어이쿠」` | 문을 여는 트리거 뒤의 두 감탄. 이름표가 없어 화자·실제 동작은 화면 확인. | — |",
+        "proposal_before": "「으앗! 어어」",
+        "proposal_after": "「으앗! 어이쿠」"
+      },
+      {
+        "path": "work/events-batch-11-review.md",
+        "line": 93,
+        "field": "MKTPB.DAT",
+        "string_id": 17,
+        "before_line": "| **17** · mes 0x0c10 | `「ふ〜↵␠うまくいかんもんだのう」` | `「후〜↵␠답답〜하구먼」` | `「후우~↵␠일이 영 잘 안 풀리는군」` | 드레스 제작자가 술집에서 처음 하는 푸념. | `E7` |",
+        "after_line": "| **17** · mes 0x0c10 | `「ふ〜↵␠うまくいかんもんだのう」` | `「후〜↵␠답답〜하구먼」` | `「후우〜↵␠일이 영 잘 안 풀리는군」` | 드레스 제작자가 술집에서 처음 하는 푸념. | `E7` |",
+        "proposal_before": "「후우~\n 일이 영 잘 안 풀리는군」",
+        "proposal_after": "「후우〜\n 일이 영 잘 안 풀리는군」"
+      },
+      {
+        "path": "work/events-batch-11.txt",
+        "line": 71,
+        "field": "MKTPB.DAT",
+        "string_id": 15,
+        "before_line": "15|「으앗! 어어」|균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다.",
+        "after_line": "15|「으앗! 어이쿠」|문을 여는 트리거 뒤의 두 감탄. 이름표가 없어 화자·실제 동작은 화면 확인.",
+        "proposal_before": "「으앗! 어어」",
+        "proposal_after": "「으앗! 어이쿠」"
+      },
+      {
+        "path": "work/events-batch-11.txt",
+        "line": 73,
+        "field": "MKTPB.DAT",
+        "string_id": 17,
+        "before_line": "17|「후우~↵ 일이 영 잘 안 풀리는군」|드레스 제작자가 술집에서 처음 하는 푸념.",
+        "after_line": "17|「후우〜↵ 일이 영 잘 안 풀리는군」|드레스 제작자가 술집에서 처음 하는 푸념.",
+        "proposal_before": "「후우~\n 일이 영 잘 안 풀리는군」",
+        "proposal_after": "「후우〜\n 일이 영 잘 안 풀리는군」"
+      },
+      {
+        "path": "work/events-batch-11-dress.txt",
+        "line": 71,
+        "field": "MKTPB.DAT",
+        "string_id": 15,
+        "before_line": "15|「으앗! 어어」|균형을 잡거나 놀라며 내는 소리 두 개를 같이 둔다.",
+        "after_line": "15|「으앗! 어이쿠」|문을 여는 트리거 뒤의 두 감탄. 이름표가 없어 화자·실제 동작은 화면 확인.",
+        "proposal_before": "「으앗! 어어」",
+        "proposal_after": "「으앗! 어이쿠」"
+      },
+      {
+        "path": "work/events-batch-11-dress.txt",
+        "line": 73,
+        "field": "MKTPB.DAT",
+        "string_id": 17,
+        "before_line": "17|「후우~↵ 일이 영 잘 안 풀리는군」|드레스 제작자가 술집에서 처음 하는 푸념.",
+        "after_line": "17|「후우〜↵ 일이 영 잘 안 풀리는군」|드레스 제작자가 술집에서 처음 하는 푸념.",
+        "proposal_before": "「후우~\n 일이 영 잘 안 풀리는군」",
+        "proposal_after": "「후우〜\n 일이 영 잘 안 풀리는군」"
+      }
+    ],
+    "width_basis": "build-events-batch70.py의 for (name,sid), 전 읽기 전용 글꼴/width 함수 부분만 사용. 생성기 주 루프 미실행. 실게임 표시 검증 아님.",
+    "widths": [
+      {
+        "field": "MKTPB.DAT",
+        "string_id": 15,
+        "before_output_px": 91,
+        "before_work_px": 79,
+        "after_px": 91,
+        "line_widths_after_px": [
+          91
+        ],
+        "current_window_widths_px": [
+          104,
+          104
+        ],
+        "window_source": "work/events-extraction-wall-market.json patched_windows",
+        "fallback_characters": [],
+        "status": "현행 창 폭 안의 글꼴 추정치; 구동 확인 아님"
+      },
+      {
+        "field": "MKTPB.DAT",
+        "string_id": 17,
+        "before_output_px": 122,
+        "before_work_px": 138,
+        "after_px": 138,
+        "line_widths_output_before_px": [
+          40,
+          122
+        ],
+        "line_widths_work_before_px": [
+          40,
+          138
+        ],
+        "line_widths_after_px": [
+          47,
+          138
+        ],
+        "current_window_widths_px": [
+          156
+        ],
+        "window_source": "work/events-extraction-wall-market.json patched_windows",
+        "restored_rune": "U+301C WAVE DASH",
+        "native_bytes": "D1",
+        "fallback_characters": [],
+        "status": "현행 창 폭 안의 글꼴 추정치; 구동 확인 아님"
+      },
+      {
+        "field": "EALIN_12.DAT",
+        "string_id": 3,
+        "before_px": 202,
+        "after_px": 202,
+        "current_window_widths_px": [
+          197
+        ],
+        "window_source": "work/events-extraction-sector5-current.json patched_windows",
+        "proposal_changed": false,
+        "status": "기존 5px 초과 추정; 이번 주소/근거 정정은 폭 변화 없음. 화면/창 검토 필요"
+      },
+      {
+        "field": "EALIN_12.DAT",
+        "string_id": 24,
+        "before_px": 221,
+        "after_px": 221,
+        "current_window_widths_px": [
+          184
+        ],
+        "window_source": "work/events-extraction-sector5-current.json patched_windows",
+        "proposal_changed": false,
+        "status": "기존 37px 초과 추정; 이번 주소 정정은 폭 변화 없음. 화면/창 검토 필요"
+      }
+    ],
+    "verification": {
+      "modified_existing_files": 5,
+      "modified_physical_lines": 10,
+      "unrelated_physical_lines_byte_identical": true,
+      "physical_line_count_and_line_endings_retained": true,
+      "japanese_and_current_columns_unchanged": true,
+      "ids_and_other_maps_unchanged": true,
+      "proposal_controls_names_lines_indent_digits_retained": true,
+      "explicit_punctuation_exception": "MKTPB/17 제안 ASCII U+007E ~만 원문과 같은 U+301C 〜로 복원",
+      "first_location_cell_exception": "work08 EALIN_12/3 MES0x0561→0x051d, /24 MES0x0694→0x0722; ID 유지",
+      "output10_work08_full_hash_equal": true,
+      "output13_work11_full_hash_equal": true,
+      "previous_13_term_proposals_retained_in_all_linked_files": [
+        {
+          "path": "outputs/06-7번가의-아침과-마테리아-설명.md",
+          "field": "MDS7PB_1.DAT",
+          "string_id": 115,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-04-review.md",
+          "field": "MDS7PB_1.DAT",
+          "string_id": 115,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-04.txt",
+          "field": "MDS7PB_1.DAT",
+          "string_id": 115,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/06-7번가의-아침과-마테리아-설명.md",
+          "field": "MDS7_W1.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-04-review.md",
+          "field": "MDS7_W1.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-04.txt",
+          "field": "MDS7_W1.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/06-7번가의-아침과-마테리아-설명.md",
+          "field": "MDS7_W2.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-04-review.md",
+          "field": "MDS7_W2.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-04.txt",
+          "field": "MDS7_W2.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/10-5번가-슬럼과-에어리스의-집.md",
+          "field": "MDS5_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-08-review.md",
+          "field": "MDS5_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-08.txt",
+          "field": "MDS5_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-08-sector5.txt",
+          "field": "MDS5_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/10-5번가-슬럼과-에어리스의-집.md",
+          "field": "MDS5_W.DAT",
+          "string_id": 4,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-08-review.md",
+          "field": "MDS5_W.DAT",
+          "string_id": 4,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-08.txt",
+          "field": "MDS5_W.DAT",
+          "string_id": 4,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-08-sector5.txt",
+          "field": "MDS5_W.DAT",
+          "string_id": 4,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/11-6번가-공원과-월-마켓-진입.md",
+          "field": "MRKT1.DAT",
+          "string_id": 3,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-09-review.md",
+          "field": "MRKT1.DAT",
+          "string_id": 3,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-09.txt",
+          "field": "MRKT1.DAT",
+          "string_id": 3,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-09-market.txt",
+          "field": "MRKT1.DAT",
+          "string_id": 3,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/11-6번가-공원과-월-마켓-진입.md",
+          "field": "MRKT1.DAT",
+          "string_id": 8,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-09-review.md",
+          "field": "MRKT1.DAT",
+          "string_id": 8,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-09.txt",
+          "field": "MRKT1.DAT",
+          "string_id": 8,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-09-market.txt",
+          "field": "MRKT1.DAT",
+          "string_id": 8,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+          "field": "MKT_MENS.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-11-review.md",
+          "field": "MKT_MENS.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-11.txt",
+          "field": "MKT_MENS.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-11-shops.txt",
+          "field": "MKT_MENS.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/13-월-마켓의-드레스-가발과-장식품.md",
+          "field": "MKT_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-11-review.md",
+          "field": "MKT_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-11.txt",
+          "field": "MKT_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-11-accessories.txt",
+          "field": "MKT_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/19-플레이트-등반과-신라-빌딩-로비.md",
+          "field": "WCRIMB_1.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-17-review.md",
+          "field": "WCRIMB_1.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-17.txt",
+          "field": "WCRIMB_1.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-17-shinra-front.txt",
+          "field": "WCRIMB_1.DAT",
+          "string_id": 5,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/45-언더-주논의-주민과-숙박-기억의-대화.md",
+          "field": "UJUN_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-45-review.md",
+          "field": "UJUN_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-45.txt",
+          "field": "UJUN_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/50-주논-시가지-상점과-여관의-사람들.md",
+          "field": "JUN_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-50-review.md",
+          "field": "JUN_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-50.txt",
+          "field": "JUN_W.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "outputs/50-주논-시가지-상점과-여관의-사람들.md",
+          "field": "JUN_WA.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-50-review.md",
+          "field": "JUN_WA.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        },
+        {
+          "path": "work/events-batch-50.txt",
+          "field": "JUN_WA.DAT",
+          "string_id": 0,
+          "proposal_retained": true
+        }
+      ],
+      "source_extraction_sha256_unchanged": {
+        "work\\events-extraction-sector6.json": "bf93b429db962806dca7a9b88cfe13e2e7b88a4499689c6307bf094ce7610532",
+        "work\\events-extraction-pillar.json": "6be2333355120ae3080b6a8ab82138788d02db5b92777fa024425835fd53c9e3",
+        "work\\events-extraction-junon-city-disc1.json": "3927e760b42504fd46a77fd50abfafeef1381fdd4ed4cad918835747890c2f94",
+        "work\\events-extraction-itemshop.json": "dffd619e5f19df2c35dcc1890fe765c81a7977c68e509ccdc2057201d705a43f",
+        "work\\events-extraction-train-sector7.json": "f38ebac0dcca7bdf1534081955cf4d0e9df54cf68f1438a0ee22eec2917b719e",
+        "work\\events-extraction-lower-junon-45-review.json": "220cb5a10f8c01a9f61a3fb72e2b17c9c33f0607406e536af760feb7d88cd3fb",
+        "work\\events-extraction-wall-market.json": "86ad5c7900715e088f81f4c8d5bd9b663fca9f87e13ba5cf02f5109e16f4350b",
+        "work\\events-extraction-shinra-infiltration.json": "0bd244ac60036eb9ebeb6c0523e6f9487034a1e5db708db05b2aaf4c37aeee46",
+        "work\\events-extraction-sector7-interior-extra.json": "4e2f61759e46513dd726ad2bfe3d1bacae8710142bea579c11ab11e8a397bf49",
+        "work\\events-extraction-sector5-current.json": "45f5c501bc9b40cd98dfe47ec565a98ae247f293734d7e61fe236096b8b0944f"
+      },
+      "old_generator_main_loop_executed": false,
+      "progress_json_changed": false,
+      "rom_build_or_runtime": false,
+      "actual_matching_proposals_json_files": []
+    }
+  }
+}

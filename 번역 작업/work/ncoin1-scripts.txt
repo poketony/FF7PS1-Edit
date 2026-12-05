@@ -1,0 +1,129 @@
+02a8: mpnam 00
+02aa: ret
+02ab: ret
+02ac: ret
+02ad: ret
+02ae: ret
+02af: ret
+02b0: ret
+02b1: ret
+02b2: line b5 ff 27 ff 00 00 17 00 27 ff 00 00
+02bf: ret
+02c0: ret
+02c1: ret
+02c2: uc 01
+02c4: menu 01
+02c6: if f0 91 02 09 0d
+02cc: mjump c3 01 0b 02 eb fe 36 00 00
+02d6: skip 0b
+02d8: mjump c2 01 0b 02 eb fe be 00 00
+02e2: uc 00
+02e4: menu 00
+02e6: ret
+02e7: ret
+02e8: ret
+02e9: ret
+02ea: ret
+02eb: line 6a 00 f5 00 00 00 a2 00 f5 00 00 00
+02f8: ret
+02f9: ret
+02fa: if f0 01 00 0a 1c
+0300: biton f0 01 00
+0304: se 00 68 01 40
+0309: wsize 00 49 00 64 00 9e 00 19 00
+0313: mes 00 07
+0316: stitm 00 03 00 01
+031b: ret
+031c: ret
+031d: ret
+031e: ret
+031f: ret
+0320: ret
+0321: char 00
+0323: pc 00
+0325: ret
+0326: ret
+0327: ret
+0328: ret
+0329: char 01
+032b: pc 02
+032d: ret
+032e: ret
+032f: ret
+0330: ret
+0331: char 02
+0333: pc 08
+0335: ret
+0336: ret
+0337: ret
+0338: ret
+0339: move 00 08 01 e1 fe
+033f: dir 00 c0
+0342: ret
+0343: char 03
+0345: slidR 00 19
+0348: xyzi 00 00 bb ff c3 00 00 00 0a 00
+0353: dir 00 40
+0356: ret
+0357: anime 03 01
+035a: wait 3c 00
+035d: move 00 71 00 d3 00
+0363: turnr 00 00 01 0f 01
+0369: anim! 03 01
+036c: wait 32 00
+036f: move 00 bb ff c3 00
+0375: back 1e
+0377: ret
+0378: uc 01
+037a: menu 01
+037c: ptura 00 08 02
+0380: if2 20 00 00 4e 04 04 25
+0388: if f0 91 02 09 10
+038e: wsize 00 08 00 08 00 ba 00 29 00
+0398: mes 00 02
+039b: skip 0e
+039d: wsize 00 08 00 08 00 d0 00 29 00
+03a7: mes 00 04
+03aa: skip 25
+03ac: if2 20 00 00 fe 03 04 10
+03b4: wsize 00 08 00 08 00 e5 00 29 00
+03be: mes 00 03
+03c1: skip 0e
+03c3: wsize 00 08 00 08 00 c5 00 29 00
+03cd: mes 00 01
+03d0: uc 00
+03d2: menu 00
+03d4: ret
+03d5: ret
+03d6: char 04
+03d8: if f0 91 02 0a 11
+03de: xyzi 00 00 77 00 6b 00 00 00 07 00
+03e9: dir 00 e0
+03ec: skip 07
+03ee: tlkon 01
+03f0: solid 01
+03f2: visi 00
+03f4: ret
+03f5: move 00 77 00 fd ff
+03fb: wait 3c 00
+03fe: move 00 77 00 6b 00
+0404: canm! 03 00 0e 01
+0409: wait 1e 00
+040c: canim 03 0f 13 01
+0411: anim! 00 01
+0414: wait 28 00
+0417: back 22
+0419: ret
+041a: uc 01
+041c: menu 01
+041e: ptura 00 08 02
+0422: if f0 91 05 09 10
+0428: wsize 00 08 00 08 00 93 00 29 00
+0432: mes 00 06
+0435: skip 0e
+0437: wsize 00 08 00 08 00 b5 00 19 00
+0441: mes 00 05
+0444: uc 00
+0446: menu 00
+0448: ret
+0449: ret

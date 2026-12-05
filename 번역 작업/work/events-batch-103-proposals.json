@@ -1,0 +1,3346 @@
+[
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "ブーゲンの研究所",
+    "japanese_hex": "04 D0 10 98 7B FD 66 FA 33 FB 1B",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0733",
+        "window": null,
+        "preceding_entries": [
+          [
+            "directr",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐 연구소",
+    "current_by_disc": {
+      "1": "부겐하겐 연구소",
+      "2": "부겐하겐 연구소",
+      "3": "부겐하겐 연구소"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E4 CB 22 73",
+      "2": "69 FC BF A5 FC BF E4 CB 22 73",
+      "3": "69 FC BF A5 FC BF E4 CB 22 73"
+    },
+    "text": "부겐의 연구소",
+    "reason": "원작 ブーゲン이라는 짧은 이름을 그대로 살림. 현행의 부겐하겐 확장은 덜고102의 약칭과 연결.",
+    "checks": [
+      "전체 시설명의 직접 정식 한국어는 아직 미확인."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 1,
+    "japanese": "{RED XIII}\n「{CLOUD}、この人が\n ブーゲンのじっちゃん」{NEW}\n「なんでも知ってる\n すごいじっちゃんさ」",
+    "japanese_hex": "EE E7 DD EA 3D 53 7B FB 91 0B E7 3F 04 D0 10 98 7B 17 9D 61 9F 99 DE E8 DD 73 99 25 85 FC 85 9D 65 8B E7 3F 59 13 6D 17 9D 61 9F 99 55 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f4b",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "RED",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「{CLOUD}, 이분이\n 부겐하겐 할아버지야」{NEW}\n「모르는 게 없는\n 대단한 분이지」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「{CLOUD}, 이분이\n 부겐하겐 할아버지야」{NEW}\n「모르는 게 없는\n 대단한 분이지」",
+      "2": "{RED XIII}\n「{CLOUD}, 이분이\n 부겐하겐 할아버지야」{NEW}\n「모르는 게 없는\n 대단한 분이지」",
+      "3": "{RED XIII}\n「{CLOUD}, 이분이\n 부겐하겐 할아버지야」{NEW}\n「모르는 게 없는\n 대단한 분이지」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD EA 3D E4 6C 89 6C E7 3F 69 FC BF A5 FC BF E4 04 7A 40 9B 7F DE E8 DD 5E 97 31 E4 1B E4 30 31 E7 3F 42 FA 65 A6 E4 89 6C 9B DE",
+      "2": "EE E7 DD EA 3D E4 6C 89 6C E7 3F 69 FC BF A5 FC BF E4 04 7A 40 9B 7F DE E8 DD 5E 97 31 E4 1B E4 30 31 E7 3F 42 FA 65 A6 E4 89 6C 9B DE",
+      "3": "EE E7 DD EA 3D E4 6C 89 6C E7 3F 69 FC BF A5 FC BF E4 04 7A 40 9B 7F DE E8 DD 5E 97 31 E4 1B E4 30 31 E7 3F 42 FA 65 A6 E4 89 6C 9B DE"
+    },
+    "text": "{RED XIII}\n「{CLOUD}, 이분이\n 부겐 할아버지야」{NEW}\n「모르는 게 없는\n 대단한 할아버지라니까」",
+    "reason": "친한 할아버지를 자랑하는 나나키. 원작의 약칭·じっちゃん 두 번 반복과 어린 말투를 살리고 두 문장 끝을 달리함.",
+    "checks": [
+      "Rebirth $C2910_MAIN_1700_0500_00_red의 할아버지는 모르는 게 없잖아?를 참고. 실제 문장과 상대가 달라 전체 복사하지 않음."
+    ],
+    "controls": [
+      "EE",
+      "E7",
+      "EA",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_1700_0500_00_red",
+        "jp_actor": "レッドXIII",
+        "kr_actor": "레드 XIII",
+        "jp_text": "すこしだなんて<br>じっちゃんは知らないことなんて　ないだろ？",
+        "kr_text": "조금이라니<br>할아버지는 모르는 게 없잖아?"
+      }
+    ],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "ブーゲンハーゲン\n「ホーホーホウ。\n ナナキがちょっとだけ\n 世話になったようじゃの」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 48 68 3E E7 3F 72 72 4C 0B 61 A3 9D 67 1F 51 E7 3F FA 58 FC 9B 75 73 9D 5F 95 69 17 9F 7B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x15af",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄껄,\n 우리 나나키가\n 신세를 졌다지?」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄껄,\n 우리 나나키가\n 신세를 졌다지?」",
+      "2": "부겐하겐\n「껄껄껄,\n 우리 나나키가\n 신세를 졌다지?」",
+      "3": "부겐하겐\n「껄껄껄,\n 우리 나나키가\n 신세를 졌다지?」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3D E7 3F 68 88 3F 28 28 FC 53 13 E7 3F 77 72 0D E4 FB DA 79 9B AF DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3D E7 3F 68 88 E4 28 28 FC 53 13 E7 3F 77 72 0D E4 FB DA 79 9B AF DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3D E7 3F 68 88 E4 28 28 FC 53 13 E7 3F 77 72 0D E4 FB DA 79 9B AF DE"
+    },
+    "text": "부겐하겐\n「껄껄껄.\n 나나키가 조금\n 신세를 진 모양이구먼」",
+    "reason": "ちょっとだけ의 작게 말하는 익살과 よう의 관찰을 살림. 원작에 없는 우리·질문을 덜고 공식 껄껄껄을 사용.",
+    "checks": [
+      "Rebirth $C2910_MAIN_1700_0200_00_bgh는 世話になったそうだのう이며 원작과 차이 있음."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_1700_0200_00_bgh",
+        "jp_actor": "？？？？",
+        "kr_actor": "????",
+        "jp_text": "ホーホーホウ<br>ナナキが　世話になったそうだのう",
+        "kr_text": "껄껄껄, 우리 나나키가 신세를 졌다지?"
+      }
+    ],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 3,
+    "japanese": "ブーゲンハーゲン\n「ナナキはまだまだ子供だからのう」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 72 72 4C 41 7D 1F 7D 1F FB 0D FB 0E 1F 4B 87 7B 69 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x15c0",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「나나키는 아직 어린애거든」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「나나키는 아직 어린애거든」",
+      "2": "부겐하겐\n「나나키는 아직 어린애거든」",
+      "3": "부겐하겐\n「나나키는 아직 어린애거든」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 28 28 FC 53 31 E4 7A 9C E4 09 0C FB 87 18 4A DE",
+      "2": "69 FC BF A5 FC BF E7 DD 28 28 FC 53 31 E4 7A 9C E4 09 0C FB 87 18 4A DE",
+      "3": "69 FC BF A5 FC BF E7 DD 28 28 FC 53 31 E4 7A 9C E4 09 0C FB 87 18 4A DE"
+    },
+    "text": "부겐하겐\n「나나키는 아직 한참 어린애라네」",
+    "reason": "まだまだ라는 강조와 손자를 놀리는 다정한 노인의 목소리.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 4,
+    "japanese": "{RED XIII}\n「やめてくれよ、じっちゃん!\n オイラはもう48歳だよ」",
+    "japanese_hex": "EE E7 DD 91 83 65 4F 8D 95 3D 17 9D 61 9F 99 AE E7 3F 70 6C 86 41 85 69 37 3B FD 0E 1F 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f68",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "RED",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「그만해, 할아버지!\n 나 벌써 48살이야」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「그만해, 할아버지!\n 나 벌써 48살이야」",
+      "2": "{RED XIII}\n「그만해, 할아버지!\n 나 벌써 48살이야」",
+      "3": "{RED XIII}\n「그만해, 할아버지!\n 나 벌써 48살이야」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 24 5C 01 3D E4 04 7A 40 9B AE E7 3F 28 E4 FB 26 FB 78 E4 37 3B FB 49 6C 7F DE",
+      "2": "EE E7 DD 24 5C 01 3D E4 04 7A 40 9B AE E7 3F 28 E4 FB 26 FB 78 E4 37 3B FB 49 6C 7F DE",
+      "3": "EE E7 DD 24 5C 01 3D E4 04 7A 40 9B AE E7 3F 28 E4 FB 26 FB 78 E4 37 3B FB 49 6C 7F DE"
+    },
+    "text": "{RED XIII}\n「그만해, 할아버지!\n 나는 벌써 48살이라고」",
+    "reason": "어린애 취급에 반발하는 나나키. Rebirth $C2910_MAIN_1700_0700_00_red의 벌써 48살이라고를 참고하고 원작 オイラは의 조사를 살림.",
+    "checks": [
+      "정식 행에는 だって가 있으나 원작에는 없어 나도로 바꾸지 않음."
+    ],
+    "controls": [
+      "EE",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_1700_0700_00_red",
+        "jp_actor": "レッドXIII",
+        "kr_actor": "레드 XIII",
+        "jp_text": "オイラだって　もう４８歳だよ",
+        "kr_text": "나도 벌써 48살이라고"
+      }
+    ],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 5,
+    "japanese": "ブーゲンハーゲン\n「ホーホーホウ。\n ナナキの一族は長命じゃ」{NEW}\n「48歳といっても人間の年で考えれば\n まだ15、6歳くらいのものじゃ」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 48 68 3E E7 3F 72 72 4C 7B FA 5D FB B6 41 FB C5 FA 42 17 9F DE E8 DD 37 3B FD 0E 67 6D 9D 65 85 FB 91 FB 1D 7B FC AC 25 FC 91 6F 8D 01 E7 3F 7D 1F 34 38 3D 39 FD 0E 4F 87 6D 7B 85 7B 17 9F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x15d1",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄껄.\n 나나키 일족은 오래 산다네」{NEW}\n「48살이라 해도 사람으로 치면\n 아직 열다섯, 열여섯쯤이지」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄껄.\n 나나키 일족은 오래 산다네」{NEW}\n「48살이라 해도 사람으로 치면\n 아직 열다섯, 열여섯쯤이지」",
+      "2": "부겐하겐\n「껄껄껄.\n 나나키 일족은 오래 산다네」{NEW}\n「48살이라 해도 사람으로 치면\n 아직 열다섯, 열여섯쯤이지」",
+      "3": "부겐하겐\n「껄껄껄.\n 나나키 일족은 오래 산다네」{NEW}\n「48살이라 해도 사람으로 치면\n 아직 열다섯, 열여섯쯤이지」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 28 28 FC 53 E4 90 FB DC 8A E4 83 4F E4 FB 48 79 AA DE E8 DD 37 3B FB 49 6C A8 E4 01 45 E4 6D A1 0B 8E E4 9E 59 E7 3F 7A 9C E4 FB 9C 79 FB 54 3D E4 FB 9C 82 FB 54 FD 9C 6C 9B DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 28 28 FC 53 E4 90 FB DC 8A E4 83 4F E4 FB 48 79 AA DE E8 DD 37 3B FB 49 6C A8 E4 01 45 E4 6D A1 0B 8E E4 9E 59 E7 3F 7A 9C E4 FB 9C 79 FB 54 3D E4 FB 9C 82 FB 54 FD 9C 6C 9B DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 28 28 FC 53 E4 90 FB DC 8A E4 83 4F E4 FB 48 79 AA DE E8 DD 37 3B FB 49 6C A8 E4 01 45 E4 6D A1 0B 8E E4 9E 59 E7 3F 7A 9C E4 FB 9C 79 FB 54 3D E4 FB 9C 82 FB 54 FD 9C 6C 9B DE"
+    },
+    "text": "부겐하겐\n「껄껄껄.\n 나나키의 일족은 수명이 길다네」{NEW}\n「48살이라고 해도 사람 나이로 따지면\n 아직 15,16살 정도지」",
+    "reason": "Rebirth $C2910_MAIN_1700_0900_00_bgh와 같은 ナナキの一族は長命じゃ의 정식 수명이 길다네를 사용. 다음 나이 설명은 원작 年で考えれば에 맞춰 사람 나이로 따지면으로.",
+    "checks": [
+      "원작15、6는 열다섯·열여섯이라는 일본어 생략 표기. 한국어15,16으로 풀어 쓰며15살과6살로 오독시키지 않음. 정식 행의 물결표를 원작 쉼표 대신 넣지 않음."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_1700_0900_00_bgh",
+        "jp_actor": "ブーゲンハーゲン",
+        "kr_actor": "부겐하겐",
+        "jp_text": "ナナキの一族は長命じゃ",
+        "kr_text": "나나키의 일족은 수명이 길다네"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_1700_1000_00_bgh",
+        "jp_actor": "ブーゲンハーゲン",
+        "kr_actor": "부겐하겐",
+        "jp_text": "人間の寿命に当てはめると<br>まだ１５～１６歳といったところじゃの",
+        "kr_text": "인간의 수명으로 따지면<br>아직 15~16살인 셈이지"
+      }
+    ],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 6,
+    "japanese": "{CLOUD}\n「15、6歳!?」",
+    "japanese_hex": "EA E7 DD 34 38 3D 39 FD 0E AE AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09a8",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            12
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「15, 16살!?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「15, 16살!?」",
+      "2": "{CLOUD}\n「15, 16살!?」",
+      "3": "{CLOUD}\n「15, 16살!?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 34 38 3D E4 34 39 FB 49 AE AF DE",
+      "2": "EA E7 DD 34 38 3D E4 34 39 FB 49 AE AF DE",
+      "3": "EA E7 DD 34 38 3D E4 34 39 FB 49 AE AF DE"
+    },
+    "text": "{CLOUD}\n「15, 16살!?」",
+    "reason": "놀라는 클라우드의 현행15,16살!?가 일본어15、6歳!?의 올바른 뜻이어서 유지.",
+    "checks": [
+      "숫자6을16으로 풀어 쓰는 같은 언어 차이를5와 함께 기록."
+    ],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 7,
+    "japanese": "ブーゲンハーゲン\n「無口で考え深い。\n あんたはナナキのことを\n 立派な大人だと思っていたのかな?」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD FB 1E FC 39 25 FC 91 6F FD 5A 6D 3E E7 3F 6B 99 5F 41 72 72 4C 7B 53 67 9B E7 3F FC AF FD 6B 73 FA 09 FB 91 1F 67 FC 8D 9D 65 6D 5F 7B 4B 73 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09b8",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            12
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「과묵하고 생각이 깊으니\n 자네는 나나키가\n 어른인 줄 알았나 보구먼?」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「과묵하고 생각이 깊으니\n 자네는 나나키가\n 어른인 줄 알았나 보구먼?」",
+      "2": "부겐하겐\n「과묵하고 생각이 깊으니\n 자네는 나나키가\n 어른인 줄 알았나 보구먼?」",
+      "3": "부겐하겐\n「과묵하고 생각이 깊으니\n 자네는 나나키가\n 어른인 줄 알았나 보구먼?」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 20 C5 A5 1E E4 2B 14 6C E4 FD 09 0B 32 E7 3F 92 AA 31 E4 28 28 FC 53 13 E7 3F 09 FA B9 8F E4 FB E5 E4 FE D1 7E 28 E4 67 22 FA D0 AF DE",
+      "2": "69 FC BF A5 FC BF E7 DD 20 C5 A5 1E E4 2B 14 6C E4 FD 09 0B 32 E7 3F 92 AA 31 E4 28 28 FC 53 13 E7 3F 09 FA B9 8F E4 FB E5 E4 FE D1 7E 28 E4 67 22 FA D0 AF DE",
+      "3": "69 FC BF A5 FC BF E7 DD 20 C5 A5 1E E4 2B 14 6C E4 FD 09 0B 32 E7 3F 92 AA 31 E4 28 28 FC 53 13 E7 3F 09 FA B9 8F E4 FB E5 E4 FE D1 7E 28 E4 67 22 FA D0 AF DE"
+    },
+    "text": "부겐하겐\n「과묵하고 생각이 깊지.\n 자네는 나나키를\n 어엿한 어른이라 생각했나?」",
+    "reason": "성인처럼 보이는 이유를 짚고 상대의 생각을 묻는 부겐하겐. 첫 마침표를 복원하고 현재 과묵하니의 인과 연결로 바꾸지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 8,
+    "japanese": "{RED XIII}\n「……じっちゃん。\n オイラはやく大人になりたいんだよ」{NEW}\n「はやくじっちゃんたちを\n 守れるようになりたかったんだよ」",
+    "japanese_hex": "EE E7 DD D2 D2 17 9D 61 9F 99 3E E7 3F 70 6C 86 41 91 4F FA 09 FB 91 75 73 89 5F 6D 99 1F 95 DE E8 DD 41 91 4F 17 9D 61 9F 99 5F 61 9B E7 3F FA 40 8D 8B 95 69 75 73 89 5F 4B 9D 5F 99 1F 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f81",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "RED",
+            5
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「……할아버지.\n 난 얼른 어른이 되고 싶어」{NEW}\n「어서 할아버지랑 마을 사람들을\n 지킬 수 있었으면 했어」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「……할아버지.\n 난 얼른 어른이 되고 싶어」{NEW}\n「어서 할아버지랑 마을 사람들을\n 지킬 수 있었으면 했어」",
+      "2": "{RED XIII}\n「……할아버지.\n 난 얼른 어른이 되고 싶어」{NEW}\n「어서 할아버지랑 마을 사람들을\n 지킬 수 있었으면 했어」",
+      "3": "{RED XIII}\n「……할아버지.\n 난 얼른 어른이 되고 싶어」{NEW}\n「어서 할아버지랑 마을 사람들을\n 지킬 수 있었으면 했어」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD D2 D2 04 7A 40 9B 3E E7 3F 29 E4 FB 92 FA B9 E4 09 FA B9 6C E4 47 1E E4 FA AF 09 DE E8 DD 09 54 E4 04 7A 40 9B FA 96 E4 5A 8B E4 6D A1 4B 8B E7 3F 9B FC 55 E4 BB E4 91 81 0B 59 E4 0E 09 DE",
+      "2": "EE E7 DD D2 D2 04 7A 40 9B 3E E7 3F 29 E4 FB 92 FA B9 E4 09 FA B9 6C E4 47 1E E4 FA AF 09 DE E8 DD 09 54 E4 04 7A 40 9B FA 96 E4 5A 8B E4 6D A1 4B 8B E7 3F 9B FC 55 E4 BB E4 91 81 0B 59 E4 0E 09 DE",
+      "3": "EE E7 DD D2 D2 04 7A 40 9B 3E E7 3F 29 E4 FB 92 FA B9 E4 09 FA B9 6C E4 47 1E E4 FA AF 09 DE E8 DD 09 54 E4 04 7A 40 9B FA 96 E4 5A 8B E4 6D A1 4B 8B E7 3F 9B FC 55 E4 BB E4 91 81 0B 59 E4 0E 09 DE"
+    },
+    "text": "{RED XIII}\n「……할아버지.\n 나는 빨리 어른이 되고 싶어」{NEW}\n「어서 할아버지랑 모두를\n 지킬 수 있게 되고 싶었어」",
+    "reason": "지금도 어른이 되고 싶은 마음과 빨리 지켜 줄 수 있기를 바랐던 과거를 구별. 원작 じっちゃんたち를 실제 존재하지 않는 다른 할아버지들로 해석하지 않음.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 9,
+    "japanese": "ブーゲンハーゲン\n「ホーホーホウ。\n いかんな、ナナキ。\n せのびしてはいかん」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 48 68 3E E7 3F 6D 4B 99 73 3D 72 72 4C 3E E7 3F 5B 7B 03 57 65 41 6D 4B 99 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x15e2",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄껄.\n 나나키, 안 되지.\n 조급해 말거라」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄껄.\n 나나키, 안 되지.\n 조급해 말거라」",
+      "2": "부겐하겐\n「껄껄껄.\n 나나키, 안 되지.\n 조급해 말거라」",
+      "3": "부겐하겐\n「껄껄껄.\n 나나키, 안 되지.\n 조급해 말거라」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 28 28 FC 53 3D E4 8D E4 47 9B 3E E7 3F C4 FA 2F 01 E4 26 18 A8 DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 28 28 FC 53 3D E4 8D E4 47 9B 3E E7 3F C4 FA 2F 01 E4 26 18 A8 DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 28 28 FC 53 3D E4 8D E4 47 9B 3E E7 3F C4 FA 2F 01 E4 26 18 A8 DE"
+    },
+    "text": "부겐하겐\n「껄껄껄.\n 안 되겠구나, 나나키.\n 무리하게 발돋움해서는 안 돼」",
+    "reason": "背伸び의 분수보다 큰 몸으로 보이려는 뜻을 발돋움의 비유로 살림. 다음10과 같은 표현으로 이어 가고 단순 조급함으로만 축소하지 않음.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 171px / 현행 창 137px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 10,
+    "japanese": "ブーゲンハーゲン\n「せのびをすると\n いつかは身をほろぼす」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 5B 7B 03 9B 59 8B 67 E7 3F 6D 63 4B 41 FB 9E 9B 49 8F 09 59 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x15f7",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「분수에 맞지 않게 굴면\n 언젠가 몸을 망친단다」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「분수에 맞지 않게 굴면\n 언젠가 몸을 망친단다」",
+      "2": "부겐하겐\n「분수에 맞지 않게 굴면\n 언젠가 몸을 망친단다」",
+      "3": "부겐하겐\n「분수에 맞지 않게 굴면\n 언젠가 몸을 망친단다」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 89 BB 6E E4 FA C7 9B E4 7C 1B E4 FA 26 59 E7 3F FB 90 FB D6 13 E4 FB 0C 8B E4 FA C6 FC 39 FA 65 79 DE",
+      "2": "69 FC BF A5 FC BF E7 DD 89 BB 6E E4 FA C7 9B E4 7C 1B E4 FA 26 59 E7 3F FB 90 FB D6 13 E4 FB 0C 8B E4 FA C6 FC 39 FA 65 79 DE",
+      "3": "69 FC BF A5 FC BF E7 DD 89 BB 6E E4 FA C7 9B E4 7C 1B E4 FA 26 59 E7 3F FB 90 FB D6 13 E4 FB 0C 8B E4 FA C6 FC 39 FA 65 79 DE"
+    },
+    "text": "부겐하겐\n「무리하게 발돋움하다가는\n 언젠가는 제 신세를 망치는 법이지」",
+    "reason": "9와 같은 背伸び를 같은 무리하게 발돋움으로 연결. 이어지는 마황 도시의 상승 욕망과 자기 한계의 비유로 읽음.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 198px / 현행 창 151px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 11,
+    "japanese": "ブーゲンハーゲン\n「天にとどけ、星をもつかめとばかりに\n つくられた魔晄都市。\n あれを見たのであろう?」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD FA 1A 75 67 27 51 3D FA 3F 9B 85 63 4B 83 67 01 4B 89 75 E7 3F 63 4F 87 8D 5F FA 69 FA 2B FC 09 FC A3 3E E7 3F 6B 8D 9B FB CF 5F 7B 25 6B 8F 69 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1609",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「하늘과 별에 닿을 듯\n 치솟은 마황 도시.\n 자네도 봤겠지?」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「하늘과 별에 닿을 듯\n 치솟은 마황 도시.\n 자네도 봤겠지?」",
+      "2": "부겐하겐\n「하늘과 별에 닿을 듯\n 치솟은 마황 도시.\n 자네도 봤겠지?」",
+      "3": "부겐하겐\n「하늘과 별에 닿을 듯\n 치솟은 마황 도시.\n 자네도 봤겠지?」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD A5 FA 5E 20 E4 06 6E E4 FC CB 8B E4 FD 3E E7 3F 9E FE 4F 8A E4 5A FC A5 E4 45 B0 3E E7 3F 92 AA 45 E4 FD 53 1D 9B AF DE",
+      "2": "69 FC BF A5 FC BF E7 DD A5 FA 5E 20 E4 06 6E E4 FC CB 8B E4 FD 3E E7 3F 9E FE 4F 8A E4 5A FC A5 E4 45 B0 3E E7 3F 92 AA 45 E4 FD 53 1D 9B AF DE",
+      "3": "69 FC BF A5 FC BF E7 DD A5 FA 5E 20 E4 06 6E E4 FC CB 8B E4 FD 3E E7 3F 9E FE 4F 8A E4 5A FC A5 E4 45 B0 3E E7 3F 92 AA 45 E4 FD 53 1D 9B AF DE"
+    },
+    "text": "부겐하겐\n「하늘에 닿아, 별이라도 거머쥘 듯\n 세워진 마황 도시.\n 그걸 본 적이 있겠지?」",
+    "reason": "높이를 꿈꾸며 세운 도시라는 원작의 의인화와 과도한 욕망을 살림. 단순히 건물이 높다는 외형 설명으로 줄이지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 12,
+    "japanese": "ブーゲンハーゲン\n「あれが悪い見本じゃ。\n 上ばかり見ていて\n 自分の身のほどを忘れておる」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 6B 8D 0B FC 8F 6D FB CF FB AA 17 9F 3E E7 3F FB 2B 01 4B 89 FB CF 65 6D 65 E7 3F FA 1F FA 81 7B FB 9E 7B 49 27 9B FC 08 8D 65 71 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x161b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「그게 나쁜 본보기야.\n 위만 쳐다보다가\n 자기 분수를 잊었지」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「그게 나쁜 본보기야.\n 위만 쳐다보다가\n 자기 분수를 잊었지」",
+      "2": "부겐하겐\n「그게 나쁜 본보기야.\n 위만 쳐다보다가\n 자기 분수를 잊었지」",
+      "3": "부겐하겐\n「그게 나쁜 본보기야.\n 위만 쳐다보다가\n 자기 분수를 잊었지」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 24 1B E4 28 FA 00 E4 FB 31 67 71 7F 3E E7 3F 6A 5C E4 FC 27 79 67 79 13 E7 3F 92 71 E4 89 BB 0D E4 FB C5 81 9B DE",
+      "2": "69 FC BF A5 FC BF E7 DD 24 1B E4 28 FA 00 E4 FB 31 67 71 7F 3E E7 3F 6A 5C E4 FC 27 79 67 79 13 E7 3F 92 71 E4 89 BB 0D E4 FB C5 81 9B DE",
+      "3": "69 FC BF A5 FC BF E7 DD 24 1B E4 28 FA 00 E4 FB 31 67 71 7F 3E E7 3F 6A 5C E4 FC 27 79 67 79 13 E7 3F 92 71 E4 89 BB 0D E4 FB C5 81 9B DE"
+    },
+    "text": "부겐하겐\n「그게 나쁜 본보기일세.\n 위만 쳐다보다가\n 제 분수도 잊고 있지」",
+    "reason": "앞의 발돋움·도시 높이와 연결되는 위와 제 분수. 현재의 잘 맞는 비유는 살리고 첫 종결을 노인의 말투로.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 13,
+    "japanese": "ブーゲンハーゲン\n「この星が死ぬときになって\n やっと気づくのじゃ。\n 自分が何も知らないことにな」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 53 7B FA 3F 0B FA 26 77 67 4D 75 73 9D 65 E7 3F 91 9D 67 FA 3A 23 4F 7B 17 9F 3E E7 3F FA 1F FA 81 0B FB 27 85 FC 85 87 73 6D 53 67 75 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1651",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「이 별이 죽을 때가 돼서야\n 비로소 깨닫는 게야.\n 자기가 아무것도 몰랐다는 걸」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「이 별이 죽을 때가 돼서야\n 비로소 깨닫는 게야.\n 자기가 아무것도 몰랐다는 걸」",
+      "2": "부겐하겐\n「이 별이 죽을 때가 돼서야\n 비로소 깨닫는 게야.\n 자기가 아무것도 몰랐다는 걸」",
+      "3": "부겐하겐\n「이 별이 죽을 때가 돼서야\n 비로소 깨닫는 게야.\n 자기가 아무것도 몰랐다는 걸」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 6C E4 06 6C E4 FB E3 8B E4 4D 13 E4 FC 7E 54 7F E7 3F 43 8E 73 E4 FA 3D FC C7 31 E4 1B 7F 3E E7 3F 92 71 13 E4 7A 80 1F 45 E4 FB 0B FD 4B 79 31 E4 1A DE",
+      "2": "69 FC BF A5 FC BF E7 DD 6C E4 06 6C E4 FB E3 8B E4 4D 13 E4 FC 7E 54 7F E7 3F 43 8E 73 E4 FA 3D FC C7 31 E4 1B 7F 3E E7 3F 92 71 13 E4 7A 80 1F 45 E4 FB 0B FD 4B 79 31 E4 1A DE",
+      "3": "69 FC BF A5 FC BF E7 DD 6C E4 06 6C E4 FB E3 8B E4 4D 13 E4 FC 7E 54 7F E7 3F 43 8E 73 E4 FA 3D FC C7 31 E4 1B 7F 3E E7 3F 92 71 13 E4 7A 80 1F 45 E4 FB 0B FD 4B 79 31 E4 1A DE"
+    },
+    "text": "부겐하겐\n「이 별이 죽을 때가 되어서야\n 비로소 깨닫는 게야.\n 자신이 아무것도 모른다는 걸」",
+    "reason": "그때에야 자신의 무지를 깨닫는다는 현재형 知らない를 살림. 이미 지나간 몰랐다는 진술로 바꾸지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 14,
+    "japanese": "{CLOUD}\n「……星が死ぬ?」",
+    "japanese_hex": "EA E7 DD D2 D2 FA 3F 0B FA 26 77 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09d3",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            14
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「……별이 죽어?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「……별이 죽어?」",
+      "2": "{CLOUD}\n「……별이 죽어?」",
+      "3": "{CLOUD}\n「……별이 죽어?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD D2 D2 06 6C E4 FB E3 09 AF DE",
+      "2": "EA E7 DD D2 D2 06 6C E4 FB E3 09 AF DE",
+      "3": "EA E7 DD D2 D2 06 6C E4 FB E3 09 AF DE"
+    },
+    "text": "{CLOUD}\n「……별이 죽어?」",
+    "reason": "별이 죽느냐고 되묻는 클라우드의 짧은 반응 유지.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 15,
+    "japanese": "ブーゲンハーゲン\n「ホーホーホウ。\n 明日か100年後か……\n それほど遠くはない」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 48 68 3E E7 3F FA 52 FC 30 4B 34 33 33 FC AC FA 88 4B D2 D2 E7 3F 5D 8D 49 27 FC 54 4F 41 73 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1670",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄껄.\n 내일일지, 100년 뒤일지……\n 멀진 않았네」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄껄.\n 내일일지, 100년 뒤일지……\n 멀진 않았네」",
+      "2": "부겐하겐\n「껄껄껄.\n 내일일지, 100년 뒤일지……\n 멀진 않았네」",
+      "3": "부겐하겐\n「껄껄껄.\n 내일일지, 100년 뒤일지……\n 멀진 않았네」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 6F 90 90 9B 3D E4 34 33 33 FA 50 E4 FA 7C 90 9B D2 D2 E7 3F FA D1 9D E4 7C 7E AA DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 6F 90 90 9B 3D E4 34 33 33 FA 50 E4 FA 7C 90 9B D2 D2 E7 3F FA D1 9D E4 7C 7E AA DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 6F 90 90 9B 3D E4 34 33 33 FA 50 E4 FA 7C 90 9B D2 D2 E7 3F FA D1 9D E4 7C 7E AA DE"
+    },
+    "text": "부겐하겐\n「껄껄껄.\n 내일일지 100년 뒤일지……\n 그리 멀지는 않네」",
+    "reason": "정확한 시점을 단정하지 않는 죽음의 예측. 원문에 없는 두 시점 사이 쉼표를 덜고 원래100·말줄임 유지.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 16,
+    "japanese": "{CLOUD}\n「どうしてそんなことが\n わかるんだ?」",
+    "japanese_hex": "EA E7 DD 27 69 57 65 5D 99 73 53 67 0B E7 3F 97 4B 8B 99 1F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1680",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「그걸 어떻게\n 알 수 있지?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「그걸 어떻게\n 알 수 있지?」",
+      "2": "{CLOUD}\n「그걸 어떻게\n 알 수 있지?」",
+      "3": "{CLOUD}\n「그걸 어떻게\n 알 수 있지?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 24 1A E4 09 FA 8C 1B E7 3F E1 E4 BB E4 91 9B AF DE",
+      "2": "EA E7 DD 24 1A E4 09 FA 8C 1B E7 3F E1 E4 BB E4 91 9B AF DE",
+      "3": "EA E7 DD 24 1A E4 09 FA 8C 1B E7 3F E1 E4 BB E4 91 9B AF DE"
+    },
+    "text": "{CLOUD}\n「그걸 어떻게\n 알 수 있지?」",
+    "reason": "어떻게 알 수 있느냐는 현행 클라우드의 차분한 물음 유지.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 17,
+    "japanese": "ブーゲンハーゲン\n「星の悲鳴が聞こえるのじゃ」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD FA 3F 7B FB DE FE 5D 0B FC 86 53 6F 8B 7B 17 9F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1690",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「별의 비명이 들리거든」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「별의 비명이 들리거든」",
+      "2": "부겐하겐\n「별의 비명이 들리거든」",
+      "3": "부겐하겐\n「별의 비명이 들리거든」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 06 7B E4 43 FB 08 6C E4 4B 88 18 4A DE",
+      "2": "69 FC BF A5 FC BF E7 DD 06 7B E4 43 FB 08 6C E4 4B 88 18 4A DE",
+      "3": "69 FC BF A5 FC BF E7 DD 06 7B E4 43 FB 08 6C E4 4B 88 18 4A DE"
+    },
+    "text": "부겐하겐\n「별의 비명이 들리거든」",
+    "reason": "정식판의 星の悲鳴→별의 비명과 연결되는 좋은 현행 유지.",
+    "checks": [
+      "Rebirth $C2910_MAIN_2000_0300_00_bgh 참고. 현대판에서 티파가 웨폰의 목소리라고 반론하는 재해석을 원작에 넣지 않음."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_2000_0300_00_bgh",
+        "jp_actor": "ブーゲンハーゲン",
+        "kr_actor": "부겐하겐",
+        "jp_text": "星の悲鳴　悲しげな調べじゃ<br>最近　よく聞くようになった",
+        "kr_text": "별의 비명일세, 구슬픈 노래지<br>최근 들어 자주 들리더군"
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_2000_0500_00_tif",
+        "jp_actor": "ティファ",
+        "kr_actor": "티파",
+        "jp_text": "これは星の悲鳴ではありません<br>星を守るウェポンの声です",
+        "kr_text": "이건 별의 비명이 아니에요<br>별을 지키는 웨폰의 목소리예요"
+      }
+    ],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 18,
+    "japanese": "{CLOUD}\n「これは?」",
+    "japanese_hex": "EA E7 DD 53 8D 41 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a02",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            15
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「이건 뭐지?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「이건 뭐지?」",
+      "2": "{CLOUD}\n「이건 뭐지?」",
+      "3": "{CLOUD}\n「이건 뭐지?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD 6C 19 E4 61 9B AF DE",
+      "2": "EA E7 DD 6C 19 E4 61 9B AF DE",
+      "3": "EA E7 DD 6C 19 E4 61 9B AF DE"
+    },
+    "text": "{CLOUD}\n「이건 뭐지?」",
+    "reason": "들은 소리를 가리켜 묻는 클라우드의 현재 표현 유지.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 19,
+    "japanese": "ブーゲンハーゲン\n「天に輝く星の音。\n こうしているうちにも星は生まれ、死ぬ」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD FA 1A 75 FD 44 4F FA 3F 7B FA 46 3E E7 3F 53 69 57 65 6D 8B 69 61 75 85 FA 3F 41 FA 15 7D 8D 3D FA 26 77 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a12",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            15
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「하늘에 빛나는 별의 소리일세.\n 지금도 별은 태어나고 죽지」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「하늘에 빛나는 별의 소리일세.\n 지금도 별은 태어나고 죽지」",
+      "2": "부겐하겐\n「하늘에 빛나는 별의 소리일세.\n 지금도 별은 태어나고 죽지」\n",
+      "3": "부겐하겐\n「하늘에 빛나는 별의 소리일세.\n 지금도 별은 태어나고 죽지」\n"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD A5 FA 5E 6E E4 FB 45 28 31 E4 06 7B E4 73 88 90 72 3E E7 3F 9B 25 45 E4 06 8A E4 FC 5B 09 28 1E E4 FB E3 9B DE",
+      "2": "69 FC BF A5 FC BF E7 DD A5 FA 5E 6E E4 FB 45 28 31 E4 06 7B E4 73 88 90 72 3E E7 3F 9B 25 45 E4 06 8A E4 FC 5B 09 28 1E E4 FB E3 9B DE E7",
+      "3": "69 FC BF A5 FC BF E7 DD A5 FA 5E 6E E4 FB 45 28 31 E4 06 7B E4 73 88 90 72 3E E7 3F 9B 25 45 E4 06 8A E4 FC 5B 09 28 1E E4 FB E3 9B DE E7"
+    },
+    "text": "부겐하겐\n「하늘에 빛나는 별의 소리일세.\n 이러고 있는 동안에도 별은 태어나고, 죽지」",
+    "reason": "지금 이 대화 사이에도 이어지는 별의 탄생과 죽음을 살림. 원래 두 행·쉼표·마침표를 유지.",
+    "checks": [
+      "현행 디스크2·3은 끝에 추가 줄바꿈이 있음. 세 디스크 원문은 추가 줄이 없으므로 그 형식을 따름.",
+      "기본 이름 기준 글꼴 추정 246px / 현행 창 230px. 조사·공식 문구를 줄이지 않고 폭 검수 보류.",
+      "현재 디스크1과2·3의 문구 차이. 양쪽 전문과 바이트를 JSON·별표에 보존. 원문과 제안은 공통이며 화면은 미확인."
+    ],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 20,
+    "japanese": "{CLOUD}\n「今のは?」",
+    "japanese_hex": "EA E7 DD FB 92 7B 41 AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a3a",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            15
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「방금 건?」",
+    "current_by_disc": {
+      "1": "{CLOUD}\n「방금 건?」",
+      "2": "{CLOUD}\n「방금 건?」",
+      "3": "{CLOUD}\n「방금 건?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EA E7 DD FB 20 25 E4 19 AF DE",
+      "2": "EA E7 DD FB 20 25 E4 19 AF DE",
+      "3": "EA E7 DD FB 20 25 E4 19 AF DE"
+    },
+    "text": "{CLOUD}\n「방금 건?」",
+    "reason": "지금의 소리를 짧게 되묻는 현행 유지.18의 이건 뭐지?와 가리키는 대상이 다름.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 21,
+    "japanese": "ブーゲンハーゲン\n「ホーホーホウ。\n この星のさけびじゃ」{NEW}\n「痛い、苦しい……\n そんなふうに聞こえるじゃろ?」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 48 68 3E E7 3F 53 7B FA 3F 7B 55 51 03 17 9F DE E8 DD FD 7C 6D 3D FD 10 57 6D D2 D2 E7 3F 5D 99 73 45 69 75 FC 86 53 6F 8B 17 9F 8F AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a53",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "CLOUD",
+            15
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄껄.\n 이 별의 외침일세」{NEW}\n「아프다, 괴롭다……\n 그렇게 들리지 않나?」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄껄.\n 이 별의 외침일세」{NEW}\n「아프다, 괴롭다……\n 그렇게 들리지 않나?」",
+      "2": "부겐하겐\n「껄껄껄.\n 이 별의 외침일세」{NEW}\n「아프다, 괴롭다……\n 그렇게 들리지 않나?」",
+      "3": "부겐하겐\n「껄껄껄.\n 이 별의 외침일세」{NEW}\n「아프다, 괴롭다……\n 그렇게 들리지 않나?」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 6C E4 06 7B E4 FB AE C9 90 72 DE E8 DD 7A A4 79 3D E4 FA 22 FA AD 79 D2 D2 E7 3F 24 53 1B E4 4B 88 9B E4 7C 28 AF DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 6C E4 06 7B E4 FB AE C9 90 72 DE E8 DD 7A A4 79 3D E4 FA 22 FA AD 79 D2 D2 E7 3F 24 53 1B E4 4B 88 9B E4 7C 28 AF DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 3E E7 3F 6C E4 06 7B E4 FB AE C9 90 72 DE E8 DD 7A A4 79 3D E4 FA 22 FA AD 79 D2 D2 E7 3F 24 53 1B E4 4B 88 9B E4 7C 28 AF DE"
+    },
+    "text": "부겐하겐\n「껄껄껄.\n 이 별의 외침일세」{NEW}\n「아프다, 괴롭다……\n 그렇게 들리지 않나?」",
+    "reason": "아프다, 괴롭다의 비명과 그렇게 들리지 않느냐는 물음을 유지. 星の悲鳴17과 さけび21의 다른 명사는 구별.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 22,
+    "japanese": "{RED XIII}\n「{CLOUD}たちは\n 星の命を救うために旅をしているんだ」{NEW}\n「じっちゃんのじまんのアレを\n 見せてやったらどうかな」",
+    "japanese_hex": "EE E7 DD EA 5F 61 41 E7 3F FA 3F 7B FA 42 9B FC 9E 69 5F 83 75 FC D1 9B 57 65 6D 8B 99 1F DE E8 DD 17 9D 61 9F 99 7B 17 7D 99 7B 6A 8C 9B E7 3F FB CF 5B 65 91 9D 5F 87 27 69 4B 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f9c",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "RED",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「{CLOUD} 일행은\n 이 별을 구하려고 여행 중이야」{NEW}\n「할아버지가 자랑하던 그걸\n 보여 주면 어때?」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「{CLOUD} 일행은\n 이 별을 구하려고 여행 중이야」{NEW}\n「할아버지가 자랑하던 그걸\n 보여 주면 어때?」",
+      "2": "{RED XIII}\n「{CLOUD} 일행은\n 이 별을 구하려고 여행 중이야」{NEW}\n「할아버지가 자랑하던 그걸\n 보여 주면 어때?」",
+      "3": "{RED XIII}\n「{CLOUD} 일행은\n 이 별을 구하려고 여행 중이야」{NEW}\n「할아버지가 자랑하던 그걸\n 보여 주면 어때?」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD EA E4 90 FE D0 8A E7 3F 6C E4 06 8B 3F 22 A5 70 1E E4 82 FE D0 E4 FA C4 6C 7F DE E8 DD 04 7A 40 9B 13 E4 92 FA 96 A5 75 E4 24 1A E7 3F 67 82 E4 9A 59 E4 09 4D AF DE",
+      "2": "EE E7 DD EA E4 90 FE CE 8A E7 3F 6C E4 06 8B 3F 22 A5 70 1E E4 82 FE CE E4 FA C4 6C 7F DE E8 DD 04 7A 40 9B 13 E4 92 FA 96 A5 75 E4 24 1A E7 3F 67 82 E4 9A 59 E4 09 4D AF DE",
+      "3": "EE E7 DD EA E4 90 FE CE 8A E7 3F 6C E4 06 8B 3F 22 A5 70 1E E4 82 FE CE E4 FA C4 6C 7F DE E8 DD 04 7A 40 9B 13 E4 92 FA 96 A5 75 E4 24 1A E7 3F 67 82 E4 9A 59 E4 09 4D AF DE"
+    },
+    "text": "{RED XIII}\n「{CLOUD} 일행은\n 별의 생명을 구하려고 여행 중이야」{NEW}\n「할아버지가 자랑하는 그것을\n 보여 주면 어떨까」",
+    "reason": "원작 星の命의 생명을 복원. 자랑하는 アレ를102의 그것과 연결하고 나나키의 자발적인 제안을 살림.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7",
+      "EA",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 23,
+    "japanese": "ブーゲンハーゲン\n「ホーホーホウ!\n 星を救う! ホーホーホウ!」{NEW}\n「そんなことは不可能じゃ。\n 人間なんぞに何ができる」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 48 68 AE E7 3F FA 3F 9B FC 9E 69 AE 3F 48 D0 48 D0 48 68 AE DE E8 DD 5D 99 73 53 67 41 FB 0C FD 34 FA A2 17 9F 3E E7 3F FB 91 FB 1D 73 99 1D 75 FB 27 0B 25 4D 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x16cb",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            8
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄껄!\n 별을 구해? 껄껄껄!」{NEW}\n「그런 건 불가능하지.\n 인간이 무얼\n 할 수 있겠나」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄껄!\n 별을 구해? 껄껄껄!」{NEW}\n「그런 건 불가능하지.\n 인간이 무얼\n 할 수 있겠나」",
+      "2": "부겐하겐\n「껄껄껄!\n 별을 구해? 껄껄껄!」{NEW}\n「그런 건 불가능하지.\n 인간이 무얼\n 할 수 있겠나」",
+      "3": "부겐하겐\n「껄껄껄!\n 별을 구해? 껄껄껄!」{NEW}\n「그런 건 불가능하지.\n 인간이 무얼\n 할 수 있겠나」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 AE E7 3F 06 8B E4 22 01 AF E4 FE 86 FE 86 FE 86 AE DE E8 DD 24 51 E4 19 E4 2C 13 FA 5F A5 9B 3E E7 3F 8F 15 6C E4 80 FB 92 E7 3F 04 E4 BB 3F 91 1D 28 DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 AE E7 3F 06 8B E4 22 01 AF E4 FE 86 FE 86 FE 86 AE DE E8 DD 24 51 E4 19 E4 2C 13 FA 5F A5 9B 3E E7 3F 8F 15 6C E4 80 FB 92 E7 3F 04 E4 BB 3F 91 1D 28 DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 FE 86 AE E7 3F 06 8B E4 22 01 AF E4 FE 86 FE 86 FE 86 AE DE E8 DD 24 51 E4 19 E4 2C 13 FA 5F A5 9B 3E E7 3F 8F 15 6C E4 80 FB 92 E7 3F 04 E4 BB 3F 91 1D 28 DE"
+    },
+    "text": "부겐하겐\n「껄껄껄!\n 별을 구한다니! 껄껄껄!」{NEW}\n「그런 건 불가능하네.\n 인간 따위가 무엇을 할 수 있겠나」",
+    "reason": "원문은 질문이 아니라 웃음 섞인 감탄. 원문의 인간 따위와 별을 구한다는 주장에 대한 불신을 완곡하게 감추지 않음.",
+    "checks": [
+      "원래 둘째 쪽 두 행을 복원. SETO1에서 이 태도를 스스로 되묻는 후속 원문과 함께 읽어 영원한 허무주의로 단정하지 않음.",
+      "기본 이름 기준 글꼴 추정 191px / 현행 창 167px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 24,
+    "japanese": "ブーゲンハーゲン\n「しかし、なんじゃ。\n わしのじまんのアレを見るのは\n けしてムダではなかろう」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 57 4B 57 3D 73 99 17 9F 3E E7 3F 97 57 7B 17 7D 99 7B 6A 8C 9B FB CF 8B 7B 41 E7 3F 51 57 65 80 1E 25 41 73 4B 8F 69 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x16e1",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            8
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「허나 뭐,\n 그 물건을 한번 보는 것도\n 헛되진 않겠지」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「허나 뭐,\n 그 물건을 한번 보는 것도\n 헛되진 않겠지」",
+      "2": "부겐하겐\n「허나 뭐,\n 그 물건을 한번 보는 것도\n 헛되진 않겠지」",
+      "3": "부겐하겐\n「허나 뭐,\n 그 물건을 한번 보는 것도\n 헛되진 않겠지」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE CF 28 E4 61 3D E7 3F 24 E4 FB 10 19 8B E4 A6 B1 E4 67 31 E4 1F 45 E7 3F FE CE 47 9D E4 7C 1D 9B DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE D0 28 E4 61 3D E7 3F 24 E4 FB 10 19 8B E4 A6 B1 E4 67 31 E4 1F 45 E7 3F FE CF 47 9D E4 7C 1D 9B DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE D0 28 E4 61 3D E7 3F 24 E4 FB 10 19 8B E4 A6 B1 E4 67 31 E4 1F 45 E7 3F FE CF 47 9D E4 7C 1D 9B DE"
+    },
+    "text": "부겐하겐\n「하지만, 뭐.\n 내가 자랑하는 그것을 보는 게\n 결코 헛되지는 않을 걸세」",
+    "reason": "구할 수는 없어도 배움이 헛되지는 않을 것이라는 양보. 원작 じまん·けして·なかろう를 살림.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 165px / 현행 창 177px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 25,
+    "japanese": "{RED XIII}\n「ああ、その人たちも\n {CLOUD}の仲間だ。\n オイラが行くよ」",
+    "japanese_hex": "EE E7 DD 6B 6B 3D 5D 7B FB 91 5F 61 85 E7 3F EA 7B FB 1C FB 1D 1F 3E E7 3F 70 6C 86 0B FA 7E 4F 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0fc5",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "RED",
+            10
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「아, 그 사람들도\n {CLOUD} 일행이야.\n 내가 갈게」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「아, 그 사람들도\n {CLOUD} 일행이야.\n 내가 갈게」",
+      "2": "{RED XIII}\n「아, 그 사람들도\n {CLOUD} 일행이야.\n 내가 갈게」",
+      "3": "{RED XIII}\n「아, 그 사람들도\n {CLOUD} 일행이야.\n 내가 갈게」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 7A 3D E4 24 E4 6D A1 4B 45 E7 3F EA E4 90 FE D0 6C 7F 3E E7 3F 6F 13 E4 16 1B DE",
+      "2": "EE E7 DD 7A 3D E4 24 E4 6D A1 4B 45 E7 3F EA E4 90 FE CE 6C 7F 3E E7 3F 6F 13 E4 16 1B DE",
+      "3": "EE E7 DD 7A 3D E4 24 E4 6D A1 4B 45 E7 3F EA E4 90 FE CE 6C 7F 3E E7 3F 6F 13 E4 16 1B DE"
+    },
+    "text": "{RED XIII}\n「아, 그 사람들도\n {CLOUD}의 동료야.\n 내가 갈게」",
+    "reason": "동료들이 왔음을 알아보고 자신이 가겠다는 나나키. 현행의 자연스러운 말투를 살리며 仲間를 동료로 연결.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 26,
+    "japanese": "{RED XIII}\n「そうだ{CLOUD}。\n 誰かつれておいでよ」{NEW}\n「じっちゃんのアレは\n 定員3名だからね」",
+    "japanese_hex": "EE E7 DD 5D 69 1F EA 3E E7 3F FB 94 4B 63 8D 65 71 6D 25 95 DE E8 DD 17 9D 61 9F 99 7B 6A 8C 41 E7 3F FA 80 FB 04 36 FB DD 1F 4B 87 79 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x18f6",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "DOOR",
+            6
+          ],
+          [
+            "DOOR",
+            7
+          ],
+          [
+            "DOOR",
+            8
+          ],
+          [
+            "DOOR",
+            9
+          ],
+          [
+            "DOOR",
+            10
+          ],
+          [
+            "DOOR",
+            11
+          ],
+          [
+            "DOOR",
+            12
+          ],
+          [
+            "DOOR",
+            13
+          ],
+          [
+            "DOOR",
+            14
+          ],
+          [
+            "DOOR",
+            15
+          ],
+          [
+            "DOOR",
+            16
+          ],
+          [
+            "DOOR",
+            17
+          ],
+          [
+            "DOOR",
+            18
+          ],
+          [
+            "DOOR",
+            19
+          ],
+          [
+            "DOOR",
+            20
+          ],
+          [
+            "DOOR",
+            21
+          ],
+          [
+            "DOOR",
+            22
+          ],
+          [
+            "DOOR",
+            23
+          ],
+          [
+            "DOOR",
+            24
+          ],
+          [
+            "DOOR",
+            25
+          ],
+          [
+            "DOOR",
+            26
+          ],
+          [
+            "DOOR",
+            27
+          ],
+          [
+            "DOOR",
+            28
+          ],
+          [
+            "DOOR",
+            29
+          ],
+          [
+            "DOOR",
+            30
+          ],
+          [
+            "DOOR",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「참, {CLOUD}.\n 누굴 좀 데려와」{NEW}\n「할아버지가 자랑하는 그건\n 세 명까지 쓸 수 있어」\n",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「참, {CLOUD}.\n 누굴 좀 데려와」{NEW}\n「할아버지가 자랑하는 그건\n 세 명까지 쓸 수 있어」\n",
+      "2": "{RED XIII}\n「참, {CLOUD}.\n 누굴 좀 데려와」{NEW}\n「할아버지가 자랑하는 그건\n 세 명까지 쓸 수 있어」\n",
+      "3": "{RED XIII}\n「참, {CLOUD}.\n 누굴 좀 데려와」{NEW}\n「할아버지가 자랑하는 그건\n 세 명까지 쓸 수 있어」\n"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD FC 18 3D E4 EA 3E E7 3F FA 58 FA 26 E4 FB DE E4 44 70 84 DE E8 DD 04 7A 40 9B 13 E4 92 FA 96 A5 31 E4 24 19 E7 3F 72 E4 FB 08 27 9B E4 FB 7D E4 BB E4 91 09 DE E7",
+      "2": "EE E7 DD FC 18 3D E4 EA 3E E7 3F FA 58 FA 26 E4 FB DE E4 44 70 84 DE E8 DD 04 7A 40 9B 13 E4 92 FA 96 A5 31 E4 24 19 E7 3F 72 E4 FB 08 27 9B E4 FB 7D E4 BB E4 91 09 DE E7",
+      "3": "EE E7 DD FC 18 3D E4 EA 3E E7 3F FA 58 FA 26 E4 FB DE E4 44 70 84 DE E8 DD 04 7A 40 9B 13 E4 92 FA 96 A5 31 E4 24 19 E7 3F 72 E4 FB 08 27 9B E4 FB 7D E4 BB E4 91 09 DE E7"
+    },
+    "text": "{RED XIII}\n「참 {CLOUD}.\n 누구 한 명 데려와」{NEW}\n「할아버지의 그것은\n 정원이 3명이거든」",
+    "reason": "원래 아레라는 간접 지칭과 정원 안내, 나나키의 편한 어미를 유지. 원작 숫자3·두 쪽·끝 형식을 복원.",
+    "checks": [
+      "현행에는 마지막 불필요한 줄바꿈이 있음. 정원이 실제 동행 인원 중 누구를 포함하는지는 실행으로 검증하지 않음."
+    ],
+    "controls": [
+      "EE",
+      "E7",
+      "EA",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 27,
+    "japanese": "「ブーゲンハーゲンさま〜!」",
+    "japanese_hex": "DD 04 D0 10 98 40 D0 10 98 55 7D D1 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x152a",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "AD3",
+            3
+          ],
+          [
+            "AD3",
+            4
+          ],
+          [
+            "AD3",
+            5
+          ],
+          [
+            "AD3",
+            6
+          ],
+          [
+            "AD3",
+            7
+          ],
+          [
+            "AD3",
+            8
+          ],
+          [
+            "AD3",
+            9
+          ],
+          [
+            "AD3",
+            10
+          ],
+          [
+            "AD3",
+            11
+          ],
+          [
+            "AD3",
+            12
+          ],
+          [
+            "AD3",
+            13
+          ],
+          [
+            "AD3",
+            14
+          ],
+          [
+            "AD3",
+            15
+          ],
+          [
+            "AD3",
+            16
+          ],
+          [
+            "AD3",
+            17
+          ],
+          [
+            "AD3",
+            18
+          ],
+          [
+            "AD3",
+            19
+          ],
+          [
+            "AD3",
+            20
+          ],
+          [
+            "AD3",
+            21
+          ],
+          [
+            "AD3",
+            22
+          ],
+          [
+            "AD3",
+            23
+          ],
+          [
+            "AD3",
+            24
+          ],
+          [
+            "AD3",
+            25
+          ],
+          [
+            "AD3",
+            26
+          ],
+          [
+            "AD3",
+            27
+          ],
+          [
+            "AD3",
+            28
+          ],
+          [
+            "AD3",
+            29
+          ],
+          [
+            "AD3",
+            30
+          ],
+          [
+            "AD3",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「부겐하겐 님!」",
+    "current_by_disc": {
+      "1": "「부겐하겐 님!」",
+      "2": "「부겐하겐 님!」",
+      "3": "「부겐하겐 님!」"
+    },
+    "current_hex_by_disc": {
+      "1": "DD 69 FC BF A5 FC BF E4 FA 63 AE DE",
+      "2": "DD 69 FC BF A5 FC BF E4 FA 63 AE DE",
+      "3": "DD 69 FC BF A5 FC BF E4 FA 63 AE DE"
+    },
+    "text": "「부겐하겐 님〜!」",
+    "reason": "멀리서 부르는 아이의 원래 물결표를 복원.",
+    "checks": [],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 28,
+    "japanese": "「またヘンテコな人たちが\n いっぱいきましたです〜」",
+    "japanese_hex": "DD 7D 5F 46 98 64 52 73 FB 91 5F 61 0B E7 3F 6D 9D 2A 6D 4D 7D 57 5F 25 59 D1 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x176c",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "GIRL",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「또 별난 사람들이\n 잔뜩 왔어요!」",
+    "current_by_disc": {
+      "1": "「또 별난 사람들이\n 잔뜩 왔어요!」",
+      "2": "「또 별난 사람들이\n 잔뜩 왔어요!」",
+      "3": "「또 별난 사람들이\n 잔뜩 왔어요!」"
+    },
+    "current_hex_by_disc": {
+      "1": "DD FA 8E E4 06 29 E4 6D A1 4B 6C E7 3F FB C7 FA 90 E4 FB AB 09 85 AE DE",
+      "2": "DD FA 8E E4 06 29 E4 6D A1 4B 6C E7 3F FB C7 FA 90 E4 FB AB 09 85 AE DE",
+      "3": "DD FA 8E E4 06 29 E4 6D A1 4B 6C E7 3F FB C7 FA 90 E4 FB AB 09 85 AE DE"
+    },
+    "text": "「또 별난 사람들이\n 잔뜩 왔어요〜」",
+    "reason": "아이의 살짝 이상한 공손함과 늘이는 끝을 살림. 현행의 느낌표로 바꾸지 않음.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 29,
+    "japanese": "ブーゲンハーゲン\n「なんじゃ、急に\n さわがしくなったな」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 73 99 17 9F 3D FC 4C 75 E7 3F 55 97 0B 57 4F 73 9D 5F 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1785",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "GIRL",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「뭐야, 갑자기\n 소란스러워졌구먼」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「뭐야, 갑자기\n 소란스러워졌구먼」",
+      "2": "부겐하겐\n「뭐야, 갑자기\n 소란스러워졌구먼」",
+      "3": "부겐하겐\n「뭐야, 갑자기\n 소란스러워졌구먼」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 61 7F 3D E4 FA 02 92 71 E7 3F 73 C2 58 50 FB B7 FB DA 22 FA D0 DE",
+      "2": "69 FC BF A5 FC BF E7 DD 61 7F 3D E4 FA 02 92 71 E7 3F 73 C2 58 50 FB B7 FB DA 22 FA D0 DE",
+      "3": "69 FC BF A5 FC BF E7 DD 61 7F 3D E4 FA 02 92 71 E7 3F 73 C2 58 50 FB B7 FB DA 22 FA D0 DE"
+    },
+    "text": "부겐하겐\n「뭐냐, 갑자기\n 소란스러워졌구먼」",
+    "reason": "부겐하겐의 반응을 노인다운 편한 말투로 유지.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 30,
+    "japanese": "ブーゲンハーゲン\n「そうあわてんでも\n わしのアレはにげたりせんよ。\n 仲間もさそってくるといい」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 5D 69 6B 97 65 99 25 85 E7 3F 97 57 7B 6A 8C 41 75 11 5F 89 5B 99 95 3E E7 3F FB 1C FB 1D 85 55 5D 9D 65 4F 8B 67 6D 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1592",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x172b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN",
+            10
+          ],
+          [
+            "BUGEN",
+            11
+          ],
+          [
+            "BUGEN",
+            12
+          ],
+          [
+            "BUGEN",
+            13
+          ],
+          [
+            "BUGEN",
+            14
+          ],
+          [
+            "BUGEN",
+            15
+          ],
+          [
+            "BUGEN",
+            16
+          ],
+          [
+            "BUGEN",
+            17
+          ],
+          [
+            "BUGEN",
+            18
+          ],
+          [
+            "BUGEN",
+            19
+          ],
+          [
+            "BUGEN",
+            20
+          ],
+          [
+            "BUGEN",
+            21
+          ],
+          [
+            "BUGEN",
+            22
+          ],
+          [
+            "BUGEN",
+            23
+          ],
+          [
+            "BUGEN",
+            24
+          ],
+          [
+            "BUGEN",
+            25
+          ],
+          [
+            "BUGEN",
+            26
+          ],
+          [
+            "BUGEN",
+            27
+          ],
+          [
+            "BUGEN",
+            28
+          ],
+          [
+            "BUGEN",
+            29
+          ],
+          [
+            "BUGEN",
+            30
+          ],
+          [
+            "BUGEN",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「그렇게 서두를 것 없네.\n 그 물건이 어디 가진 않아.\n 동료도 데려오게나」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「그렇게 서두를 것 없네.\n 그 물건이 어디 가진 않아.\n 동료도 데려오게나」",
+      "2": "부겐하겐\n「그렇게 서두를 것 없네.\n 그 물건이 어디 가진 않아.\n 동료도 데려오게나」",
+      "3": "부겐하겐\n「그렇게 서두를 것 없네.\n 그 물건이 어디 가진 않아.\n 동료도 데려오게나」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 24 53 1B E4 54 49 0D E4 1F E4 30 AA 3E E7 3F 24 E4 FB 10 19 6C E4 09 FA 97 E4 13 9D E4 7C 7A 3E E7 3F FA 74 FA B1 45 E4 44 70 83 1B 28 DE",
+      "2": "69 FC BF A5 FC BF E7 DD 24 53 1B E4 54 49 0D E4 1F E4 30 AA 3E E7 3F 24 E4 FB 10 19 6C E4 09 FA 97 E4 13 9D E4 7C 7A 3E E7 3F FA 74 FA B1 45 E4 44 70 83 1B 28 DE",
+      "3": "69 FC BF A5 FC BF E7 DD 24 53 1B E4 54 49 0D E4 1F E4 30 AA 3E E7 3F 24 E4 FB 10 19 6C E4 09 FA 97 E4 13 9D E4 7C 7A 3E E7 3F FA 74 FA B1 45 E4 44 70 83 1B 28 DE"
+    },
+    "text": "부겐하겐\n「그렇게 서두르지 않아도\n 그 물건이 어디 도망가지는 않네.\n 동료들도 불러 오게나」",
+    "reason": "도망가는 물건이 아니라는 익살과 동료를 데려오라는 권유. 원래 첫 행의 미완 연결과 둘째 마침표를 보존.",
+    "checks": [
+      "아레의 정체를 천문 장치 이름으로 미리 풀지 않음. 한국어 내 그것이라는 부자연스러운 소유 구문은 그 물건으로 받음.",
+      "기본 이름 기준 글꼴 추정 186px / 현행 창 173px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 31,
+    "japanese": "ブーゲンハーゲン\n「お〜い、こっちじゃ。\n とびらのカギは開いとるから\n 入ってくるがいい」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 71 D1 6D 3D 53 9D 61 17 9F 3E E7 3F 67 03 87 7B 4A 0C 41 FB 79 6D 67 8B 4B 87 E7 3F FB 0A 9D 65 4F 8B 0B 6D 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x18d6",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "DOOR",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「어이, 이쪽일세.\n 문을 열어 두었으니\n 들어오게나」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「어이, 이쪽일세.\n 문을 열어 두었으니\n 들어오게나」",
+      "2": "부겐하겐\n「어이, 이쪽일세.\n 문을 열어 두었으니\n 들어오게나」",
+      "3": "부겐하겐\n「어이, 이쪽일세.\n 문을 열어 두었으니\n 들어오게나」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 09 6C 3D E4 6C FC 12 90 72 3E E7 3F 60 8B E4 FB 9C 09 E4 49 81 0B 32 E7 3F 4B 09 83 1B 28 DE",
+      "2": "69 FC BF A5 FC BF E7 DD 09 6C 3D E4 6C FC 12 90 72 3E E7 3F 60 8B E4 FB 9C 09 E4 49 81 0B 32 E7 3F 4B 09 83 1B 28 DE",
+      "3": "69 FC BF A5 FC BF E7 DD 09 6C 3D E4 6C FC 12 90 72 3E E7 3F 60 8B E4 FB 9C 09 E4 49 81 0B 32 E7 3F 4B 09 83 1B 28 DE"
+    },
+    "text": "부겐하겐\n「어〜이, 이쪽일세.\n 문은 열어 두었으니\n 들어오게나」",
+    "reason": "부르는 소리의 물결과 공손한 노인의 권유. 열쇠가 풀려 있다는 원뜻이며 장치 기능을 덧붙이지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 32,
+    "japanese": "長老ハーゴ\n「ブーゲンハーゲン様のこと\n どうかよろしく。\n あまりムリはさせないように」{NEW}\n「『ホーホーホウ』なんて\n フワフワしてても、ナナキのように\n 若くはないからして……」{NEW}\n「おっと。そんなコト言ってると\n 怒られるかの。\n ワシも似たようなもんだしの。\n ホッホッホ」",
+    "japanese_hex": "FB C5 FD 48 40 D0 12 E7 DD 04 D0 10 98 40 D0 10 98 FB 22 7B 53 67 E7 3F 27 69 4B 95 8F 57 4F 3E E7 3F 6B 7D 89 80 88 41 55 5B 73 6D 95 69 75 DE E8 DD B0 48 D0 48 D0 48 68 B1 73 99 65 E7 3F 44 96 44 96 57 65 65 85 3D 72 72 4C 7B 95 69 75 E7 3F FD 0A 4F 41 73 6D 4B 87 57 65 D2 D2 DE E8 DD 71 9D 67 3E 5D 99 73 52 66 FC 58 9D 65 8B 67 E7 3F FA 0A 87 8D 8B 4B 7B 3E E7 3F 96 56 85 FA 85 5F 95 69 73 85 99 1F 57 7B 3E E7 3F 48 9C 48 9C 48 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1a01",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "CHORO",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "장로 하고\n「부겐하겐 님을\n 부디 잘 부탁하네.\n 무리하지 않게 해 주게」{NEW}\n「『껄껄껄』 웃고\n 둥실둥실 떠다니셔도\n 나나키처럼 젊진 않아……」{NEW}\n「이런, 이런 말을 하면\n 혼이 나겠지.\n 나도 비슷한 처지지만.\n 허허허」",
+    "current_by_disc": {
+      "1": "장로 하고\n「부겐하겐 님을\n 부디 잘 부탁하네.\n 무리하지 않게 해 주게」{NEW}\n「『껄껄껄』 웃고\n 둥실둥실 떠다니셔도\n 나나키처럼 젊진 않아……」{NEW}\n「이런, 이런 말을 하면\n 혼이 나겠지.\n 나도 비슷한 처지지만.\n 허허허」",
+      "2": "장로 하고\n「부겐하겐 님을\n 부디 잘 부탁하네.\n 무리하지 않게 해 주게」{NEW}\n「『껄껄껄』 웃고\n 둥실둥실 떠다니셔도\n 나나키처럼 젊진 않아……」{NEW}\n「이런, 이런 말을 하면\n 혼이 나겠지.\n 나도 비슷한 처지지만.\n 허허허」",
+      "3": "장로 하고\n「부겐하겐 님을\n 부디 잘 부탁하네.\n 무리하지 않게 해 주게」{NEW}\n「『껄껄껄』 웃고\n 둥실둥실 떠다니셔도\n 나나키처럼 젊진 않아……」{NEW}\n「이런, 이런 말을 하면\n 혼이 나겠지.\n 나도 비슷한 처지지만.\n 허허허」"
+    },
+    "current_hex_by_disc": {
+      "1": "93 8E E4 A5 1E E7 DD 69 FC BF A5 FC BF E4 FA 63 8B E7 3F 69 FA 97 E4 FB C9 E4 69 FC 56 A5 AA 3E E7 3F 80 88 A5 9B E4 7C 1B E4 01 E4 9A 1B DE E8 DD FE CD FE 86 FE 86 FE 86 FE CB E4 FB B5 1E E7 3F FA 7A 78 FA 7A 78 E4 FA 88 79 32 FB 57 45 E7 3F 28 28 FC 53 FC 20 FB 3F E4 FD 8A 9D E4 7C 7A D2 D2 DE E8 DD 6C 51 3D E4 6C 51 E4 26 8B E4 A5 59 E7 3F C1 6C E4 28 1D 9B 3E E7 3F 28 45 E4 43 FD 72 A6 E4 FC 20 9B 9B 5C 3E E7 3F FE CF FE CF FE CF DE",
+      "2": "93 8E E4 A5 1E E7 DD 69 FC BF A5 FC BF E4 FA 63 8B E7 3F 69 FA 97 E4 FB C9 E4 69 FC 56 A5 AA 3E E7 3F 80 88 A5 9B E4 7C 1B E4 01 E4 9A 1B DE E8 DD FE CD FE 86 FE 86 FE 86 FE CB E4 FB B5 1E E7 3F FA 7A 78 FA 7A 78 E4 FA 88 79 32 FB 57 45 E7 3F 28 28 FC 53 FC 20 FB 3F 3F FD 8A 9D E4 7C 7A D2 D2 DE E8 DD 6C 51 3D E4 6C 51 E4 26 8B E4 A5 59 E7 3F C1 6C E4 28 1D 9B 3E E7 3F 28 45 E4 43 FD 72 A6 E4 FC 20 9B 9B 5C 3E E7 3F FE D0 FE D0 FE D0 DE",
+      "3": "93 8E E4 A5 1E E7 DD 69 FC BF A5 FC BF E4 FA 63 8B E7 3F 69 FA 97 E4 FB C9 E4 69 FC 56 A5 AA 3E E7 3F 80 88 A5 9B E4 7C 1B E4 01 E4 9A 1B DE E8 DD FE CD FE 86 FE 86 FE 86 FE CB E4 FB B5 1E E7 3F FA 7A 78 FA 7A 78 E4 FA 88 79 32 FB 57 45 E7 3F 28 28 FC 53 FC 20 FB 3F 3F FD 8A 9D E4 7C 7A D2 D2 DE E8 DD 6C 51 3D E4 6C 51 E4 26 8B E4 A5 59 E7 3F C1 6C E4 28 1D 9B 3E E7 3F 28 45 E4 43 FD 72 A6 E4 FC 20 9B 9B 5C 3E E7 3F FE D0 FE D0 FE D0 DE"
+    },
+    "text": "장로 하고\n「부겐하겐 님을\n 부디 잘 부탁하네.\n 너무 무리하시게 하지 말아 주게」{NEW}\n「『껄껄껄』하시며\n 둥실둥실 떠다니셔도, 나나키처럼\n 젊으신 건 아니니까 말이야……」{NEW}\n「이런. 그런 말을 하면\n 혼이 날지도 모르겠군.\n 나도 비슷한 처지니 말이야.\n 허허허」",
+    "reason": "웃음과 가벼운 몸놀림 뒤의 노쇠함을 걱정하는 하고. 부겐하겐의 껄껄껄과 자기 허허허를 구별하고 원래 직접 인용·쉼표·마침표를 살림.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 188px / 현행 창 186px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 33,
+    "japanese": "{RED XIII}\n「じっちゃん!!」",
+    "japanese_hex": "EE E7 DD 17 9D 61 9F 99 AE AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ffc",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            11
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x10a7",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            16
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b2d",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            9
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「할아버지!!」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「할아버지!!」",
+      "2": "{RED XIII}\n「할아버지!!」",
+      "3": "{RED XIII}\n「할아버지!!」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 04 7A 40 9B AE AE DE",
+      "2": "EE E7 DD 04 7A 40 9B AE AE DE",
+      "3": "EE E7 DD 04 7A 40 9B AE AE DE"
+    },
+    "text": "{RED XIII}\n「할아버지!!」",
+    "reason": "나나키의 다급한 호명과 두 느낌표 유지. 실제 원본 호출3곳을 한 문구로 보존.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 34,
+    "japanese": "ブーゲンハーゲン\n「なんだ……ナナキか。\n まだこんなところに……\n いる……のか?」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 73 99 1F D2 D2 72 72 4C 4B 3E E7 3F 7D 1F 53 99 73 67 53 8F 75 D2 D2 E7 3F 6D 8B D2 D2 7B 4B AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1a72",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            4
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b40",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            10
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「뭐냐…… 나나키냐?\n 아직도 여기……\n 있는 게냐?」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「뭐냐…… 나나키냐?\n 아직도 여기……\n 있는 게냐?」",
+      "2": "부겐하겐\n「뭐냐…… 나나키냐?\n 아직도 여기……\n 있는 게냐?」",
+      "3": "부겐하겐\n「뭐냐…… 나나키냐?\n 아직도 여기……\n 있는 게냐?」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 61 FB 3A D2 D2 E4 28 28 FC 53 FB 3A AF E7 3F 7A 9C 45 E4 82 71 D2 D2 E7 3F 91 31 E4 1B FB 3A AF DE",
+      "2": "69 FC BF A5 FC BF E7 DD 61 FB 3A D2 D2 E4 28 28 FC 53 FB 3A AF E7 3F 7A 9C 45 E4 82 71 D2 D2 E7 3F 91 31 E4 1B FB 3A AF DE",
+      "3": "69 FC BF A5 FC BF E7 DD 61 FB 3A D2 D2 E4 28 28 FC 53 FB 3A AF E7 3F 7A 9C 45 E4 82 71 D2 D2 E7 3F 91 31 E4 1B FB 3A AF DE"
+    },
+    "text": "부겐하겐\n「뭐냐……나나키로구나.\n 아직도 여기에……\n 있는……게냐?」",
+    "reason": "한 번에 문장을 마치지 못하는 쇠약한 호흡. 현행에서 바뀐 첫 마침표·두 중간 말줄임을 원래 형식으로 복원.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 140px / 현행 창 146px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 35,
+    "japanese": "{RED XIII}\n「じっちゃんをこのままに\n してなんか行けないよ……!」{NEW}\n「この谷を、コスモキャニオンの\n みんなを守るのがオイラの……\n セトの息子の使命だ!」",
+    "japanese_hex": "EE E7 DD 17 9D 61 9F 99 9B 53 7B 7D 7D 75 E7 3F 57 65 73 99 4B FA 7E 51 73 6D 95 D2 D2 AE DE E8 DD 53 7B FD 7B 9B 3D 52 58 84 4C 9E 74 70 98 7B E7 3F 7F 99 73 9B FA 40 8B 7B 0B 70 6C 86 7B D2 D2 E7 3F 5A 66 7B FA 25 FB 0D 7B FA 21 FA 42 1F AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x100f",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            12
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x10ba",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            17
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「할아버지를 이대로 두고\n 갈 수는 없어……!」{NEW}\n「이 협곡과 코스모 캐니언의\n 모두를 지키는 게 나의……\n 세토의 아들인 내 사명이야!」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「할아버지를 이대로 두고\n 갈 수는 없어……!」{NEW}\n「이 협곡과 코스모 캐니언의\n 모두를 지키는 게 나의……\n 세토의 아들인 내 사명이야!」",
+      "2": "{RED XIII}\n「할아버지를 이대로 두고\n 갈 수는 없어……!」{NEW}\n「이 협곡과 코스모 캐니언의\n 모두를 지키는 게 나의……\n 세토의 아들인 내 사명이야!」",
+      "3": "{RED XIII}\n「할아버지를 이대로 두고\n 갈 수는 없어……!」{NEW}\n「이 협곡과 코스모 캐니언의\n 모두를 지키는 게 나의……\n 세토의 아들인 내 사명이야!」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 04 7A 40 9B 0D E4 6C 42 8E E4 49 1E E7 3F 16 E4 BB 31 E4 30 09 D2 D2 AE DE E8 DD 6C E4 FE CA FA 18 20 E4 9F 58 5E E4 FC 41 32 FB 90 7B E7 3F 5E 49 0D E4 9B FC 53 31 E4 1B E4 28 7B D2 D2 E7 3F 72 0F 7B E4 7A 4B 8F E4 6F E4 6D FB 08 6C 7F AE DE",
+      "2": "EE E7 DD 04 7A 40 9B 0D E4 6C 42 8E E4 49 1E E7 3F 16 E4 BB 31 E4 30 09 D2 D2 AE DE E8 DD 6C E4 FE CA FA 18 20 E4 9F 58 5E E4 FC 41 32 FB 90 7B E7 3F 5E 49 0D E4 9B FC 53 31 E4 1B E4 28 7B D2 D2 E7 3F 72 0F 7B E4 7A 4B 8F E4 6F E4 6D FB 08 6C 7F AE DE",
+      "3": "EE E7 DD 04 7A 40 9B 0D E4 6C 42 8E E4 49 1E E7 3F 16 E4 BB 31 E4 30 09 D2 D2 AE DE E8 DD 6C E4 FE CA FA 18 20 E4 9F 58 5E E4 FC 41 32 FB 90 7B E7 3F 5E 49 0D E4 9B FC 53 31 E4 1B E4 28 7B D2 D2 E7 3F 72 0F 7B E4 7A 4B 8F E4 6F E4 6D FB 08 6C 7F AE DE"
+    },
+    "text": "{RED XIII}\n「할아버지를 이대로 두고\n 갈 수는 없어……!」{NEW}\n「이 골짜기를, 코스모 캐니언의\n 모두를 지키는 게 내……\n 세토의 아들인 내 사명이야!」",
+    "reason": "할아버지를 떠날 수 없다는 나나키가 아들의 사명을 다시 내세우는 장면. 세토를 안 뒤에도 남은 책임의 고민을 살리고 어른인 척하는 나의 문체로 되돌리지 않음.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 174px / 현행 창 185px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "EE",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 36,
+    "japanese": "ブーゲンハーゲン\n「……聞くのじゃ、ナナキ。\n もうおまえにもわかっておるじゃろう」{NEW}\n「おまえに使命というものが\n あるとすれば、それはこの谷を\n 守ることでは……ない」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD D2 D2 FC 86 4F 7B 17 9F 3D 72 72 4C 3E E7 3F 85 69 71 7D 6F 75 85 97 4B 9D 65 71 8B 17 9F 8F 69 DE E8 DD 71 7D 6F 75 FA 21 FA 42 67 6D 69 85 7B 0B E7 3F 6B 8B 67 59 8D 01 3D 5D 8D 41 53 7B FD 7B 9B E7 3F FA 40 8B 53 67 25 41 D2 D2 73 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1a8a",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b5a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            11
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「……들어 보거라, 나나키.\n 이제 너도 알지 않느냐」{NEW}\n「네게 사명이 있다면\n 그건 이 협곡을 지키는 일이\n ……아니란다」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「……들어 보거라, 나나키.\n 이제 너도 알지 않느냐」{NEW}\n「네게 사명이 있다면\n 그건 이 협곡을 지키는 일이\n ……아니란다」",
+      "2": "부겐하겐\n「……들어 보거라, 나나키.\n 이제 너도 알지 않느냐」{NEW}\n「네게 사명이 있다면\n 그건 이 협곡을 지키는 일이\n ……아니란다」",
+      "3": "부겐하겐\n「……들어 보거라, 나나키.\n 이제 너도 알지 않느냐」{NEW}\n「네게 사명이 있다면\n 그건 이 협곡을 지키는 일이\n ……아니란다」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD D2 D2 4B 09 E4 67 18 A8 3D E4 28 28 FC 53 3E E7 3F 6C 56 E4 2D 45 E4 FE D1 9B E4 7C FA 5D FB 3A DE E8 DD AA 1B E4 6D FB 08 6C E4 91 79 59 E7 3F 24 19 E4 6C E4 FE CA FA 18 8B E4 9B FC 53 31 E4 90 6C E7 3F D2 D2 7A 32 C2 79 DE",
+      "2": "69 FC BF A5 FC BF E7 DD D2 D2 4B 09 E4 67 18 A8 3D E4 28 28 FC 53 3E E7 3F 6C 56 E4 2D 45 E4 E1 9B E4 7C FA 5D FB 3A DE E8 DD AA 1B E4 6D FB 08 6C E4 91 79 59 E7 3F 24 19 E4 6C E4 FE CA FA 18 8B E4 9B FC 53 31 E4 90 6C E7 3F D2 D2 7A 32 C2 79 DE",
+      "3": "69 FC BF A5 FC BF E7 DD D2 D2 4B 09 E4 67 18 A8 3D E4 28 28 FC 53 3E E7 3F 6C 56 E4 2D 45 E4 E1 9B E4 7C FA 5D FB 3A DE E8 DD AA 1B E4 6D FB 08 6C E4 91 79 59 E7 3F 24 19 E4 6C E4 FE CA FA 18 8B E4 9B FC 53 31 E4 90 6C E7 3F D2 D2 7A 32 C2 79 DE"
+    },
+    "text": "부겐하겐\n「……듣거라, 나나키.\n 이제 너도 알고 있지 않느냐」{NEW}\n「네게 사명이라는 게\n 있다면, 그건 이 골짜기를\n 지키는 일이……아니란다」",
+    "reason": "Rebirth $C2910_MAIN_7700_1600_00_bgh의 듣거라, 나나키라는 어휘를 참고. 원작의 사명이 있다면이라는 조건과 마지막 아니다의 늦은 도착을 유지.",
+    "checks": [
+      "리버스의 장면은 세토 직후, 이 원작 문구는 후반 재방문. 말이 닮아도 전체 사건·대사 exact라고 하지 않음."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_7700_1600_00_bgh",
+        "jp_actor": "ブーゲンハーゲン",
+        "kr_actor": "부겐하겐",
+        "jp_text": "聞くのじゃ　ナナキ",
+        "kr_text": "듣거라, 나나키"
+      }
+    ],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 37,
+    "japanese": "ブーゲンハーゲン\n「枯れてゆく山の木々を見ること。\n うまれくるチョコボのうぶごえを\n 聞くこと」{NEW}\n「人間の一生などよりも\n はるかに長い時の流れを\n みつめつづけること」{NEW}\n「それはこの谷に残っているより\n ずっと多くのことを\n おまえに教えるじゃろう……」{NEW}\n「そして、おまえの見たものはやがて\n ライフストリームの一部となり\n うけつがれていくんじゃ」{NEW}\n「わしらのこどもたちに……\n おまえのこどもたちに……」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD FC 90 8D 65 93 4F FA 56 7B FC 6E FB 74 9B FB CF 8B 53 67 3E E7 3F 69 7D 8D 4F 8B 60 A2 52 08 7B 69 05 13 6F 9B E7 3F FC 86 4F 53 67 DE E8 DD FB 91 FB 1D 7B FA 5D FA 15 73 27 95 89 85 E7 3F 41 8B 4B 75 FB C5 6D FA AB 7B FC A5 8D 9B E7 3F 7F 63 83 63 23 51 8B 53 67 DE E8 DD 5D 8D 41 53 7B FD 7B 75 FC B0 9D 65 6D 8B 95 89 E7 3F 19 9D 67 FC 27 4F 7B 53 67 9B E7 3F 71 7D 6F 75 FC 76 6F 8B 17 9F 8F 69 D2 D2 DE E8 DD 5D 57 65 3D 71 7D 6F 7B FB CF 5F 85 7B 41 91 0B 65 E7 3F 86 6C 44 58 66 88 D0 80 7B FA 5D FB 18 67 73 89 E7 3F 69 51 63 0B 8D 65 6D 4F 99 17 9F DE E8 DD 97 57 87 7B 53 27 85 5F 61 75 D2 D2 E7 3F 71 7D 6F 7B 53 27 85 5F 61 75 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1a9d",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b6d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            11
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「산에서 시드는 나무를 보고,\n 갓 태어난 초코보의\n 첫 울음소리를 듣는 것」{NEW}\n「사람의 일생보다\n 훨씬 긴 시간의 흐름을\n 지켜보는 것」{NEW}\n「이 협곡에 남아 있는 것보다\n 훨씬 많은 걸\n 네게 가르쳐 줄 게야……」{NEW}\n「네가 본 것은 언젠가\n 라이프 스트림의 일부가 되어\n 이어질 거다」{NEW}\n「우리 아이들에게……\n 네 아이들에게도……」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「산에서 시드는 나무를 보고,\n 갓 태어난 초코보의\n 첫 울음소리를 듣는 것」{NEW}\n「사람의 일생보다\n 훨씬 긴 시간의 흐름을\n 지켜보는 것」{NEW}\n「이 협곡에 남아 있는 것보다\n 훨씬 많은 걸\n 네게 가르쳐 줄 게야……」{NEW}\n「네가 본 것은 언젠가\n 라이프 스트림의 일부가 되어\n 이어질 거다」{NEW}\n「우리 아이들에게……\n 네 아이들에게도……」",
+      "2": "부겐하겐\n「산에서 시드는 나무를 보고,\n 갓 태어난 초코보의\n 첫 울음소리를 듣는 것」{NEW}\n「사람의 일생보다\n 훨씬 긴 시간의 흐름을\n 지켜보는 것」{NEW}\n「이 협곡에 남아 있는 것보다\n 훨씬 많은 걸\n 네게 가르쳐 줄 게야……」{NEW}\n「네가 본 것은 언젠가\n 라이프 스트림의 일부가 되어\n 이어질 거다」{NEW}\n「우리 아이들에게……\n 네 아이들에게도……」",
+      "3": "부겐하겐\n「산에서 시드는 나무를 보고,\n 갓 태어난 초코보의\n 첫 울음소리를 듣는 것」{NEW}\n「사람의 일생보다\n 훨씬 긴 시간의 흐름을\n 지켜보는 것」{NEW}\n「이 협곡에 남아 있는 것보다\n 훨씬 많은 걸\n 네게 가르쳐 줄 게야……」{NEW}\n「네가 본 것은 언젠가\n 라이프 스트림의 일부가 되어\n 이어질 거다」{NEW}\n「우리 아이들에게……\n 네 아이들에게도……」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FB 48 6E 54 E4 B0 02 31 E4 28 80 0D E4 67 1E 3D E7 3F FA 04 E4 FC 5B 09 29 E4 FC 28 9F 67 7B E7 3F FC 24 E4 FB B3 8C 73 88 0D E4 FA 7F 31 E4 1F DE E8 DD 6D A1 7B E4 90 2B 67 79 E7 3F FD C1 FD 7B E4 FA 30 E4 B0 15 7B E4 FC AF FA BA 8B E7 3F 9B FC 4A 67 31 E4 1F DE E8 DD 6C E4 FE CA FA 18 6E E4 2A 7A E4 91 31 E4 1F 67 79 E7 3F FD C1 FD 7B E4 FA C3 8A E4 1A E7 3F AA 1B E4 13 97 FC 27 E4 FB E5 E4 1B 7F D2 D2 DE E8 DD AA 13 E4 FB 31 E4 1F 8A E4 FB 90 FB D6 13 E7 3F A8 6C A4 E4 58 66 FA BE 7B E4 90 69 13 E4 47 09 E7 3F 6C 09 FC 0B E4 18 79 DE E8 DD 68 88 E4 7A 6C 4B 6E 1B D2 D2 E7 3F AA E4 7A 6C 4B 6E 1B 45 D2 D2 DE",
+      "2": "69 FC BF A5 FC BF E7 DD FB 48 6E 54 E4 B0 02 31 E4 28 80 0D E4 67 1E 3D E7 3F FA 04 3F FC 5B 09 29 E4 FC 28 9F 67 7B E7 3F FC 24 E4 FB B3 8C 73 88 0D 3F FA 7F 31 E4 1F DE E8 DD 6D A1 7B E4 90 2B 67 79 E7 3F FD C1 FD 7B E4 FA 30 E4 B0 15 7B E4 FC AF FA BA 8B E7 3F 9B FC 4A 67 31 E4 1F DE E8 DD 6C E4 FE CA FA 18 6E E4 2A 7A E4 91 31 E4 1F 67 79 E7 3F FD C1 FD 7B E4 FA C3 8A E4 1A E7 3F AA 1B E4 13 97 FC 27 E4 FB E5 E4 1B 7F D2 D2 DE E8 DD AA 13 E4 FB 31 E4 1F 8A E4 FB 90 FB D6 13 E7 3F A8 6C A4 E4 58 66 FA BE 7B E4 90 69 13 E4 47 09 E7 3F 6C 09 FC 0B E4 18 79 DE E8 DD 68 88 E4 7A 6C 4B 6E 1B D2 D2 E7 3F AA E4 7A 6C 4B 6E 1B 45 D2 D2 DE",
+      "3": "69 FC BF A5 FC BF E7 DD FB 48 6E 54 E4 B0 02 31 E4 28 80 0D E4 67 1E 3D E7 3F FA 04 3F FC 5B 09 29 E4 FC 28 9F 67 7B E7 3F FC 24 E4 FB B3 8C 73 88 0D 3F FA 7F 31 E4 1F DE E8 DD 6D A1 7B E4 90 2B 67 79 E7 3F FD C1 FD 7B E4 FA 30 E4 B0 15 7B E4 FC AF FA BA 8B E7 3F 9B FC 4A 67 31 E4 1F DE E8 DD 6C E4 FE CA FA 18 6E E4 2A 7A E4 91 31 E4 1F 67 79 E7 3F FD C1 FD 7B E4 FA C3 8A E4 1A E7 3F AA 1B E4 13 97 FC 27 E4 FB E5 E4 1B 7F D2 D2 DE E8 DD AA 13 E4 FB 31 E4 1F 8A E4 FB 90 FB D6 13 E7 3F A8 6C A4 E4 58 66 FA BE 7B E4 90 69 13 E4 47 09 E7 3F 6C 09 FC 0B E4 18 79 DE E8 DD 68 88 E4 7A 6C 4B 6E 1B D2 D2 E7 3F AA E4 7A 6C 4B 6E 1B 45 D2 D2 DE"
+    },
+    "text": "부겐하겐\n「산에서 시들어 가는 나무들을 보는 것.\n 새로 태어나는 초코보의 첫 울음을\n 듣는 것」{NEW}\n「인간의 한평생보다도\n 훨씬 긴 시간의 흐름을\n 계속 지켜보는 것」{NEW}\n「그건 이 골짜기에 남아 있는 것보다\n 훨씬 더 많은 것들을\n 네게 가르쳐 줄 게야……」{NEW}\n「그리고, 네가 본 것들은 언젠가\n 라이프 스트림의 일부가 되어\n 이어져 내려가는 거란다」{NEW}\n「우리 아이들에게……\n 네 아이들에게……」",
+    "reason": "나무의 쇠락과 초코보의 탄생·장수하는 관찰자의 삶·배움의 전승을 차례로 이어 줌. 시간의 길이와 지켜봄의 지속을 덜어 내지 않고 원작의 명사형 나열·평행을 유지.",
+    "checks": [
+      "やがて를 곧으로 옮겨 장수하는 나나키의 시간을 짧게 만들지 않음. 근거 없이 아이들의 존재·이름·짝을 확정하지 않음.",
+      "기본 이름 기준 글꼴 추정 220px / 현행 창 202px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 38,
+    "japanese": "「だから、ナナキよ……\n {CLOUD}と行け……\n その目で……耳で……」",
+    "japanese_hex": "DD 1F 4B 87 3D 72 72 4C 95 D2 D2 E7 3F EA 67 FA 7E 51 D2 D2 E7 3F 5D 7B FA C2 25 D2 D2 FD C1 25 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1ab0",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b80",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            11
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「그러니 나나키야……\n {CLOUD}와 가거라……\n 네 눈으로…… 귀로……」",
+    "current_by_disc": {
+      "1": "「그러니 나나키야……\n {CLOUD}와 가거라……\n 네 눈으로…… 귀로……」",
+      "2": "「그러니 나나키야……\n {CLOUD}와 가거라……\n 네 눈으로…… 귀로……」",
+      "3": "「그러니 나나키야……\n {CLOUD}와 가거라……\n 네 눈으로…… 귀로……」"
+    },
+    "current_hex_by_disc": {
+      "1": "DD 24 50 32 E4 28 28 FC 53 7F D2 D2 E7 E4 EA 84 E4 13 18 A8 D2 D2 E7 3F AA E4 FA 59 0B 8E D2 D2 E4 FA 29 8E D2 D2 DE",
+      "2": "DD 24 50 32 E4 28 28 FC 53 7F D2 D2 E7 3F EA 84 E4 13 18 A8 D2 D2 E7 3F AA E4 FA 59 0B 8E D2 D2 E4 FA 29 8E D2 D2 DE",
+      "3": "DD 24 50 32 E4 28 28 FC 53 7F D2 D2 E7 3F EA 84 E4 13 18 A8 D2 D2 E7 3F AA E4 FA 59 0B 8E D2 D2 E4 FA 29 8E D2 D2 DE"
+    },
+    "text": "「그러니, 나나키야……\n {CLOUD}와 가거라……\n 네 눈으로…… 귀로……」",
+    "reason": "끝내지 않은 눈·귀의 병렬과 말줄임을 보존. 보고 들으라는 동사를 덧붙여 원문을 대신 완성하지 않음.",
+    "checks": [
+      "표시 화자명이 없는 원문에 부겐하겐 이름표를 새로 붙이지 않음. 실제 BUGEN2/5·11 호출로 화자 근거 기록."
+    ],
+    "controls": [
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 39,
+    "japanese": "「ホーホー……」",
+    "japanese_hex": "DD 48 D0 48 D0 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1bcf",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            12
+          ],
+          [
+            "BUGEN2",
+            13
+          ],
+          [
+            "BUGEN2",
+            14
+          ],
+          [
+            "BUGEN2",
+            15
+          ],
+          [
+            "BUGEN2",
+            16
+          ],
+          [
+            "BUGEN2",
+            17
+          ],
+          [
+            "BUGEN2",
+            18
+          ],
+          [
+            "BUGEN2",
+            19
+          ],
+          [
+            "BUGEN2",
+            20
+          ],
+          [
+            "BUGEN2",
+            21
+          ],
+          [
+            "BUGEN2",
+            22
+          ],
+          [
+            "BUGEN2",
+            23
+          ],
+          [
+            "BUGEN2",
+            24
+          ],
+          [
+            "BUGEN2",
+            25
+          ],
+          [
+            "BUGEN2",
+            26
+          ],
+          [
+            "BUGEN2",
+            27
+          ],
+          [
+            "BUGEN2",
+            28
+          ],
+          [
+            "BUGEN2",
+            29
+          ],
+          [
+            "BUGEN2",
+            30
+          ],
+          [
+            "BUGEN2",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「껄껄……」",
+    "current_by_disc": {
+      "1": "「껄껄……」",
+      "2": "「껄껄……」",
+      "3": "「껄껄……」"
+    },
+    "current_hex_by_disc": {
+      "1": "DD FE 86 FE 86 D2 D2 DE",
+      "2": "DD FE 86 FE 86 D2 D2 DE",
+      "3": "DD FE 86 FE 86 D2 D2 DE"
+    },
+    "text": "「껄껄……」",
+    "reason": "완전한 껄껄껄보다 짧게 끊기는 웃음과 미완을 유지.",
+    "checks": [],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 40,
+    "japanese": "{RED XIII}\n「じっちゃん!?\n じっちゃん!!」",
+    "japanese_hex": "EE E7 DD 17 9D 61 9F 99 AE AF E7 3F 17 9D 61 9F 99 AE AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1020",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            13
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「할아버지!?\n 할아버지!!」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「할아버지!?\n 할아버지!!」",
+      "2": "{RED XIII}\n「할아버지!?\n 할아버지!!」",
+      "3": "{RED XIII}\n「할아버지!?\n 할아버지!!」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 04 7A 40 9B AE AF E7 3F 04 7A 40 9B AE AE DE",
+      "2": "EE E7 DD 04 7A 40 9B AE AF E7 3F 04 7A 40 9B AE AE DE",
+      "3": "EE E7 DD 04 7A 40 9B AE AF E7 3F 04 7A 40 9B AE AE DE"
+    },
+    "text": "{RED XIII}\n「할아버지!?\n 할아버지!!」",
+    "reason": "다급하게 두 번 부르는 나나키의 의도된 반복과 !?/!! 유지.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 41,
+    "japanese": "ブーゲンハーゲン\n「……ああ、そうそう。\n おまえにわたすものがあった」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD D2 D2 6B 6B 3D 5D 69 5D 69 3E E7 3F 71 7D 6F 75 97 5F 59 85 7B 0B 6B 9D 5F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1acb",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「……아, 참.\n 네게 줄 게 있었지」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「……아, 참.\n 네게 줄 게 있었지」",
+      "2": "부겐하겐\n「……아, 참.\n 네게 줄 게 있었지」",
+      "3": "부겐하겐\n「……아, 참.\n 네게 줄 게 있었지」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD D2 D2 7A 3D E4 FC 18 3E E7 3F AA 1B E4 FB E5 E4 1B E4 91 81 9B DE",
+      "2": "69 FC BF A5 FC BF E7 DD D2 D2 7A 3D E4 FC 18 3E E7 3F AA 1B E4 FB E5 E4 1B E4 91 81 9B DE",
+      "3": "69 FC BF A5 FC BF E7 DD D2 D2 7A 3D E4 FC 18 3E E7 3F AA 1B E4 FB E5 E4 1B E4 91 81 9B DE"
+    },
+    "text": "부겐하겐\n「……아, 참.\n 네게 줄 게 있었지」",
+    "reason": "갑자기 선물을 떠올리는 부겐하겐의 현행 구어가 원문과 맞아 유지.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 42,
+    "japanese": "{RED XIII}\n「トトト……\n おどかさないでよ、じっちゃん!」",
+    "japanese_hex": "EE E7 DD 66 66 66 D2 D2 E7 3F 71 27 4B 55 73 6D 25 95 3D 17 9D 61 9F 99 AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1032",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            14
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「에, 에구……\n 놀라게 하지 마, 할아버지!」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「에, 에구……\n 놀라게 하지 마, 할아버지!」",
+      "2": "{RED XIII}\n「에, 에구……\n 놀라게 하지 마, 할아버지!」",
+      "3": "{RED XIII}\n「에, 에구……\n 놀라게 하지 마, 할아버지!」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 6E 3D E4 6E 22 D2 D2 E7 3F FA 54 A8 1B E4 A5 9B E4 5A 3D E4 04 7A 40 9B AE DE",
+      "2": "EE E7 DD 6E 3D E4 6E 22 D2 D2 E7 3F FA 54 A8 1B E4 A5 9B E4 5A 3D E4 04 7A 40 9B AE DE",
+      "3": "EE E7 DD 6E 3D E4 6E 22 D2 D2 E7 3F FA 54 A8 1B E4 A5 9B E4 5A 3D E4 04 7A 40 9B AE DE"
+    },
+    "text": "{RED XIII}\n「어어어……\n 놀라게 하지 마, 할아버지!」",
+    "reason": "트트트라는 발음을 기계적으로 옮기지 않고 순간 놀라 더듬는 세 번의 소리로. 원문에 없는 앞 쉼표는 넣지 않음.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 43,
+    "japanese": "ブーゲンハーゲン\n「なに言うとるんじゃ。\n 自分で勝手におどろいたくせに。\n ホラ、持っていくといい」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 73 75 FC 58 69 67 8B 99 17 9F 3E E7 3F FA 1F FA 81 25 FC 31 FA 72 75 71 27 8F 6D 5F 4F 5B 75 3E E7 3F 48 86 3D FA 70 9D 65 6D 4F 67 6D 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1ae0",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「무슨 소리냐.\n 네가 멋대로 놀라 놓고.\n 자, 받아 가거라」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「무슨 소리냐.\n 네가 멋대로 놀라 놓고.\n 자, 받아 가거라」",
+      "2": "부겐하겐\n「무슨 소리냐.\n 네가 멋대로 놀라 놓고.\n 자, 받아 가거라」",
+      "3": "부겐하겐\n「무슨 소리냐.\n 네가 멋대로 놀라 놓고.\n 자, 받아 가거라」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 80 FB 6D E4 73 88 FB 3A 3E E7 3F AA 13 E4 FD 00 42 8E E4 FA 54 A8 E4 FD 2F 1E 3E E7 3F 92 3D E4 FB 1C 7A E4 13 18 A8 DE",
+      "2": "69 FC BF A5 FC BF E7 DD 80 FB 6D E4 73 88 FB 3A 3E E7 3F AA 13 E4 FD 00 42 8E E4 FA 54 A8 E4 FD 2F 1E 3E E7 3F 92 3D E4 FB 1C 7A E4 13 18 A8 DE",
+      "3": "69 FC BF A5 FC BF E7 DD 80 FB 6D E4 73 88 FB 3A 3E E7 3F AA 13 E4 FD 00 42 8E E4 FA 54 A8 E4 FD 2F 1E 3E E7 3F 92 3D E4 FB 1C 7A E4 13 18 A8 DE"
+    },
+    "text": "부겐하겐\n「무슨 소리냐.\n 네가 멋대로 놀라 놓고.\n 자, 받아 가거라」",
+    "reason": "멋대로 놀라 놓고 무슨 소리냐고 받는 노인의 가벼운 핀잔과 선물 제안 유지.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 44,
+    "japanese": "『リミテッドムーン』を手にいれた!",
+    "japanese_hex": "B0 88 7E 64 9C 26 80 D0 98 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1af2",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            7
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『리미티드 문』을 얻었다!",
+    "current_by_disc": {
+      "1": "『리미티드 문』을 얻었다!",
+      "2": "『리미티드 문』을 얻었다!",
+      "3": "『리미티드 문』을 얻었다!"
+    },
+    "current_hex_by_disc": {
+      "1": "FE CD 88 62 07 02 E4 60 FE CB 8B E4 FB 91 81 79 AE",
+      "2": "FE CD 88 62 07 02 E4 60 FE CB 8B E4 FB 91 81 79 AE",
+      "3": "FE CD 88 62 07 02 E4 60 FE CB 8B E4 FB 91 81 79 AE"
+    },
+    "text": "『리미티드 문』을 손에 넣었다!",
+    "reason": "사용자 지정 手にいれた!→손에 넣었다!를 적용. 원작 괄호·한 느낌표와 현행 무기명 표기는 유지.",
+    "checks": [
+      "리미티드 문 전체의 정식 한국어는 로컬 두 대조표에 없으며 추가 검색도 팬 공략만 확인됨. 공식 출전으로 과장하지 않는 잠정 표기."
+    ],
+    "controls": [],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 45,
+    "japanese": "ブーゲンハーゲン\n「ホーホー……ホウ。\n わしのことは心配するな。\n 星の未来をみつめるのじゃ」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 D2 D2 48 68 3E E7 3F 97 57 7B 53 67 41 FC 11 FC 99 59 8B 73 3E E7 3F FA 3F 7B FC CF FC 87 9B 7F 63 83 8B 7B 17 9F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b09",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            7
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b1c",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            8
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄…….\n 내 걱정은 하지 마라.\n 별의 미래를 지켜보거라」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄…….\n 내 걱정은 하지 마라.\n 별의 미래를 지켜보거라」",
+      "2": "부겐하겐\n「껄껄…….\n 내 걱정은 하지 마라.\n 별의 미래를 지켜보거라」",
+      "3": "부겐하겐\n「껄껄…….\n 내 걱정은 하지 마라.\n 별의 미래를 지켜보거라」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 6F E4 FA 0A 96 8A E4 A5 9B E4 5A A8 3E E7 3F 06 7B E4 62 4F 0D E4 9B FC 4A 67 18 A8 DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 6F E4 FA 0A 96 8A E4 A5 9B E4 5A A8 3E E7 3F 06 7B E4 62 4F 0D E4 9B FC 4A 67 18 A8 DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 6F E4 FA 0A 96 8A E4 A5 9B E4 5A A8 3E E7 3F 06 7B E4 62 4F 0D E4 9B FC 4A 67 18 A8 DE"
+    },
+    "text": "부겐하겐\n「껄껄……껄.\n 내 걱정은 하지 않아도 된다.\n 별의 미래를 지켜보거라」",
+    "reason": "ホーホー……ホウ의 끊겼다 이어지는 웃음을 껄껄……껄로 복원. 자신의 안부보다 별의 앞날을 보라는 말의 온기와 권유를 살림.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 163px / 현행 창 171px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 46,
+    "japanese": "ブーゲンハーゲン\n「ホーホー……ホウ。\n おまえさんたち……か」{NEW}\n「いやなに……ひさしぶりに\n 外に出たんで……少しばかり\n はしゃぎすぎたかの」{NEW}\n「ああ……ナナキには言わんでくれよ。\n あれはすぐ心配するから……の」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 D2 D2 48 68 3E E7 3F 71 7D 6F 55 99 5F 61 D2 D2 4B DE E8 DD 6D 91 73 75 D2 D2 43 55 57 05 89 75 E7 3F FB 9A 75 FA 6F 5F 99 25 D2 D2 FC B2 57 01 4B 89 E7 3F 41 57 9F 0D 59 0D 5F 4B 7B DE E8 DD 6B 6B D2 D2 72 72 4C 75 41 FC 58 97 99 25 4F 8D 95 3E E7 3F 6B 8D 41 59 0F FC 11 FC 99 59 8B 4B 87 D2 D2 7B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1a5e",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            3
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄…….\n 자네들이…… 왔구먼」{NEW}\n「아무것도 아니야…… 오랜만에\n 밖에 나갔더니……\n 너무 들떴나 보네」{NEW}\n「아…… 나나키한텐 말하지 말게.\n 그 애는 금세 걱정하거든……」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄…….\n 자네들이…… 왔구먼」{NEW}\n「아무것도 아니야…… 오랜만에\n 밖에 나갔더니……\n 너무 들떴나 보네」{NEW}\n「아…… 나나키한텐 말하지 말게.\n 그 애는 금세 걱정하거든……」",
+      "2": "부겐하겐\n「껄껄…….\n 자네들이…… 왔구먼」{NEW}\n「아무것도 아니야…… 오랜만에\n 밖에 나갔더니……\n 너무 들떴나 보네」{NEW}\n「아…… 나나키한텐 말하지 말게.\n 그 애는 금세 걱정하거든……」",
+      "3": "부겐하겐\n「껄껄…….\n 자네들이…… 왔구먼」{NEW}\n「아무것도 아니야…… 오랜만에\n 밖에 나갔더니……\n 너무 들떴나 보네」{NEW}\n「아…… 나나키한텐 말하지 말게.\n 그 애는 금세 걱정하거든……」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 92 AA 4B 6C D2 D2 E4 FB AB 22 FA D0 DE E8 DD 7A 80 1F 45 E4 7A 32 7F D2 D2 E4 83 FA 71 5C 6E E7 3F FB 1A 6E E4 28 FA 05 55 32 D2 D2 E7 3F 2D 80 E4 4B FE 8D 28 E4 67 AA DE E8 DD 7A D2 D2 E4 28 28 FC 53 A6 FC 63 E4 26 A5 9B E4 26 1B 3E E7 3F 24 E4 FB 87 31 E4 25 72 E4 FA 0A 96 A5 18 4A D2 D2 DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 92 AA 4B 6C D2 D2 E4 FB AB 22 FA D0 DE E8 DD 7A 80 1F 45 E4 7A 32 7F D2 D2 E4 83 FA 71 5C 6E E7 3F FB 1A 6E E4 28 FA 05 55 32 D2 D2 E7 3F 2D 80 E4 4B FE 8D 28 E4 67 AA DE E8 DD 7A D2 D2 E4 28 28 FC 53 A6 FC 63 E4 26 A5 9B E4 26 1B 3E E7 3F 24 E4 FB 87 31 E4 25 72 E4 FA 0A 96 A5 18 4A D2 D2 DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 92 AA 4B 6C D2 D2 E4 FB AB 22 FA D0 DE E8 DD 7A 80 1F 45 E4 7A 32 7F D2 D2 E4 83 FA 71 5C 6E E7 3F FB 1A 6E E4 28 FA 05 55 32 D2 D2 E7 3F 2D 80 E4 4B FE 8D 28 E4 67 AA DE E8 DD 7A D2 D2 E4 28 28 FC 53 A6 FC 63 E4 26 A5 9B E4 26 1B 3E E7 3F 24 E4 FB 87 31 E4 25 72 E4 FA 0A 96 A5 18 4A D2 D2 DE"
+    },
+    "text": "부겐하겐\n「껄껄……껄.\n 자네들……이구먼」{NEW}\n「아니 뭐……오랜만에\n 밖에 나갔더니……조금\n 지나치게 들떴나 보구먼」{NEW}\n「아아……나나키에게는 말하지 말게.\n 그 애는 금세 걱정하니……말이야」",
+    "reason": "방문객을 알아보고 외출 뒤의 피로를 대수롭지 않게 넘기는 노인. 나나키가 걱정할까 말을 말라는 배려와 마지막 늦은 어미를 보존.",
+    "checks": [
+      "쇠약한 인물의 말을 객관적으로 아무 병도 없다는 진단으로 설명하지 않음.",
+      "기본 이름 기준 글꼴 추정 209px / 현행 창 216px. 조사·공식 문구를 줄이지 않고 폭 검수 보류."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E8",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 47,
+    "japanese": "{RED XIII}\n「…………」",
+    "japanese_hex": "EE E7 DD D2 D2 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x10cd",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "RED",
+            18
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "",
+    "current_by_disc": {
+      "1": "",
+      "2": "{RED XIII}\n「…………」",
+      "3": "{RED XIII}\n「…………」"
+    },
+    "current_hex_by_disc": {
+      "1": "",
+      "2": "EE E7 DD D2 D2 D2 D2 DE",
+      "3": "EE E7 DD D2 D2 D2 D2 DE"
+    },
+    "text": "{RED XIII}\n「…………」",
+    "reason": "걱정하는 나나키의 원래 침묵을 복원. 한글 디스크1은 추출이 비어 있으나2·3과 일본어 원문은 이 침묵을 가짐.",
+    "checks": [
+      "실제 원본 RED/18 0x10cd 호출. 미사용으로 보류하거나 말을 새로 만들어 넣지 않음.",
+      "현재 디스크1과2·3의 문구 차이. 양쪽 전문과 바이트를 JSON·별표에 보존. 원문과 제안은 공통이며 화면은 미확인."
+    ],
+    "controls": [
+      "EE",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 48,
+    "japanese": "ブーゲンハーゲン\n「ホーホー……ホウ。\n ホレ……そんな顔するな。\n わしのことなら、だいじょうぶじゃよ」{NEW}\n「広い世界を見てくるんじゃ……\n もしかしたらホレ、カワイイ\n ガールフレンドが見つかるかも\n しれんしの?」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 48 D0 48 D0 D2 D2 48 68 3E E7 3F 48 8C D2 D2 5D 99 73 FC D0 59 8B 73 3E E7 3F 97 57 7B 53 67 73 87 3D 1F 6D 17 A3 69 05 17 9F 95 DE E8 DD FD 6D 6D FA 58 FC 7A 9B FB CF 65 4F 8B 99 17 9F D2 D2 E7 3F 85 57 4B 57 5F 87 48 8C 3D 4A 96 6C 6C E7 3F 0A D0 8A 44 8C 98 26 0B FB CF 63 4B 8B 4B 85 E7 3F 57 8D 99 57 7B AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1b99",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            12
+          ],
+          [
+            "BUGEN2",
+            13
+          ],
+          [
+            "BUGEN2",
+            14
+          ],
+          [
+            "BUGEN2",
+            15
+          ],
+          [
+            "BUGEN2",
+            16
+          ],
+          [
+            "BUGEN2",
+            17
+          ],
+          [
+            "BUGEN2",
+            18
+          ],
+          [
+            "BUGEN2",
+            19
+          ],
+          [
+            "BUGEN2",
+            20
+          ],
+          [
+            "BUGEN2",
+            21
+          ],
+          [
+            "BUGEN2",
+            22
+          ],
+          [
+            "BUGEN2",
+            23
+          ],
+          [
+            "BUGEN2",
+            24
+          ],
+          [
+            "BUGEN2",
+            25
+          ],
+          [
+            "BUGEN2",
+            26
+          ],
+          [
+            "BUGEN2",
+            27
+          ],
+          [
+            "BUGEN2",
+            28
+          ],
+          [
+            "BUGEN2",
+            29
+          ],
+          [
+            "BUGEN2",
+            30
+          ],
+          [
+            "BUGEN2",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「껄껄…….\n 자…… 그런 얼굴은 하지 마라.\n 난 괜찮으니」{NEW}\n「넓은 세상을 보고 오거라……\n 혹시 아느냐, 어여쁜\n 여자 친구를 만나게 될지\n 말이야」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「껄껄…….\n 자…… 그런 얼굴은 하지 마라.\n 난 괜찮으니」{NEW}\n「넓은 세상을 보고 오거라……\n 혹시 아느냐, 어여쁜\n 여자 친구를 만나게 될지\n 말이야」",
+      "2": "부겐하겐\n「껄껄…….\n 자…… 그런 얼굴은 하지 마라.\n 난 괜찮으니」{NEW}\n「넓은 세상을 보고 오거라……\n 혹시 아느냐, 어여쁜\n 여자 친구를 만나게 될지\n 말이야」",
+      "3": "부겐하겐\n「껄껄…….\n 자…… 그런 얼굴은 하지 마라.\n 난 괜찮으니」{NEW}\n「넓은 세상을 보고 오거라……\n 혹시 아느냐, 어여쁜\n 여자 친구를 만나게 될지\n 말이야」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 92 D2 D2 E4 24 51 E4 FB 92 FA 26 8A E4 A5 9B E4 5A A8 3E E7 3F 29 E4 FA 21 FD 0E 0B 32 DE E8 DD FD 2A 8A E4 72 0A 8B E4 67 1E E4 83 18 A8 D2 D2 E7 3F FC 9F B0 E4 7A FA 5D FB 3A 3D E4 09 82 FA 00 E7 3F 82 92 E4 FC 39 22 0D E4 5C 28 1B E4 FA 77 9B E7 3F 26 6C 7F DE",
+      "2": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 92 D2 D2 E4 24 51 E4 FB 92 FA 26 8A E4 A5 9B E4 5A A8 3E E7 3F 29 E4 FA 21 FD 0E 0B 32 DE E8 DD FD 2A 8A E4 72 0A 8B E4 67 1E E4 83 18 A8 D2 D2 E7 3F FC 9F B0 E4 7A FA 5D FB 3A 3D E4 09 82 FA 00 E7 3F 82 92 E4 FC 39 22 0D E4 5C 28 1B E4 FA 77 9B E7 3F 26 6C 7F DE",
+      "3": "69 FC BF A5 FC BF E7 DD FE 86 FE 86 D2 D2 3E E7 3F 92 D2 D2 E4 24 51 E4 FB 92 FA 26 8A E4 A5 9B E4 5A A8 3E E7 3F 29 E4 FA 21 FD 0E 0B 32 DE E8 DD FD 2A 8A E4 72 0A 8B E4 67 1E E4 83 18 A8 D2 D2 E7 3F FC 9F B0 E4 7A FA 5D FB 3A 3D E4 09 82 FA 00 E7 3F 82 92 E4 FC 39 22 0D E4 5C 28 1B E4 FA 77 9B E7 3F 26 6C 7F DE"
+    },
+    "text": "부겐하겐\n「껄껄……껄.\n 자……그런 얼굴을 하지 말거라.\n 나야, 괜찮단다」{NEW}\n「넓은 세상을 보고 오거라……\n 어쩌면 말이지, 귀여운\n 여자 친구를 만나게 될지도\n 모르잖느냐?」",
+    "reason": "걱정하는 나나키를 안심시키며 가볍게 짝 이야기를 하는 할아버지. 쉼표·미완의 웃음·가능성을 살리고 특정 상대가 있다고 미리 정하지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 49,
+    "japanese": "ブーゲンハーゲン\n「そうそう……これを持っていくといい。\n 今のおまえならよく……似合うじゃろ」",
+    "japanese_hex": "04 D0 10 98 40 D0 10 98 E7 DD 5D 69 5D 69 D2 D2 53 8D 9B FA 70 9D 65 6D 4F 67 6D 6D 3E E7 3F FB 92 7B 71 7D 6F 73 87 95 4F D2 D2 FA 85 FA 4E 69 17 9F 8F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1bb9",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            12
+          ],
+          [
+            "BUGEN2",
+            13
+          ],
+          [
+            "BUGEN2",
+            14
+          ],
+          [
+            "BUGEN2",
+            15
+          ],
+          [
+            "BUGEN2",
+            16
+          ],
+          [
+            "BUGEN2",
+            17
+          ],
+          [
+            "BUGEN2",
+            18
+          ],
+          [
+            "BUGEN2",
+            19
+          ],
+          [
+            "BUGEN2",
+            20
+          ],
+          [
+            "BUGEN2",
+            21
+          ],
+          [
+            "BUGEN2",
+            22
+          ],
+          [
+            "BUGEN2",
+            23
+          ],
+          [
+            "BUGEN2",
+            24
+          ],
+          [
+            "BUGEN2",
+            25
+          ],
+          [
+            "BUGEN2",
+            26
+          ],
+          [
+            "BUGEN2",
+            27
+          ],
+          [
+            "BUGEN2",
+            28
+          ],
+          [
+            "BUGEN2",
+            29
+          ],
+          [
+            "BUGEN2",
+            30
+          ],
+          [
+            "BUGEN2",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "부겐하겐\n「그래…… 이걸 가져가거라.\n 지금의 너라면…… 어울릴 게야」",
+    "current_by_disc": {
+      "1": "부겐하겐\n「그래…… 이걸 가져가거라.\n 지금의 너라면…… 어울릴 게야」",
+      "2": "부겐하겐\n「그래…… 이걸 가져가거라.\n 지금의 너라면…… 어울릴 게야」",
+      "3": "부겐하겐\n「그래…… 이걸 가져가거라.\n 지금의 너라면…… 어울릴 게야」"
+    },
+    "current_hex_by_disc": {
+      "1": "69 FC BF A5 FC BF E7 DD 24 4F D2 D2 E4 6C 1A E4 13 FB D8 13 18 A8 3E E7 3F 9B 25 7B E4 2D A8 59 D2 D2 E4 09 FB B3 FA BD E4 1B 7F DE",
+      "2": "69 FC BF A5 FC BF E7 DD 24 4F D2 D2 E4 6C 1A E4 13 FB D8 13 18 A8 3E E7 3F 9B 25 7B E4 2D A8 59 D2 D2 E4 09 FB B3 FA BD E4 1B 7F DE",
+      "3": "69 FC BF A5 FC BF E7 DD 24 4F D2 D2 E4 6C 1A E4 13 FB D8 13 18 A8 3E E7 3F 9B 25 7B E4 2D A8 59 D2 D2 E4 09 FB B3 FA BD E4 1B 7F DE"
+    },
+    "text": "부겐하겐\n「그래그래……이걸 가져가거라.\n 지금의 너라면 잘……어울릴 게야」",
+    "reason": "성장한 손자에게 선물을 건네는 다정함과 잘 뒤에서 멈추는 호흡을 유지.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "BUGIN2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 50,
+    "japanese": "{RED XIII}\n「じっちゃん……」",
+    "japanese_hex": "EE E7 DD 17 9D 61 9F 99 D2 D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1ba9",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "BUGEN2",
+            12
+          ],
+          [
+            "BUGEN2",
+            13
+          ],
+          [
+            "BUGEN2",
+            14
+          ],
+          [
+            "BUGEN2",
+            15
+          ],
+          [
+            "BUGEN2",
+            16
+          ],
+          [
+            "BUGEN2",
+            17
+          ],
+          [
+            "BUGEN2",
+            18
+          ],
+          [
+            "BUGEN2",
+            19
+          ],
+          [
+            "BUGEN2",
+            20
+          ],
+          [
+            "BUGEN2",
+            21
+          ],
+          [
+            "BUGEN2",
+            22
+          ],
+          [
+            "BUGEN2",
+            23
+          ],
+          [
+            "BUGEN2",
+            24
+          ],
+          [
+            "BUGEN2",
+            25
+          ],
+          [
+            "BUGEN2",
+            26
+          ],
+          [
+            "BUGEN2",
+            27
+          ],
+          [
+            "BUGEN2",
+            28
+          ],
+          [
+            "BUGEN2",
+            29
+          ],
+          [
+            "BUGEN2",
+            30
+          ],
+          [
+            "BUGEN2",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{RED XIII}\n「할아버지……」",
+    "current_by_disc": {
+      "1": "{RED XIII}\n「할아버지……」",
+      "2": "{RED XIII}\n「할아버지……」",
+      "3": "{RED XIII}\n「할아버지……」"
+    },
+    "current_hex_by_disc": {
+      "1": "EE E7 DD 04 7A 40 9B D2 D2 DE",
+      "2": "EE E7 DD 04 7A 40 9B D2 D2 DE",
+      "3": "EE E7 DD 04 7A 40 9B D2 D2 DE"
+    },
+    "text": "{RED XIII}\n「할아버지……」",
+    "reason": "나나키의 짧은 호명과 긴 말줄임 유지.",
+    "checks": [],
+    "controls": [
+      "EE",
+      "E7"
+    ],
+    "ask": [],
+    "official_reference_rows": [],
+    "reading_evidence": "work/cosmo-reading-plan-103.json",
+    "status": "draft",
+    "apply": false
+  }
+]

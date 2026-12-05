@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "kind": "field",
+  "rows": {
+    "010": {
+      "japanese": "「ヒュージマテリアの積みこみは完了!\n 後はエアポートでゆそうきのゲルニカの離陸を\n 見送れば、任務は終わりさ」",
+      "baseline": "「휴지 마테리아 적재 완료!\n 이제 착륙장에서 수송기 게르니카의\n 이륙을 확인하면 임무 끝이야」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 10,
+        "japanese_hex": "DD 42 A0 D0 16 7C 64 88 6A 7B FE CE 7F 53 7F 41 FB D3 FB D4 AE E7 3F FA 88 41 6E 6A 31 D0 66 25 93 5D 69 4D 7B 10 8A 74 4A 7B FB 19 FB 3E 9B E7 3F FB CF FE 82 8D 01 3D FC CC FD 18 41 FB DA 97 89 55 DE",
+        "patched_hex": "DD FC AD E0 D0 5A A3 88 7A 7B E4 65 A5 E4 FB A9 FA B1 AE E7 3F 79 8C 8A E4 FC 14 FD 50 93 6E 54 E4 FC AE FB 5C 71 E4 1B 97 32 A0 7B E7 3F 6C FD 50 8B E4 FB 21 FB B6 A5 59 3D FB C1 80 31 E4 FA 3F 28 31 E4 18 7F DE",
+        "rewrite_runs": [
+          "「휴지 마테리아 적재 완료!",
+          " 이제 착륙장에서 수송기 게르니카의",
+          " 이륙을 확인하면 임무 끝이야」"
+        ]
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "012": {
+      "japanese": "「今、神羅軍は{CYAN}【コレル魔晄炉】{WHITE}と\n {CYAN}【コンドルフォート魔晄炉】{WHITE}の\n ヒュージマテリア回収ミッションにかりだされてんだ」{NEW}\n「ゲルニカもいそがしく飛び回ってるよ!\n ひまなのは、オレひとりぐらいさ!」",
+      "baseline": "「지금 신라군은 {CYAN}【코렐 마황로】{WHITE}와\n {CYAN}【콘도르 포트 마황로】{WHITE}의\n 휴지 마테리아를 회수하러 나갔어」{NEW}\n「게르니카도 바쁘게 날아다녀!\n 한가한 건 나뿐이야!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 12,
+        "japanese_hex": "DD FB 92 3D FA 35 FA 62 FB 43 41 FE D7 D7 52 8C 8A FA 69 FA 2B FB A7 D8 FE D9 67 E7 3F FE D7 D7 52 98 26 8A 44 AC D0 66 FA 69 FA 2B FB A7 D8 FE D9 7B E7 3F 42 A0 D0 16 7C 64 88 6A FA 8E FB 67 7E 9C 56 A2 98 75 4B 89 1F 55 8D 65 99 1F DE E8 DD 10 8A 74 4A 85 6D 5D 0B 57 4F FB 98 03 FA 8E 9D 65 8B 95 AE E7 3F 43 7D 73 7B 41 3D 70 8C 43 67 89 0F 87 6D 55 AE DE",
+        "patched_hex": "DD FC 9B FB CE 3D 77 A8 23 8A E4 FE D7 FD CB 9F FA A1 E4 5A FC A5 8E FD CC FE D9 84 E7 3F FE D7 FD CB FC 4C E5 48 66 E4 5A FC A5 8E FD CC FE D9 7B E7 3F FC AD E0 D0 5A A3 88 7A E4 FC A6 BB E4 62 FB 58 8B E4 BB 2E FA C4 6C 7F DE E8 DD 1B 97 32 A0 45 E4 A7 FD 67 1B E4 FA 42 7A 79 32 1E E4 91 79 22 AE E7 3F A6 13 A6 E4 19 3D 28 E4 C1 92 E4 FD 66 6C 7F AE DE",
+        "rewrite_runs": [
+          "「지금 신라군은 ",
+          "【코렐 마황로】",
+          "와",
+          " ",
+          "【콘도르 포트 마황로】",
+          "의",
+          " 휴지 마테리아를 회수하러 나갔어」",
+          "「게르니카도 바쁘게 날아다녀!",
+          " 한가한 건 나뿐이야!」"
+        ]
+      },
+      "parts": [
+        "",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{CYAN}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "013": {
+      "japanese": "「今、神羅軍は、ここ、ジュノン海底魔晄炉の\n ヒュージマテリア回収ミッション中でさ!\n 無事回収したらこの空港に運びこまれるんだ」{NEW}\n「じゃまにならないうちにはやく立ちさりなよ!」{NEW}\n「えっ……オレ?\n オレもじゃまにならないように\n ここで見物ですよ!」",
+      "baseline": "「신라군이 이곳 주논 해저마황로에서\n 휴지 마테리아를 회수하고 있어!\n 무사히 거두면 이 착륙장으로 실어 올 거야」{NEW}\n「방해가 되기 전에 얼른 떠나!」{NEW}\n「뭐…… 나?\n 나도 방해되지 않게\n 여기서 구경할 거야!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 13,
+        "japanese_hex": "DD FB 92 3D FA 35 FA 62 FB 43 41 3D 53 53 3D 16 A0 7A 98 FA 0F FC 07 FA 69 FA 2B FB A7 7B E7 3F 42 A0 D0 16 7C 64 88 6A FA 8E FB 67 7E 9C 56 A2 98 FB 9F 25 55 AE E7 3F FB 1E FB 2D FA 8E FB 67 57 5F 87 53 7B FA C7 FC 12 75 FC 0D 03 53 7D 8D 8B 99 1F DE E8 DD 17 9F 7D 75 73 87 73 6D 69 61 75 41 91 4F FC AF 61 55 89 73 95 AE DE E8 DD 6F 9D D2 D2 70 8C AF E7 3F 70 8C 85 17 9F 7D 75 73 87 73 6D 95 69 75 E7 3F 53 53 25 FB CF FA 73 25 59 95 AE DE",
+        "patched_hex": "DD FC 9B FB CE 3D 77 A8 23 8A 3D 82 71 E4 FC 04 FB 23 E4 01 94 5A FC A5 8E 7B E7 3F FC AD 9B 5A A3 88 7A E4 FC A6 BB E4 62 FB 58 FA C4 6E E4 91 09 AE E7 3F 80 6D AD E4 FC A6 BB A5 59 E4 6C E4 FA 1E FC 90 6E E4 FD 38 FA 0F 9B 31 E4 18 7F DE E8 DD FB 20 01 13 E4 47 9B E4 7C 1B FD 1D E4 FC 6B 88 E4 FA 88 28 A8 1E AE DE E8 DD FC 9E D2 D2 28 AF E7 3F 28 45 E4 FB 20 01 13 E4 47 9B 7C 1B E7 3F 82 71 54 E4 67 71 5C E4 04 E4 18 7F AE DE",
+        "rewrite_runs": [
+          "「신라군이 이곳 주논 해저마황로에서",
+          " 휴지 마테리아를 회수하고 있어!",
+          " 무사히 거두면 이 착륙장으로 실어 올 거야」",
+          "「방해가 되기 전에 얼른 떠나!」",
+          "「뭐…… 나?",
+          " 나도 방해되지 않게",
+          " 여기서 구경할 거야!」"
+        ]
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "014": {
+      "japanese": "「無事ロケット村まで\n ゲルニカを送り出してほっと一安心」{NEW}\n「でも、スケールのでかいこと考えるよな〜。\n ヒュージマテリアの破壊力を利用して\n メテオを壊そうだなんて……」",
+      "baseline": "「게르니카를 로켓 마을로\n 무사히 보내서 한시름 놨어」{NEW}\n「그런데 정말 큰일을 벌이는걸.\n 휴지 마테리아의 파괴력으로\n 메테오를 부수겠다니……」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "string_id": 14,
+        "japanese_hex": "DD FB 1E FB 2D 8E 50 9C 66 FB 3B 7D 25 E7 3F 10 8A 74 4A 9B FE 82 89 FA 6F 57 65 49 9D 67 FA 5D FB 00 FC 11 DE E8 DD 25 85 3D 58 50 D0 8A 7B 25 4B 6D 53 67 FC 91 6F 8B 95 73 D1 3E E7 3F 42 A0 D0 16 7C 64 88 6A 7B FA 2A FA 1C FA C5 9B FD 4A FC 8C 57 65 E7 3F 82 64 70 9B FA 1C 5D 69 1F 73 99 65 D2 D2 DE",
+        "patched_hex": "DD 80 6D AD E4 8E FC 49 5A 8B 27 9B E7 3F 1B 97 32 A0 0D E4 FB 21 FB B6 01 54 E4 90 FA 65 E4 8D FB 73 6C 7F DE E8 DD A5 9B 5C 3D 58 12 90 6C E4 FC 52 E4 1A D1 3E E7 3F FC AD E0 D0 5A A3 88 7A 7B E4 08 FA 22 FA A3 8B E4 6C FB B1 01 E7 3F 5D A3 83 0D E4 69 FB 60 79 A8 32 D2 D2 DE",
+        "rewrite_runs": [
+          "「게르니카를 로켓 마을로",
+          " 무사히 보내서 한시름 놨어」",
+          "「그런데 정말 큰일을 벌이는걸.",
+          " 휴지 마테리아의 파괴력으로",
+          " 메테오를 부수겠다니……」"
+        ]
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": true,
+      "editable": true
+    },
+    "000": {
+      "japanese": "ジュノン空港通路",
+      "baseline": "쥬논 착륙장 통로  ",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 0,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "16 A0 7A 98 FA C7 FC 12 FB 46 FC 0C",
+        "patched_hex": "FC 04 FB 23 E4 FC 14 FD 50 93 E4 FC 69 8E E4 E4"
+      },
+      "parts": [
+        "",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "002": {
+      "japanese": "「いそげっ!\n いそげっ!!」",
+      "baseline": "「서둘러!\n 서둘러라!!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 2,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 6D 5D 11 9D AE E7 3F 6D 5D 11 9D AE AE DE",
+        "patched_hex": "DD 54 FA 79 50 AE E7 3F 54 FA 79 50 A8 AE AE DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "003": {
+      "japanese": "「新社長っ!!\n 歓迎っ歓迎っ!!」",
+      "baseline": "「신회장님!!\n 환영환영!!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 3,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD FB A8 FC 21 FB C5 9D AE AE E7 3F FD 8A FD 27 9D FD 8A FD 27 9D AE AE DE",
+        "patched_hex": "DD 77 FC A6 93 FA 63 AE AE E7 3F FC A3 FB A0 FC A3 FB A0 AE AE DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "005": {
+      "japanese": "「こらっ! 新入り!!\n 聞こえんかっ!!\n こっちゃこい!」",
+      "baseline": "「어이! 신참!!\n 듣고 있나!!\n 얼른 따라와!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 5,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 53 87 9D AE 3F FB A8 FB 0A 89 AE AE E7 3F FC 86 53 6F 99 4B 9D AE AE E7 3F 53 9D 61 9F 53 6D AE DE",
+        "patched_hex": "DD 09 6C AE E4 77 FC 18 AE AE E7 3F FA 7F 1E E4 91 28 AE AE E7 3F FB 92 FA B9 E4 FA 85 A8 84 AE DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "006": {
+      "japanese": "「ほれっ!!\n 部屋にはいらんかっ!」",
+      "baseline": "「여기!!\n 방에 들어가라고!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 6,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 49 8D 9D AE AE E7 3F FB 18 FB 0F 75 41 6D 87 99 4B 9D AE DE",
+        "patched_hex": "DD 82 71 AE AE E7 3F FB 20 6E E4 4B 09 13 A8 1E AE DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "008": {
+      "japanese": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+      "baseline": "【세이브 포인트】\n메뉴를 열어서{PURPLE}「세이브」{WHITE}를 선택\n하면 게임상태를 저장가능합니다.",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 8,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "D7 5A D0 04 31 6C 98 66 D8 E7 82 74 A0 D0 9B FB 79 6D 65 FE D5 DD 5A D0 04 DE FE D9 9B FC 04 05 67 E7 10 D0 80 7B FB 6D FB 6E 9B FD 2E FE 0D 25 4D 7D 59 3E",
+        "patched_hex": "FD CB 72 6C 6B E4 48 8F 66 FD CC E7 5D FA 5C 0D E4 FB 9C 09 54 FE D5 DD 72 6C 6B DE FE D9 0D E4 FB 50 FC 5C E7 A5 59 E4 1B FB C1 0A FC 5B 0D E4 94 93 13 FA 5F FC 8E 32 79 3E"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{PURPLE}",
+        null,
+        "{WHITE}",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "009": {
+      "japanese": "「オレ、むかしはパイロット志望でさ!\n ゆうやみに浮かぶハイウィンド!\n いつ見てもしびれちゃうやね!」",
+      "baseline": "「나,예전엔 파일럿 지망이어서 말이지!\n 석양에 물들어가는 하이윈드!\n 언제봐도 감동이야!」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 9,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 70 8C 3D 81 4B 57 41 29 6C 8E 9C 66 FD D1 FD 3E 25 55 AE E7 3F 93 69 91 7F 75 FC A2 4B 05 40 6C 68 A6 98 26 AE E7 3F 6D 63 FB CF 65 85 57 03 8D 61 9F 69 91 79 AE DE",
+        "patched_hex": "DD 28 3D FB A2 95 FB 98 E4 08 90 FA 9E E4 9B FA C6 6C 09 54 E4 26 6C 9B AE E7 3F 5B FB 8D 6E E4 FB 10 4B 09 13 31 E4 A5 6C FC D1 02 AE E7 3F FB 90 56 03 45 E4 FA 01 FA 74 6C 7F AE DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "011": {
+      "japanese": "「ハイウインドなしのエアポートは\n さびしいもんやね!」{NEW}\n「オレ、あの機体の水着の女の子の\n ファンだったのに」",
+      "baseline": "「하이윈드 없는 에어포트는\n 쓸쓸한걸!」{NEW}\n「나,그 기체의 수영복 여자아이의\n 팬이었는데…」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 11,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 40 6C 68 6C 98 26 73 57 7B 6E 6A 31 D0 66 41 E7 3F 55 03 57 6D 85 99 91 79 AE DE E8 DD 70 8C 3D 6B 7B FB A4 FA 4F 7B FA 49 FB 09 7B FA 9C 7B FB 0D 7B E7 3F 44 A4 98 1F 9D 5F 7B 75 DE",
+        "patched_hex": "DD A5 6C FC D1 02 E4 30 31 E4 6E 09 48 66 31 E7 3F FB 7D FB 7D A6 1A AE DE E8 DD 28 3D 24 E4 71 BD 7B E4 BB FB A0 FB 30 E4 82 92 7A 6C 7B E7 3F FC 76 6C 81 31 44 D2 DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "015": {
+      "japanese": "「神羅軍の軍事力はすべてミッドガルに集中した。\n もはやセフィロスでさえも死ぬのは時間の問題…」{NEW}\n「えっ……オレ?\n オレはいいよぅ。\n ここで待機してますよ、命おしいですからねえ」",
+      "baseline": "「신라군의 군사력은 모두 미드갈에 집중했어.\n 이제 세피로스조차도 죽는 건 시간 문제…」{NEW}\n「어……나?\n 난 괜찮아.\n 여기서 대기할 거야,목숨은 소중하니까」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 15,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD FA 35 FA 62 FB 43 7B FB 43 FB 2D FA C5 41 59 07 65 7E 9C 26 0A 8A 75 FC 8A FB 9F 57 5F 3E E7 3F 85 41 91 5A 44 A6 8E 58 25 55 6F 85 FA 26 77 7B 41 FA AB FB 1D 7B FC BF FD 3B D2 DE E8 DD 6F 9D D2 D2 70 8C AF E7 3F 70 8C 41 6D 6D 95 A9 3E E7 3F 53 53 25 FC AD FB A4 57 65 7D 59 95 3D FA 42 71 57 6D 25 59 4B 87 79 6F DE",
+        "patched_hex": "DD 77 A8 23 7B E4 23 6D FA A3 8A E4 5E 49 E4 62 02 16 6E E4 FC 0D FA C4 0E 09 3E E7 3F 6C 56 E4 72 76 8E 58 C4 FC 13 45 E4 FB E3 31 E4 19 E4 B0 15 E4 60 56 D2 DE E8 DD 09 D2 D2 28 AF E7 3F 29 E4 FA 21 FD 0E 7A 3E E7 3F 82 71 54 E4 42 71 04 E4 18 7F 3D FB 09 FB 62 8A E4 73 FA C4 A5 32 27 DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    },
+    "016": {
+      "japanese": "「ついにオレにもセフィロス大作戦への\n 参加命令がくだっちまいましたよ。\n あこがれのゲルニカにも乗れるんだけど……」{NEW}\n「けどね、てっていして無視してやりますよ。\n オレはしぶとく生き抜いて\n 世界の最後をみとどけてやります」{NEW}\n「もし運がよけりゃね……\n 新しい世界がオレを必要としてくれるかも\n しれないしね」",
+      "baseline": "「마침내 내게도 세피로스 대작전\n 참가 명령 내려졌어.\n 꿈꾸던 게르니카도 타게 됐지만……」{NEW}\n「하지만,철저히 무시할 거야.\n 나는 완고히 살아남아\n 세계의 최후를 보고말 거라고」{NEW}\n「만약 운이 좋다면……\n 새로운 세계가 나를 필요로 할지도\n 모르니까 말이야」",
+      "seed": {
+        "field": "JUNIN1.DAT",
+        "string_id": 16,
+        "discs": [
+          1,
+          2,
+          3
+        ],
+        "japanese_hex": "DD 63 6D 75 70 8C 75 85 5A 44 A6 8E 58 FA 09 FB AE FA AE 47 7B E7 3F FC 84 FC A4 FA 42 FC 40 0B 4F 1F 9D 61 7D 6D 7D 57 5F 95 3E E7 3F 6B 53 0B 8D 7B 10 8A 74 4A 75 85 FC 19 8D 8B 99 1F 51 27 D2 D2 DE E8 DD 51 27 79 3D 65 9D 65 6D 57 65 FB 1E FB 86 57 65 91 89 7D 59 95 3E E7 3F 70 8C 41 57 05 67 4F FA 15 4D FA 55 6D 65 E7 3F FA 58 FC 7A 7B FB 39 FA 88 9B 7F 67 27 51 65 91 89 7D 59 DE E8 DD 85 57 FC 0D 0B 95 51 89 9F 79 D2 D2 E7 3F FB A8 57 6D FA 58 FC 7A 0B 70 8C 9B FA 00 FC BE 67 57 65 4F 8D 8B 4B 85 E7 3F 57 8D 73 6D 57 79 DE",
+        "patched_hex": "DD 5A C9 6F E4 6F 1B 45 E4 72 76 8E 58 E4 42 FB C6 95 E7 3F FC 18 13 E4 FB 08 FA A8 E4 6F 70 FB DA 09 3E E7 3F FA 3C FD 16 75 E4 1B 97 32 A0 45 E4 A2 1B E4 FA 75 9B 5C D2 D2 DE E8 DD A5 9B 5C 3D FC 23 94 AD E4 80 B0 04 E4 18 7F 3E E7 3F 28 31 E4 FB A9 1E AD E4 FB 49 7A 2A 7A E7 3F 72 FA 17 7B E4 FC 2B FC A9 0D E4 67 1E 26 E4 18 A8 1E DE E8 DD 5C FA 76 E4 FC AE 6C E4 98 79 59 D2 D2 E7 3F FB 4B 8E FC AE E4 72 FA 17 13 E4 28 0D E4 FC 8A 85 8E E4 04 9B 45 E7 3F 5E 97 32 27 E4 26 6C 7F DE"
+      },
+      "parts": [
+        "",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        "{NEW}\n",
+        null,
+        "\n",
+        null,
+        "\n",
+        null,
+        ""
+      ],
+      "latin": [],
+      "emit": false,
+      "editable": true
+    }
+  }
+}

@@ -1,0 +1,786 @@
+06a0: bgclr 00 02
+06a3: bgon 00 02 00
+06a7: ret
+06a8: ret
+06a9: bgoff 00 02 00
+06ad: ret
+06ae: bgon 00 02 00
+06b2: ret
+06b3: bgclr 00 01
+06b6: ret
+06b7: bgon 00 01 00
+06bb: wait 0a 00
+06be: bgoff 00 01 00
+06c2: bgon 00 01 01
+06c6: wait 0a 00
+06c9: bgoff 00 01 01
+06cd: bgon 00 01 00
+06d1: wait 0a 00
+06d4: bgoff 00 01 00
+06d8: wait 0a 00
+06db: back 24
+06dd: ret
+06de: mpnam 00
+06e0: bmusc 00
+06e2: music 01
+06e4: akao 00 00 00 28 40 00 00 00 00 00 00 00 00
+06f2: akao 00 00 00 29 40 00 00 00 00 00 00 00 00
+0700: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00
+070e: akao 00 00 00 2b 40 00 00 00 00 00 00 00 00
+071c: akao 00 00 00 a1 7f 00 00 00 00 00 00 00 00
+072a: ret
+072b: lstmp 06 13
+072e: if2 60 13 00 d2 01 00 1c
+0736: uc 01
+0738: menu 01
+073a: set 50 11 01
+073e: akao 00 00 00 2a 40 c5 00 00 00 00 00 00 00
+074c: music 01
+074e: prqsw 00 c4
+0751: ret
+0752: ret
+0753: set2 60 0f 42 01
+0758: pxyzi 66 66 00 02 04 06 00
+0760: if2 66 00 00 0f 00 00 0b
+0768: mjump d2 01 00 00 00 00 00 00 00
+0772: back 1a
+0774: ret
+0775: akao 00 00 00 29 40 cd 00 00 00 00 00 00 00
+0783: ret
+0784: idlck 18 01 01
+0788: if 30 de 05 0a 0c
+078e: idlck 8c 00 01
+0792: idlck 06 00 01
+0796: reqsw 00 41
+0799: ret
+079a: set2 62 15 18 00
+079f: ret
+07a0: if2 26 18 00 15 00 02 25
+07a8: wait 03 00
+07ab: akao 00 00 00 a1 7f 00 00 00 00 00 00 00 00
+07b9: akao 00 00 00 29 40 cd 00 00 00 00 00 00 00
+07c7: set2 62 15 18 00
+07cc: back 2c
+07ce: ret
+07cf: line f1 0c 4f f7 2e 04 35 0e fd f6 2e 04
+07dc: ret
+07dd: ret
+07de: ret
+07df: prqsw 00 c3
+07e2: ret
+07e3: ret
+07e4: ret
+07e5: ret
+07e6: ret
+07e7: line 75 0c 93 f7 2e 04 32 0c f0 f6 2e 04
+07f4: ret
+07f5: ret
+07f6: ret
+07f7: ret
+07f8: if 50 11 01 00 15
+07fe: set 50 11 00
+0802: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00
+0810: skip 13
+0812: set 50 11 01
+0816: akao 00 00 00 2a 40 c5 00 00 00 00 00 00 00
+0824: ret
+0825: ret
+0826: ret
+0827: ret
+0828: line d9 0e ae f6 2e 04 60 0e 4b f6 2e 04
+0835: ret
+0836: ret
+0837: ret
+0838: ret
+0839: if 50 11 01 00 15
+083f: set 50 11 00
+0843: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00
+0851: skip 13
+0853: set 50 11 01
+0857: akao 00 00 00 2a 40 c5 00 00 00 00 00 00 00
+0865: ret
+0866: ret
+0867: ret
+0868: ret
+0869: line ff 0a 8e f7 2e 04 a1 0a 24 f8 2e 04
+0876: ret
+0877: ret
+0878: ret
+0879: ret
+087a: ret
+087b: ret
+087c: if 30 de 05 09 03
+0882: skip e3
+0884: uc 01
+0886: menu 01
+0888: if 50 12 00 00 20
+088e: akao 00 00 00 28 40 ac 00 00 00 00 00 00 00
+089c: wsize 00 08 00 08 00 9a 00 39 00
+08a6: mes 00 01
+08a9: set 50 12 01
+08ad: set 50 0b 00
+08b1: wsize 00 08 00 08 00 98 00 39 00
+08bb: ask 05 00 02 01 02 0b
+08c2: if 50 0b 01 00 95
+08c8: akao 00 00 00 28 40 06 01 00 00 00 00 00 00
+08d6: scrla 00 00 00 10 01
+08dc: wait 01 00
+08df: scr2dc 00 00 9e ff 62 00 3c 00
+08e8: scrlw
+08e9: akao 00 00 00 28 40 34 00 00 00 00 00 00 00
+08f7: wait 0a 00
+08fa: akao 00 00 00 28 40 b7 00 00 00 00 00 00 00
+0908: shake 00 00 02 00 00 04 08
+0910: wait 3c 00
+0913: reqsw 00 42
+0916: idlck 8c 00 00
+091a: idlck 06 00 00
+091e: shake 00 00 00 00 01 00 01
+0926: biton 30 de 05
+092a: scrlc 00 3c 00 02
+092f: prtyq 02 03
+0932: skip 04
+0934: reqsw 13 ab
+0937: prtyq 03 03
+093a: skip 04
+093c: reqsw 11 a6
+093f: prtyq 01 03
+0942: skip 04
+0944: reqsw 12 a3
+0947: prtyq 04 03
+094a: skip 04
+094c: reqsw 14 a4
+094f: prtyq 05 03
+0952: skip 04
+0954: reqsw 15 a3
+0957: scrlw
+0958: scrcc
+0959: wait 0a 00
+095c: if 50 0b 02 00 01
+0962: uc 00
+0964: menu 00
+0966: ret
+0967: ret
+0968: line 17 f9 0a 01 66 01 89 f9 60 00 66 01
+0975: ret
+0976: if2 20 00 00 ab 01 04 05
+097e: linon 00
+0980: skip 11
+0982: if 30 de 05 09 03
+0988: linon 00
+098a: if 30 de 06 09 03
+0990: linon 00
+0992: ret
+0993: ret
+0994: if 30 de 05 09 03
+099a: skip 30
+099c: uc 01
+099e: menu 01
+09a0: linon 00
+09a2: biton 30 de 06
+09a6: split 00 00 00 0e f9 78 00 40 ac f8 f1 00 40 1e
+09b5: prtyq 02 0e
+09b8: prtyq 04 06
+09bb: reqew 11 c3
+09be: skip 04
+09c0: reqew 14 c3
+09c3: skip 04
+09c5: reqew 13 c9
+09c8: reqew 10 c9
+09cb: ret
+09cc: ret
+09cd: ret
+09ce: ret
+09cf: ret
+09d0: line a4 f7 93 03 f4 02 0c f7 33 04 f4 02
+09dd: ret
+09de: if2 20 00 00 ab 01 04 05
+09e6: linon 00
+09e8: skip 09
+09ea: if 30 de 05 09 03
+09f0: linon 00
+09f2: ret
+09f3: ret
+09f4: ret
+09f5: linon 00
+09f7: if 30 de 05 09 03
+09fd: skip 11
+09ff: prtyq 02 03
+0a02: skip 04
+0a04: req 13 ca
+0a07: prtyq 03 03
+0a0a: skip 04
+0a0c: req 11 c5
+0a0f: ret
+0a10: ret
+0a11: ret
+0a12: ret
+0a13: line da 02 3e 04 f4 02 3f 03 91 03 f8 02
+0a20: ret
+0a21: ret
+0a22: ret
+0a23: uc 01
+0a25: menu 01
+0a27: prqew 00 c5
+0a2a: uc 00
+0a2c: menu 00
+0a2e: ret
+0a2f: ret
+0a30: ret
+0a31: ret
+0a32: ret
+0a33: line db 0a db fa 0e 04 60 09 c3 fb ee 03
+0a40: ret
+0a41: ret
+0a42: ret
+0a43: uc 01
+0a45: menu 01
+0a47: prqew 00 c6
+0a4a: uc 00
+0a4c: menu 00
+0a4e: ret
+0a4f: ret
+0a50: ret
+0a51: ret
+0a52: ret
+0a53: line 48 03 60 00 63 01 03 03 0a 01 63 01
+0a60: ret
+0a61: ret
+0a62: ret
+0a63: uc 01
+0a65: menu 01
+0a67: prqew 00 c7
+0a6a: uc 00
+0a6c: menu 00
+0a6e: ret
+0a6f: ret
+0a70: ret
+0a71: ret
+0a72: ret
+0a73: line ed 0a e8 f8 1c 02 28 0a f1 f8 1c 02
+0a80: ret
+0a81: ret
+0a82: ret
+0a83: uc 01
+0a85: menu 01
+0a87: prqew 00 c8
+0a8a: uc 00
+0a8c: menu 00
+0a8e: ret
+0a8f: ret
+0a90: ret
+0a91: ret
+0a92: ret
+0a93: char 00
+0a95: pc 00
+0a97: ret
+0a98: ret
+0a99: ret
+0a9a: ret
+0a9b: lader 00 00 66 0e d2 f8 ab 06 42 01 01 03 80 01
+0aaa: ret
+0aab: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0ab9: dir 00 00
+0abc: dfanm 04 01
+0abf: wait 0a 00
+0ac2: jump 00 00 ff 0c d9 f6 04 01 17 00
+0acd: akao 00 00 00 28 40 ea 00 00 00 00 00 00 00
+0adb: shake 00 00 02 00 00 20 0a
+0ae3: anime 05 01
+0ae6: wait 04 00
+0ae9: shake 00 00 00 00 01 00 01
+0af1: animw
+0af2: anime 06 01
+0af5: dfanm 00 01
+0af8: uc 00
+0afa: menu 00
+0afc: ret
+0afd: scrlc 00 3c 00 03
+0b02: xyzi 00 00 11 0a fb fa 07 04 f7 00
+0b0d: dir 00 c0
+0b10: scrlw
+0b11: move 00 0e 0b 01 f9
+0b17: scrcc
+0b18: ret
+0b19: scrlc 00 3c 00 03
+0b1e: xyzi 00 00 8b 02 10 04 f4 02 9e 00
+0b29: dir 00 c0
+0b2c: scrlw
+0b2d: move 00 15 02 03 04
+0b33: scrcc
+0b34: ret
+0b35: scrlc 00 3c 00 03
+0b3a: xyzi 00 00 6a 0a b2 f8 1c 02 09 00
+0b45: dir 00 00
+0b48: scrlw
+0b49: move 00 03 0b 7e f7
+0b4f: scrcc
+0b50: ret
+0b51: scrlc 00 3c 00 03
+0b56: xyzi 00 00 5d 02 c1 00 63 01 d6 00
+0b61: dir 00 c0
+0b64: scrlw
+0b65: move 00 ea 00 dc 00
+0b6b: scrcc
+0b6c: ret
+0b6d: anim! 07 01
+0b70: wsize 01 08 00 a0 00 75 00 49 00
+0b7a: set 50 0b 00
+0b7e: ask 05 01 03 02 03 0b
+0b85: if 50 0b 02 00 17
+0b8b: se 00 c3 01 40
+0b90: wait 0a 00
+0b93: menu 00 07 00
+0b97: mjump d0 01 32 f9 d5 00 cf 00 5c
+0ba1: if 50 0b 03 00 07
+0ba7: join 1e
+0ba9: uc 00
+0bab: menu 00
+0bad: ret
+0bae: char 01
+0bb0: pc 03
+0bb2: if2 20 00 00 ab 01 04 03
+0bba: skip 28
+0bbc: if 30 de 05 09 03
+0bc2: skip 20
+0bc4: prtyq 03 09
+0bc7: tlkon 01
+0bc9: solid 01
+0bcb: visi 00
+0bcd: skip 15
+0bcf: xyzi 00 00 d5 f9 f1 00 66 01 cf 00
+0bda: dir 00 20
+0bdd: tlkon 00
+0bdf: solid 00
+0be1: visi 01
+0be3: ret
+0be4: ret
+0be5: uc 01
+0be7: menu 01
+0be9: tura 10 0a 02
+0bed: wsize 02 08 00 08 00 a5 00 39 00
+0bf7: mes 02 0e
+0bfa: dir 00 20
+0bfd: uc 00
+0bff: menu 00
+0c01: ret
+0c02: ret
+0c03: tura 10 0a 02
+0c07: anime 03 01
+0c0a: wsize 00 64 00 08 00 03 01 39 00
+0c14: mes 00 06
+0c17: mova 10
+0c19: mes 00 07
+0c1c: reqew 16 c9
+0c1f: ret
+0c20: tura 10 0a 02
+0c24: anime 04 01
+0c27: wsize 00 64 00 08 00 80 00 39 00
+0c31: mes 00 08
+0c34: ret
+0c35: tura 10 0a 02
+0c39: dfanm 05 01
+0c3c: jump 00 00 d5 f9 f1 00 cf 00 0a 00
+0c47: jump 00 00 d5 f9 f1 00 cf 00 0a 00
+0c52: wsizw 01 64 00 a0 00 a2 00 39 00
+0c5c: mes 01 12
+0c5f: jump 00 00 d5 f9 f1 00 cf 00 0a 00
+0c6a: dfanm 00 01
+0c6d: dir 00 20
+0c70: ret
+0c71: solid 01
+0c73: slidR 00 00
+0c76: msped 00 00 0a
+0c7a: move 00 ae 01 af 00
+0c80: move 00 bd 04 ae 00
+0c86: tlkon 01
+0c88: solid 01
+0c8a: visi 00
+0c8c: wait 3c 00
+0c8f: wait 1e 00
+0c92: wait 1e 00
+0c95: xyzi 00 00 cb 09 e6 f9 10 02 10 00
+0ca0: tlkon 00
+0ca2: solid 00
+0ca4: visi 01
+0ca6: move 00 a7 0a e0 f7
+0cac: move 00 84 0b e2 f6
+0cb2: move 00 7f 0d 05 f6
+0cb8: move 00 36 0f 8e f3
+0cbe: move 00 a1 10 eb f2
+0cc4: move 00 24 13 f4 f2
+0cca: tlkon 01
+0ccc: solid 01
+0cce: visi 00
+0cd0: ret
+0cd1: char 02
+0cd3: pc 01
+0cd5: slidR 00 0a
+0cd8: if2 20 00 00 ab 01 04 03
+0ce0: skip 28
+0ce2: if 30 de 05 09 03
+0ce8: skip 20
+0cea: prtyq 01 09
+0ced: tlkon 01
+0cef: solid 01
+0cf1: visi 00
+0cf3: skip 15
+0cf5: xyzi 00 00 78 fa a2 00 66 01 cf 00
+0d00: dir 00 80
+0d03: tlkon 00
+0d05: solid 00
+0d07: visi 01
+0d09: ret
+0d0a: canm! 03 1d 1d 01
+0d0f: ret
+0d10: uc 01
+0d12: menu 01
+0d14: wsize 01 08 00 08 00 62 00 39 00
+0d1e: mes 01 0b
+0d21: uc 00
+0d23: menu 00
+0d25: ret
+0d26: ret
+0d27: wait 1e 00
+0d2a: solid 01
+0d2c: slidR 00 00
+0d2f: msped 00 00 08
+0d33: move 00 ae 01 af 00
+0d39: move 00 bd 04 ae 00
+0d3f: tlkon 01
+0d41: solid 01
+0d43: visi 00
+0d45: wait 3c 00
+0d48: wait 3c 00
+0d4b: wait 1e 00
+0d4e: xyzi 00 00 cb 09 e6 f9 10 02 10 00
+0d59: tlkon 00
+0d5b: solid 00
+0d5d: visi 01
+0d5f: move 00 a7 0a e0 f7
+0d65: move 00 84 0b e2 f6
+0d6b: move 00 7f 0d 05 f6
+0d71: move 00 36 0f 8e f3
+0d77: move 00 a1 10 eb f2
+0d7d: move 00 24 13 f4 f2
+0d83: tlkon 01
+0d85: solid 01
+0d87: visi 00
+0d89: ret
+0d8a: char 03
+0d8c: pc 02
+0d8e: if2 20 00 00 ab 01 04 03
+0d96: skip 25
+0d98: if 30 de 05 09 03
+0d9e: skip 1d
+0da0: prtyq 02 09
+0da3: tlkon 01
+0da5: solid 01
+0da7: visi 00
+0da9: skip 12
+0dab: xyzi 00 00 ae f9 e7 00 66 01 cf 00
+0db6: tlkon 00
+0db8: solid 00
+0dba: visi 01
+0dbc: ret
+0dbd: ret
+0dbe: uc 01
+0dc0: menu 01
+0dc2: tura 10 0a 02
+0dc6: wsize 00 08 00 08 00 88 00 39 00
+0dd0: mes 00 0d
+0dd3: dir 00 20
+0dd6: uc 00
+0dd8: menu 00
+0dda: ret
+0ddb: ret
+0ddc: lader 00 00 66 0e d2 f8 ab 06 42 01 01 03 80 01
+0deb: ret
+0dec: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0dfa: dir 00 00
+0dfd: dfanm 04 01
+0e00: wait 0a 00
+0e03: jump 00 00 ff 0c d9 f6 04 01 17 00
+0e0e: akao 00 00 00 28 40 ea 00 00 00 00 00 00 00
+0e1c: shake 00 00 02 00 00 20 0a
+0e24: wait 04 00
+0e27: shake 00 00 00 00 01 00 01
+0e2f: dfanm 00 01
+0e32: uc 00
+0e34: menu 00
+0e36: ret
+0e37: scrlc 00 3c 00 03
+0e3c: xyzi 00 00 11 0a fb fa 07 04 f7 00
+0e47: dir 00 c0
+0e4a: scrlw
+0e4b: move 00 0e 0b 01 f9
+0e51: scrcc
+0e52: ret
+0e53: scrlc 00 3c 00 03
+0e58: xyzi 00 00 8b 02 10 04 f4 02 9e 00
+0e63: dir 00 c0
+0e66: scrlw
+0e67: move 00 15 02 03 04
+0e6d: scrcc
+0e6e: ret
+0e6f: scrlc 00 3c 00 03
+0e74: xyzi 00 00 6a 0a b2 f8 1c 02 09 00
+0e7f: dir 00 00
+0e82: scrlw
+0e83: move 00 03 0b 7e f7
+0e89: scrcc
+0e8a: ret
+0e8b: scrlc 00 3c 00 03
+0e90: xyzi 00 00 5d 02 c1 00 63 01 d6 00
+0e9b: dir 00 c0
+0e9e: scrlw
+0e9f: move 00 ea 00 dc 00
+0ea5: scrcc
+0ea6: ret
+0ea7: tura 10 0a 02
+0eab: anime 05 01
+0eae: wsize 00 08 00 08 00 a5 00 39 00
+0eb8: mes 00 04
+0ebb: mova 10
+0ebd: mes 00 05
+0ec0: reqew 16 c9
+0ec3: reqew 11 c4
+0ec6: ret
+0ec7: tura 10 0a 02
+0ecb: dfanm 06 01
+0ece: jump 00 00 ae f9 e7 00 cf 00 0a 00
+0ed9: jump 00 00 ae f9 e7 00 cf 00 0a 00
+0ee4: wsizw 01 08 00 a0 00 7a 00 39 00
+0eee: mes 01 11
+0ef1: jump 00 00 ae f9 e7 00 cf 00 0a 00
+0efc: dfanm 00 01
+0eff: dir 00 20
+0f02: ret
+0f03: solid 01
+0f05: slidR 00 00
+0f08: msped 00 00 0c
+0f0c: move 00 ae 01 af 00
+0f12: move 00 bd 04 ae 00
+0f18: tlkon 01
+0f1a: solid 01
+0f1c: visi 00
+0f1e: wait 3c 00
+0f21: wait 1e 00
+0f24: xyzi 00 00 cb 09 e6 f9 10 02 10 00
+0f2f: tlkon 00
+0f31: solid 00
+0f33: visi 01
+0f35: move 00 a7 0a e0 f7
+0f3b: move 00 84 0b e2 f6
+0f41: move 00 7f 0d 05 f6
+0f47: move 00 36 0f 8e f3
+0f4d: move 00 a1 10 eb f2
+0f53: move 00 24 13 f4 f2
+0f59: tlkon 01
+0f5b: solid 01
+0f5d: visi 00
+0f5f: ret
+0f60: char 04
+0f62: pc 04
+0f64: talkR 00 c8
+0f67: if2 20 00 00 ab 01 04 03
+0f6f: skip 28
+0f71: if 30 de 05 09 03
+0f77: skip 20
+0f79: prtyq 04 09
+0f7c: tlkon 01
+0f7e: solid 01
+0f80: visi 00
+0f82: skip 15
+0f84: xyzi 00 00 3e fb 78 00 65 01 8c 00
+0f8f: dir 00 a0
+0f92: tlkon 00
+0f94: solid 00
+0f96: visi 01
+0f98: ret
+0f99: ret
+0f9a: uc 01
+0f9c: menu 01
+0f9e: anime 03 01
+0fa1: wsize 00 08 00 08 00 6d 00 39 00
+0fab: mes 00 0f
+0fae: uc 00
+0fb0: menu 00
+0fb2: ret
+0fb3: ret
+0fb4: tura 10 0a 02
+0fb8: wsize 00 08 00 08 00 cd 00 39 00
+0fc2: mes 00 09
+0fc5: anim! 03 01
+0fc8: mes 00 0a
+0fcb: reqew 16 c9
+0fce: ret
+0fcf: solid 01
+0fd1: slidR 00 00
+0fd4: wait 1e 00
+0fd7: solid 01
+0fd9: slidR 00 00
+0fdc: msped 00 00 09
+0fe0: move 00 ae 01 af 00
+0fe6: move 00 bd 04 ae 00
+0fec: tlkon 01
+0fee: solid 01
+0ff0: visi 00
+0ff2: wait 3c 00
+0ff5: wait 3c 00
+0ff8: wait 1e 00
+0ffb: xyzi 00 00 cb 09 e6 f9 10 02 10 00
+1006: tlkon 00
+1008: solid 00
+100a: visi 01
+100c: move 00 a7 0a e0 f7
+1012: move 00 84 0b e2 f6
+1018: move 00 7f 0d 05 f6
+101e: move 00 36 0f 8e f3
+1024: move 00 a1 10 eb f2
+102a: move 00 24 13 f4 f2
+1030: tlkon 01
+1032: solid 01
+1034: visi 00
+1036: ret
+1037: char 05
+1039: pc 05
+103b: talkR 00 c8
+103e: if2 20 00 00 ab 01 04 03
+1046: skip 28
+1048: if 30 de 05 09 03
+104e: skip 20
+1050: membq 05 1d
+1053: prtyq 05 09
+1056: tlkon 01
+1058: solid 01
+105a: visi 00
+105c: skip 12
+105e: xyzi 00 00 9d fa ef 00 66 01 cf 00
+1069: tlkon 00
+106b: solid 00
+106d: visi 01
+106f: ret
+1070: ret
+1071: uc 01
+1073: menu 01
+1075: tura 10 0a 02
+1079: wsize 01 08 00 08 00 6e 00 39 00
+1083: mes 01 10
+1086: dir 00 20
+1089: uc 00
+108b: menu 00
+108d: ret
+108e: ret
+108f: solid 01
+1091: slidR 00 00
+1094: msped 00 00 0a
+1098: move 00 ae 01 af 00
+109e: move 00 bd 04 ae 00
+10a4: tlkon 01
+10a6: solid 01
+10a8: visi 00
+10aa: wait 3c 00
+10ad: wait 1e 00
+10b0: xyzi 00 00 cb 09 e6 f9 10 02 10 00
+10bb: tlkon 00
+10bd: solid 00
+10bf: visi 01
+10c1: move 00 a7 0a e0 f7
+10c7: move 00 84 0b e2 f6
+10cd: move 00 7f 0d 05 f6
+10d3: move 00 36 0f 8e f3
+10d9: move 00 a1 10 eb f2
+10df: move 00 24 13 f4 f2
+10e5: tlkon 01
+10e7: solid 01
+10e9: visi 00
+10eb: ret
+10ec: char 06
+10ee: pc 08
+10f0: ret
+10f1: ret
+10f2: ret
+10f3: ret
+10f4: asped 00 20 00
+10f8: lader 00 00 66 0e d2 f8 ab 06 42 01 01 03 80 01
+1107: asped 00 10 00
+110b: ret
+110c: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+111a: dir 00 00
+111d: dfanm 04 01
+1120: wait 0a 00
+1123: jump 00 00 ff 0c d9 f6 04 01 17 00
+112e: akao 00 00 00 28 40 ea 00 00 00 00 00 00 00
+113c: shake 00 00 02 00 00 20 0a
+1144: anime 05 01
+1147: wait 04 00
+114a: shake 00 00 00 00 01 00 01
+1152: dfanm 00 01
+1155: uc 00
+1157: menu 00
+1159: ret
+115a: scrlc 00 3c 00 03
+115f: xyzi 00 00 11 0a fb fa 07 04 f7 00
+116a: dir 00 c0
+116d: scrlw
+116e: move 00 0e 0b 01 f9
+1174: scrcc
+1175: ret
+1176: scrlc 00 3c 00 03
+117b: xyzi 00 00 8b 02 10 04 f4 02 9e 00
+1186: dir 00 c0
+1189: scrlw
+118a: move 00 15 02 03 04
+1190: scrcc
+1191: ret
+1192: scrlc 00 3c 00 03
+1197: xyzi 00 00 6a 0a b2 f8 1c 02 09 00
+11a2: dir 00 00
+11a5: scrlw
+11a6: move 00 03 0b 7e f7
+11ac: scrcc
+11ad: ret
+11ae: scrlc 00 3c 00 03
+11b3: xyzi 00 00 5d 02 c1 00 63 01 d6 00
+11be: dir 00 c0
+11c1: scrlw
+11c2: move 00 ea 00 dc 00
+11c8: scrcc
+11c9: ret
+11ca: xyzi 00 00 ef 0a e7 f7 2e 04 7a 00
+11d5: cc 16
+11d7: scr2dc 00 00 f3 ff 4c 00 1e 00
+11e0: scrlw
+11e1: scrcc
+11e2: scrlw
+11e3: akao 00 00 00 28 40 0d 01 00 00 00 00 00 00
+11f1: set d0 1e 02
+11f5: wait 01 00
+11f8: set d0 1e 00
+11fc: wait 01 00
+11ff: set d0 1e 02
+1203: wait 01 00
+1206: set d0 1e 00
+120a: wait 01 00
+120d: set d0 1e 02
+1211: wait 01 00
+1214: set d0 1e 00
+1218: wait 01 00
+121b: set d0 1e 02
+121f: wait 01 00
+1222: wmode 01 02 00
+1226: wsize 01 64 00 64 00 b6 00 29 00
+1230: mes 01 15
+1233: set d0 1e 00
+1237: wait 01 00
+123a: wmode 01 00 00
+123e: cc 10
+1240: scrlc 00 1e 00 03
+1245: scrlw
+1246: scrcc
+1247: scrlw
+1248: tlkon 01
+124a: solid 01
+124c: visi 00
+124e: ret

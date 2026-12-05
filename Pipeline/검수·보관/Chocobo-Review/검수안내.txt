@@ -1,0 +1,30 @@
+초코보 레이스 문구 검수
+
+chocobo-lines.jsonl은 일판과 D-ROP 한글판의 원문 대조표다.
+동방불패 1건, 경품 24건, 상대 초코보 이름 33건을 담았다. 영문판
+자료는 호출 함수와 화면을 확인하는 데 참고했다. 표기 기준은 일본판이다.
+
+경품 24건은 통합 빌드에 들어가는 KERNEL.BIN의 같은 아이템 이름을
+사용한다. 경품 표기 6건이 달라졌다. 에텔 터보와 하이 포션은
+리메이크 공식 표기이며, 초코보의 팔찌의 초코보는 리버스 공식 표기를
+따랐다. 고급 손목시계는 띄어쓰기를 교정했다.
+
+상대 이름은 실제 게임이 두 부분을 서로 다른 행에서 골라 조합한다.
+세 이름 묶음의 분할 길이는 3+3, 2+4, 4+2바이트다. 두 부분은
+japanese_parts와 korean_parts에 나타난다. race_stats_hex는 원래
+이름 뒤에 붙은 경기 특성 데이터 두 바이트다. 이 값은 모두 원본과 같다.
+
+Pipeline/text/chocobo-approved.json에서 수정한 14개 행을 관리한다.
+first는 앞부분, last는 뒷부분이다. 각 부분은 원래 바이트 길이에
+맞아야 한다. 한글 글자에 따라 차지하는 바이트가 한두 개로 다르다.
+세 디스크에서 363가지 이름 조합이 모두 한글 폰트로 해석되는지 확인했다.
+
+대조표를 다시 만들 때는 Pipeline 폴더에서 다음 명령을 실행한다.
+
+  python run.py review-chocobo --out Work/Chocobo-Review-next
+
+실행 방법은 Work/Chocobo-PPF/실행안내.txt에 있다.
+
+참고 자료
+https://github.com/cebix/ff7tools/blob/master/ff7/data.py#L489-L495
+https://github.com/Xeeynamo/ff7-decomp/blob/33ce78c94021b2e1705785347da58a2ca30ba705/src/mini/chocobo/ch_bet.c

@@ -1,0 +1,190 @@
+{
+  "task": "전체화(ぜんたいか) 출전 상태 검토 — 원시 문구·번역 본문 수정 없음",
+  "status": "review_complete_root_decision_pending",
+  "main_finding": "22번의 공식 명칭 인용 근거는 타당하다. 54번에서 전체화를 잠정으로 규정한 문구는 확인되지 않았다. 설명의 혼동은58번이 전체화와 추가효과를 한꺼번에 잠정으로 분류하고54번을 포괄 인용한 부분에 집중된다.",
+  "source_evidence": [
+    {
+      "source_file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Remake.csv",
+      "csv_line": 13135,
+      "file": "080-SLU5B_TxtRes.csv",
+      "id": "$tk_slu5b_45_0261_0020_mbn_0",
+      "jp_text": "おすすめの組み合わせは<br>『いかずち』味と『ぜんたいか』味のダブルね",
+      "kr_text": "내 추천 조합은<br>『번개』맛이랑『전체화』맛이야"
+    },
+    {
+      "source_file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Remake.csv",
+      "csv_line": 21512,
+      "file": "Resident_TxtRes.csv",
+      "id": "$Item_M_SUP_001",
+      "jp_text": "はんいか",
+      "kr_text": "범위화"
+    },
+    {
+      "source_file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Remake.csv",
+      "csv_line": 21513,
+      "file": "Resident_TxtRes.csv",
+      "id": "$Item_M_SUP_001_Keyboard",
+      "jp_text": "はんいか",
+      "kr_text": "범위화"
+    }
+  ],
+  "raw_character_comparison": {
+    "same_original_name_segment": "『ぜんたいか』",
+    "same_segment_present_in_Remake_quote": true,
+    "official_Korean_segment": "『전체화』",
+    "whole_tutorial_or_acquisition_sentence_exact": false,
+    "normalization_used_as_match_evidence": false,
+    "other_modern_name": "はんいか→범위화는 다른 일본어 명칭이다. 같은 마테리아라고 자동 치환하거나 기능을 이식하지 않는다.",
+    "Rebirth_literal_ぜんたいか_occurrences_in_supplied_csv": 0
+  },
+  "keep_unchanged": [
+    {
+      "file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\22-신라-빌딩-63-65층-쿠폰과-모형.md",
+      "locations": [
+        "8",
+        "30 (문구12)"
+      ],
+      "reason": "같은 일본어 마테리아 이름을 아이스크림 맛의 말장난으로 인용한 정식 한국어 용례라고 이미 정확히 구분했다."
+    },
+    {
+      "file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\54-고수의-집과-클라우드의-복습-강의.md",
+      "locations": [
+        "21",
+        "문구29의 판단·제어 메모"
+      ],
+      "reason": "전체화의 전투당 회수와 현대판 범위화 기능을 구별하며, 전체화 자체의 잠정성을 주장하지 않는다. 현혹·추가효과 등의 별도 미확인 상태는 그대로 두어야 한다."
+    },
+    {
+      "file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\junon-tutorial-proposals.json",
+      "locations": [
+        "/26/checks/0"
+      ],
+      "reason": "전체화와 범위화의 기능 차이를 경고한 올바른 기록. 수정 불필요."
+    },
+    {
+      "file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\event-translation-progress.json",
+      "locations": [
+        "/native_tutorial_review/advanced_materia_scope"
+      ],
+      "reason": "동일 물품 공식KO미확인은 추가효과를 수식한다. 이 기록을 전체화에 대한 진술로 잘못 읽지 않는다."
+    }
+  ],
+  "suggested_minimal_changes": [
+    {
+      "targets": [
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\58-마테리아의-조합과-성장-교환.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-review.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-intro.md"
+      ],
+      "locations": [
+        "outputs58:25",
+        "work review58:25",
+        "work intro58:25"
+      ],
+      "kind": "출전 구분 표의 한 행만 교체",
+      "current": "| 전체화 / 추가효과 | 앞선54번에서 남긴 원작용 잠정 이름 | 같은 물품의 공식 한국어 직접 근거는 아직 확인 못했다. 추가효과를 전체화로 옮긴 현재 T52는 다른 물건이므로 교정. 이름이 비슷한 다른 작품의 효과·다른 마테리아를 동일 물품의 이름 근거로 삼지 않음. |",
+      "proposed": "| 전체화 / 추가효과 | 전체화: Remake `080-SLU5B_TxtRes.csv` `$tk_slu5b_45_0261_0020_mbn_0`; 추가효과: 앞선54번의 잠정 이름 | 전체화는 같은 일본어 명칭을 인용한 공식 한국어 용례를 채택한다. 아이스크림 맛 이름의 인용이므로 원작 마테리아의 메뉴·기능 설명·획득 대사 전체를 직접 대조한 근거는 아니다. 추가효과는 동일 물품의 공식 한국어 직접 출전이 아직 미확인이다. 현재 T52의 전체화는 다른 물건이라 교정한다. |",
+      "reason": "전체화와 추가효과를 동일한 미확인 범주로 묶지 않는다. 54번의 전체화 잠정 제안이라는 잘못된 포괄 인용도 제거한다."
+    },
+    {
+      "targets": [
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\58-마테리아의-조합과-성장-교환.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-review.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-intro.md"
+      ],
+      "locations": [
+        "각 파일:28"
+      ],
+      "kind": "출전 설명 한 문단만 교체",
+      "current": "두 로컬 대조표에서 원작 `ぜんたいか`·`ついかこうか`의 동일 물품 정식 이름은 확인되지 않았다. 관련 발매작 이름과 함께 외부 검색도 했지만 이번에 직접 확인할 공식 한국어 근거는 찾지 못했다. 팬 위키·다른 게임의 일반적인 추가 효과 설명은 정식 표기로 인용하지 않았다. 이를 해당 공식 표기가 존재하지 않는다는 결론으로 쓰지 않는다. 검색 범위와 미확인 사항은 작업 기록에 남긴다.",
+      "proposed": "원작 `ぜんたいか`는 리메이크의 아이스크림 대사에서 같은 일본어 명칭과 정식 한국어 ‘전체화’ 용례를 확인했다. 이 근거는 명칭 인용이며, 원작 마테리아의 메뉴·기능 설명·획득 대사 전체를 직접 대조한 자료는 아니다. `ついかこうか`의 동일 물품 공식 한국어 직접 출전은 아직 확인하지 못해 ‘추가효과’를 잠정으로 둔다. 원작의 전투당 전체화 회수와 현대판 범위화 규칙은 구별한다. 팬 위키나 다른 게임의 일반적인 효과 설명을 공식 이름으로 쓰지 않았으며, 직접 근거 미확인을 공식 표기의 부재로 단정하지 않는다.",
+      "reason": "동일 물품의 직접 메뉴 출전 미확인과 공식 명칭 인용 용례가 있음을 동시에 정확하게 설명한다."
+    },
+    {
+      "targets": [
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\58-마테리아의-조합과-성장-교환.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-review.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58.txt",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-proposals.json"
+      ],
+      "locations": [
+        "outputs58/review58 T02 판단 근거 열",
+        "입력 파일3행의 이유 필드",
+        "JSON /2/reason (text_index=2, block=6)"
+      ],
+      "kind": "이유 문구만 교체",
+      "current": "같은 물품 공식 한국어는 미확인으로 기존54의 잠정 전체화 유지. 두 문장 말끝 구별.",
+      "proposed": "Remake 080-SLU5B/$tk_slu5b_45_0261_0020_mbn_0의 같은 일본어 명칭 인용과 정식 한국어 ‘전체화’를 채택. 아이스크림 대사 전체를 이 튜토리얼의 정식 번역으로 옮긴 것은 아니다. 두 문장 말끝 구별.",
+      "reason": "제안 번역과 일본어/현재 한글/제어는 그대로 두고 명칭 근거만 정리한다."
+    },
+    {
+      "targets": [
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\58-마테리아의-조합과-성장-교환.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-review.md",
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\build-native-tutorial58.py"
+      ],
+      "locations": [
+        "outputs58/review58:99의 마지막 두 문장",
+        "builder:115의 같은 문구 리터럴"
+      ],
+      "kind": "마지막 출전 확인 문장만 교체",
+      "current": "전체화·추가효과의 동일 물품 공식 한국어 확인은 남아 있으며 현재의 다른 물품 오역과 이 확인 과제를 구별한다.",
+      "proposed": "전체화의 공식 명칭 인용 용례와 원작 마테리아의 직접 메뉴·기능 대조는 구별했다. 추가효과의 동일 물품 공식 한국어 출전 확인은 남아 있으며, 현재 T52의 다른 물품 오역과도 구별한다.",
+      "reason": "새 설명과 충돌하지 않게 한다. 빌더를 수정하더라도 과거 빌더를 재실행하지 않는다."
+    },
+    {
+      "targets": [
+        "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\event-translation-progress.json"
+      ],
+      "locations": [
+        "/outstanding_checks/61 (현재 값이 일치하는지 먼저 확인)"
+      ],
+      "kind": "기존 확인 과제 문구만 정밀화",
+      "current": "58번 전체화/추가효과 동일 물품의 공식 한국어 직접 근거 미확인 유지. 관련작 검색에서 팬 위키/다른 게임 일반효과만으로 공식표기확정않음. 19개 오른쪽경계추정후보 및 현재창X변경2곳 실기확인. 원문1回는 같은수량의한번으로자연스럽게표현.",
+      "proposed": "58번 전체화는 리메이크의 같은 일본어 명칭 인용에서 공식 한국어 용례를 확인했다. 원작 마테리아의 직접 메뉴·기능 대조와 구별하며, 추가효과의 동일 물품 공식 한국어 출전은 미확인이다. 19개 오른쪽 경계 추정 후보와 현재 창 X 변경2곳은 실기 확인이 남았다. 원문1回는 같은 수량인 한 번으로 표현했다.",
+      "reason": "진행 수·완료율·번역 대사·다른 확인 과제는 바꾸지 않는다."
+    }
+  ],
+  "search_record_annotation": {
+    "file": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\propername-reference-search-58.json",
+    "pointer": "새 /verified_name_reference_usage/ぜんたいか",
+    "proposed_value": {
+      "edition": "Remake",
+      "file": "080-SLU5B_TxtRes.csv",
+      "id": "$tk_slu5b_45_0261_0020_mbn_0",
+      "name_JP": "ぜんたいか",
+      "name_KR": "전체화",
+      "use": "같은 일본어 명칭을 인용한 공식 한국어 용례",
+      "limits": "아이스크림 대사. 원작 마테리아 메뉴·기능 설명·획득 문장 전체의 직접 대조 아님."
+    },
+    "keep_historical_fields": "not_directly_verified_same_item_official_KR와 당시web_queries/web_result를 거짓으로 고치지 않는다. 같은 물품 직접 출전 미확인이라는 기존 사실은 여전히 성립하므로 명칭 인용 확인을 별도 주석으로 추가한다."
+  },
+  "related_file_links": {
+    "58_output": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\58-마테리아의-조합과-성장-교환.md",
+    "58_mirror": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-review.md",
+    "58_intro": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-intro.md",
+    "58_input": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58.txt",
+    "58_proposals": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\native-tutorial-58-proposals.json",
+    "58_builder": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\build-native-tutorial58.py",
+    "58_search_record": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\work\\propername-reference-search-58.json"
+  },
+  "uncertainties_retained": [
+    "원작 전체화 마테리아 자체의 정식 한국어 메뉴/기능/획득 문장 직접 대조는 아직 확보하지 못했다.",
+    "추가효과(ついかこうか)의 동일 물품 정식 한국어 직접 출전은 이번 검토로 해결되지 않았다.",
+    "이 한 건으로 다른 과거 고유명사의 출전 상태까지 검토·확정한 것은 아니다."
+  ],
+  "verification_for_root": {
+    "baseline_output_sha256": {
+      "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\22-신라-빌딩-63-65층-쿠폰과-모형.md": "206f3431a25a13eebd7a59c78d9f5d626f2111a2d5acb46ec9c2e49d5aac01c1",
+      "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\54-고수의-집과-클라우드의-복습-강의.md": "a1a6a333fab7f17894d2893ed9d7221052bdff3beb76994db18142dc2d2a5db7",
+      "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\번역 작업\\outputs\\58-마테리아의-조합과-성장-교환.md": "955c2791e0ff012eed20cfb08862459a741639ec633f3e328daa914af828b306"
+    },
+    "native58_all_fields_except_reason_canonical_sha256": "7497cc6afc98d1049e05010e0c3bbe4530e2bd4b9760caa248b5ecbb5ddc00a0",
+    "protected_projection_serialization": "각58개 JSON 레코드에서 reason만 제외한 목록을 json.dumps(ensure_ascii=False,sort_keys=True,separators=(comma,colon))로 UTF-8 직렬화한SHA256. 원문/현재/제안/제어/위치/상태 등은 모두 보호된다.",
+    "expected_translation_and_control_changes": 0,
+    "expected_new_coverage_rows": 0,
+    "do_not_rerun_old_builders_or_publishers": true,
+    "outputs54_and22_should_stay_byte_identical": true
+  },
+  "actions_taken": "이 보고서만 작성. outputs·기존 work·Pipeline·ROM·패치 수정 없음. 코드 빌드·게임 실행 없음."
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FF7 PS1 대사 검수</title>
+<style>
+  :root { color-scheme: light; font: 16px/1.55 system-ui, sans-serif; color: #1b2740; background: #f2f4f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  header { position: sticky; z-index: 1; top: 0; background: #f9fafc; border-bottom: 1px solid #cfd8e8; }
+  .bar, main { max-width: 76rem; margin: auto; padding: 1rem 2rem; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+  h1, h2, h3, p { margin: 0; }
+  h1 { font-size: 1.35rem; }
+  h2 { font-size: 1.1rem; }
+  h2 small { margin-inline-start: .5rem; font-size: .8rem; color: #485875; font-weight: 450; white-space: nowrap; }
+  h3 { font-size: .84rem; font-weight: 650; margin-bottom: .4rem; }
+  button { cursor: pointer; font: inherit; font-weight: 650; color: white; background: #224aaf; border: 0; border-radius: .5rem; padding: .65rem 1rem; }
+  button:disabled { cursor: default; color: #4f607a; background: #e0e7f3; }
+  button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #285cdf; outline-offset: 3px; }
+  .help { padding: .25rem 0 1rem; color: #41516f; }
+  .entry { background: white; border: 1px solid #ccd6e6; border-radius: .6rem; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+  .columns { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; margin: .8rem 0; }
+  .columns > article { min-width: 0; }
+  pre { font: inherit; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .preview { overflow-x: auto; color: #f1f3fc; background: #091441; border-radius: .35rem; padding: .5rem .7rem; }
+  .line { display: flex; align-items: center; width: max-content; min-height: 30px; }
+  .glyph { position: relative; flex: 0 0 var(--advance); height: 24px; }
+  .glyph::before { content: ""; position: absolute; inset: 0 auto auto 0; width: 24px; height: 24px;
+      background-image: var(--atlas); background-position: var(--x) var(--y); background-size: 504px auto;
+      image-rendering: pixelated; mix-blend-mode: screen; pointer-events: none; }
+  .page-break { margin-block: .25rem; padding-block: .15rem; border-top: 1px dashed #8c9ccc; }
+  .page-break, .control { font-size: .8rem; color: #c0d4ff; }
+  .control { margin-inline: .25rem; }
+  .button-glyph { margin-inline: .12rem; font-weight: 650; }
+  label { display: grid; grid-template-columns: 7rem minmax(0, 1fr); align-items: center; gap: .5rem; margin-top: .6rem; font-size: .9rem; }
+  input { font: inherit; width: 100%; border: 1px solid #8494b1; border-radius: .3rem; padding: .42rem .55rem; color: inherit; }
+  details { margin-top: .8rem; }
+  summary { cursor: pointer; font-weight: 600; }
+  .protected-section > summary { margin-bottom: .8rem; }
+  .protected { color: #4d4660; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: .55rem; }
+  .match { white-space: pre-wrap; overflow-wrap: anywhere; }
+  code { overflow-wrap: anywhere; color: #485875; }
+  @media (max-width: 650px) {
+    .bar, main { padding-inline: .85rem; }
+    .columns { grid-template-columns: minmax(0, 1fr); }
+  }
+  $sprites
+</style>
+<header>
+  <div class="bar">
+    <h1>FF7 PS1 대사 검수</h1>
+    <button type="submit" form="draft" disabled>수정한 대사 저장</button>
+  </div>
+</header>
+<main>
+  <p class="help">바꿀 구간에만 대사를 입력하세요. 저장한 JSON을 빌드에 사용할 수 있습니다.</p>
+  <form id="draft">
+    $sections
+  </form>
+  $protected
+</main>
+<script id="source" type="application/json">$data</script>
+<script>
+  const form = document.getElementById("draft");
+  const save = document.querySelector("button");
+  const inputs = [...form.querySelectorAll("input")];
+  const entries = JSON.parse(document.getElementById("source").textContent);
+
+  function updateSave() {
+    save.disabled = !inputs.some(input => input.value.trim());
+  }
+  form.addEventListener("input", updateSave);
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const draft = structuredClone(entries);
+    for (const input of inputs) {
+      if (input.value.trim()) draft[input.dataset.row].replace_runs[input.dataset.run].text = input.value;
+    }
+    const changes = draft.filter(row => row.replace_runs.some(run => run.text));
+    if (!changes.length) return;
+    const blob = new Blob([JSON.stringify(changes, null, 2) + "\n"], {type: "application/json"});
+    const href = URL.createObjectURL(blob);
+    const download = document.createElement("a");
+    download.href = href;
+    download.download = "field-edits-reviewed.json";
+    download.click();
+    setTimeout(() => URL.revokeObjectURL(href), 1000);
+  });
+  updateSave();
+</script>

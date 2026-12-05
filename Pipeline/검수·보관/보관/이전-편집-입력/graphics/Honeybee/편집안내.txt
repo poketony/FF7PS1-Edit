@@ -1,0 +1,19 @@
+꿀벌의 집 간판 편집
+
+main-sign-kr.png와 small-sign-kr.png를 편집하면 된다.
+큰 간판은 56×44, 작은 간판은 36×36이다.
+두 파일은 크기와 이름을 유지하고 투명도가 없는 PNG로 저장한다.
+
+Reference 폴더에는 일본어 원본과 편집 가능한 영역을 흰색으로 표시한
+main-sign-mask.png, small-sign-mask.png가 있다. 흰색 영역 안에 글자를
+그린다. PNG의 색은 게임에 들어갈 때 각 간판의 PS1 팔레트에 맞춰진다.
+field-preview.png는 기본 한글 도안을 적용했을 때의 배경 미리보기다.
+
+Pipeline의 그래픽-반영.cmd --ppf를 실행하면 편집한 PNG가 새 PPF에
+들어간다. DuckStation에서 ‘이미지 패치 적용’을 켜고 새 폴더의
+FF7-Korean-Revision.m3u를 연다.
+
+일본어 배경 확인에 사용한 Makou Reactor
+https://github.com/myst6re/makoureactor/releases/tag/v2.2.0
+PS1 배경 타일 배치 참고
+https://github.com/Xeeynamo/ff7-decomp/blob/33ce78c94021b2e1705785347da58a2ca30ba705/src/field/field_bg.c

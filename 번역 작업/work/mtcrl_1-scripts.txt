@@ -1,0 +1,304 @@
+03d0: set 50 01 00
+03d4: ret
+03d5: stpal 00 06 00 ff
+03da: if 50 01 00 00 0b
+03e0: set 50 00 42
+03e4: set 50 01 01
+03e8: skip 09
+03ea: set 50 00 48
+03ee: set 50 01 00
+03f2: mppal 00 55 50 00 10 00 00 00 ff
+03fc: ldpal 00 10 06 ff
+0401: back 27
+0403: ret
+0404: set 50 03 00
+0408: ret
+0409: stpal 00 0a 20 ff
+040e: if 50 03 00 00 0b
+0414: set 50 02 42
+0418: set 50 03 01
+041c: skip 09
+041e: set 50 02 32
+0422: set 50 03 00
+0426: mppal 00 55 50 20 30 02 02 02 ff
+0430: ldpal 00 30 0a ff
+0435: back 27
+0437: ret
+0438: mpnam 00
+043a: bmusc 00
+043c: music 01
+043e: ret
+043f: vwoft 00 80 00 00 00 00
+0446: ret
+0447: ret
+0448: ret
+0449: ret
+044a: ret
+044b: line fe ff 21 01 c9 fe f6 00 61 01 ea fe
+0458: ret
+0459: ret
+045a: ret
+045b: prqew 00 c3
+045e: ret
+045f: ret
+0460: ret
+0461: ret
+0462: ret
+0463: linon 01
+0465: ret
+0466: linon 00
+0468: ret
+0469: line fc ff 59 01 25 ff ba 00 cc 01 1c ff
+0476: ret
+0477: ret
+0478: ret
+0479: prqew 00 c4
+047c: ret
+047d: ret
+047e: ret
+047f: ret
+0480: ret
+0481: linon 01
+0483: ret
+0484: linon 00
+0486: ret
+0487: line 3c ff 3a 03 e1 ff ee ff 9d 03 24 00
+0494: ret
+0495: ret
+0496: ret
+0497: prqew 00 c5
+049a: ret
+049b: ret
+049c: ret
+049d: ret
+049e: ret
+049f: linon 01
+04a1: ret
+04a2: linon 00
+04a4: ret
+04a5: line 2f 00 2d 04 77 00 ed ff 1e 04 77 00
+04b2: ret
+04b3: ret
+04b4: ret
+04b5: preq 00 c6
+04b8: ret
+04b9: ret
+04ba: ret
+04bb: ret
+04bc: ret
+04bd: linon 01
+04bf: ret
+04c0: linon 00
+04c2: ret
+04c3: line ed ff 1e 04 77 00 58 ff 30 04 94 00
+04d0: ret
+04d1: ret
+04d2: ret
+04d3: preq 00 c7
+04d6: ret
+04d7: ret
+04d8: ret
+04d9: ret
+04da: ret
+04db: linon 01
+04dd: ret
+04de: linon 00
+04e0: ret
+04e1: char 00
+04e3: pc 00
+04e5: ret
+04e6: ret
+04e7: ret
+04e8: ret
+04e9: uc 01
+04eb: menu 01
+04ed: turnr 00 80 01 04 02
+04f3: anime 03 01
+04f6: wait 0f 00
+04f9: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0507: jump 00 00 50 00 d0 01 20 00 11 00
+0512: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+0520: wait 14 00
+0523: uc 00
+0525: menu 00
+0527: ret
+0528: uc 01
+052a: menu 01
+052c: turnr 00 00 01 04 02
+0532: anime 03 01
+0535: wait 0f 00
+0538: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0546: jump 00 00 50 00 09 01 1a 00 11 00
+0551: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+055f: wait 14 00
+0562: uc 00
+0564: menu 00
+0566: ret
+0567: uc 01
+0569: menu 01
+056b: turnr 00 60 01 04 02
+0571: anime 03 01
+0574: wait 0f 00
+0577: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0585: jump 00 00 22 00 80 04 35 00 11 00
+0590: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+059e: wait 14 00
+05a1: uc 00
+05a3: menu 00
+05a5: ret
+05a6: uc 01
+05a8: menu 01
+05aa: turnr 00 00 01 04 02
+05b0: anime 03 01
+05b3: wait 0f 00
+05b6: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+05c4: jump 00 00 14 00 e6 02 17 00 11 00
+05cf: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+05dd: wait 14 00
+05e0: uc 00
+05e2: menu 00
+05e4: ret
+05e5: uc 01
+05e7: menu 01
+05e9: turnr 00 00 01 04 02
+05ef: anime 03 01
+05f2: wait 0f 00
+05f5: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0603: jump 00 00 cf ff 40 03 26 00 11 00
+060e: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+061c: wait 14 00
+061f: uc 00
+0621: menu 00
+0623: ret
+0624: char 01
+0626: pc 02
+0628: ret
+0629: ret
+062a: ret
+062b: ret
+062c: uc 01
+062e: menu 01
+0630: turnr 00 80 01 04 02
+0636: anime 03 01
+0639: wait 0f 00
+063c: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+064a: jump 00 00 50 00 d0 01 20 00 11 00
+0655: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+0663: wait 14 00
+0666: uc 00
+0668: menu 00
+066a: ret
+066b: uc 01
+066d: menu 01
+066f: turnr 00 00 01 04 02
+0675: anime 03 01
+0678: wait 0f 00
+067b: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0689: jump 00 00 50 00 09 01 1a 00 11 00
+0694: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+06a2: wait 14 00
+06a5: uc 00
+06a7: menu 00
+06a9: ret
+06aa: uc 01
+06ac: menu 01
+06ae: turnr 00 60 01 04 02
+06b4: anime 03 01
+06b7: wait 0f 00
+06ba: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+06c8: jump 00 00 22 00 80 04 35 00 11 00
+06d3: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+06e1: wait 14 00
+06e4: uc 00
+06e6: menu 00
+06e8: ret
+06e9: uc 01
+06eb: menu 01
+06ed: turnr 00 00 01 04 02
+06f3: anime 03 01
+06f6: wait 0f 00
+06f9: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0707: jump 00 00 14 00 e6 02 17 00 11 00
+0712: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+0720: wait 14 00
+0723: uc 00
+0725: menu 00
+0727: ret
+0728: uc 01
+072a: menu 01
+072c: turnr 00 00 01 04 02
+0732: anime 03 01
+0735: wait 0f 00
+0738: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0746: jump 00 00 cf ff 40 03 26 00 11 00
+0751: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+075f: wait 14 00
+0762: uc 00
+0764: menu 00
+0766: ret
+0767: char 02
+0769: pc 08
+076b: ret
+076c: ret
+076d: ret
+076e: ret
+076f: uc 01
+0771: menu 01
+0773: turnr 00 80 01 04 02
+0779: anime 03 01
+077c: wait 13 00
+077f: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+078d: jump 00 00 50 00 d0 01 20 00 11 00
+0798: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+07a6: wait 0f 00
+07a9: uc 00
+07ab: menu 00
+07ad: ret
+07ae: uc 01
+07b0: menu 01
+07b2: turnr 00 00 01 04 02
+07b8: anime 03 01
+07bb: wait 13 00
+07be: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+07cc: jump 00 00 50 00 09 01 1a 00 11 00
+07d7: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+07e5: wait 0f 00
+07e8: uc 00
+07ea: menu 00
+07ec: ret
+07ed: uc 01
+07ef: menu 01
+07f1: turnr 00 60 01 04 02
+07f7: anime 03 01
+07fa: wait 13 00
+07fd: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+080b: jump 00 00 22 00 80 04 35 00 11 00
+0816: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+0824: wait 0f 00
+0827: uc 00
+0829: menu 00
+082b: ret
+082c: uc 01
+082e: menu 01
+0830: turnr 00 00 01 04 02
+0836: anime 03 01
+0839: wait 13 00
+083c: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+084a: jump 00 00 14 00 e6 02 17 00 11 00
+0855: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+0863: wait 0f 00
+0866: uc 00
+0868: menu 00
+086a: ret
+086b: uc 01
+086d: menu 01
+086f: turnr 00 00 01 04 02
+0875: anime 03 01
+0878: wait 13 00
+087b: akao 00 00 00 28 40 e9 00 00 00 00 00 00 00
+0889: jump 00 00 cf ff 40 03 26 00 11 00
+0894: akao 00 00 00 28 40 38 00 00 00 00 00 00 00
+08a2: wait 0f 00
+08a5: uc 00
+08a7: menu 00
+08a9: ret

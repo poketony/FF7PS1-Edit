@@ -1,0 +1,2399 @@
+[
+  {
+    "scene": 135,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 135,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ステルシーステップ",
+    "korean": "스텔시 스태프",
+    "status": "editable",
+    "japanese_hex": "58 64 8A 56 D0 58 64 9C 2D",
+    "patched_hex": "58 FC 64 B0 E4 58 FC 5B A4",
+    "modern_candidates": [],
+    "formations": [
+      541,
+      542,
+      543
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스텔시 스태프",
+      "2": "스텔시 스태프",
+      "3": "스텔시 스태프"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스텔시 스텝",
+    "reason": "ステップ를 스태프라는 다른 말로 옮긴 현행을 수정. 원작 이름을 스텔시 스텝으로 읽음. 전체명 직접 정식 한국어는 확인하지 못한 잠정 표기.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (135, 'enemy', 0, None, None): no native battle glyph for U+D15D / 디스크2: (135, 'enemy', 0, None, None): no native battle glyph for U+D15D / 디스크3: (135, 'enemy', 0, None, None): no native battle glyph for U+D15D"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 135,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 136,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ニーズヘッグ",
+    "korean": "니즈 헤그",
+    "status": "editable",
+    "japanese_hex": "74 D0 18 46 9C 0E",
+    "patched_hex": "32 E0 E4 46 24",
+    "modern_candidates": [],
+    "formations": [
+      540,
+      542
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "니즈 헤그",
+      "2": "니즈 헤그",
+      "3": "니즈 헤그"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "니드호그",
+    "reason": "다른 정식 발매작 FFXIV의 같은 일본어 고유명 ニーズヘッグ의 한국어 니드호그를 채택. 원작의 이 적과 XIV의 사룡이 같은 개체라는 뜻은 아님.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [],
+    "related_title_name_evidence": {
+      "name": "ニーズヘッグ",
+      "adopted_korean": "니드호그",
+      "japanese_official_url": "https://jp.finalfantasyxiv.com/pr/special/3_5_The_Far_Edge_Of_Fate/",
+      "japanese_read_basis": "ソーム・アル 소개에서 邪竜「ニーズヘッグ」 확인.",
+      "korean_official_url": "https://guide.ff14.co.kr/lodestone/db/duty/5a3c9c4fa40",
+      "korean_read_basis": "극 니드호그 토벌전 제목과 우두머리 니드호그 확인.",
+      "scope": "동명 고유명사의 다른 정식 발매작 표기를 채택. FFVII 적과 FFXIV 사룡의 개체 동일성·설정 공유를 주장하지 않음.",
+      "cc_reunion_direct_official_korean_name_found": false,
+      "checked_date": "2026-12-05"
+    }
+  },
+  {
+    "scene": 135,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 541,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "トリプルアタック",
+    "korean": "트리플 어택",
+    "status": "editable",
+    "japanese_hex": "66 88 2D 8A 6A 5E 9C 4E",
+    "patched_hex": "66 88 7D E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      541,
+      542,
+      543
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "트리플 어택",
+      "2": "트리플 어택",
+      "3": "트리플 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x0071",
+          "offset_in_scene": "0x0ef1"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "트리플 어택",
+    "reason": "자연스러운 현행 유지. 현대의 다른 トリプルスラッシュ라는 기술명으로 바꾸지 않음. 전체명 직접 공식 출전 미확인.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 135,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 92,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "死の宣告",
+    "korean": "죽음의 선고",
+    "status": "editable",
+    "japanese_hex": "FA 26 7B FA 27 FA 28",
+    "patched_hex": "FB E3 8C 7B E4 FB 50 1E",
+    "modern_candidates": [],
+    "formations": [
+      541,
+      542,
+      543
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "죽음의 선고",
+      "2": "죽음의 선고",
+      "3": "죽음의 선고"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x004c",
+          "offset_in_scene": "0x0ecc"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "죽음의 선고",
+    "reason": "Remake 상태명 $status_icon_name_028의 전체 일본어 死の宣告와 정식 한국어가 일치하는 현행 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_icon_name_028",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "死の宣告",
+        "korean": "죽음의 선고",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 135,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 542,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "毒のキバ",
+    "korean": "독니",
+    "status": "editable",
+    "japanese_hex": "FA 97 7B 4C 00",
+    "patched_hex": "4C 32",
+    "modern_candidates": [],
+    "formations": [
+      540,
+      542
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "독니",
+      "2": "독니",
+      "3": "독니"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x00fb",
+          "offset_in_scene": "0x0f7b"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "독니",
+    "reason": "독이 있는 송곳니라는 원뜻을 간결하게 옮긴 현행 유지. 전체명 직접 공식 대조는 확인하지 못함.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 135,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 543,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ホールトウィップ",
+    "korean": "할트 위프",
+    "status": "editable",
+    "japanese_hex": "48 D0 8A 66 68 A6 9C 2D",
+    "patched_hex": "04 66 E4 6A A4",
+    "modern_candidates": [],
+    "formations": [
+      540,
+      542
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "할트 위프",
+      "2": "할트 위프",
+      "3": "할트 위프"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x015a",
+          "offset_in_scene": "0x0fda"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "홀트 윕",
+    "reason": "ホールト의 표기와 ウィップ를 반영. ウィップ는 Remake ドレインウィップ의 정식 윕을 참고. 전체 이름이 공식 확인된 것처럼 쓰지 않는 잠정 표기.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (135, 'ability', 3, None, None): no native battle glyph for U+C715 / 디스크2: (135, 'ability', 3, None, None): no native battle glyph for U+C715 / 디스크3: (135, 'ability', 3, None, None): no native battle glyph for U+C715"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_BloodTaste_Drain",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "ドレインウィップ",
+        "korean": "드레인 윕",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 136,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 134,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ギ族の亡霊",
+    "korean": "기족의 망령",
+    "status": "editable",
+    "japanese_hex": "0C FB B6 7B FB B7 FB B8",
+    "patched_hex": "71 FB DC 7B E4 FA C6 FA A8",
+    "modern_candidates": [],
+    "formations": [
+      547
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "기족의 망령",
+      "2": "기족의 망령",
+      "3": "기족의 망령"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "기족의 망령",
+    "reason": "Rebirth 부겐하겐의 기족의 망령이라는 정식 어휘와 같은 현행 유지. 현대의 별도 고유 개체 이름으로 바꾸지 않음.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_6100_0100_00_bgh",
+        "jp_actor": "ブーゲンハーゲン",
+        "kr_actor": "부겐하겐",
+        "japanese": "いまのは　ギ族の亡霊じゃ",
+        "korean": "방금 그건 기족의 망령이다",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 136,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 135,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ステルシーステップ",
+    "korean": "스텔시 스태프",
+    "status": "editable",
+    "japanese_hex": "58 64 8A 56 D0 58 64 9C 2D",
+    "patched_hex": "58 FC 64 B0 E4 58 FC 5B A4",
+    "modern_candidates": [],
+    "formations": [
+      544,
+      546
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스텔시 스태프",
+      "2": "스텔시 스태프",
+      "3": "스텔시 스태프"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스텔시 스텝",
+    "reason": "ステップ를 스태프라는 다른 말로 옮긴 현행을 수정. 원작 이름을 스텔시 스텝으로 읽음. 전체명 직접 정식 한국어는 확인하지 못한 잠정 표기.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (136, 'enemy', 1, None, None): no native battle glyph for U+D15D / 디스크2: (136, 'enemy', 1, None, None): no native battle glyph for U+D15D / 디스크3: (136, 'enemy', 1, None, None): no native battle glyph for U+D15D"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 136,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 136,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ニーズヘッグ",
+    "korean": "니즈 헤그",
+    "status": "editable",
+    "japanese_hex": "74 D0 18 46 9C 0E",
+    "patched_hex": "32 E0 E4 46 24",
+    "modern_candidates": [],
+    "formations": [
+      545
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "니즈 헤그",
+      "2": "니즈 헤그",
+      "3": "니즈 헤그"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "니드호그",
+    "reason": "다른 정식 발매작 FFXIV의 같은 일본어 고유명 ニーズヘッグ의 한국어 니드호그를 채택. 원작의 이 적과 XIV의 사룡이 같은 개체라는 뜻은 아님.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [],
+    "related_title_name_evidence": {
+      "name": "ニーズヘッグ",
+      "adopted_korean": "니드호그",
+      "japanese_official_url": "https://jp.finalfantasyxiv.com/pr/special/3_5_The_Far_Edge_Of_Fate/",
+      "japanese_read_basis": "ソーム・アル 소개에서 邪竜「ニーズヘッグ」 확인.",
+      "korean_official_url": "https://guide.ff14.co.kr/lodestone/db/duty/5a3c9c4fa40",
+      "korean_read_basis": "극 니드호그 토벌전 제목과 우두머리 니드호그 확인.",
+      "scope": "동명 고유명사의 다른 정식 발매작 표기를 채택. FFVII 적과 FFXIV 사룡의 개체 동일성·설정 공유를 주장하지 않음.",
+      "cc_reunion_direct_official_korean_name_found": false,
+      "checked_date": "2026-12-05"
+    }
+  },
+  {
+    "scene": 136,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 539,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "くしざし",
+    "korean": "꼬챙이",
+    "status": "editable",
+    "japanese_hex": "4F 57 15 57",
+    "patched_hex": "FB 94 FC 1E 6C",
+    "modern_candidates": [],
+    "formations": [
+      547
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "꼬챙이",
+      "2": "꼬챙이",
+      "3": "꼬챙이"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x006b",
+          "offset_in_scene": "0x0eeb"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x00cf",
+          "offset_in_scene": "0x0f4f"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x00d8",
+          "offset_in_scene": "0x0f58"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              2
+            ]
+          ],
+          "at": "0x0144",
+          "offset_in_scene": "0x0fc4"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "꿰뚫기",
+    "reason": "창으로 꿰뚫는 공격명. 현행 꼬챙이라는 물건명보다 기술의 동작이 드러나도록 제안. 직접 전체 공식 출전 미확인.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (136, 'ability', 0, None, None): no native battle glyph for U+AFF0 / 디스크2: (136, 'ability', 0, None, None): no native battle glyph for U+AFF0 / 디스크3: (136, 'ability', 0, None, None): no native battle glyph for U+AFF0"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 136,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 540,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "地獄のヤリ",
+    "korean": "지옥의 창",
+    "status": "editable",
+    "japanese_hex": "FA 03 FA 04 7B 90 88",
+    "patched_hex": "9B FB A3 7B E4 FC 1A",
+    "modern_candidates": [],
+    "formations": [
+      547
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "지옥의 창",
+      "2": "지옥의 창",
+      "3": "지옥의 창"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x00c6",
+          "offset_in_scene": "0x0f46"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "지옥의 창",
+    "reason": "원문의 뜻과 공격명에 맞는 현행 유지. 직접 전체 공식 출전 미확인.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 136,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 92,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "死の宣告",
+    "korean": "죽음의 선고",
+    "status": "editable",
+    "japanese_hex": "FA 26 7B FA 27 FA 28",
+    "patched_hex": "FB E3 8C 7B E4 FB 50 1E",
+    "modern_candidates": [],
+    "formations": [
+      544,
+      546,
+      547
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "죽음의 선고",
+      "2": "죽음의 선고",
+      "3": "죽음의 선고"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              2
+            ]
+          ],
+          "at": "0x0130",
+          "offset_in_scene": "0x0fb0"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x018c",
+          "offset_in_scene": "0x100c"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "죽음의 선고",
+    "reason": "Remake 상태명 $status_icon_name_028의 전체 일본어 死の宣告와 정식 한국어가 일치하는 현행 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_icon_name_028",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "死の宣告",
+        "korean": "죽음의 선고",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 136,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 541,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "トリプルアタック",
+    "korean": "트리플 어택",
+    "status": "editable",
+    "japanese_hex": "66 88 2D 8A 6A 5E 9C 4E",
+    "patched_hex": "66 88 7D E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      544,
+      546
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "트리플 어택",
+      "2": "트리플 어택",
+      "3": "트리플 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x01b1",
+          "offset_in_scene": "0x1031"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "트리플 어택",
+    "reason": "자연스러운 현행 유지. 현대의 다른 トリプルスラッシュ라는 기술명으로 바꾸지 않음. 전체명 직접 공식 출전 미확인.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 136,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 542,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "毒のキバ",
+    "korean": "독니",
+    "status": "editable",
+    "japanese_hex": "FA 97 7B 4C 00",
+    "patched_hex": "4C 32",
+    "modern_candidates": [],
+    "formations": [
+      545
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "독니",
+      "2": "독니",
+      "3": "독니"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x023b",
+          "offset_in_scene": "0x10bb"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "독니",
+    "reason": "독이 있는 송곳니라는 원뜻을 간결하게 옮긴 현행 유지. 전체명 직접 공식 대조는 확인하지 못함.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 136,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 543,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ホールトウィップ",
+    "korean": "할트 위프",
+    "status": "editable",
+    "japanese_hex": "48 D0 8A 66 68 A6 9C 2D",
+    "patched_hex": "04 66 E4 6A A4",
+    "modern_candidates": [],
+    "formations": [
+      545
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "할트 위프",
+      "2": "할트 위프",
+      "3": "할트 위프"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x029a",
+          "offset_in_scene": "0x111a"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "홀트 윕",
+    "reason": "ホールト의 표기와 ウィップ를 반영. ウィップ는 Remake ドレインウィップ의 정식 윕을 참고. 전체 이름이 공식 확인된 것처럼 쓰지 않는 잠정 표기.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (136, 'ability', 5, None, None): no native battle glyph for U+C715 / 디스크2: (136, 'ability', 5, None, None): no native battle glyph for U+C715 / 디스크3: (136, 'ability', 5, None, None): no native battle glyph for U+C715"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_BloodTaste_Drain",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "ドレインウィップ",
+        "korean": "드레인 윕",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 137,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 135,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ステルシーステップ",
+    "korean": "스텔시 스태프",
+    "status": "editable",
+    "japanese_hex": "58 64 8A 56 D0 58 64 9C 2D",
+    "patched_hex": "58 FC 64 B0 E4 58 FC 5B A4",
+    "modern_candidates": [],
+    "formations": [
+      548,
+      549
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스텔시 스태프",
+      "2": "스텔시 스태프",
+      "3": "스텔시 스태프"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스텔시 스텝",
+    "reason": "ステップ를 스태프라는 다른 말로 옮긴 현행을 수정. 원작 이름을 스텔시 스텝으로 읽음. 전체명 직접 정식 한국어는 확인하지 못한 잠정 표기.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (137, 'enemy', 0, None, None): no native battle glyph for U+D15D / 디스크2: (137, 'enemy', 0, None, None): no native battle glyph for U+D15D / 디스크3: (137, 'enemy', 0, None, None): no native battle glyph for U+D15D"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 137,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 136,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ニーズヘッグ",
+    "korean": "니즈 헤그",
+    "status": "editable",
+    "japanese_hex": "74 D0 18 46 9C 0E",
+    "patched_hex": "32 E0 E4 46 24",
+    "modern_candidates": [],
+    "formations": [
+      548
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "니즈 헤그",
+      "2": "니즈 헤그",
+      "3": "니즈 헤그"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "니드호그",
+    "reason": "다른 정식 발매작 FFXIV의 같은 일본어 고유명 ニーズヘッグ의 한국어 니드호그를 채택. 원작의 이 적과 XIV의 사룡이 같은 개체라는 뜻은 아님.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [],
+    "related_title_name_evidence": {
+      "name": "ニーズヘッグ",
+      "adopted_korean": "니드호그",
+      "japanese_official_url": "https://jp.finalfantasyxiv.com/pr/special/3_5_The_Far_Edge_Of_Fate/",
+      "japanese_read_basis": "ソーム・アル 소개에서 邪竜「ニーズヘッグ」 확인.",
+      "korean_official_url": "https://guide.ff14.co.kr/lodestone/db/duty/5a3c9c4fa40",
+      "korean_read_basis": "극 니드호그 토벌전 제목과 우두머리 니드호그 확인.",
+      "scope": "동명 고유명사의 다른 정식 발매작 표기를 채택. FFVII 적과 FFXIV 사룡의 개체 동일성·설정 공유를 주장하지 않음.",
+      "cc_reunion_direct_official_korean_name_found": false,
+      "checked_date": "2026-12-05"
+    }
+  },
+  {
+    "scene": 137,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 137,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スティンガー",
+    "korean": "스팅거-",
+    "status": "editable",
+    "japanese_hex": "58 64 A6 98 0A D0",
+    "patched_hex": "58 FC 72 18 D0",
+    "modern_candidates": [],
+    "formations": [
+      551
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스팅거-",
+      "2": "스팅거-",
+      "3": "스팅거-"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "스팅어",
+    "reason": "Remake ツインスティンガー의 정식 스팅어 어휘를 참고하고 현행의 긴 붙임표를 제거. 무기와 이 적의 동일성이나 원작 적명의 직접 공식 출전을 주장하지 않음.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$Item_W_TSW_0005",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "ツインスティンガー",
+        "korean": "트윈 스팅어",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 541,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "トリプルアタック",
+    "korean": "트리플 어택",
+    "status": "editable",
+    "japanese_hex": "66 88 2D 8A 6A 5E 9C 4E",
+    "patched_hex": "66 88 7D E4 09 FC 5C",
+    "modern_candidates": [],
+    "formations": [
+      548,
+      549
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "트리플 어택",
+      "2": "트리플 어택",
+      "3": "트리플 어택"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x0071",
+          "offset_in_scene": "0x0ef1"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "트리플 어택",
+    "reason": "자연스러운 현행 유지. 현대의 다른 トリプルスラッシュ라는 기술명으로 바꾸지 않음. 전체명 직접 공식 출전 미확인.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 92,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "死の宣告",
+    "korean": "죽음의 선고",
+    "status": "editable",
+    "japanese_hex": "FA 26 7B FA 27 FA 28",
+    "patched_hex": "FB E3 8C 7B E4 FB 50 1E",
+    "modern_candidates": [],
+    "formations": [
+      548,
+      549
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "죽음의 선고",
+      "2": "죽음의 선고",
+      "3": "죽음의 선고"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x004c",
+          "offset_in_scene": "0x0ecc"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "죽음의 선고",
+    "reason": "Remake 상태명 $status_icon_name_028의 전체 일본어 死の宣告와 정식 한국어가 일치하는 현행 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_icon_name_028",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "死の宣告",
+        "korean": "죽음의 선고",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 542,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "毒のキバ",
+    "korean": "독니",
+    "status": "editable",
+    "japanese_hex": "FA 97 7B 4C 00",
+    "patched_hex": "4C 32",
+    "modern_candidates": [],
+    "formations": [
+      548
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "독니",
+      "2": "독니",
+      "3": "독니"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x00fb",
+          "offset_in_scene": "0x0f7b"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "독니",
+    "reason": "독이 있는 송곳니라는 원뜻을 간결하게 옮긴 현행 유지. 전체명 직접 공식 대조는 확인하지 못함.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 543,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ホールトウィップ",
+    "korean": "할트 위프",
+    "status": "editable",
+    "japanese_hex": "48 D0 8A 66 68 A6 9C 2D",
+    "patched_hex": "04 66 E4 6A A4",
+    "modern_candidates": [],
+    "formations": [
+      548
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "할트 위프",
+      "2": "할트 위프",
+      "3": "할트 위프"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x015a",
+          "offset_in_scene": "0x0fda"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "홀트 윕",
+    "reason": "ホールト의 표기와 ウィップ를 반영. ウィップ는 Remake ドレインウィップ의 정식 윕을 참고. 전체 이름이 공식 확인된 것처럼 쓰지 않는 잠정 표기.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (137, 'ability', 3, None, None): no native battle glyph for U+C715 / 디스크2: (137, 'ability', 3, None, None): no native battle glyph for U+C715 / 디스크3: (137, 'ability', 3, None, None): no native battle glyph for U+C715"
+    ],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_BloodTaste_Drain",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "ドレインウィップ",
+        "korean": "드레인 윕",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 544,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スティング",
+    "korean": "스팅그",
+    "status": "editable",
+    "japanese_hex": "58 64 A6 98 0E",
+    "patched_hex": "58 FC 72 24",
+    "modern_candidates": [],
+    "formations": [
+      551
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스팅그",
+      "2": "스팅그",
+      "3": "스팅그"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x01b2",
+          "offset_in_scene": "0x1032"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x01c9",
+          "offset_in_scene": "0x1049"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x0206",
+          "offset_in_scene": "0x1086"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x024c",
+          "offset_in_scene": "0x10cc"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "스팅",
+    "reason": "スティング에 맞게 현행 스팅그의 불필요한 끝 음절 수정. 공격명 전체 공식 출전은 확인하지 못함.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 545,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "スティングボム",
+    "korean": "스팅그 봄",
+    "status": "editable",
+    "japanese_hex": "58 64 A6 98 0E 08 80",
+    "patched_hex": "58 FC 72 24 E4 FB 33",
+    "modern_candidates": [],
+    "formations": [
+      551
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "스팅그 봄",
+      "2": "스팅그 봄",
+      "3": "스팅그 봄"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x01f5",
+          "offset_in_scene": "0x1075"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              2
+            ]
+          ],
+          "at": "0x0287",
+          "offset_in_scene": "0x1107"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              2
+            ]
+          ],
+          "at": "0x02c0",
+          "offset_in_scene": "0x1140"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "스팅 봄",
+    "reason": "같은 スティング를 스팅으로 통일하고 ボム의 봄을 유지. 전체 기술명은 잠정 표기.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 137,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 546,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "乱れ突き",
+    "korean": "발광",
+    "status": "editable",
+    "japanese_hex": "FA 4C 8D FB 5C 4D",
+    "patched_hex": "63 FA 1F",
+    "modern_candidates": [],
+    "formations": [
+      551
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "발광",
+      "2": "발광",
+      "3": "발광"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x023b",
+          "offset_in_scene": "0x10bb"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "마구 찌르기",
+    "reason": "乱れ突き는 어지럽게 잇달아 찌르는 기술. 현행 발광은 찌르기 동작을 지워 원작 뜻에 맞춰 수정. 직접 전체 공식 출전 미확인.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "enemy",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 134,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ギ族の亡霊",
+    "korean": "기족의 망령",
+    "status": "editable",
+    "japanese_hex": "0C FB B6 7B FB B7 FB B8",
+    "patched_hex": "71 FB DC 7B E4 FA C6 FA A8",
+    "modern_candidates": [],
+    "formations": [
+      552,
+      553,
+      554
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "기족의 망령",
+      "2": "기족의 망령",
+      "3": "기족의 망령"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "기족의 망령",
+    "reason": "Rebirth 부겐하겐의 기족의 망령이라는 정식 어휘와 같은 현행 유지. 현대의 별도 고유 개체 이름으로 바꾸지 않음.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_6100_0100_00_bgh",
+        "jp_actor": "ブーゲンハーゲン",
+        "kr_actor": "부겐하겐",
+        "japanese": "いまのは　ギ族の亡霊じゃ",
+        "korean": "방금 그건 기족의 망령이다",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "enemy",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 138,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ソウルファイア",
+    "korean": "소울 파이어",
+    "status": "editable",
+    "japanese_hex": "5C 68 8A 44 A4 6C 6A",
+    "patched_hex": "73 FB B3 E4 08 6C 09",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "소울 파이어",
+      "2": "소울 파이어",
+      "3": "소울 파이어"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "소울 파이어",
+    "reason": "원작의 ファイア와 현재 음역 유지. 현대의 다른 소울 계열 적·기술 이름을 원문 차이 없이 이식하지 않음. 직접 전체 공식 출전은 남음.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "enemy",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 139,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ギ・ナタタク",
+    "korean": "기 나타타쿠",
+    "status": "editable",
+    "japanese_hex": "0C CE 72 5E 5E 4E",
+    "patched_hex": "71 E4 28 A2 A2 57",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "기 나타타쿠",
+      "2": "기 나타타쿠",
+      "3": "기 나타타쿠"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "text": "기 나타타쿠",
+    "reason": "Rebirth 7700_3400의 일본어 화자 ギ・ナタタク와 한국어 화자 기 나타타쿠, 자기소개에 같은 이름이 직접 대응. 원작 보스명도 그 정식 표기로 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8600-COSME_TxtRes.csv",
+        "id": "$C2910_MAIN_7700_3400_00_ntk",
+        "jp_actor": "ギ・ナタタク",
+        "kr_actor": "기 나타타쿠",
+        "japanese": "我が名は　ギ・ナタタク",
+        "korean": "내 이름은 기 나타타쿠",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": true,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 0,
+    "actor": null,
+    "script": null,
+    "entity_id": 539,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "くしざし",
+    "korean": "꼬챙이",
+    "status": "editable",
+    "japanese_hex": "4F 57 15 57",
+    "patched_hex": "FB 94 FC 1E 6C",
+    "modern_candidates": [],
+    "formations": [
+      552,
+      553,
+      554
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "꼬챙이",
+      "2": "꼬챙이",
+      "3": "꼬챙이"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x006b",
+          "offset_in_scene": "0x0eeb"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x00cf",
+          "offset_in_scene": "0x0f4f"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x00d8",
+          "offset_in_scene": "0x0f58"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              2
+            ]
+          ],
+          "at": "0x0144",
+          "offset_in_scene": "0x0fc4"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "꿰뚫기",
+    "reason": "창으로 꿰뚫는 공격명. 현행 꼬챙이라는 물건명보다 기술의 동작이 드러나도록 제안. 직접 전체 공식 출전 미확인.",
+    "review_status": "draft_needs_glyph_mapping_and_term_confirmation",
+    "new_coverage": true,
+    "checks": [
+      "현재 네이티브 글꼴 매핑 첫 실패: 디스크1: (138, 'ability', 0, None, None): no native battle glyph for U+AFF0 / 디스크2: (138, 'ability', 0, None, None): no native battle glyph for U+AFF0 / 디스크3: (138, 'ability', 0, None, None): no native battle glyph for U+AFF0"
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 1,
+    "actor": null,
+    "script": null,
+    "entity_id": 540,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "地獄のヤリ",
+    "korean": "지옥의 창",
+    "status": "editable",
+    "japanese_hex": "FA 03 FA 04 7B 90 88",
+    "patched_hex": "9B FB A3 7B E4 FC 1A",
+    "modern_candidates": [],
+    "formations": [
+      552,
+      553,
+      554
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "지옥의 창",
+      "2": "지옥의 창",
+      "3": "지옥의 창"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at": "0x00c6",
+          "offset_in_scene": "0x0f46"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "지옥의 창",
+    "reason": "원문의 뜻과 공격명에 맞는 현행 유지. 직접 전체 공식 출전 미확인.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 2,
+    "actor": null,
+    "script": null,
+    "entity_id": 92,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "死の宣告",
+    "korean": "죽음의 선고",
+    "status": "editable",
+    "japanese_hex": "FA 26 7B FA 27 FA 28",
+    "patched_hex": "FB E3 8C 7B E4 FB 50 1E",
+    "modern_candidates": [],
+    "formations": [
+      552,
+      553,
+      554
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "죽음의 선고",
+      "2": "죽음의 선고",
+      "3": "죽음의 선고"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              2
+            ]
+          ],
+          "at": "0x0130",
+          "offset_in_scene": "0x0fb0"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": true,
+      "runtime_display_verified": false
+    },
+    "text": "죽음의 선고",
+    "reason": "Remake 상태명 $status_icon_name_028의 전체 일본어 死の宣告와 정식 한국어가 일치하는 현행 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$status_icon_name_028",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "死の宣告",
+        "korean": "죽음의 선고",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 813,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "戻る",
+    "korean": "키을",
+    "status": "editable",
+    "japanese_hex": "FC 53 8B",
+    "patched_hex": "FC 53 8B",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "키을",
+      "2": "키을",
+      "3": "키을"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x01c7",
+          "offset_in_scene": "0x1047"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x022e",
+          "offset_in_scene": "0x10ae"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "돌아가기",
+    "reason": "소울 파이어가 되돌아가는 원작 내부 기술명. 현행 키을이라는 추출값을 원문에 근거해 복원. AI 호출은 있으나 플레이어에게 보이는 이름인지 실기 확인은 별도.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [
+      "원본 AI 실제 호출 확인. 내부 기술명과 실제 화면에 표시되는 이름은 구별하며 구동 검수 남음."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 5,
+    "actor": null,
+    "script": null,
+    "entity_id": 28,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ファイラ",
+    "korean": "파이라",
+    "status": "editable",
+    "japanese_hex": "44 A4 6C 86",
+    "patched_hex": "08 6C A8",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_HedgehogPie_TripleFira",
+        "korean": "파이라",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "파이라",
+      "2": "파이라",
+      "3": "파이라"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x0200",
+          "offset_in_scene": "0x1080"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              1,
+              1
+            ]
+          ],
+          "at": "0x026f",
+          "offset_in_scene": "0x10ef"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "파이라",
+    "reason": "Remake $bt_HedgehogPie_TripleFira의 전체 일본어 ファイラ와 정식 한국어 파이라가 일치. 현행 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_HedgehogPie_TripleFira",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "ファイラ",
+        "korean": "파이라",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 6,
+    "actor": null,
+    "script": null,
+    "entity_id": 547,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ヤリ攻撃",
+    "korean": "창 공격",
+    "status": "editable",
+    "japanese_hex": "90 88 FA 68 FA 2C",
+    "patched_hex": "FC 1A E4 FA 1E CA",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "창 공격",
+      "2": "창 공격",
+      "3": "창 공격"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x033f",
+          "offset_in_scene": "0x11bf"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x03aa",
+          "offset_in_scene": "0x122a"
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x0414",
+          "offset_in_scene": "0x1294"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "창 공격",
+    "reason": "창으로 공격한다는 원문에 맞는 현행 유지. 공식판의 다른 고유 기술 이름을 만들어 넣지 않음.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 924,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "乗り移り",
+    "korean": "침투",
+    "status": "editable",
+    "japanese_hex": "FC 19 89 FC 51 89",
+    "patched_hex": "C9 FC 6A",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "침투",
+      "2": "침투",
+      "3": "침투"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x0374",
+          "offset_in_scene": "0x11f4"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "빙의",
+    "reason": "영혼이 몸에 옮겨 붙는 보스·소울 파이어의 문맥. 현행 침투보다 의미가 명확한 빙의. 실제 AI 호출이 있는924·925에는 같은 이름, 직접 호출 없는548은 같은 후보로 따로 보류.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 8,
+    "actor": null,
+    "script": null,
+    "entity_id": 925,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "乗り移り",
+    "korean": "침투",
+    "status": "editable",
+    "japanese_hex": "FC 19 89 FC 51 89",
+    "patched_hex": "C9 FC 6A",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "침투",
+      "2": "침투",
+      "3": "침투"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x03de",
+          "offset_in_scene": "0x125e"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "빙의",
+    "reason": "영혼이 몸에 옮겨 붙는 보스·소울 파이어의 문맥. 현행 침투보다 의미가 명확한 빙의. 실제 AI 호출이 있는924·925에는 같은 이름, 직접 호출 없는548은 같은 후보로 따로 보류.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 9,
+    "actor": null,
+    "script": null,
+    "entity_id": 333,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ドレイン",
+    "korean": "드레인",
+    "status": "editable",
+    "japanese_hex": "26 8C 6C 98",
+    "patched_hex": "02 DC 8F",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "드레인",
+      "2": "드레인",
+      "3": "드레인"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x0325",
+          "offset_in_scene": "0x11a5"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "드레인",
+    "reason": "원작의 드레인과 현행 유지. Remake 라이프 드레인 등의 정식 구성 어휘를 참고하며 전체 일본어가 같은 독립 기술명 출전이라고 과장하지 않음.",
+    "review_status": "draft_needs_official_term_confirmation",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_BrainPod_DrainHP",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "ライフドレイン",
+        "korean": "라이프 드레인",
+        "exact_full_Japanese_name": false,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 10,
+    "actor": null,
+    "script": null,
+    "entity_id": 392,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "アスピル",
+    "korean": "아스필",
+    "status": "editable",
+    "japanese_hex": "6A 58 2B 8A",
+    "patched_hex": "7A 58 FC 8A",
+    "modern_candidates": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_PC0003_Burst001",
+        "korean": "아스필",
+        "native_glyphs_available": true
+      }
+    ],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "아스필",
+      "2": "아스필",
+      "3": "아스필"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x0336",
+          "offset_in_scene": "0x11b6"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "아스필",
+    "reason": "Remake $bt_PC0003_Burst001의 전체 일본어 アスピル와 정식 한국어 아스필이 일치. 현행 유지.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$bt_PC0003_Burst001",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "アスピル",
+        "korean": "아스필",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 11,
+    "actor": null,
+    "script": null,
+    "entity_id": 22,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "デバリア",
+    "korean": "그당리위",
+    "status": "editable",
+    "japanese_hex": "24 00 88 6A",
+    "patched_hex": "24 00 88 6A",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "그당리위",
+      "2": "그당리위",
+      "3": "그당리위"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              1
+            ]
+          ],
+          "at": "0x0303",
+          "offset_in_scene": "0x1183"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "디배리어",
+    "reason": "Remake $M_MAG_011_atk001의 전체 일본어 デバリア와 정식 한국어 디배리어 적용. 현재 추출값 그당리위는 원작 이름에 근거해 복원.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [],
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$M_MAG_011_atk001",
+        "jp_actor": "",
+        "kr_actor": "",
+        "japanese": "デバリア",
+        "korean": "디배리어",
+        "exact_full_Japanese_name": true,
+        "name_confirmed_by_matching_actor": false,
+        "scope": "원시 전체 명칭 일치·같은 화자명 확인·다른 대상의 구성 어휘 참고를 구별."
+      }
+    ]
+  },
+  {
+    "scene": 138,
+    "kind": "ability",
+    "slot": 12,
+    "actor": null,
+    "script": null,
+    "entity_id": 334,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "消える",
+    "korean": "램내을",
+    "status": "editable",
+    "japanese_hex": "FA 98 6F 8B",
+    "patched_hex": "FA 98 6F 8B",
+    "modern_candidates": [],
+    "formations": [
+      555
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "램내을",
+      "2": "램내을",
+      "3": "램내을"
+    },
+    "same_selected_source_current_hex_all3": true,
+    "source_usage_evidence": {
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              2,
+              3
+            ]
+          ],
+          "at": "0x0474",
+          "offset_in_scene": "0x12f4"
+        }
+      ],
+      "in_selected_manipulate_berserk_table": false,
+      "runtime_display_verified": false
+    },
+    "text": "사라지기",
+    "reason": "이전 아래층 주논의 같은 원문·같은 내부ID334와 동일한 사라지기. 기 나타타쿠의 사망 반응 AI에 실제 호출이 있으며 표시 여부는 별도 확인.",
+    "review_status": "draft",
+    "new_coverage": true,
+    "checks": [
+      "원본 AI 실제 호출 확인. 내부 기술명과 실제 화면에 표시되는 이름은 구별하며 구동 검수 남음."
+    ],
+    "official_reference_rows": []
+  }
+]

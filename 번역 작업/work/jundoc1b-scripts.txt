@@ -1,0 +1,109 @@
+02f0: ret
+02f1: reqew 00 41
+02f4: ret
+02f5: wait 05 00
+02f8: bgon 00 01 01
+02fc: wait 05 00
+02ff: bgoff 00 01 01
+0303: bgon 00 01 02
+0307: wait 05 00
+030a: bgoff 00 01 02
+030e: bgon 00 01 03
+0312: wait 05 00
+0315: bgoff 00 01 03
+0319: bgon 00 01 04
+031d: wait 05 00
+0320: bgoff 00 01 04
+0324: bgon 00 01 05
+0328: wait 05 00
+032b: bgoff 00 01 05
+032f: bgon 00 01 06
+0333: wait 05 00
+0336: bgoff 00 01 06
+033a: bgon 00 01 07
+033e: wait 05 00
+0341: bgoff 00 01 07
+0345: back 50
+0347: ret
+0348: ret
+0349: ret
+034a: bgon 00 02 01
+034e: wait 03 00
+0351: bgoff 00 02 01
+0355: bgon 00 02 02
+0359: ret
+035a: bgoff 00 02 02
+035e: bgon 00 02 01
+0362: wait 03 00
+0365: bgoff 00 02 01
+0369: ret
+036a: mpnam 00
+036c: idlck 03 00 01
+0370: idlck 01 00 01
+0374: arrow 01
+0377: akao 00 00 00 2a 40 7d 01 00 00 00 00 00 00
+0385: ret
+0386: ret
+0387: ret
+0388: ret
+0389: ret
+038a: ret
+038b: line ae fa 01 01 e0 ff de fa 00 02 e0 ff
+0398: ret
+0399: ret
+039a: ret
+039b: linon 00
+039d: akao 00 00 00 28 7f 36 00 00 00 00 00 00 00
+03ab: reqew 01 41
+03ae: ret
+03af: ret
+03b0: ret
+03b1: ret
+03b2: ret
+03b3: linon 01
+03b5: ret
+03b6: linon 00
+03b8: ret
+03b9: char 00
+03bb: pc 00
+03bd: ret
+03be: ret
+03bf: ret
+03c0: ret
+03c1: char 01
+03c3: pc 02
+03c5: ret
+03c6: ret
+03c7: ret
+03c8: ret
+03c9: char 02
+03cb: pc 08
+03cd: ret
+03ce: ret
+03cf: ret
+03d0: ret
+03d1: char 03
+03d3: xyzi 00 00 6b fc 60 e1 e0 ff 85 00
+03de: talkR 00 ff
+03e1: dir 00 20
+03e4: ret
+03e5: ret
+03e6: uc 01
+03e8: menu 01
+03ea: if 50 11 01 00 10
+03f0: wsize 00 be 00 08 00 b2 00 39 00
+03fa: mes 00 03
+03fd: skip 28
+03ff: scr2dl 00 00 a0 00 df ff 3c 00
+0408: wsize 00 be 00 08 00 c2 00 29 00
+0412: mes 00 01
+0415: mes 00 02
+0418: mes 00 04
+041b: scrlw
+041c: scrlc 00 3c 00 02
+0421: scrlw
+0422: set 50 11 01
+0426: uc 00
+0428: menu 00
+042a: ret
+042b: ret

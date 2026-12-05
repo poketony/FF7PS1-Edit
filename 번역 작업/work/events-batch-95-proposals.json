@@ -1,0 +1,4710 @@
+[
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 0,
+    "japanese": "建物2F",
+    "japanese_hex": "FD 25 FA 73 35 B9",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x0786",
+        "window": null,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "건물2F ",
+    "text": "건물2F",
+    "reason": "원래 층 표시와 영문 F 유지.1번 디스크 현행에만 있는 끝 공백은 원문 공백이 아니므로 덜어 냄.",
+    "checks": [
+      "현재 D1은 끝 공백1개, D2·D3은 없음. 원문·바이트·참조는 세 디스크가 같음.",
+      "현행 D1:'건물2F ' / D2·D3:'건물2F'. 원문 공백과 구별."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "건물2F ",
+      "2": "건물2F",
+      "3": "건물2F"
+    },
+    "current_windows_by_disc": {
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 1,
+    "japanese": "    やる\n    興味ない",
+    "japanese_hex": "3F 3F 3F 3F 91 8B E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x114a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kakul1",
+            4
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x11c4",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kakul2",
+            4
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x1e34",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "mogu",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x1ea8",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "bikeg",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x1f2f",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "bikeg2",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x1fe5",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x20f8",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb2",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x21dc",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "subm",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x227c",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "    한다\n    흥미없어",
+    "text": "    한다\n    관심 없어",
+    "reason": "94번 GAMES_1/6과 일본어·바이트가 같으므로 한국어 선택지도 그대로 연결.",
+    "checks": [
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D.",
+      "ASK 48 05 01 01 00 01 1D."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "    한다\n    흥미없어",
+      "2": "    한다\n    흥미없어",
+      "3": "    한다\n    흥미없어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x114a",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x11c4",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1e34",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1ea8",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1f2f",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1fe5",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20f8",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x21dc",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x227c",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x114a",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x11c4",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1e34",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1ea8",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1f2f",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1fe5",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20f8",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x21dc",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x227c",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x114a",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x11c4",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1e34",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1ea8",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1f2f",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x1fe5",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20f8",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x21dc",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        },
+        {
+          "message_offset": "0x227c",
+          "window": 1,
+          "x": 102,
+          "y": 0,
+          "width": 100,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 2,
+    "japanese": "{CLOUD}\n「ギルがたりない…」",
+    "japanese_hex": "EA E7 DD 0C 8A 0B 5F 89 73 6D D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ee2",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            6
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CLOUD}\n「길이 부족하군…」",
+    "text": "{CLOUD}\n「길이 부족해…」",
+    "reason": "94번 GAMES_1/7과 일본어·바이트·한국어를 일치시킴. 클라우드의 편한 독백.",
+    "checks": [],
+    "controls": [
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CLOUD}\n「길이 부족하군…」",
+      "2": "{CLOUD}\n「길이 부족하군…」",
+      "3": "{CLOUD}\n「길이 부족하군…」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0ee2",
+          "window": 0,
+          "x": 88,
+          "y": 0,
+          "width": 128,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0ee2",
+          "window": 0,
+          "x": 88,
+          "y": 0,
+          "width": 128,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0ee2",
+          "window": 0,
+          "x": 88,
+          "y": 0,
+          "width": 128,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 3,
+    "japanese": "『3Dバトラー』\n1プレイ 200ギル{NEW}\n△ボタンで上段攻撃\n☐ボタンで中段攻撃\n✕ボタンで下段攻撃\n10ポイント先取したほうの勝ちです",
+    "japanese_hex": "B0 36 B7 00 66 86 D0 B1 E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 F7 08 5E 98 25 FB 2B FC 49 FA 68 FA 2C E7 F8 08 5E 98 25 FB 9F FC 49 FA 68 FA 2C E7 F9 08 5E 98 25 FB 08 FC 49 FA 68 FA 2C E7 34 33 31 6C 98 66 FB 0B FB 8F 57 5F 49 69 7B FC 31 61 25 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1139",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kakul1",
+            4
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x11b3",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kakul2",
+            4
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『3D 배틀러』\n1플레이 200길{NEW}\n△버튼으로 상단공격\n☐버튼으로 중단공격\n✕버튼으로 하단공격\n10포인트 먼저 얻는 쪽의 승리입니다",
+    "text": "『3D 배틀러』\n1플레이 200길{NEW}\n△버튼으로 상단 공격\n☐버튼으로 중단 공격\n✕버튼으로 하단 공격\n10포인트를 먼저 얻는 쪽이 이깁니다",
+    "reason": "기기 이름과 세 공격 높이·버튼을 구별. 원작의10포인트 선취 조건을 현대의 리미트 게이지 규칙으로 바꾸지 않음.",
+    "checks": [
+      "Rebirth $GOLDE_QST_03_1300_0400_00_snk·0600의 공식 3D 배틀러. 원작3D와 현대３Ｄ의 글자 차이는 남기고 같은 이름의 한국어를 연결. 전체 설명 문장의 엄격 일치 주장은 아님."
+    ],
+    "controls": [
+      "E7",
+      "E8",
+      "F7",
+      "E7",
+      "F8",
+      "E7",
+      "F9",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『3D 배틀러』\n1플레이 200길{NEW}\n△버튼으로 상단공격\n☐버튼으로 중단공격\n✕버튼으로 하단공격\n10포인트 먼저 얻는 쪽의 승리입니다",
+      "2": "『3D 배틀러』\n1플레이 200길{NEW}\n△버튼으로 상단공격\n☐버튼으로 중단공격\n✕버튼으로 하단공격\n10포인트 먼저 얻는 쪽의 승리입니다",
+      "3": "『3D 배틀러』\n1플레이 200길{NEW}\n△버튼으로 상단공격\n☐버튼으로 중단공격\n✕버튼으로 하단공격\n10포인트 먼저 얻는 쪽의 승리입니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1139",
+          "window": 1,
+          "x": 53,
+          "y": 0,
+          "width": 217,
+          "height": 73
+        },
+        {
+          "message_offset": "0x11b3",
+          "window": 1,
+          "x": 53,
+          "y": 0,
+          "width": 197,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1139",
+          "window": 1,
+          "x": 53,
+          "y": 0,
+          "width": 217,
+          "height": 73
+        },
+        {
+          "message_offset": "0x11b3",
+          "window": 1,
+          "x": 53,
+          "y": 0,
+          "width": 197,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1139",
+          "window": 1,
+          "x": 53,
+          "y": 0,
+          "width": 217,
+          "height": 73
+        },
+        {
+          "message_offset": "0x11b3",
+          "window": 1,
+          "x": 53,
+          "y": 0,
+          "width": 197,
+          "height": 73
+        }
+      ]
+    },
+    "official_reference_rows": [
+      {
+        "edition": "Rebirth",
+        "file": "8400-GOLDE_TxtRes.csv",
+        "id": "$GOLDE_QST_03_1300_0400_00_snk",
+        "japanese": "だから最後に　あたしと<br>究極の名を賭けて３Ｄバトラーで勝負です！",
+        "korean": "그러니 마지막으로 저와 궁극이란 이름을 걸고<br>3D 배틀러로 붙어 보죠!",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      },
+      {
+        "edition": "Rebirth",
+        "file": "8400-GOLDE_TxtRes.csv",
+        "id": "$GOLDE_QST_03_1300_0600_00_snk",
+        "japanese": "それでは　３Ｄバトラーの前で<br>お待ちしています",
+        "korean": "그럼 3D 배틀러 앞에서<br>기다리겠습니다",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      }
+    ],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 4,
+    "japanese": "「あの奥の方のが…」",
+    "japanese_hex": "DD 6B 7B FB 36 7B FA 7D 7B 0B D2 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f92",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "m1",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「저 안쪽인가…」",
+    "text": "「저 안쪽에 있는 게…」",
+    "reason": "원작의 주어만 남는 미완성 문장을 보존. 현행의 저 안쪽인가라는 질문으로 확정하지 않음.",
+    "checks": [
+      "가리키는 특정 물건이나 기기 이름은 말로 보충하지 않음.",
+      "기본 이름 기준 글꼴 추정 128px / 현행 창 135px. 창 경계 확인."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「저 안쪽인가…」",
+      "2": "「저 안쪽인가…」",
+      "3": "「저 안쪽인가…」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0f92",
+          "window": 1,
+          "x": 84,
+          "y": 30,
+          "width": 135,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0f92",
+          "window": 1,
+          "x": 84,
+          "y": 30,
+          "width": 135,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0f92",
+          "window": 1,
+          "x": 84,
+          "y": 30,
+          "width": 135,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 5,
+    "japanese": "「わたし、こういうの\n すぐムキになっちゃうのよね〜」",
+    "japanese_hex": "DD 97 5F 57 3D 53 69 6D 69 7B E7 3F 59 0F 80 4C 75 73 9D 61 9F 69 7B 95 79 D1 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1001",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "m2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「나,이런 걸 하면\n 곧잘 화가 나버려」",
+    "text": "「나, 이런 걸 하면\n 금세 열을 올리게 된다니까〜」",
+    "reason": "ムキになる는 금방 욱해서 화낸다기보다 놀이에 과하게 열중하는 말이다. 친근한 자각과 원래 물결표를 살림.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 171px / 현행 창 185px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「나,이런 걸 하면\n 곧잘 화가 나버려」",
+      "2": "「나,이런 걸 하면\n 곧잘 화가 나버려」",
+      "3": "「나,이런 걸 하면\n 곧잘 화가 나버려」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1001",
+          "window": 1,
+          "x": 59,
+          "y": 20,
+          "width": 185,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1001",
+          "window": 1,
+          "x": 59,
+          "y": 20,
+          "width": 185,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1001",
+          "window": 1,
+          "x": 59,
+          "y": 20,
+          "width": 185,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 6,
+    "japanese": "「あんたも物好きね\n 外があんなだってのに\n こんな所に来て…\n ってアタシもか?」",
+    "japanese_hex": "DD 6B 99 5F 85 FA 73 FC 94 4D 79 E7 3F FB 9A 0B 6B 99 73 1F 9D 65 7B 75 E7 3F 53 99 73 FB 1B 75 FC 87 65 D2 E7 3F 9D 65 6A 5E 56 85 4B AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ff2",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "m2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「당신도 참 별나네요\n 바깥이 저 모양인데\n 이런 곳에나 와서…\n 아,나도 그런가?」",
+    "text": "「너도 별난 사람이네\n 밖이 저 모양인데\n 이런 데까지 와서…\n 이러는 나도 마찬가진가?」",
+    "reason": "상대를 핀잔주다가 자신도 같은 처지임을 알아차리는 농담. あんた와 アタシ의 편한 말투를 딱딱한 존댓말로 만들지 않음.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 152px / 현행 창 139px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「당신도 참 별나네요\n 바깥이 저 모양인데\n 이런 곳에나 와서…\n 아,나도 그런가?」",
+      "2": "「당신도 참 별나네요\n 바깥이 저 모양인데\n 이런 곳에나 와서…\n 아,나도 그런가?」",
+      "3": "「당신도 참 별나네요\n 바깥이 저 모양인데\n 이런 곳에나 와서…\n 아,나도 그런가?」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0ff2",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 139,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0ff2",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 139,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0ff2",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 139,
+          "height": 73
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 7,
+    "japanese": "GPを{NUM}点手にいれた!!",
+    "japanese_hex": "BA C3 9B FE DE FA 30 FA 72 75 6D 8D 5F AE AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0840",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0896",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x08e4",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0936",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0991",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x09ee",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0dc0",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            3
+          ],
+          [
+            "dic",
+            4
+          ],
+          [
+            "dic",
+            5
+          ],
+          [
+            "dic",
+            6
+          ],
+          [
+            "dic",
+            7
+          ],
+          [
+            "dic",
+            8
+          ],
+          [
+            "dic",
+            9
+          ],
+          [
+            "dic",
+            10
+          ],
+          [
+            "dic",
+            11
+          ],
+          [
+            "dic",
+            12
+          ],
+          [
+            "dic",
+            13
+          ],
+          [
+            "dic",
+            14
+          ],
+          [
+            "dic",
+            15
+          ],
+          [
+            "dic",
+            16
+          ],
+          [
+            "dic",
+            17
+          ],
+          [
+            "dic",
+            18
+          ],
+          [
+            "dic",
+            19
+          ],
+          [
+            "dic",
+            20
+          ],
+          [
+            "dic",
+            21
+          ],
+          [
+            "dic",
+            22
+          ],
+          [
+            "dic",
+            23
+          ],
+          [
+            "dic",
+            24
+          ],
+          [
+            "dic",
+            25
+          ],
+          [
+            "dic",
+            26
+          ],
+          [
+            "dic",
+            27
+          ],
+          [
+            "dic",
+            28
+          ],
+          [
+            "dic",
+            29
+          ],
+          [
+            "dic",
+            30
+          ],
+          [
+            "dic",
+            31
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0df1",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            3
+          ],
+          [
+            "dic",
+            4
+          ],
+          [
+            "dic",
+            5
+          ],
+          [
+            "dic",
+            6
+          ],
+          [
+            "dic",
+            7
+          ],
+          [
+            "dic",
+            8
+          ],
+          [
+            "dic",
+            9
+          ],
+          [
+            "dic",
+            10
+          ],
+          [
+            "dic",
+            11
+          ],
+          [
+            "dic",
+            12
+          ],
+          [
+            "dic",
+            13
+          ],
+          [
+            "dic",
+            14
+          ],
+          [
+            "dic",
+            15
+          ],
+          [
+            "dic",
+            16
+          ],
+          [
+            "dic",
+            17
+          ],
+          [
+            "dic",
+            18
+          ],
+          [
+            "dic",
+            19
+          ],
+          [
+            "dic",
+            20
+          ],
+          [
+            "dic",
+            21
+          ],
+          [
+            "dic",
+            22
+          ],
+          [
+            "dic",
+            23
+          ],
+          [
+            "dic",
+            24
+          ],
+          [
+            "dic",
+            25
+          ],
+          [
+            "dic",
+            26
+          ],
+          [
+            "dic",
+            27
+          ],
+          [
+            "dic",
+            28
+          ],
+          [
+            "dic",
+            29
+          ],
+          [
+            "dic",
+            30
+          ],
+          [
+            "dic",
+            31
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0e23",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dic",
+            3
+          ],
+          [
+            "dic",
+            4
+          ],
+          [
+            "dic",
+            5
+          ],
+          [
+            "dic",
+            6
+          ],
+          [
+            "dic",
+            7
+          ],
+          [
+            "dic",
+            8
+          ],
+          [
+            "dic",
+            9
+          ],
+          [
+            "dic",
+            10
+          ],
+          [
+            "dic",
+            11
+          ],
+          [
+            "dic",
+            12
+          ],
+          [
+            "dic",
+            13
+          ],
+          [
+            "dic",
+            14
+          ],
+          [
+            "dic",
+            15
+          ],
+          [
+            "dic",
+            16
+          ],
+          [
+            "dic",
+            17
+          ],
+          [
+            "dic",
+            18
+          ],
+          [
+            "dic",
+            19
+          ],
+          [
+            "dic",
+            20
+          ],
+          [
+            "dic",
+            21
+          ],
+          [
+            "dic",
+            22
+          ],
+          [
+            "dic",
+            23
+          ],
+          [
+            "dic",
+            24
+          ],
+          [
+            "dic",
+            25
+          ],
+          [
+            "dic",
+            26
+          ],
+          [
+            "dic",
+            27
+          ],
+          [
+            "dic",
+            28
+          ],
+          [
+            "dic",
+            29
+          ],
+          [
+            "dic",
+            30
+          ],
+          [
+            "dic",
+            31
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1da4",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "kabe",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "GP를 {NUM}점 손에 넣었다!!",
+    "text": "GP를 {NUM}점 손에 넣었다!!",
+    "reason": "가변 GP 수량과 지정 획득 문구 유지.94번/22와는 いれた·入れた 표기 차이가 있으나 같은 한국어를 사용.",
+    "checks": [],
+    "controls": [
+      "FE DE"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "GP를 {NUM}점 손에 넣었다!!",
+      "2": "GP를 {NUM}점 손에 넣었다!!",
+      "3": "GP를 {NUM}점 손에 넣었다!!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0840",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0896",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x08e4",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0936",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0991",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x09ee",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0dc0",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0df1",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0e23",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x1da4",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 199,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0840",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0896",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x08e4",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0936",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0991",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x09ee",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0dc0",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0df1",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0e23",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x1da4",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 199,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0840",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0896",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x08e4",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0936",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0991",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x09ee",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0dc0",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0df1",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x0e23",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 179,
+          "height": 25
+        },
+        {
+          "message_offset": "0x1da4",
+          "window": 0,
+          "x": 62,
+          "y": 99,
+          "width": 199,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 10,
+    "japanese": "「………\n 気にしないでやってくれよ」",
+    "japanese_hex": "DD D2 D2 D2 E7 3F FA 3A 75 57 73 6D 25 91 9D 65 4F 8D 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1de2",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kabe",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「………\n 신경쓰지 말고 해」",
+    "text": "「………\n 신경 쓰지 말고 해 봐」",
+    "reason": "모그 게임을 옆에서 보는 손님의 편한 권유. 원작 침묵과 짧은 두 줄 유지.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「………\n 신경쓰지 말고 해」",
+      "2": "「………\n 신경쓰지 말고 해」",
+      "3": "「………\n 신경쓰지 말고 해」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1de2",
+          "window": 1,
+          "x": 70,
+          "y": 30,
+          "width": 163,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1de2",
+          "window": 1,
+          "x": 70,
+          "y": 30,
+          "width": 163,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1de2",
+          "window": 1,
+          "x": 70,
+          "y": 30,
+          "width": 163,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 11,
+    "japanese": "「うう……感動したよ…。\n いいもの見せてくれてありがとう」{NEW}\n「これ、やるよ」",
+    "japanese_hex": "DD 69 69 D2 D2 FC 9F FA 44 57 5F 95 D2 3E E7 3F 6D 6D 85 7B FB CF 5B 65 4F 8D 65 6B 89 0B 67 69 DE E8 DD 53 8D 3D 91 8B 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1d8d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kabe",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」{NEW}\n「이것,줄게」",
+    "text": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」{NEW}\n「이거, 줄게」",
+    "reason": "감격한 현행 첫 페이지는 유지하고 これ를 대화체 이거로. 선물 뒤에는 실제30GP 알림/7이 이어진다.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E8"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」{NEW}\n「이것,줄게」",
+      "2": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」{NEW}\n「이것,줄게」",
+      "3": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」{NEW}\n「이것,줄게」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1d8d",
+          "window": 1,
+          "x": 54,
+          "y": 30,
+          "width": 195,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1d8d",
+          "window": 1,
+          "x": 54,
+          "y": 30,
+          "width": 195,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1d8d",
+          "window": 1,
+          "x": 54,
+          "y": 30,
+          "width": 195,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 12,
+    "japanese": "「うう……感動したよ…。\n いいもの見せてくれてありがとう」",
+    "japanese_hex": "DD 69 69 D2 D2 FC 9F FA 44 57 5F 95 D2 3E E7 3F 6D 6D 85 7B FB CF 5B 65 4F 8D 65 6B 89 0B 67 69 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1dd0",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "kabe",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」",
+    "text": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」",
+    "reason": "11번 첫 페이지와 일본어·바이트 본문·한국어를 연결. 여기에는 이거 줄게 페이지가 없으므로 보충하지 않음.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」",
+      "2": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」",
+      "3": "「으흑……감동했어….\n 좋은 걸 보여줘서 고마워」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1dd0",
+          "window": 1,
+          "x": 54,
+          "y": 30,
+          "width": 195,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1dd0",
+          "window": 1,
+          "x": 54,
+          "y": 30,
+          "width": 195,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1dd0",
+          "window": 1,
+          "x": 54,
+          "y": 30,
+          "width": 195,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 13,
+    "japanese": "対人関係に注意",
+    "japanese_hex": "FD 04 FB 91 FC B7 FC C0 75 FD 55 FC 81",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x22d2",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "대인관계에 주의",
+    "text": "대인 관계에 주의",
+    "reason": "짧은 점괘의 명사형 유지. 대인 관계 띄어쓰기 교정.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "대인관계에 주의",
+      "2": "대인관계에 주의",
+      "3": "대인관계에 주의"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x22d2",
+          "window": 1,
+          "x": 98,
+          "y": 0,
+          "width": 108,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x22d2",
+          "window": 1,
+          "x": 98,
+          "y": 0,
+          "width": 108,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x22d2",
+          "window": 1,
+          "x": 98,
+          "y": 0,
+          "width": 108,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 14,
+    "japanese": "ラッキーカラーは赤です",
+    "japanese_hex": "86 9C 4C D0 4A 86 D0 41 FC 7E 25 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x22e9",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "행운의 색은 빨강입니다",
+    "text": "행운의 색은 빨강입니다",
+    "reason": "행운의 색을 알리는 현행 점괘 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "행운의 색은 빨강입니다",
+      "2": "행운의 색은 빨강입니다",
+      "3": "행운의 색은 빨강입니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x22e9",
+          "window": 1,
+          "x": 85,
+          "y": 0,
+          "width": 154,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x22e9",
+          "window": 1,
+          "x": 85,
+          "y": 0,
+          "width": 154,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x22e9",
+          "window": 1,
+          "x": 85,
+          "y": 0,
+          "width": 154,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 15,
+    "japanese": "新しい出会いがあるかも",
+    "japanese_hex": "FB A8 57 6D FA 6F FB 03 6D 0B 6B 8B 4B 85",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2300",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "새로운 만남이 있을지도",
+    "text": "새로운 만남이 있을지도",
+    "reason": "가능성을 남긴 현행 점괘 유지. 새로운 만남을 확정하지 않음.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "새로운 만남이 있을지도",
+      "2": "새로운 만남이 있을지도",
+      "3": "새로운 만남이 있을지도"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2300",
+          "window": 1,
+          "x": 79,
+          "y": 0,
+          "width": 146,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2300",
+          "window": 1,
+          "x": 79,
+          "y": 0,
+          "width": 146,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2300",
+          "window": 1,
+          "x": 79,
+          "y": 0,
+          "width": 146,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 16,
+    "japanese": "空飛ぶ乗物に縁がありそうです",
+    "japanese_hex": "FA C7 FB 98 05 FC 19 FA 73 75 FB 6F 0B 6B 89 5D 69 25 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2317",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "비행하는 탈 것에 연이 있을 것 같습니다",
+    "text": "하늘을 나는 탈것과 인연이 있을 듯합니다",
+    "reason": "空飛ぶ를 자연스러운 하늘을 나는으로. 단순히 탈것이 가까이 있다는 말로 바꾸지 않고 인연의 추측을 유지.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 226px / 현행 창 236px. 창 경계 확인."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "비행하는 탈 것에 연이 있을 것 같습니다",
+      "2": "비행하는 탈 것에 연이 있을 것 같습니다",
+      "3": "비행하는 탈 것에 연이 있을 것 같습니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2317",
+          "window": 1,
+          "x": 60,
+          "y": 0,
+          "width": 236,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2317",
+          "window": 1,
+          "x": 60,
+          "y": 0,
+          "width": 236,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2317",
+          "window": 1,
+          "x": 60,
+          "y": 0,
+          "width": 236,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 17,
+    "japanese": "探し物は近くにあります",
+    "japanese_hex": "FD 03 57 FA 73 41 FD 22 4F 75 6B 89 7D 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x232e",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "찾는 물건은 근처에 있습니다",
+    "text": "찾는 것은 가까이에 있습니다",
+    "reason": "探し物를 무조건 물건이라고 한정하지 않는다. 대상이 무엇인지 점괘에 보충하지 않음.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "찾는 물건은 근처에 있습니다",
+      "2": "찾는 물건은 근처에 있습니다",
+      "3": "찾는 물건은 근처에 있습니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x232e",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 170,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x232e",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 170,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x232e",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 170,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 18,
+    "japanese": "人間関係に注意",
+    "japanese_hex": "FB 91 FB 1D FC B7 FC C0 75 FD 55 FC 81",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2345",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "인간관계에 주의",
+    "text": "인간관계에 주의",
+    "reason": "人間関係와13번 対人関係는 실제 일본어가 다르다. 뜻과 안내 형식은 연결하되 이번 어휘도 자연스러워 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "인간관계에 주의",
+      "2": "인간관계에 주의",
+      "3": "인간관계에 주의"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2345",
+          "window": 1,
+          "x": 98,
+          "y": 0,
+          "width": 108,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2345",
+          "window": 1,
+          "x": 98,
+          "y": 0,
+          "width": 108,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2345",
+          "window": 1,
+          "x": 98,
+          "y": 0,
+          "width": 108,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 19,
+    "japanese": "南東の方角に探し物があります",
+    "japanese_hex": "FA B2 FC 82 7B FA 7D FA B9 75 FD 03 57 FA 73 0B 6B 89 7D 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x235c",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "남동쪽에 찾는 물건이 있습니다",
+    "text": "찾는 것은 남동쪽에 있습니다",
+    "reason": "남동쪽이라는 원작 방위를 유지. 대상을 물건으로 한정하지 않고17번의 찾는 것과 연결.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "남동쪽에 찾는 물건이 있습니다",
+      "2": "남동쪽에 찾는 물건이 있습니다",
+      "3": "남동쪽에 찾는 물건이 있습니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x235c",
+          "window": 1,
+          "x": 61,
+          "y": 0,
+          "width": 202,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x235c",
+          "window": 1,
+          "x": 61,
+          "y": 0,
+          "width": 202,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x235c",
+          "window": 1,
+          "x": 61,
+          "y": 0,
+          "width": 202,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 20,
+    "japanese": "北の方角に注意",
+    "japanese_hex": "FC 83 7B FA 7D FA B9 75 FD 55 FC 81",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2373",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "북쪽에 주의",
+    "text": "북쪽 방향에 주의",
+    "reason": "짧은 경고형 점괘 유지. 원작의 方角도 번역에 반영.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 93px / 현행 창 105px. 창 경계 확인."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "북쪽에 주의",
+      "2": "북쪽에 주의",
+      "3": "북쪽에 주의"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2373",
+          "window": 1,
+          "x": 99,
+          "y": 0,
+          "width": 105,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2373",
+          "window": 1,
+          "x": 99,
+          "y": 0,
+          "width": 105,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2373",
+          "window": 1,
+          "x": 99,
+          "y": 0,
+          "width": 105,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 21,
+    "japanese": "大きな転機がおとずれます",
+    "japanese_hex": "FA 09 4D 73 FA 14 FB A4 0B 71 67 19 8D 7D 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x238a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "큰 전환기가 옵니다",
+    "text": "큰 전환점이 찾아옵니다",
+    "reason": "転機를 자연스러운 전환점으로. 원작이 말하지 않은 시점·사건은 추가하지 않음.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "큰 전환기가 옵니다",
+      "2": "큰 전환기가 옵니다",
+      "3": "큰 전환기가 옵니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x238a",
+          "window": 1,
+          "x": 72,
+          "y": 0,
+          "width": 160,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x238a",
+          "window": 1,
+          "x": 72,
+          "y": 0,
+          "width": 160,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x238a",
+          "window": 1,
+          "x": 72,
+          "y": 0,
+          "width": 160,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 22,
+    "japanese": "あきらめずにがんばろう",
+    "japanese_hex": "6B 4D 87 83 19 75 0B 99 01 8F 69",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x2399",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "포기하지 말고 힘내세요",
+    "text": "포기하지 말고 힘내세요",
+    "reason": "격려하는 현행 점괘가 자연스러워 유지.",
+    "checks": [],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "포기하지 말고 힘내세요",
+      "2": "포기하지 말고 힘내세요",
+      "3": "포기하지 말고 힘내세요"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2399",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 140,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2399",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 140,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2399",
+          "window": 1,
+          "x": 82,
+          "y": 0,
+          "width": 140,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 24,
+    "japanese": "Gバイク\n1プレイ 200ギル{NEW}\n『方向キー』で移動\n☐ボタンで左攻撃\n〇ボタンで右攻撃\nトラックが攻撃を受けると減点です",
+    "japanese_hex": "BA 00 6C 4E E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 B0 FA 7D FD 33 4C D0 B1 25 FC 51 FA 44 E7 F8 08 5E 98 25 FB C2 FA 68 FA 2C E7 F6 08 5E 98 25 FA A8 FA 68 FA 2C E7 66 86 9C 4E 0B FA 68 FA 2C 9B FC 29 51 8B 67 FB 69 FA 30 25 59",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1e97",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "bikeg",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x1f1e",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "bikeg2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "G바이크\n1플레이 200길{NEW}\n『방향키』로 이동\n☐버튼으로 왼쪽 공격\n〇버튼으로 오른쪽 공격\n트럭이 공격 받으면 감점입니다",
+    "text": "G바이크\n1플레이 200길{NEW}\n『방향키』로 이동\n☐버튼으로 왼쪽 공격\n〇버튼으로 오른쪽 공격\n트럭이 공격을 받으면 감점입니다",
+    "reason": "좌우 공격과 트럭 피격 시 감점의 관계를 정확히. 원래 G와 입력 안내의 순서 유지.",
+    "checks": [
+      "현행 기기명 유지. 현대판의 별도 기술명이나 규칙을 삽입하지 않음.",
+      "기본 이름 기준 글꼴 추정 180px / 현행 창 195px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E8",
+      "E7",
+      "F8",
+      "E7",
+      "F6",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "G바이크\n1플레이 200길{NEW}\n『방향키』로 이동\n☐버튼으로 왼쪽 공격\n〇버튼으로 오른쪽 공격\n트럭이 공격 받으면 감점입니다",
+      "2": "G바이크\n1플레이 200길{NEW}\n『방향키』로 이동\n☐버튼으로 왼쪽 공격\n〇버튼으로 오른쪽 공격\n트럭이 공격 받으면 감점입니다",
+      "3": "G바이크\n1플레이 200길{NEW}\n『방향키』로 이동\n☐버튼으로 왼쪽 공격\n〇버튼으로 오른쪽 공격\n트럭이 공격 받으면 감점입니다"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1e97",
+          "window": 1,
+          "x": 54,
+          "y": 0,
+          "width": 195,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1f1e",
+          "window": 1,
+          "x": 54,
+          "y": 0,
+          "width": 195,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1e97",
+          "window": 1,
+          "x": 54,
+          "y": 0,
+          "width": 195,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1f1e",
+          "window": 1,
+          "x": 54,
+          "y": 0,
+          "width": 195,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1e97",
+          "window": 1,
+          "x": 54,
+          "y": 0,
+          "width": 195,
+          "height": 73
+        },
+        {
+          "message_offset": "0x1f1e",
+          "window": 1,
+          "x": 54,
+          "y": 0,
+          "width": 195,
+          "height": 73
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 25,
+    "japanese": "スノーゲーム\n1プレイ 200ギル{NEW}\n『方向キー上』で加速\n『方向キー下』または☐ボタンで減速\n✕ボタンでジャンプ\n『方向キー左右』で左右の移動{NEW}\n『R1ボタン+方向キー左右』で\nそれぞれの方向にエッジをきかせます\nコースにでてくるバルーンを\n取るとポイントになります。",
+    "japanese_hex": "58 7A D0 10 D0 80 E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 B0 FA 7D FD 33 4C D0 FB 2B B1 25 FC A4 FB 82 E7 B0 FA 7D FD 33 4C D0 FB 08 B1 7D 5F 41 F8 08 5E 98 25 FB 69 FB 82 E7 F9 08 5E 98 25 16 9E 98 2D E7 B0 FA 7D FD 33 4C D0 FB C2 FA A8 B1 25 FB C2 FA A8 7B FC 51 FA 44 E8 B0 C5 34 08 5E 98 B3 FA 7D FD 33 4C D0 FB C2 FA A8 B1 25 E7 5D 8D 1D 8D 7B FA 7D FD 33 75 6E 9C 16 9B 4D 4B 5B 7D 59 E7 52 D0 58 75 25 65 4F 8B 00 8A D0 98 9B E7 FB 8F 8B 67 31 6C 98 66 75 73 89 7D 59 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1fd4",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x20e7",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "스노우 게임\n1플레이 200길{NEW}\n『방향키-상』로 가속\n『방향키-하』또는 ☐버튼으로 감속\n✕버튼으로 점프\n『방향키-좌우』로 좌우이동{NEW}\n『1버튼+방향키-좌우』로\n각각의 방향으로 엣지를 넣습니다\n코스에 나오는 풍선을\n습득하면 포인트가 됩니다.",
+    "text": "스노 게임\n1플레이 200길{NEW}\n『방향키 위』로 가속\n『방향키 아래』 또는 ☐버튼으로 감속\n✕버튼으로 점프\n『방향키 좌우』로 좌우 이동{NEW}\n『R1버튼+방향키 좌우』로\n해당 방향으로 에지를 세웁니다\n코스에 나오는 풍선을\n모으면 포인트가 됩니다.",
+    "reason": "현행에서 빠진 R을 복원하여 R1을 유지. 가감속·점프·에지 조작의 조합과 위·아래 방향을 구분하고 풍선은 습득이라는 보고문 대신 모은다고 안내.",
+    "checks": [
+      "원작 スノーゲーム 명칭의 잠정 표기. R1·더하기 기호와 세 페이지 줄 수를 보존. 내장 미니게임의 추가 도움말은 별도 검토 예정.",
+      "기본 이름 기준 글꼴 추정 209px / 현행 창 221px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E8",
+      "E7",
+      "F8",
+      "E7",
+      "F9",
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "스노우 게임\n1플레이 200길{NEW}\n『방향키-상』로 가속\n『방향키-하』또는 ☐버튼으로 감속\n✕버튼으로 점프\n『방향키-좌우』로 좌우이동{NEW}\n『1버튼+방향키-좌우』로\n각각의 방향으로 엣지를 넣습니다\n코스에 나오는 풍선을\n습득하면 포인트가 됩니다.",
+      "2": "스노우 게임\n1플레이 200길{NEW}\n『방향키-상』로 가속\n『방향키-하』또는 ☐버튼으로 감속\n✕버튼으로 점프\n『방향키-좌우』로 좌우이동{NEW}\n『1버튼+방향키-좌우』로\n각각의 방향으로 엣지를 넣습니다\n코스에 나오는 풍선을\n습득하면 포인트가 됩니다.",
+      "3": "스노우 게임\n1플레이 200길{NEW}\n『방향키-상』로 가속\n『방향키-하』또는 ☐버튼으로 감속\n✕버튼으로 점프\n『방향키-좌우』로 좌우이동{NEW}\n『1버튼+방향키-좌우』로\n각각의 방향으로 엣지를 넣습니다\n코스에 나오는 풍선을\n습득하면 포인트가 됩니다."
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1fd4",
+          "window": 1,
+          "x": 41,
+          "y": 0,
+          "width": 221,
+          "height": 73
+        },
+        {
+          "message_offset": "0x20e7",
+          "window": 1,
+          "x": 41,
+          "y": 0,
+          "width": 221,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1fd4",
+          "window": 1,
+          "x": 41,
+          "y": 0,
+          "width": 221,
+          "height": 73
+        },
+        {
+          "message_offset": "0x20e7",
+          "window": 1,
+          "x": 41,
+          "y": 0,
+          "width": 221,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1fd4",
+          "window": 1,
+          "x": 41,
+          "y": 0,
+          "width": 221,
+          "height": 73
+        },
+        {
+          "message_offset": "0x20e7",
+          "window": 1,
+          "x": 41,
+          "y": 0,
+          "width": 221,
+          "height": 73
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "スノーゲーム"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 26,
+    "japanese": "潜水艦ゲーム\n1プレイ 200ギル{NEW}\n『方向キー左』で左に旋回\n『方向キー右』で右に旋回\n『方向キー上』で下降\n『方向キー下』で上昇{NEW}\n△ボタンで前進\n✕ボタンで後退\n☐ボタンでギョライ発射{NEW}\nソナーで機雷を見つけ、よけながら\n敵潜水艦を全滅させるとクリアです。",
+    "japanese_hex": "FB C4 FA 49 FC 17 10 D0 80 E7 34 2D 8C 6C 3F 35 33 33 0C 8A E8 B0 FA 7D FD 33 4C D0 FB C2 B1 25 FB C2 75 FB A0 FA 8E E7 B0 FA 7D FD 33 4C D0 FA A8 B1 25 FA A8 75 FB A0 FA 8E E7 B0 FA 7D FD 33 4C D0 FB 2B B1 25 FB 08 FC 4D E7 B0 FA 7D FD 33 4C D0 FB 08 B1 25 FB 2B FD C6 E8 F7 08 5E 98 25 FA 83 FB 2C E7 F9 08 5E 98 25 FA 88 FC 6D E7 F8 08 5E 98 25 0C A2 86 6C FA 8D FA 23 E8 5C 72 D0 25 FB A4 FA 08 9B FB CF 63 51 3D 95 51 73 0B 87 E7 FA 91 FB C4 FA 49 FC 17 9B FA 92 FA 60 55 5B 8B 67 4E 88 6A 25 59 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x21cb",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "subm",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "잠수함 게임\n1플레이 200길{NEW}\n『방향키-좌』로 왼쪽으로 선회\n『방향키-우』로 오른쪽으로 선회\n『방향키-상』로 하강\n『방향키-하』로 상승{NEW}\n△버튼으로 전진\n✕버튼으로 후퇴\n☐버튼으로 어뢰 발사{NEW}\n음파지기로 기계수뢰를 찾아내 피하면서\n적잠수함을 전멸시키면 클리어입니다.",
+    "text": "잠수함 게임\n1플레이 200길{NEW}\n『방향키 왼쪽』으로 왼쪽 선회\n『방향키 오른쪽』으로 오른쪽 선회\n『방향키 위』로 하강\n『방향키 아래』로 상승{NEW}\n△버튼으로 전진\n✕버튼으로 후퇴\n☐버튼으로 어뢰 발사{NEW}\n소나로 기뢰를 찾고, 피하면서\n적 잠수함을 모두 격침하면 클리어입니다.",
+    "reason": "현행 음파지기·기계수뢰를 소나·기뢰로 교정. 위 입력이 하강, 아래 입력이 상승하는 원작 조작을 반대로 고치지 않으며 마지막 목표는 적 잠수함 전멸.",
+    "checks": [
+      "기본 이름 기준 글꼴 추정 232px / 현행 창 240px. 창 경계 확인."
+    ],
+    "controls": [
+      "E7",
+      "E8",
+      "E7",
+      "E7",
+      "E7",
+      "E8",
+      "F7",
+      "E7",
+      "F9",
+      "E7",
+      "F8",
+      "E8",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "잠수함 게임\n1플레이 200길{NEW}\n『방향키-좌』로 왼쪽으로 선회\n『방향키-우』로 오른쪽으로 선회\n『방향키-상』로 하강\n『방향키-하』로 상승{NEW}\n△버튼으로 전진\n✕버튼으로 후퇴\n☐버튼으로 어뢰 발사{NEW}\n음파지기로 기계수뢰를 찾아내 피하면서\n적잠수함을 전멸시키면 클리어입니다.",
+      "2": "잠수함 게임\n1플레이 200길{NEW}\n『방향키-좌』로 왼쪽으로 선회\n『방향키-우』로 오른쪽으로 선회\n『방향키-상』로 하강\n『방향키-하』로 상승{NEW}\n△버튼으로 전진\n✕버튼으로 후퇴\n☐버튼으로 어뢰 발사{NEW}\n음파지기로 기계수뢰를 찾아내 피하면서\n적잠수함을 전멸시키면 클리어입니다.",
+      "3": "잠수함 게임\n1플레이 200길{NEW}\n『방향키-좌』로 왼쪽으로 선회\n『방향키-우』로 오른쪽으로 선회\n『방향키-상』로 하강\n『방향키-하』로 상승{NEW}\n△버튼으로 전진\n✕버튼으로 후퇴\n☐버튼으로 어뢰 발사{NEW}\n음파지기로 기계수뢰를 찾아내 피하면서\n적잠수함을 전멸시키면 클리어입니다."
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x21cb",
+          "window": 1,
+          "x": 47,
+          "y": 0,
+          "width": 240,
+          "height": 73
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x21cb",
+          "window": 1,
+          "x": 47,
+          "y": 0,
+          "width": 240,
+          "height": 73
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x21cb",
+          "window": 1,
+          "x": 47,
+          "y": 0,
+          "width": 240,
+          "height": 73
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 27,
+    "japanese": "『うらない』\n1プレイ 50ギル",
+    "japanese_hex": "B0 69 87 73 6D B1 E7 34 2D 8C 6C 3F 38 33 0C 8A",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x226b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "la",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『점보기』\n1플레이 50길",
+    "text": "『점보기』\n1플레이 50길",
+    "reason": "점보기 기기의 제목과 요금 유지.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『점보기』\n1플레이 50길",
+      "2": "『점보기』\n1플레이 50길",
+      "3": "『점보기』\n1플레이 50길"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x226b",
+          "window": 1,
+          "x": 100,
+          "y": 0,
+          "width": 104,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x226b",
+          "window": 1,
+          "x": 100,
+          "y": 0,
+          "width": 104,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x226b",
+          "window": 1,
+          "x": 100,
+          "y": 0,
+          "width": 104,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 28,
+    "japanese": "『モグ・はうす』\n1プレイ 100ギル",
+    "japanese_hex": "B0 84 0E CE 41 69 59 B1 E7 34 2D 8C 6C 3F 34 33 33 0C 8A",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1e23",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "mogu",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『모그ㆍ하우스』\n1플레이 100길",
+    "text": "『모그·하우스』\n1플레이 100길",
+    "reason": "Remake $tk_slu5b_11_2221_0010_mbn_0가 골드 소서의 モグハウス를 모그 하우스로 직접 부른다. 같은 기기 이름을 채택하면서 원작 제목의 가운데점을 보존.",
+    "checks": [
+      "원작 モグ・はうす와 현대 モグハウス의 가운데점·히라가나 차이를 기록. Rebirth 모그리 하우스 상점과 기기를 섞지 않음. 모그·마그의 이야기 연결은 공식68행을 읽어 기록했으며 원작 내장 본문은 이어서 확인."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『모그ㆍ하우스』\n1플레이 100길",
+      "2": "『모그ㆍ하우스』\n1플레이 100길",
+      "3": "『모그ㆍ하우스』\n1플레이 100길"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1e23",
+          "window": 1,
+          "x": 96,
+          "y": 0,
+          "width": 112,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1e23",
+          "window": 1,
+          "x": 96,
+          "y": 0,
+          "width": 112,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1e23",
+          "window": 1,
+          "x": 96,
+          "y": 0,
+          "width": 112,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$tk_slu5b_11_2221_0010_mbn_0",
+        "japanese": "ゴールドソーサーの<br>モグハウスって　やったことある？",
+        "korean": "골드 소서의 모그 하우스<br>해본 적 있어?",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      }
+    ],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 30,
+    "japanese": "「ギュオーン、ギュオーン\n キュー、バリバリバリ」{NEW}\n「ああ、つい声をだしてしまう」",
+    "japanese_hex": "DD 0C A0 70 D0 98 3D 0C A0 70 D0 98 E7 3F 4C A0 D0 3D 00 88 00 88 00 88 DE E8 DD 6B 6B 3D 63 6D FC CB 9B 1F 57 65 57 7D 69 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x23c0",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "bi",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「부웅-,부웅-\n 끼익-,달달달」{NEW}\n「아아,무심코 소리를 따라해버리네」",
+    "text": "「부우ー웅, 부우ー웅\n 끼이ー익, 따다다다」{NEW}\n「아아, 나도 모르게 소리를 냈네」",
+    "reason": "기계음에 몰입해 직접 효과음을 내다가 자각하는 손님. 엔진·마찰·연속 소리를 흉내 내고 원작 장음 세 개와 두 페이지를 유지.",
+    "checks": [
+      "효과음의 실제 연출은 사용자 검수. 원문은 소리를 냈다는 말이며 누군가의 소리를 따라 했다고 특정하지 않음."
+    ],
+    "controls": [
+      "E7",
+      "E8"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「부웅-,부웅-\n 끼익-,달달달」{NEW}\n「아아,무심코 소리를 따라해버리네」",
+      "2": "「부웅-,부웅-\n 끼익-,달달달」{NEW}\n「아아,무심코 소리를 따라해버리네」",
+      "3": "「부웅-,부웅-\n 끼익-,달달달」{NEW}\n「아아,무심코 소리를 따라해버리네」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x23c0",
+          "window": 1,
+          "x": 62,
+          "y": 0,
+          "width": 222,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x23c0",
+          "window": 1,
+          "x": 62,
+          "y": 0,
+          "width": 222,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x23c0",
+          "window": 1,
+          "x": 62,
+          "y": 0,
+          "width": 222,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 31,
+    "japanese": "「ふう、つかれた。\n ああ、これですか\n なんか、修理中みたいですね」",
+    "japanese_hex": "DD 45 69 3D 63 4B 8D 5F 3E E7 3F 6B 6B 3D 53 8D 25 59 4B E7 3F 73 99 4B 3D FD 87 FB 80 FB 9F 7F 5F 6D 25 59 79 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1105",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "m6",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「후우,지쳤다.\n 아,이거 말입니까?\n 왠지,수리중같네요」",
+    "text": "「후우, 힘들다.\n 아아, 이거요\n 뭔가, 수리 중인가 보네요」",
+    "reason": "혼잣말 뒤 질문에 답하는 자연스러운 말투. 원작은 수리 중 같다는 추측이므로 단순 고장 확정이나 물음표를 추가하지 않음.",
+    "checks": [],
+    "controls": [
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「후우,지쳤다.\n 아,이거 말입니까?\n 왠지,수리중같네요」",
+      "2": "「후우,지쳤다.\n 아,이거 말입니까?\n 왠지,수리중같네요」",
+      "3": "「후우,지쳤다.\n 아,이거 말입니까?\n 왠지,수리중같네요」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1105",
+          "window": 1,
+          "x": 57,
+          "y": 0,
+          "width": 189,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1105",
+          "window": 1,
+          "x": 57,
+          "y": 0,
+          "width": 189,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1105",
+          "window": 1,
+          "x": 57,
+          "y": 0,
+          "width": 189,
+          "height": 57
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 32,
+    "japanese": "「私は今日も風になる!」\n",
+    "japanese_hex": "DD FC B5 41 FB 92 FC 30 85 FA 38 75 73 8B AE DE E7",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1fb6",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x20c9",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「나는 오늘도 바람이 된다!」",
+    "text": "「나는 오늘도 바람이 된다!」\n",
+    "reason": "손님의 들뜬 선언 유지. 현행에 빠진 마지막 개행도 원문대로 복원.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「나는 오늘도 바람이 된다!」",
+      "2": "「나는 오늘도 바람이 된다!」",
+      "3": "「나는 오늘도 바람이 된다!」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1fb6",
+          "window": 1,
+          "x": 77,
+          "y": 0,
+          "width": 169,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20c9",
+          "window": 1,
+          "x": 77,
+          "y": 0,
+          "width": 149,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1fb6",
+          "window": 1,
+          "x": 77,
+          "y": 0,
+          "width": 169,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20c9",
+          "window": 1,
+          "x": 77,
+          "y": 0,
+          "width": 149,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1fb6",
+          "window": 1,
+          "x": 77,
+          "y": 0,
+          "width": 169,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20c9",
+          "window": 1,
+          "x": 77,
+          "y": 0,
+          "width": 149,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 33,
+    "japanese": "「ダメダメ、クリアするまで\n やめないよ」",
+    "japanese_hex": "DD 1E 82 1E 82 3D 4E 88 6A 59 8B 7D 25 E7 3F 91 83 73 6D 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1fc5",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x20d8",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "「안 돼 안 돼,클리어 할 때까지\n 그만두지 않을 거야」",
+    "text": "「안 돼 안 돼, 클리어할 때까지\n 그만두지 않을 거야」",
+    "reason": "반복되는 거절은 의도적이라 유지. 클리어할 띄어쓰기만 바로잡고 놀이를 그만두지 않겠다는 고집을 살림.",
+    "checks": [],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "「안 돼 안 돼,클리어 할 때까지\n 그만두지 않을 거야」",
+      "2": "「안 돼 안 돼,클리어 할 때까지\n 그만두지 않을 거야」",
+      "3": "「안 돼 안 돼,클리어 할 때까지\n 그만두지 않을 거야」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x1fc5",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 191,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20d8",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 191,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x1fc5",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 191,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20d8",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 191,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x1fc5",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 191,
+          "height": 41
+        },
+        {
+          "message_offset": "0x20d8",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 191,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 34,
+    "japanese": "『セーフティビット』を手にいれた!",
+    "japanese_hex": "B0 5A D0 44 64 A6 02 9C 66 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x090a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『세이프티 비트』를 손에 넣었다!",
+    "text": "『세이프티 비트』를 손에 넣었다!",
+    "reason": "기존 세이프티 비트와 지정 획득 문구 유지.",
+    "checks": [
+      "동일 장신구의 공식 한국어 원시 표기를 확인하지 못해 잠정. 동명 다른 작품 물품의 공략 글을 근거로 확정하지 않음."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『세이프티 비트』를 손에 넣었다!",
+      "2": "『세이프티 비트』를 손에 넣었다!",
+      "3": "『세이프티 비트』를 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x090a",
+          "window": 1,
+          "x": 56,
+          "y": 99,
+          "width": 211,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x090a",
+          "window": 1,
+          "x": 56,
+          "y": 99,
+          "width": 211,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x090a",
+          "window": 1,
+          "x": 56,
+          "y": 99,
+          "width": 211,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "セーフティビット"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 35,
+    "japanese": "『クリスタルバンクル』を手にいれた!",
+    "japanese_hex": "B0 4E 88 58 5E 8A 00 98 4E 8A B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x09b7",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『크리스탈 버클』을 손에 넣었다!",
+    "text": "『크리스털 뱅글』을 손에 넣었다!",
+    "reason": "손목 방어구의 이름을 버클로 읽지 않고 뱅글로 잠정 제안. 지정 획득 문구 유지.",
+    "checks": [
+      "필드 문구는 실제로 クリスタルバンクル이다.0x09ba stitm 00 08 01 01이 지급하는 방어구8의 원본 KERNEL21/8은 세 디스크 모두 クリスタルバングル이다. 지급 대상은 확인했으나 필드 원문 ク를 グ로 고치지 않음. 전체 이름의 정식 한국어는 추가 확인 필요."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『크리스탈 버클』을 손에 넣었다!",
+      "2": "『크리스탈 버클』을 손에 넣었다!",
+      "3": "『크리스탈 버클』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x09b7",
+          "window": 1,
+          "x": 47,
+          "y": 99,
+          "width": 209,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x09b7",
+          "window": 1,
+          "x": 47,
+          "y": 99,
+          "width": 209,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x09b7",
+          "window": 1,
+          "x": 47,
+          "y": 99,
+          "width": 209,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$Item_E_ARM_0001",
+        "japanese": "ブロンズバングル",
+        "korean": "브론즈 뱅글",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$Item_E_ARM_0002",
+        "japanese": "アイアンバングル",
+        "korean": "아이언 뱅글",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$Item_E_ARM_0003",
+        "japanese": "チタンバングル",
+        "korean": "티탄 뱅글",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      },
+      {
+        "edition": "Remake",
+        "file": "Resident_TxtRes.csv",
+        "id": "$Item_E_ARM_0004",
+        "japanese": "ゴシックバングル",
+        "korean": "고딕 뱅글",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      }
+    ],
+    "provisional_names": [
+      "クリスタルバンクル"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 36,
+    "japanese": "『ぜんたいか』のマテリアを手にいれた!",
+    "japanese_hex": "B0 1B 99 5F 6D 4B B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0969",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『전체화』마테리아를 손에 넣었다!",
+    "text": "『전체화』 마테리아를 손에 넣었다!",
+    "reason": "58·64번의 원작 전체화와 연결하고 마테리아 앞 공백을 교정. Remake $tk_slu5b_45_0261_0020_mbn_0에도 같은 ぜんたいか 맛 이름을 전체화로 옮겼다.",
+    "checks": [
+      "공식 근거는 아이스크림 맛의 인용명이며 현대판에 같은 마테리아가 그대로 실렸다는 증거로 쓰지 않음. 범위화로 임의 교체하지 않음."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『전체화』마테리아를 손에 넣었다!",
+      "2": "『전체화』마테리아를 손에 넣었다!",
+      "3": "『전체화』마테리아를 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0969",
+          "window": 2,
+          "x": 39,
+          "y": 99,
+          "width": 225,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0969",
+          "window": 2,
+          "x": 39,
+          "y": 99,
+          "width": 225,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0969",
+          "window": 2,
+          "x": 39,
+          "y": 99,
+          "width": 225,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [
+      {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$tk_slu5b_45_0261_0020_mbn_0",
+        "japanese": "おすすめの組み合わせは<br>『いかずち』味と『ぜんたいか』味のダブルね",
+        "korean": "내 추천 조합은<br>『번개』맛이랑『전체화』맛이야",
+        "scope": "실제 기기 이름 또는 공통 어휘. 원작 전체 문장 엄격 일치 판정 아님."
+      }
+    ],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 37,
+    "japanese": "『イカスミ』を手にいれた!",
+    "japanese_hex": "B0 6C 4A 58 7E B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a19",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『잉크』를 손에 넣었다!",
+    "text": "『오징어 먹물』을 손에 넣었다!",
+    "reason": "イカスミ를 일반 잉크로 뭉뚱그리지 않고 오징어 먹물로. 지정 획득 문구 유지.",
+    "checks": [
+      "동일 물품의 공식 한국어 미확인으로 잠정.",
+      "기본 이름 기준 글꼴 추정 175px / 현행 창 165px. 창 경계 확인."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『잉크』를 손에 넣었다!",
+      "2": "『잉크』를 손에 넣었다!",
+      "3": "『잉크』를 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a19",
+          "window": 1,
+          "x": 74,
+          "y": 99,
+          "width": 165,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a19",
+          "window": 1,
+          "x": 74,
+          "y": 99,
+          "width": 165,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a19",
+          "window": 1,
+          "x": 74,
+          "y": 99,
+          "width": 165,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "イカスミ"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 38,
+    "japanese": "『時空弾』を手にいれた!",
+    "japanese_hex": "B0 FA AB FA C7 FA A7 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a3a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『시공탄』을 손에 넣었다!",
+    "text": "『시공탄』을 손에 넣었다!",
+    "reason": "기존 시공탄과 지정 획득 문구 유지.",
+    "checks": [
+      "동일 물품의 공식 한국어 미확인으로 잠정."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『시공탄』을 손에 넣었다!",
+      "2": "『시공탄』을 손에 넣었다!",
+      "3": "『시공탄』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a3a",
+          "window": 1,
+          "x": 74,
+          "y": 99,
+          "width": 175,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a3a",
+          "window": 1,
+          "x": 74,
+          "y": 99,
+          "width": 175,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a3a",
+          "window": 1,
+          "x": 74,
+          "y": 99,
+          "width": 175,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "時空弾"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 39,
+    "japanese": "『双龍の牙』を手にいれた!",
+    "japanese_hex": "B0 FA C8 FA 2E 7B FA B1 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a5b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『쌍룡의 이빨』을 손에 넣었다!",
+    "text": "『쌍룡의 이빨』을 손에 넣었다!",
+    "reason": "기존 쌍룡의 이빨과 지정 획득 문구 유지.",
+    "checks": [
+      "동일 물품의 공식 한국어 미확인으로 잠정."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『쌍룡의 이빨』을 손에 넣었다!",
+      "2": "『쌍룡의 이빨』을 손에 넣었다!",
+      "3": "『쌍룡의 이빨』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a5b",
+          "window": 1,
+          "x": 69,
+          "y": 99,
+          "width": 186,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a5b",
+          "window": 1,
+          "x": 69,
+          "y": 99,
+          "width": 186,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a5b",
+          "window": 1,
+          "x": 69,
+          "y": 99,
+          "width": 186,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "双龍の牙"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 40,
+    "japanese": "『海龍のウロコ』を手にいれた!",
+    "japanese_hex": "B0 FA 0F FA 2E 7B 68 8E 52 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a7c",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『해룡의 비늘』을 손에 넣었다!",
+    "text": "『해룡의 비늘』을 손에 넣었다!",
+    "reason": "기존 해룡의 비늘과 지정 획득 문구 유지.",
+    "checks": [
+      "동일 물품의 공식 한국어 미확인으로 잠정."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『해룡의 비늘』을 손에 넣었다!",
+      "2": "『해룡의 비늘』을 손에 넣었다!",
+      "3": "『해룡의 비늘』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a7c",
+          "window": 1,
+          "x": 61,
+          "y": 99,
+          "width": 182,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a7c",
+          "window": 1,
+          "x": 61,
+          "y": 99,
+          "width": 182,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a7c",
+          "window": 1,
+          "x": 61,
+          "y": 99,
+          "width": 182,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "海龍のウロコ"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 41,
+    "japanese": "『魔女の大釜』を手にいれた!",
+    "japanese_hex": "B0 FA 69 FA 9C 7B FA 09 FA 19 B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a9d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『마녀의 큰솥』을 손에 넣었다!",
+    "text": "『마녀의 가마솥』을 손에 넣었다!",
+    "reason": "마녀의 큰 솥을 자연스러운 마녀의 가마솥으로 잠정 제안. 원작의 물품 성격과 지정 획득 문구 유지.",
+    "checks": [
+      "동일 물품의 공식 한국어 미확인. 다른 작품의 동명 가마솥을 같은 아이템으로 확정하지 않음.",
+      "기본 이름 기준 글꼴 추정 187px / 현행 창 199px. 창 경계 확인."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『마녀의 큰솥』을 손에 넣었다!",
+      "2": "『마녀의 큰솥』을 손에 넣었다!",
+      "3": "『마녀의 큰솥』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0a9d",
+          "window": 1,
+          "x": 62,
+          "y": 99,
+          "width": 199,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0a9d",
+          "window": 1,
+          "x": 62,
+          "y": 99,
+          "width": 199,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0a9d",
+          "window": 1,
+          "x": 62,
+          "y": 99,
+          "width": 199,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "魔女の大釜"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 42,
+    "japanese": "『スピードアップ』を手にいれた!",
+    "japanese_hex": "B0 58 2B D0 26 6A 9C 2D B1 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x086b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "dic",
+            0
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "『스피드 업』을 손에 넣었다!",
+    "text": "『스피드 업』을 손에 넣었다!",
+    "reason": "물품명 스피드 업과 지정 획득 문구 유지.",
+    "checks": [
+      "Remake의 MP 회복 스피드 업은 장비 기술 문구라 같은 물품의 공식 이름 근거가 아니다. 잠정 표기 유지."
+    ],
+    "controls": [],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "『스피드 업』을 손에 넣었다!",
+      "2": "『스피드 업』을 손에 넣었다!",
+      "3": "『스피드 업』을 손에 넣었다!"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x086b",
+          "window": 1,
+          "x": 59,
+          "y": 99,
+          "width": 185,
+          "height": 25
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x086b",
+          "window": 1,
+          "x": 59,
+          "y": 99,
+          "width": 185,
+          "height": 25
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x086b",
+          "window": 1,
+          "x": 59,
+          "y": 99,
+          "width": 185,
+          "height": 25
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": [
+      "スピードアップ"
+    ]
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 43,
+    "japanese": "ミッションを選んで下さい。\n    海底魔晄炉戦\n    レベル1\n    レベル2\n    レベル3\n    レベル4\n    興味ない",
+    "japanese_hex": "7E 9C 56 A2 98 9B FC 04 99 25 FB 08 55 6D 3E E7 3F 3F 3F 3F FA 0F FC 07 FA 69 FA 2B FB A7 FA AE E7 3F 3F 3F 3F 8C 06 8A 34 E7 3F 3F 3F 3F 8C 06 8A 35 E7 3F 3F 3F 3F 8C 06 8A 36 E7 3F 3F 3F 3F 8C 06 8A 37 E7 3F 3F 3F 3F FA 9D FB 88 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x2223",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "subm",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "미션을 선택해주세요.\n    해저마황더전\n    레벨 1\n    레벨 2\n    레벨 3\n    레벨 4\n    흥미무어",
+    "text": "미션을 선택해 주세요.\n    해저 마황로전\n    레벨 1\n    레벨 2\n    레벨 3\n    레벨 4\n    관심 없어",
+    "reason": "현행 해저마황더전·흥미무어 오자를 바로잡고 마황로 공식 표기 적용. 원작 미션과 네 레벨, 그만두는 선택지의 순서·들여쓰기 유지.",
+    "checks": [
+      "ASK 48 05 01 2B 01 06 1D."
+    ],
+    "controls": [
+      "E7",
+      "E7",
+      "E7",
+      "E7",
+      "E7",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "미션을 선택해주세요.\n    해저마황더전\n    레벨 1\n    레벨 2\n    레벨 3\n    레벨 4\n    흥미무어",
+      "2": "미션을 선택해주세요.\n    해저마황더전\n    레벨 1\n    레벨 2\n    레벨 3\n    레벨 4\n    흥미무어",
+      "3": "미션을 선택해주세요.\n    해저마황더전\n    레벨 1\n    레벨 2\n    레벨 3\n    레벨 4\n    흥미무어"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2223",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 156,
+          "height": 121
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2223",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 156,
+          "height": 121
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2223",
+          "window": 1,
+          "x": 74,
+          "y": 0,
+          "width": 156,
+          "height": 121
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 44,
+    "japanese": "{TIFA}\n「ねぇ、{CLOUD}\n たまには、私にも乗らせて」",
+    "japanese_hex": "EC E7 DD 79 AB 3D EA E7 3F 5F 7D 75 41 3D FC B5 75 85 FC 19 87 5B 65 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f1f",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "tifa",
+            3
+          ],
+          [
+            "tifa",
+            4
+          ],
+          [
+            "tifa",
+            5
+          ],
+          [
+            "tifa",
+            6
+          ],
+          [
+            "tifa",
+            7
+          ],
+          [
+            "tifa",
+            8
+          ],
+          [
+            "tifa",
+            9
+          ],
+          [
+            "tifa",
+            10
+          ],
+          [
+            "tifa",
+            11
+          ],
+          [
+            "tifa",
+            12
+          ],
+          [
+            "tifa",
+            13
+          ],
+          [
+            "tifa",
+            14
+          ],
+          [
+            "tifa",
+            15
+          ],
+          [
+            "tifa",
+            16
+          ],
+          [
+            "tifa",
+            17
+          ],
+          [
+            "tifa",
+            18
+          ],
+          [
+            "tifa",
+            19
+          ],
+          [
+            "tifa",
+            20
+          ],
+          [
+            "tifa",
+            21
+          ],
+          [
+            "tifa",
+            22
+          ],
+          [
+            "tifa",
+            23
+          ],
+          [
+            "tifa",
+            24
+          ],
+          [
+            "tifa",
+            25
+          ],
+          [
+            "tifa",
+            26
+          ],
+          [
+            "tifa",
+            27
+          ],
+          [
+            "tifa",
+            28
+          ],
+          [
+            "tifa",
+            29
+          ],
+          [
+            "tifa",
+            30
+          ],
+          [
+            "tifa",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{TIFA}\n「저기,{CLOUD}\n 가끔은,나도 타게 해줘」",
+    "text": "{TIFA}\n「저기, {CLOUD}\n 가끔은, 나도 타게 해 줘」",
+    "reason": "티파가 친근하게 자기 차례도 달라는 부탁. 원작 두 쉼표와 이름 삽입을 유지.",
+    "checks": [],
+    "controls": [
+      "EC",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{TIFA}\n「저기,{CLOUD}\n 가끔은,나도 타게 해줘」",
+      "2": "{TIFA}\n「저기,{CLOUD}\n 가끔은,나도 타게 해줘」",
+      "3": "{TIFA}\n「저기,{CLOUD}\n 가끔은,나도 타게 해줘」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0f1f",
+          "window": 1,
+          "x": 69,
+          "y": 30,
+          "width": 166,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0f1f",
+          "window": 1,
+          "x": 69,
+          "y": 30,
+          "width": 166,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0f1f",
+          "window": 1,
+          "x": 69,
+          "y": 30,
+          "width": 166,
+          "height": 57
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 45,
+    "japanese": "{CID}\n「おう、{CLOUD}\n たまには、おれ様にも乗らせてくれよ」",
+    "japanese_hex": "F2 E7 DD 71 69 3D EA E7 3F 5F 7D 75 41 3D 71 8D FB 22 75 85 FC 19 87 5B 65 4F 8D 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f30",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cid",
+            3
+          ],
+          [
+            "cid",
+            4
+          ],
+          [
+            "cid",
+            5
+          ],
+          [
+            "cid",
+            6
+          ],
+          [
+            "cid",
+            7
+          ],
+          [
+            "cid",
+            8
+          ],
+          [
+            "cid",
+            9
+          ],
+          [
+            "cid",
+            10
+          ],
+          [
+            "cid",
+            11
+          ],
+          [
+            "cid",
+            12
+          ],
+          [
+            "cid",
+            13
+          ],
+          [
+            "cid",
+            14
+          ],
+          [
+            "cid",
+            15
+          ],
+          [
+            "cid",
+            16
+          ],
+          [
+            "cid",
+            17
+          ],
+          [
+            "cid",
+            18
+          ],
+          [
+            "cid",
+            19
+          ],
+          [
+            "cid",
+            20
+          ],
+          [
+            "cid",
+            21
+          ],
+          [
+            "cid",
+            22
+          ],
+          [
+            "cid",
+            23
+          ],
+          [
+            "cid",
+            24
+          ],
+          [
+            "cid",
+            25
+          ],
+          [
+            "cid",
+            26
+          ],
+          [
+            "cid",
+            27
+          ],
+          [
+            "cid",
+            28
+          ],
+          [
+            "cid",
+            29
+          ],
+          [
+            "cid",
+            30
+          ],
+          [
+            "cid",
+            31
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "{CID}\n「여어,{CLOUD}\n 가끔은,이몸에게도 타게 해줘라」",
+    "text": "{CID}\n「어이, {CLOUD}\n 가끔은, 이 몸도 좀 타게 해 줘라」",
+    "reason": "시드의 큼직하고 거리낌 없는 부탁. 이 몸에게도라는 부자연스러운 조사 대신 이 몸도 좀으로 허세와 친근한 명령을 살림.",
+    "checks": [],
+    "controls": [
+      "F2",
+      "E7",
+      "EA",
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "{CID}\n「여어,{CLOUD}\n 가끔은,이몸에게도 타게 해줘라」",
+      "2": "{CID}\n「여어,{CLOUD}\n 가끔은,이몸에게도 타게 해줘라」",
+      "3": "{CID}\n「여어,{CLOUD}\n 가끔은,이몸에게도 타게 해줘라」"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x0f30",
+          "window": 1,
+          "x": 43,
+          "y": 30,
+          "width": 218,
+          "height": 57
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x0f30",
+          "window": 1,
+          "x": 43,
+          "y": 30,
+          "width": 218,
+          "height": 57
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x0f30",
+          "window": 1,
+          "x": 43,
+          "y": 30,
+          "width": 218,
+          "height": 57
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  },
+  {
+    "field": "GAMES_2.DAT",
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "string_id": 46,
+    "japanese": "    いいよ\n    ダメ",
+    "japanese_hex": "3F 3F 3F 3F 6D 6D 95 E7 3F 3F 3F 3F 1E 82",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x2038",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x205f",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x214b",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb2",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x2172",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "snowb2",
+            1
+          ]
+        ]
+      }
+    ],
+    "current_basis_disc": 1,
+    "current": "    좋아\n    안돼",
+    "text": "    좋아\n    안 돼",
+    "reason": "티파·시드에게 승낙하거나 거절하는 공통 두 선택지. 네 ASK 호출의 같은 문구와 순서 유지.",
+    "checks": [
+      "ASK 48 05 01 2E 00 01 27.",
+      "ASK 48 05 01 2E 00 01 27.",
+      "ASK 48 05 01 2E 00 01 27.",
+      "ASK 48 05 01 2E 00 01 27."
+    ],
+    "controls": [
+      "E7"
+    ],
+    "status": "draft",
+    "apply": false,
+    "current_by_disc": {
+      "1": "    좋아\n    안돼",
+      "2": "    좋아\n    안돼",
+      "3": "    좋아\n    안돼"
+    },
+    "current_windows_by_disc": {
+      "1": [
+        {
+          "message_offset": "0x2038",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x205f",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x214b",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x2172",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        }
+      ],
+      "2": [
+        {
+          "message_offset": "0x2038",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x205f",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x214b",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x2172",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        }
+      ],
+      "3": [
+        {
+          "message_offset": "0x2038",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x205f",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x214b",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        },
+        {
+          "message_offset": "0x2172",
+          "window": 1,
+          "x": 50,
+          "y": 20,
+          "width": 84,
+          "height": 41
+        }
+      ]
+    },
+    "official_reference_rows": [],
+    "provisional_names": []
+  }
+]

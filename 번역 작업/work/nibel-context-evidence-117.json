@@ -1,0 +1,86 @@
+{
+  "script_excerpts": {
+    "SININB2.DAT": [
+      "05d2: if 10 e7 05 0a 3f\n05d8: biton 10 e7 05\n05dc: wsize 00 59 00 0a 00 d7 00 19 00\n05e6: mes 00 0b\n05e9: req 0b c3\n05ec: wsize 00 d5 00 1e 00 5b 00 19 00\n05f6: mes 00 0c\n05f9: wait 14 00\n05fc: reqew 05 c3\n05ff: prqew 00 c4\n0602: prqew 01 d9\n0605: reqew 05 c4\n0608: prqew 00 c5\n060b: reqew 05 c5\n060e: prqew 00 c6\n0611: reqew 05 c6\n0614: skip 04\n0616: reqew 05 c7\n0619: if 50 02 01 00 14\n061f: reqew 05 ca\n0622: reqew 05 c9\n0625: scrlc 00 1e 00 03\n062a: join 1e\n062c: scrlw\n062d: uc 00\n062f: menu 00\n0631: ret\n0632: if 50 02 02 00 46\n0638: prqew 00 c8\n063b: reqew 05 cb\n063e: prqew 00 c9\n0641: reqew 05 cc\n0644: wait 1e 00\n0647: fade 00 00 c8 c8 fa 08 02 00\n0650: fadew\n0651: prqew 00 d4\n0654: wait 50 00\n0657: fade 00 00 c8 c8 fa 08 01 ff\n0660: fadew\n0661: wait 14 00\n0664: prqew 00 cb\n0667: reqew 05 cd\n066a: prqew 00 cc\n066d: reqew 05 ce\n0670: prqew 01 da\n0673: reqew 05 cf\n0676: reqew 05 c9",
+      "07f5: mes 00 4e\n07f8: canm! 0a 13 1d 01\n07fd: ret\n07fe: canm! 0b 00 0e 01\n0803: if2 20 00 00 ab 04 03 10\n080b: wsize 00 0a 00 a9 00 cc 00 29 00\n0815: mes 00 53\n0818: skip 0e\n081a: wsize 00 0a 00 a9 00 c1 00 29 00\n0824: mes 00 54\n0827: canm! 0b 0e 1d 01\n082c: ret\n082d: wsize 00 0a 00 a9 00 62 00 29 00",
+      "09da: wsize 00 77 00 a9 00 b9 00 29 00\n09e4: mes 00 14\n09e7: ret\n09e8: wsize 00 bc 00 a9 00 74 00 29 00\n09f2: mes 00 42\n09f5: ret\n09f6: wsize 00 92 00 99 00 9e 00 39 00\n0a00: mes 00 70\n0a03: ret",
+      "1018: if d0 50 02 0a 1d\n101e: key! 20 02 19\n1022: if 10 e7 07 0a 06\n1028: reqew 00 c3\n102b: skip 0e\n102d: wsize 00 b2 00 0a 00 7e 00 29 00\n1037: mes 00 75\n103a: ret"
+    ],
+    "SININB1.DAT": [
+      "03c0: anime 04 01\n03c3: wait 14 00\n03c6: if2 20 00 00 44 06 03 10\n03ce: wsize 00 0a 00 0a 00 bf 00 49 00\n03d8: mes 00 79\n03db: skip 0e\n03dd: wsize 00 0a 00 0a 00 65 00 39 00\n03e7: mes 00 7c\n03ea: animw\n03eb: ret",
+      "0585: if2 20 00 00 44 06 03 10\n058d: wsize 00 8d 00 0a 00 a3 00 39 00\n0597: mes 00 77\n059a: skip 0e\n059c: wsize 00 8d 00 0a 00 a3 00 39 00\n05a6: mes 00 78\n05a9: canm! 04 13 1d 01"
+    ]
+  },
+  "original_sources_identical_all3": true,
+  "leader_and_extra_tifa": {
+    "leader_ids": [
+      15,
+      26,
+      30,
+      34,
+      41,
+      44,
+      47,
+      51,
+      55,
+      60,
+      74,
+      79,
+      85,
+      88,
+      90,
+      98,
+      104
+    ],
+    "extra_reaction_ids": [
+      20,
+      66,
+      112
+    ],
+    "note": "같은ti배우안에서도주도인물의문답과추가동료의끼어들기를별도진입점으로둔다.26과112의정확한발화상대는표시하지않아초안에불확실성을남김."
+  },
+  "shared_question_body_50": [
+    {
+      "opcode": "mes",
+      "script_offset": "0x079e",
+      "window": 0,
+      "preceding_entries": [
+        [
+          "cl",
+          10
+        ]
+      ]
+    },
+    {
+      "opcode": "mes",
+      "script_offset": "0x0c76",
+      "window": 1,
+      "preceding_entries": [
+        [
+          "vin",
+          12
+        ]
+      ]
+    }
+  ],
+  "cloud_self_identity_branch": "0x0803 if2의0x04ab비교뒤83/84분기.실제정상진행활성시점은미확인.",
+  "join_target_branch": "SININB1/0x0585 if2의0x0644비교뒤119/120.같은비교를주도인물대답121~126도사용.",
+  "official_external_sources": [
+    {
+      "url": "https://www.jp.square-enix.com/ffvii_rebirth/character/vincent.html",
+      "edition": "리버스 공식 일본 캐릭터 소개",
+      "support": "죄를속죄하려오랫동안관에서잠들었다는소개와악몽에서깨우는첫마디.자칭경비원설정등현대재해석을원작대사에추가하지않음."
+    },
+    {
+      "url": "https://jp.ffviiec.com/character/vincent",
+      "edition": "에버 크라이시스 공식 일본 캐릭터 소개",
+      "support": "과거에대한죄책감과긴잠·세피로스추적동행,원작과같은私の罪はまたひとつ増えてしまった시그니처.한국어번역근거는아님."
+    }
+  ],
+  "department_term_judgment": "原宇宙開発部/現宇宙開発部門는부문표현의차이를기록.같은신라우주사업조직으로판단해공식우주개발부문적용.원작동일단어팔머대사23번과도통일.",
+  "names_still_provisional": [
+    "ルクレツィア→루크레치아"
+  ],
+  "no_build_or_execution": true,
+  "runtime_checked": false
+}

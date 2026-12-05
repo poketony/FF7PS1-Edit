@@ -1,0 +1,435 @@
+{
+  "task": "코르네오의 반복 퀴즈 답변 세 줄 감사",
+  "agent": "/root/corneo_echo_retrospective147",
+  "created_at_utc": "2026-12-05T01:23:09.684771+00:00",
+  "context_inheritance": "전체 대화 및 본체의 작품·인물·사용자 기준 계승. 독자 번역 기준으로 재시작하지 않음.",
+  "mode": "읽기 전용 감사와 새 보고서 2개 저장. 기존 번역 수정은 본체 판단.",
+  "findings": [
+    {
+      "old_field": "COLNE_6.DAT",
+      "old_string_id": 40,
+      "discs": [
+        1,
+        2,
+        3
+      ],
+      "source_index_line": 15404,
+      "japanese": "コルネオ\n「ほひ〜! はっずれ〜!」",
+      "japanese_hex": "52 8A 78 70 E7 DD 49 43 D1 AE 3F 41 9D 19 8D D1 AE DE",
+      "old_original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x1013",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "COLNEO",
+              9
+            ]
+          ]
+        }
+      ],
+      "current_as_extraction_snapshot": "코르네오\n「호히~! 땡~ 틀렸어~!」",
+      "published": {
+        "file": "outputs\\15-코르네오의-저택과-세-갈래.md",
+        "line": 203,
+        "proposal": "코르네오\n「호히~! 틀렸어어!」"
+      },
+      "manual_locations": [
+        {
+          "file": "work\\events-batch-13.txt",
+          "section": "[COLNE_6]",
+          "line": 166
+        },
+        {
+          "file": "work\\events-batch-13-corneo-tail.txt",
+          "section": "[COLNE_6]",
+          "line": 60
+        }
+      ],
+      "new_field": "DATIAO_6.DAT",
+      "new_string_id": 55,
+      "new_original_references_by_disc": {
+        "1": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0df0",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ],
+        "2": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0df0",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ],
+        "3": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0df0",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "raw_JP_and_hex_pair_equal_all3": true,
+      "recommended_common_proposal": "코르네오\n「호히〜! 틀렸어〜!」",
+      "judgment": "늘임 의미를 완전히 없앤 것은 아니다. 다만 틀렸어어는 두 번째 〜를 모음 반복으로 바꾼 표기다. 원문 기호 형태를 복원하고 공식 어휘 틀렸어를 살린다.",
+      "official_reference": {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_3780_0350_cln_0",
+        "jp_actor": "コルネオ",
+        "kr_actor": "코르네오",
+        "jp_text": "ぶっぶ～　はっずれー！",
+        "kr_text": "땡~ 틀렸어~!"
+      },
+      "official_raw_closed_body_exact": false,
+      "Japanese_differences": [
+        "원작 ほひ와 현대 ぶっぶ는 실제로 다르다.",
+        "끝늘임 〜/ー, !/！ 및 표시 공백도 다르므로 전문 원시 일치가 아니다."
+      ],
+      "official_same_event_as_old_COLNE6": true,
+      "official_same_event_as_new_DATIAO6": false
+    },
+    {
+      "old_field": "COLNE_6.DAT",
+      "old_string_id": 41,
+      "discs": [
+        1,
+        2,
+        3
+      ],
+      "source_index_line": 15405,
+      "japanese": "コルネオ\n「ほひ〜! あったり〜!」",
+      "japanese_hex": "52 8A 78 70 E7 DD 49 43 D1 AE 3F 6B 9D 5F 89 D1 AE DE",
+      "old_original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x1026",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "COLNEO",
+              9
+            ]
+          ]
+        }
+      ],
+      "current_as_extraction_snapshot": "코르네오\n「호히~! 오오! 정답~!」",
+      "published": {
+        "file": "outputs\\15-코르네오의-저택과-세-갈래.md",
+        "line": 204,
+        "proposal": "코르네오\n「호히~! 정답이로구나~!」"
+      },
+      "manual_locations": [
+        {
+          "file": "work\\events-batch-13.txt",
+          "section": "[COLNE_6]",
+          "line": 167
+        },
+        {
+          "file": "work\\events-batch-13-corneo-tail.txt",
+          "section": "[COLNE_6]",
+          "line": 61
+        }
+      ],
+      "new_field": "DATIAO_6.DAT",
+      "new_string_id": 56,
+      "new_original_references_by_disc": {
+        "1": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0e03",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ],
+        "2": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0e03",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ],
+        "3": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0e03",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "raw_JP_and_hex_pair_equal_all3": true,
+      "recommended_common_proposal": "코르네오\n「호히〜! 정답〜!」",
+      "judgment": "의미 오역으로 단정하지 않는다. 그러나 짧은 あったり〜에 고풍스러운 이로구나를 더해 퀴즈 진행자의 짧은 외침을 늘였다. 정식 어휘 정답을 활용한 짧은 외침이 더 적절하다.",
+      "official_reference": {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_3780_0370_cln_0",
+        "jp_actor": "コルネオ",
+        "kr_actor": "코르네오",
+        "jp_text": "おお　当たり～！",
+        "kr_text": "오오! 정답~!"
+      },
+      "official_raw_closed_body_exact": false,
+      "Japanese_differences": [
+        "원작 ほひ와 현대 おお는 실제로 다르다.",
+        "あったり/当たり의 실제 표기·촉음 차이를 정규화로 지우지 않는다.",
+        "〜/～, !/！ 및 표시 공백도 다르다."
+      ],
+      "official_same_event_as_old_COLNE6": true,
+      "official_same_event_as_new_DATIAO6": false
+    },
+    {
+      "old_field": "COLNE_6.DAT",
+      "old_string_id": 42,
+      "discs": [
+        1,
+        2,
+        3
+      ],
+      "source_index_line": 15406,
+      "japanese": "コルネオ\n「ほひ〜! おっし〜!」",
+      "japanese_hex": "52 8A 78 70 E7 DD 49 43 D1 AE 3F 71 9D 57 D1 AE DE",
+      "old_original_references": [
+        {
+          "opcode": "mes",
+          "script_offset": "0x1039",
+          "window": 1,
+          "preceding_entries": [
+            [
+              "COLNEO",
+              9
+            ]
+          ]
+        }
+      ],
+      "current_as_extraction_snapshot": "코르네오\n「호히~ 아까워라~!」",
+      "published": {
+        "file": "outputs\\15-코르네오의-저택과-세-갈래.md",
+        "line": 205,
+        "proposal": "코르네오\n「호히~! 아까워라~!」"
+      },
+      "manual_locations": [
+        {
+          "file": "work\\events-batch-13.txt",
+          "section": "[COLNE_6]",
+          "line": 168
+        },
+        {
+          "file": "work\\events-batch-13-corneo-tail.txt",
+          "section": "[COLNE_6]",
+          "line": 62
+        }
+      ],
+      "new_field": "DATIAO_6.DAT",
+      "new_string_id": 57,
+      "new_original_references_by_disc": {
+        "1": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0e16",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ],
+        "2": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0e16",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ],
+        "3": [
+          {
+            "opcode": "mes",
+            "script_offset": "0x0e16",
+            "window": 0,
+            "preceding_entries": [
+              [
+                "corneo",
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "raw_JP_and_hex_pair_equal_all3": true,
+      "recommended_common_proposal": "코르네오\n「호히〜! 아까워라〜!」",
+      "judgment": "아까워라의 공식 말맛을 유지한다. 어휘 변경이 아니라 원작 늘임 모양 정렬만 권고한다.",
+      "official_reference": {
+        "edition": "Remake",
+        "file": "080-SLU5B_TxtRes.csv",
+        "id": "$ev_slu5b_3780_0390_cln_0",
+        "jp_actor": "コルネオ",
+        "kr_actor": "코르네오",
+        "jp_text": "ほひ～　おっし～！",
+        "kr_text": "호히~ 아까워라~!"
+      },
+      "official_raw_closed_body_exact": false,
+      "Japanese_differences": [
+        "ほひ/おっし라는 실제 소리는 같다.",
+        "원작 〜와 현대 ～, 웃음 뒤 ! 유무, !/！, 표시용 역슬래시u3000 차이를 기록한다."
+      ],
+      "official_same_event_as_old_COLNE6": true,
+      "official_same_event_as_new_DATIAO6": false
+    }
+  ],
+  "recommended_old_locations": 3,
+  "semantic_style_refinements": 2,
+  "punctuation_shape_alignment": 3,
+  "actual_existing_translation_edits_by_agent": 0,
+  "new_translation_coverage": 0,
+  "normalization_used_as_sole_proof": false,
+  "first_page_and_choices": {
+    "raw_first_page_equal": true,
+    "japanese": "すぐ終わるから聞いてくれ",
+    "official_reference": {
+      "edition": "Remake",
+      "file": "080-SLU5B_TxtRes.csv",
+      "id": "$ev_slu5b_3780_0300_cln_0",
+      "jp_actor": "コルネオ",
+      "kr_actor": "코르네오",
+      "jp_text": "すぐ終わるから聞いてくれ",
+      "kr_text": "금방 끝나니까 들어 보라고"
+    },
+    "canonical_Korean": "금방 끝나니까 들어 보라고",
+    "reason": "새 다차오 장면은 현대 월 마켓과 다른 사건이지만, 같은 원작 인물이 같은 문구를 되쓰므로 기존15의 공식 채택 어휘를 유지할 근거가 있다. 새로운 직접 동일사건 전문 이식으로 세지 않는다.",
+    "old39_new54_choice_lines_raw_exact": true,
+    "old_choices_raw": [
+      "    1 死をかくごしたとき",
+      "    2 勝利を確信しているとき",
+      "    3 なにがなんだかわからないとき"
+    ],
+    "new78_choices_raw": [
+      " 1 死をかくごしたとき",
+      " 2 勝利を確信しているとき",
+      " 3 なにがなんだかわからないとき"
+    ],
+    "new78_whole_choice_lines_not_raw_exact_due_to_indent": true,
+    "choice_words_numbers_exact_after_explicit4_vs1_display_indent_accounted_for": true,
+    "new54_ASK": [
+      {
+        "at": "0x0dd9",
+        "bytes": "48 05 00 36 00 02 07"
+      }
+    ],
+    "new78_reference": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ffb",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "corneo",
+            0
+          ]
+        ]
+      }
+    ],
+    "new78_is_displayed_parody_not_player_ASK": true,
+    "Korean_choice_words_from_published15": [
+      "죽음을 각오했을 때",
+      "승리를 확신했을 때",
+      "영문을 알 수 없을 때"
+    ]
+  },
+  "scope": {
+    "old_replies_and_immediate_question_read": 4,
+    "new_replies_and_questions_read": 5,
+    "original_index_records_matched": 4,
+    "manual_files_matched": 2,
+    "official_tables_searched": {
+      "Remake": 29868,
+      "Rebirth": 22322
+    },
+    "official_rows_saved_here": 4,
+    "other_question_context_official_rows_human_read": [
+      "0310_cln_0",
+      "0310_cln_1",
+      "9001_cut1_0",
+      "9002_cut2_0",
+      "9003_cut3_0"
+    ],
+    "not_claimed": "15문서 전체나 원작 전체를 새로 전문 정독한 감사가 아니다. 다른 대사의 모든 ~를 일괄 변경하자는 권고가 아니다."
+  },
+  "preservation": {
+    "original_source_and_current_columns_must_remain_untouched": true,
+    "source_name_newline_quotes_two_exclamations_two_wave_marks_preserved_in_recommendations": true,
+    "original_wave": "〜 U+301C",
+    "old_proposal_and_official_Korean_wave": "~ U+007E",
+    "modern_Japanese_wave": "～ U+FF5E",
+    "published15_review13_byte_identical": true,
+    "outputs_manuals_proposals_progress_modified": false,
+    "originals_pipeline_patches_modified": false,
+    "game_executed_or_ROM_built": false,
+    "runtime_width_encoding_checked": false
+  },
+  "protected_files_before_report_write": {
+    "outputs\\15-코르네오의-저택과-세-갈래.md": "7aacb7e1edd3ad0726403e784645d98829d42debee0844d2036b0daec95bb2f4",
+    "work\\events-batch-13-review.md": "7aacb7e1edd3ad0726403e784645d98829d42debee0844d2036b0daec95bb2f4",
+    "work\\events-batch-13.txt": "0d49abab5b3f997a6b9c571d689284802c26df1722d5ed7b81d719521adf4640",
+    "work\\events-batch-13-corneo-tail.txt": "ba7bd615695f6b98437afb0627e7fde79b0b627061728ba9effa2c0a6369a06b",
+    "work\\events-extraction-wall-market.json": "86ad5c7900715e088f81f4c8d5bd9b663fca9f87e13ba5cf02f5109e16f4350b",
+    "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\검수·보관\\Text-Review\\field-lines.jsonl": "5669ef1094bb1a97e4ad93e1b73bf04ba3771b436038f3a982f05c227d2128fc",
+    "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Remake.csv": "0c52455a63e34a3ff5cd101019184878cb01d7393c8caf740a43f5bbe16e46b7",
+    "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\리메이크-리버스\\Rebirth.csv": "972f4e54b0ddb7b599b3cbbd7d452305f710878177fb0cf34ee59644edffccf1",
+    "work\\events-extraction-wutai-disc1.json": "837fbf949e18fe3f17cbd2fbfcd928515d3c6f29552db6ce0ff57d3e31c1aaab",
+    "work\\events-extraction-wutai-disc2.json": "1d341df21387357d0a1fda056b9ad06df06b8b88e9d67fb3788e742265ef27dc",
+    "work\\events-extraction-wutai-disc3.json": "cfcc30e427eeba522ef99702893d61d5af2382799ed56c9e25e998089f73d87b"
+  },
+  "protected_file_count": 11,
+  "root_reconciliation_note": "적용 시 출력15, 검토사본13, 수동13 및13-corneo-tail의 세 줄을 함께 정렬하고 원문·현재 열은 보호한다. 최신 발행 기록에 저장된 출력15의 이전/이후 해시 변경 근거도 맞춰야 한다. guarded publisher를 재실행하지 않는다.",
+  "protected_files_after_report_write_unchanged": true,
+  "new_report_files_only": [
+    "work\\corneo-repeated-question-retrospective-audit-147.json",
+    "work\\corneo-repeated-question-retrospective-audit-147.md"
+  ]
+}

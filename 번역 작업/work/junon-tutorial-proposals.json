@@ -1,0 +1,1434 @@
+[
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 0,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "上級者の館",
+    "japanese_hex": "FB 2B FB 6C FA 5F 7B FB 07",
+    "original_references": [
+      {
+        "opcode": "mpnam",
+        "script_offset": "0x058c",
+        "window": null,
+        "preceding_entries": [
+          [
+            "produce",
+            0
+          ],
+          [
+            "produce",
+            1
+          ],
+          [
+            "produce",
+            2
+          ],
+          [
+            "produce",
+            3
+          ],
+          [
+            "produce",
+            4
+          ],
+          [
+            "produce",
+            5
+          ],
+          [
+            "produce",
+            6
+          ],
+          [
+            "produce",
+            7
+          ],
+          [
+            "produce",
+            8
+          ],
+          [
+            "produce",
+            9
+          ],
+          [
+            "produce",
+            10
+          ],
+          [
+            "produce",
+            11
+          ],
+          [
+            "produce",
+            12
+          ],
+          [
+            "produce",
+            13
+          ],
+          [
+            "produce",
+            14
+          ],
+          [
+            "produce",
+            15
+          ],
+          [
+            "produce",
+            16
+          ],
+          [
+            "produce",
+            17
+          ],
+          [
+            "produce",
+            18
+          ],
+          [
+            "produce",
+            19
+          ],
+          [
+            "produce",
+            20
+          ],
+          [
+            "produce",
+            21
+          ],
+          [
+            "produce",
+            22
+          ],
+          [
+            "produce",
+            23
+          ],
+          [
+            "produce",
+            24
+          ],
+          [
+            "produce",
+            25
+          ],
+          [
+            "produce",
+            26
+          ],
+          [
+            "produce",
+            27
+          ],
+          [
+            "produce",
+            28
+          ],
+          [
+            "produce",
+            29
+          ],
+          [
+            "produce",
+            30
+          ],
+          [
+            "produce",
+            31
+          ]
+        ]
+      }
+    ],
+    "text": "고수의 집",
+    "reason": "上級者는 모험가 일반이 아니라 숙련자. 앞선 공식 초보자의 집과 대비되는 자연스러운 고수의 집으로 잠정 제안.",
+    "checks": [
+      "동일 원작 시설의 정식 관련작 한국어는 미확인. 공식 확정 명칭으로 표시하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 1,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「ここは選ばれたもののみが\n 入ることのゆるされる上級者の館」{NEW}\n「どうぞ心ゆくまで\n もてる知識をひろうするがよい」",
+    "japanese_hex": "DD 53 53 41 FC 04 01 8D 5F 85 7B 7B 7F 0B E7 3F FB 0A 8B 53 67 7B 93 8B 55 8D 8B FB 2B FB 6C FA 5F 7B FB 07 DE E8 DD 27 69 1D FC 11 93 4F 7D 25 E7 3F 85 65 8B FC 85 FD 0C 9B 43 8F 69 59 8B 0B 95 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0a89",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "hei1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「이곳은 선택받은 자만이\n 들어올 수 있는 고수의 집」{NEW}\n「부디 마음껏\n 지닌 지식을 뽐내 보게」",
+    "reason": "もてる知識をひろうする는 지식을 배우거나 듣는 것이 아니라 자기가 가진 지식을 펼치는 것. 거창하게 소개하는 말투.",
+    "checks": [
+      "원작 두 페이지·각 두 줄·부호 없음 유지. 0·33의 고수 호명 연결."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 2,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「物知り元ソルジャーさんよ!\n 復讐……いや復習させてくれよ」",
+    "japanese_hex": "DD FA 73 FC 85 89 FB D6 5C 8A 16 9E D0 55 99 95 AE E7 3F FB 7C FD 95 D2 D2 6D 91 FB 7C FE 8D 55 5B 65 4F 8D 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0b45",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "niku",
+            1
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0bae",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "niku2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「척척박사 전직 솔저 양반!\n 복수…… 아니 복습 좀 시켜 줘」",
+    "reason": "復讐/復習의 동음 말장난을 한국어 복수/복습으로. 物知り는 병영 입장 경비와25의 척척박사로 연결.",
+    "checks": [
+      "원작 !·……·두 줄 유지. 같은 행이 niku/niku2 두 곳에서 호출됨."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 3,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「なにを復習したいんだ?」\n    【ATB】について\n    【飛び出す数字】について\n    【チェンジ】と【ぼうぎょ】について\n    【逃げる】について\n    【ゲージ】について\n    【ステータス】について\n    【属性】について\n    【ヘルプ】について\n    もう復習は終わりだ",
+    "japanese_hex": "EA E7 DD 73 75 9B FB 7C FE 8D 57 5F 6D 99 1F AF DE E7 3F 3F 3F 3F D7 B4 C7 B5 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 FB 98 03 FA 6F 59 FB 8D FB 50 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 60 AA 98 16 D8 67 D7 09 69 0D A3 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 FB 84 11 8B D8 75 63 6D 65 E7 3F 3F 3F 3F D7 10 D0 16 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 58 64 D0 5E 58 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 FB 64 FB 65 D8 75 63 6D 65 E7 3F 3F 3F 3F D7 46 8A 2D D8 75 63 6D 65 E7 3F 3F 3F 3F 85 69 FB 7C FE 8D 41 FB DA 97 89 1F",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x06a0",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "ask",
+        "script_offset": "0x08f7",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「뭘 복습하고 싶지?」\n    【ATB】에 관해서\n    【튀어나오는 숫자】에 관해서\n    【전환】과【방어】에 관해서\n    【도망】에 관해서\n    【게이지】에 관해서\n    【스테이터스】에 관해서\n    【속성】에 관해서\n    【도움말】에 관해서\n    복습은 이만 끝내지",
+    "reason": "클라우드가 묻는 복습 메뉴. 마지막은 복습을 끝내겠다는 말이지 시간 때우기가 끝났다는 다른 표현이 아님.",
+    "checks": [
+      "원작 이름·?·【】·선택지9개 순서·4칸 들여쓰기 보존. ASK 두 호출. ステータス는 현재 프로젝트 메뉴의 스테이터스, 상태이상만으로 좁히지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 5,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「{CYAN}【ATB】{WHITE}、すなわち{CYAN}【アクティブタイムバトル】{WHITE}は\n 戦闘中、つねに時間が流れているシステムだ」{NEW}\n「メニューのコンフィグでATBを{CYAN}【ウェイト】{WHITE}にすると……\n 戦闘中、魔法やアイテムを選んでいる間\n 時間が止まる」{NEW}\n「コマンドをゆっくり選べるというわけだ。\n おまえたち、初心者にはおあつらえむきだな」{NEW}\n「同じくコンフィグでATBを{CYAN}【おすすめ】{WHITE}にすると……\n 戦闘中、魔法やアイテムのエフェクトが出ている間\n 時間が止まる」{NEW}\n「戦闘の様子をゆっくり見られるというわけだ。\n 落ちついて戦いたいときはこれだな」{NEW}\n「俺はいつでも{CYAN}【アクティブ】{WHITE}だが\n 気にするな、好きなものを選ぶといい。\n 以上だ」",
+    "japanese_hex": "EA E7 DD FE D7 D7 B4 C7 B5 D8 FE D9 3D 59 73 97 61 FE D7 D7 6A 4E 64 A6 04 5E 6C 80 00 66 8A D8 FE D9 41 E7 3F FA AE FA 4D FB 9F 3D 63 79 75 FA AB FB 1D 0B FC A5 8D 65 6D 8B 56 58 64 80 1F DE E8 DD 82 74 A0 D0 7B 52 98 44 A6 0E 25 B4 C7 B5 9B FE D7 D7 68 AA 6C 66 D8 FE D9 75 59 8B 67 D2 D2 E7 3F FA AE FA 4D FB 9F 3D FA 69 FA 6A 91 6A 6C 64 80 9B FC 04 99 25 6D 8B FB 1D E7 3F FA AB FB 1D 0B FA 54 7D 8B DE E8 DD 52 7C 98 26 9B 93 9D 4F 89 FC 04 07 8B 67 6D 69 97 51 1F 3E E7 3F 71 7D 6F 5F 61 3D FB 3A FC 11 FA 5F 75 41 71 6B 63 87 6F 81 4D 1F 73 DE E8 DD FB 81 17 4F 52 98 44 A6 0E 25 B4 C7 B5 9B FE D7 D7 71 59 59 83 D8 FE D9 75 59 8B 67 D2 D2 E7 3F FA AE FA 4D FB 9F 3D FA 69 FA 6A 91 6A 6C 64 80 7B 6E 44 AA 4E 66 0B FA 6F 65 6D 8B FB 1D E7 3F FA AB FB 1D 0B FA 54 7D 8B DE E8 DD FA AE FA 4D 7B FB 22 FB 0D 9B 93 9D 4F 89 FB CF 87 8D 8B 67 6D 69 97 51 1F 3E E7 3F FC 28 61 63 6D 65 FA AE 6D 5F 6D 67 4D 41 53 8D 1F 73 DE E8 DD FC B1 41 6D 63 25 85 FE D7 D7 6A 4E 64 A6 04 D8 FE D9 1F 0B E7 3F FA 3A 75 59 8B 73 3D FC 94 4D 73 85 7B 9B FC 04 05 67 6D 6D 3E E7 3F FB 99 FB 2B 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06b7",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x090e",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「{CYAN}【ATB】{WHITE}, 즉{CYAN}【액티브 타임 배틀】{WHITE}은\n 전투 중, 늘 시간이 흐르는 시스템이지」{NEW}\n「메뉴의 설정에서 ATB를{CYAN}【웨이트】{WHITE}로 하면……\n 전투 중, 마법이나 아이템을 고르는 동안\n 시간이 멈춰」{NEW}\n「커맨드를 천천히 고를 수 있는 거야.\n 너희들, 초보자에게는 안성맞춤이겠군」{NEW}\n「마찬가지로 설정에서 ATB를{CYAN}【추천】{WHITE}으로 하면……\n 전투 중, 마법이나 아이템의 효과가 나오는 동안\n 시간이 멈추지」{NEW}\n「전투 상황을 여유 있게 지켜볼 수 있는 거야.\n 침착하게 싸우고 싶다면 이걸로 해」{NEW}\n「나는 언제나{CYAN}【액티브】{WHITE}지만\n 신경 쓰지 마, 마음에 드는 걸 골라.\n 이상이다」",
+    "reason": "설명 속에서 초보자를 내려다보다 마지막에는 선택을 맡기는 클라우드. 웨이트/추천의 멈추는 조건은 서로 다름.",
+    "checks": [
+      "원작 색상·6페이지·줄·부호·영어 ATB3곳 유지. menu_catalog CNFGMENU 7368/7396/7424의 액티브/추천/웨이트와 맞춤. 현대판 ATB 작동 방식으로 바꾸지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 6,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「バトルの時に、{CYAN}【ピロンと飛び出す数字】{WHITE}は\n 白がダメージ、{GREEN}緑{WHITE}が回復していることを\n 表している」{NEW}\n「全滅したくなければ\n 注意することだな」",
+    "japanese_hex": "EA E7 DD 00 66 8A 7B FA AB 75 3D FE D7 D7 2B 8E 98 67 FB 98 03 FA 6F 59 FB 8D FB 50 D8 FE D9 41 E7 3F FE B3 0B 1E 82 D0 16 3D FE D6 FD C3 FE D9 0B FA 8E FB 7C 57 65 6D 8B 53 67 9B E7 3F FE 5E 57 65 6D 8B DE E8 DD FA 92 FA 60 57 5F 4F 73 51 8D 01 E7 3F FD 55 FC 81 59 8B 53 67 1F 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06ca",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0921",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「전투 중에, {CYAN}【뿅 튀어나오는 숫자】{WHITE}는\n 흰색이 대미지, {GREEN}초록색{WHITE}이 회복이라는 걸\n 나타내지」{NEW}\n「전멸하기 싫다면\n 주의하는 게 좋을 거야」",
+    "reason": "ピロン의 가벼운 팝업 느낌과 흰색·초록색의 뜻. 기능 설명을 하면서도 원문의 조금 우스운 표현을 지우지 않음.",
+    "checks": [
+      "원작 색상·쉼표2곳·두 페이지·줄 유지. 3 메뉴의 튀어나오는 숫자와 같은 핵심 어휘."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 7,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「{CYAN}【チェンジ】{WHITE}のコマンドで\n 戦闘隊形の前列・後列を入れかえられる」{NEW}\n「後列にすると受けるダメージが減るが、攻撃力も減る。\n {CYAN}【チェンジ】{WHITE}は、戦闘コマンドを選ぶときに\n {GREEN}【方向キーの左】{WHITE}を押すと可能だ」{NEW}\n「同じく戦闘コマンドを選ぶときに\n {GREEN}【方向キーの右】{WHITE}を押すと\n {CYAN}【ぼうぎょ】{WHITE}だ」{NEW}\n「{CYAN}【ぼうぎょ】{WHITE}のコマンドを選ぶと\n 次のコマンド入力までのあいだ\n ダメージを半分にすることができる」{NEW}\n「手強い相手には無理せず\n {CYAN}【ぼうぎょ】{WHITE}することが必要だ。\n むろん、俺には関係ないことだがな」",
+    "japanese_hex": "EA E7 DD FE D7 D7 60 AA 98 16 D8 FE D9 7B 52 7C 98 26 25 E7 3F FA AE FA 4D FB B5 FC 32 7B FA 83 FA 87 CE FA 88 FA 87 9B FB 0A 8D 4B 6F 87 8D 8B DE E8 DD FA 88 FA 87 75 59 8B 67 FC 29 51 8B 1E 82 D0 16 0B FB 69 8B 0B 3D FA 68 FA 2C FA C5 85 FB 69 8B 3E E7 3F FE D7 D7 60 AA 98 16 D8 FE D9 41 3D FA AE FA 4D 52 7C 98 26 9B FC 04 05 67 4D 75 E7 3F FE D6 D7 FA 7D FD 33 4C D0 7B FB C2 D8 FE D9 9B FC 72 59 67 FD 34 FA A2 1F DE E8 DD FB 81 17 4F FA AE FA 4D 52 7C 98 26 9B FC 04 05 67 4D 75 E7 3F FE D6 D7 FA 7D FD 33 4C D0 7B FA A8 D8 FE D9 9B FC 72 59 67 E7 3F FE D7 D7 09 69 0D A3 D8 FE D9 1F DE E8 DD FE D7 D7 09 69 0D A3 D8 FE D9 7B 52 7C 98 26 9B FC 04 05 67 E7 3F FD 38 7B 52 7C 98 26 FB 0A FA C5 7D 25 7B 6B 6D 1F E7 3F 1E 82 D0 16 9B FB 68 FA 81 75 59 8B 53 67 0B 25 4D 8B DE E8 DD FA 72 FB B3 6D FA 71 FA 72 75 41 FB 1E FB 80 5B 19 E7 3F FE D7 D7 09 69 0D A3 D8 FE D9 59 8B 53 67 0B FA 00 FC BE 1F 3E E7 3F 81 8F 99 3D FC B1 75 41 FC B7 FC C0 73 6D 53 67 1F 0B 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06dd",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0934",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「{CYAN}【전환】{WHITE} 커맨드로\n 전투 대열의 전열·후열을 바꿀 수 있어」{NEW}\n「후열에 두면 받는 대미지가 줄지만, 공격력도 줄어.\n {CYAN}【전환】{WHITE}은, 전투 커맨드를 고를 때\n {GREEN}【방향키 왼쪽】{WHITE}을 누르면 돼」{NEW}\n「마찬가지로 전투 커맨드를 고를 때\n {GREEN}【방향키 오른쪽】{WHITE}을 누르면\n {CYAN}【방어】{WHITE}가 되지」{NEW}\n「{CYAN}【방어】{WHITE} 커맨드를 고르면\n 다음 커맨드를 입력할 때까지\n 대미지를 절반으로 줄일 수 있어」{NEW}\n「만만찮은 상대에게는 무리하지 말고\n {CYAN}【방어】{WHITE}하는 것도 필요하다.\n 물론, 나와는 상관없는 일이지만」",
+    "reason": "방어는 다음 커맨드 입력 때까지이며 입력하는 동안만이 아님. 마지막 잘난 척을 사용 설명의 군더더기로 지우지 않음.",
+    "checks": [
+      "원작 색상·5페이지·행··/쉼표/마침표 유지. 현재 한글에 늘어난 행은 원작 행으로 복원. 원작의 일반적 후열 설명이며 원거리 예외를 새 대사로 덧붙이지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 8,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「俺は、戦闘中、{CYAN}【逃げる】{WHITE}ことなど\n めったにないから、くわしくは覚えていないが…\n おまえたちには必要だろう」{NEW}\n「{GREEN}L1ボタン{WHITE}と{GREEN}R1ボタン{WHITE}を押しっぱなしにしていると\n 逃げられたはずだ」",
+    "japanese_hex": "EA E7 DD FC B1 41 3D FA AE FA 4D FB 9F 3D FE D7 D7 FB 84 11 8B D8 FE D9 53 67 73 27 E7 3F 83 9D 5F 75 73 6D 4B 87 3D 4F 97 57 4F 41 FA 86 6F 65 6D 73 6D 0B D2 E7 3F 71 7D 6F 5F 61 75 41 FA 00 FC BE 1F 8F 69 DE E8 DD FE D6 BF 34 08 5E 98 FE D9 67 FE D6 C5 34 08 5E 98 FE D9 9B FC 72 57 9D 2A 73 57 75 57 65 6D 8B 67 E7 3F FB 84 11 87 8D 5F 41 19 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x06f0",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0947",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「나는, 전투 중에, {CYAN}【도망】{WHITE}칠 일이란\n 거의 없어서, 자세히 기억은 안 나지만…\n 너희에게는 필요하겠지」{NEW}\n「{GREEN}L1 버튼{WHITE}과{GREEN}R1 버튼{WHITE}을 계속 누르고 있으면\n 도망칠 수 있었을 거야」",
+    "reason": "자신은 좀처럼 도망가지 않는다며 남을 가르치는 허세. はず의 기억·추정도 남김.",
+    "checks": [
+      "원작 색상·쉼표3곳·…·두 페이지·행·영어 L1/R1 유지. PS1 버튼을 현대판 버튼으로 바꾸지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 9,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「いまは確認できないからわかりにくいかもしれんが\n とにかく、聞いておけ。\n 戦闘中、いくつか表示されている{CYAN}【ゲージ】{WHITE}のことだ」{NEW}\n「{CYAN}【TIMEゲージ】{WHITE}は\n 戦闘中、次のコマンド入力が回ってくるまでの\n 待ち時間をあらわしている」{NEW}\n「ゲージがいっぱいになるとコマンドの入力が可能だが\n もし入力したくなければ、{GREEN}【△ボタン】{WHITE}で次のやつに\n 順番をまわすこともできる。\n {BARRET}をこきつかいたい時などに便利だ」{NEW}\n「{CYAN}【LIMITゲージ】{WHITE}は\n ダメージを受けるごとにのびていくはずだ。\n これがいっぱいになると、{CYAN}【リミット技】{WHITE}が使える」{NEW}\n「{CYAN}【LIMITゲージ】{WHITE}は、各戦闘ごとにクリアされず\n 数をこなしただけ、たまっていくタイプだ」{NEW}\n「たまったからといって、すぐにつかわず\n {CYAN}【リミット技】{WHITE}の使いどころを見極めることが\n 大切なのは言うまでもない」{NEW}\n「おまえたちは知らないだろうから、教えといてやる。\n {CYAN}【ステータス】{WHITE}に、{CYAN}【怒り】{WHITE}と{CYAN}【悲しい】{WHITE}という\n 状態がある」{NEW}\n「{CYAN}【怒り】{WHITE}は、{CYAN}【LIMITゲージ】{WHITE}の上がり方が早くなるが\n 攻撃の命中率は低下する」{NEW}\n「{CYAN}【悲しい】{WHITE}は、{CYAN}【LIMITゲージ】{WHITE}の上がり方が\n 遅くなるが、敵の攻撃から受けるダメージは低下する。\n ついでに、おぼえておくといいだろう」{NEW}\n「{CYAN}【BARRIERゲージ】{WHITE}は\n 特定の魔法の効果時間をあらわす」{NEW}\n「上のゲージは、なぐられ攻撃を防ぐ魔法{CYAN}【バリア】{WHITE}\n 下のゲージは、魔法攻撃を防ぐ魔法{CYAN}【マバリア】{WHITE}」{NEW}\n「両方ともダメージを半分にしてくれるが\n 時間が経つと消えてしまう」{NEW}\n「{CYAN}【バリア】{WHITE}と{CYAN}【マバリア】{WHITE}の魔法をつかったときは\n {CYAN}【BARRIERゲージ】{WHITE}に注目だな」{NEW}\n「以上だ、次の戦闘で確認してくれ」",
+    "japanese_hex": "EA E7 DD 6D 7D 41 FA 74 FD 16 25 4D 73 6D 4B 87 97 4B 89 75 4F 6D 4B 85 57 8D 99 0B E7 3F 67 75 4B 4F 3D FC 86 6D 65 71 51 3E E7 3F FA AE FA 4D FB 9F 3D 6D 4F 63 4B FE 5E FD 86 55 8D 65 6D 8B FE D7 D7 10 D0 16 D8 FE D9 7B 53 67 1F DE E8 DD FE D7 D7 C7 BC C0 B8 10 D0 16 D8 FE D9 41 E7 3F FA AE FA 4D FB 9F 3D FD 38 7B 52 7C 98 26 FB 0A FA C5 0B FA 8E 9D 65 4F 8B 7D 25 7B E7 3F FC AD 61 FA AB FB 1D 9B 6B 87 97 57 65 6D 8B DE E8 DD 10 D0 16 0B 6D 9D 2A 6D 75 73 8B 67 52 7C 98 26 7B FB 0A FA C5 0B FD 34 FA A2 1F 0B E7 3F 85 57 FB 0A FA C5 57 5F 4F 73 51 8D 01 3D FE D6 D7 F7 08 5E 98 D8 FE D9 25 FD 38 7B 91 63 75 E7 3F FD AD FC 05 9B 7D 97 59 53 67 85 25 4D 8B 3E E7 3F EB 9B 53 4D 63 4B 6D 5F 6D FA AB 73 27 75 FE 6D FD 4A 1F DE E8 DD FE D7 D7 BF BC C0 BC C7 10 D0 16 D8 FE D9 41 E7 3F 1E 82 D0 16 9B FC 29 51 8B 13 67 75 7B 03 65 6D 4F 41 19 1F 3E E7 3F 53 8D 0B 6D 9D 2A 6D 75 73 8B 67 3D FE D7 D7 88 7E 9C 66 FA 02 D8 FE D9 0B FA 21 6F 8B DE E8 DD FE D7 D7 BF BC C0 BC C7 10 D0 16 D8 FE D9 41 3D FC 97 FA AE FA 4D 13 67 75 4E 88 6A 55 8D 19 E7 3F FB 8D 9B 53 73 57 5F 1F 51 3D 5F 7D 9D 65 6D 4F 5E 6C 2D 1F DE E8 DD 5F 7D 9D 5F 4B 87 67 6D 9D 65 3D 59 0F 75 63 4B 97 19 E7 3F FE D7 D7 88 7E 9C 66 FA 02 D8 FE D9 7B FA 21 6D 27 53 8F 9B FB CF FA B3 83 8B 53 67 0B E7 3F FA 09 FB E4 73 7B 41 FC 58 69 7D 25 85 73 6D DE E8 DD 71 7D 6F 5F 61 41 FC 85 87 73 6D 1F 8F 69 4B 87 3D FC 76 6F 67 6D 65 91 8B 3E E7 3F FE D7 D7 58 64 D0 5E 58 D8 FE D9 75 3D FE D7 D7 FA 0A 89 D8 FE D9 67 FE D7 D7 FB DE 57 6D D8 FE D9 67 6D 69 E7 3F FB 6D FB 6E 0B 6B 8B DE E8 DD FE D7 D7 FA 0A 89 D8 FE D9 41 3D FE D7 D7 BF BC C0 BC C7 10 D0 16 D8 FE D9 7B FB 2B 0B 89 FA 7D 0B FC 96 4F 73 8B 0B E7 3F FA 68 FA 2C 7B FA 42 FB 9F FA 75 41 FD C9 FB 08 59 8B DE E8 DD FE D7 D7 FB DE 57 6D D8 FE D9 41 3D FE D7 D7 BF BC C0 BC C7 10 D0 16 D8 FE D9 7B FB 2B 0B 89 FA 7D 0B E7 3F FB 83 4F 73 8B 0B 3D FA 91 7B FA 68 FA 2C 4B 87 FC 29 51 8B 1E 82 D0 16 41 FD C9 FB 08 59 8B 3E E7 3F 63 6D 25 75 3D 71 09 6F 65 71 4F 67 6D 6D 1F 8F 69 DE E8 DD FE D7 D7 B5 B4 C5 C5 BC B8 C5 10 D0 16 D8 FE D9 41 E7 3F FB B0 FA 80 7B FA 69 FA 6A 7B FA 94 FA 95 FA AB FB 1D 9B 6B 87 97 59 DE E8 DD FB 2B 7B 10 D0 16 41 3D 73 0F 87 8D FA 68 FA 2C 9B FA 8B 0F FA 69 FA 6A FE D7 D7 00 88 6A D8 FE D9 E7 3F FB 08 7B 10 D0 16 41 3D FA 69 FA 6A FA 68 FA 2C 9B FA 8B 0F FA 69 FA 6A FE D7 D7 7C 00 88 6A D8 FE D9 DE E8 DD FB A9 FA 7D 67 85 1E 82 D0 16 9B FB 68 FA 81 75 57 65 4F 8D 8B 0B E7 3F FA AB FB 1D 0B FB D7 63 67 FA 98 6F 65 57 7D 69 DE E8 DD FE D7 D7 00 88 6A D8 FE D9 67 FE D7 D7 7C 00 88 6A D8 FE D9 7B FA 69 FA 6A 9B 63 4B 9D 5F 67 4D 41 E7 3F FE D7 D7 B5 B4 C5 C5 BC B8 C5 10 D0 16 D8 FE D9 75 FD 55 FA C2 1F 73 DE E8 DD FB 99 FB 2B 1F 3D FD 38 7B FA AE FA 4D 25 FA 74 FD 16 57 65 4F 8D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0703",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x095a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「지금은 확인할 수 없어서 알기 어려울지도 모르지만\n 일단, 들어 둬.\n 전투 중에, 표시되는 여러{CYAN}【게이지】{WHITE} 이야기야」{NEW}\n「{CYAN}【TIME 게이지】{WHITE}는\n 전투 중에, 다음 커맨드를 입력할 차례가 올 때까지의\n 대기 시간을 나타내지」{NEW}\n「게이지가 가득 차면 커맨드를 입력할 수 있지만\n 입력하고 싶지 않다면, {GREEN}【△ 버튼】{WHITE}으로 다음 녀석에게\n 차례를 넘길 수도 있어.\n {BARRET}를 부려 먹고 싶을 때도 편리하지」{NEW}\n「{CYAN}【LIMIT 게이지】{WHITE}는\n 대미지를 받을 때마다 늘어날 거야.\n 가득 차면, {CYAN}【리미트기】{WHITE}를 쓸 수 있지」{NEW}\n「{CYAN}【LIMIT 게이지】{WHITE}는, 전투가 끝날 때마다 초기화되지 않고\n 전투를 거듭할수록, 쌓이는 방식이야」{NEW}\n「게이지가 찼다고, 바로 쓰지 말고\n {CYAN}【리미트기】{WHITE}를 쓸 때를 잘 가려야 한다는 건\n 말할 필요도 없겠지」{NEW}\n「너희는 모를 테니, 가르쳐 주마.\n {CYAN}【스테이터스】{WHITE}에는, {CYAN}【분노】{WHITE}와{CYAN}【슬픔】{WHITE}이라는\n 상태가 있어」{NEW}\n「{CYAN}【분노】{WHITE}는, {CYAN}【LIMIT 게이지】{WHITE}가 빨리 차게 되지만\n 공격 명중률은 떨어지지」{NEW}\n「{CYAN}【슬픔】{WHITE}은, {CYAN}【LIMIT 게이지】{WHITE}가 차는 속도가\n 느려지지만, 적의 공격으로 받는 대미지도 줄어.\n 이참에, 기억해 두는 게 좋겠군」{NEW}\n「{CYAN}【BARRIER 게이지】{WHITE}는\n 특정 마법의 지속 시간을 나타내지」{NEW}\n「위 게이지는, 물리 공격을 막는 마법{CYAN}【배리어】{WHITE}\n 아래 게이지는, 마법 공격을 막는 마법{CYAN}【마배리어】{WHITE}」{NEW}\n「둘 다 대미지를 절반으로 줄여 주지만\n 시간이 지나면 사라져」{NEW}\n「{CYAN}【배리어】{WHITE}와{CYAN}【마배리어】{WHITE} 마법을 썼다면\n {CYAN}【BARRIER 게이지】{WHITE}를 눈여겨보도록」{NEW}\n「이상이다, 다음 전투에서 확인해 봐」",
+    "reason": "단순한 설명문으로 평평하게 하지 않고 바레트를 부려 먹는다는 농담과 남을 초보로 대하는 어조를 유지. 분노·슬픔·방어 게이지 조건 구별.",
+    "checks": [
+      "원작 이름2개·색상·14페이지·각 행·부호·TIME/LIMIT/BARRIER 보존. バリア/マバリア는 공식 배리어/마배리어. 13의 ダメージ倍와 원문 내부 설명 차이가 있음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 10,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「この俺の説明でもわからんようならしかたない。\n おまえたちの理解する能力がたりないようだ」{NEW}\n「だが、安心しろ。\n そんなおまえたちは、戦闘中、{GREEN}セレクトボタン{WHITE}を\n 押してみるといいだろう」{NEW}\n「{CYAN}【ヘルプメッセージ】{WHITE}が、俺にかわって\n いろいろとコマンドの説明をしてくれるはずだ」{NEW}\n「敵のモンスター名なども表示されるから\n 俺も気分転換に見ることもある。\n はずかしがらずに使うといい」",
+    "japanese_hex": "EA E7 DD 53 7B FC B1 7B FC CA FA 52 25 85 97 4B 87 99 95 69 73 87 57 4B 5F 73 6D 3E E7 3F 71 7D 6F 5F 61 7B FB 80 FC 35 59 8B FA A2 FA C5 0B 5F 89 73 6D 95 69 1F DE E8 DD 1F 0B 3D FB 00 FC 11 57 8F 3E E7 3F 5D 99 73 71 7D 6F 5F 61 41 3D FA AE FA 4D FB 9F 3D FE D6 5A 8C 4E 66 08 5E 98 FE D9 9B E7 3F FC 72 57 65 7F 8B 67 6D 6D 1F 8F 69 DE E8 DD FE D7 D7 46 8A 2D 82 9C 5A D0 16 D8 FE D9 0B 3D FC B1 75 4B 97 9D 65 E7 3F 6D 8F 6D 8F 67 52 7C 98 26 7B FC CA FA 52 9B 57 65 4F 8D 8B 41 19 1F DE E8 DD FA 91 7B 84 98 58 5E D0 FB DD 73 27 85 FE 5E FD 86 55 8D 8B 4B 87 E7 3F FC B1 85 FA 3A FA 81 FA 14 FB 14 75 FB CF 8B 53 67 85 6B 8B 3E E7 3F 41 19 4B 57 0B 87 19 75 FA 21 69 67 6D 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0770",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x09c7",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「내 설명을 듣고도 모른다면 어쩔 수 없군.\n 너희의 이해력이 부족한 모양이야」{NEW}\n「하지만, 안심해.\n 그런 너희는, 전투 중에, {GREEN}셀렉트 버튼{WHITE}을\n 눌러 보면 될 거야」{NEW}\n「{CYAN}【도움말 메시지】{WHITE}가, 나를 대신해서\n 여러 커맨드를 설명해 줄 테니까」{NEW}\n「적 몬스터의 이름 같은 것도 표시되니\n 나도 기분 전환 삼아 볼 때가 있어.\n 부끄러워하지 말고 써 봐」",
+    "reason": "내 설명으로도 모르면 남의 이해력 탓이라는 허세와, 자신도 보는 도움말을 남에게는 부끄러워하지 말라 하는 역설을 살림.",
+    "checks": [
+      "원작 이름·색상·4페이지·행·쉼표·마침표 유지. 적 이름은 UI로 확인할 정보지 새 몬스터명을 추가한 행이 아님."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 12,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「{CYAN}【ステータス】{WHITE}とはキャラクターの状態のことだ」{NEW}\n「これまで説明したことと重なるかもしれんが\n 代表的なものをまとめといてやる」",
+    "japanese_hex": "EA E7 DD FE D7 D7 58 64 D0 5E 58 D8 FE D9 67 41 4C 9E 86 4E 5E D0 7B FB 6D FB 6E 7B 53 67 1F DE E8 DD 53 8D 7D 25 FC CA FA 52 57 5F 53 67 67 FA C4 73 8B 4B 85 57 8D 99 0B E7 3F FB 2F FE 5E FB 75 73 85 7B 9B 7D 67 83 67 6D 65 91 8B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0716",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x096d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「{CYAN}【스테이터스】{WHITE}는 캐릭터의 상태를 말하지」{NEW}\n「앞서 설명한 내용과 겹칠지도 모르지만\n 대표적인 것들을 정리해 주겠어」",
+    "reason": "重なる는 무거움이 아니라 내용의 중복. 상태 전체를 가리키는 스테이터스와 상태이상을 구별.",
+    "checks": [
+      "원작 이름·색상·두 페이지·행·부호 없음 유지. 프로젝트 ROOT 235696도 스테이터스."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 13,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{PURPLE}すいみん{WHITE} 起きるまでコマンド入力不可になる。\n{PURPLE}どく{WHITE}    戦闘中にどんどんHPが減っていく。\n{PURPLE}いかり{WHITE}  ダメージ倍、命中率低下。{GREEN}鎮静剤{WHITE}でもどる。\n{PURPLE}かなしい{WHITE} ダメージ低下。{GREEN}興奮剤{WHITE}でもどる。\n{PURPLE}せきか{WHITE}  石になり、動けなくなる。全員石で全滅だ。\n{PURPLE}こんらん{WHITE} 頭が混乱し、敵味方の区別がつかなくなる。\n{PURPLE}ちんもく{WHITE} 全ての魔法をとなえられなくなる。\n{PURPLE}マヒ{WHITE}    タイムゲージ停止、コマンド入力不可\n{PURPLE}くらやみ{WHITE} なぐり攻撃の命中率低下。\n{PURPLE}カエル{WHITE}  カエルになる。俺はだいきらいだ。",
+    "japanese_hex": "FE D5 59 6D 7F 99 FE D9 3F FC 2E 4D 8B 7D 25 52 7C 98 26 FB 0A FA C5 FB 0C FD 34 75 73 8B 3E E7 FE D5 27 4F FE D9 3F 3F 3F 3F FA AE FA 4D FB 9F 75 27 99 27 99 BB C3 0B FB 69 9D 65 6D 4F 3E E7 FE D5 6D 4B 89 FE D9 3F 3F 1E 82 D0 16 FB 8C 3D FA 42 FB 9F FA 75 FD C9 FB 08 3E FE D6 FA A0 FA A1 FA 9F FE D9 25 85 27 8B 3E E7 FE D5 4B 73 57 6D FE D9 3F 1E 82 D0 16 FD C9 FB 08 3E FE D6 FA 9D FA 9E FA 9F FE D9 25 85 27 8B 3E E7 FE D5 5B 4D 4B FE D9 3F 3F FB 72 75 73 89 3D FA 44 51 73 4F 73 8B 3E FA 92 FB 04 FB 72 25 FA 92 FA 60 1F 3E E7 FE D5 53 99 87 99 FE D9 3F FB BC 0B FB 77 FA 4C 57 3D FA 91 FB 88 FA 7D 7B FE 23 FC 89 0B 63 4B 73 4F 73 8B 3E E7 FE D5 61 99 85 4F FE D9 3F FA 92 65 7B FA 69 FA 6A 9B 67 73 6F 87 8D 73 4F 73 8B 3E E7 FE D5 7C 42 FE D9 3F 3F 3F 3F 5E 6C 80 10 D0 16 FE 64 FA 54 3D 52 7C 98 26 FB 0A FA C5 FB 0C FD 34 E7 FE D5 4F 87 91 7F FE D9 3F 73 0F 89 FA 68 FA 2C 7B FA 42 FB 9F FA 75 FD C9 FB 08 3E E7 FE D5 4A 6E 8A FE D9 3F 3F 4A 6E 8A 75 73 8B 3E FC B1 41 1F 6D 4D 87 6D 1F 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0723",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x097a",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "",
+    "reason": "원문 보존 비교안이며 적용 보류. ダメージ倍를 대미지2배로 읽을 수 있으나 실제 분노 효과와 /9의 설명은 리미트 게이지 증가량이다. 뜻을 조용히 교체하지 않고 별도 대안과 근거를 남김.",
+    "checks": [
+      "원작 색상·10행·HP·각 상태 뒤 칸 수 보존. 현행이 덧붙인 NEW·상태 약자 설명은 원작 제어가 아니므로 제안에 합치지 않음. 분노 한 절을 확정하기 전 전체 행 자동 적용 보류."
+    ],
+    "proposal": "{PURPLE}수면{WHITE} 깨어날 때까지 커맨드를 입력할 수 없다.\n{PURPLE}독{WHITE}    전투 중에 HP가 계속 줄어든다.\n{PURPLE}분노{WHITE}  대미지 2배, 명중률 감소. {GREEN}진정제{WHITE}로 회복된다.\n{PURPLE}슬픔{WHITE} 대미지 감소. {GREEN}흥분제{WHITE}로 회복된다.\n{PURPLE}석화{WHITE}  돌이 되어, 움직일 수 없다. 모두 돌이 되면 전멸이지.\n{PURPLE}혼란{WHITE} 정신이 혼란해져, 적과 아군을 구별하지 못한다.\n{PURPLE}침묵{WHITE} 모든 마법을 쓸 수 없게 된다.\n{PURPLE}마비{WHITE}    타임 게이지 정지, 커맨드 입력 불가\n{PURPLE}암흑{WHITE} 물리 공격 명중률 감소.\n{PURPLE}개구리{WHITE}  개구리가 된다. 나는 딱 질색이야.",
+    "status": "held_original_mechanics_conflict",
+    "alternative_fury_clause": "리미트 게이지 증가량 2배, 명중률 감소.",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 14,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「フッ……さすがにつかれたな」{NEW}\n「{CYAN}【ステータス変化】{WHITE}はアイテムや魔法で直せるから\n 物を買うときに確認しておくのがいいだろう」",
+    "japanese_hex": "EA E7 DD 44 9C D2 D2 55 59 0B 75 63 4B 8D 5F 73 DE E8 DD FE D7 D7 58 64 D0 5E 58 FA 7A FA 7B D8 FE D9 41 6A 6C 64 80 91 FA 69 FA 6A 25 FA 82 5B 8B 4B 87 E7 3F FA 73 9B FD 45 69 67 4D 75 FA 74 FD 16 57 65 71 4F 7B 0B 6D 6D 1F 8F 69 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0730",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x0987",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「훗……역시 지치는군」{NEW}\n「{CYAN}【상태 변화】{WHITE}는 아이템이나 마법으로 고칠 수 있으니\n 물건을 살 때 확인해 두는 게 좋겠어」",
+    "reason": "설명을 마친 뒤의 피로와 실용적인 당부. ステータス変化를 상태 변화로 하여 모든 변화를 불리한 이상으로 단정하지 않음.",
+    "checks": [
+      "원작 이름·색상·……·두 페이지·두 번째 두 줄로 복원."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 15,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「{CYAN}【属性】{WHITE}は魔法や武器などに\n ついてくる特別な効果のことだ」{NEW}\n「有利に戦闘を進めるためには不可欠だが\n {CYAN}【属性】{WHITE}を気にして戦えるようになれば\n もう立派な中級者とよべるな」{NEW}\n「代表的なものの一例をまとめといてやる。\n あくまでも一例だ、うのみにするな」",
+    "japanese_hex": "EA E7 DD FE D7 D7 FB 64 FB 65 D8 FE D9 41 FA 69 FA 6A 91 FA 34 FA 67 73 27 75 E7 3F 63 6D 65 4F 8B FB B0 FC 89 73 FA 94 FA 95 7B 53 67 1F DE E8 DD FA BA FD 4A 75 FA AE FA 4D 9B FB 2C 83 8B 5F 83 75 41 FB 0C FD 34 FE 7D 1F 0B E7 3F FE D7 D7 FB 64 FB 65 D8 FE D9 9B FA 3A 75 57 65 FA AE 6F 8B 95 69 75 73 8D 01 E7 3F 85 69 FC AF FD 6B 73 FB 9F FB 6C FA 5F 67 95 07 8B 73 DE E8 DD FB 2F FE 5E FB 75 73 85 7B 7B FA 5D FE 27 9B 7D 67 83 67 6D 65 91 8B 3E E7 3F 6B 4F 7D 25 85 FA 5D FE 27 1F 3D 69 7B 7F 75 59 8B 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0743",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x099a",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「{CYAN}【속성】{WHITE}은 마법이나 무기 등에\n 붙는 특별한 효과를 말해」{NEW}\n「전투를 유리하게 이끌려면 꼭 필요하지만\n {CYAN}【속성】{WHITE}을 생각하며 싸울 수 있게 되면\n 이제 어엿한 중급자라고 할 수 있겠군」{NEW}\n「대표적인 예를 몇 가지 정리해 주겠어.\n 어디까지나 예시야, 곧이곧대로 믿지는 마」",
+    "reason": "속성 예시의 일반화 한계까지 원작이 밝힘. 마지막 경고를 빼서 다음 표를 모든 적에게 적용되는 법칙처럼 만들지 않음.",
+    "checks": [
+      "원작 이름·색상·3페이지·행·마침표·쉼표 유지."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 16,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{GREEN}炎{WHITE}  火の効果。けもの、氷のモンスターにきく。\n{GREEN}冷{WHITE}  氷の効果。寒がり、火のモンスターにきく。\n{GREEN}雷{WHITE}  電撃の効果。機械でできたヤツにきく。\n{GREEN}土{WHITE}  大地の力の攻撃。飛んでるヤツにはきかない。\n{GREEN}毒{WHITE}  毒状態にする。もともと毒のヤツにはきかない。\n{GREEN}重{WHITE}  重力を使った攻撃。当たるといたいな。\n{GREEN}水{WHITE}  大地の恵みの水を呼ぶ。火のモンスターにきく。\n{GREEN}風{WHITE}  大気の風をよびおこす。飛んでるヤツにきく。\n{GREEN}聖{WHITE}  星の力をよびおこす。暗黒のモンスターにきく。",
+    "japanese_hex": "FE D6 FA 06 FE D9 3F 3F FA 05 7B FA 94 FA 95 3E 51 85 7B 3D FB 24 7B 84 98 58 5E D0 75 4D 4F 3E E7 FE D6 FA B4 FE D9 3F 3F FB 24 7B FA 94 FA 95 3E FE 24 0B 89 3D FA 05 7B 84 98 58 5E D0 75 4D 4F 3E E7 FE D6 FA 08 FE D9 3F 3F FA B7 FA 2C 7B FA 94 FA 95 3E FB A4 FB A5 25 25 4D 5F 90 62 75 4D 4F 3E E7 FE D6 FB 6A FE D9 3F 3F FA 09 FA 03 7B FA C5 7B FA 68 FA 2C 3E FB 98 99 25 8B 90 62 75 41 4D 4B 73 6D 3E E7 FE D6 FA 97 FE D9 3F 3F FA 97 FB 6D FB 6E 75 59 8B 3E 85 67 85 67 FA 97 7B 90 62 75 41 4D 4B 73 6D 3E E7 FE D6 FA C4 FE D9 3F 3F FA C4 FA C5 9B FA 21 9D 5F FA 68 FA 2C 3E FB 95 5F 8B 67 6D 5F 6D 73 3E E7 FE D6 FA 49 FE D9 3F 3F FA 09 FA 03 7B FD C2 7F 7B FA 49 9B FA 6E 05 3E FA 05 7B 84 98 58 5E D0 75 4D 4F 3E E7 FE D6 FA 38 FE D9 3F 3F FA 09 FA 3A 7B FA 38 9B 95 03 71 53 59 3E FB 98 99 25 8B 90 62 75 4D 4F 3E E7 FE D6 FA 11 FE D9 3F 3F FA 3F 7B FA C5 9B 95 03 71 53 59 3E FA 17 FA 18 7B 84 98 58 5E D0 75 4D 4F 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0750",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x09a7",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{GREEN}화염{WHITE}  불의 효과. 짐승, 얼음 몬스터에 효과적이다.\n{GREEN}냉기{WHITE}  얼음의 효과. 추위를 타는 녀석, 불 몬스터에 효과적이다.\n{GREEN}번개{WHITE}  전격의 효과. 기계로 된 녀석에게 효과적이다.\n{GREEN}땅{WHITE}  대지의 힘으로 공격. 날아다니는 녀석에게는 안 통한다.\n{GREEN}독{WHITE}  독 상태로 만든다. 원래부터 독인 녀석에게는 안 통하지.\n{GREEN}중력{WHITE}  중력을 이용한 공격. 맞으면 아프지.\n{GREEN}물{WHITE}  대지의 은혜인 물을 불러낸다. 불 몬스터에 효과적이다.\n{GREEN}바람{WHITE}  대기의 바람을 일으킨다. 날아다니는 녀석에게 효과적이다.\n{GREEN}성{WHITE}  별의 힘을 불러낸다. 암흑 몬스터에 효과적이다.",
+    "reason": "한 글자 속성 약호를 문맥상 화염/냉기/번개/중력 등으로 풀어 알기 쉽게. 寒がり는 추위라는 상태가 아니라 추위를 타는 상대. 重의 맞으면 아프다는 농담도 유지.",
+    "checks": [
+      "원작 색상·9행·각 이름 뒤 두 칸·마침표·쉼표 보존. 15의 한정된 예시와 함께 읽음. 聖는 잠정 성 속성으로, 원작에 없는 성스러운 빛 설명을 추가하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 17,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「相反する{CYAN}【属性】{WHITE}を\n 攻撃に使用することで大きな効果を得られる」{NEW}\n「また、同じ属性なら防御の効率があがる。\n だが……逆もまた真なり。\n 気をつけることだな」{NEW}\n「敵のもっている{CYAN}【属性】{WHITE}をみぬくためには\n {CYAN}【みやぶる】{WHITE}ことが必要だ。\n マテリアを手にいれたら、使ってみてくれ」",
+    "japanese_hex": "EA E7 DD FA 71 FA C0 59 8B FE D7 D7 FB 64 FB 65 D8 FE D9 9B E7 3F FA 68 FA 2C 75 FA 21 FC 8C 59 8B 53 67 25 FA 09 4D 73 FA 94 FA 95 9B FB DC 87 8D 8B DE E8 DD 7D 5F 3D FB 81 17 FB 64 FB 65 73 87 FA 8B FA 8C 7B FA 94 FA 75 0B 6B 0B 8B 3E E7 3F 1F 0B D2 D2 FC 65 85 7D 5F FA 84 73 89 3E E7 3F FA 3A 9B 63 51 8B 53 67 1F 73 DE E8 DD FA 91 7B 85 9D 65 6D 8B FE D7 D7 FB 64 FB 65 D8 FE D9 9B 7F 77 4F 5F 83 75 41 E7 3F FE D7 D7 7F 91 05 8B D8 FE D9 53 67 0B FA 00 FC BE 1F 3E E7 3F 7C 64 88 6A 9B FA 72 75 6D 8D 5F 87 3D FA 21 9D 65 7F 65 4F 8D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x075d",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cloud",
+            5
+          ]
+        ]
+      },
+      {
+        "opcode": "mes",
+        "script_offset": "0x09b4",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "cl_hei",
+            5
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「서로 반대인{CYAN}【속성】{WHITE}을\n 공격에 쓰면 큰 효과를 볼 수 있어」{NEW}\n「또, 같은 속성이면 방어 효과가 높아져.\n 하지만……반대도 성립하지.\n 주의하는 게 좋겠군」{NEW}\n「적이 가진{CYAN}【속성】{WHITE}을 알아보려면\n {CYAN}【간파】{WHITE}해야 한다.\n 마테리아를 손에 넣으면, 한번 써 봐」",
+    "reason": "みやぶる는 공식 간파. 상성을 알아보는 지시를 간파하다라는 어색한 명령명으로 만들지 않음.",
+    "checks": [
+      "원작 이름·색상·3페이지·행·부호 유지. RemakeResident $Item_M_COM_002/$M_CMD_002_atk001 みやぶる→간파. 일반 대사의 입수는 사용자 지정 획득 알림과 별개."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 18,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「まいどおなじみ\n 初心者の館(復活編)だよ〜ん!」{NEW}\n「あんたの説明が、むずかしすぎて\n 星に帰れなかったよ」{NEW}\n「もういちど、たのむ権利が\n オレにはあるよな」",
+    "japanese_hex": "DD 7D 6D 27 71 73 17 7F E7 3F FB 3A FC 11 FA 5F 7B FB 07 DF FB 7C FC 3F FE 15 E0 1F 95 D1 99 AE DE E8 DD 6B 99 5F 7B FC CA FA 52 0B 3D 81 19 4B 57 59 0D 65 E7 3F FA 3F 75 FC 9C 8D 73 4B 9D 5F 95 DE E8 DD 85 69 6D 61 27 3D 5F 7B 81 FD 67 FD 4A 0B E7 3F 70 8C 75 41 6B 8B 95 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c34",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "man1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「이름하여\n 초보자의 집(부활편)입니다요〜!」{NEW}\n「자네 설명이, 너무 어려워서\n 별로 돌아가지도 못했다니까」{NEW}\n「다시 한번, 부탁할 권리가\n 나한테는 있겠지」",
+    "reason": "MDS7_W2/11의 같은 소개를 초보자의 집/입니다요로 연결하며 부활편과 원작 늘임을 남김. 별로 돌아가지 못했다는 발화도 지우지 않음.",
+    "checks": [
+      "원작 괄호·〜·!·쉼표·3페이지·각 두 줄 유지. 이 발화를 영혼 현현의 보편 규칙으로 확정하지 않음. 앞선 소개의 누락된 파형 부호도 함께 확인."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 19,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「なにが知りたいんだ?」\n    記録を残すには?\n    傷ついた味方を回復するには?\n    魔法を使った回復\n    武器、防具の使い方\n    マテリアの装着\n    マテリアの高度な使い方\n    戦闘時の隊形について\n    現在の自分の状態をチェック\n    リミット技の使い方\n    その他の注意\n    もう教えることはない",
+    "japanese_hex": "EA E7 DD 73 75 0B FC 85 89 5F 6D 99 1F AF DE E7 3F 3F 3F 3F FC 02 FD 92 9B FC B0 59 75 41 AF E7 3F 3F 3F 3F FD 91 63 6D 5F FB 88 FA 7D 9B FA 8E FB 7C 59 8B 75 41 AF E7 3F 3F 3F 3F FA 69 FA 6A 9B FA 21 9D 5F FA 8E FB 7C E7 3F 3F 3F 3F FA 34 FA 67 3D FA 8B FB 61 7B FA 21 6D FA 7D E7 3F 3F 3F 3F 7C 64 88 6A 7B FA 65 FB 09 E7 3F 3F 3F 3F 7C 64 88 6A 7B FB 6B FE 8A 73 FA 21 6D FA 7D E7 3F 3F 3F 3F FA AE FA 4D FA AB 7B FB B5 FC 32 75 63 6D 65 E7 3F 3F 3F 3F FC 34 FD 72 7B FA 1F FA 81 7B FB 6D FB 6E 9B 60 AA 9C 4E E7 3F 3F 3F 3F 88 7E 9C 66 FA 02 7B FA 21 6D FA 7D E7 3F 3F 3F 3F 5D 7B FD 1A 7B FD 55 FC 81 E7 3F 3F 3F 3F 85 69 FC 76 6F 8B 53 67 41 73 6D",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0c49",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "man1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「뭘 알고 싶지?」\n    기록을 남기려면?\n    다친 동료를 회복시키려면?\n    마법을 이용한 회복\n    무기, 방어구 사용법\n    마테리아 장착\n    마테리아의 고급 활용법\n    전투 중 대열에 관해서\n    현재 자신의 상태 확인\n    리미트기 사용법\n    그 밖의 주의 사항\n    더 가르쳐 줄 건 없어",
+    "reason": "앞선 복습 메뉴와 달리 초보자의 집 항목을 다시 부르는 질문. 현재 대사에서 쓰는 스테이터스와 상태 확인의 기능을 구별.",
+    "checks": [
+      "원작 이름·?3개·쉼표·선택지11개·4칸 들여쓰기·순서 보존. 원작 호출은 TUTOR를 쓰며 별도 명령 텍스트와 이 필드 행을 중복 집계하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 20,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「説明にあたって、ポーションが必要だな」",
+    "japanese_hex": "EA E7 DD FC CA FA 52 75 6B 5F 9D 65 3D 31 D0 56 A2 98 0B FA 00 FC BE 1F 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c80",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "man1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「설명하려면, 포션이 필요하겠군」",
+    "reason": "실습을 위해 포션이 필요하다는 말. 뒤의 쩨쩨하다는 응답과 연결.",
+    "checks": [
+      "원작 이름·쉼표·두 줄 유지."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 21,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「せこいなあ、元ソルジャーさん。\n そらポーションの一個くらい、さしあげますぜ」",
+    "japanese_hex": "DD 5B 53 6D 73 6B 3D FB D6 5C 8A 16 9E D0 55 99 3E E7 3F 5D 87 31 D0 56 A2 98 7B FA 5D FE 1F 4F 87 6D 3D 55 57 6B 11 7D 59 1B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0c96",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "man1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「쩨쩨하네, 전직 솔저 양반.\n 자 포션 한 개쯤이야, 드리고말고」",
+    "reason": "말로 가르치는 사람을 가볍게 놀리면서 포션을 내주는 말. 2의 전직 솔저 양반 호명과 연결.",
+    "checks": [
+      "원작 쉼표2곳·마침표·두 줄 유지. 원래 숫자가 없는 一個는 자연스러운 한 개."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 22,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「俺もポーションの手持ちがないよ。\n 買ってきたらどうだい?」",
+    "japanese_hex": "DD FC B1 85 31 D0 56 A2 98 7B FA 72 FA 70 61 0B 73 6D 95 3E E7 3F FD 45 9D 65 4D 5F 87 27 69 1F 6D AF DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0cbf",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "man1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「나도 가진 포션이 없어.\n 사 오는 게 어때?」",
+    "reason": "俺も는 나도이며 이제라는 시간 부사를 새로 넣지 않음. 포션이 없을 때의 대안.",
+    "checks": [
+      "원작 마침표·?·두 줄 유지."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 24,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「常識なのでわかっているとは思うが\n 念のため、言っておく」{NEW}\n「{YELLOW}指示があるまで、ディスクホルダーを開けたり\n 他のものと取りかえたりするな{WHITE}」{NEW}\n「{YELLOW}ディスクホルダーを開けた場合\n 後のことは保証できない。{WHITE}\n 以上」",
+    "japanese_hex": "EA E7 DD FB 45 FD 0C 73 7B 25 97 4B 9D 65 6D 8B 67 41 FC 8D 69 0B E7 3F FD B0 7B 5F 83 3D FC 58 9D 65 71 4F DE E8 DD FE D8 FB 76 FD 86 0B 6B 8B 7D 25 3D 24 A6 58 4E 48 8A 1E D0 9B FB 79 51 5F 89 E7 3F FD 1A 7B 85 7B 67 FB 8F 89 4B 6F 5F 89 59 8B 73 FE D9 DE E8 DD FE D8 24 A6 58 4E 48 8A 1E D0 9B FB 79 51 5F FB 1A FA 4E E7 3F FA 88 7B 53 67 41 FD 2E FD 59 25 4D 73 6D 3E FE D9 E7 3F FB 99 FB 2B DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0e05",
+        "window": 1,
+        "preceding_entries": [
+          [
+            "man1",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「상식이니 알고 있으리라 생각하지만\n 혹시 모르니, 말해 두겠어」{NEW}\n「{YELLOW}지시가 있을 때까지, 디스크 덮개를 열거나\n 다른 것으로 바꾸지 마{WHITE}」{NEW}\n「{YELLOW}디스크 덮개를 열었을 경우\n 그 뒤의 일은 보장 못 한다.{WHITE}\n 이상」",
+    "reason": "게임 밖의 PS1 디스크 교체 주의를 클라우드가 거만하게 말하는 메타 설명. 현대판 자동 저장·다운로드 안내로 교체하지 않음.",
+    "checks": [
+      "원작 이름·노란색2구간·3페이지·행·쉼표2·마침표 유지. 디스크 홀더는 자연스러운 디스크 덮개로."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 25,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「物知りさん、あんたのストレス解消に\n マテリアの話を聞いてあげるよ」",
+    "japanese_hex": "DD FA 73 FC 85 89 55 99 3D 6B 99 5F 7B 58 66 8C 58 FC 35 FA 98 75 E7 3F 7C 64 88 6A 7B FC 9B 9B FC 86 6D 65 6B 11 8B 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0e97",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「척척박사 양반, 스트레스 좀 풀라고\n 마테리아 이야기를 들어 줄게」",
+    "reason": "자기 스트레스를 풀도록 이야기를 해 주겠다는 반대 방향이 아니라 클라우드의 이야기를 들어 주겠다는 말. 物知り 호명 연결.",
+    "checks": [
+      "원작 쉼표·두 줄·부호 없음 유지. 배우려는 쪽이 오히려 들어 준다고 하는 가벼운 능청."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 26,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「そうだな……」\n    マテリアの成長\n    マテリアのしゅるい\n    マテリアの組み合わせ\n    マテリアのぶんれつ\n    もてるマテリアの数\n    あとは秘密だ",
+    "japanese_hex": "EA E7 DD 5D 69 1F 73 D2 D2 DE E7 3F 3F 3F 3F 7C 64 88 6A 7B FB E1 FB C5 E7 3F 3F 3F 3F 7C 64 88 6A 7B 57 A1 8B 6D E7 3F 3F 3F 3F 7C 64 88 6A 7B FC 2A 7F FA 4E 97 5B E7 3F 3F 3F 3F 7C 64 88 6A 7B 05 99 8D 63 E7 3F 3F 3F 3F 85 65 8B 7C 64 88 6A 7B FB 8D E7 3F 3F 3F 3F 6B 67 41 FB 23 FD 3D 1F",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0ebc",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「그러지……」\n    마테리아의 성장\n    마테리아의 종류\n    마테리아 조합\n    마테리아의 분열\n    지닐 수 있는 마테리아 수\n    나머지는 비밀이야",
+    "reason": "설명 주제를 고르는 대답. 마지막 원작의 비밀이라는 장난도 남김.",
+    "checks": [
+      "원작 이름·……·선택지6개·순서·4칸 들여쓰기 보존."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 27,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「単刀直入に要点からきりだそう」{NEW}\n「マテリアの成長には\n 魔法のように使える技が増えていくタイプ」{NEW}\n「召喚のように一回のバトルで使える\n 回数が増えてゆくもの」{NEW}\n「また、その効果が変わってゆくもの。\n ……など色々なしゅるいがある」{NEW}\n「中には、効果が変わらない物もあるが\n そういうマテリアもぶんれつさせるためには\n 成長させなければならない」{NEW}\n「……以上だな。\n なんだか、事務的だったかな」",
+    "japanese_hex": "EA E7 DD FA CD FB 4D FA 82 FB 0A 75 FC BE FA 30 4B 87 4D 89 1F 5D 69 DE E8 DD 7C 64 88 6A 7B FB E1 FB C5 75 41 E7 3F FA 69 FA 6A 7B 95 69 75 FA 21 6F 8B FA 02 0B FE 36 6F 65 6D 4F 5E 6C 2D DE E8 DD FA 6B FA 6C 7B 95 69 75 FA 5D FA 8E 7B 00 66 8A 25 FA 21 6F 8B E7 3F FA 8E FB 8D 0B FE 36 6F 65 93 4F 85 7B DE E8 DD 7D 5F 3D 5D 7B FA 94 FA 95 0B FA 7A 97 9D 65 93 4F 85 7B 3E E7 3F D2 D2 73 27 FA D0 FB 74 73 57 A1 8B 6D 0B 6B 8B DE E8 DD FB 9F 75 41 3D FA 94 FA 95 0B FA 7A 97 87 73 6D FA 73 85 6B 8B 0B E7 3F 5D 69 6D 69 7C 64 88 6A 85 05 99 8D 63 55 5B 8B 5F 83 75 41 E7 3F FB E1 FB C5 55 5B 73 51 8D 01 73 87 73 6D DE E8 DD D2 D2 FB 99 FB 2B 1F 73 3E E7 3F 73 99 1F 4B 3D FB 2D FD 18 FB 75 1F 9D 5F 4B 73 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ed3",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「단도직입적으로 요점부터 말하지」{NEW}\n「마테리아가 성장하는 방식에는\n 마법처럼 쓸 수 있는 기술이 늘어나는 것」{NEW}\n「소환처럼 한 번의 전투에서 쓸 수 있는\n 횟수가 늘어나는 것」{NEW}\n「또, 효과가 달라지는 것.\n ……등 여러 종류가 있어」{NEW}\n「그중에는, 효과가 달라지지 않는 것도 있지만\n 그런 마테리아도 분열시키려면\n 성장시켜야 해」{NEW}\n「……이상이다.\n 왠지, 너무 사무적이었나」",
+    "reason": "종류별 기능 변화를 나열하는 설명과 너무 사무적이었나 하는 뒤늦은 자평. 미완의 열거는 뒤 문장과 이어 읽음.",
+    "checks": [
+      "원작 이름·6페이지·행·쉼표·마침표·…… 보존. 원래 시범 튜토리얼의 모든 AP 계산을 이 한 행에 추가하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 28,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「マテリアのしゅるいか…\n 一気にいくぞ!」{NEW}\n {PURPLE}【独立マテリア】{WHITE}\n つけていればアビリティが機能するマテリア。{NEW}\n {CYAN}【支援マテリア】{WHITE}\n コマンドや魔法、召喚マテリアと\n 組にしてつかうマテリア。\n 連結穴にセットしないと何の意味もない。{NEW}\n {YELLOW}【コマンドマテリア】{WHITE}\n 新しいコマンドが使えるようになる。\n いろいろなものがあって楽しめるマテリアだ。\n 中には『たたかう』が、変化するものもある。{NEW}\n {GREEN}【魔法マテリア】{WHITE}\n これはおなじみだな。魔法が使えるようになる。\n レベルアップで新しい魔法をどんどん覚えていく。{NEW}\n {RED}【召喚マテリア】{WHITE}\n 召喚獣が使える。\n レベルアップで1回のバトルで使える回数が増える。\n 俺もお気に入りのマテリアだ。{NEW}\n「……以上の5しゅるい」",
+    "japanese_hex": "EA E7 DD 7C 64 88 6A 7B 57 A1 8B 6D 4B D2 E7 3F FA 5D FA 3A 75 6D 4F 1D AE DE E8 3F FE D5 D7 FC 98 FC AF 7C 64 88 6A D8 FE D9 E7 3F 63 51 65 6D 8D 01 6A 02 88 64 A6 0B FB A4 FA A2 59 8B 7C 64 88 6A 3E E8 3F FE D7 D7 FC 20 FC 7D 7C 64 88 6A D8 FE D9 E7 3F 52 7C 98 26 91 FA 69 FA 6A 3D FA 6B FA 6C 7C 64 88 6A 67 E7 3F FC 2A 75 57 65 63 4B 69 7C 64 88 6A 3E E7 3F FA 8F FA B5 FB B4 75 5A 9C 66 57 73 6D 67 FB 27 7B FC 81 FB 88 85 73 6D 3E E8 3F FE D8 D7 52 7C 98 26 7C 64 88 6A D8 FE D9 E7 3F FB A8 57 6D 52 7C 98 26 0B FA 21 6F 8B 95 69 75 73 8B 3E E7 3F 6D 8F 6D 8F 73 85 7B 0B 6B 9D 65 FB 38 57 83 8B 7C 64 88 6A 1F 3E E7 3F FB 9F 75 41 B0 5F 5F 4B 69 B1 0B 3D FA 7A FA 7B 59 8B 85 7B 85 6B 8B 3E E8 3F FE D6 D7 FA 69 FA 6A 7C 64 88 6A D8 FE D9 E7 3F 53 8D 41 71 73 17 7F 1F 73 3E FA 69 FA 6A 0B FA 21 6F 8B 95 69 75 73 8B 3E E7 3F 8C 06 8A 6A 9C 2D 25 FB A8 57 6D FA 69 FA 6A 9B 27 99 27 99 FA 86 6F 65 6D 4F 3E E8 3F FE D4 D7 FA 6B FA 6C 7C 64 88 6A D8 FE D9 E7 3F FA 6B FA 6C FA 6D 0B FA 21 6F 8B 3E E7 3F 8C 06 8A 6A 9C 2D 25 34 FA 8E 7B 00 66 8A 25 FA 21 6F 8B FA 8E FB 8D 0B FE 36 6F 8B 3E E7 3F FC B1 85 71 FA 3A 75 FB 0A 89 7B 7C 64 88 6A 1F 3E E8 DD D2 D2 FB 99 FB 2B 7B 38 57 A1 8B 6D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ee6",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「마테리아의 종류라…\n 한꺼번에 간다!」{NEW}\n {PURPLE}【독립 마테리아】{WHITE}\n 장착하고 있으면 어빌리티가 작동하는 마테리아.{NEW}\n {CYAN}【지원 마테리아】{WHITE}\n 커맨드나 마법, 소환 마테리아와\n 짝을 지어 쓰는 마테리아.\n 연결 슬롯에 장착하지 않으면 아무 의미도 없어.{NEW}\n {YELLOW}【커맨드 마테리아】{WHITE}\n 새로운 커맨드를 쓸 수 있게 돼.\n 여러 종류가 있어서 쓰는 재미가 있는 마테리아지.\n 그중에는『싸우기』가, 달라지는 것도 있어.{NEW}\n {GREEN}【마법 마테리아】{WHITE}\n 이건 익숙하겠군. 마법을 쓸 수 있게 돼.\n 레벨이 오르면 새로운 마법을 계속 배우지.{NEW}\n {RED}【소환 마테리아】{WHITE}\n 소환수를 쓸 수 있어.\n 레벨이 오르면 한 번의 전투에서 쓸 수 있는 횟수가 늘어나.\n 나도 좋아하는 마테리아지.{NEW}\n「……이렇게 다섯 종류야」",
+    "reason": "다섯 색상·분류·성장 효과를 원작대로. たたかう는 공식 싸우기이며 적의 행동 전반을 전투라고 바꾸지 않음.",
+    "checks": [
+      "원작 색상·이름·7페이지·행·『』·쉼표·마침표·…/…… 유지. 원작 표시 영어 없음. 관련작 분류 어휘만 참고하며 최신 마테리아 기능을 추가하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 29,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「マテリアの組み合わせ方か。\n ひとすじなわではいかない。\n ここでは基本のおさらいといこう」{NEW}\n「支援マテリアの使い方……\n 基本は【魔法】+【全体化】の組み合わせだ」{NEW}\n「魔法をレベルアップすると魔法のしゅるいが増える。\n 全体化をレベルアップすると\n 1回のバトルで全体化できる回数が増える。\n まあ、そんなところだ」{NEW}\n「ん?\n まてよ…」{NEW}\n「魔法などの全体化/単体の切りかえは\n L1/R1ボタンで可能だ。\n 当然、使いこなしているだろうな」{NEW}\n「組み合わせの高度な使い方としては\n 【属性】+【魔法/召喚】がある」{NEW}\n「この組み合わせを武器に装備すると\n 魔法や召喚の【属性】を\n 武器にはりつけることができる」{NEW}\n「例えば、【炎】+【属性】を剣に装備すれば\n 【炎属性の剣】ができあがるというわけだ」{NEW}\n「さらに、話はそれるが……\n 【炎】+【属性】を防具に装備すれば\n 【炎のダメージ半減の防具】になる」{NEW}\n「ポイントはここだな」{NEW}\n「防具に限っては、さらにお得なことに\n 【属性】がレベルアップすれば\n {CYAN}『半減→無効→吸収』{WHITE}と効果が上がるのだ」{NEW}\n「レベルアップした【属性】と【炎】を\n 組み合わせれば\n 【炎を吸収する防具】も作れるというわけだ」",
+    "japanese_hex": "EA E7 DD 7C 64 88 6A 7B FC 2A 7F FA 4E 97 5B FA 7D 4B 3E E7 3F 43 67 59 17 73 97 25 41 6D 4B 73 6D 3E E7 3F 53 53 25 41 FD 94 FB AA 7B 71 55 87 6D 67 6D 53 69 DE E8 DD FC 20 FC 7D 7C 64 88 6A 7B FA 21 6D FA 7D D2 D2 E7 3F FD 94 FB AA 41 D7 FA 69 FA 6A D8 B3 D7 FA 92 FA 4F FA 7B D8 7B FC 2A 7F FA 4E 97 5B 1F DE E8 DD FA 69 FA 6A 9B 8C 06 8A 6A 9C 2D 59 8B 67 FA 69 FA 6A 7B 57 A1 8B 6D 0B FE 36 6F 8B 3E E7 3F FA 92 FA 4F FA 7B 9B 8C 06 8A 6A 9C 2D 59 8B 67 E7 3F 34 FA 8E 7B 00 66 8A 25 FA 92 FA 4F FA 7B 25 4D 8B FA 8E FB 8D 0B FE 36 6F 8B 3E E7 3F 7D 6B 3D 5D 99 73 67 53 8F 1F DE E8 DD 99 AF E7 3F 7D 65 95 D2 DE E8 DD FA 69 FA 6A 73 27 7B FA 92 FA 4F FA 7B D4 FA CD FA 4F 7B FB E4 89 4B 6F 41 E7 3F BF 34 D4 C5 34 08 5E 98 25 FD 34 FA A2 1F 3E E7 3F FB 95 FC 92 3D FA 21 6D 53 73 57 65 6D 8B 1F 8F 69 73 DE E8 DD FC 2A 7F FA 4E 97 5B 7B FB 6B FE 8A 73 FA 21 6D FA 7D 67 57 65 41 E7 3F D7 FB 64 FB 65 D8 B3 D7 FA 69 FA 6A D4 FA 6B FA 6C D8 0B 6B 8B DE E8 DD 53 7B FC 2A 7F FA 4E 97 5B 9B FA 34 FA 67 75 FA 65 FA 66 59 8B 67 E7 3F FA 69 FA 6A 91 FA 6B FA 6C 7B D7 FB 64 FB 65 D8 9B E7 3F FA 34 FA 67 75 41 89 63 51 8B 53 67 0B 25 4D 8B DE E8 DD FE 27 6F 01 3D D7 FA 06 D8 B3 D7 FB 64 FB 65 D8 9B FA 0D 75 FA 65 FA 66 59 8D 01 E7 3F D7 FA 06 FB 64 FB 65 7B FA 0D D8 0B 25 4D 6B 0B 8B 67 6D 69 97 51 1F DE E8 DD 55 87 75 3D FC 9B 41 5D 8D 8B 0B D2 D2 E7 3F D7 FA 06 D8 B3 D7 FB 64 FB 65 D8 9B FA 8B FB 61 75 FA 65 FA 66 59 8D 01 E7 3F D7 FA 06 7B 1E 82 D0 16 FB 68 FB 69 7B FA 8B FB 61 D8 75 73 8B DE E8 DD 31 6C 98 66 41 53 53 1F 73 DE E8 DD FA 8B FB 61 75 FB 20 9D 65 41 3D 55 87 75 71 FB DC 73 53 67 75 E7 3F D7 FB 64 FB 65 D8 0B 8C 06 8A 6A 9C 2D 59 8D 01 E7 3F FE D7 B0 FB 68 FB 69 DA FB 1E FA 94 DA FB 66 FB 67 B1 FE D9 67 FA 94 FA 95 0B FB 2B 0B 8B 7B 1F DE E8 DD 8C 06 8A 6A 9C 2D 57 5F D7 FB 64 FB 65 D8 67 D7 FA 06 D8 9B E7 3F FC 2A 7F FA 4E 97 5B 8D 01 E7 3F D7 FA 06 9B FB 66 FB 67 59 8B FA 8B FB 61 D8 85 FB AE 8D 8B 67 6D 69 97 51 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ef9",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「마테리아 조합 방법이라.\n 간단히 풀릴 문제는 아니야.\n 여기서는 기본부터 복습하지」{NEW}\n「지원 마테리아 사용법……\n 기본은【마법】+【전체화】조합이야」{NEW}\n「마법의 레벨이 오르면 마법 종류가 늘어나.\n 전체화의 레벨이 오르면\n 한 번의 전투에서 전체화할 수 있는 횟수가 늘지.\n 뭐, 그런 거야」{NEW}\n「응?\n 잠깐…」{NEW}\n「마법 등의 전체화/단일 대상 전환은\n L1/R1 버튼으로 가능해.\n 당연히, 잘 쓰고 있겠지」{NEW}\n「조합을 고급으로 활용하는 방법에는\n 【속성】+【마법/소환】이 있어」{NEW}\n「이 조합을 무기에 장착하면\n 마법이나 소환의【속성】을\n 무기에 부여할 수 있지」{NEW}\n「예를 들어, 【화염】+【속성】을 검에 장착하면\n 【화염 속성의 검】이 완성되는 거야」{NEW}\n「덧붙이자면, 이야기가 좀 벗어나지만……\n 【화염】+【속성】을 방어구에 장착하면\n 【화염 대미지 반감 방어구】가 되지」{NEW}\n「중요한 건 바로 이거야」{NEW}\n「방어구에 한해서는, 더 좋은 점이 있어\n 【속성】의 레벨이 오르면\n {CYAN}『반감→무효→흡수』{WHITE}로 효과가 강해지는 거야」{NEW}\n「레벨이 오른【속성】과【화염】을\n 조합하면\n 【화염을 흡수하는 방어구】도 만들 수 있지」",
+    "reason": "ひとすじなわではいかない는 간단하지 않다는 뜻이지 단번에 말할 수 없다는 시간 설명이 아님. 単体는 단체가 아니라 단일 대상. 무기 속성 부여와 방어구 저항을 구별.",
+    "checks": [
+      "원작 이름·색상·12페이지·행·+ / → 기호·L1/R1·부호 보존. 전체화는 원작의 회수 제한 마테리아로, 현대판 범위화와 동일 기능으로 단정해 교체하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 30,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「さらに続けるとしよう。\n 【追加効果】の支援マテリアの使い方だ」{NEW}\n「【追加効果】マテリアは、組み合わせた\n ステータス変化系のマテリアの効果を\n 武器や防具にはりつけるためのものだ」{NEW}\n「例えば、【追加効果】+【毒】を武器につければ\n 『たたかう』で攻撃したときに追加効果として\n 【毒】のステータス異常をひきおこすことが可能だ。\n もちろん、成功しないときもあるがな」{NEW}\n「【追加効果】のマテリアは【まどわす】や【時間】など\n ステータス変化系のマテリアと組み合わせなければ\n 意味がない」{NEW}\n「追加効果を細かく知りたければ\n 『メニュー』を開いて『ステータス』を\n チェックしろ」{NEW}\n「内容はハードだが\n 落ちついて考えれば、だいじょうぶだ」",
+    "japanese_hex": "EA E7 DD 55 87 75 FA 90 51 8B 67 57 95 69 3E E7 3F D7 FC C9 FC A4 FA 94 FA 95 D8 7B FC 20 FC 7D 7C 64 88 6A 7B FA 21 6D FA 7D 1F DE E8 DD D7 FC C9 FC A4 FA 94 FA 95 D8 7C 64 88 6A 41 3D FC 2A 7F FA 4E 97 5B 5F E7 3F 58 64 D0 5E 58 FA 7A FA 7B FC 2C 7B 7C 64 88 6A 7B FA 94 FA 95 9B E7 3F FA 34 FA 67 91 FA 8B FB 61 75 41 89 63 51 8B 5F 83 7B 85 7B 1F DE E8 DD FE 27 6F 01 3D D7 FC C9 FC A4 FA 94 FA 95 D8 B3 D7 FA 97 D8 9B FA 34 FA 67 75 63 51 8D 01 E7 3F B0 5F 5F 4B 69 B1 25 FA 68 FA 2C 57 5F 67 4D 75 FC C9 FC A4 FA 94 FA 95 67 57 65 E7 3F D7 FA 97 D8 7B 58 64 D0 5E 58 FB 44 FB 45 9B 43 4D 71 53 59 53 67 0B FD 34 FA A2 1F 3E E7 3F 85 61 8F 99 3D FB E1 FD C0 57 73 6D 67 4D 85 6B 8B 0B 73 DE E8 DD D7 FC C9 FC A4 FA 94 FA 95 D8 7B 7C 64 88 6A 41 D7 7D 27 97 59 D8 91 D7 FA AB FB 1D D8 73 27 E7 3F 58 64 D0 5E 58 FA 7A FA 7B FC 2C 7B 7C 64 88 6A 67 FC 2A 7F FA 4E 97 5B 73 51 8D 01 E7 3F FC 81 FB 88 0B 73 6D DE E8 DD FC C9 FC A4 FA 94 FA 95 9B FE 13 4B 4F FC 85 89 5F 51 8D 01 E7 3F B0 82 74 A0 D0 B1 9B FB 79 6D 65 B0 58 64 D0 5E 58 B1 9B E7 3F 60 AA 9C 4E 57 8F DE E8 DD FB AD FE 59 41 40 D0 26 1F 0B E7 3F FC 28 61 63 6D 65 FC 91 6F 8D 01 3D 1F 6D 17 A3 69 05 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f06",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「이어서 설명하지.\n 【추가효과】지원 마테리아 사용법이야」{NEW}\n「【추가효과】마테리아는, 조합한\n 상태 변화 계열 마테리아의 효과를\n 무기나 방어구에 부여하는 거지」{NEW}\n「예를 들어, 【추가효과】+【독】을 무기에 달면\n 『싸우기』로 공격할 때 추가 효과로\n 【독】상태이상을 일으킬 수 있어.\n 물론, 실패할 때도 있지만」{NEW}\n「【추가효과】마테리아는【현혹】이나【시간】같은\n 상태 변화 계열 마테리아와 조합해야만\n 의미가 있어」{NEW}\n「추가 효과를 자세히 알고 싶다면\n 『메뉴』를 열어서『스테이터스』를\n 확인해 봐」{NEW}\n「내용은 어렵지만\n 차분히 생각하면, 괜찮아」",
+    "reason": "まどわす는 원작의 혼란·버서크 계열로 유혹과 같은 명령이 아님. 현혹이라는 잠정 이름을 제안하고, 상태 변화가 모두 불리한 이상만은 아님을 유지.",
+    "checks": [
+      "원작 이름·6페이지·행·+·『』·쉼표·마침표 유지. 현혹/추가효과의 동일 원작 마테리아 공식 관련작 한국어는 미확인. 실제 상태 메뉴 항목의 번역 연결은 추가 확인."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 31,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「ぶんれつか…。\n 俺もこれが得意だな」{NEW}\n「俺は、よく性格がぶんれつしてるといわれる。\n 自分ではそのつもりはないが\n あるいは、いまもそうかもしれないな…」{NEW}\n「話を元にもどそう」{NEW}\n「マテリアは最高LVにたっするとぶんれつする。\n 元のマテリアは、もうそれ以上成長しなくなる。\n そうなったら、後はただ使うだけだ」{NEW}\n「新たに生まれたマテリアは\n APが0の状態なので\n こちらは、育てなければならない」{NEW}\n「もちろん、ぶんれつして生まれたマテリアも\n 最高レベルにたっするとまたぶんれつする。\n こうしてマテリアを増やしてゆくんだな」{NEW}\n「クックックッ……\n なんだか、俺もすっかりぶんれつ気分だよ」",
+    "japanese_hex": "EA E7 DD 05 99 8D 63 4B D2 3E E7 3F FC B1 85 53 8D 0B FB DC FC 81 1F 73 DE E8 DD FC B1 41 3D 95 4F FB 65 FD 4C 0B 05 99 8D 63 57 65 8B 67 6D 97 8D 8B 3E E7 3F FA 1F FA 81 25 41 5D 7B 63 85 89 41 73 6D 0B E7 3F 6B 8B 6D 41 3D 6D 7D 85 5D 69 4B 85 57 8D 73 6D 73 D2 DE E8 DD FC 9B 9B FB D6 75 85 27 5D 69 DE E8 DD 7C 64 88 6A 41 FB 39 FB 6B BF C9 75 5F 9D 59 8B 67 05 99 8D 63 59 8B 3E E7 3F FB D6 7B 7C 64 88 6A 41 3D 85 69 5D 8D FB 99 FB 2B FB E1 FB C5 57 73 4F 73 8B 3E E7 3F 5D 69 73 9D 5F 87 3D FA 88 41 5F 1F FA 21 69 1F 51 1F DE E8 DD FB A8 5F 75 FA 15 7D 8D 5F 7C 64 88 6A 41 E7 3F B4 C3 0B 33 7B FB 6D FB 6E 73 7B 25 E7 3F 53 61 87 41 3D FB A3 65 73 51 8D 01 73 87 73 6D DE E8 DD 85 61 8F 99 3D 05 99 8D 63 57 65 FA 15 7D 8D 5F 7C 64 88 6A 85 E7 3F FB 39 FB 6B 8C 06 8A 75 5F 9D 59 8B 67 7D 5F 05 99 8D 63 59 8B 3E E7 3F 53 69 57 65 7C 64 88 6A 9B FE 36 91 57 65 93 4F 99 1F 73 DE E8 DD 4E 9C 4E 9C 4E 9C D2 D2 E7 3F 73 99 1F 4B 3D FC B1 85 59 9D 4B 89 05 99 8D 63 FA 3A FA 81 1F 95 DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f19",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「분열이라….\n 나도 그건 특기지」{NEW}\n「나는, 성격이 분열돼 있다는 말을 자주 들어.\n 나는 그렇게 생각하지 않지만\n 어쩌면, 지금도 그러고 있는지 모르겠군…」{NEW}\n「본론으로 돌아가지」{NEW}\n「마테리아는 최고 LV에 이르면 분열한다.\n 원래 마테리아는, 더 이상 성장하지 않아.\n 그렇게 되면, 그냥 쓰면 되지」{NEW}\n「새로 태어난 마테리아는\n AP가 0인 상태니까\n 이쪽은, 성장시켜야 해」{NEW}\n「물론, 분열로 생겨난 마테리아도\n 최고 레벨에 이르면 다시 분열하지.\n 이렇게 마테리아를 늘려 나가는 거야」{NEW}\n「큭큭큭……\n 왠지, 나도 완전히 분열한 기분이군」",
+    "reason": "마테리아 분열 설명에 자기 성격 분열 농담을 끼워 넣는 원작. 수동태를 나는 말해진다로 직역하지 않음. 캐릭터 정체성의 메타 농담과 마테리아 복제 규칙 구별.",
+    "checks": [
+      "원작 이름·7페이지·행·부호·영어 LV/AP/0 유지. 의료 진단명이나 제노바의 작용 해설을 새 대사로 추가하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 32,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「ぶんれつしてマテリアがふえはじめたら\n 注意が必要だ」{NEW}\n「マテリアのもてる数には制限がある」{NEW}\n「なぜなら、俺たちは、名目上\n 星の命を守るために戦っている。\n 故に、マテリアの持ちすぎは理念に反してる」{NEW}\n「……もちろん、これは俺の考えじゃない。\n だれが言い出したかは想像に任せるよ」{NEW}\n「というわけで、もてるマテリアの数は200個と\n 俺たちが身につけている分だけだ」{NEW}\n「マテリアがいっぱいの時は\n 一度マテリアを手放してからでないと\n ひろうこともできないし、買うこともできない」{NEW}\n「そんなときは、先にマテリアをすてる…。\n フッ……星に帰してやってくれ」",
+    "japanese_hex": "EA E7 DD 05 99 8D 63 57 65 7C 64 88 6A 0B 45 6F 41 17 83 5F 87 E7 3F FD 55 FC 81 0B FA 00 FC BE 1F DE E8 DD 7C 64 88 6A 7B 85 65 8B FB 8D 75 41 FB 1F FB 20 0B 6B 8B DE E8 DD 73 1B 73 87 3D FC B1 5F 61 41 3D FB DD FA C2 FB 2B E7 3F FA 3F 7B FA 42 9B FA 40 8B 5F 83 75 FA AE 9D 65 6D 8B 3E E7 3F FC A0 75 3D 7C 64 88 6A 7B FA 70 61 59 0D 41 FB 80 FD B0 75 FA C0 57 65 8B DE E8 DD D2 D2 85 61 8F 99 3D 53 8D 41 FC B1 7B FC 91 6F 17 9F 73 6D 3E E7 3F 1F 8D 0B FC 58 6D FA 6F 57 5F 4B 41 FC 24 FB CB 75 FC CC 5B 8B 95 DE E8 DD 67 6D 69 97 51 25 3D 85 65 8B 7C 64 88 6A 7B FB 8D 41 35 33 33 FE 1F 67 E7 3F FC B1 5F 61 0B FB 9E 75 63 51 65 6D 8B FA 81 1F 51 1F DE E8 DD 7C 64 88 6A 0B 6D 9D 2A 6D 7B FA AB 41 E7 3F FA 5D FE 8A 7C 64 88 6A 9B FA 72 FA 22 57 65 4B 87 25 73 6D 67 E7 3F 43 8F 69 53 67 85 25 4D 73 6D 57 3D FD 45 69 53 67 85 25 4D 73 6D DE E8 DD 5D 99 73 67 4D 41 3D FB 0B 75 7C 64 88 6A 9B 59 65 8B D2 3E E7 3F 44 9C D2 D2 FA 3F 75 FC 9C 57 65 91 9D 65 4F 8D DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0f2c",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei2",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「분열로 마테리아가 늘어나기 시작하면\n 주의해야 해」{NEW}\n「지닐 수 있는 마테리아 수에는 제한이 있지」{NEW}\n「왜냐하면, 우리는, 명목상\n 별의 생명을 지키려고 싸우고 있어.\n 그러니, 마테리아를 너무 많이 가지면 이념에 어긋나」{NEW}\n「……물론, 내 생각은 아니야.\n 누가 꺼낸 말인지는 상상에 맡기지」{NEW}\n「그런 이유로, 마테리아는 200개에\n 우리가 장착한 개수를 더한 만큼만 지닐 수 있어」{NEW}\n「마테리아가 가득 차면\n 먼저 가진 마테리아를 처분하지 않는 한\n 줍지도 못하고, 사지도 못해」{NEW}\n「그럴 때는, 우선 마테리아를 버리도록….\n 훗……별로 돌려보내 줘」",
+    "reason": "소지 제한을 별의 생명을 지키는 이념으로 설명하는 메타 농담. 名目上와 내 생각은 아니라는 거리 두기를 지우지 않음. 제한은 200개에 장착분을 더한 것.",
+    "checks": [
+      "원작 이름·7페이지·행·숫자200·쉼표·마침표·…/…… 유지. 말한 사람을 바레트로 추정할 수 있으나 원문에는 이름 없으므로 넣지 않음. 마지막 별로 돌려보내다와18 별로 돌아가다 연결."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 33,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "「上級者さん!\n リミット技について\n 演説をひとつどうぞ!」",
+    "japanese_hex": "DD FB 2B FB 6C FA 5F 55 99 AE E7 3F 88 7E 9C 66 FA 02 75 63 6D 65 E7 3F FD 43 FC CA 9B 43 67 63 27 69 1D AE DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0fa5",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei3",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "「고수님!\n 리미트기에 관해서\n 연설 한번 해 주시죠!」",
+    "reason": "上級者 호명을0의 고수로. 단순한 기능 질문이 아니라 클라우드에게 한바탕 연설을 청하는 능청을 남김.",
+    "checks": [
+      "원작 !2개·세 줄 유지."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 34,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「あまりないがな……」\n    リミットの育て方\n    リミット究極技\n    こんなところだ",
+    "japanese_hex": "EA E7 DD 6B 7D 89 73 6D 0B 73 D2 D2 DE E7 3F 3F 3F 3F 88 7E 9C 66 7B FB A3 65 FA 7D E7 3F 3F 3F 3F 88 7E 9C 66 FA 33 FA B3 FA 02 E7 3F 3F 3F 3F 53 99 73 67 53 8F 1F",
+    "original_references": [
+      {
+        "opcode": "ask",
+        "script_offset": "0x0fca",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "hei3",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「그리 많지는 않지만……」\n    리미트기 성장법\n    리미트기 궁극의 기술\n    이 정도로 하지",
+    "reason": "그리 많이 아는 건 없다는 단서와 끝내는 선택지를 자연스럽게. 원작보다 지식을 더 안다고 확언하지 않음.",
+    "checks": [
+      "원작 이름·……·선택지3개·4칸 들여쓰기·순서 보존."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 35,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「リミット技を育てる基本は、2つ。\n まずひとつは、ひたすらリミット技を使うことだ」{NEW}\n「もうひとつは、より多くの敵にとどめをさす!\n かんたんそうだが、意外とむずかしい」{NEW}\n「もはや常識だが、新たなレベルのリミット技を\n 覚えたら、メニューでリミットレベルを\n セットしなおさなければならない」{NEW}\n「……まさか、わすれてないだろうな。\n 各レベルの上級技はそのレベルの基本技を\n 使っていないとあみだすことはできないからな」{NEW}\n「リミット技の成長・種類には、個人差があるから\n 俺に言えることはこれくらいだ」",
+    "japanese_hex": "EA E7 DD 88 7E 9C 66 FA 02 9B FB A3 65 8B FD 94 FB AA 41 3D 35 63 3E E7 3F 7D 19 43 67 63 41 3D 43 5F 59 87 88 7E 9C 66 FA 02 9B FA 21 69 53 67 1F DE E8 DD 85 69 43 67 63 41 3D 95 89 FC 27 4F 7B FA 91 75 67 27 83 9B 55 59 AE E7 3F 4B 99 5F 99 5D 69 1F 0B 3D FC 81 FB 9A 67 81 19 4B 57 6D DE E8 DD 85 41 91 FB 45 FD 0C 1F 0B 3D FB A8 5F 73 8C 06 8A 7B 88 7E 9C 66 FA 02 9B E7 3F FA 86 6F 5F 87 3D 82 74 A0 D0 25 88 7E 9C 66 8C 06 8A 9B E7 3F 5A 9C 66 57 73 71 55 73 51 8D 01 73 87 73 6D DE E8 DD D2 D2 7D 55 4B 3D 97 59 8D 65 73 6D 1F 8F 69 73 3E E7 3F FC 97 8C 06 8A 7B FB 2B FB 6C FA 02 41 5D 7B 8C 06 8A 7B FD 94 FB AA FA 02 9B E7 3F FA 21 9D 65 6D 73 6D 67 6B 7F 1F 59 53 67 41 25 4D 73 6D 4B 87 73 DE E8 DD 88 7E 9C 66 FA 02 7B FB E1 FB C5 CE FB 30 FE D1 75 41 3D FE 1F FB 91 FB 93 0B 6B 8B 4B 87 E7 3F FC B1 75 FC 58 6F 8B 53 67 41 53 8D 4F 87 6D 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0fe1",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei3",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「리미트기를 성장시키는 기본은, 두 가지.\n 우선 하나는, 리미트기를 계속 쓰는 거야」{NEW}\n「다른 하나는, 더 많은 적에게 마지막 일격을 가하는 것!\n 쉬워 보이지만, 의외로 어렵지」{NEW}\n「이미 상식이지만, 새로운 레벨의 리미트기를\n 배웠다면, 메뉴에서 리미트 레벨을\n 다시 설정해야 해」{NEW}\n「……설마, 잊지는 않았겠지.\n 각 레벨의 상급 기술은 그 레벨의 기본 기술을\n 써야만 익힐 수 있으니까」{NEW}\n「리미트기의 성장·종류에는, 개인차가 있으니\n 내가 말할 수 있는 건 이 정도야」",
+    "reason": "리미트 레벨을 다시 선택하는 것이며 이미 배운 기술을 초기화하라는 말이 아님. とどめをさす는 단순 공격 참여보다 마지막 일격.",
+    "checks": [
+      "원작 이름·5페이지·행·!·쉼표·마침표·중점·…… 유지. 원작 2는 일본어 문장의 수를 한국어 두 가지로 읽었으며 영어 원문 변경이 아님. 개별 인물 예외를 이 대사에 추가하지 않음."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 36,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "{CLOUD}\n「昔の話だが、うわさを聞いたことがある。\n リミット技には、究極の技が存在するという」{NEW}\n「だが、これはふつうの方法では\n 使えるようにならない。\n 俺の知っているのは、そこまでだ」",
+    "japanese_hex": "EA E7 DD FE 2C 7B FC 9B 1F 0B 3D 69 97 55 9B FC 86 6D 5F 53 67 0B 6B 8B 3E E7 3F 88 7E 9C 66 FA 02 75 41 3D FA 33 FA B3 7B FA 02 0B FE 0D FD 72 59 8B 67 6D 69 DE E8 DD 1F 0B 3D 53 8D 41 45 63 69 7B FA 7D FA 6A 25 41 E7 3F FA 21 6F 8B 95 69 75 73 87 73 6D 3E E7 3F FC B1 7B FC 85 9D 65 6D 8B 7B 41 3D 5D 53 7D 25 1F DE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x0ff4",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "hei3",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "{CLOUD}\n「오래전 이야기지만, 소문을 들은 적이 있어.\n 리미트기에는, 궁극의 기술이 있다더군」{NEW}\n「하지만, 이건 보통 방법으로는\n 쓸 수 있게 되지 않아.\n 내가 아는 건, 거기까지야」",
+    "reason": "알고 있는 한계를 밝히는 소문. 획득법을 이미 아는 단정이나 새 공략을 추가하지 않음.",
+    "checks": [
+      "원작 이름·두 페이지·행·쉼표·마침표 유지."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 37,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "『てきのわざ』のマテリアを手にいれた!",
+    "japanese_hex": "B0 65 4D 7B 97 15 B1 7B 7C 64 88 6A 9B FA 72 75 6D 8D 5F AE",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1083",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "mtra",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "『적의 기술』 마테리아를 손에 넣었다!",
+    "reason": "24번 BLIN68_2/15와 문자 단위로 같은 일본어 획득 문구는 같은 한국어. 마테리아 세트라는 현재의 다른 물품으로 바꾸지 않음.",
+    "checks": [
+      "RemakeResident $Item_M_COM_003 てきのわざ→적의 기술. 원작 『』·!·지정 손에 넣었다! 유지."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 38,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "これいじょうマテリアは持てません。\nなにかマテリアをすててください。",
+    "japanese_hex": "53 8D 6D 17 A3 69 7C 64 88 6A 41 FA 70 65 7D 5B 99 3E E7 73 75 4B 7C 64 88 6A 9B 59 65 65 4F 1F 55 6D 3E",
+    "original_references": [
+      {
+        "opcode": "mes",
+        "script_offset": "0x1066",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "mtra",
+            1
+          ]
+        ]
+      }
+    ],
+    "text": "마테리아를 더 지닐 수 없습니다.\n마테리아를 하나 버려 주세요.",
+    "reason": "앞선 같은 원문 알림12곳과 같은 한국어. 플레이어에게 안내하는 시스템 문체는 클라우드의 반말 해설과 구별.",
+    "checks": [
+      "원작 두 줄·마침표2개·들여쓰기 없음. 같은 문장13번째 위치. 현행 원문에 없는 뒤 공백 제거."
+    ],
+    "status": "draft",
+    "apply": false
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 4,
+    "text": "",
+    "proposal": "{CLOUD}\n「너희에게 돈을 받을 만큼\n 구차해지지는 않았어.\n 심심풀이 삼아 상대해 주지」",
+    "status": "held_no_direct_reference",
+    "apply": false,
+    "reason": "설명을 보수 없이 해 준다는 클라우드의 허세.",
+    "checks": [
+      "미참조·현재는 공백1개(E4). 적용 보류. 원작 이름·3줄·마침표 유지."
+    ]
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 11,
+    "text": "",
+    "proposal": "{CLOUD}\n「{CYAN}【전멸】{WHITE}이라……\n 내 기억에는 없으니, 남에게 들은 이야기야」{NEW}\n「{CYAN}【전멸】{WHITE}했을 때\n 마지막{PURPLE}【세이브 포인트】{WHITE} 이후에 쌓은 경험치는\n 그대로 남는다더군」{NEW}\n「너희처럼 약한 녀석도\n 꾸준히 싸우면, 어떤 난관이든 벗어날 수 있겠지.\n 고마운 일이지」",
+    "status": "held_no_direct_reference",
+    "apply": false,
+    "reason": "원문을 읽은 보존 비교안. 실제 PS1 전멸 규칙으로 인용하지 않음.",
+    "checks": [
+      "미참조·현재 공란. 적용 보류. 원문 이름·색상·페이지·행·부호 보존. 현재 게임에서 경험치 보존을 주장하는 신규 대사로 활성화 금지."
+    ]
+  },
+  {
+    "field": "JUNPB_2.DAT",
+    "string_id": 23,
+    "text": "",
+    "proposal": "{CLOUD}\n「미안하군.\n 보수라고 생각하고 받아 두지」",
+    "status": "held_no_direct_reference",
+    "apply": false,
+    "reason": "포션을 받는 보수 농담.",
+    "checks": [
+      "미참조·현재 공란. 적용 보류. 원문 이름·두 줄·마침표 유지."
+    ]
+  }
+]

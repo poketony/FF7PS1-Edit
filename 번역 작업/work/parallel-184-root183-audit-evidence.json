@@ -1,0 +1,1686 @@
+{
+  "audit": 184,
+  "target": 183,
+  "input_sha256": {
+    "parallel-183-underwater-reactor-suggestions.json": "ac4e5bb805b3df443ebad5a78db3273d525334d7a50bd2a24f00a96302f5b25c",
+    "parallel-183-root-plan.txt": "3e9ad5ca35723711ffe865e21990bc9a85c9e17b8c2f3d00fe48a17be3e049c8",
+    "parallel-183-underwater-reactor-checks.json": "5eefd48b19d88e7bb7c593a76b4bfe523523c3c9ea153f402132721f912332e6",
+    "parallel-183-underwater-reactor-official-references.json": "3320d02767675963290a84e7f5d424f0aa45a826fda5c81b341636e9753bead7",
+    "parallel-183-underwater-reactor-disc1.json": "9b85cd86ce7782b2248ab2230e10e6835a7c49131c8c0670e13c4dd5753f1fc2",
+    "parallel-183-underwater-reactor-scripts-disc1-183.json": "e6ff8a7aff34b7b616af4bfc2a2495a01d26c98a116fd5d981b69207841d3c07",
+    "parallel-183-underwater-reactor-disc2.json": "10dbc675a4e3f908e9fee8252c4dcec323bb7e3dc2e3e988c5df1906ee202645",
+    "parallel-183-underwater-reactor-scripts-disc2-183.json": "e6ff8a7aff34b7b616af4bfc2a2495a01d26c98a116fd5d981b69207841d3c07",
+    "parallel-183-underwater-reactor-disc3.json": "e875e363fcfc8b677e418a9901e9ddc54c57a99d95d62763d53e377a3be00b9a",
+    "parallel-183-underwater-reactor-scripts-disc3-183.json": "e6ff8a7aff34b7b616af4bfc2a2495a01d26c98a116fd5d981b69207841d3c07"
+  },
+  "human_read": {
+    "JP_and_root_KR": 90,
+    "root_plan": 90,
+    "shared_current123_text": 90,
+    "official_raw_rows": 16,
+    "whole15_map_scripts": false,
+    "whole_modern_CSV_research_repeated": false
+  },
+  "manifest": [
+    {
+      "field": "JUNIN2.DAT",
+      "id": 5,
+      "JP": "通路2",
+      "root_KR": "통로 2",
+      "current123": "통로 2",
+      "KR_sha256": "59e91f949d04a4375fcaa4b3edb0ff6c04bdc0671e1a310a30ef8af1c10a101e"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 201,
+      "JP": "「ここから先は立入禁止だ」",
+      "root_KR": "「이 앞은 출입 금지다」",
+      "current123": "「이 앞은 출입 금지다」",
+      "KR_sha256": "c37df57b92f5d98cac0d2492a2515d002256da7e5f8fdcc9d7711975b99ad006"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 202,
+      "JP": "{CAIT SITH}\n「どこいくねん?\n エアポートは逆やで」",
+      "root_KR": "{CAIT SITH}\n「어디 가요?\n 공항은 반대쪽이에요」",
+      "current123": "{CAIT SITH}\n「어디 갑니까?\n 착륙장은 반대편!」",
+      "KR_sha256": "962941e6ce57dd1cb5d6caa220667be281b2ca3651ff5e5fb9ea1fbfd74b78ac"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 203,
+      "JP": "{BARRET}\n「しまった!\n ここのカギも閉められた!」",
+      "root_KR": "{BARRET}\n「이런!\n 여기 문도 잠겼어!」",
+      "current123": "{BARRET}\n「젠장!\n 여기 문도 잠겼어!」",
+      "KR_sha256": "2ab5274a3af256cbaf5a3ead0049f0afd60007b5eb1626d80a361c18b658d808"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 204,
+      "JP": "スカーレット\n「おバカさんたちね。\n これでもう、この娘は助けられないわよ」",
+      "root_KR": "스칼렛\n「바보들이네.\n 이젠, 이 아가씨는 구할 수 없겠어」",
+      "current123": "스칼렛\n「바보 같으니.\n 이제 그 아가씨는 못 구해요」",
+      "KR_sha256": "53399eb1e0f150d97b6cff78178257d1743ce39a166375c7ebec53613c8146bd"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 205,
+      "JP": "スカーレット\n「キャハハハハハハハ」",
+      "root_KR": "스칼렛\n「꺄하하하하하하하」",
+      "current123": "스칼렛\n「꺄하하하하하하!」",
+      "KR_sha256": "9b71c8884bced5beeb811c63942d0f18dc75437cc07d73274428b526ead08192"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 206,
+      "JP": "{BARRET}\n「チックしょーー!!」",
+      "root_KR": "{BARRET}\n「제기라ーー알!!」",
+      "current123": "{BARRET}\n「빌어먹을!!」",
+      "KR_sha256": "82a1cd2af2c1806a359258fa6fdcaefd4a2518ba0a19a68c01b36f535ff02951"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 207,
+      "JP": "{CAIT SITH}\n「むむぅ〜、またまた作戦チェンジですな。\n エアポートまで走るで!」",
+      "root_KR": "{CAIT SITH}\n「으으〜, 또다시 작전 변경이네요.\n 공항까지 뛰어요!」",
+      "current123": "{CAIT SITH}\n「으음, 또 작전 변경입니다.\n 착륙장으로 뛰어요!」",
+      "KR_sha256": "9717b94fdc7ed978f723b99de8ea5548abcdc686d5831349d0908522742307f0"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 208,
+      "JP": "{BARRET}\n「エアポートだぁ?\n {TIFA}を放っといて、なんでそんな所へ?」",
+      "root_KR": "{BARRET}\n「공항이라고?\n {TIFA}를 내버려 두고, 왜 그런 데로 가?」",
+      "current123": "{BARRET}\n「착륙장이라고?\n {TIFA}를 두고 왜 거길 가?」",
+      "KR_sha256": "f72a44252058ae7a3ead4d676ab6dad3bf084fa9997531b9cf38e4c441657fab"
+    },
+    {
+      "field": "JUNIN2.DAT",
+      "id": 209,
+      "JP": "{CAIT SITH}\n「ええから、ええから\n こないなったらイチかバチかや」",
+      "root_KR": "{CAIT SITH}\n「됐으니까요, 됐으니까요\n 이렇게 된 이상 모 아니면 도예요」",
+      "current123": "{CAIT SITH}\n「됐으니까 따라와요.\n 이제 이판사판입니다」",
+      "KR_sha256": "d9ac19f4a040075170bdfeddbecd1ae695d2f01ded3a3baae2b698660dca6eb5"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 0,
+      "JP": "ジュノン・通路",
+      "root_KR": "주논·통로",
+      "current123": "주논 통로",
+      "KR_sha256": "68b2a1e9b7a24ef46fd87d8bd3a0f6a6ea41e5c95ba313e0256533e964d81acc"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 1,
+      "JP": "「なんだい?\n いま、定期点検中なんで\n エレベーターは動かせないよ」{NEW}\n「ちなみに……この下には\n 潜水艦ドッグと海底魔晄炉が\n あるんだけどね」",
+      "root_KR": "「무슨 일이야?\n 지금, 정기 점검 중이라서\n 엘리베이터는 움직일 수 없어」{NEW}\n「참고로……이 아래에는\n 잠수함 독과 해저마황로가\n 있기는 하지만 말이야」",
+      "current123": "「무슨 일이야?\n 지금 정기 점검 중이라\n 엘리베이터를 못 움직여」{NEW}\n「참…… 이 아래에\n 잠수함 도크랑 해저마황로가\n 있기는 해」",
+      "KR_sha256": "5e327c93656c9415654de21162417e40a0bd315740a24df0776085f5d7f7a20c"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 2,
+      "JP": "「魔晄エネルギーは機械のしょうもうが\n はげしいからね」{NEW}\n「あちこちガタがくるのがはやいんだ。\n まめな点検と整備がかかせないのさ」",
+      "root_KR": "「마황 에너지를 쓰면 기계가\n 심하게 닳거든」{NEW}\n「여기저기 금방 탈이 나는 거야.\n 꼼꼼한 점검과 정비가 꼭 필요하지」",
+      "current123": "「마황 에너지를 쓰면\n 기계가 빨리 닳거든」{NEW}\n「여기저기 고장 나기도 쉽고.\n 자주 점검하고 정비해야 해」",
+      "KR_sha256": "2073eef84038777f0ab2f099ceec88541a3289024f574f57e67ef42edca9339f"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 3,
+      "JP": "「こりゃ!! 一般人!!\n くんれんのじゃまをすな〜!!」",
+      "root_KR": "「이봐!! 민간인!!\n 훈련에 방해되지 말라〜!!」",
+      "current123": "「어이, 민간인!\n 훈련을 방해하지 마!」",
+      "KR_sha256": "295c9d8380f15354d2f1a4ffda3de5bbbfcbcedc4d421a67bcf53352f8b7111d"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 4,
+      "JP": "「はしっこを\n ちいさくなって進め〜!!」",
+      "root_KR": "「가장자리로\n 몸을 웅크리고 지나가라〜!!」",
+      "current123": "「가장자리로\n 몸 낮춰서 지나가!」",
+      "KR_sha256": "c4d725933da413d8a72b5b00a16109f4759dcf72b23c6fb7361e1f49126fec43"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 5,
+      "JP": "「うっし!!\n くんれんの成果をみせちゃれ!」",
+      "root_KR": "「좋았어!!\n 훈련 성과를 보여 줘라!」",
+      "current123": "「좋아!\n 훈련 성과를 보여 줘라!」",
+      "KR_sha256": "2202af4df48a2e6e817622da4c0927a4d08f1a51c0b0beee0668bdaf96866d6c"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 6,
+      "JP": "「全員、とっつげき〜!!」",
+      "root_KR": "「전원, 도오올격〜!!」",
+      "current123": "「전원, 돌격!」",
+      "KR_sha256": "50ef0c7319939b93f9a06d57121ac1e487334892fc4bdd0f8a71d867b28f3a1c"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 7,
+      "JP": "「こ、こりゃ〜!!\n そっちは、海底魔晄炉!!\n 逃げんな〜!!」",
+      "root_KR": "「이, 이봐〜!!\n 그쪽은, 해저마황로잖아!!\n 도망가지 마〜!!」",
+      "current123": "「이, 이봐!!\n 그쪽은 해저마황로야!\n 도망치지 마!」",
+      "KR_sha256": "2ce7baecc517d7968d91cdc715b67ccdaa5ca67c55b1147d53f7cb8287207f5d"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 8,
+      "JP": "「我が友軍は〜 現在{CYAN}【コレル魔晄炉】{WHITE}と〜\n {CYAN}【コンドルフォート魔晄炉】{WHITE}の〜\n ヒュージマテリア回収大作戦を実行中だ!」{NEW}\n「その2つのミッションが終われば\n 次はここの地下の海底魔晄炉が\n 大作戦の対象にな〜る」{NEW}\n「それまでは、いっしょうけんめい\n くんれん、くんれん、くんれんだ!」",
+      "root_KR": "「우리 우군은〜 현재{CYAN}【코렐 마황로】{WHITE}와〜\n {CYAN}【콘도르 포트 마황로】{WHITE}의〜\n 휴지 마테리아 회수 대작전을 수행 중이다!」{NEW}\n「그 두 임무가 끝나면\n 다음에는 여기 지하의 해저마황로가\n 대작전의 대상이 된〜다」{NEW}\n「그때까지는, 있는 힘껏\n 훈련, 훈련, 훈련이다!」",
+      "current123": "「우리 군은 지금 {CYAN}【코렐 마황로】{WHITE}와\n {CYAN}【콘도르 포트 마황로】{WHITE}에서\n 휴지 마테리아를 회수 중이다!」{NEW}\n「두 임무가 끝나면\n 다음 작전의 목표는\n 여기 지하의 해저마황로다」{NEW}\n「그때까지 열심히\n 훈련, 훈련, 훈련이다!」",
+      "KR_sha256": "09a8fb46f3a82bba2fab0f2c0f2572643fbb24398828f578c3372bb41cebed54"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 0,
+      "JP": "海底魔晄炉への通路",
+      "root_KR": "해저마황로로 가는 통로",
+      "current123": "해저마황로 통로",
+      "KR_sha256": "9e6dcc3bc5a4c9cd68454c6704986c44766f7c30258c630fbc918ace45aece3e"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 1,
+      "JP": "「この先は、関係者以外立入禁止!」{NEW}\n「あんたも知ってるだろう?\n ジュノン海軍の重要機密」{NEW}\n「神羅技術のすいを集めた\n 新型潜水艦がもうじき完成するんだ」",
+      "root_KR": "「이 앞은, 관계자 외 출입 금지!」{NEW}\n「너도 알고 있지?\n 주논 해군의 중요 기밀」{NEW}\n「신라 기술의 정수를 모은\n 신형 잠수함이 곧 완성되거든」",
+      "current123": "「이 앞은 관계자 외 출입 금지!」{NEW}\n「당신도 알지?\n 주논 해군의 중요 기밀이야」{NEW}\n「신라 기술의 정수를 모은\n 신형 잠수함이 곧 완성돼」",
+      "KR_sha256": "0e7459e23fc5ede489d99d5861a33f91039f0c60db549d1670cdb6ef4d9b60d8"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 2,
+      "JP": "「新型の潜水艦。\n 俺も乗船することになってんだ。\n うっ〜、まちどおしいぜ!」",
+      "root_KR": "「신형 잠수함.\n 나도 승선하게 됐거든.\n 으〜, 어서 타 보고 싶다!」",
+      "current123": "「신형 잠수함 말이야.\n 나도 타게 됐어.\n 으으, 빨리 타 보고 싶다!」",
+      "KR_sha256": "a0924ee0d156b061eefd711be84deee33de3667361441727bf4944b9065980a5"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 3,
+      "JP": "「ふぁぁぁぁ……\n 海底魔晄炉の見張りはたいくつだよ」",
+      "root_KR": "「하아아아암……\n 해저마황로 보초는 따분해」",
+      "current123": "「하아암……\n 해저마황로 보초는 따분해」",
+      "KR_sha256": "7075ecb06d74ad61afc8726383f8bc587cdfe24a60e814b3212a65ae0f75224a"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 4,
+      "JP": "「さぁっ! お仕事っ!!\n お仕事っ!!」",
+      "root_KR": "「자! 일하자!!\n 일하자!!」",
+      "current123": "「자, 일하자!\n 일하자!」",
+      "KR_sha256": "c3bc79af33730270a512cbf67b903f21c332868bce64b66828d06999af1eebd4"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 5,
+      "JP": "「ふぅぁ〜……ねぶそく!!」",
+      "root_KR": "「하아〜암……잠이 모자라!!」",
+      "current123": "「하아암…… 졸려!」",
+      "KR_sha256": "7a6b65a77820767766aeada2cbc8394dca929c7c694ae670c33cb9e006634927"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 6,
+      "JP": "「ジュノン万歳〜!!」",
+      "root_KR": "「주논 만세〜!!」",
+      "current123": "「주논 만세!」",
+      "KR_sha256": "396afbaed9098e6ac17bb38d24fe5c9562666f723ef541295ee4b6a001847315"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 7,
+      "JP": "{CLOUD}\n「神羅のイヌめ!!」{NEW}\n「潜水艦は俺たちがいただく!!\n そこをどけ!!」",
+      "root_KR": "{CLOUD}\n「신라의 개 같으니!!」{NEW}\n「잠수함은 우리가 접수하겠다!!\n 거기서 비켜!!」",
+      "current123": "{CLOUD}\n「신라의 개들 같으니!」{NEW}\n「잠수함은 우리가 접수한다!\n 비켜!」",
+      "KR_sha256": "6357c3d154dadc6b3fe2a9b6ca2e4566e6d52f8b9e9bd1873b13f660696a20bb"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 8,
+      "JP": "「こちら、{CYAN}【ジュノン潜水艦ドック】{WHITE}に\n なっとります!」{NEW}\n「はいりたければ\n ぼくらのワン公(ガードハウンドちゃん)に\n 話しかけてください」",
+      "root_KR": "「여기가, {CYAN}【주논 잠수함 독】{WHITE}\n 입니다!」{NEW}\n「들어가고 싶으시면\n 우리 멍멍이(가드 하운드)한테\n 말을 걸어 보세요」",
+      "current123": "「여기는 {CYAN}【주논 잠수함 도크】{WHITE}입니다!\n 」{NEW}\n「들어가고 싶다면\n 우리 집 개, 가드 하운드한테\n 말을 걸어 보세요」",
+      "KR_sha256": "106382892a109742fe6279f5aa8c952d5af8ec392b19fd6b9ba146ceddc446e3"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 9,
+      "JP": "「道案内は終わりだ!\n いくぞ!!」",
+      "root_KR": "「길 안내는 끝이다!\n 간다!!」",
+      "current123": "「길 안내는 끝이다!\n 간다!」",
+      "KR_sha256": "740bdea49234b14f54c8b4639ae3cd05689a89cce6849a48d6280cd857c3e478"
+    },
+    {
+      "field": "JUNIN5.DAT",
+      "id": 0,
+      "JP": "海底魔晄炉への通路",
+      "root_KR": "해저마황로로 가는 통로",
+      "current123": "해저마황로 통로",
+      "KR_sha256": "9e6dcc3bc5a4c9cd68454c6704986c44766f7c30258c630fbc918ace45aece3e"
+    },
+    {
+      "field": "JUNIN6.DAT",
+      "id": 0,
+      "JP": "海底魔晄炉への通路",
+      "root_KR": "해저마황로로 가는 통로",
+      "current123": "해저마황로 통로",
+      "KR_sha256": "9e6dcc3bc5a4c9cd68454c6704986c44766f7c30258c630fbc918ace45aece3e"
+    },
+    {
+      "field": "JUNIN6.DAT",
+      "id": 1,
+      "JP": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+      "root_KR": "【세이브 포인트】\n메뉴를 열고{PURPLE}「세이브」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
+      "current123": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "KR_sha256": "cc0160ac5dd943f128281900916559a7a246544ca6aef60997235d5e1d2d7b1c"
+    },
+    {
+      "field": "JUNIN7.DAT",
+      "id": 0,
+      "JP": "エレベーター",
+      "root_KR": "엘리베이터",
+      "current123": "엘리베이터",
+      "KR_sha256": "04eefef51a9a1ed54ff1c219f32ef4cc6c584d80857e77956573016f06707520"
+    },
+    {
+      "field": "JUNSBD1.DAT",
+      "id": 0,
+      "JP": "ジュノン潜水艦ドック",
+      "root_KR": "주논 잠수함 독",
+      "current123": "주논 잠수함 도크",
+      "KR_sha256": "a64cf1c4ad88edd8767a0bc43cab16a6c1599c9373e15c45fd10a826df3c2c30"
+    },
+    {
+      "field": "JUNSBD1.DAT",
+      "id": 1,
+      "JP": "{CLOUD}\n「神羅のイヌ……!!」\n    無視する\n    イヌ質にする",
+      "root_KR": "{CLOUD}\n「신라의 개……!!」\n    무시한다\n    개를 인질로 잡는다",
+      "current123": "{CLOUD}\n「신라의 개……!」\n     무시한다\n     인질로 잡는다",
+      "KR_sha256": "5a6f463c68b2cd2a00b8c4475f6c973200f1c324464e2fd35a1006d83bbe4453"
+    },
+    {
+      "field": "JUNSBD1.DAT",
+      "id": 2,
+      "JP": "{CLOUD}\n「さびしがりやさん!\n 主人のもとにかえるんだな」",
+      "root_KR": "{CLOUD}\n「외로움도 많은 녀석!\n 주인한테 돌아가는구나」",
+      "current123": "{CLOUD}\n「외로움을 많이 타는구나!\n 주인한테 돌아가」",
+      "KR_sha256": "5c3c19ddb39ef7192d60b447bea9d81d4f628090fbb5783bf0e7b6ab3f2973fd"
+    },
+    {
+      "field": "JUNSBD1.DAT",
+      "id": 3,
+      "JP": "{CLOUD}\n「神羅のイヌめ!!\n おまえをイヌ質にしてやる!!」",
+      "root_KR": "{CLOUD}\n「신라의 개 같으니!!\n 널 인질로 잡아 주마!!」",
+      "current123": "{CLOUD}\n「신라의 개!\n 널 인질로 잡겠다!」",
+      "KR_sha256": "9e23756f7d885d61bd2b4e59e3cb1d505528b11fb714ff2076b7e5fa69ae9541"
+    },
+    {
+      "field": "JUNSBD1.DAT",
+      "id": 4,
+      "JP": "{CLOUD}\n「これで戦闘員も手をだせまい…」",
+      "root_KR": "{CLOUD}\n「이러면 전투원들도 함부로 덤비지는 못하겠지…」",
+      "current123": "{CLOUD}\n「병사들도 손 못 쓰겠지……」",
+      "KR_sha256": "38bf113ce0b2315de7ddfd880ec6af1aeae1fa416cdcd90a4c6c6f97df56e316"
+    },
+    {
+      "field": "SEMKIN_1.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_2.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_3.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_3.DAT",
+      "id": 12,
+      "JP": "神羅兵\n「き、きさまは{CLOUD}!!」",
+      "root_KR": "신라병\n「네, 네놈은 {CLOUD}!!」",
+      "current123": "신라병\n「네, 네놈은 {CLOUD}!!」",
+      "KR_sha256": "575c6bbf895e444813bfbad271efbccec284405cbd4170727224c75f7363a201"
+    },
+    {
+      "field": "SEMKIN_3.DAT",
+      "id": 13,
+      "JP": "神羅兵\n「ヒュージマテリアは\n 渡さん!」",
+      "root_KR": "신라병\n「휴지 마테리아는\n 못 준다!」",
+      "current123": "신라병\n「휴지 마테리아는\n 못 준다!」",
+      "KR_sha256": "100c5284000cb44639932b025f6e33ea82abca688ccbd548daacafc08f4091e2"
+    },
+    {
+      "field": "SEMKIN_3.DAT",
+      "id": 14,
+      "JP": "神羅兵\n「やはり\n ヒュージマテリアを\n ねらって来たか!」",
+      "root_KR": "신라병\n「역시\n 휴지 마테리아를\n 노리고 왔군!」",
+      "current123": "신라병\n「역시\n 휴지 마테리아를\n 노리고 왔군!」",
+      "KR_sha256": "493b5dcd8680298139ff11262973ea5df946d95daf27d545a7aebeffe792499b"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 15,
+      "JP": "{CLOUD}\n「!?\n ヒュージマテリアが!」",
+      "root_KR": "{CLOUD}\n「!?\n 휴지 마테리아가!」",
+      "current123": "{CLOUD}\n「!?\n 휴지 마테리아가!」",
+      "KR_sha256": "f3680bfafc309d09facde969d60c2ad213a7bcccbaa21b1155cfdaee6378f061"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 16,
+      "JP": "{YUFFIE}\n「あ〜!\n ゲーセン・キャッチャー!」",
+      "root_KR": "{YUFFIE}\n「아〜!\n 오락실·인형 뽑기!」",
+      "current123": "{YUFFIE}\n「아!\n 인형 뽑기다!」",
+      "KR_sha256": "5b6f68f71736ea9e93f7d83c9009baa05d07015bcaf333011497701fb7d5bfe4"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 17,
+      "JP": "{BARRET}\n「ひとあし遅かったか!」",
+      "root_KR": "{BARRET}\n「한발 늦었나!」",
+      "current123": "{BARRET}\n「한발 늦었나!」",
+      "KR_sha256": "1e74c6169d30ad74ba8428ca515a9308ebc926947d83a852decce9dc7bb5fa20"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 18,
+      "JP": "{TIFA}\n「さっきの潜水艦で\n 運ぶつもりよ!」",
+      "root_KR": "{TIFA}\n「아까 그 잠수함으로\n 옮길 생각이야!」",
+      "current123": "{TIFA}\n「그 잠수함으로\n 옮길 셈이야!」",
+      "KR_sha256": "b2dd5508d63348b2683f6ce903ee1a92546eedbdf0c0a604f1da0a6916addf2d"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 19,
+      "JP": "{CID}\n「そうはトンヤが\n おろすかってんだ!\n このヤロウ!」",
+      "root_KR": "{CID}\n「그게 네 마음대로\n 될 것 같냐!\n 이 자식아!」",
+      "current123": "{CID}\n「그게 네 맘대로\n 될 것 같냐!\n 이 자식아!」",
+      "KR_sha256": "bca11e0e55e18588f29c91e549672f68f76a330f884d3bab06c1f910a97d9114"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 20,
+      "JP": "{VINCENT}\n「出遅れたな……」",
+      "root_KR": "{VINCENT}\n「늦었군……」",
+      "current123": "{VINCENT}\n「늦었군……」",
+      "KR_sha256": "d3dd01103ce23e6c400d86150828284fe1a23e4fa52acc3b62b8af9cfe0c8b99"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 21,
+      "JP": "{CAIT SITH}\n「ちょっと先に潜水艦のドックが\n あるんですわ」",
+      "root_KR": "{CAIT SITH}\n「조금만 더 가면 잠수함 독이\n 있어요」",
+      "current123": "{CAIT SITH}\n「조금만 더 가면\n 잠수함 도크가 있어요」",
+      "KR_sha256": "382e41b6b3e271e2bd31cafe5ce31030c446b23ce21f56be98c7d49f801f857f"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 22,
+      "JP": "{RED XIII}\n「先回りすれば\n 間に合うかも……!」",
+      "root_KR": "{RED XIII}\n「앞질러 가면\n 제때 도착할지도……!」",
+      "current123": "{RED XIII}\n「앞질러 가면\n 제때 닿겠어……!」",
+      "KR_sha256": "cf31106c59c31988dea00f1da85aee1f8c57efec0549d382739f3ad91cbb4fab"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 23,
+      "JP": "{CLOUD}\n「間に合ったか!?」",
+      "root_KR": "{CLOUD}\n「제때 온 건가!?」",
+      "current123": "{CLOUD}\n「제때 온 건가!?」",
+      "KR_sha256": "0cf3bf9153f29a63623843ab0438c0d6980eee70b1c546ecead0fa4145e1a42d"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 24,
+      "JP": "レノ\n「何してる、と。\n お前も積みこみを……」",
+      "root_KR": "레노\n「뭐 하는 거냐고, 참.\n 너도 짐을 실어……」",
+      "current123": "레노\n「뭐 하냐고.\n 너도 짐 좀 실어……」",
+      "KR_sha256": "83517cb583dd43c9c1cb1a6060ea860b20adbd3dcbcf54e6e4580c400df22c4b"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 25,
+      "JP": "レノ\n「{CLOUD}!?」",
+      "root_KR": "레노\n「{CLOUD}!?」",
+      "current123": "레노\n「{CLOUD}!?」",
+      "KR_sha256": "b931412979c1442ec7fb59261e5b1ee56d17d6605dc9e3461234960c823ff473"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 26,
+      "JP": "{BARRET}\n「ヒュージマテリアの\n 運搬なら、オレたちが\n やらせてもらうぜ。\n レノさんよ」",
+      "root_KR": "{BARRET}\n「휴지 마테리아를\n 나르는 거라면, 우리가\n 해 주도록 하지.\n 레노 씨」",
+      "current123": "{BARRET}\n「휴지 마테리아를\n 나르는 거라면\n 우리가 해 주지,\n 레노 씨」",
+      "KR_sha256": "75d6aaa0e375736ae78bb30e2aff2e751cc5a5633482b18e15191f839513efea"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 27,
+      "JP": "{RED XIII}\n「手伝えって?」",
+      "root_KR": "{RED XIII}\n「도우라고?」",
+      "current123": "{RED XIII}\n「도우라고?」",
+      "KR_sha256": "932552fee40d6f0e9a0b30424ce8eb50fa798b2be8af890e014868b7e4d1191b"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 28,
+      "JP": "{VINCENT}\n「断わる……」",
+      "root_KR": "{VINCENT}\n「거절한다……」",
+      "current123": "{VINCENT}\n「싫다……」",
+      "KR_sha256": "95858c9a4900289bee359fb0125eb90ca80c1d0f09095bd099ff5b2153c11117"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 29,
+      "JP": "{CID}\n「オレ様のギャラは\n ち〜とばかり高いぜ」",
+      "root_KR": "{CID}\n「이 몸의 출연료는\n 조〜금 비싸다고」",
+      "current123": "{CID}\n「내 몸값은\n 좀 비싸다고」",
+      "KR_sha256": "30fda2938c9e1a1172f7571c30c3e5ae9f93d2d31940340bdacb70019a74384e"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 30,
+      "JP": "{TIFA}\n「ギリギリ\n 間に合ったってとこね」",
+      "root_KR": "{TIFA}\n「아슬아슬하게\n 제때 온 셈이네」",
+      "current123": "{TIFA}\n「아슬아슬하게\n 맞춰 왔네」",
+      "KR_sha256": "3e888bc8a28c3667a5839bdea0ada6761a1e4cb69e29a9d2df2bc21c34d34de4"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 31,
+      "JP": "{YUFFIE}\n「アタシ、肉体労働なんか\n や〜だ〜」",
+      "root_KR": "{YUFFIE}\n「나, 힘쓰는 일 같은 건\n 시〜러〜」",
+      "current123": "{YUFFIE}\n「나, 힘쓰는 일은\n 사양이야」",
+      "KR_sha256": "16bde5eb4d0c15bbed7cf1342ae8b87836347b5ccee31a8b7eac51c8355696d2"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 32,
+      "JP": "{CLOUD}\n「俺たちに渡すか、ルーファウスに\n 届けるか……」",
+      "root_KR": "{CLOUD}\n「우리에게 넘길지, 루퍼스에게\n 가져다줄지……」",
+      "current123": "{CLOUD}\n「우리에게 줄지, 루퍼스에게\n 가져다줄지……」",
+      "KR_sha256": "c8ea35c6044575de4670099db9f6def5eee0bc2c2b477d7a5acaac367841ce03"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 33,
+      "JP": "{CLOUD}\n「どうする?」",
+      "root_KR": "{CLOUD}\n「어쩔래?」",
+      "current123": "{CLOUD}\n「어쩔래?」",
+      "KR_sha256": "b65644c5439e1773402e84f767ca9516b1d3ff6670554eae774d99a6b9a8fa88"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 34,
+      "JP": "レノ\n「あいにく、きさまらと\n 遊んでいるヒマはない、と」",
+      "root_KR": "레노\n「유감이지만, 너희랑\n 놀아 줄 한가는, 없다고」",
+      "current123": "레노\n「유감이지만 너희랑\n 놀아 줄 틈은 없다고」",
+      "KR_sha256": "cf041ef65a3e559169e12c20e2a0686bb53a15afe71a4baf8da9e195a335d781"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 35,
+      "JP": "レノ\n「今はヒュージマテリアが\n 最優先だ、と!」",
+      "root_KR": "레노\n「지금은, 휴지 마테리아가\n 최우선이라고!」",
+      "current123": "레노\n「휴지 마테리아가\n 최우선이라고!」",
+      "KR_sha256": "f7fa3153b53e6670fcd1d4e88ded354010ea0efd1992c727d5049e3de8c2cb26"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 15,
+      "JP": "{CLOUD}\n「!?\n ヒュージマテリアが!」",
+      "root_KR": "{CLOUD}\n「!?\n 휴지 마테리아가!」",
+      "current123": "{CLOUD}\n「!?\n 휴지 마테리아가!」",
+      "KR_sha256": "f3680bfafc309d09facde969d60c2ad213a7bcccbaa21b1155cfdaee6378f061"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 36,
+      "JP": "{CLOUD}\n「し、しまった! 潜水艦が!」",
+      "root_KR": "{CLOUD}\n「아, 아차! 잠수함이!」",
+      "current123": "{CLOUD}\n「아, 이런! 잠수함이!」",
+      "KR_sha256": "7a9eaa83d5f9a8533f4d0e259349ca4873e8d90ff954624f484645bbd87cfeea"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 37,
+      "JP": "{CAIT SITH}\n「あぁ〜あ\n 行ってしもた〜……」",
+      "root_KR": "{CAIT SITH}\n「아〜아\n 가 버렸네요〜……」",
+      "current123": "{CAIT SITH}\n「아이고……\n 가 버렸네요……」",
+      "KR_sha256": "8434d9dadc244ac12ad456bc6e858b8102c1f4b4ddb0a918bf52d1d02a0ebc33"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 38,
+      "JP": "{BARRET}\n「チッ!\n 時間かせぎだったのか!?」",
+      "root_KR": "{BARRET}\n「쳇!\n 시간을 벌려던 거였냐!?」",
+      "current123": "{BARRET}\n「쳇!\n 시간 벌기였어!?」",
+      "KR_sha256": "360b7791b6c2a47000c9fed3583c12d8710375490b47f73fcbf8ca960113ba0f"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 40,
+      "JP": "{TIFA}\n「は、早く追わないと!」",
+      "root_KR": "{TIFA}\n「빠, 빨리 쫓아가야 해!」",
+      "current123": "{TIFA}\n「빠, 빨리 쫓아!」",
+      "KR_sha256": "b697ee0175b4617cc4fb8400168988cf6a7c4384081fdb41720d64ed65665472"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 41,
+      "JP": "{RED XIII}\n「でも、相手は\n もう海の中だよ」",
+      "root_KR": "{RED XIII}\n「하지만, 상대는\n 벌써 바닷속에 있어」",
+      "current123": "{RED XIII}\n「그래도 상대는\n 벌써 잠수했어」",
+      "KR_sha256": "2b580f6c321a935c7c0b85610da473d52a525aabf09fc0ce97f86a777188f948"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 42,
+      "JP": "{VINCENT}\n「手段は……\n なくもないな……」",
+      "root_KR": "{VINCENT}\n「방법이……\n 없는 건 아니군……」",
+      "current123": "{VINCENT}\n「방법이……\n 하나 있긴 해……」",
+      "KR_sha256": "a5e8ce95290fedb4f4ef253e1394608b6ddc97837f4d0fe6b6acd1aa6cfb9f5b"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 43,
+      "JP": "{CID}\n「あわてなさんなって!\n あいつを、ちょうだいしちまおうぜ!」",
+      "root_KR": "{CID}\n「허둥대지 말라니까!\n 저 녀석을, 접수해 버리자고!」",
+      "current123": "{CID}\n「허둥대지 마!\n 저 녀석을 우리가 접수하자고!」",
+      "KR_sha256": "72dbabc7ae2712de6c614940168feab7db3efe93d11864a91834acf385802ec9"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 46,
+      "JP": "{CID}\n「おいおいおい!\n どこ行こ〜ってんだよ!」",
+      "root_KR": "{CID}\n「이봐 이봐 이봐!\n 어디로 가〜겠다는 거야!」",
+      "current123": "{CID}\n「어이, 어이!\n 어디 가는 거냐고!」",
+      "KR_sha256": "51fbac6f20edafccabe72d51e792ca5aaeb30f1a69d8b427606a8c209bee39c4"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 47,
+      "JP": "{YUFFIE}\n「ちょ〜っと〜!\n ヒュージマテリアは\n ど〜すんのよ〜!」",
+      "root_KR": "{YUFFIE}\n「자〜암깐〜!\n 휴지 마테리아는\n 어〜쩔 거야〜!」",
+      "current123": "{YUFFIE}\n「잠깐만!\n 휴지 마테리아는\n 어쩔 거야!」",
+      "KR_sha256": "0b45a25bae017c09eadc8f1106a80e6359c69c7130c62d00390569c9e1c625dd"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 48,
+      "JP": "{CAIT SITH}\n「ちょっと、あんた!\n どこいくんや!?」",
+      "root_KR": "{CAIT SITH}\n「잠깐, 이봐요!\n 어디 가는 거예요!?」",
+      "current123": "{CAIT SITH}\n「잠깐, 이봐요!\n 어디 갑니까!?」",
+      "KR_sha256": "c3b2803cafa16b21864c9a6cd496f43ff23467f48cba478678b09da0e0f38c4b"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 49,
+      "JP": "{TIFA}\n「{CLOUD}ー!\n ルードを追わなくちゃ!」",
+      "root_KR": "{TIFA}\n「{CLOUD}ー!\n 루드를 쫓아가야 해!」",
+      "current123": "{TIFA}\n「{CLOUD}!\n 루드를 쫓아가야 해!」",
+      "KR_sha256": "3d24a413a509a3daad8287129c5ea0537956e0b086c25d3dca179a00bec5880e"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 50,
+      "JP": "{BARRET}\n「まさか、ヒュージマテリアを\n やつらに、わたしちまうんじゃ\n ねーだろうな」",
+      "root_KR": "{BARRET}\n「설마, 휴지 마테리아를\n 놈들한테, 넘겨줄 생각은\n 아니ー겠지」",
+      "current123": "{BARRET}\n「설마 휴지 마테리아를\n 놈들한테 내줄 생각은\n 아니겠지」",
+      "KR_sha256": "ffa0b210e9ce563539bb056a232dc638101cfcc68aa5d1f232f8f5778dbdcf13"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 51,
+      "JP": "{RED XIII}\n「ヒュージマテリアを\n 追うんじゃないのかい?」",
+      "root_KR": "{RED XIII}\n「휴지 마테리아를\n 쫓는 게 아니었어?」",
+      "current123": "{RED XIII}\n「휴지 마테리아를\n 쫓는 거 아니었어?」",
+      "KR_sha256": "bbf49140689048007e7bb052b8fbdb2f9609eda5b1055832d2922bd3be289a7e"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 162,
+      "JP": "『突撃ラッパ』を手にいれた!",
+      "root_KR": "『돌격 나팔』을 손에 넣었다!",
+      "current123": "『돌격 나팔』을 얻었다!",
+      "KR_sha256": "0f67bedbb004959f16b7a1ca3ac8cd0fdfe43f7ec50c607dae4bb12c5d721a6a"
+    },
+    {
+      "field": "SEMKIN_7.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_7.DAT",
+      "id": 44,
+      "JP": "神羅兵\n「お、おのれ……!」",
+      "root_KR": "신라병\n「네, 네놈……!」",
+      "current123": "신라병\n「이, 이런……!」",
+      "KR_sha256": "5b997aa15f0a4abb7c981d8e57468f770b1dd28b6986ddb27fa17a3559e49224"
+    },
+    {
+      "field": "SEMKIN_7.DAT",
+      "id": 45,
+      "JP": "神羅兵\n「艦はわたさんぞ!」",
+      "root_KR": "신라병\n「함선은 못 준다!」",
+      "current123": "신라병\n「배는 못 준다!」",
+      "KR_sha256": "255e3331c20ec9dac4a2d37f68f053b820343b10b84315f5d4a55266ecb313e0"
+    },
+    {
+      "field": "SEMKIN_7.DAT",
+      "id": 161,
+      "JP": "『青龍偃月刀』を手にいれた!",
+      "root_KR": "『청룡언월도』를 손에 넣었다!",
+      "current123": "『청룡언월도』를 얻었다!",
+      "KR_sha256": "c3a34c6d7edd4bac127109437d6d370713c91df4fd74a06d20978342b851fbb7"
+    },
+    {
+      "field": "SEMKIN_7.DAT",
+      "id": 163,
+      "JP": "キーアイテム『水神様のうろこ』を手にいれた!",
+      "root_KR": "키 아이템『수신님의 비늘』을 손에 넣었다!",
+      "current123": "『수신님의 비늘』을 얻었다!",
+      "KR_sha256": "f9cd8363c0e4c0928db7c9b819b940633551e7e52a29e009dadc98fd37e946c0"
+    },
+    {
+      "field": "SEMKIN_8.DAT",
+      "id": 9,
+      "JP": "海底魔晄炉",
+      "root_KR": "해저마황로",
+      "current123": "해저마황로",
+      "KR_sha256": "3451b6912ce3968ca9653a9d0e0652d696b76801b60ec52dc24bb5ba5c0b0110"
+    },
+    {
+      "field": "SEMKIN_8.DAT",
+      "id": 10,
+      "JP": "【セーブポイント】\nメニューを開いて{PURPLE}「セーブ」{WHITE}を選ぶと\nゲームの状態を保存できます。",
+      "root_KR": "【세이브 포인트】\n메뉴를 열고{PURPLE}「세이브」{WHITE}를 선택하면\n게임의 상태를 저장할 수 있습니다.",
+      "current123": "【세이브 포인트】\n메뉴를 열고 {PURPLE}「세이브」{WHITE}를 선택하면\n게임 상태를 저장할 수 있습니다.",
+      "KR_sha256": "cc0160ac5dd943f128281900916559a7a246544ca6aef60997235d5e1d2d7b1c"
+    }
+  ],
+  "time_boundaries": {
+    "JUNIN2_201_209": "171/172 포로탈출 누락 후속. 해저작전 시점과 분리.",
+    "JUNIN3_4": "훈련/시설안내와 작전 순서. 전부 같은 방문으로 확정하지 않음.",
+    "SEMKIN_count": 52,
+    "SEMKIN": "52개는 휴지 회수/운반/추격 시점. 인물별 반응과 분기 구별."
+  },
+  "read_script_contexts": [
+    {
+      "field": "JUNIN2.DAT",
+      "id": 204,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x0767",
+        "window": 3,
+        "preceding_entries": [
+          [
+            "ba",
+            5
+          ],
+          [
+            "ba",
+            6
+          ],
+          [
+            "ba",
+            7
+          ],
+          [
+            "ba",
+            8
+          ],
+          [
+            "ba",
+            9
+          ],
+          [
+            "ba",
+            10
+          ],
+          [
+            "ba",
+            11
+          ],
+          [
+            "ba",
+            12
+          ],
+          [
+            "ba",
+            13
+          ],
+          [
+            "ba",
+            14
+          ],
+          [
+            "ba",
+            15
+          ],
+          [
+            "ba",
+            16
+          ],
+          [
+            "ba",
+            17
+          ],
+          [
+            "ba",
+            18
+          ],
+          [
+            "ba",
+            19
+          ],
+          [
+            "ba",
+            20
+          ],
+          [
+            "ba",
+            21
+          ],
+          [
+            "ba",
+            22
+          ],
+          [
+            "ba",
+            23
+          ],
+          [
+            "ba",
+            24
+          ],
+          [
+            "ba",
+            25
+          ],
+          [
+            "ba",
+            26
+          ],
+          [
+            "ba",
+            27
+          ],
+          [
+            "ba",
+            28
+          ],
+          [
+            "ba",
+            29
+          ],
+          [
+            "ba",
+            30
+          ],
+          [
+            "ba",
+            31
+          ]
+        ]
+      },
+      "disassembly": "0749: anim! 0b 01\n074c: wsize 00 0a 00 0a 00 a0 00 39 00\n0756: mes 00 cb\n0759: wmode 03 02 00\n075d: wsize 03 0a 00 99 00 e7 00 39 00\n0767: mes 03 cc\n076a: canm! 08 0e 1d 01\n076f: dfanm 00 01\n0772: wsize 03 0a 00 a9 00 8f 00 29 00\n077c: mes 03 cd\n077f: anime 0c 01\n0782: wsize 00 0a 00 0a 00 77 00 29 00\n078c: mes 00 ce"
+    },
+    {
+      "field": "JUNIN3.DAT",
+      "id": 3,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x097b",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "taityo",
+            1
+          ]
+        ]
+      },
+      "disassembly": "095e: wsize 00 08 00 08 00 9e 00 29 00\n0968: mes 00 04\n096b: set 50 12 00\n096f: skip 12\n0971: wsize 00 08 00 08 00 b4 00 29 00\n097b: mes 00 03\n097e: set 50 12 01\n0982: turnr 00 00 02 0a 01\n0988: uc 00\n098a: menu 00\n098c: ret\n098d: ret\n098e: xyzi 00 00 1d fb 0c 09 df 03 13 00"
+    },
+    {
+      "field": "JUNIN4.DAT",
+      "id": 8,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x096c",
+        "window": 2,
+        "preceding_entries": [
+          [
+            "mihari3",
+            1
+          ]
+        ]
+      },
+      "disassembly": "0957: uc 01\n0959: menu 01\n095b: dfanm 00 01\n095e: ptura 00 0a 02\n0962: wsize 02 08 00 08 00 e7 00 39 00\n096c: mes 02 08\n096f: reqsw 12 c3\n0972: ret\n0973: ret\n0974: tlkon 01\n0976: solid 01\n0978: visi 00\n097a: ret"
+    },
+    {
+      "field": "JUNSBD1.DAT",
+      "id": 2,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x0894",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "dog",
+            1
+          ]
+        ]
+      },
+      "disassembly": "086f: set 50 0b 00\n0873: wsize 00 08 00 08 00 86 00 49 00\n087d: ask 05 00 01 02 03 0b\n0884: if 50 0b 02 00 47\n088a: wsize 00 08 00 08 00 ac 00 39 00\n0894: mes 00 02\n0897: solid 01\n0899: slidR 00 00\n089c: akao 00 00 00 28 40 ca 01 00 00 00 00 00 00\n08aa: anime 02 01\n08ad: jump 00 00 d2 01 d4 ff 4b 00 11 00\n08b8: move 00 d7 01 3e fb\n08be: move 00 88 02 59 fb"
+    },
+    {
+      "field": "SEMKIN_4.DAT",
+      "id": 16,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x0857",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "init",
+            3
+          ],
+          [
+            "init",
+            4
+          ],
+          [
+            "init",
+            5
+          ],
+          [
+            "init",
+            6
+          ],
+          [
+            "init",
+            7
+          ],
+          [
+            "init",
+            8
+          ],
+          [
+            "init",
+            9
+          ],
+          [
+            "init",
+            10
+          ],
+          [
+            "init",
+            11
+          ],
+          [
+            "init",
+            12
+          ],
+          [
+            "init",
+            13
+          ],
+          [
+            "init",
+            14
+          ],
+          [
+            "init",
+            15
+          ],
+          [
+            "init",
+            16
+          ],
+          [
+            "init",
+            17
+          ],
+          [
+            "init",
+            18
+          ],
+          [
+            "init",
+            19
+          ],
+          [
+            "init",
+            20
+          ],
+          [
+            "init",
+            21
+          ],
+          [
+            "init",
+            22
+          ],
+          [
+            "init",
+            23
+          ],
+          [
+            "init",
+            24
+          ],
+          [
+            "init",
+            25
+          ],
+          [
+            "init",
+            26
+          ],
+          [
+            "init",
+            27
+          ],
+          [
+            "init",
+            28
+          ],
+          [
+            "init",
+            29
+          ],
+          [
+            "init",
+            30
+          ],
+          [
+            "init",
+            31
+          ]
+        ]
+      },
+      "disassembly": "0838: reqew 0a c4\n083b: if 30 0a 05 00 0d\n0841: wsize 00 20 00 78 00 98 00 39 00\n084b: skip 0b\n084d: wsize 00 90 00 78 00 98 00 39 00\n0857: mes 00 10\n085a: akao 00 00 00 a1 00 00 00 00 00 00 00 00 00\n0868: akao 00 00 00 29 40 26 00 00 00 00 00 00 00\n0876: akao 00 00 00 a4 1e 00 00 00 00 00 00 00 00\n0884: akao 00 00 00 a5 1e 7f 00 00 00 00 00 00 00\n0892: reqew 01 41\n0895: akao 00 00 00 28 40 26 00 00 00 00 00 00 00\n08a3: reqew 10 c4"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 24,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x0735",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "init",
+            3
+          ],
+          [
+            "init",
+            4
+          ],
+          [
+            "init",
+            5
+          ],
+          [
+            "init",
+            6
+          ],
+          [
+            "init",
+            7
+          ],
+          [
+            "init",
+            8
+          ],
+          [
+            "init",
+            9
+          ],
+          [
+            "init",
+            10
+          ],
+          [
+            "init",
+            11
+          ],
+          [
+            "init",
+            12
+          ],
+          [
+            "init",
+            13
+          ],
+          [
+            "init",
+            14
+          ],
+          [
+            "init",
+            15
+          ],
+          [
+            "init",
+            16
+          ],
+          [
+            "init",
+            17
+          ],
+          [
+            "init",
+            18
+          ],
+          [
+            "init",
+            19
+          ],
+          [
+            "init",
+            20
+          ],
+          [
+            "init",
+            21
+          ],
+          [
+            "init",
+            22
+          ],
+          [
+            "init",
+            23
+          ],
+          [
+            "init",
+            24
+          ],
+          [
+            "init",
+            25
+          ],
+          [
+            "init",
+            26
+          ],
+          [
+            "init",
+            27
+          ],
+          [
+            "init",
+            28
+          ],
+          [
+            "init",
+            29
+          ],
+          [
+            "init",
+            30
+          ],
+          [
+            "init",
+            31
+          ]
+        ]
+      },
+      "disassembly": "071d: uc 01\n071f: menu 01\n0721: scr2dc 00 00 e6 ff ef ff 1e 00\n072a: scrlw\n072b: wsize 00 60 00 20 00 99 00 39 00\n0735: mes 00 18\n0738: reqew 0d c3\n073b: reqew 04 c5\n073e: wsize 00 60 00 20 00 87 00 29 00\n0748: mes 00 19\n074b: wait 1e 00\n074e: prtyq 01 26\n0751: reqew 05 c3"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 34,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x086b",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "init",
+            3
+          ],
+          [
+            "init",
+            4
+          ],
+          [
+            "init",
+            5
+          ],
+          [
+            "init",
+            6
+          ],
+          [
+            "init",
+            7
+          ],
+          [
+            "init",
+            8
+          ],
+          [
+            "init",
+            9
+          ],
+          [
+            "init",
+            10
+          ],
+          [
+            "init",
+            11
+          ],
+          [
+            "init",
+            12
+          ],
+          [
+            "init",
+            13
+          ],
+          [
+            "init",
+            14
+          ],
+          [
+            "init",
+            15
+          ],
+          [
+            "init",
+            16
+          ],
+          [
+            "init",
+            17
+          ],
+          [
+            "init",
+            18
+          ],
+          [
+            "init",
+            19
+          ],
+          [
+            "init",
+            20
+          ],
+          [
+            "init",
+            21
+          ],
+          [
+            "init",
+            22
+          ],
+          [
+            "init",
+            23
+          ],
+          [
+            "init",
+            24
+          ],
+          [
+            "init",
+            25
+          ],
+          [
+            "init",
+            26
+          ],
+          [
+            "init",
+            27
+          ],
+          [
+            "init",
+            28
+          ],
+          [
+            "init",
+            29
+          ],
+          [
+            "init",
+            30
+          ],
+          [
+            "init",
+            31
+          ]
+        ]
+      },
+      "disassembly": "084e: wsize 00 40 00 20 00 62 00 29 00\n0858: mes 00 21\n085b: wait 3c 00\n085e: reqew 0d c4\n0861: wsize 00 60 00 20 00 a5 00 39 00\n086b: mes 00 22\n086e: prqsw 00 c4\n0871: preq 01 c4\n0874: prqew 02 c4\n0877: reqew 02 42\n087a: set 50 06 01\n087e: reqew 0e c3\n0881: set 50 06 00"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "id": 35,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x0892",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "init",
+            3
+          ],
+          [
+            "init",
+            4
+          ],
+          [
+            "init",
+            5
+          ],
+          [
+            "init",
+            6
+          ],
+          [
+            "init",
+            7
+          ],
+          [
+            "init",
+            8
+          ],
+          [
+            "init",
+            9
+          ],
+          [
+            "init",
+            10
+          ],
+          [
+            "init",
+            11
+          ],
+          [
+            "init",
+            12
+          ],
+          [
+            "init",
+            13
+          ],
+          [
+            "init",
+            14
+          ],
+          [
+            "init",
+            15
+          ],
+          [
+            "init",
+            16
+          ],
+          [
+            "init",
+            17
+          ],
+          [
+            "init",
+            18
+          ],
+          [
+            "init",
+            19
+          ],
+          [
+            "init",
+            20
+          ],
+          [
+            "init",
+            21
+          ],
+          [
+            "init",
+            22
+          ],
+          [
+            "init",
+            23
+          ],
+          [
+            "init",
+            24
+          ],
+          [
+            "init",
+            25
+          ],
+          [
+            "init",
+            26
+          ],
+          [
+            "init",
+            27
+          ],
+          [
+            "init",
+            28
+          ],
+          [
+            "init",
+            29
+          ],
+          [
+            "init",
+            30
+          ],
+          [
+            "init",
+            31
+          ]
+        ]
+      },
+      "disassembly": "087a: set 50 06 01\n087e: reqew 0e c3\n0881: set 50 06 00\n0885: reqsw 0d c4\n0888: wsize 00 60 00 20 00 91 00 39 00\n0892: mes 00 23\n0895: reqsw 0d c5\n0898: akao 00 00 00 2a 40 bb 01 00 00 00 00 00 00\n08a6: reqew 0e c4\n08a9: akao 00 00 00 2a 40 bb 01 00 00 00 00 00 00\n08b7: wait 1e 00\n08ba: music 01\n08bc: fmusc 02"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "id": 49,
+      "ref": {
+        "opcode": "mes",
+        "script_offset": "0x0812",
+        "window": 0,
+        "preceding_entries": [
+          [
+            "jp_lock",
+            2
+          ],
+          [
+            "jp_lock",
+            3
+          ]
+        ]
+      },
+      "disassembly": "07f3: reqew 04 c5\n07f6: if 30 0a 02 00 0d\n07fc: wsize 00 20 00 30 00 93 00 39 00\n0806: skip 0b\n0808: wsize 00 90 00 30 00 93 00 39 00\n0812: mes 00 31\n0815: prtyq 01 23\n0818: reqew 03 c5\n081b: if 30 0a 01 00 0d\n0821: wsize 00 20 00 30 00 aa 00 49 00\n082b: skip 0b\n082d: wsize 00 90 00 30 00 aa 00 49 00\n0837: mes 00 32"
+    }
+  ],
+  "party_reaction_intervals_read": [
+    {
+      "field": "SEMKIN_4.DAT",
+      "start": "0x07a0",
+      "end": "0x0a00"
+    },
+    {
+      "field": "SEMKIN_5.DAT",
+      "start": "0x0740",
+      "end": "0x085e"
+    },
+    {
+      "field": "SEMKIN_6.DAT",
+      "start": "0x06e0",
+      "end": "0x0850"
+    }
+  ],
+  "scripts3_equal": true,
+  "official_rows_read": [
+    {
+      "edition": "Remake",
+      "csv_record": 8567,
+      "file": "080-SLU5B_TxtRes.csv",
+      "id": "$ev_slu5b_8020_0020_ren_0",
+      "jp_actor": "レノ",
+      "kr_actor": "레노",
+      "jp_text": "出番だぞ　と！",
+      "kr_text": "내 차례라고!",
+      "us_text": "I'm damn good at it!",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "csv_record": 8571,
+      "file": "080-SLU5B_TxtRes.csv",
+      "id": "$ev_slu5b_8030_0040_ren_0",
+      "jp_actor": "レノ",
+      "kr_actor": "레노",
+      "jp_text": "プロフェッショナルだぞ　と！",
+      "kr_text": "진정한 프로라고!",
+      "us_text": "I'm a consummate professional!",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "csv_record": 16430,
+      "file": "140-SBIL0_TxtRes.csv",
+      "id": "$ev_sbil0_2830_0310_blt_1",
+      "jp_actor": "バレット",
+      "kr_actor": "바레트",
+      "jp_text": "さては　てめえ　神羅のイヌだな？",
+      "kr_text": "가만, 너 설마 신라의 사냥개냐?",
+      "us_text": "I mean, ain't you a Shinra lab rat─dog?",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "csv_record": 23075,
+      "file": "Resident_TxtRes.csv",
+      "id": "$en_GuardHound_Standard",
+      "jp_actor": "",
+      "kr_actor": "",
+      "jp_text": "ガードハウンド",
+      "kr_text": "가드 하운드",
+      "us_text": "Guard Dog",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "csv_record": 27880,
+      "file": "Resident_TxtRes.csv",
+      "id": "$name_ren",
+      "jp_actor": "",
+      "kr_actor": "",
+      "jp_text": "レノ",
+      "kr_text": "레노",
+      "us_text": "Reno",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "csv_record": 27883,
+      "file": "Resident_TxtRes.csv",
+      "id": "$name_ruf",
+      "jp_actor": "",
+      "kr_actor": "",
+      "jp_text": "ルーファウス",
+      "kr_text": "루퍼스",
+      "us_text": "Rufus",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Remake",
+      "csv_record": 27884,
+      "file": "Resident_TxtRes.csv",
+      "id": "$name_scr",
+      "jp_actor": "",
+      "kr_actor": "",
+      "jp_text": "スカーレット",
+      "kr_text": "스칼렛",
+      "us_text": "Scarlet",
+      "source_sheet": "",
+      "match_status": "matched_id"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 3241,
+      "file": "8200-JUNOE_TxtRes.csv",
+      "id": "$C2210_MAIN_0800_1200_00_rgs",
+      "jp_actor": "グレン",
+      "kr_actor": "글렌",
+      "jp_text": "次の時代のテーマは<br>ヒュージマテリアを巡る争い",
+      "kr_text": "다음 시대의 테마는<br>휴지 마테리아를 둘러싼 전쟁"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 3499,
+      "file": "8200-JUNOE_TxtRes.csv",
+      "id": "$C2210_MAIN_4220_2000_00_snk",
+      "jp_actor": "神羅課長",
+      "kr_actor": "신라 과장",
+      "jp_text": "コンドルフォートは　ほどほどにな",
+      "kr_text": "콘도르 포트, 너무 많이 하지 말고"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 4911,
+      "file": "8200-JUNOE_TxtRes.csv",
+      "id": "$JNONT_NPC_10_0100_5000_00_skm",
+      "jp_actor": "警備兵",
+      "kr_actor": "경비병",
+      "jp_text": "こちらは　アンダージュノン経由<br>海底魔晄炉行きのエレベーターです",
+      "kr_text": "이 엘리베이터는<br>언더 주논 경유 해저마황로행입니다"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 6404,
+      "file": "8300-CORLE_TxtRes.csv",
+      "id": "$C2510_MAIN_2400_0300_00_blt",
+      "jp_actor": "バレット",
+      "kr_actor": "바레트",
+      "jp_text": "コレル魔晄炉だ",
+      "kr_text": "코렐 마황로다"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 12448,
+      "file": "8500-GONGE_TxtRes.csv",
+      "id": "$C2710_MAIN_0800_0500_00_blt",
+      "jp_actor": "バレット",
+      "kr_actor": "바레트",
+      "jp_text": "神羅のイヌか",
+      "kr_text": "신라의 개였군"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 12526,
+      "file": "8500-GONGE_TxtRes.csv",
+      "id": "$C2710_MAIN_1600_0900_00_blt",
+      "jp_actor": "バレット",
+      "kr_actor": "바레트",
+      "jp_text": "プレジデント愛を語るんじゃねえよ<br>神羅のイヌめ",
+      "kr_text": "프레지던트 찬가는 필요 없어<br>신라의 개 주제에"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 13270,
+      "file": "8500-GONGE_TxtRes.csv",
+      "id": "$CHADL_QST_04_1900_0600_00_tsu",
+      "jp_actor": "ツォン",
+      "kr_actor": "청",
+      "jp_text": "護送用のヘリが　エアポートに到着するまでの間<br>神羅兵に偽装した敵部隊から　社長をお守りしろ",
+      "kr_text": "호송용 헬기가 공항에 도착할 때까지<br>신라병으로 위장한 적 부대에게서 사장님을 지켜라"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 17184,
+      "file": "8700-NIBLE_TxtRes.csv",
+      "id": "$CHADL_QST_06_1600_0200_00_cld",
+      "jp_actor": "クラウド",
+      "kr_actor": "클라우드",
+      "jp_text": "港の下に潜水艦用のドックがある",
+      "kr_text": "항구 밑에 잠수함용 독이 있어"
+    },
+    {
+      "edition": "Rebirth",
+      "csv_record": 19362,
+      "file": "8800-FOREE_TxtRes.csv",
+      "id": "$TEMPL_BOS_20_1100_1600_00_ren",
+      "jp_actor": "レノ",
+      "kr_actor": "레노",
+      "jp_text": "飛ばすぞ　と！",
+      "kr_text": "시작해 보자고!"
+    }
+  ],
+  "official_judgment": "레노 말끝·공항·독·가드 하운드 어휘 근거 확인. 전체 시설명/동일 사건 전문 일치로 올리지 않음. 이번 감사의 신규 동일사건 정식 전문확정0.",
+  "retained_judgments": [
+    {
+      "where": "JUNSBD1/1·3·4",
+      "decision": "イヌ質는 개질/견질 조어를 강제하지 않는 원안 유지. 개를 인질로 잡는 황당함과 신라의 개 중의성이 연결됨."
+    },
+    {
+      "where": "SEMKIN4/16~22",
+      "decision": "오락실·인형 뽑기의 유피 장난, 바레트/시드/빈센트의 서로 다른 반응 유지. 동료를 한 사람의 발화로 합치지 않음."
+    },
+    {
+      "where": "SEMKIN5/24~35",
+      "decision": "레노가 병사로 알고 지시하다 클라우드를 알아보는 전환과 동료별 능청/거절/출연료/투정 유지. 34~35의 -다고/-라고 반복은 실제 〜と 버릇이므로 제거하지 않음."
+    },
+    {
+      "where": "SEMKIN6/49",
+      "decision": "3장 모두ルード. 앞 장면의レノ로 고치지 않고 원문과 진행 확인점 유지."
+    },
+    {
+      "where": "JUNIN3/1·8",
+      "decision": "원작ドッグ철자는 원문에 유지하되 시설맥락과 정식어휘 독을 구별. 2→두는 수량을 보존한 언어예외. 훈련3회와 늘임 유지."
+    },
+    {
+      "where": "SEMKIN6/162·SEMKIN7/161·163",
+      "decision": "획득3줄 손에 넣었다!·키 아이템 표기와 미확정 아이템명의 잠정 상태 유지."
+    }
+  ],
+  "input_unchanged": true,
+  "new_coverage": 0,
+  "no_ROM_build_or_game_execution": true,
+  "apply": false
+}

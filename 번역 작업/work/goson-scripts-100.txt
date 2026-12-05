@@ -1,0 +1,165 @@
+0264: bgclr 00 01
+0267: bgon 00 01 07
+026b: ret
+026c: bgoff 00 01 07
+0270: bgon 00 01 00
+0274: bgon 00 02 00
+0278: wait 03 00
+027b: bgoff 00 01 00
+027f: bgon 00 01 01
+0283: bgoff 00 02 00
+0287: wait 03 00
+028a: bgoff 00 01 01
+028e: bgon 00 01 02
+0292: bgon 00 02 00
+0296: wait 03 00
+0299: bgoff 00 01 02
+029d: bgon 00 01 03
+02a1: bgoff 00 02 00
+02a5: wait 03 00
+02a8: bgoff 00 01 03
+02ac: bgon 00 01 04
+02b0: bgon 00 02 00
+02b4: wait 03 00
+02b7: bgoff 00 01 04
+02bb: bgon 00 01 05
+02bf: bgoff 00 02 00
+02c3: wait 03 00
+02c6: bgoff 00 01 05
+02ca: bgon 00 01 06
+02ce: bgon 00 02 00
+02d2: wait 03 00
+02d5: bgoff 00 01 06
+02d9: bgon 00 01 07
+02dd: bgoff 00 02 00
+02e1: wait 03 00
+02e4: back 78
+02e6: ret
+02e7: set 50 0a 42
+02eb: set 50 08 00
+02ef: ret
+02f0: stpal 00 09 00 ff
+02f5: stpal 00 08 20 ff
+02fa: mppal 05 55 00 00 10 01 0a 0a 0a fe
+0305: mppal 05 55 00 20 30 01 0a 0a 0a fe
+0310: ldpal 00 10 09 ff
+0315: ldpal 00 30 08 ff
+031a: if 50 08 00 00 12
+0320: if 50 0a 1c 02 06
+0326: dec 05 0a
+0329: skip 05
+032b: set 50 08 01
+032f: skip 10
+0331: if 50 0a 42 03 06
+0337: inc 05 0a
+033a: skip 05
+033c: set 50 08 00
+0340: randm 05 09
+0343: remai 50 09 7f
+0347: if 50 09 00 00 09
+034d: set 50 0a 52
+0351: set 50 08 00
+0355: back 5b
+0357: ret
+0358: music 00
+035a: mpnam 08
+035c: ret
+035d: ret
+035e: ret
+035f: char 00
+0361: pc 00
+0363: ret
+0364: slidR 00 22
+0367: ret
+0368: ret
+0369: char 01
+036b: pc 02
+036d: ret
+036e: slidR 00 22
+0371: ret
+0372: ret
+0373: char 02
+0375: pc 08
+0377: ret
+0378: slidR 00 24
+037b: ret
+037c: ret
+037d: char 03
+037f: xyzi 00 00 82 00 a1 ff 00 00 4a 00
+038a: dir 00 e0
+038d: ret
+038e: ret
+038f: uc 01
+0391: menu 01
+0393: asped 00 18 00
+0397: ptura 00 0f 02
+039b: animw
+039c: if 50 07 0a 00 5a
+03a2: if 30 89 02 0a 50
+03a8: inc 05 07
+03ab: biton 30 89 02
+03af: wsize 01 08 00 c7 00 91 00 19 00
+03b9: mes 01 5f
+03bc: turnr 00 e0 02 0f 02
+03c2: wait 04 00
+03c5: wsize 01 08 00 b7 00 b6 00 29 00
+03cf: mes 01 60
+03d2: wait 08 00
+03d5: canm! 03 00 0e 01
+03da: wait 04 00
+03dd: wsize 01 08 00 b7 00 c3 00 29 00
+03e7: mes 01 61
+03ea: canm! 03 0f 1d 01
+03ef: uc 00
+03f1: menu 00
+03f3: animw
+03f4: ret
+03f5: skip 03
+03f7: skip 1f
+03f9: skip 2d
+03fb: if 50 06 00 00 17
+0401: biton 30 81 06
+0405: inc 05 06
+0408: wsize 01 08 00 97 00 ad 00 49 00
+0412: mes 01 40
+0415: skip 11
+0417: wsize 01 08 00 87 00 cc 00 59 00
+0421: mes 01 41
+0424: inc 05 07
+0427: uc 00
+0429: menu 00
+042b: turnr 00 e0 02 0f 02
+0431: animw
+0432: ret
+0433: char 04
+0435: xyzi 00 00 ce ff 1b 00 00 00 13 00
+0440: dir 00 20
+0443: ret
+0444: slidR 00 10
+0447: talkR 00 50
+044a: if f0 54 00 09 08
+0450: canm! 00 1d 1d 01
+0455: skip 12
+0457: kawai 05 0d 00 00
+045c: wait 01 00
+045f: kawai 04 0d 01
+0463: canm! 00 00 00 01
+0468: ret
+0469: if f0 54 00 0a 4d
+046f: uc 01
+0471: menu 01
+0473: biton f0 54 00
+0477: se 00 00 01 40
+047c: canm! 00 00 1d 01
+0481: kawai 05 0d 02 00
+0486: wait 01 00
+0489: kawai 0a 02 00 00 00 00 00 00 01
+0493: wait 01 00
+0496: kawai 0a 02 00 00 00 00 00 00 01
+04a0: se 00 68 01 40
+04a5: wsize 00 3e 00 0a 00 c4 00 19 00
+04af: mes 00 0d
+04b2: stitm 00 ea 00 01
+04b7: uc 00
+04b9: menu 00
+04bb: ret

@@ -1,0 +1,70 @@
+{
+  "read_scope": "선택한 실제 호출·주변 제어를 부모가 직접 읽음.10맵 전체 제어를 전부 눈으로 읽었다고 주장하지 않음.",
+  "source_events_all3_same": true,
+  "house_parent_shared_question_ids": [
+    22,
+    23
+  ],
+  "house_Aerith_route": {
+    "source_calls": [
+      "cloud/6 050f→earith/3",
+      "0512→man/4→woman/5",
+      "051f→earith/4"
+    ],
+    "texts": [
+      25,
+      22,
+      23,
+      81
+    ],
+    "later_Tifa_if_present": "067b prtyq02 이후 tifa/4의21과 퇴장. 이 경로의21에24를 덧붙이지 않음."
+  },
+  "house_Tifa_route": {
+    "source_calls": [
+      "cloud/6 052b→tifa/3",
+      "052e→man/4→woman/5",
+      "053b→tifa/5"
+    ],
+    "texts": [
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "house_77_80_party_flags": "0451·0457·047f 조건에 따라77·78·79와80을 구별. 모든 경우에 둘다 대사와80이 연속으로 나온다고 하지 않음.",
+  "Aeris_choice37": {
+    "ASK": "0744 48 05 02 25 02 03 08",
+    "first_reply": "0762 MES38",
+    "second_reply": "0778 MES39→077e earith/10→0d2e MES40",
+    "extra41": "0781 값0x78 비교 뒤0794 MES41. 무조건 항상 추가되는 대사로 보지 않음."
+  },
+  "Tifa_choice53": {
+    "ASK": "0ba6 48 05 01 35 01 02 08",
+    "replies": [
+      54,
+      55
+    ],
+    "extra56_57": "0bd2 값0x78 비교 뒤0c10 MES56·0c1d MES57. 모든 분기에서 노출된다고 단정하지 않음."
+  },
+  "post_Temple_village": "ballet·tifa의0x027e 진행값 비교와189~196의 출현·대화. 초기 잭스 부모 방문과 후기 재방문은 별도.",
+  "later_NPC_phases": "woman·oldw는 진행값0x03e7·0x044e·0x0526 등의 비교로 사고·라이프 스트림·메테오·마테리아 회수·체념을 구분. 숫자의 의미를 미확인 시점표로 확장하지 않음.",
+  "unusable_official_KR": "C2710_MAIN_3900_0100_00_tif 한국어가ID인 행 및 Remake 일본어 연출메모의 빈 한국어는 정식 한국어 문구 근거에서 제외.",
+  "clips": {
+    "GOMIN.DAT": [
+      "044b: wait 08 00\n044e: reqew 02 c7\n0451: if 30 81 01 09 29\n0457: if 30 81 02 09 12\n045d: wsize 00 8c 00 08 00 ac 00 29 00\n0467: mes 00 4f\n046a: join 10\n046c: skip 10\n046e: wsize 00 8c 00 08 00 8e 00 29 00\n0478: mes 00 4d\n047b: join 10\n047d: skip 2a\n047f: if 30 81 02 09 12\n0485: wsize 00 8c 00 08 00 a1 00 39 00\n048f: mes 00 4e\n0492: join 10\n0494: skip 13\n0496: join 10\n0498: wait 10 00\n049b: wsize 00 80 00 0a 00 db 00 29 00\n04a5: mes 00 50\n04a8: wait 04 00\n04ab: mpnam 07\n04ad: uc 00\n04af: menu 00\n04b1: ret",
+      "04f8: anime 05 01\n04fb: wsize 00 8c 00 08 00 8f 00 29 00\n0505: mes 00 14\n0508: prtyq 03 1a\n050b: biton 30 80 06\n050f: reqew 05 c3\n0512: reqew 0b c4\n0515: anime 03 01\n0518: tura 05 0f 02\n051c: wait 10 00\n051f: req 05 c4\n0522: skip 20\n0524: prtyq 02 1a\n0527: biton 30 80 07\n052b: reqew 04 c3\n052e: reqew 0b c4\n0531: anime 03 01\n0534: tura 04 0f 02\n0538: wait 10 00\n053b: req 04 c5\n053e: skip 04\n0540: req 01 c3\n0543: ret",
+      "0577: anim! 03 01\n057a: wsize 02 08 00 08 00 bf 00 29 00\n0584: mes 02 15\n0587: ret\n0588: wait 10 00\n058b: biton 30 81 02\n058f: prtym 02\n0591: anime 04 01\n0594: wsize 02 08 00 08 00 bf 00 29 00\n059e: mes 02 15\n05a1: animw\n05a2: wait 08 00\n05a5: asped 00 10 00\n05a9: move 00 8c ff aa 00\n05af: dir 00 a0\n05b2: move 00 41 ff 19 01\n05b8: tlkon 01\n05ba: solid 01\n05bc: visi 00\n05be: se 00 7a 00 38\n05c3: reqew 00 42\n05c6: ret\n05c7: asped 00 08 00\n05cb: anime 04 01\n05ce: wsize 02 08 00 08 00 78 00 29 00\n05d8: mes 02 18\n05db: animw\n05dc: wait 08 00\n05df: asped 00 10 00\n05e3: move 00 8c ff aa 00\n05e9: dir 00 a0\n05ec: se 00 7a 00 38\n05f1: reqew 00 41\n05f4: wait 04 00\n05f7: move 00 41 ff 19 01\n05fd: se 00 7a 00 38\n0602: reqew 00 42\n0605: tlkon 01\n0607: solid 01\n0609: visi 00\n060b: biton 30 81 00\n060f: biton 30 81 02\n0613: prtym 02\n0615: req 01 c3",
+      "0625: wait 18 00\n0628: anim! 03 01\n062b: wsize 01 8a 00 14 00 6a 00 29 00\n0635: mes 01 19\n0638: ret\n0639: anime 04 01\n063c: wsize 01 8a 00 14 00 62 00 29 00\n0646: mes 01 51\n0649: animw\n064a: wait 08 00\n064d: asped 00 10 00\n0651: move 00 8c ff aa 00\n0657: dir 00 a0\n065a: se 00 7a 00 38\n065f: reqew 00 41\n0662: wait 04 00\n0665: move 00 41 ff 19 01\n066b: prtym 03\n066d: biton 30 81 00\n0671: biton 30 81 01\n0675: tlkon 01\n0677: solid 01\n0679: visi 00\n067b: prtyq 02 0a\n067e: biton 30 80 07\n0682: reqew 04 c4\n0685: skip 09\n0687: se 00 7a 00 38\n068c: reqew 00 42\n068f: req 01 c3\n0692: ret",
+      "0754: anime 06 01\n0757: wsize 03 76 00 a8 00 a7 00 29 00\n0761: mes 03 16\n0764: reqew 0c c5\n0767: ret\n0768: char 0a\n076a: xyzi 00 00 84 00 ee ff 00 00 04 00\n0775: dir 00 a0\n0778: ret\n0779: ret\n077a: uc 01\n077c: menu 01\n077e: anime 03 01\n0781: tura 02 0f 02\n0785: wsize 02 71 00 0a 00 bd 00 39 00\n078f: mes 02 53\n0792: uc 00\n0794: menu 00\n0796: anime 03 01\n0799: turnr 00 a0 02 0f 02\n079f: ret\n07a0: move 00 8e 00 4e 00\n07a6: req 02 c5\n07a9: turnr 00 a0 00 0f 02\n07af: wsize 03 08 00 08 00 da 00 39 00\n07b9: mes 03 10\n07bc: ret\n07bd: anime 04 01\n07c0: wsize 03 08 00 08 00 b7 00 49 00\n07ca: mes 03 12\n07cd: ret\n07ce: anime 05 01\n07d1: wsize 03 08 00 08 00 ca 00 49 00\n07db: mes 03 17"
+    ],
+    "GONGAGA.DAT": [
+      "0736: wsize 02 08 00 08 00 b3 00 49 00\n0740: set 50 08 02\n0744: ask 05 02 25 02 03 08\n074b: if 50 08 02 00 17\n0751: plus! 10 03 01\n0755: req 10 c8\n0758: wsize 02 08 00 08 00 c2 00 49 00\n0762: mes 02 26\n0765: skip 31\n0767: plus! 10 03 02\n076b: wsize 02 08 00 08 00 dd 00 49 00\n0775: req 10 c9\n0778: mes 02 27\n077b: reqew 0d c6\n077e: req 10 ca\n0781: if 10 03 78 02 11\n0787: reqew 10 cb\n078a: wsize 02 08 00 08 00 7f 00 39 00\n0794: mes 02 29\n0797: reqew 10 cc\n079a: scrlc 00 10 00 02\n079f: wait 10 00\n07a2: scrcc\n07a3: uc 00\n07a5: menu 00\n07a7: ret",
+      "0b22: tura 0d 08 02\n0b26: wsize 01 78 00 1c 00 a4 00 29 00\n0b30: mes 01 2e\n0b33: reqew 0d c7\n0b36: anime 03 01\n0b39: wsize 01 78 00 1c 00 92 00 29 00\n0b43: mes 01 30\n0b46: req 0d c5\n0b49: wsize 00 1e 00 99 00 71 00 29 00\n0b53: mes 00 31\n0b56: gtdir 05 0f 09\n0b5a: plus 50 09 80\n0b5e: anime 04 01\n0b61: turnr 05 09 01 0f 02\n0b67: wait 10 00\n0b6a: wsize 01 78 00 1c 00 62 00 29 00\n0b74: mes 01 32\n0b77: minus 50 09 80\n0b7b: anime 05 01\n0b7e: turnr 05 09 00 0f 02\n0b84: wsize 01 67 00 08 00 c5 00 49 00\n0b8e: mes 01 33\n0b91: reqew 0d c8\n0b94: plus! 10 04 01\n0b98: set 50 08 01\n0b9c: wsize 01 67 00 08 00 ba 00 49 00\n0ba6: ask 05 01 35 01 02 08\n0bad: anime 06 01\n0bb0: if 50 08 01 00 10\n0bb6: wsize 01 78 00 1c 00 90 00 29 00\n0bc0: mes 01 36\n0bc3: skip 0e\n0bc5: wsize 01 78 00 1c 00 b5 00 29 00\n0bcf: mes 01 37\n0bd2: if 10 04 78 02 3c\n0bd8: wait 08 00\n0bdb: plus 50 09 80\n0bdf: asped 00 0c 00\n0be3: anime 04 01\n0be6: turnr 05 09 01 17 02\n0bec: wait 20 00\n0bef: minus 50 09 80\n0bf3: anime 05 01\n0bf6: turnr 05 09 00 17 02\n0bfc: asped 00 10 00\n0c00: wait 04 00\n0c03: anime 07 01\n0c06: wsize 01 78 00 1c 00 de 00 39 00\n0c10: mes 01 38\n0c13: wsize 01 78 00 1c 00 ad 00 39 00\n0c1d: mes 01 39\n0c20: getaxy 66 0d 00 02\n0c25: move 66 00 00 02 00\n0c2b: bitof 30 80 07\n0c2f: prtyp 02",
+      "0d19: animw\n0d1a: dfanm 00 01\n0d1d: anime 09 01\n0d20: ret\n0d21: anime 0a 01\n0d24: wsize 02 08 00 08 00 8b 00 29 00\n0d2e: mes 02 28\n0d31: animw\n0d32: ret\n0d33: anim! 0b 01\n0d36: ret\n0d37: anime 0c 01\n0d3a: wsize 02 08 00 08 00 b2 00 29 00\n0d44: mes 02 2b\n0d47: animw\n0d48: getaxy 66 0d 00 02\n0d4d: move 66 00 00 02 00\n0d53: bitof 30 80 06",
+      "0a3f: char 01\n0a41: pc 01\n0a43: tlkon 01\n0a45: solid 01\n0a47: visi 00\n0a49: ret\n0a4a: if2 20 00 00 7e 02 00 12\n0a52: xyzi 00 00 21 ff 3f 03 11 00 36 00\n0a5d: tlkon 00\n0a5f: solid 00\n0a61: visi 01\n0a63: ret\n0a64: ret\n0a65: anime 03 01\n0a68: wsize 00 bf 00 17 00 6f 00 29 00\n0a72: mes 00 bd\n0a75: wait 08 00\n0a78: anime 04 01\n0a7b: wsize 00 55 00 17 00 d9 00 39 00\n0a85: mes 00 bf\n0a88: req 0f c4\n0a8b: wait 0a 00\n0a8e: req 0d ca\n0a91: ret\n0a92: anime 05 01\n0a95: wsize 00 70 00 17 00 be 00 39 00\n0a9f: mes 00 c2\n0aa2: reqew 0d cc\n0aa5: req 0f c5\n0aa8: wait 0a 00\n0aab: req 0d ca\n0aae: ret\n0aaf: char 02\n0ab1: pc 02\n0ab3: if2 20 00 00 7e 02 00 17\n0abb: xyzi 00 00 d7 fe c6 01 11 00 3c 00\n0ac6: dir 00 80\n0ac9: tlkon 00\n0acb: solid 00\n0acd: visi 01\n0acf: skip 21\n0ad1: if 30 80 07 09 1b\n0ad7: if 30 81 00 09 15\n0add: xyzi 00 00 81 01 56 03 11 00 26 00\n0ae8: dir 00 00\n0aeb: tlkon 00\n0aed: solid 00\n0aef: visi 01\n0af1: ret\n0af2: prtyq 00 08\n0af5: slidR 00 01\n0af8: solid 01\n0afa: skip 04\n0afc: slidR 00 1e\n0aff: if2 20 00 00 7e 02 00 1a\n0b07: wait 28 00\n0b0a: wsize 01 08 00 8a 00 8e 00 29 00\n0b14: mes 01 be\n0b17: req 0e c3\n0b1a: wait 0a 00\n0b1d: req 0d c9",
+      "0de1: move 00 8a 00 cd 01\n0de7: back 45\n0de9: skip 04\n0deb: dfanm 03 01\n0dee: ret\n0def: uc 01\n0df1: menu 01\n0df3: if2 20 00 00 e7 03 02 42\n0dfb: ptura 00 0f 02\n0dff: if2 20 00 00 4e 04 03 10\n0e07: wsize 03 0a 00 0a 00 cf 00 39 00\n0e11: mes 03 59\n0e14: skip 25\n0e16: if2 20 00 00 26 05 03 10\n0e1e: wsize 03 0a 00 0a 00 01 01 29 00\n0e28: mes 03 5a\n0e2b: skip 0e\n0e2d: wsize 03 0a 00 0a 00 9f 00 29 00\n0e37: mes 03 5b\n0e3a: skip 2a\n0e3c: biton 30 81 06\n0e40: if 50 0a 00 00 13\n0e46: inc 05 0a\n0e49: wsize 03 08 00 28 00 b2 00 29 00\n0e53: mes 03 3a\n0e56: skip 0e\n0e58: wsize 03 08 00 28 00 c7 00 29 00\n0e62: mes 03 3b\n0e65: uc 00\n0e67: menu 00\n0e69: ret\n0e6a: char 06\n0e6c: xyzi 00 00 6e fd 86 fc 11 00 4d 00\n0e77: dir 00 a0\n0e7a: ret\n0e7b: ret\n0e7c: uc 01\n0e7e: menu 01\n0e80: if2 20 00 00 e7 03 02 48\n0e88: ptura 00 0f 02\n0e8c: if2 20 00 00 4e 04 03 10\n0e94: wsize 03 08 00 28 00 b4 00 39 00\n0e9e: mes 03 5c\n0ea1: skip 25\n0ea3: if2 20 00 00 26 05 03 10\n0eab: wsize 03 08 00 28 00 e9 00 49 00\n0eb5: mes 03 5d\n0eb8: skip 0e\n0eba: wsize 03 08 00 28 00 d7 00 49 00\n0ec4: mes 03 5e\n0ec7: turnr 00 a0 02 0f 02\n0ecd: skip 2a\n0ecf: if 50 0b 00 00 13\n0ed5: inc 05 0b\n0ed8: wsize 03 08 00 28 00 58 00 19 00\n0ee2: mes 03 42\n0ee5: skip 12\n0ee7: biton 30 81 06\n0eeb: wsize 03 08 00 28 00 c0 00 29 00\n0ef5: mes 03 48\n0ef8: uc 00\n0efa: menu 00"
+    ]
+  },
+  "no_build_or_execution": true
+}

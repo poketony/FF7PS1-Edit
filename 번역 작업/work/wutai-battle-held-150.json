@@ -1,0 +1,1008 @@
+[
+  {
+    "scene": 157,
+    "kind": "ability",
+    "slot": 3,
+    "actor": null,
+    "script": null,
+    "entity_id": 602,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "人間から獣へ",
+    "korean": "얻밝들원덤되",
+    "status": "editable",
+    "japanese_hex": "FB 91 FB 1D 4B 87 FA 6D 47",
+    "patched_hex": "FB 91 FB 1D 4B 87 FA 6D 47",
+    "modern_candidates": [],
+    "formations": [
+      628
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "얻밝들원덤되",
+      "2": "얻밝들원덤되",
+      "3": "얻밝들원덤되"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 91 FB 1D 4B 87 FA 6D 47",
+      "2": "FB 91 FB 1D 4B 87 FA 6D 47",
+      "3": "FB 91 FB 1D 4B 87 FA 6D 47"
+    },
+    "same_source_hex_formations_all3": true,
+    "source_usage_evidence": {
+      "selected_formations": [
+        628
+      ],
+      "owners": [
+        {
+          "actor": 0,
+          "enemy_id": 182
+        }
+      ],
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at_in_bank": "0x0432",
+          "offset_in_scene": "0x12b2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "dynamic_local_register": "0x00c0",
+          "possible_assigned_values": [
+            602,
+            603,
+            605,
+            606,
+            607,
+            608
+          ],
+          "source_register_writes": [
+            {
+              "address_push_at": "0x0393",
+              "value_push_at": "0x0396",
+              "store_at": "0x0399",
+              "value": 602,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5A 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ac",
+              "value_push_at": "0x03af",
+              "store_at": "0x03b2",
+              "value": 603,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5B 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ce",
+              "value_push_at": "0x03d1",
+              "store_at": "0x03d4",
+              "value": 605,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5D 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03e7",
+              "value_push_at": "0x03ea",
+              "store_at": "0x03ed",
+              "value": 606,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5E 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0400",
+              "value_push_at": "0x0403",
+              "store_at": "0x0406",
+              "value": 608,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 60 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0419",
+              "value_push_at": "0x041c",
+              "store_at": "0x041f",
+              "value": 607,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5F 02",
+                "90"
+              ]
+            }
+          ],
+          "call_instructions": {
+            "0x042d": "60 20",
+            "0x042f": "02 C0 00",
+            "0x0432": "92"
+          },
+          "analysis_limit": "정적 레지스터 대입 후보와 호출을 대조. 분기의 실제 도달과 화면 표시는 미검증."
+        }
+      ],
+      "runtime_display_verified": false,
+      "target_resolution": "AI의 target mask(0x2070) 식은 AI-evidence의 해당 script 전체에 저장. 표시명과 실제 전투 표적은 실기 미확인."
+    },
+    "source_name_offset_in_scene": "0x8e0",
+    "source_attack_record": {
+      "offset": "0x514",
+      "raw_28_bytes": "FF FF 00 FF 00 00 FF FF FF FF FF FF 00 FF 00 00 FF FF FF FF FF FF FF FF 00 00 7F FF",
+      "display_name_flag_interpretation": "미확정. AI 호출이 확인되어도 이름이 화면에 표시된다는 뜻은 아님."
+    },
+    "text": "",
+    "candidate_text": null,
+    "new_coverage": false,
+    "evidence_level": "internal_transition_label_unresolved",
+    "review_status": "held_runtime_name_and_zuru_meaning_unverified",
+    "reason": "고도의 상태 전환용 ID. 원본 AI의 local0x00c0 경유 호출 또는 반격 직접 호출은 확인됨. 화면에 나타나는 기술명인지 미확인이고 ずる의 명명 의도를 직접 확인하지 못했으므로 번역 확정·일반 전투문구 집계에서 제외.",
+    "checks": [
+      "AI 원문 호출과 실제 화면 이름 표시를 구별.",
+      "人間/獣/ずる 내부 상태 라벨의 노출 및 번역 필요성을 사용자가 실기에서 확인."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 157,
+    "kind": "ability",
+    "slot": 4,
+    "actor": null,
+    "script": null,
+    "entity_id": 603,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "人間からずるへ",
+    "korean": "얻밝들원건을되",
+    "status": "editable",
+    "japanese_hex": "FB 91 FB 1D 4B 87 19 8B 47",
+    "patched_hex": "FB 91 FB 1D 4B 87 19 8B 47",
+    "modern_candidates": [],
+    "formations": [
+      628
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "얻밝들원건을되",
+      "2": "얻밝들원건을되",
+      "3": "얻밝들원건을되"
+    },
+    "current_hex_by_disc": {
+      "1": "FB 91 FB 1D 4B 87 19 8B 47",
+      "2": "FB 91 FB 1D 4B 87 19 8B 47",
+      "3": "FB 91 FB 1D 4B 87 19 8B 47"
+    },
+    "same_source_hex_formations_all3": true,
+    "source_usage_evidence": {
+      "selected_formations": [
+        628
+      ],
+      "owners": [
+        {
+          "actor": 0,
+          "enemy_id": 182
+        }
+      ],
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at_in_bank": "0x0432",
+          "offset_in_scene": "0x12b2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "dynamic_local_register": "0x00c0",
+          "possible_assigned_values": [
+            602,
+            603,
+            605,
+            606,
+            607,
+            608
+          ],
+          "source_register_writes": [
+            {
+              "address_push_at": "0x0393",
+              "value_push_at": "0x0396",
+              "store_at": "0x0399",
+              "value": 602,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5A 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ac",
+              "value_push_at": "0x03af",
+              "store_at": "0x03b2",
+              "value": 603,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5B 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ce",
+              "value_push_at": "0x03d1",
+              "store_at": "0x03d4",
+              "value": 605,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5D 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03e7",
+              "value_push_at": "0x03ea",
+              "store_at": "0x03ed",
+              "value": 606,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5E 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0400",
+              "value_push_at": "0x0403",
+              "store_at": "0x0406",
+              "value": 608,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 60 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0419",
+              "value_push_at": "0x041c",
+              "store_at": "0x041f",
+              "value": 607,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5F 02",
+                "90"
+              ]
+            }
+          ],
+          "call_instructions": {
+            "0x042d": "60 20",
+            "0x042f": "02 C0 00",
+            "0x0432": "92"
+          },
+          "analysis_limit": "정적 레지스터 대입 후보와 호출을 대조. 분기의 실제 도달과 화면 표시는 미검증."
+        }
+      ],
+      "runtime_display_verified": false,
+      "target_resolution": "AI의 target mask(0x2070) 식은 AI-evidence의 해당 script 전체에 저장. 표시명과 실제 전투 표적은 실기 미확인."
+    },
+    "source_name_offset_in_scene": "0x900",
+    "source_attack_record": {
+      "offset": "0x530",
+      "raw_28_bytes": "FF FF 00 FF 00 00 FF FF FF FF FF FF 00 FF 00 00 FF FF FF FF FF FF FF FF 00 00 7F FF",
+      "display_name_flag_interpretation": "미확정. AI 호출이 확인되어도 이름이 화면에 표시된다는 뜻은 아님."
+    },
+    "text": "",
+    "candidate_text": null,
+    "new_coverage": false,
+    "evidence_level": "internal_transition_label_unresolved",
+    "review_status": "held_runtime_name_and_zuru_meaning_unverified",
+    "reason": "고도의 상태 전환용 ID. 원본 AI의 local0x00c0 경유 호출 또는 반격 직접 호출은 확인됨. 화면에 나타나는 기술명인지 미확인이고 ずる의 명명 의도를 직접 확인하지 못했으므로 번역 확정·일반 전투문구 집계에서 제외.",
+    "checks": [
+      "AI 원문 호출과 실제 화면 이름 표시를 구별.",
+      "人間/獣/ずる 내부 상태 라벨의 노출 및 번역 필요성을 사용자가 실기에서 확인."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 157,
+    "kind": "ability",
+    "slot": 7,
+    "actor": null,
+    "script": null,
+    "entity_id": 605,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "獣から人間へ",
+    "korean": "덤들원얻밝되",
+    "status": "editable",
+    "japanese_hex": "FA 6D 4B 87 FB 91 FB 1D 47",
+    "patched_hex": "FA 6D 4B 87 FB 91 FB 1D 47",
+    "modern_candidates": [],
+    "formations": [
+      628
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "덤들원얻밝되",
+      "2": "덤들원얻밝되",
+      "3": "덤들원얻밝되"
+    },
+    "current_hex_by_disc": {
+      "1": "FA 6D 4B 87 FB 91 FB 1D 47",
+      "2": "FA 6D 4B 87 FB 91 FB 1D 47",
+      "3": "FA 6D 4B 87 FB 91 FB 1D 47"
+    },
+    "same_source_hex_formations_all3": true,
+    "source_usage_evidence": {
+      "selected_formations": [
+        628
+      ],
+      "owners": [
+        {
+          "actor": 0,
+          "enemy_id": 182
+        }
+      ],
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at_in_bank": "0x0432",
+          "offset_in_scene": "0x12b2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "dynamic_local_register": "0x00c0",
+          "possible_assigned_values": [
+            602,
+            603,
+            605,
+            606,
+            607,
+            608
+          ],
+          "source_register_writes": [
+            {
+              "address_push_at": "0x0393",
+              "value_push_at": "0x0396",
+              "store_at": "0x0399",
+              "value": 602,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5A 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ac",
+              "value_push_at": "0x03af",
+              "store_at": "0x03b2",
+              "value": 603,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5B 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ce",
+              "value_push_at": "0x03d1",
+              "store_at": "0x03d4",
+              "value": 605,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5D 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03e7",
+              "value_push_at": "0x03ea",
+              "store_at": "0x03ed",
+              "value": 606,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5E 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0400",
+              "value_push_at": "0x0403",
+              "store_at": "0x0406",
+              "value": 608,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 60 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0419",
+              "value_push_at": "0x041c",
+              "store_at": "0x041f",
+              "value": 607,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5F 02",
+                "90"
+              ]
+            }
+          ],
+          "call_instructions": {
+            "0x042d": "60 20",
+            "0x042f": "02 C0 00",
+            "0x0432": "92"
+          },
+          "analysis_limit": "정적 레지스터 대입 후보와 호출을 대조. 분기의 실제 도달과 화면 표시는 미검증."
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              2
+            ]
+          ],
+          "at_in_bank": "0x052f",
+          "offset_in_scene": "0x13af",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "immediate_attack_ID": 605
+        }
+      ],
+      "runtime_display_verified": false,
+      "target_resolution": "AI의 target mask(0x2070) 식은 AI-evidence의 해당 script 전체에 저장. 표시명과 실제 전투 표적은 실기 미확인."
+    },
+    "source_name_offset_in_scene": "0x960",
+    "source_attack_record": {
+      "offset": "0x584",
+      "raw_28_bytes": "FF FF 00 FF 00 00 FF FF FF FF FF FF 00 FF 00 00 FF FF FF FF FF FF FF FF 00 00 7F FF",
+      "display_name_flag_interpretation": "미확정. AI 호출이 확인되어도 이름이 화면에 표시된다는 뜻은 아님."
+    },
+    "text": "",
+    "candidate_text": null,
+    "new_coverage": false,
+    "evidence_level": "internal_transition_label_unresolved",
+    "review_status": "held_runtime_name_and_zuru_meaning_unverified",
+    "reason": "고도의 상태 전환용 ID. 원본 AI의 local0x00c0 경유 호출 또는 반격 직접 호출은 확인됨. 화면에 나타나는 기술명인지 미확인이고 ずる의 명명 의도를 직접 확인하지 못했으므로 번역 확정·일반 전투문구 집계에서 제외.",
+    "checks": [
+      "AI 원문 호출과 실제 화면 이름 표시를 구별.",
+      "人間/獣/ずる 내부 상태 라벨의 노출 및 번역 필요성을 사용자가 실기에서 확인."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 157,
+    "kind": "ability",
+    "slot": 8,
+    "actor": null,
+    "script": null,
+    "entity_id": 606,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "獣からずるへ",
+    "korean": "덤들원건을되",
+    "status": "editable",
+    "japanese_hex": "FA 6D 4B 87 19 8B 47",
+    "patched_hex": "FA 6D 4B 87 19 8B 47",
+    "modern_candidates": [],
+    "formations": [
+      628
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "덤들원건을되",
+      "2": "덤들원건을되",
+      "3": "덤들원건을되"
+    },
+    "current_hex_by_disc": {
+      "1": "FA 6D 4B 87 19 8B 47",
+      "2": "FA 6D 4B 87 19 8B 47",
+      "3": "FA 6D 4B 87 19 8B 47"
+    },
+    "same_source_hex_formations_all3": true,
+    "source_usage_evidence": {
+      "selected_formations": [
+        628
+      ],
+      "owners": [
+        {
+          "actor": 0,
+          "enemy_id": 182
+        }
+      ],
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at_in_bank": "0x0432",
+          "offset_in_scene": "0x12b2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "dynamic_local_register": "0x00c0",
+          "possible_assigned_values": [
+            602,
+            603,
+            605,
+            606,
+            607,
+            608
+          ],
+          "source_register_writes": [
+            {
+              "address_push_at": "0x0393",
+              "value_push_at": "0x0396",
+              "store_at": "0x0399",
+              "value": 602,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5A 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ac",
+              "value_push_at": "0x03af",
+              "store_at": "0x03b2",
+              "value": 603,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5B 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ce",
+              "value_push_at": "0x03d1",
+              "store_at": "0x03d4",
+              "value": 605,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5D 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03e7",
+              "value_push_at": "0x03ea",
+              "store_at": "0x03ed",
+              "value": 606,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5E 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0400",
+              "value_push_at": "0x0403",
+              "store_at": "0x0406",
+              "value": 608,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 60 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0419",
+              "value_push_at": "0x041c",
+              "store_at": "0x041f",
+              "value": 607,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5F 02",
+                "90"
+              ]
+            }
+          ],
+          "call_instructions": {
+            "0x042d": "60 20",
+            "0x042f": "02 C0 00",
+            "0x0432": "92"
+          },
+          "analysis_limit": "정적 레지스터 대입 후보와 호출을 대조. 분기의 실제 도달과 화면 표시는 미검증."
+        }
+      ],
+      "runtime_display_verified": false,
+      "target_resolution": "AI의 target mask(0x2070) 식은 AI-evidence의 해당 script 전체에 저장. 표시명과 실제 전투 표적은 실기 미확인."
+    },
+    "source_name_offset_in_scene": "0x980",
+    "source_attack_record": {
+      "offset": "0x5a0",
+      "raw_28_bytes": "FF FF 00 FF 00 00 FF FF FF FF FF FF 00 FF 00 00 FF FF FF FF FF FF FF FF 00 00 7F FF",
+      "display_name_flag_interpretation": "미확정. AI 호출이 확인되어도 이름이 화면에 표시된다는 뜻은 아님."
+    },
+    "text": "",
+    "candidate_text": null,
+    "new_coverage": false,
+    "evidence_level": "internal_transition_label_unresolved",
+    "review_status": "held_runtime_name_and_zuru_meaning_unverified",
+    "reason": "고도의 상태 전환용 ID. 원본 AI의 local0x00c0 경유 호출 또는 반격 직접 호출은 확인됨. 화면에 나타나는 기술명인지 미확인이고 ずる의 명명 의도를 직접 확인하지 못했으므로 번역 확정·일반 전투문구 집계에서 제외.",
+    "checks": [
+      "AI 원문 호출과 실제 화면 이름 표시를 구별.",
+      "人間/獣/ずる 내부 상태 라벨의 노출 및 번역 필요성을 사용자가 실기에서 확인."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 157,
+    "kind": "ability",
+    "slot": 12,
+    "actor": null,
+    "script": null,
+    "entity_id": 607,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ずるから獣へ",
+    "korean": "건을들원덤되",
+    "status": "editable",
+    "japanese_hex": "19 8B 4B 87 FA 6D 47",
+    "patched_hex": "19 8B 4B 87 FA 6D 47",
+    "modern_candidates": [],
+    "formations": [
+      628
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "건을들원덤되",
+      "2": "건을들원덤되",
+      "3": "건을들원덤되"
+    },
+    "current_hex_by_disc": {
+      "1": "19 8B 4B 87 FA 6D 47",
+      "2": "19 8B 4B 87 FA 6D 47",
+      "3": "19 8B 4B 87 FA 6D 47"
+    },
+    "same_source_hex_formations_all3": true,
+    "source_usage_evidence": {
+      "selected_formations": [
+        628
+      ],
+      "owners": [
+        {
+          "actor": 0,
+          "enemy_id": 182
+        }
+      ],
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at_in_bank": "0x0432",
+          "offset_in_scene": "0x12b2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "dynamic_local_register": "0x00c0",
+          "possible_assigned_values": [
+            602,
+            603,
+            605,
+            606,
+            607,
+            608
+          ],
+          "source_register_writes": [
+            {
+              "address_push_at": "0x0393",
+              "value_push_at": "0x0396",
+              "store_at": "0x0399",
+              "value": 602,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5A 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ac",
+              "value_push_at": "0x03af",
+              "store_at": "0x03b2",
+              "value": 603,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5B 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ce",
+              "value_push_at": "0x03d1",
+              "store_at": "0x03d4",
+              "value": 605,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5D 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03e7",
+              "value_push_at": "0x03ea",
+              "store_at": "0x03ed",
+              "value": 606,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5E 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0400",
+              "value_push_at": "0x0403",
+              "store_at": "0x0406",
+              "value": 608,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 60 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0419",
+              "value_push_at": "0x041c",
+              "store_at": "0x041f",
+              "value": 607,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5F 02",
+                "90"
+              ]
+            }
+          ],
+          "call_instructions": {
+            "0x042d": "60 20",
+            "0x042f": "02 C0 00",
+            "0x0432": "92"
+          },
+          "analysis_limit": "정적 레지스터 대입 후보와 호출을 대조. 분기의 실제 도달과 화면 표시는 미검증."
+        }
+      ],
+      "runtime_display_verified": false,
+      "target_resolution": "AI의 target mask(0x2070) 식은 AI-evidence의 해당 script 전체에 저장. 표시명과 실제 전투 표적은 실기 미확인."
+    },
+    "source_name_offset_in_scene": "0xa00",
+    "source_attack_record": {
+      "offset": "0x610",
+      "raw_28_bytes": "FF FF 00 FF 00 00 FF FF FF FF FF FF 00 FF 00 00 FF FF FF FF FF FF FF FF 00 00 7F FF",
+      "display_name_flag_interpretation": "미확정. AI 호출이 확인되어도 이름이 화면에 표시된다는 뜻은 아님."
+    },
+    "text": "",
+    "candidate_text": null,
+    "new_coverage": false,
+    "evidence_level": "internal_transition_label_unresolved",
+    "review_status": "held_runtime_name_and_zuru_meaning_unverified",
+    "reason": "고도의 상태 전환용 ID. 원본 AI의 local0x00c0 경유 호출 또는 반격 직접 호출은 확인됨. 화면에 나타나는 기술명인지 미확인이고 ずる의 명명 의도를 직접 확인하지 못했으므로 번역 확정·일반 전투문구 집계에서 제외.",
+    "checks": [
+      "AI 원문 호출과 실제 화면 이름 표시를 구별.",
+      "人間/獣/ずる 내부 상태 라벨의 노출 및 번역 필요성을 사용자가 실기에서 확인."
+    ],
+    "official_reference_rows": []
+  },
+  {
+    "scene": 157,
+    "kind": "ability",
+    "slot": 13,
+    "actor": null,
+    "script": null,
+    "entity_id": 608,
+    "discs": [
+      1,
+      2,
+      3
+    ],
+    "japanese": "ずるから人間へ",
+    "korean": "건을들원얻밝되",
+    "status": "editable",
+    "japanese_hex": "19 8B 4B 87 FB 91 FB 1D 47",
+    "patched_hex": "19 8B 4B 87 FB 91 FB 1D 47",
+    "modern_candidates": [],
+    "formations": [
+      628
+    ],
+    "apply": false,
+    "current_basis_disc": 1,
+    "current_by_disc": {
+      "1": "건을들원얻밝되",
+      "2": "건을들원얻밝되",
+      "3": "건을들원얻밝되"
+    },
+    "current_hex_by_disc": {
+      "1": "19 8B 4B 87 FB 91 FB 1D 47",
+      "2": "19 8B 4B 87 FB 91 FB 1D 47",
+      "3": "19 8B 4B 87 FB 91 FB 1D 47"
+    },
+    "same_source_hex_formations_all3": true,
+    "source_usage_evidence": {
+      "selected_formations": [
+        628
+      ],
+      "owners": [
+        {
+          "actor": 0,
+          "enemy_id": 182
+        }
+      ],
+      "AI_calls": [
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              1
+            ]
+          ],
+          "at_in_bank": "0x0432",
+          "offset_in_scene": "0x12b2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "dynamic_local_register": "0x00c0",
+          "possible_assigned_values": [
+            602,
+            603,
+            605,
+            606,
+            607,
+            608
+          ],
+          "source_register_writes": [
+            {
+              "address_push_at": "0x0393",
+              "value_push_at": "0x0396",
+              "store_at": "0x0399",
+              "value": 602,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5A 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ac",
+              "value_push_at": "0x03af",
+              "store_at": "0x03b2",
+              "value": 603,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5B 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03ce",
+              "value_push_at": "0x03d1",
+              "store_at": "0x03d4",
+              "value": 605,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5D 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x03e7",
+              "value_push_at": "0x03ea",
+              "store_at": "0x03ed",
+              "value": 606,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5E 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0400",
+              "value_push_at": "0x0403",
+              "store_at": "0x0406",
+              "value": 608,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 60 02",
+                "90"
+              ]
+            },
+            {
+              "address_push_at": "0x0419",
+              "value_push_at": "0x041c",
+              "store_at": "0x041f",
+              "value": 607,
+              "raw_instructions": [
+                "12 C0 00",
+                "61 5F 02",
+                "90"
+              ]
+            }
+          ],
+          "call_instructions": {
+            "0x042d": "60 20",
+            "0x042f": "02 C0 00",
+            "0x0432": "92"
+          },
+          "analysis_limit": "정적 레지스터 대입 후보와 호출을 대조. 분기의 실제 도달과 화면 표시는 미검증."
+        },
+        {
+          "bank": "scripts",
+          "entries": [
+            [
+              0,
+              2
+            ]
+          ],
+          "at_in_bank": "0x0562",
+          "offset_in_scene": "0x13e2",
+          "action_mode": 32,
+          "runtime_display_verified": false,
+          "immediate_attack_ID": 608
+        }
+      ],
+      "runtime_display_verified": false,
+      "target_resolution": "AI의 target mask(0x2070) 식은 AI-evidence의 해당 script 전체에 저장. 표시명과 실제 전투 표적은 실기 미확인."
+    },
+    "source_name_offset_in_scene": "0xa20",
+    "source_attack_record": {
+      "offset": "0x62c",
+      "raw_28_bytes": "FF FF 00 FF 00 00 FF FF FF FF FF FF 00 FF 00 00 FF FF FF FF FF FF FF FF 00 00 7F FF",
+      "display_name_flag_interpretation": "미확정. AI 호출이 확인되어도 이름이 화면에 표시된다는 뜻은 아님."
+    },
+    "text": "",
+    "candidate_text": null,
+    "new_coverage": false,
+    "evidence_level": "internal_transition_label_unresolved",
+    "review_status": "held_runtime_name_and_zuru_meaning_unverified",
+    "reason": "고도의 상태 전환용 ID. 원본 AI의 local0x00c0 경유 호출 또는 반격 직접 호출은 확인됨. 화면에 나타나는 기술명인지 미확인이고 ずる의 명명 의도를 직접 확인하지 못했으므로 번역 확정·일반 전투문구 집계에서 제외.",
+    "checks": [
+      "AI 원문 호출과 실제 화면 이름 표시를 구별.",
+      "人間/獣/ずる 내부 상태 라벨의 노출 및 번역 필요성을 사용자가 실기에서 확인."
+    ],
+    "official_reference_rows": []
+  }
+]

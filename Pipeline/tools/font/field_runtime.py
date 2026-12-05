@@ -1,0 +1,302 @@
+import gzip
+import os
+from hashlib import sha256
+from pathlib import Path
+from shutil import which
+from struct import pack, pack_into, unpack_from
+from subprocess import run
+
+from common.disc import data_allocation
+from font import brackets
+from font.cache_probe import read_tiles
+from font.disc_bank import GLYPH_BYTES
+from font.field_names import patch_name_copy
+from font.menu_test import jal
+from font.psx_test import Program, emit_merge_tile
+from font.stage import window_sections
+
+
+FIELD_OVERLAY = "FIELD.BIN"
+OVERLAY_RAM = 0x800A0000
+OVERLAY_SHA256 = "3fdf278c572097a8f122be583d16561fd27d3eeaa30073fe25667064dfb3f1a3"
+FIELD_FILES = 0x30258
+FIELD_COUNT = 787
+MAP_HEADER_RAM = 0x80114FE4
+MAP_TEXTURE_RAM = 0x80128000
+MAP_ID_RAM = 0x800996B0
+FIELD_LOOP_CALL = 0x800A1330
+FIELD_LOOP = 0x800A1668
+LOAD_IMAGE = 0x80043E38
+DRAW_SYNC = 0x80043C10
+SLOTS = tuple(range(0xD1, 0xB3, -1))
+MAGIC = b"KFG3"
+WIDTH_MAGIC = b"KFG4"
+FONT_WIDTH_POINTER = 0x80070628
+FE_WIDTH_START = 1092
+NATIVE_INK = bytes(value | ((value & 0xAA) >> 1) for value in range(256))
+
+
+def glyph_records(field, font, sample):
+    chars, data, widths = font
+    variable_widths = 13 in widths
+    unique = list(dict.fromkeys(sample))
+    available = [slot for slot in SLOTS if bytes((0xFE, slot)) not in field]
+    if len(unique) > len(available):
+        raise ValueError("the field does not have enough unused native glyph slots")
+    indices = {char: index for index, char in enumerate(chars)}
+    codes = {}
+    payload = bytearray((WIDTH_MAGIC if variable_widths else MAGIC) + pack("<I", len(unique)))
+    for char, slot in zip(unique, available):
+        if char not in indices:
+            raise ValueError(f"there is no prepared glyph for U+{ord(char):04X}")
+        index = indices[char]
+        start = index * GLYPH_BYTES
+        advance = widths[index] if variable_widths else 0
+        payload.extend(pack("<BB2x", SLOTS.index(slot), advance))
+        tile = brackets.field_opening_tile(font) if char == brackets.LEFT else data[start:start + GLYPH_BYTES]
+        payload.extend(tile.translate(NATIVE_INK))
+        codes[char] = bytes((0xFE, slot))
+    return codes, payload
+
+
+def glyph_characters(*fonts):
+    candidates = {}
+    for characters, pixels, widths in fonts:
+        for i, character in enumerate(characters):
+            tile = pixels[i * GLYPH_BYTES:(i + 1) * GLYPH_BYTES].translate(NATIVE_INK)
+            forms = (tile,)
+            if character == brackets.LEFT:
+                forms += (brackets.field_opening_tile((characters, pixels, widths)).translate(NATIVE_INK),)
+            for width in (0, widths[i]):
+                for shape in forms:
+                    candidates.setdefault((width, shape), set()).add(character)
+    return {key: next(iter(values)) for key, values in candidates.items() if len(values) == 1}
+
+
+def read_field_glyphs(raw, glyphs):
+    stride = 4 + GLYPH_BYTES
+    for count in range(1, len(SLOTS) + 1):
+        start = len(raw) - 8 - count * stride
+        if start < 0 or start % 4 or raw[start:start + 4] not in (MAGIC, WIDTH_MAGIC):
+            continue
+        if unpack_from("<I", raw, start + 4)[0] != count:
+            continue
+        result = {}
+        for at in range(start + 8, len(raw), stride):
+            index, advance, padding = unpack_from("<BBH", raw, at)
+            if index >= len(SLOTS) or padding:
+                raise ValueError("invalid field glyph record")
+            code = bytes((0xFE, SLOTS[index]))
+            if code in result:
+                raise ValueError("duplicate field glyph slot")
+            result[code] = glyphs.get((advance, bytes(raw[at + 4:at + stride])))
+        return result
+    return {}
+
+
+def width_address(program, register):
+    program.constant(register, FONT_WIDTH_POINTER)
+    program.imm(0x23, register, register, 0)
+    program.emit(0)
+    program.imm(0x09, register, register, FE_WIDTH_START + SLOTS[0])
+
+
+def lifecycle(address, maps, tiles, variable_widths=False):
+    program = Program()
+    registry = [0] * (max(maps) + 1)
+    for index, trailer in maps.items():
+        registry[index] = (trailer - MAP_HEADER_RAM) // 4
+    sp, ra, v0 = 29, 31, 2
+    a0, a1, a2 = 4, 5, 6
+    ptr, target, check, temp, rect = range(8, 13)
+    records, count, active, table, result = range(16, 21)
+    width_cursor = 21
+    frame, tile_buffer = 120 if variable_widths else 112, 16
+    saved = (records, count, active, table, result, ra)
+    if variable_widths:
+        saved += (width_cursor,)
+    program.imm(0x09, sp, sp, -frame)
+    for index, register in enumerate(saved):
+        program.imm(0x2B, register, sp, 88 + index * 4)
+    program.constant(target, MAP_ID_RAM)
+    program.imm(0x25, target, target, 0)
+    program.address(ptr, "registry")
+    program.imm(0x0B, check, target, len(registry))
+    program.branch(check, 0, "run_field")
+    program.shift(0, target, target, 1)
+    program.reg(0x21, ptr, ptr, target)
+    program.imm(0x25, records, ptr, 0)
+    program.emit(0)
+    program.branch(records, 0, "run_field")
+    program.shift(0, records, records, 2)
+    program.constant(ptr, MAP_HEADER_RAM)
+    program.reg(0x21, records, records, ptr)
+    program.imm(0x23, check, records, 0)
+    program.constant(temp, unpack_from("<I", WIDTH_MAGIC if variable_widths else MAGIC)[0])
+    program.branch(check, temp, "run_field", equal=False)
+    program.imm(0x23, count, records, 4)
+    program.imm(0x09, records, records, 8)
+    program.imm(0x0B, check, count, len(SLOTS) + 1)
+    program.branch(check, 0, "run_field")
+    if variable_widths:
+        program.emit(0)
+    program.branch(count, 0, "run_field")
+    program.reg(0x21, active, 0)
+    program.address(table, "native_tiles")
+
+    program.label("upload_next")
+    program.imm(0x24 if variable_widths else 0x23, ptr, records, 0)
+    program.imm(0x09, a0, records, 4)
+    program.imm(0x0B, check, ptr, len(SLOTS))
+    program.branch(check, 0, "run_and_restore")
+    program.imm(0x09, check, 0, 1)
+    program.reg(0x04, check, ptr, check)  # sllv: one bit per uploaded native slot.
+    program.reg(0x25, active, active, check)
+    if variable_widths:
+        width_address(program, temp)
+        program.reg(0x23, temp, temp, ptr)
+        program.imm(0x24, check, records, 1)
+        program.emit(0)
+        program.imm(0x28, check, temp, 0)
+    program.shift(0, rect, ptr, 6)
+    program.shift(0, temp, ptr, 4)
+    program.reg(0x21, rect, rect, temp)
+    program.reg(0x21, rect, rect, table)
+    program.imm(0x09, a1, rect, 8)
+    program.imm(0x09, a2, sp, tile_buffer)
+    # The leaf merge routine uses t0–t4, so keep the rectangle in the outgoing argument area.
+    program.imm(0x2B, rect, sp, 0)
+    program.call("merge_tile")
+    program.imm(0x23, a0, sp, 0)
+    program.imm(0x09, a1, sp, tile_buffer)
+    program.emit(jal(LOAD_IMAGE), 0)
+    program.emit(jal(DRAW_SYNC))
+    program.reg(0x21, a0, 0)
+    program.imm(0x09, records, records, GLYPH_BYTES + 4)
+    program.imm(0x09, count, count, -1)
+    program.branch(count, 0, "upload_next", equal=False)
+
+    program.label("run_and_restore")
+    program.emit(jal(FIELD_LOOP), 0)
+    program.reg(0x21, result, v0)
+    if variable_widths:
+        width_address(program, width_cursor)
+    program.label("restore_next")
+    program.branch(active, 0, "restore_done")
+    program.imm(0x0C, check, active, 1)
+    program.branch(check, 0, "advance_restore")
+    program.reg(0x21, a0, table)
+    if variable_widths:
+        program.imm(0x09, check, 0, 12)
+        program.imm(0x28, check, width_cursor, 0)
+    program.emit(jal(LOAD_IMAGE))
+    program.imm(0x09, a1, table, 8)
+    program.emit(jal(DRAW_SYNC))
+    program.reg(0x21, a0, 0)
+    program.label("advance_restore")
+    program.shift(2, active, active, 1)
+    program.imm(0x09, table, table, 80)
+    if variable_widths:
+        program.imm(0x09, width_cursor, width_cursor, -1)
+    program.branch(0, 0, "restore_next")
+    program.label("restore_done")
+    program.reg(0x21, v0, result)
+    program.branch(0, 0, "return")
+    program.label("run_field")
+    program.emit(jal(FIELD_LOOP), 0)
+    program.label("return")
+    for index, register in enumerate(saved):
+        program.imm(0x23, register, sp, 88 + index * 4)
+    program.imm(0x09, sp, sp, frame)
+    program.reg(0x08, 0, ra)
+    program.emit(0)
+    emit_merge_tile(program)
+    program.data("registry", pack(f"<{len(registry)}H", *registry).ljust((len(registry) * 2 + 3) & ~3, b"\0"))
+    program.data("native_tiles", b"".join(pack("<4h", x, y, 3, 12) + tile
+                                          for x, y, tile in tiles.values()))
+    return program.binary(address)
+
+
+def pack_overlay(raw):
+    programs = Path(os.environ.get("ProgramFiles", r"C:\Program Files"))
+    seven_zip = which("7z") or str(programs / "7-Zip" / "7z.exe")
+    if not Path(seven_zip).is_file():
+        raise ValueError("7-Zip is required to pack the field overlay into its original allocation")
+    result = run([seven_zip, "a", "-tgzip", "-mx=9", "-si", "-so", "-bso0", "-bsp0", "-bse2", "ff7-field.gz"],
+                 input=raw, capture_output=True)
+    stream = result.stdout
+    if result.returncode or stream[:4] != b"\x1F\x8B\x08\x00":
+        raise ValueError("7-Zip could not build the field overlay gzip stream")
+    stream = stream[:4] + bytes(4) + stream[8:]
+    if gzip.decompress(stream) != raw:
+        raise ValueError("compressed field overlay failed verification")
+    return stream
+
+
+def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
+    if sha256(source).hexdigest() != OVERLAY_SHA256:
+        raise ValueError("the field overlay is not the verified Japanese International revision")
+    size, bss = unpack_from("<2I", source)
+    raw = bytearray(gzip.decompress(source[8:]))
+    offset = FIELD_LOOP_CALL - OVERLAY_RAM
+    if len(raw) != size or unpack_from("<II", raw, offset) != (jal(FIELD_LOOP), 0):
+        raise ValueError("the field loop call changed")
+    registry = {}
+    for (lba, file_size), (trailer, revised_size) in maps.items():
+        entry = pack("<II", lba, file_size)
+        indices = [i for i in range(1, FIELD_COUNT) if raw[FIELD_FILES + 24 * i:FIELD_FILES + 24 * i + 8] == entry]
+        if len(indices) != 1:
+            raise ValueError(f"could not identify the native field entry at LBA {lba}")
+        if trailer is not None and (not MAP_HEADER_RAM <= trailer < MAP_TEXTURE_RAM or trailer & 3):
+            raise ValueError(f"invalid field glyph trailer at LBA {lba}")
+        if not file_size <= revised_size <= data_allocation(file_size):
+            raise ValueError(f"the edited field exceeds its CD sectors at LBA {lba}")
+        index = indices[0]
+        pack_into("<I", raw, FIELD_FILES + 24 * index + 4, revised_size)
+        if trailer is not None:
+            registry[index] = trailer
+    address = OVERLAY_RAM + size + bss
+    payload = bytearray()
+    if registry:
+        widths = window_sections(window)[-1]
+        if any(widths[FE_WIDTH_START + slot] != 12 for slot in SLOTS):
+            raise ValueError("the native field glyph widths changed")
+        tiles = read_tiles(window, SLOTS)
+        payload.extend(lifecycle(address, registry, tiles, variable_widths))
+        pack_into("<I", raw, offset, jal(address))
+    if fix_names:
+        payload.extend(patch_name_copy(raw, OVERLAY_RAM, address + len(payload)))
+    if payload:
+        if address & 3 or address + len(payload) > MAP_HEADER_RAM:
+            raise ValueError("the field font overlay overlaps the map data")
+        raw.extend(bytes(bss))
+        raw.extend(payload)
+    compressed = source[:8] + pack_overlay(raw)
+    if len(compressed) > len(source):
+        raise ValueError("the field font overlay exceeds its original allocation")
+    return compressed.ljust(len(source), b"\0")
+
+
+def update_dat_lengths(overlay, changes):
+    raw = bytearray(gzip.decompress(overlay[8:]))
+    if len(raw) < FIELD_FILES + FIELD_COUNT * 24:
+        raise ValueError("the field overlay has no complete DAT file table")
+    changed = False
+    for lba, before, after in changes:
+        entries = [FIELD_FILES + row * 24 for row in range(1, FIELD_COUNT)
+                   if unpack_from("<I", raw, FIELD_FILES + row * 24)[0] == lba]
+        if len(entries) != 1:
+            raise ValueError(f"could not identify the DAT loader entry at LBA {lba}")
+        at = entries[0] + 4
+        previous = unpack_from("<I", raw, at)[0]
+        if not before <= previous <= after <= data_allocation(before):
+            raise ValueError(f"could not safely resize the DAT loader entry at LBA {lba}")
+        if previous != after:
+            pack_into("<I", raw, at, after)
+            changed = True
+    if not changed:
+        return overlay
+    result = overlay[:8] + pack_overlay(raw)
+    if len(result) > len(overlay):
+        raise ValueError("the updated field overlay exceeds its original allocation")
+    return result.ljust(len(overlay), b"\0")

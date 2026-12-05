@@ -1,0 +1,304 @@
+{
+  "published": true,
+  "policy": "Use official UI voice by message function, not one blanket suffix.",
+  "rules": {
+    "confirmation": "~하겠습니까?",
+    "instruction": "~하십시오.",
+    "progress_error": "~중입니다. / ~하지 못했습니다.",
+    "battle_notifications": "Short headings or original-context narration, including ~했다!",
+    "character_speech": "Preserved"
+  },
+  "changed_rows": [
+    {
+      "asset": "ROOT",
+      "japanese": "をあみだした。",
+      "before": " 습득!",
+      "after": " 습득했다!",
+      "bytes": 9,
+      "capacity": 12,
+      "pixels": 60
+    },
+    {
+      "asset": "ROOT",
+      "japanese": "がうまれた。",
+      "before": " 생성!",
+      "after": " 탄생했다!",
+      "bytes": 8,
+      "capacity": 12,
+      "pixels": 60
+    },
+    {
+      "asset": "LIMTMENU.MNU",
+      "japanese": "BREAK LEVELをかえますか?",
+      "before": "BREAK LEVEL을 바꿀까요?",
+      "after": "BREAK LEVEL을 바꿉니까?",
+      "bytes": 25,
+      "capacity": 25,
+      "pixels": 168
+    },
+    {
+      "asset": "SHOPMENU.MNU",
+      "japanese": "なにをかいますか?!",
+      "before": "무엇을 살까요?",
+      "after": "무엇을 구매하겠습니까?",
+      "bytes": 15,
+      "capacity": 20,
+      "pixels": 135
+    },
+    {
+      "asset": "SHOPMENU.MNU",
+      "japanese": "いくつかいますか?!",
+      "before": "몇 개를 살까요?",
+      "after": "몇 개를 구매하겠습니까?",
+      "bytes": 17,
+      "capacity": 20,
+      "pixels": 139
+    },
+    {
+      "asset": "SHOPMENU.MNU",
+      "japanese": "なにをうりますか?!",
+      "before": "무엇을 팔까요?",
+      "after": "무엇을 판매하겠습니까?",
+      "bytes": 15,
+      "capacity": 20,
+      "pixels": 135
+    },
+    {
+      "asset": "SHOPMENU.MNU",
+      "japanese": "いくつうりますか?!",
+      "before": "몇 개를 팔까요?",
+      "after": "몇 개를 판매하겠습니까?",
+      "bytes": 17,
+      "capacity": 20,
+      "pixels": 139
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "これでいいですか?",
+      "before": "이대로 할까요?",
+      "after": "이대로 하겠습니까?",
+      "bytes": 12,
+      "capacity": 34,
+      "pixels": 111
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "ロードしています。カードをぬかないでください。",
+      "before": "불러오는 중입니다. 메모리 카드를 빼지 마세요.",
+      "after": "불러오는 중입니다. 카드를 빼지 마십시오.",
+      "bytes": 28,
+      "capacity": 34,
+      "pixels": 240
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "セーブしています。カードをぬかないでください。",
+      "before": "저장 중입니다. 메모리 카드를 빼지 마세요.",
+      "after": "저장 중입니다. 카드를 빼지 마십시오.",
+      "bytes": 26,
+      "capacity": 34,
+      "pixels": 216
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "セーブできませんでした。",
+      "before": "저장에 실패했습니다.",
+      "after": "저장하지 못했습니다.",
+      "bytes": 14,
+      "capacity": 34,
+      "pixels": 124
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "ほんとうにセーブしますか?",
+      "before": "정말 저장하시겠습니까?",
+      "after": "정말 저장하겠습니까?",
+      "bytes": 13,
+      "capacity": 34,
+      "pixels": 123
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "使えなくなります。ほんとうにセーブしますか?",
+      "before": "사용할 수 있습니다. 저장하시겠습니까?",
+      "after": "사용할 수 있습니다. 저장하겠습니까?",
+      "bytes": 24,
+      "capacity": 34,
+      "pixels": 214
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "フォーマットしますか?",
+      "before": "메모리 카드를 초기화할까요?",
+      "after": "메모리 카드를 초기화하겠습니까?",
+      "bytes": 20,
+      "capacity": 30,
+      "pixels": 187
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "フォーマットできませんでした。",
+      "before": "메모리 카드 초기화 실패.",
+      "after": "메모리 카드를 초기화하지 못했습니다.",
+      "bytes": 24,
+      "capacity": 30,
+      "pixels": 216
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "メモリーカードふりょうです、このカードはつかえません。",
+      "before": "불량 메모리 카드는 쓸 수 없습니다.",
+      "after": "불량 메모리 카드는 사용할 수 없습니다.",
+      "bytes": 26,
+      "capacity": 30,
+      "pixels": 223
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "1ブロックぶんのセーブデータをけしてください。",
+      "before": "저장 데이터 1블록을 삭제해 주세요.",
+      "after": "저장 데이터 1블록을 삭제하십시오.",
+      "bytes": 23,
+      "capacity": 30,
+      "pixels": 199
+    },
+    {
+      "asset": "SAVEMENU.MNU",
+      "japanese": "それでもゲームをはじめますか?",
+      "before": "그래도 게임을 시작할까요?",
+      "after": "그래도 게임을 시작하겠습니까?",
+      "bytes": 20,
+      "capacity": 30,
+      "pixels": 175
+    }
+  ],
+  "official_reference_keys": {
+    "$menu_save_load_0002_0000": "confirmation uses 계속하겠습니까?",
+    "$menu_shop_0003_0000": "purchase confirmation uses 구매하겠습니까?",
+    "$menu_shop_0004_0000": "sale confirmation uses 판매하겠습니까?",
+    "$help_message_0008_0004": "selection instruction uses 선택하십시오.",
+    "$menu_save_load_0005_0000": "progress warning uses 끄지 마십시오.",
+    "$menu_save_load_0005_0004": "same Japanese セーブできませんでした。 uses 저장하지 못했습니다.",
+    "$menu_Colosseum_LimitBreakLearning_Cloud": "limit-learning notification uses 습득했다! narration"
+  },
+  "limit_note": "BREAK LEVEL retains the original English and uses 바꿉니까? within its unchanged 25-byte slot.",
+  "discs": [
+    {
+      "disc": 1,
+      "assets": [
+        "ROOT/SLPS_010.57",
+        "MENU/SAVEMENU.MNU",
+        "MENU/LIMTMENU.MNU",
+        "MENU/SHOPMENU.MNU"
+      ],
+      "kernel_and_non_menu_assets_unchanged": true,
+      "patch_bytes": 4535950
+    },
+    {
+      "disc": 2,
+      "assets": [
+        "ROOT/SLPS_010.58",
+        "MENU/SAVEMENU.MNU",
+        "MENU/LIMTMENU.MNU",
+        "MENU/SHOPMENU.MNU"
+      ],
+      "kernel_and_non_menu_assets_unchanged": true,
+      "patch_bytes": 4338214
+    },
+    {
+      "disc": 3,
+      "assets": [
+        "ROOT/SLPS_010.59",
+        "MENU/SAVEMENU.MNU",
+        "MENU/LIMTMENU.MNU",
+        "MENU/SHOPMENU.MNU"
+      ],
+      "kernel_and_non_menu_assets_unchanged": true,
+      "patch_bytes": 4338214
+    }
+  ],
+  "verification": {
+    "discs": [
+      {
+        "disc": 1,
+        "kernel_lba": 54300,
+        "kernel_bytes": 22364,
+        "resident_address": 2147890948,
+        "resident_bytes": 7308,
+        "cache_slots": 64,
+        "cache_stride": 37,
+        "kernel_sha256": "2ff445caabe136b137f2b2550fbd351cdef00f6e1f2e1f385cb993b325d9c114",
+        "fields_preserved": {
+          "maps": 702,
+          "dummy_or_unparsed": 85,
+          "dialogue_rows": 57169,
+          "logical_sha256": "48565be9fd83e4770792abcef397b1e31e55b1a81f79c030ecf273b2c2244b87"
+        },
+        "field_loader_lengths_checked": 786,
+        "kernel_ui_input_changes": [],
+        "window_sha256": "67441c6f6bea327790aa42487f42a612cd602642f73589c075ebd0223c525f30"
+      },
+      {
+        "disc": 2,
+        "kernel_lba": 54300,
+        "kernel_bytes": 22364,
+        "resident_address": 2147890948,
+        "resident_bytes": 7308,
+        "cache_slots": 64,
+        "cache_stride": 37,
+        "kernel_sha256": "2ff445caabe136b137f2b2550fbd351cdef00f6e1f2e1f385cb993b325d9c114",
+        "fields_preserved": {
+          "maps": 702,
+          "dummy_or_unparsed": 85,
+          "dialogue_rows": 57169,
+          "logical_sha256": "4fbf2c2866125c01dc71d31df27043ed1328b270c9f6e6df83323c685c60d1b1"
+        },
+        "field_loader_lengths_checked": 786,
+        "kernel_ui_input_changes": [],
+        "window_sha256": "67441c6f6bea327790aa42487f42a612cd602642f73589c075ebd0223c525f30"
+      },
+      {
+        "disc": 3,
+        "kernel_lba": 54300,
+        "kernel_bytes": 22364,
+        "resident_address": 2147890948,
+        "resident_bytes": 7308,
+        "cache_slots": 64,
+        "cache_stride": 37,
+        "kernel_sha256": "2ff445caabe136b137f2b2550fbd351cdef00f6e1f2e1f385cb993b325d9c114",
+        "fields_preserved": {
+          "maps": 702,
+          "dummy_or_unparsed": 85,
+          "dialogue_rows": 57169,
+          "logical_sha256": "50539490c230265e24460b61be41602fc05a70ec7d519065c54e7dd05cb4a6bc"
+        },
+        "field_loader_lengths_checked": 786,
+        "kernel_ui_input_changes": [],
+        "window_sha256": "67441c6f6bea327790aa42487f42a612cd602642f73589c075ebd0223c525f30"
+      }
+    ],
+    "resource_sectors": 66,
+    "resource_sha256": "6f3dbbf6505275d484d169c04ab367765bf91e0515eda6deeefcb66c7674f80f",
+    "current_source_sha256": {
+      "font.field_names": "2a105b08f5476001968836b20ee04e6362fc72fb9e35e1b65267ac523c624fa1",
+      "text.menu_catalog": "fb000bcfb2dad95ec9bdfefc31ea2aa9c269f5440e953a0bc598de814eb0f7e3",
+      "text.menu_ui": "9f83321078c11c60872a29fed84682f1fd4a53eb6370eeb08720f767b8d6f67c",
+      "font.name_save": "982d91db21a5bae40a2b58c059a659f58e3281c7cf81bb77f9067b552b3ca897",
+      "font.name_mode": "3b5974330106d132306bc4d4fbf13d2c14a6fb8470bd564fbe261904c4201416",
+      "font.name_render": "21145fd9c81eb473e235999fc9690c648561aaee545d6b5a83db4e13a7408993",
+      "font.name_runtime": "96332b4b612cd368dcddc08249725e28215897614ffbbfb4dc68d9a453eb016d",
+      "text.kernel_ui": "8e8e3dddbd5b9897030062bb66cf2f37ac4cbfc03bfcdaebf74487b3d6290965",
+      "text.kernel": "e0758fb142bb5d1e880cfbece3986ae7f59344944b812a813d8fe5a41df36c6b",
+      "font.name_keyboard_ext": "81c03350d18a11b94862cf6d15dcd54545097e6977b7ecfad65faae1d4ab8593",
+      "font.name_page_cache": "83c0cd6b139eccd60177776deb25c277f1118ad74b99c9d408acefce4447a75d",
+      "font.world_names": "53b251780ef4daeaedfa6cc8b3b5e674275f598b739d735766b00828303503fd",
+      "font.name_build": "d25fd3614fb5da83ccfef9a6b14219e40cfda41682045c698742f3ff2e58678f"
+    },
+    "all_three_resources_equal": true,
+    "small_latin_J_and_existing_fonts_preserved": true,
+    "released_story_translation_preserved": true,
+    "writes": 0
+  },
+  "elapsed_seconds": 130.8,
+  "reference_note": "Confirmation/progress/failure/instruction examples come from Remake Resident_TxtRes. Battle narration is adapted by context; it is not claimed as an identical original-Japanese match."
+}

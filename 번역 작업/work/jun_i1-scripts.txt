@@ -1,0 +1,90 @@
+02a8: mpnam 00
+02aa: vwoft 00 80 00 00 00 00
+02b1: ret
+02b2: ret
+02b3: ret
+02b4: if2 20 00 00 96 01 00 07
+02bc: reqew 04 c3
+02bf: reqsw 07 c3
+02c2: ret
+02c3: ret
+02c4: ret
+02c5: ret
+02c6: ret
+02c7: ret
+02c8: ret
+02c9: ret
+02ca: ret
+02cb: ret
+02cc: ret
+02cd: char 00
+02cf: pc 00
+02d1: ret
+02d2: ret
+02d3: ret
+02d4: ret
+02d5: tlkon 01
+02d7: solid 01
+02d9: visi 00
+02db: ret
+02dc: char 01
+02de: pc 02
+02e0: ret
+02e1: ret
+02e2: ret
+02e3: ret
+02e4: char 02
+02e6: pc 08
+02e8: ret
+02e9: ret
+02ea: ret
+02eb: ret
+02ec: char 03
+02ee: if2 20 00 00 96 01 00 0b
+02f6: cc 07
+02f8: tlkon 00
+02fa: solid 00
+02fc: visi 01
+02fe: skip 07
+0300: tlkon 01
+0302: solid 01
+0304: visi 00
+0306: ret
+0307: ret
+0308: ret
+0309: ret
+030a: ret
+030b: char 04
+030d: xyzi 00 00 fe ff 60 00 00 00 19 00
+0318: talkR 00 c8
+031b: dir 00 00
+031e: ret
+031f: ret
+0320: uc 01
+0322: menu 01
+0324: vwoft 00 b4 00 1e 00 02
+032b: ptura 00 0a 02
+032f: if2 20 00 00 f0 03 04 1d
+0337: anim! 02 01
+033a: wsize 00 08 00 08 00 ee 00 39 00
+0344: mes 00 03
+0347: wait 04 00
+034a: menu 00 08 37
+034e: wait 01 00
+0351: skip 35
+0353: if2 20 00 00 96 01 00 13
+035b: anime 03 01
+035e: wsize 00 08 00 08 00 71 00 29 00
+0368: mes 00 01
+036b: skip 11
+036d: anime 03 01
+0370: wsize 00 08 00 08 00 85 00 19 00
+037a: mes 00 02
+037d: wait 04 00
+0380: menu 00 08 14
+0384: wait 01 00
+0387: vwoft 00 80 00 1e 00 02
+038e: uc 00
+0390: menu 00
+0392: ret
+0393: ret

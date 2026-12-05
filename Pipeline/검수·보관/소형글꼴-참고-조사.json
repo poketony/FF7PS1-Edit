@@ -1,0 +1,817 @@
+{
+  "reference_files": [
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\graphics\\fonts\\font0_korean.png",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\font0_korean.png",
+      "bytes": 26827,
+      "sha256": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\graphics\\fonts\\font0_korean.latfont",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\font0_korean.latfont",
+      "bytes": 166912,
+      "sha256": "a9853ac337b61f38beb8d4211311be3125723e31a998526dd0dc1ae7d7ee0660"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\charmap.txt",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\charmap.txt",
+      "bytes": 56806,
+      "sha256": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\tools\\gbagfx\\font.c",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\font.c",
+      "bytes": 9453,
+      "sha256": "99a82b2bb9aa624b306468c42e51b51dfcacf2aec9a01e7b5a89713fbb51f558"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\gflib\\text.c",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\text.c",
+      "bytes": 67673,
+      "sha256": "d2efbe789080dfe7ad228183e913bca8de06ff0943c4d5375b1e6ea07410f54a"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\src\\korean_table.c",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\korean_table.c",
+      "bytes": 131411,
+      "sha256": "34b1207f03b29eb07be10edb209f7f34ee7f3c98b93bd24cdad6ae7520482050"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\graphics_file_rules.mk",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\graphics_file_rules.mk",
+      "bytes": 24459,
+      "sha256": "14464c6b798bf9c0190662b8776a841817890ed3120babd6827439f8d464c3c0"
+    },
+    {
+      "source": "C:\\Users\\JO\\pokeemerald-kr\\data\\fonts.s",
+      "copy": "C:\\Users\\JO\\Desktop\\FF7PS1-Edit\\Pipeline\\원본자료\\소형글꼴-참고\\fonts.s",
+      "bytes": 2440,
+      "sha256": "85b0de9001fb208167ed531809e3c2540d2cf4aa60d73f2a1f12fd506c552824"
+    }
+  ],
+  "reference_file_count": 8,
+  "reference_total_bytes": 485981,
+  "source_preservation": {
+    "font_directory_files": 52,
+    "font_directory_bytes": 1379416,
+    "font_directory_manifest": [
+      {
+        "path": "graphics\\fonts\\down_arrow.4bpp",
+        "bytes": 192,
+        "sha256": "4970882b681968c9502593a26462327ee5db9d7ca025ce3793ca75aab5944e6e"
+      },
+      {
+        "path": "graphics\\fonts\\down_arrow.png",
+        "bytes": 156,
+        "sha256": "7f1e557e4dce2cadbab8740eb0bc60e43630472f7ad73ba06bc64e7397f49f1b"
+      },
+      {
+        "path": "graphics\\fonts\\down_arrow_RS.4bpp",
+        "bytes": 192,
+        "sha256": "a7bdb74203da81518f80f1a8c0d8d92d1820950bcf2ab4a77238bb175f0eceb2"
+      },
+      {
+        "path": "graphics\\fonts\\down_arrow_RS.png",
+        "bytes": 156,
+        "sha256": "ad391e85b90af52cd7ba0d9e81ba7933a2932d5a0a701fa2569442b3d68ec5d2"
+      },
+      {
+        "path": "graphics\\fonts\\font0.hwjpnfont",
+        "bytes": 16384,
+        "sha256": "f44e06cfff7a44daf50adef4f2b0aedb0126f78e30e78c33002ce23918e4b02a"
+      },
+      {
+        "path": "graphics\\fonts\\font0.latfont",
+        "bytes": 32768,
+        "sha256": "3d1493d9d22fcd1e9b85299af88ea98980107018ec36bcc04b73bc927f8fa820"
+      },
+      {
+        "path": "graphics\\fonts\\font0_japanese.png",
+        "bytes": 3099,
+        "sha256": "5c78dd5a3a66e35af302ed130791ffc06108d7aea44c2f96f674e78adfd398e9"
+      },
+      {
+        "path": "graphics\\fonts\\font0_korean.latfont",
+        "bytes": 166912,
+        "sha256": "a9853ac337b61f38beb8d4211311be3125723e31a998526dd0dc1ae7d7ee0660"
+      },
+      {
+        "path": "graphics\\fonts\\font0_korean.png",
+        "bytes": 26827,
+        "sha256": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f"
+      },
+      {
+        "path": "graphics\\fonts\\font0_latin.png",
+        "bytes": 3115,
+        "sha256": "98a042076d6761862db6356068ff502b8e1965283bd68a48182aa3fd3c82f62a"
+      },
+      {
+        "path": "graphics\\fonts\\font0_latin_widths.inc",
+        "bytes": 2240,
+        "sha256": "470833fcda2d0510b411ba377aa2bac2183152fc151df07b55b84bfc276d5e1f"
+      },
+      {
+        "path": "graphics\\fonts\\font1.hwjpnfont",
+        "bytes": 16384,
+        "sha256": "1888185a1f78d0c87028dc45b3f94477c9c41ac9babac737b32bea4e7f56d4f2"
+      },
+      {
+        "path": "graphics\\fonts\\font1.latfont",
+        "bytes": 32768,
+        "sha256": "9df725adb5e41ab40cde0bddc88e00f5014157aad2d8030662b934ad155f287d"
+      },
+      {
+        "path": "graphics\\fonts\\font1_japanese.png",
+        "bytes": 3493,
+        "sha256": "4beacd1f6f41f092e25f7723c6c3f488d2c66d27dcd429bd51b4d02e50a381b8"
+      },
+      {
+        "path": "graphics\\fonts\\font1_korean.latfont",
+        "bytes": 166912,
+        "sha256": "2339784a6a525212c9c9afd6cfe76498f8961a7dbf2fbb057beceb55927809a7"
+      },
+      {
+        "path": "graphics\\fonts\\font1_korean.png",
+        "bytes": 41405,
+        "sha256": "e849a10de3a55e1a84f57c465f149b46669732b21b0e3995bcd775188492332f"
+      },
+      {
+        "path": "graphics\\fonts\\font1_latin.png",
+        "bytes": 3543,
+        "sha256": "53450bb6bc813c0fca71a5ccf2945a422515f8785e70f251a1dc26e7ac310076"
+      },
+      {
+        "path": "graphics\\fonts\\font1_latin_widths.inc",
+        "bytes": 2240,
+        "sha256": "466781b42f68caa47577c8fecfa769cfe5692e681f729933d9f80f8b52607aac"
+      },
+      {
+        "path": "graphics\\fonts\\font2.fwjpnfont",
+        "bytes": 32768,
+        "sha256": "84dd7a77f2804d3b1483f6a9a8c1545be4c276947ffb81c5efe9f58a0a0fb3c5"
+      },
+      {
+        "path": "graphics\\fonts\\font2.latfont",
+        "bytes": 32768,
+        "sha256": "d3de13b611cdc84929a2eb1057ecc662e2cc065a78634c498e098991c9d9ad26"
+      },
+      {
+        "path": "graphics\\fonts\\font2_japanese.png",
+        "bytes": 4532,
+        "sha256": "c6ffc2ba828f7e1322fabea15a4b00b05dcbe15d41c89f37f7a97a72c0f4d703"
+      },
+      {
+        "path": "graphics\\fonts\\font2_japanese_widths.inc",
+        "bytes": 2240,
+        "sha256": "6e8b49b714cb2ae12aa007b490706ef0176345ff351af5609bfb8cbcd8c58623"
+      },
+      {
+        "path": "graphics\\fonts\\font2_korean.latfont",
+        "bytes": 166912,
+        "sha256": "7fc1cab820268cddd7c4326116c1705ee4e80cea71ebd14299948ba03c694354"
+      },
+      {
+        "path": "graphics\\fonts\\font2_korean.png",
+        "bytes": 39034,
+        "sha256": "0045f9ce413c15d366dd7537f356c827c36a27472f7f1a135fef79dc5ddfeafd"
+      },
+      {
+        "path": "graphics\\fonts\\font2_latin.png",
+        "bytes": 3475,
+        "sha256": "79bd61b0fbc8fbb0111c3f135e154c64604408b85c093e232446a4fa5b26d459"
+      },
+      {
+        "path": "graphics\\fonts\\font2_latin_widths.inc",
+        "bytes": 2240,
+        "sha256": "46a83ae08e0e5d5cf7bae5acb0eb29a55d0d2332341bba2d1f786ac42696bb30"
+      },
+      {
+        "path": "graphics\\fonts\\font6.fwjpnfont",
+        "bytes": 4096,
+        "sha256": "16e93bd6006234edaef42b114a723fdebd4903b0edf0ffe0d32a01ba35cc8368"
+      },
+      {
+        "path": "graphics\\fonts\\font6_braille.png",
+        "bytes": 220,
+        "sha256": "339ac5d816dc294cdf2068dfae0442b282a8cb13f44de19f1dd244d02bdad2cc"
+      },
+      {
+        "path": "graphics\\fonts\\font7.latfont",
+        "bytes": 32768,
+        "sha256": "3e1f45e425ebd58e870840e468bd4af5ef427b8dfa928dccf4909a83d39b41a9"
+      },
+      {
+        "path": "graphics\\fonts\\font7_korean.latfont",
+        "bytes": 166912,
+        "sha256": "37ed59e270758549cd8dc322684805967fb2c5f2f4ee2cb06c21602df0c265ef"
+      },
+      {
+        "path": "graphics\\fonts\\font7_korean.png",
+        "bytes": 36720,
+        "sha256": "660c463e566ab251184c0c81b8a5f382b146b4065388a19745059e075a987197"
+      },
+      {
+        "path": "graphics\\fonts\\font7_latin.png",
+        "bytes": 3449,
+        "sha256": "181959298e491571de0b584a42fda2458a2764ccd4ddfc06cca14131b51f2bd7"
+      },
+      {
+        "path": "graphics\\fonts\\font7_latin_widths.inc",
+        "bytes": 2240,
+        "sha256": "eaef94dc34226fdc4406f073b6491b8adc2cfd7051d5e0be6459e6f99670ed7f"
+      },
+      {
+        "path": "graphics\\fonts\\font8.latfont",
+        "bytes": 32768,
+        "sha256": "fec295e5dc794a6cc9c5b642e78c7019fb0becf44e90e9b096c9e39fab36076c"
+      },
+      {
+        "path": "graphics\\fonts\\font8_korean.latfont",
+        "bytes": 166912,
+        "sha256": "156f64b755c3d4ef43dc7c6cea38d4d69efa69e256570c98999803df5f6be0b2"
+      },
+      {
+        "path": "graphics\\fonts\\font8_korean.png",
+        "bytes": 31751,
+        "sha256": "071bd636676d3b010ca53a54127d6ea6ac2ff2a168bf3c2d7dd26d58055261b5"
+      },
+      {
+        "path": "graphics\\fonts\\font8_latin.png",
+        "bytes": 3114,
+        "sha256": "5659136672174267739d6d4f64fb89f5929bc658d5034bf9db896f63638c6c12"
+      },
+      {
+        "path": "graphics\\fonts\\font8_latin_widths.inc",
+        "bytes": 2240,
+        "sha256": "fbad1fcda7e4edaad47324d42e0c54f7d379f430bb7310cc5a1631d754306ea7"
+      },
+      {
+        "path": "graphics\\fonts\\font9.hwjpnfont",
+        "bytes": 8192,
+        "sha256": "1eee8d238a9f9f63d4eeae2bcbf674a7fbf925622a5cb8076b2e5f030f739ce4"
+      },
+      {
+        "path": "graphics\\fonts\\font9_japanese.png",
+        "bytes": 2327,
+        "sha256": "2b21433774dbf46e2d3bbbeec7ebf8eff977094cd48b78ae7f5c958092bb8b48"
+      },
+      {
+        "path": "graphics\\fonts\\keypad_icons.4bpp",
+        "bytes": 2048,
+        "sha256": "2f40b6ea6cb7a73a18ce8c4b33b85a33c74dcf2393505b55333207a846473024"
+      },
+      {
+        "path": "graphics\\fonts\\keypad_icons.png",
+        "bytes": 297,
+        "sha256": "b51943316f38051ae7a30ce9711da5dfc62c65bdc320b5528dd1d6084562d2d4"
+      },
+      {
+        "path": "graphics\\fonts\\unused_frlg_blanked_down_arrow.4bpp",
+        "bytes": 1024,
+        "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      },
+      {
+        "path": "graphics\\fonts\\unused_frlg_blanked_down_arrow.png",
+        "bytes": 135,
+        "sha256": "07c20211b06a602011e97e3c1516e964adffc58a14831488384f96fcf41fa4c6"
+      },
+      {
+        "path": "graphics\\fonts\\unused_frlg_down_arrow.4bpp",
+        "bytes": 256,
+        "sha256": "7404ff346785897bcfb3a1e7fe50bdb1c2ed18532225c42ae7f283683e752f44"
+      },
+      {
+        "path": "graphics\\fonts\\unused_frlg_down_arrow.png",
+        "bytes": 189,
+        "sha256": "41a0f9193b061ac72ef7eba07b01615f218d83398b65a031873ecd708b0c3794"
+      },
+      {
+        "path": "graphics\\fonts\\unused_frlg_female.fwjpnfont",
+        "bytes": 32768,
+        "sha256": "838798419ab5380d628a9f85ad567ba8190e2d5f7d9329520d545393f46caddb"
+      },
+      {
+        "path": "graphics\\fonts\\unused_frlg_male.fwjpnfont",
+        "bytes": 32768,
+        "sha256": "974d64545e135a1ca9f5dfd0b1ff2533ce1895ecebde34ed640be4a519db7407"
+      },
+      {
+        "path": "graphics\\fonts\\unused_japanese_frlg_female_font.png",
+        "bytes": 4507,
+        "sha256": "c5772fb334315e00f13200f9908b1e8adb2381791c876013122774d60bd7b5cf"
+      },
+      {
+        "path": "graphics\\fonts\\unused_japanese_frlg_female_font_widths.inc",
+        "bytes": 2240,
+        "sha256": "12dbd6074e9df2e4b2dba8425227b345517d387a37c3a0486d6d7f72e76ff17a"
+      },
+      {
+        "path": "graphics\\fonts\\unused_japanese_frlg_male_font.png",
+        "bytes": 4480,
+        "sha256": "79833a303adea94fea71490ceab946e9d9a3a62c0076767864dc58f8c27040a9"
+      },
+      {
+        "path": "graphics\\fonts\\unused_japanese_frlg_male_font_widths.inc",
+        "bytes": 2240,
+        "sha256": "8d28231e7c7ced0dc6e142efa2e2d09a281d797c20fc191c69aefda5617f59d8"
+      }
+    ],
+    "unchanged_from_investigation_start": true,
+    "original_repo_tools_executed": false,
+    "source_files_modified": false
+  },
+  "chosen_font": "font0_korean.png",
+  "dimensions": [
+    256,
+    2608
+  ],
+  "cell": [
+    16,
+    16
+  ],
+  "columns": 16,
+  "crop": [
+    0,
+    4,
+    8,
+    8
+  ],
+  "palette_conversion": {
+    "0": "transparent",
+    "1": "FF7 ink 1",
+    "2": "FF7 shadow 15",
+    "3": "box/background, transparent"
+  },
+  "character_order": {
+    "charmap_hangul": 2350,
+    "ks_x_1001_missing": [],
+    "code_formula": "0x3700 + ((KS_ordinal // 239) << 8) + KS_ordinal % 239 + 1",
+    "index_formula": "((lead << 8) | trail) - 0x3700",
+    "cell_formula": "x=(index%16)*16; y=(index//16)*16; crop=(x,y+4,x+8,y+12)",
+    "unicode_table_checked": 2350,
+    "gap_reason": "each bank uses low bytes01..EF; low00 andF0..FF are not sequential Hangul slots"
+  },
+  "png_latfont_exact_roundtrip": true,
+  "latfont_bytes": 166912,
+  "glyph_order": "cell row,16 columns,subtiles TL/TR/BL/BR,8 rows each; each2bpp row stores right4 pixels byte thenleft4 MSB-first",
+  "coverage": {
+    "all2350_nonblank": true,
+    "foreground_outside_crop": [],
+    "shadow_outside_crop": [
+      "쫠"
+    ],
+    "shadow_note": "쫠 has six shadow-only pixels at cell y12;8px crop keeps all foreground but clips that last shadow row"
+  },
+  "comparison": {
+    "original_reference_labels": 156,
+    "original_same_unicode_exact_match": 102,
+    "original_same_unicode_exact_rate": 0.6538461538461539,
+    "corrected_unique_unicode": 157,
+    "native_physical_instances": 158,
+    "corrected_same_unicode_physical_matches": 115,
+    "corrected_same_unicode_unique_matches": 114,
+    "unmatched_physical": [
+      {
+        "physical_tile": "3E",
+        "reading": "메",
+        "reference_index": 865,
+        "bitmap_sha256": "c69fabfb629395ec4c3dcabf00c9f8f56c4343a65a8478974b52e37ec9cfc85f"
+      },
+      {
+        "physical_tile": "41",
+        "reading": "클",
+        "reference_index": 2122,
+        "bitmap_sha256": "7fda2b66435cfce0ec894c98b1965ebe94aa6666866e7f4da4b03aad90439b89"
+      },
+      {
+        "physical_tile": "45",
+        "reading": "렛",
+        "reference_index": 723,
+        "bitmap_sha256": "62e324e1deab3161a95dd1aca4777df0a25a1d0e8bd1642bb7724115552a81e2"
+      },
+      {
+        "physical_tile": "46",
+        "reading": "헤",
+        "reference_index": 2391,
+        "bitmap_sha256": "ef906949571b3daeedf4543477b53eac6f7538eeae981f213c1fae713b41192c"
+      },
+      {
+        "physical_tile": "48",
+        "reading": "파",
+        "reference_index": 2240,
+        "bitmap_sha256": "b39b1ce4988d3dbb282747383f77e036abf16c0e4d1647425340376bd1ec22ff"
+      },
+      {
+        "physical_tile": "50",
+        "reading": "빈",
+        "reference_index": 1091,
+        "bitmap_sha256": "cd2a52bd1f3bf72f91c64ea2e56203defcc27dfe37c329d7ddfe40ad13ad13f1"
+      },
+      {
+        "physical_tile": "51",
+        "reading": "센",
+        "reference_index": 1226,
+        "bitmap_sha256": "7726e278fac1745dc55231bbe07a3e7ce82cae3129a8c05b0369c4caae8e793b"
+      },
+      {
+        "physical_tile": "52",
+        "reading": "케",
+        "reference_index": 2057,
+        "bitmap_sha256": "0f237839d886b50ebf2a6e9fc6af81d13bc37b54bc856914b93f1678a62a3c07"
+      },
+      {
+        "physical_tile": "56",
+        "reading": "제",
+        "reference_index": 1706,
+        "bitmap_sha256": "0bfdf55b36f3b56f124f0d1ffb17d77a52852ffc7852f688ceeb2d69b3a0eb32"
+      },
+      {
+        "physical_tile": "6B",
+        "reading": "세",
+        "reference_index": 1224,
+        "bitmap_sha256": "e051e05ad53408a4d49ea1f405fcd86eabc4bd166fbc78d818a57d9e49685ed6"
+      },
+      {
+        "physical_tile": "6E",
+        "reading": "에",
+        "reference_index": 1496,
+        "bitmap_sha256": "700952256c489e8151cd5b58570fe14609626395cc4cdb733f0c8846036835a8"
+      },
+      {
+        "physical_tile": "6F",
+        "reading": "내",
+        "reference_index": 326,
+        "bitmap_sha256": "0f6d20717271f0223352955ae34922536e673781ad29cbffc5cf32e98843b907"
+      },
+      {
+        "physical_tile": "76",
+        "reading": "피",
+        "reference_index": 2354,
+        "bitmap_sha256": "cddd0563392706dce860df0623172d168fe12d07abb6e4fcb8aacd21fb88dc07"
+      },
+      {
+        "physical_tile": "77",
+        "reading": "법",
+        "reference_index": 990,
+        "bitmap_sha256": "39272cf2c8ca07efc3e7b6df1de8f7f481daf83487fd7dda4625bc4743fda209"
+      },
+      {
+        "physical_tile": "86",
+        "reading": "흉",
+        "reference_index": 2477,
+        "bitmap_sha256": "85a4b4717a36c3eb03e949c41257fd2080af9f84fe057468c9a7d61214435ac2"
+      },
+      {
+        "physical_tile": "89",
+        "reading": "분",
+        "reference_index": 1056,
+        "bitmap_sha256": "d8b389e839f58bbeb2aa43e0be91328b9c794edc03900a9ed3f3cf4a99b28e1a"
+      },
+      {
+        "physical_tile": "92",
+        "reading": "음",
+        "reference_index": 1635,
+        "bitmap_sha256": "2b634741727ea620ee641ad66d6639474f902d96c37cc86390f3f909972260f7"
+      },
+      {
+        "physical_tile": "9C",
+        "reading": "쪽",
+        "reference_index": 1853,
+        "bitmap_sha256": "34b37bcddb8c2a781ccd8f8f04eb32a65075a3050e55ab420b9d85515bd3599a"
+      },
+      {
+        "physical_tile": "A2",
+        "reading": "출",
+        "reference_index": 1971,
+        "bitmap_sha256": "0da6581cd270e38c67acdd8981ca0a8851700182cde79611bf1e8f13e683696c"
+      },
+      {
+        "physical_tile": "A4",
+        "reading": "벨",
+        "reference_index": 998,
+        "bitmap_sha256": "694fbf8b6cec6cb6bd4d203d8f10d5f0a9fe2608db7f8ba1132e3cf5ecbd7617"
+      },
+      {
+        "physical_tile": "AD",
+        "reading": "투",
+        "reference_index": 2195,
+        "bitmap_sha256": "63ea5836b5f6a261da00fe533f9e96d063c53f605fde51a247f4f2db5162a644"
+      },
+      {
+        "physical_tile": "B9",
+        "reading": "탈",
+        "reference_index": 2137,
+        "bitmap_sha256": "3c2b9dd9050d3e4464a0c229da8bdf13ef7d0487974311d86ebf75237046f812"
+      },
+      {
+        "physical_tile": "BC",
+        "reading": "변",
+        "reference_index": 1006,
+        "bitmap_sha256": "a6842b0ff341ad043aecc6daedaaec14c9b407557539292dd9c2456898fa20b7"
+      },
+      {
+        "physical_tile": "BD",
+        "reading": "체",
+        "reference_index": 1933,
+        "bitmap_sha256": "afeb25ed6eb5b65d017fd3049bd3f3b5df3205b77d6beb6a80a24ed13c553609"
+      },
+      {
+        "physical_tile": "C1",
+        "reading": "혼",
+        "reference_index": 2414,
+        "bitmap_sha256": "9e8079dee10e3c6e31d06e3915d13042913be26d24e226030702bf7991ff49e0"
+      },
+      {
+        "physical_tile": "C2",
+        "reading": "란",
+        "reference_index": 683,
+        "bitmap_sha256": "ac5f8bbd58ce4d79af2286581a6a28ba3822d8ce6c9aad3c2044af5c282ff9b1"
+      },
+      {
+        "physical_tile": "C6",
+        "reading": "톱",
+        "reference_index": 2183,
+        "bitmap_sha256": "22c54b9ee3f9c2334cbb28039ba322debf757cf413cbaf808653212c594207b7"
+      },
+      {
+        "physical_tile": "C8",
+        "reading": "흑",
+        "reference_index": 2479,
+        "bitmap_sha256": "dec4a91097723438cd3f998c71e643b9ea9c286907550b7c701ba4a76213cd9b"
+      },
+      {
+        "physical_tile": "CC",
+        "reading": "종",
+        "reference_index": 1730,
+        "bitmap_sha256": "41be964f525a88dd970f4e6f35cc56d2e25b303959f63e13bcb5842e441f5e27"
+      },
+      {
+        "physical_tile": "D6",
+        "reading": "해",
+        "reference_index": 2371,
+        "bitmap_sha256": "13321c61ec5139a78c6ea709723f4657ecbcb8f7acc3add2d3655f060279bbc0"
+      },
+      {
+        "physical_tile": "D7",
+        "reading": "훔",
+        "reference_index": 2450,
+        "bitmap_sha256": "a0a35c53a68f7e9e0a4250aff6b0585065c46b96d8269357751e7dd6af80dfa2"
+      },
+      {
+        "physical_tile": "D8",
+        "reading": "베",
+        "reference_index": 994,
+        "bitmap_sha256": "dc30fd160beeda87c76a9ce02e65b8b44828eab778c8a6524467b930be2b41ad"
+      },
+      {
+        "physical_tile": "D9",
+        "reading": "템",
+        "reference_index": 2169,
+        "bitmap_sha256": "4ed130934ef3b054cd81e6dd48f04fc223ef36de6eb04272ac6da9d8a6606df2"
+      },
+      {
+        "physical_tile": "DA",
+        "reading": "누",
+        "reference_index": 402,
+        "bitmap_sha256": "3c62a193b18e81890d5fda6adcb47808d757663b098d7f3d036a0dc55cb0065e"
+      },
+      {
+        "physical_tile": "DB",
+        "reading": "환",
+        "reference_index": 2424,
+        "bitmap_sha256": "59a46057d2ec4be4c30c86693f08b8fc445ad3db7d43ad7363403030d5ce552d"
+      },
+      {
+        "physical_tile": "DC",
+        "reading": "레",
+        "reference_index": 717,
+        "bitmap_sha256": "7ed997fc4a3ea6aaafc4c23587084dc4c8d8481772978cd6b679ce994445fee4"
+      },
+      {
+        "physical_tile": "DF",
+        "reading": "효",
+        "reference_index": 2440,
+        "bitmap_sha256": "77c1e680b4f23a15215cf41d439b819a15e11058bcc938240651e194df48fa4e"
+      },
+      {
+        "physical_tile": "E0",
+        "reading": "력",
+        "reference_index": 726,
+        "bitmap_sha256": "616601f2dc08bfd820ec333d6fda9137baf803aaf5d1e7f6c6d87e4db9278748"
+      },
+      {
+        "physical_tile": "E2",
+        "reading": "흡",
+        "reference_index": 2486,
+        "bitmap_sha256": "5015b22e6115f97ad6051e9fa67611f04d18dd161ef1764a26269e1cc9c7db55"
+      },
+      {
+        "physical_tile": "E7",
+        "reading": "개",
+        "reference_index": 19,
+        "bitmap_sha256": "91c1155db26fa746c395ed8ef83ad1c965f45e644f86ede968a4eb69a3c1f34a"
+      },
+      {
+        "physical_tile": "EE",
+        "reading": "중",
+        "reference_index": 1763,
+        "bitmap_sha256": "1667987e5469c6b9fc75cae9d41faee7f25beacba7516c542f7b242aca9ea72c"
+      },
+      {
+        "physical_tile": "F5",
+        "reading": "량",
+        "reference_index": 706,
+        "bitmap_sha256": "2c4884fabe63a8c3ba3fce0279909684db6622989202a8cef49d7e9734b7befb"
+      },
+      {
+        "physical_tile": "FD",
+        "reading": "매",
+        "reference_index": 840,
+        "bitmap_sha256": "98d1c62505c3540338f9d83f485d2cd70d4ec7a19887e48184be5619e8b74d23"
+      }
+    ],
+    "other_unicode_exact_matches_after_correction": [],
+    "manual_reading_corrections": [
+      {
+        "physical_tile": "4C",
+        "previous_manual_reading": "두",
+        "reading": "독",
+        "reference_index": 526,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "7C",
+        "previous_manual_reading": "뉴",
+        "reading": "류",
+        "reference_index": 798,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "7D",
+        "previous_manual_reading": "흘",
+        "reading": "플",
+        "reference_index": 2350,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "94",
+        "previous_manual_reading": "원",
+        "reading": "윈",
+        "reference_index": 1615,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "96",
+        "previous_manual_reading": "단",
+        "reading": "난",
+        "reference_index": 312,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "9F",
+        "previous_manual_reading": "작",
+        "reading": "자",
+        "reference_index": 1664,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "B1",
+        "previous_manual_reading": "못",
+        "reading": "필",
+        "reference_index": 2357,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "DE",
+        "previous_manual_reading": "둠",
+        "reading": "동",
+        "reference_index": 535,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "E5",
+        "previous_manual_reading": "림",
+        "reading": "짐",
+        "reference_index": 1809,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "F7",
+        "previous_manual_reading": "업",
+        "reading": "인",
+        "reference_index": 1652,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "F9",
+        "previous_manual_reading": "츄",
+        "reading": "후",
+        "reference_index": 2445,
+        "all_64_pixels_equal": true
+      },
+      {
+        "physical_tile": "FB",
+        "previous_manual_reading": "썩",
+        "reading": "액",
+        "reference_index": 1456,
+        "all_64_pixels_equal": true
+      }
+    ],
+    "limit": "Remaining bitmaps are not exact matches at this crop; do not replace existing FF7 glyphs or infer their labels from this font alone.",
+    "manual_context_reading_corrections": {
+      "41": {
+        "previous_manual_reading": "글",
+        "reading": "클",
+        "source": "NAMEMENU.MNU default Cloud; the name is also used by the original 8px save preview",
+        "source_offset": 36404,
+        "source_bytes": "41A86802",
+        "source_text": "클라우드",
+        "pixel_evidence": "upper consonant has an extra horizontal stroke (ㅋ), above ㅡ and final ㄹ"
+      },
+      "E2": {
+        "previous_manual_reading": "휴",
+        "reading": "흡",
+        "source": "STATMENU.MNU absorption; MGICMENU.MNU MP/HP absorption use the same E2 BB",
+        "source_offset": 5800,
+        "source_bytes": "E2BB",
+        "source_text": "흡수",
+        "pixel_evidence": "complete foreground differs by one pixel from reference 흡; Japanese 吸収 disambiguates the equally close 숍"
+      },
+      "E7": {
+        "previous_manual_reading": "기",
+        "reading": "개",
+        "source": "SHOPMENU.MNU learned count (おぼえたかず)",
+        "source_offset": 24660,
+        "source_bytes": "718C933FE7BB3F3F3FD43537",
+        "source_text": "기억한 개수   /24",
+        "pixel_evidence": "complete foreground differs by one pixel from reference 개, versus 17 pixels from 기"
+      }
+    },
+    "total_manual_reading_corrections": 15
+  },
+  "alternatives": [
+    {
+      "file": "graphics/fonts/font1_korean.png",
+      "exact_native_characters": 0
+    },
+    {
+      "file": "graphics/fonts/font2_korean.png",
+      "exact_native_characters": 0
+    },
+    {
+      "file": "graphics/fonts/font7_korean.png",
+      "best_crop": [
+        0,
+        3,
+        8,
+        8
+      ],
+      "exact_native_characters": 1
+    },
+    {
+      "file": "graphics/fonts/font8_korean.png",
+      "exact_native_characters": 0
+    },
+    {
+      "file": "graphics-modern/fonts/font0_korean.png",
+      "best_crop": [
+        0,
+        4,
+        8,
+        8
+      ],
+      "exact_native_characters": 17
+    },
+    {
+      "file": "graphics-modern/fonts/font7_korean.png",
+      "exact_native_characters": 0
+    }
+  ],
+  "implementation_status": "reference and codebook audit only; no font expansion, runtime patch, ROM or user translation changes",
+  "remaining43_crosscheck": {
+    "fonts_examined": 7,
+    "full_foreground_required": true,
+    "partial_glyph_crops_rejected": true,
+    "additional_exact_shape": {
+      "89": {
+        "reading": "분",
+        "font": "graphics-modern/fonts/font0_korean.png",
+        "crop": [
+          0,
+          4,
+          8,
+          8
+        ],
+        "comparison": "normalized full foreground, shadow differs"
+      }
+    },
+    "new_confirmed_reading_corrections": 3,
+    "retained_checked_readings": {
+      "45": "렛: original Barret default A7 05 66",
+      "46": "헤: one foreground pixel from reference 헤; actual ㅎ/ㅔ strokes",
+      "51": "센: original Vincent default10 11 66; one foreground pixel from reference 센"
+    },
+    "limit": "Nearest shapes alone were not treated as proof. Other manual readings remain unchanged."
+  },
+  "codebook_source_sha256": "9f86393d241a18032f2d60c934e5074c6b0cf9f41bed923b8605b8a9d35ff0c4"
+}

@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "url": "https://ff7-mods.github.io/ff7-flat-wiki/FF7/Field/Encounter",
+      "publisher": "ff7-mods/Final Fantasy Inside Wiki 형식 연구",
+      "used_for": "48바이트 조우영역의 두24바이트 표, enabled/rate, 10entry+2바이트패딩, 상위6확률/하위10진형 해석. 실제 입력 증거는 원본 필드 바이트.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://ff7-mods.github.io/ff7-flat-wiki/FF7/Field/Script/Opcodes/71_BTLON",
+      "publisher": "ff7-mods 형식 연구",
+      "used_for": "BTLON의 0=조우 켜기/1=끄기 구별. 양수 조우표 설정과 실제 활성 시점/경로를 구별.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://ff7-mods.github.io/ff7-flat-wiki/FF7/Field/Script/Opcodes/4B_BTLTB",
+      "publisher": "ff7-mods 형식 연구",
+      "used_for": "두 조우표의 선택 구별. 이번30맵의 기본0 외 명시 선택 여부는 원시 명령을 보존.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://ff7-mods.github.io/ff7-flat-wiki/FF7/Battle/Battle_Scenes",
+      "publisher": "ff7-mods 형식 연구",
+      "used_for": "진형 엔트리의 초기 visible/targetable/main AI 플래그와 적 공격표·조종/버서크 표·AI구조 해석의 참고. 일본판 일반설명에는16바이트 예외도 있으므로 이번 International 원본/파이프라인의 실제32바이트 레코드를 우선.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://ff7-mods.github.io/ff7-flat-wiki/FF7/Battle/Battle_Scenes/Battle_Script",
+      "publisher": "ff7-mods 형식 연구",
+      "used_for": "0x70 조건 점프·0x90 변수 저장·0x92 행동·0x93 출력의 스택 의미. 단순 AI0x92 존재를 이름 표시로 해석하지 않음.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://ff7-mods.github.io/ff7-flat-wiki/FF7/Battle/Battle_Scenes/Battle_AI_Addresses",
+      "publisher": "ff7-mods 형식 연구",
+      "used_for": "AI0x2080 동료 마스크·0x4120 개체ID·로컬 변수초기0의 형식 참고. 원시 비교 상수339~352와 이번 진형 부재는 원본으로 대조.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://www.jp.square-enix.com/ccffvii_reunion/",
+      "publisher": "SQUARE ENIX",
+      "used_for": "CC 리유니온 공식 공개 페이지를 조사했으나 이번 未確認 전투명의 한국어 화면/대조표 직접 근거를 확보하지 못함. 해당 게임에 이름이 없다는 뜻은 아님.",
+      "runtime_or_official_Korean_evidence": false
+    },
+    {
+      "url": "https://guide.ff14.co.kr/lodestone/db/item/4f2276446bd",
+      "publisher": "FF14 한국 공식 가이드",
+      "used_for": "다른 FF에서 커얼이라는 종족 표기를 확인. 같은 VII 원작 개체의 직접 한국어 근거가 아니므로 クアール→쿠알의 잠정안을 덮어쓰지 않음.",
+      "adopted_as_FF7_name": false
+    },
+    {
+      "url": "https://guide.ff14.co.kr/job/warrior/2?type=E",
+      "publisher": "FF14 한국 공식 가이드",
+      "used_for": "격진이 한국 공식 기술명 구성 어휘로 쓰임은 확인되나 원초의 격진은 다른 기술. 이번 激震의 공식 전체명으로 취급하지 않음.",
+      "adopted_as_same_FF7_skill": false
+    }
+  ],
+  "official_primary_Korean_names_from_local_CSV_only": true,
+  "CC_same_monster_Korean_game_UI_not_obtained": true,
+  "fan_names_and_video_titles_not_used_as_official_confirmation": true,
+  "normalization_as_sole_match_proof": false
+}

@@ -1,0 +1,211 @@
+0268: music 00
+026a: bmusc 01
+026c: lstmp 06 00
+026f: ret
+0270: if 30 57 07 02 64
+0276: randm 05 02
+0279: uc 01
+027b: menu 01
+027d: prqew 00 43
+0280: reqew 04 43
+0283: wsizw 01 5c 00 32 00 78 00 19 00
+028d: mes 01 01
+0290: wsizw 02 b4 00 46 00 73 00 29 00
+029a: set 30 57 00
+029e: ask 05 02 02 00 01 03
+02a5: if 50 03 00 00 04
+02ab: prqew 00 44
+02ae: reqew 04 44
+02b1: if 50 03 00 00 1f
+02b7: if2 20 00 00 cf 01 04 0d
+02bf: mjump 10 00 00 00 00 00 00 00 00
+02c9: skip 0b
+02cb: mjump de 01 00 00 00 00 00 00 00
+02d5: uc 00
+02d7: menu 00
+02d9: ret
+02da: ret
+02db: char 00
+02dd: pc 00
+02df: ret
+02e0: ret
+02e1: ret
+02e2: xyzi 00 00 5f 0d fb 02 00 00 cb 00
+02ed: dir 00 c0
+02f0: ret
+02f1: dfanm 02 01
+02f4: jump 00 00 fe 0b d0 03 04 00 0f 00
+02ff: tlkon 01
+0301: solid 01
+0303: visi 00
+0305: ret
+0306: char 01
+0308: pc 02
+030a: ret
+030b: ret
+030c: ret
+030d: xyzi 00 00 5f 0d fb 02 00 00 cb 00
+0318: dir 00 c0
+031b: ret
+031c: dfanm 02 01
+031f: jump 00 00 fe 0b d0 03 04 00 0f 00
+032a: tlkon 01
+032c: solid 01
+032e: visi 00
+0330: ret
+0331: char 02
+0333: pc 08
+0335: ret
+0336: ret
+0337: ret
+0338: xyzi 00 00 5f 0d fb 02 00 00 cb 00
+0343: dir 00 c0
+0346: ret
+0347: dfanm 02 01
+034a: jump 00 00 fe 0b d0 03 04 00 0f 00
+0355: tlkon 01
+0357: solid 01
+0359: visi 00
+035b: ret
+035c: char 03
+035e: xyzi 00 00 ff 0b 9f 1d 09 00 5c 00
+0369: tlkon 01
+036b: solid 01
+036d: visi 00
+036f: ret
+0370: ret
+0371: ret
+0372: tlkon 00
+0374: solid 00
+0376: visi 01
+0378: slidR 00 01
+037b: solid 01
+037d: msped 00 00 0e
+0381: se 00 b6 00 3f
+0386: dfanm 01 01
+0389: fmove 00 ff 0b 32 03
+038f: dfanm 00 01
+0392: se 00 00 00 3f
+0397: ret
+0398: se 00 b6 00 3f
+039d: dfanm 01 01
+03a0: fmove 00 ff 0b 2f f9
+03a6: se 00 00 00 3f
+03ab: if 50 03 01 00 07
+03b1: tlkon 01
+03b3: solid 01
+03b5: visi 00
+03b7: ret
+03b8: ret
+03b9: randm 05 0c
+03bc: pxyzi 66 66 00 04 06 08 0a
+03c4: if2 60 0a 00 7a 01 02 2c
+03cc: if2 60 0a 00 97 01 03 24
+03d4: uc 01
+03d6: menu 01
+03d8: if 50 0c dc 02 0d
+03de: mjump e2 01 12 09 b8 fd e7 00 40
+03e8: skip 0e
+03ea: inc 03 57
+03ed: mjump e1 01 c5 06 75 09 0f 00 40
+03f7: if2 60 0a 00 00 00 00 24
+03ff: uc 01
+0401: menu 01
+0403: if 50 0c dc 02 0d
+0409: mjump e2 01 12 09 b8 fd e7 00 40
+0413: skip 0e
+0415: inc 03 57
+0418: mjump e1 01 c5 06 75 09 0f 00 40
+0422: if2 60 0a 00 65 00 04 2c
+042a: if2 60 0a 00 68 00 05 24
+0432: uc 01
+0434: menu 01
+0436: if 50 0c dc 02 0d
+043c: mjump e2 01 12 09 b8 fd e7 00 40
+0446: skip 0e
+0448: inc 03 57
+044b: mjump e1 01 c5 06 75 09 0f 00 40
+0455: if2 60 0a 00 8b 00 00 24
+045d: uc 01
+045f: menu 01
+0461: if 50 0c 24 03 0d
+0467: mjump e2 01 5c 0c 3c fc da 00 80
+0471: skip 0e
+0473: inc 03 57
+0476: mjump e1 01 7e 0c da fc 3f 01 80
+0480: if2 60 0a 00 8c 00 00 24
+0488: uc 01
+048a: menu 01
+048c: if 50 0c 24 03 0d
+0492: mjump e2 01 5c 0c 3c fc da 00 80
+049c: skip 0e
+049e: inc 03 57
+04a1: mjump e1 01 7e 0c da fc 3f 01 80
+04ab: if2 60 0a 00 69 00 04 2c
+04b3: if2 60 0a 00 78 00 05 24
+04bb: uc 01
+04bd: menu 01
+04bf: if 50 0c 24 03 0d
+04c5: mjump e2 01 5c 0c 3c fc da 00 80
+04cf: skip 0e
+04d1: inc 03 57
+04d4: mjump e1 01 7e 0c da fc 3f 01 80
+04de: if2 60 0a 00 1c 00 04 2c
+04e6: if2 60 0a 00 1d 00 05 24
+04ee: uc 01
+04f0: menu 01
+04f2: if 50 0c 0f 03 0d
+04f8: mjump e2 01 5c 0c 3c fc da 00 80
+0502: skip 0e
+0504: inc 03 57
+0507: mjump e1 01 7e 0c da fc 3f 01 80
+0511: if2 60 0a 00 24 00 04 1a
+0519: if2 60 0a 00 3d 00 05 12
+0521: uc 01
+0523: menu 01
+0525: inc 03 57
+0528: mjump e1 01 64 12 75 09 db 00 c0
+0532: if2 60 0a 00 22 00 00 12
+053a: uc 01
+053c: menu 01
+053e: inc 03 57
+0541: mjump e1 01 64 12 75 09 db 00 c0
+054b: lback 92 01
+054e: ret
+054f: line 3d 0f fb fa 28 00 68 09 03 fb 28 00
+055c: ret
+055d: ret
+055e: ret
+055f: uc 01
+0561: menu 01
+0563: mjump e1 01 82 0c c2 14 95 00 00
+056d: ret
+056e: ret
+056f: bgclr 00 01
+0572: ret
+0573: bgoff 00 01 07
+0577: bgon 00 01 00
+057b: wait 03 00
+057e: bgoff 00 01 00
+0582: bgon 00 01 01
+0586: wait 03 00
+0589: bgoff 00 01 01
+058d: bgon 00 01 02
+0591: wait 03 00
+0594: bgoff 00 01 02
+0598: bgon 00 01 03
+059c: wait 03 00
+059f: bgoff 00 01 03
+05a3: bgon 00 01 04
+05a7: wait 03 00
+05aa: bgoff 00 01 04
+05ae: bgon 00 01 05
+05b2: wait 03 00
+05b5: bgoff 00 01 05
+05b9: bgon 00 01 06
+05bd: wait 03 00
+05c0: bgoff 00 01 06
+05c4: bgon 00 01 07
+05c8: wait 02 00
+05cb: back 58
+05cd: ret

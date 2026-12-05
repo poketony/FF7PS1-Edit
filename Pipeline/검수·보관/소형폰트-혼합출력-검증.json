@@ -1,0 +1,364 @@
+{
+  "created_utc": "2026-12-03T17:42:06.503353+00:00",
+  "status": "passed",
+  "priority": "이 보고서는 현재 소스의 혼합 출력 회귀를 검증합니다. 이전 메뉴-용어-통일-검증.json의 8px/12px 호출·GIL·레벨·GPU 상태 관련 결론보다 이 보고서가 우선합니다.",
+  "scope": "소스와 실제 PS1 SDK를 Unicorn CPU에서 검증. 사용자 플레이나 candidate 출고 파일 검증을 대신하지 않습니다.",
+  "source_sha256": {
+    "font/name_runtime.py": "0ab61e831a928928e696147a6c75b0997d5a958b66966d63d8f9dd7ca3d2d607",
+    "font/name_render.py": "f6d2ce828cc955d81bafff58d8d288b7f60ad6e7f85c74254ab1744a7d337371",
+    "font/name_render_test.py": "c3797f7011b94c29fcc55934dac9eda2c50b23547de6f4a99f3311cb5a89ad12",
+    "font/menu_page_test.py": "3de8819468bbd4b1e381e3e3e18b5641163515af1d2ea01e441f921ff4609d10",
+    "font/name_save.py": "0c64fc01d3be58046b859175219673cd1c75a640dc5d6cf8a6b10cff7ba209f6",
+    "font/name_keyboard_ext.py": "199539feaae5f88d89e04c7770b764de9aa7831cdbbadf919043b7138e4d40fa",
+    "font/name_build.py": "4f52266035f01cab288645d711c70c8249913ab72a6f2036e99afbbfb1158aa6",
+    "font/small_latin.py": "039d4f154501dc3aac23c37eb4bd5aec5d34baeb8b761ee92666ad0640df281f",
+    "text/menu_catalog.py": "018c793d910bfc3f9e4bd75da8b0db104a91cefa893267931fceca4d57884401",
+    "text/menu_catalog_test.py": "1e34ee25ea0a0a0df204558a87cf25d3d1ad082740fcecc96b95b5a88e77734c",
+    "text/kernel_ui.py": "5a1dda11f18eddbcec30e72bc1667cd9b273be268817765e4c43a70d7085e0f9",
+    "text/kernel_ui_test.py": "8a069ed2e1499a420f633c3196675caec2ae7cd0373f03c0cabfdf52e060ab24"
+  },
+  "cause": "원래8px 문자열 함수와 새12px 문자열 함수의 ABI는 같지만,12px 함수가 E1 TPage를 큐에 넣어 역순 OT에서 앞서 큐잉한8px 영문·숫자·게이지의 atlas/ABR 상태를 바꿨습니다.",
+  "fixes": [
+    "원래8px였던 것으로 검증한 정적 호출에 1F/3F/7F별 원 SDK DrawMode 보호 래퍼를 연결했습니다. CPU에서 복원 패킷을 먼저 넣고12px를 호출하므로 GPU에서는12px 뒤에 원 mode가 복구됩니다.",
+    "KERNEL43/44와 Save 레벨은 원8px codec과 소비자를 유지합니다. 레DC/벨A4/다79/음92/공백3F/까5D/지9B/:D5를 명시해 decode용 blank alias44가 선택되지 않게 했습니다.",
+    "ROOT는10자리 uint32 금액 보존을 위해 원래 작은 길 표기를 유지합니다. 창 resize와 숫자 좌표 변경은 없습니다. SHOP/EQIP의 GIL·GIL UP은 원래 작은 영문 폰트를 사용합니다.",
+    "EQIP225C와 SHOP0828은 원KERNEL 이름·영문 GIL UP을8px로, 확인된 정적 한국어 효과 라벨만 보호12px로 분기합니다.",
+    "Save 이름 미리보기는7F 보호 호출을 사용하고, 이름자판 작은 페이지 표시 뒤에는 원 SDK7F mode를 큐잉해 큰 글꼴 격자로부터 보호합니다."
+  ],
+  "catalogue": {
+    "gpu_page_regressions": {
+      "native_sdk_reverse_ot_cases": 24,
+      "wrapper_pool_boundary_cases": 12,
+      "root_exp_and_limit_gauge_fragment": "passed",
+      "root_uint32_currency_cases": 6,
+      "title_new_game_and_continue": "passed",
+      "save_name_level_and_digits": "passed",
+      "name_keyboard_indicator_after_large_grid": "passed",
+      "canonical_level_codes": [
+        "dca4",
+        "79923fdca45d9bd5"
+      ],
+      "restored_pages": [
+        "1F",
+        "3F",
+        "7F"
+      ],
+      "gameplay_tested": false
+    },
+    "bonus_layout": {
+      "rows": [
+        {
+          "asset": "SHOPMENU.MNU",
+          "label": "MAXHP   %UP",
+          "encoded_bytes": 12,
+          "numeric_x": 60,
+          "numeric_right": 81,
+          "prefix_ink_right": 58,
+          "suffix_ink_left": 83,
+          "cases": 7
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "label": "MAXMP   %UP",
+          "encoded_bytes": 12,
+          "numeric_x": 60,
+          "numeric_right": 81,
+          "prefix_ink_right": 58,
+          "suffix_ink_left": 83,
+          "cases": 7
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "label": "민첩 %UP",
+          "encoded_bytes": 15,
+          "numeric_x": 44,
+          "numeric_right": 65,
+          "prefix_ink_right": 40,
+          "suffix_ink_left": 66,
+          "cases": 7
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "label": "마력 %UP",
+          "encoded_bytes": 14,
+          "numeric_x": 44,
+          "numeric_right": 65,
+          "prefix_ink_right": 40,
+          "suffix_ink_left": 66,
+          "cases": 7
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "label": "운 %UP",
+          "encoded_bytes": 14,
+          "numeric_x": 36,
+          "numeric_right": 57,
+          "prefix_ink_right": 29,
+          "suffix_ink_left": 58,
+          "cases": 7
+        },
+        {
+          "asset": "SHOPMENU.MNU",
+          "label": "감싸기 %UP",
+          "encoded_bytes": 16,
+          "numeric_x": 56,
+          "numeric_right": 77,
+          "prefix_ink_right": 52,
+          "suffix_ink_left": 78,
+          "cases": 7
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "label": "MAXHP   %UP",
+          "encoded_bytes": 12,
+          "numeric_x": 60,
+          "numeric_right": 81,
+          "prefix_ink_right": 58,
+          "suffix_ink_left": 83,
+          "cases": 7
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "label": "MAXMP   %UP",
+          "encoded_bytes": 12,
+          "numeric_x": 60,
+          "numeric_right": 81,
+          "prefix_ink_right": 58,
+          "suffix_ink_left": 83,
+          "cases": 7
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "label": "민첩 %UP",
+          "encoded_bytes": 15,
+          "numeric_x": 44,
+          "numeric_right": 65,
+          "prefix_ink_right": 40,
+          "suffix_ink_left": 66,
+          "cases": 7
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "label": "마력 %UP",
+          "encoded_bytes": 14,
+          "numeric_x": 44,
+          "numeric_right": 65,
+          "prefix_ink_right": 40,
+          "suffix_ink_left": 66,
+          "cases": 7
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "label": "운 %UP",
+          "encoded_bytes": 14,
+          "numeric_x": 36,
+          "numeric_right": 57,
+          "prefix_ink_right": 29,
+          "suffix_ink_left": 58,
+          "cases": 7
+        },
+        {
+          "asset": "EQIPMENU.MNU",
+          "label": "감싸기 %UP",
+          "encoded_bytes": 16,
+          "numeric_x": 56,
+          "numeric_right": 77,
+          "prefix_ink_right": 52,
+          "suffix_ink_left": 78,
+          "cases": 7
+        }
+      ],
+      "real_sdk_fragment_cases": 84,
+      "three_7px_digits_and_percent_suffix": "no overlap"
+    },
+    "static_catalogue": [
+      {
+        "disc": 1,
+        "assets": 13,
+        "slots": 312
+      },
+      {
+        "disc": 2,
+        "assets": 13,
+        "slots": 312
+      },
+      {
+        "disc": 3,
+        "assets": 13,
+        "slots": 312
+      }
+    ],
+    "official_reference_keys": 30,
+    "mixed_renderer": {
+      "bytes": 68,
+      "native_packet_comparisons": 2578,
+      "small_stat_slots_excluded": [
+        2149418276,
+        2149418292,
+        2149418308,
+        2149418324,
+        2149418340
+      ],
+      "arguments_callee_registers_and_stack": "preserved",
+      "native_sdk_helpers": true
+    },
+    "legacy_32_plus_extras": "passed",
+    "source_english_and_edit_views": "protected",
+    "slot_bytes_pixels_and_line_spacing": "passed",
+    "human_files_written": false,
+    "roms_or_ppfs_written": false,
+    "gameplay_tested": false
+  },
+  "renderer": {
+    "renderer_bytes": 2124,
+    "entries": {
+      "measure": 2147893636,
+      "menu": 2147893704,
+      "dialog": 2147893880,
+      "find": 2147894308,
+      "draw": 2147894516,
+      "packet_room": 2147894892,
+      "large_1f": 2147895452,
+      "large_3f": 2147895460,
+      "large_7f": 2147895468,
+      "equipment_mixed": 2147895692
+    },
+    "scratch_vram_words": [
+      832,
+      388,
+      3,
+      12
+    ],
+    "primitive_buffer_bytes": 12288,
+    "chocobo_primitive_buffer_bytes": 4096,
+    "save_primitive_buffer_bytes": 20480,
+    "game_state_address": 2148121520,
+    "disc_reads": false,
+    "normal_path_comparisons": {
+      "measure_single": 256,
+      "menu_single": 256,
+      "dialog_single": 256,
+      "native_two_byte": 1134
+    },
+    "rare_samples": [
+      "뺨",
+      "힝"
+    ],
+    "rare_bitmap_and_full_tile_restore": "passed",
+    "primitive_bound_accept": 4,
+    "primitive_bound_reject": 5,
+    "cell_limits_and_wrap": "passed",
+    "native_sdk_packet_helpers": true,
+    "chocobo_4KB_boundary_checks": 18,
+    "save_20KB_boundary_checks": 14,
+    "full_six_byte_battle_and_chocobo_render_roundtrip": "passed",
+    "three_disc_anchors_and_idempotence": "passed",
+    "equipment_mixed_boundary_and_ABI_checks": 22,
+    "gameplay_tested": false
+  },
+  "kernel_ui": {
+    "added_rows": 0,
+    "keys": [],
+    "discs": [
+      {
+        "disc": 1,
+        "source_bytes": 20312,
+        "ui_rows_changed": [],
+        "raw_block_lengths_preserved": true,
+        "kernel_sha256": "62ba3c7369f4041b144138d2bd33589f24a60f28e2f109296ffcf78cf928ad15"
+      },
+      {
+        "disc": 2,
+        "source_bytes": 20312,
+        "ui_rows_changed": [],
+        "raw_block_lengths_preserved": true,
+        "kernel_sha256": "62ba3c7369f4041b144138d2bd33589f24a60f28e2f109296ffcf78cf928ad15"
+      },
+      {
+        "disc": 3,
+        "source_bytes": 20312,
+        "ui_rows_changed": [],
+        "raw_block_lengths_preserved": true,
+        "kernel_sha256": "62ba3c7369f4041b144138d2bd33589f24a60f28e2f109296ffcf78cf928ad15"
+      }
+    ],
+    "native_getter_cases": 31,
+    "native_dynamic_draw_cases": 4,
+    "source_editor_and_latin_guards": "passed",
+    "concurrent_edit_guard": "passed",
+    "existing_user_rows_preserved": true,
+    "original_english_AP20_untouched": true
+  },
+  "published_window_canonical_small_tiles": [
+    {
+      "disc": 1,
+      "canonical_codes": [
+        "DC",
+        "A4",
+        "79",
+        "92",
+        "3F",
+        "5D",
+        "9B",
+        "D5",
+        "5C"
+      ],
+      "published_window_tiles_equal_original_korean": true,
+      "space_3F_transparent": true,
+      "tile_sha256": "59dd1da295ae2042b1bd1c86cdfc26250c0fb151976b262260d46c89c00f9e92"
+    },
+    {
+      "disc": 2,
+      "canonical_codes": [
+        "DC",
+        "A4",
+        "79",
+        "92",
+        "3F",
+        "5D",
+        "9B",
+        "D5",
+        "5C"
+      ],
+      "published_window_tiles_equal_original_korean": true,
+      "space_3F_transparent": true,
+      "tile_sha256": "59dd1da295ae2042b1bd1c86cdfc26250c0fb151976b262260d46c89c00f9e92"
+    },
+    {
+      "disc": 3,
+      "canonical_codes": [
+        "DC",
+        "A4",
+        "79",
+        "92",
+        "3F",
+        "5D",
+        "9B",
+        "D5",
+        "5C"
+      ],
+      "published_window_tiles_equal_original_korean": true,
+      "space_3F_transparent": true,
+      "tile_sha256": "59dd1da295ae2042b1bd1c86cdfc26250c0fb151976b262260d46c89c00f9e92"
+    }
+  ],
+  "call_abi_audit": {
+    "current_converted_static_calls": 95,
+    "original_target": "80027300",
+    "a2": "pointer to FF-terminated string, not a gauge width or numeric count",
+    "source_guards": "All current static conversion sites require the stock call to equal 80027300 before allowing a prior native12 or protected wrapper."
+  },
+  "limitations": [
+    "DuckStation 직접 플레이는 실행하지 않았습니다.",
+    "세 디스크의 현재 소스 일치·대사/글꼴 보존·출고 대조는 소형폰트-재빌드-검증.json에 별도로 기록했다.",
+    "전역8px decode codebook의 모든 문자 재인코딩은 허용하지 않습니다. 이번8px 복원은 실제 원문과 글리프가 확인된 제한된 라벨에 한정됩니다."
+  ],
+  "writes": {
+    "this_report_only": true,
+    "human_menu_values": false,
+    "roms_or_ppfs": false,
+    "device": false,
+    "github": false
+  },
+  "published_build_report": "소형폰트-재빌드-검증.json"
+}

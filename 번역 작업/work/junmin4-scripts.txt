@@ -1,0 +1,182 @@
+0380: bgon 00 01 00
+0384: ret
+0385: ret
+0386: bgoff 00 01 00
+038a: bgon 00 01 01
+038e: ret
+038f: bgoff 00 01 01
+0393: bgon 00 01 00
+0397: ret
+0398: mpnam 00
+039a: akao 00 00 00 2a 40 00 00 00 00 00 00 00 00
+03a8: ret
+03a9: ret
+03aa: ret
+03ab: if2 20 00 00 96 01 00 07
+03b3: reqew 05 c3
+03b6: reqsw 08 c3
+03b9: ret
+03ba: ret
+03bb: ret
+03bc: line 7f 00 1f 00 00 00 ce 00 21 00 00 00
+03c9: ret
+03ca: ret
+03cb: ret
+03cc: linon 00
+03ce: akao 00 00 00 28 40 f5 00 00 00 00 00 00 00
+03dc: reqew 00 41
+03df: ret
+03e0: ret
+03e1: ret
+03e2: ret
+03e3: ret
+03e4: char 00
+03e6: pc 00
+03e8: ret
+03e9: ret
+03ea: ret
+03eb: ret
+03ec: tlkon 01
+03ee: solid 01
+03f0: visi 00
+03f2: ret
+03f3: char 01
+03f5: pc 02
+03f7: ret
+03f8: ret
+03f9: ret
+03fa: ret
+03fb: char 02
+03fd: pc 08
+03ff: ret
+0400: ret
+0401: ret
+0402: ret
+0403: char 03
+0405: if2 20 00 00 96 01 00 0b
+040d: cc 08
+040f: tlkon 00
+0411: solid 00
+0413: visi 01
+0415: skip 07
+0417: tlkon 01
+0419: solid 01
+041b: visi 00
+041d: ret
+041e: ret
+041f: ret
+0420: ret
+0421: ret
+0422: char 04
+0424: tlkon 01
+0426: solid 01
+0428: visi 00
+042a: talkR 00 c8
+042d: ret
+042e: xyzi 00 00 da ff 4f 01 22 00 21 00
+0439: ofstd 00 00 00 00 00 00 00 d0 ff 00 00
+0445: dir 00 00
+0448: tlkon 00
+044a: solid 00
+044c: visi 01
+044e: canm! 00 00 00 01
+0453: wait 1e 00
+0456: canm! 00 00 0e 01
+045b: wait 1e 00
+045e: canm! 00 0f 1d 01
+0463: wait 1e 00
+0466: asped 00 08 00
+046a: canm! 01 00 0e 01
+046f: wait 3c 00
+0472: canm! 01 0f 1d 01
+0477: asped 00 10 00
+047b: wait 3c 00
+047e: back 30
+0480: ret
+0481: uc 01
+0483: menu 01
+0485: jump 00 00 da ff 4f 01 21 00 02 00
+0490: if2 20 00 00 f0 03 04 10
+0498: wsize 03 08 00 08 00 f2 00 29 00
+04a2: mes 03 04
+04a5: skip 3e
+04a7: if2 20 00 00 96 01 00 29
+04af: if 50 11 01 00 10
+04b5: wsize 03 08 00 08 00 9d 00 29 00
+04bf: mes 03 02
+04c2: skip 12
+04c4: wsize 03 08 00 08 00 a8 00 29 00
+04ce: mes 03 01
+04d1: set 50 11 01
+04d5: skip 0e
+04d7: wsize 03 08 00 08 00 cf 00 29 00
+04e1: mes 03 03
+04e4: uc 00
+04e6: menu 00
+04e8: ret
+04e9: ret
+04ea: char 05
+04ec: tlkon 01
+04ee: solid 01
+04f0: visi 00
+04f2: talkR 00 c8
+04f5: if2 20 00 00 f0 03 04 09
+04fd: tlkon 00
+04ff: solid 00
+0501: visi 01
+0503: skip 07
+0505: tlkon 01
+0507: solid 01
+0509: visi 00
+050b: ret
+050c: xyzi 00 00 af 00 47 01 22 00 1e 00
+0517: ofstd 00 00 00 00 00 00 00 d0 ff 00 00
+0523: dir 00 00
+0526: asped 00 20 00
+052a: canm! 00 00 00 01
+052f: canm! 00 00 0e 01
+0534: canm! 00 0f 1d 01
+0539: canm! 01 00 0e 01
+053e: canm! 01 0f 1d 01
+0543: back 19
+0545: ret
+0546: uc 01
+0548: menu 01
+054a: akao 00 00 00 28 40 cc 00 00 00 00 00 00 00
+0558: jump 00 00 af 00 47 01 1e 00 04 00
+0563: wsize 03 08 00 08 00 e3 00 29 00
+056d: mes 03 05
+0570: uc 00
+0572: menu 00
+0574: ret
+0575: ret
+0576: char 06
+0578: if f0 76 05 09 09
+057e: tlkon 01
+0580: solid 01
+0582: visi 00
+0584: skip 15
+0586: xyzi 00 00 22 ff bd ff 00 00 17 00
+0591: dir 00 20
+0594: tlkon 00
+0596: solid 00
+0598: visi 01
+059a: ret
+059b: kawai 05 0d 00 00
+05a0: wait 01 00
+05a3: kawai 04 0d 01
+05a7: ret
+05a8: uc 01
+05aa: menu 01
+05ac: akao 00 00 00 28 40 68 01 00 00 00 00 00 00
+05ba: stitm 00 4b 00 01
+05bf: biton f0 76 05
+05c3: wsizw 02 3b 00 0a 00 b9 00 19 00
+05cd: mes 02 06
+05d0: tlkon 01
+05d2: solid 01
+05d4: visi 00
+05d6: uc 00
+05d8: menu 00
+05da: ret
+05db: ret

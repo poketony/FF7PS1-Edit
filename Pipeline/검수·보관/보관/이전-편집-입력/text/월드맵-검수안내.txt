@@ -1,0 +1,34 @@
+PS1 월드맵 문구 검수
+
+  python run.py review-world --out Work/World-Review-next
+
+world-lines.jsonl에는 WORLD/WORLD.BIN의 문구 62개가 들어 있다.
+일본판과 한글판의 문구, 원시 코드, 번호를 함께 표시한다.
+0~19번에는 메뉴에 표시되는 지역명이 있다. 20번 이후에는 월드맵의
+대사, 선택지, 조작 안내가 있다. 이벤트를 호출하는 파일과 창 크기도
+함께 기록한다. 직접 호출이 확인된 문구와 지역명의 편집 초안은
+world-edits.json에서 볼 수 있다.
+
+교정한 문구를 text에 넣으면 빌드에서 일본판과 기존 한글판 코드를
+먼저 대조한다. 원래 라틴 문자가 있는 문구를 보호하고, 인물명 변수와
+글자색, 페이지 넘김, 버튼 그림의 순서를 검사한다. 선택지를 편집할
+때는 줄 수를 유지해야 게임이 같은 줄을 선택지로 사용한다.
+
+빌드는 원래 한글판 글꼴의 실제 글자 폭으로 각 줄을 잰다. 문구가
+기존 창보다 크면 WORLD의 EV와 TXZ에 기록된 창 크기를 조정하고,
+호출 번호와 위치를 다시 대조한다. 이번 변경에는 폭 134픽셀을
+175픽셀로 늘린 시드 대사창이 있다. 이벤트에 창 크기 명령이 없는
+경우에는 일본판에서 확인한 기본 창 크기를 사용한다.
+
+world-approved.json에는 지역명 15개, 대사와 조작 안내 33개를
+검수해 반영했다. 차량 고장 때 누락된 티파 대사도 복원했다.
+
+  python run.py build --reviewed-dialogue --default-names --kernel-edits text/kernel-approved.json --field-edits text/field-kalm-nibelheim.json --scene-edits text/scene-approved.json --world-edits text/world-approved.json --graphics-edits graphics/DiscPrompts/edits.json --graphics-edits graphics/Condor/edits.json --out Work/World-Map-next
+
+이 구성을 사용한 실행판은 Work/World-Map에 있다.
+
+형식 참고
+
+https://github.com/cebix/ff7tools/blob/master/ff7/data.py#L739
+https://github.com/cebix/ff7tools/blob/master/ff7/world.py
+https://github.com/Xeeynamo/ff7-decomp/blob/33ce78c94021b2e1705785347da58a2ca30ba705/src/world/world.c#L6141

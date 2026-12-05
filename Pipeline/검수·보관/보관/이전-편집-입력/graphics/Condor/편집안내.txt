@@ -1,0 +1,31 @@
+콘도르 포트 PNG 편집
+
+condor-help-kr.png는 조작 안내이며 크기는 320×220이다.
+condor-reports-kr.png는 전투 보고 문구 세 줄이며 크기는 256×256이다.
+두 파일이 빌드 입력이다. Reference의 PNG는 일본판 비교용이다.
+일본판과 한글패치판에서 원래 문구와 그림이 일치하는 위치를 확인했다.
+
+이미지 크기는 그대로 둔다. 원래 팔레트를 유지한 인덱스 PNG와
+RGB·RGBA PNG를 사용할 수 있다. RGB·RGBA 색은 원래 TIM의 가장
+가까운 색으로 변환된다. 투명한 부분이 있는 전투 보고 PNG는
+인덱스 또는 RGBA로 저장한다. 투명도를 바꿀 때는 완전 투명이나
+완전 불투명으로 지정한다.
+
+edits.json의 regions는 각 PNG에서 수정할 수 있는 사각형이다.
+값은 왼쪽 위를 기준으로 [x, y, 너비, 높이] 순이다. 안내 화면에
+있는 버튼 그림, R1·R2·L1·L2와 or 표기는 범위 밖에 있다.
+전투 보고 PNG의 문구는 기존 줄 높이에 맞춰 같은 자리에 넣는다.
+
+PNG를 수정한 뒤 Pipeline의 그래픽-반영.cmd를 실행하면 콘도르 포트와
+디스크 교환 화면이 함께 반영된다. 콘도르 포트만 적용할 때는 Pipeline에서
+다음 명령을 실행한다.
+
+  python run.py rebuild-graphics --graphics-edits graphics/Condor/edits.json
+
+리메이크 210-PSLM7_TxtRes.csv 및 리버스 8200-JUNOE_TxtRes.csv에서
+공식 명칭 ‘콘도르 포트’를 확인했다. 화면의 병사 고용·배치와 조작 안내는
+PS1 일본판과 대조했다.
+
+리소스 형식
+https://github.com/cebix/ff7tools/blob/master/README#L557
+https://github.com/Xeeynamo/ff7-decomp/blob/33ce78c94021b2e1705785347da58a2ca30ba705/src/mini/condor/condor.c#L1012

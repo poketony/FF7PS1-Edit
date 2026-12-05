@@ -1,0 +1,73 @@
+{
+  "selected_formations": [
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    813
+  ],
+  "raw_direct_calls_all3": [
+    {
+      "disc": 1,
+      "field": "MTCRL_2.DAT",
+      "script_offset": "0x083f",
+      "bytes": "70 00 2D 03"
+    },
+    {
+      "disc": 1,
+      "field": "MTCRL_8.DAT",
+      "script_offset": "0x05e6",
+      "bytes": "70 00 00 02"
+    },
+    {
+      "disc": 2,
+      "field": "MTCRL_2.DAT",
+      "script_offset": "0x083f",
+      "bytes": "70 00 2D 03"
+    },
+    {
+      "disc": 2,
+      "field": "MTCRL_8.DAT",
+      "script_offset": "0x05e6",
+      "bytes": "70 00 00 02"
+    },
+    {
+      "disc": 3,
+      "field": "MTCRL_2.DAT",
+      "script_offset": "0x083f",
+      "bytes": "70 00 2D 03"
+    },
+    {
+      "disc": 3,
+      "field": "MTCRL_8.DAT",
+      "script_offset": "0x05e6",
+      "bytes": "70 00 00 02"
+    }
+  ],
+  "input_scope": [
+    "corel-mountain-original-flow-72.json",
+    "corel-switch-nest-original-flow-73.json"
+  ],
+  "conditional_note": "MTCRL_2/0x0645 checks f0:82 bit1 and may execute BTLON01 at0x064b. Selected stored encounter formations do not assert random combat in every story phase. MTCRL_8 direct512 follows taking treasure,813 is late Cid-party guard battle.",
+  "build_or_runtime": false
+}

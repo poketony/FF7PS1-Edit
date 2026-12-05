@@ -1,0 +1,56 @@
+{
+  "NIV_TI3_script": "0338: arrow 01\n033b: mpnam 00\n033d: ret\n033e: ret\n033f: ret\n0340: if2 20 00 00 96 04 02 06\n0348: reqsw 02 c2\n034b: skip 04\n034d: reqsw 02 c1\n0350: ret\n0351: ret\n0352: ret\n0353: reqew 08 c3\n0356: reqew 06 c3\n0359: reqew 08 c4\n035c: reqew 07 c3\n035f: reqew 06 c4\n0362: wmode 02 02 00\n0366: wsize 02 0a 00 0a 00 10 01 29 00\n0370: mes 02 03\n0373: reqew 09 c3\n0376: wsize 02 0a 00 0a 00 09 01 29 00\n0380: mes 02 04\n0383: reqew 0a c3\n0386: wsize 02 0a 00 0a 00 c6 00 39 00\n0390: mes 02 05\n0393: set2 20 00 96 04\n0398: reqew 07 c4\n039b: mjump 21 01 00 00 00 00 00 00 00\n03a5: ret\n03a6: reqew 08 c5\n03a9: reqew 09 c4\n03ac: reqew 0a c4\n03af: reqew 07 c5\n03b2: prtye 02 00 fe\n03b6: set2 20 00 9a 04\n03bb: mjump 37 01 5d 17 59 ed 04 00 00\n03c5: ret\n03c6: ret\n03c7: ret\n03c8: char 00\n03ca: pc 00\n03cc: ret\n03cd: solid 01\n03cf: ret\n03d0: ret\n03d1: char 01\n03d3: pc 02\n03d5: ret\n03d6: solid 01\n03d8: ret\n03d9: ret\n03da: char 02\n03dc: ret\n03dd: solid 01\n03df: xyzi 00 00 29 f9 7b fe 3a ff 0d 00\n03ea: dir 00 40\n03ed: ret\n03ee: ret\n03ef: ret\n03f0: msped 00 00 08\n03f4: move 00 df fb 2d ff\n03fa: wait 1e 00\n03fd: ret\n03fe: msped 00 00 04\n0402: move 00 07 fd 2d ff\n0408: ret\n0409: char 03\n040b: ret\n040c: solid 01\n040e: xyzi 00 00 4f fe 55 ff 00 00 05 00\n0419: dir 00 80\n041c: dfanm 03 01\n041f: ret\n0420: ret\n0421: canm! 04 00 0e 01\n0426: wait 2d 00\n0429: canm! 04 0f 1d 01\n042e: ret\n042f: canm! 04 00 0e 01\n0434: anime 05 01\n0437: canm! 04 0f 1d 01\n043c: ret\n043d: canm! 04 00 0e 01\n0442: anime 05 01\n0445: canm! 04 0f 1d 01\n044a: wsize 01 0a 00 0a 00 a4 00 29 00\n0454: mes 01 0b\n0457: anime 06 01\n045a: msped 00 00 08\n045e: move 00 df fe da ff\n0464: ret\n0465: char 04\n0467: xyzi 00 00 c5 fe 3f 00 00 00 00 00\n0472: ret\n0473: solid 01\n0475: ret\n0476: ret\n0477: ret\n0478: msped 00 00 08\n047c: move 00 72 fe b7 ff\n0482: turnr 00 c0 02 08 01\n0488: wsize 01 96 00 aa 00 ac 00 19 00\n0492: mes 01 01\n0495: ret\n0496: tura 07 08 02\n049a: wsize 01 0a 00 96 00 aa 00 19 00\n04a4: mes 01 02\n04a7: ret\n04a8: xyzi 00 00 6e fe ee ff 00 00 01 00\n04b3: dir 00 00\n04b6: ret\n04b7: char 05\n04b9: xyzi 00 00 c5 fe 3f 00 00 00 00 00\n04c4: ret\n04c5: solid 01\n04c7: ret\n04c8: ret\n04c9: ret\n04ca: move 00 6e fe 0f 00\n04d0: tura 07 08 02\n04d4: ret\n04d5: xyzi 00 00 a7 fe cf ff 00 00 01 00\n04e0: dir 00 e0\n04e3: ret\n04e4: char 06\n04e6: xyzi 00 00 c5 fe 3f 00 00 00 00 00\n04f1: ret\n04f2: solid 01\n04f4: ret\n04f5: ret\n04f6: ret\n04f7: msped 00 00 08\n04fb: move 00 b7 fe 8f ff\n0501: tura 07 08 02\n0505: ret\n0506: xyzi 00 00 c8 fe 80 ff 00 00 04 00\n0511: dir 00 c0\n0514: ret\n",
+  "NIV_TI4_branch_prefix": [
+    "033c: arrow 01",
+    "033f: mpnam 00",
+    "0341: ret",
+    "0342: ret",
+    "0343: ret",
+    "0344: if2 20 00 00 94 04 03 06",
+    "034c: reqsw 02 c1",
+    "034f: skip 04",
+    "0351: reqsw 02 c2",
+    "0354: ret",
+    "0355: ret",
+    "0356: ret",
+    "0357: uc 01",
+    "0359: menu 01",
+    "035b: scr2d 00 60 00 19 00",
+    "0361: wmode 01 02 00",
+    "0365: reqew 05 c3",
+    "0368: reqew 05 c4",
+    "036b: reqew 06 c3",
+    "036e: reqew 05 c5",
+    "0371: reqew 06 c4",
+    "0374: wait 1e 00",
+    "0377: fade 00 00 ff ff ff ff 06 00",
+    "0380: reqew 07 c3",
+    "0383: reqew 08 c3",
+    "0386: reqew 09 c3",
+    "0389: reqew 0a c3",
+    "038c: reqsw 05 d4",
+    "038f: fade 00 00 00 00 00 ff 05 ff"
+  ],
+  "routing": {
+    "NIVL_B22.DAT": [
+      "08d4: mjump c2 02 00 00 00 00 00 00 00",
+      "0f88: mjump 28 01 00 00 00 00 00 00 00"
+    ],
+    "NIVL_E2.DAT": [
+      "027a: mjump d7 02 00 00 00 00 00 00 00"
+    ],
+    "NIVL_E3.DAT": [
+      "0154: mjump 25 01 00 00 00 00 00 00 00"
+    ],
+    "NIV_TI3.DAT": [
+      "039b: mjump 21 01 00 00 00 00 00 00 00",
+      "03bb: mjump 37 01 5d 17 59 ed 04 00 00"
+    ],
+    "NIV_TI4.DAT": [
+      "03a3: mjump 20 01 00 00 00 00 00 00 00",
+      "0434: mjump 20 01 00 00 00 00 00 00 00"
+    ]
+  },
+  "note": "NIVL_B22出口c202/0128とTI3の0496/049a分岐を区別。ゲーム映像・モデル実物は未確認。",
+  "apply": false
+}

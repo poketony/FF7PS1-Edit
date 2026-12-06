@@ -112,16 +112,7 @@ def _preserved_latin(japanese, baseline):
     return preserved
 
 
-def _check_latin(text, expected, label):
-    found = iter(_latin_words(text))
-    for word in expected:
-        if not any(value == word for value in found):
-            raise ValueError(f"{label}: 원문에서 유지된 영문 {word!r}은 바꾸지 마세요")
-
-
 def compile_view(view, metadata, label="text"):
-    from text import review
-
     rows = metadata["rows"]
     if not isinstance(view, dict) or view.keys() != rows.keys():
         raise ValueError(f"{label}: 원문 ID를 추가·삭제·변경하지 마세요")
@@ -150,9 +141,6 @@ def compile_view(view, metadata, label="text"):
                     raise
                 runs = _split_runs(translated, _line_parts(info["parts"]), row_label, line_reflow=True)
                 seed["line_reflow"] = True
-            remaining = iter(review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", translated))))
-            if any(not any(word == candidate for candidate in remaining) for word in info["latin"]):
-                raise ValueError(f"{row_label}: 원래 영문은 유지하세요")
             seed.pop("replace", None)
             seed.pop("replace_runs", None)
             seed["rewrite_runs"] = runs
@@ -161,7 +149,6 @@ def compile_view(view, metadata, label="text"):
             else:
                 seed.pop("preserve_latin", None)
         elif metadata["kind"] == "chocobo" and seed.get("kind") != "special_name":
-            _check_latin(translated, info["latin"], row_label)
             if translated.count("｜") != 1:
                 raise ValueError(f"{row_label}: 앞뒤 이름을 조합하는 경계 ｜를 유지하세요")
             parts = translated.split("｜")
@@ -171,7 +158,6 @@ def compile_view(view, metadata, label="text"):
                 if part != previous:
                     seed[name] = part
         else:
-            _check_latin(translated, info["latin"], row_label)
             controls = info["controls"]
             shown = TAG.findall(translated)
             if shown != [first for first, _ in controls]:

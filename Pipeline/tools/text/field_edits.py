@@ -547,7 +547,37 @@ def compact_strings(layout, edits, name, sort_by_text=False):
     return raw[:layout.table] + table + raw[layout.end:]
 
 
-def add_field(number, name, jp, current, font, edits, natives=None, tutorials=None, *, advances=None, align_quotes=False):
+def glyph_inventory_view(name, source, source_refs, layout, edits):
+    # These two BLACKBG5 debug messages display the currently loaded font's tiles.
+    # Keep both strings intact, but do not reserve the blank tiles they enumerate.
+    if name != "BLACKBG5.DAT" or any(span is None for span in layout.spans):
+        return layout.raw
+    rows = ((9, "0x086c", "db70b8ed4de709afd35d4ba00bee87d60d91592a5913b070d6d7ee550f59b372"),
+            (10, "0x0879", "aa480b0f029a81e73b450e469bb7efdd206d0c7a1d449ea5862d0867ffb97467"))
+    allocation = bytearray(layout.raw)
+    for index, address, digest in rows:
+        references = [{"opcode": "mes", "script_offset": address, "window": 1,
+                       "preceding_entries": [["zangan", 1]]}]
+        if (index in edits or index >= min(len(source), len(layout.spans))
+                or source[index] is None or source_refs.get(index) != references
+                or layout.references.get(index) != references):
+            return layout.raw
+        span = layout.spans[index]
+        if (sha256(b"".join(raw for raw, _ in source[index])).hexdigest() != digest
+                or sha256(layout.raw[span]).hexdigest() != digest
+                or any(other.start <= span.stop and span.start <= other.stop
+                       for i, other in enumerate(layout.spans) if i != index)):
+            return layout.raw
+        at = span.start
+        for raw, glyph in layout.strings[index]:
+            if glyph and len(raw) == 2 and raw[0] == 0xFE and raw[1] in runtime.SLOTS:
+                allocation[at] = 0
+            at += len(raw)
+    return allocation
+
+
+def add_field(number, name, jp, current, font, edits, natives=None, tutorials=None, *, advances=None,
+              align_quotes=False):
     source, source_refs, source_error = review.field_data(jp)
     layout = review.read_field(current)
     target = layout.strings
@@ -585,18 +615,6 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
                 raise ValueError(f"{label}: a Latin-only source permits glyph restoration only")
         if review.LATIN.findall(literal) != (latin or []):
             raise ValueError(f"{label}: the protected Latin fragments differ from the original")
-        if rewrite is not None:
-            template, spans, labels = rewrite_template(source[i], [] if duplicate_of is not None else target[i],
-                reading, japanese_layout, parentheses, empty_runs, flexible, line_reflow=line_reflow)
-            parts, at = [], 0
-            for span, text in zip(spans, rewrite, strict=True):
-                parts.extend((review.render(template[at:span.start], labels), text))
-                at = span.stop
-            parts.append(review.render(template[at:], labels))
-            rendered = normalize("NFKC", review.CONTROL.sub("", "".join(parts)))
-            remaining = iter(review.LATIN.findall(rendered))
-            if any(not any(word == candidate for candidate in remaining) for word in (latin or [])):
-                raise ValueError(f"{label}: the rewrite changed the protected Latin fragments")
         events = Counter((ref["opcode"], ref["window"]) for ref in source_refs.get(i, []))
         current_events = Counter((ref["opcode"], ref["window"]) for ref in layout.references.get(i, []))
         indirect = (name, i) in INDIRECT_STATUS_MESSAGES and not events and not current_events
@@ -652,7 +670,8 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
         # The second DAT pointer starts the walkmesh after the event section.
         event_end = layout.pointers[1] - runtime.MAP_HEADER_RAM
         try:
-            codes, payload = runtime.glyph_records(layout.raw, font, "".join(requested), event_end=event_end)
+            allocation = glyph_inventory_view(name, source, source_refs, layout, edits)
+            codes, payload = runtime.glyph_records(allocation, font, "".join(requested), event_end=event_end)
         except ValueError as exc:
             raise ValueError(f"Disc {number} {name}: {exc}") from exc
     run_codes = codes | native
@@ -706,7 +725,8 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
             combined = combined.ljust(at, b"\0") + payload
         if runtime.MAP_HEADER_RAM + len(combined) > runtime.MAP_TEXTURE_RAM:
             raise FieldCapacityError(f"Disc {number} {name}: the expanded field overlaps the texture buffer")
-        return pack_field(current, combined, name, capacity=data_allocation(len(current))), combined, trailer
+        result = pack_field(current, combined, name, capacity=data_allocation(len(current)))
+        return result, combined, trailer
 
     try:
         result, combined, trailer = pack_map(replace_strings(layout, texts, name))
@@ -729,50 +749,76 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
 def apply(project, number, disc, fields, font, edits, fix_names=False, *, display_window=None, align_quotes=False,
           cache=None):
     from build.cache import key, remember
-    from text.menu_ui import advances as font_advances
+    from font.stage import advances, window_sections
 
-    reference = image_path(project / "OriginalROM-JP", number)
     maps = {}
     window = disc.file("INIT", "WINDOW.BIN")[1]
-    advances = font_advances(display_window if display_window is not None else window)
-    with reference.open("rb") as stream:
-        original = Disc(stream)
-        _, japanese_window = original.file("INIT", "WINDOW.BIN")
-        natives = native_codes(window, japanese_window, font)
-        dialogue_font = with_japanese_capitals(font, japanese_window)
-        font_key = key(dialogue_font, display_window, window, japanese_window, align_quotes) if cache else None
-        for name, edits_for_map in edits.items():
-            lba, stock = disc.file("FIELD", name)
-            jp = original.file("FIELD", name)[1]
-            extra_edits = {key: value for key, value in edits_for_map.items() if isinstance(key, tuple)}
-            ordinary = {key: value for key, value in edits_for_map.items() if isinstance(key, int)}
-            tutorial_context = None
-            if extra_edits:
-                from text.legacy_codebook import large_text_codes
-                from font.stage import native_fonts
-                extra_codes = large_text_codes(window, japanese_window, font)
-                metric = native_fonts(window)[0]
-                widths = dict(zip(dialogue_font[0], dialogue_font[2]))
-                bases = {0xFA: 231, 0xFB: 441, 0xFC: 672, 0xFD: 882, 0xFE: 1092}
-                for char, code in extra_codes.items():
-                    index = code[0] if len(code) == 1 else bases[code[0]] + code[1]
-                    widths[char] = (metric[index] & 31) + (metric[index] >> 5)
-                tutorial_context = extra_edits, extra_codes, widths
-            base = restore_split_messages(name, fields.get(name, stock))
-            version = key(font_key, jp, base, repr(edits_for_map)) if cache else None
-            fields[name], trailer = remember(
-                cache, "FIELD 대사", name, version, add_field, number, name, jp, base,
-                dialogue_font, ordinary, natives, tutorials=tutorial_context,
-                advances=advances, align_quotes=align_quotes,
-            )
-            if trailer is not None or len(fields[name]) != len(stock):
-                maps[lba, len(stock)] = trailer, len(fields[name])
+    japanese_window = None
+    dialogue_font = None
+    natives = None
+    extra_font = None
+    width_table = window_sections(display_window if display_window is not None else window)[-1]
+    font_key = key(cache.disc_version(number), font, width_table, align_quotes, cache.files((cache.codebook,))) if cache else None
+    native_advances = None
+    content_font = None
+    if edits:
+        locations = disc.directory(*disc.root["FIELD"])
+        with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
+            original = Disc(stream)
+            for name, edits_for_map in edits.items():
+                lba, stock_size = locations[name]
+                initial = fields.get(name)
+                version = key(font_key, initial, edits_for_map) if cache else None
+
+                def generate():
+                    nonlocal japanese_window, dialogue_font, natives, extra_font, native_advances, content_font
+                    jp = original.file("FIELD", name)[1]
+                    stock = disc.read(lba, stock_size) if initial is None else initial
+                    if dialogue_font is None:
+                        japanese_window = original.file("INIT", "WINDOW.BIN")[1]
+                        natives = native_codes(window, japanese_window, font)
+                        dialogue_font = with_japanese_capitals(font, japanese_window)
+                        native_advances = advances(display_window if display_window is not None else window)
+                    if cache and content_font is None:
+                        content_font = key(font, window, japanese_window, width_table, align_quotes)
+
+                    def edit():
+                        nonlocal extra_font
+                        base = restore_split_messages(name, stock)
+                        extra_edits = {k: value for k, value in edits_for_map.items() if isinstance(k, tuple)}
+                        ordinary = {k: value for k, value in edits_for_map.items() if isinstance(k, int)}
+                        tutorial_context = None
+                        if extra_edits:
+                            if extra_font is None:
+                                from text.legacy_codebook import large_text_codes
+
+                                extra_codes = large_text_codes(window, japanese_window, font)
+                                metric = native_fonts(window)[0]
+                                widths = dict(zip(dialogue_font[0], dialogue_font[2]))
+                                bases = {0xFA: 231, 0xFB: 441, 0xFC: 672, 0xFD: 882, 0xFE: 1092}
+                                for char, code in extra_codes.items():
+                                    index = code[0] if len(code) == 1 else bases[code[0]] + code[1]
+                                    widths[char] = (metric[index] & 31) + (metric[index] >> 5)
+                                extra_font = extra_codes, widths
+                            tutorial_context = extra_edits, *extra_font
+                        return add_field(number, name, jp, base, dialogue_font, ordinary, natives,
+                                         tutorials=tutorial_context, advances=native_advances, align_quotes=align_quotes)
+
+                    if cache is None:
+                        return edit()
+                    content = key(content_font, name, jp, stock, edits_for_map)
+                    return cache.reuse_in_run("FIELD 대사", (number, name), content, edit)
+
+                fields[name], trailer = remember(cache, "FIELD 대사", (number, name), version, generate)
+                if trailer is not None or len(fields[name]) != stock_size:
+                    maps[lba, stock_size] = trailer, len(fields[name])
     if maps or fix_names:
-        stock_overlay = disc.file("FIELD", runtime.FIELD_OVERLAY)[1]
         variable_widths = 13 in font[2]
-        version = key(stock_overlay, maps, window, variable_widths, fix_names) if cache else None
-        fields[runtime.FIELD_OVERLAY] = remember(
-            cache, "FIELD 로더", number, version, runtime.patch_overlay,
-            stock_overlay, maps, window, variable_widths=variable_widths, fix_names=fix_names,
-        )
+        version = key(cache.disc_version(number), maps, variable_widths, fix_names) if cache else None
+
+        def generate_overlay():
+            stock = disc.file("FIELD", runtime.FIELD_OVERLAY)[1]
+            return runtime.patch_overlay(stock, maps, window, variable_widths=variable_widths, fix_names=fix_names)
+
+        fields[runtime.FIELD_OVERLAY] = remember(cache, "FIELD 로더", number, version, generate_overlay)
     return fields

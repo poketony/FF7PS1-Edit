@@ -144,7 +144,9 @@ def main():
         elif args.command == "current":
             from build.current import build
 
-            print(build(project, full=args.full))
+            result = build(project, full=args.full)
+            if result is not None:
+                print(result)
         elif args.command == "extract-original":
             from build.current import extract_original
 

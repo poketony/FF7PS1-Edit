@@ -3,6 +3,8 @@ from hashlib import sha256
 import json
 import re
 
+from build.cache import key as cache_key, remember
+
 from common.disc import DATA_SECTOR, RAW_SECTOR, Disc, image_path
 from build.relocate import kernel_records
 from font import name_keyboard, name_keyboard_ext, name_mode, name_render, name_runtime, name_save, world_names, small_latin, small_resource, small_runtime, small_png
@@ -13,31 +15,38 @@ FONT_FILE = "FF7-Korean-Font.bin"
 FONT_LBA = 317741
 
 
-def menu_views(project):
+def menu_view(project, asset):
     """User files contain Japanese/Korean only; protected English stays internal."""
-    result = {}
     base = project / "Pipeline" / "편집할 파일"
+    relative = "ROOT/SLPS.json" if asset == "ROOT" else f"MENU/{asset}.json"
+    values = json.loads((base / relative).read_text(encoding="utf-8-sig"))
+    defaults = menu_catalog.default_view(asset)
+    expected = {jp for jp in defaults if re.search("[ぁ-ヶ一-龯]", jp)}
+    if (not isinstance(values, dict) or values.keys() != expected
+            or any(not isinstance(text, str) for text in values.values())):
+        raise ValueError(f"{relative}: edit only Korean values beside the original Japanese keys")
+    defaults.update(values)
+    return defaults
+
+
+def menu_views(project, *, cache=None):
+    result = {}
     for asset in dict.fromkeys(slot.asset for slot in menu_catalog.SLOTS):
         relative = "ROOT/SLPS.json" if asset == "ROOT" else f"MENU/{asset}.json"
-        values = json.loads((base / relative).read_text(encoding="utf-8-sig"))
-        defaults = menu_catalog.default_view(asset)
-        expected = {jp for jp in defaults if re.search("[ぁ-ヶ一-龯]", jp)}
-        if (not isinstance(values, dict) or values.keys() != expected
-                or any(not isinstance(text, str) for text in values.values())):
-            raise ValueError(f"{relative}: edit only Korean values beside the original Japanese keys")
-        defaults.update(values)
-        menu_catalog.compile_view(asset, defaults)
-        result[asset] = defaults
+        version = cache_key(cache.files((project / "Pipeline/편집할 파일" / relative,))) if cache else None
+        result[asset] = remember(cache, "메뉴 편집 읽기", asset, version, menu_view, project, asset)
+        if not cache:
+            menu_catalog.compile_view(asset, result[asset])
     return result
 
 
 
-def small_context(project, stock_window, japanese_window, current_window, font, charset):
+def small_context(project, stock_window, japanese_window, current_window, font, charset, *, commands=None):
     from text.command_ui import command_texts, native_limit_text
 
     resource = small_resource.build(project, stock_window, japanese_window, charset,
                                     current_window=current_window, font=font, glyph_overrides=small_png.changes(project))
-    commands = command_texts(project)
+    commands = command_texts(project) if commands is None else commands
     fallback = resource.fallback(commands)
     command_codes, _ = kernel_ui.font_context(stock_window, japanese_window, font)
     if set(fallback.ids) != {resource.glyph_index(command_codes[c]) for text in commands for c in text}:
@@ -46,68 +55,117 @@ def small_context(project, stock_window, japanese_window, current_window, font, 
     atlas = small_latin.atlas(current_window)[0]
     tile = small_latin.tile(atlas, small_latin.J_TILE)
     stock_j = bytes(tile[i] | tile[i + 1] << 4 for i in range(0, 64, 2))
-    bank_lba = FONT_LBA + name_keyboard_ext.LOAD_SIZE // DATA_SECTOR + len(name_runtime.packed_bank(charset)) // DATA_SECTOR
+    bank_sectors = (name_runtime.GLYPH_COUNT + name_runtime.GLYPHS_PER_SECTOR - 1) // name_runtime.GLYPHS_PER_SECTOR
+    bank_lba = FONT_LBA + name_keyboard_ext.LOAD_SIZE // DATA_SECTOR + bank_sectors
     return {"bank_lba": bank_lba, "stock_j": stock_j,
             "fallback": fallback.entries, "sidecar": fallback.sidecar, "limit_label": limit_label}, resource
 
 
-def apply(project, number, disc, font, changes, font_source=None):
+def apply(project, number, disc, font, changes, font_source=None, *, cache=None, command_plans=None):
     """Return normal assets, relocated KERNEL records, shared track and evidence."""
     assets = {(folder, name): data for folder, name, data in changes}
     if len(assets) != len(changes):
         raise ValueError("multiple changes target the same name-build asset")
     initial_keys = set(assets)
-    window = assets.get(("INIT", "WINDOW.BIN"), disc.file("INIT", "WINDOW.BIN")[1])
-    window = small_png.apply_window(project, window)
-    assets["INIT", "WINDOW.BIN"] = window
-    with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
-        reference = Disc(stream).file("INIT", "WINDOW.BIN")[1]
-    native, _ = field_edits.native_codes(disc.file("INIT", "WINDOW.BIN")[1], reference, font)
-    charset = name_runtime.build_charset(native, font_source or dialogue_source(project / "Pipeline"), reference)
+    window_key = ("INIT", "WINDOW.BIN")
+    window = assets[window_key] if window_key in assets else disc.file(*window_key)[1]
+    kernel_key = ("INIT", "KERNEL.BIN")
+    original_kernel = assets.pop(kernel_key)
+    glyph_source = font_source or dialogue_source(project / "Pipeline")
+    from text import scene
+    scene_input = assets[scene.ASSET] if scene.ASSET in assets else disc.file(*scene.ASSET)[1]
+    commands = remember(cache, "공용 전투 명령", "명령",
+                        cache_key(cache.sources, command_plans) if cache else None,
+                        command_ui.command_texts, project, command_plans)
+    png_root = project / "Pipeline/편집할 파일/INIT/WINDOW.BIN"
+    glyph_inputs = cache.files((*cache.font_inputs, *png_root.rglob("*.png"))) if cache else None
+
+    def font_assets():
+        stock = disc.file(*window_key)[1]
+        with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
+            reference = Disc(stream).file(*window_key)[1]
+        updated = small_png.apply_window(project, window)
+        native, _ = field_edits.native_codes(stock, reference, font)
+        charset = name_runtime.build_charset(native, glyph_source, reference)
+        small, resource = small_context(project, stock, reference, updated, font, charset, commands=commands)
+        return (stock, reference, updated, (charset.codes, charset.rare, charset.records), small,
+                (resource.records, resource.sidecar, resource.raw16, resource.labels,
+                 resource.rare, resource.label_ids, resource.metadata))
+
+    version = cache_key(cache.disc_version(number), font, glyph_inputs, window, commands) if cache else None
+    stock, reference, window, charset_data, small, small_data = remember(
+        cache, "공유 글꼴 자원", number, version, font_assets)
+    assets[window_key] = window
+    charset = name_runtime.Charset(*charset_data)
+    small_bank = small_resource.SmallResource(*small_data)
     characters = name_keyboard_ext.ordered_characters(charset)
     bank_lba = FONT_LBA + name_keyboard_ext.LOAD_SIZE // DATA_SECTOR
-    original_kernel = assets.pop(("INIT", "KERNEL.BIN"))
     command_entries = kernel.strings(kernel.archive(original_kernel)[17].data, 32, True)
-    command_texts = command_ui.command_texts(project)
-    command_codes, _ = kernel_ui.font_context(disc.file("INIT", "WINDOW.BIN")[1], reference, font)
-    if [entry.raw for entry in command_entries] != [b"".join(command_codes[c] for c in text) for text in command_texts]:
+    command_codes, _ = kernel_ui.font_context(stock, reference, font)
+    if [entry.raw for entry in command_entries] != [b"".join(command_codes[c] for c in text) for text in commands]:
         raise ValueError("current command consumer hooks require the matching approved32-label codec")
-    original_kernel, compaction = small_runtime.compact_kernel_text(original_kernel)
-    small, small_bank = small_context(project, disc.file("INIT", "WINDOW.BIN")[1], reference, window, font, charset)
-    from text import scene
-    scalar_ordinals = tuple(sorted(set(scene.extended_ordinals(assets.get(scene.ASSET, disc.file(*scene.ASSET)[1])))
-                                   | set(kernel.extended_ordinals(original_kernel))))
+    original_kernel, compaction = remember(cache, "KERNEL 본문 정리", number,
+                                           cache_key(original_kernel) if cache else None,
+                                           small_runtime.compact_kernel_text, original_kernel)
+    scene_ordinals = remember(cache, "SCENE 사용 글리프", number, cache_key(scene_input) if cache else None,
+                              scene.extended_ordinals, scene_input)
+    kernel_ordinals = remember(cache, "KERNEL 사용 글리프", number,
+                               cache_key(original_kernel) if cache else None,
+                               kernel.extended_ordinals, original_kernel)
+    scalar_ordinals = tuple(sorted(set(scene_ordinals) | set(kernel_ordinals)))
     tile = name_runtime.scratch_tile(window)
-    _, runtime = name_runtime.kernel_payload(original_kernel, charset, bank_lba, tile, file_limit=24576, small=small, scalar_ordinals=scalar_ordinals)
+    resident_key = cache_key(original_kernel, bank_lba, tile, small, scalar_ordinals) if cache else None
+
+    def runtime_addresses():
+        members = [chunk.data for chunk in kernel.archive(original_kernel)]
+        return name_runtime.plan_resident_kernel(members, bank_lba, tile, b"", small, scalar_ordinals)[1]
+
+    runtime = remember(cache, "KERNEL 런타임 주소", number, resident_key, runtime_addresses)
     executable_key = (None, f"SLPS_010.{56 + number}")
-    executable = assets.get(executable_key, disc.file(*executable_key)[1])
-    executable, draw_code, render_report = name_render.patch_executable(executable, runtime)
-    packed_kernel, runtime = name_runtime.kernel_payload(original_kernel, charset, bank_lba, tile,
-                                                       draw_code=draw_code, file_limit=24576, small=small, scalar_ordinals=scalar_ordinals)
-    executable, money_layout = small_runtime.patch_money_layout(executable)
-    executable, small_loader_report = small_runtime.patch_executable(executable, runtime)
-    executable, mode_report = name_mode.patch_executable(executable, runtime)
-    executable, table_report = name_mode.patch_name_table(executable, FONT_LBA, name_keyboard_ext.LOAD_SIZE)
-    assets[executable_key] = executable
+    executable = assets[executable_key] if executable_key in assets else disc.file(*executable_key)[1]
+    executable, draw_code, render_report = remember(
+        cache, "ROOT 렌더러", number, cache_key(executable, runtime) if cache else None,
+        name_render.patch_executable, executable, runtime)
+    packed_kernel, runtime = remember(cache, "KERNEL 상주 코드", number,
+                                      cache_key(resident_key, draw_code, charset.rare) if cache else None,
+                                      name_runtime.kernel_payload, original_kernel, charset, bank_lba, tile,
+                                      draw_code=draw_code, file_limit=24576, small=small, scalar_ordinals=scalar_ordinals)
+    def install_executable():
+        patched, money = small_runtime.patch_money_layout(executable)
+        patched, loader = small_runtime.patch_executable(patched, runtime)
+        patched, mode = name_mode.patch_executable(patched, runtime)
+        patched, table = name_mode.patch_name_table(patched, FONT_LBA, name_keyboard_ext.LOAD_SIZE)
+        return patched, money, loader, mode, table
+
+    version = cache_key(executable, runtime) if cache else None
+    patched, money_layout, small_loader_report, mode_report, table_report = remember(
+        cache, "ROOT 이름 연결", number, version, install_executable)
+    assets[executable_key] = patched
     save_key = ("MENU", "SAVEMENU.MNU")
-    save_menu = assets.get(save_key, disc.file(*save_key)[1])
-    assets[save_key], save_report = name_save.patch_menu(save_menu, runtime)
+    save_menu = assets[save_key] if save_key in assets else disc.file(*save_key)[1]
+    assets[save_key], save_report = remember(
+        cache, "저장 메뉴 이름", number, cache_key(save_menu, runtime) if cache else None,
+        name_save.patch_menu, save_menu, runtime)
     world_key = ("WORLD", "WORLD.BIN")
-    world = assets.get(world_key, disc.file(*world_key)[1])
-    assets[world_key], world_report = world_names.patch_world(world, runtime)
+    world = assets[world_key] if world_key in assets else disc.file(*world_key)[1]
+    world_version = cache_key(world, runtime["world_named_copy"], runtime["world_party_copy"]) if cache else None
+    assets[world_key], world_report = remember(cache, "WORLD 이름 출력", number, world_version,
+                                                world_names.patch_world, world, runtime)
     menu_key = ("MENU", "NAMEMENU.MNU")
     # Fixed name-prompt glyphs must survive all temporary keyboard aliases.
     index, count = kernel.TABLES["battle"]
     prompt = kernel.strings(kernel.archive(original_kernel)[index].data, count)[10].raw
-    views = menu_views(project)
+    views = menu_views(project, cache=cache)
     fixed = prompt + b"".join(charset.codes[char]
                               for text in menu_catalog.compile_view("NAMEMENU.MNU", views["NAMEMENU.MNU"]).values()
                               for char in text)
     protected = tuple(sorted({fixed[i + 1] for i in range(len(fixed) - 1)
                               if fixed[i] == 0xFE and 0 < fixed[i + 1] < 0xB4}))
     _, initial = default_names.load(project)
-    menu = name_keyboard_ext.bundle(assets[menu_key], charset, characters, runtime, protected,
-                                    unnamed_name=initial[0][1])
+    keyboard_version = cache_key(assets[menu_key], charset.codes, charset.rare, characters,
+                                 runtime, protected, initial[0][1]) if cache else None
+    menu = remember(cache, "이름 키보드", number, keyboard_version, name_keyboard_ext.bundle,
+                    assets[menu_key], charset, characters, runtime, protected, unnamed_name=initial[0][1])
     with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
         original = Disc(stream)
         latin_keys = name_keyboard_ext.latin_keys(assets[menu_key], charset)
@@ -118,23 +176,35 @@ def apply(project, number, disc, font, changes, font_source=None):
         from text.menu_ui import advances
         metric.update(advances(window))
         menu_report = []
+        menu_font_key = cache_key(codes, metric) if cache else None
         for asset, view in views.items():
-            values = menu_catalog.compile_view(asset, view)
-            for slot in menu_catalog.slots(asset):
-                if slot.font == "large" and menu_catalog.small_output(slot):
-                    for character in values[slot.japanese]:
-                        small_bank.glyph_index(codes[character])
             key = executable_key if asset == "ROOT" else ("MENU", asset)
-            raw = menu if key == menu_key else assets.get(key, disc.file(*key)[1])
-            updated = menu_catalog.apply_asset(asset, raw, original.file(*key)[1], disc.file(*key)[1],
-                                               codes, metric, view,
-                                               mixed_draw_address=runtime["equipment_mixed"],
-                                               custom_button_draw_address=runtime["custom_button_draw"],
-                                               current_small_draw=runtime["small_draw"],
-                                               extras_only=key in initial_keys)
-            updated, kernel_calls = kernel_ui.patch_asset(asset, updated)
-            updated, command_calls = command_ui.patch_asset(asset, updated, runtime["small_draw"],
-                                                            runtime["native_limit_getter"])
+            raw = menu if key == menu_key else assets.get(key)
+            menu_version = cache_key(cache.disc_version(number), raw, view, menu_font_key,
+                                     *(runtime[k] for k in ("equipment_mixed", "custom_button_draw", "small_draw",
+                                                           "native_limit_getter")),
+                                     key in initial_keys) if cache else None
+
+            def patch_menu():
+                values = menu_catalog.compile_view(asset, view)
+                for slot in menu_catalog.slots(asset):
+                    if slot.font == "large" and menu_catalog.small_output(slot):
+                        for character in values[slot.japanese]:
+                            small_bank.glyph_index(codes[character])
+                stock = disc.file(*key)[1]
+                updated = menu_catalog.apply_asset(asset, stock if raw is None else raw, original.file(*key)[1], stock,
+                                                   codes, metric, view,
+                                                   mixed_draw_address=runtime["equipment_mixed"],
+                                                   custom_button_draw_address=runtime["custom_button_draw"],
+                                                   current_small_draw=runtime["small_draw"],
+                                                   extras_only=key in initial_keys, values=values)
+                updated, kernel_calls = kernel_ui.patch_asset(asset, updated)
+                updated, command_calls = command_ui.patch_asset(asset, updated, runtime["small_draw"],
+                                                                runtime["native_limit_getter"])
+                return updated, kernel_calls, command_calls
+
+            updated, kernel_calls, command_calls = remember(
+                cache, "메뉴 최종", (number, asset), menu_version, patch_menu)
             if key == menu_key:
                 menu = updated
             else:
@@ -144,10 +214,15 @@ def apply(project, number, disc, font, changes, font_source=None):
                                 "kernel_ui_calls": kernel_calls, "command_calls": command_calls})
     assets[menu_key] = menu[:len(assets[menu_key])]
     battle_key = ("BATTLE", "BATTLE.X")
-    assets[battle_key], battle_commands = command_ui.patch_asset(
-        "BATTLE.X", assets.get(battle_key, disc.file(*battle_key)[1]),
-        runtime["small_draw"], runtime["native_limit_getter"])
-    resource, resource_report = name_runtime.resource_bytes(charset, menu, FONT_LBA, small_bank.raw_data)
+    battle = assets[battle_key] if battle_key in assets else disc.file(*battle_key)[1]
+    version = cache_key(battle, runtime["small_draw"], runtime["native_limit_getter"]) if cache else None
+    assets[battle_key], battle_commands = remember(
+        cache, "전투 명령 출력", number, version, command_ui.patch_asset,
+        "BATTLE.X", battle, runtime["small_draw"], runtime["native_limit_getter"])
+    small_data = small_bank.raw_data
+    track_version = cache_key(charset.records, menu, FONT_LBA, small_data) if cache else None
+    resource, resource_report = remember(cache, "공유 글꼴 트랙", "Font BIN", track_version,
+                                         name_runtime.resource_bytes, charset, menu, FONT_LBA, small_data)
     if resource_report["bank_lba"] != bank_lba:
         raise ValueError("name menu and font bank use different physical LBAs")
     if resource_report["small_bank_lba"] != small["bank_lba"]:
@@ -171,7 +246,10 @@ def apply(project, number, disc, font, changes, font_source=None):
               "name_loader": table_report, "save_preview": save_report, "world_names": world_report, "resource": resource_report,
               "kernel_sha256": sha256(packed_kernel).hexdigest(), "menu_catalog": menu_report}
     revised = [(folder, name, data) for (folder, name), data in assets.items()]
-    return revised, kernel_records(disc, packed_kernel), resource, report
+    records = remember(cache, "KERNEL 재배치", number,
+                       cache_key(cache.disc_version(number), packed_kernel) if cache else None,
+                       kernel_records, disc, packed_kernel)
+    return revised, records, resource, report
 
 
 def cue_tail(source, filename=FONT_FILE):

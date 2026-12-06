@@ -1,11 +1,13 @@
 import json
+import sqlite3
 from os import replace
 from os.path import relpath
 from pathlib import Path
-from tempfile import NamedTemporaryFile
+from tempfile import NamedTemporaryFile, mkdtemp
 
 from build import stage
-from build.cache import BuildCache, file_keys, inputs_snapshot, key, movie_tool_key
+from build.cache import BuildCache, NAME, build_lock, inputs_snapshot, key, movie_tool_key
+from build.log import build_log, phase
 from common.disc import DATA_SECTOR, Disc, PatchedDisc, image_path
 from common.paths import EDITED
 from font.psx_pages import dialogue_source
@@ -49,7 +51,7 @@ def replace_file(path, data):
             pending.unlink(missing_ok=True)
 
 
-def publish(prepared, output):
+def publish(prepared, output, *, before_commit=None):
     files = {}
     playlist = []
     if getattr(prepared, "font_track", b""):
@@ -72,18 +74,68 @@ def publish(prepared, output):
         playlist.append(f"{stem}.cue")
     m3u = f"{stage.STEM}.m3u"
     files[m3u] = ("\n".join(playlist) + "\n").encode("utf-8")
-    output.mkdir(parents=True, exist_ok=True)
-    for filename, data in files.items():
-        path = output / filename
-        if not path.is_file() or path.read_bytes() != data:
-            replace_file(path, data)
-    stage.verify(prepared, output, ppf=True)
+    commit_release(prepared, output, files, before_commit=before_commit)
     if getattr(prepared, "name_metadata", []):
         project = next(iter(prepared.values()))[0].parent.parent
         report = project / "Pipeline" / "검수·보관" / "2350자-자판-빌드-검증.json"
-        replace_file(report, (json.dumps({"published": True, "discs": prepared.name_metadata},
-                                        ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+        try:
+            replace_file(report, (json.dumps({"published": True, "discs": prepared.name_metadata},
+                                            ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+        except OSError as error:
+            print(f"경고 | 실행판 교체 완료 후 검증 기록을 저장하지 못했습니다: {error}", flush=True)
     return output / m3u
+
+
+
+def commit_release(prepared, output, files, *, before_commit=None):
+    """Verify the staged files at the same directory depth, then install with rollback."""
+    output.parent.mkdir(parents=True, exist_ok=True)
+    staging = Path(mkdtemp(prefix=".ff7-publish-", dir=output.parent))
+    backups = staging / "previous"
+    replaced = []
+    retained = False
+    had_output = output.exists()
+    try:
+        for filename, data in files.items():
+            (staging / filename).write_bytes(data)
+        stage.verify(prepared, staging, ppf=True)
+        if before_commit is not None:
+            before_commit()
+        output.mkdir(exist_ok=True)
+        backups.mkdir()
+        try:
+            for filename in files:
+                pending = staging / filename
+                target = output / filename
+                backup = backups / filename
+                had_target = target.exists()
+                if had_target and target.read_bytes() == files[filename]:
+                    continue
+                replaced.append((target, backup, had_target))
+                if had_target:
+                    replace(target, backup)
+                replace(pending, target)
+        except BaseException:
+            try:
+                for target, backup, had_target in reversed(replaced):
+                    if backup.is_file():
+                        replace(backup, target)
+                    elif not had_target:
+                        target.unlink(missing_ok=True)
+                if not had_output:
+                    output.rmdir()
+            except OSError as rollback_error:
+                retained = True
+                raise ValueError(f"이전 실행판 복구가 중단됐습니다. 보관 위치: {backups}") from rollback_error
+            raise
+    finally:
+        if not retained:
+            for filename in files:
+                (staging / filename).unlink(missing_ok=True)
+                (backups / filename).unlink(missing_ok=True)
+            if backups.is_dir():
+                backups.rmdir()
+            staging.rmdir()
 
 
 def prepare(project, settings=None, *, cache=None):
@@ -136,34 +188,46 @@ def movie_records(cache, path, source, records, manifest, sources, build, *args)
         occupied = PatchedDisc(stream, stage.PPF_HEADER + records).changes
     if start != manifest["lba"] or any(start <= lba < start + size // DATA_SECTOR for lba in occupied):
         raise ValueError(f"{asset}: the original movie extent changed or is already patched")
-    version = key(cache.sources[number - 1], movie_tool_key(media, video_stage), file_keys(sources))
+    version = key(cache.sources[number - 1], movie_tool_key(media, video_stage), cache.files(sources))
     return cache.remember("영상", str(path), version, build, *args)
 
 
 def build(project, *, full=False):
+    pipeline = project / "Pipeline"
     output = project / RELEASE
-    settings = inputs(project)
-    with BuildCache(project) as cache:
-        stamp = inputs_snapshot(project, settings)
-        if not full and cache.is_current(stamp, output):
-            print("변경된 빌드 입력이 없습니다. 기존 실행판을 사용합니다.")
-            return output / f"{stage.STEM}.m3u"
-        if full:
-            # Start all stages fresh and retain the resulting cache for the next build.
-            cache.db.execute("DELETE FROM assets")
-        prepared = prepare(project, settings, cache=cache)
-        if stamp != inputs_snapshot(project, inputs(project)):
-            raise ValueError("빌드 중 편집 파일이 바뀌었습니다. 저장을 마친 뒤 다시 빌드하세요.")
-        result = publish(prepared, output)
-        from font.name_build import FONT_FILE
+    with build_lock(pipeline / (NAME + ".lock")), build_log(pipeline, full) as log:
+        with BuildCache(project, full=full, log=log) as cache:
+            with phase("입력 확인"):
+                settings = inputs(project)
+                stamp = inputs_snapshot(project, settings, cache)
+                cache.changed_inputs(stamp)
+            if not full and cache.is_current(stamp, output):
+                print("변경된 빌드 입력이 없습니다. 기존 실행판을 사용합니다.")
+                return output / f"{stage.STEM}.m3u"
+            with phase("자산 생성과 디스크 조립"):
+                prepared = prepare(project, settings, cache=cache)
+            def verify_current_inputs():
+                if stamp != inputs_snapshot(project, inputs(project), cache) or not cache.stable():
+                    raise ValueError("빌드 중 편집 파일이 바뀌었습니다. 저장을 마친 뒤 다시 빌드하세요.")
 
-        names = [FONT_FILE, result.name]
-        names.extend(f"{stage.STEM}-Disc{number}.{extension}"
-                     for number in prepared for extension in ("cue", "ppf"))
-        cache.published(stamp, output, names)
-        for kind in sorted(cache.hits.keys() | cache.misses.keys()):
-            print(f"{kind}: 새로 처리 {cache.misses[kind]}, 재사용 {cache.hits[kind]}")
-        return result
+            with phase("실행판 검증과 교체"):
+                result = publish(prepared, output, before_commit=verify_current_inputs)
+            from font.name_build import FONT_FILE
+
+            names = [FONT_FILE, result.name]
+            names.extend(f"{stage.STEM}-Disc{number}.{extension}"
+                         for number in prepared for extension in ("cue", "ppf"))
+            try:
+                cache.published(stamp, output, names)
+            except (OSError, sqlite3.Error) as error:
+                print(f"경고 | 실행판 교체 완료 후 캐시 배포 기록을 저장하지 못했습니다: {error}", flush=True)
+            for kind in sorted(cache.hits.keys() | cache.misses.keys()):
+                print(f"{kind}: 새로 처리 {cache.misses[kind]}, 재사용 {cache.hits[kind]}")
+            for kind, count in sorted(cache.shared_hits.items()):
+                print(f"{kind}: 이번 실행의 동일 입력 재사용 {count}건")
+            for reason, count in cache.reasons.items():
+                print(f"  {reason}: {count}")
+            return result
 
 
 def extract_original(project, number, name, japanese):

@@ -323,7 +323,7 @@ def build(project, stock_window, japanese_window, charset, current_window=None, 
         "sources": counts, "unsupported_native": unsupported, "exception_glyph_ids": exception_ids,
         "native_marker_j_requires_existing_single_patch": "J" in fast,
         "reference_shadow_roundtrips": len(reference), "raw16_candidate_bytes": len(raw16),
-        "records_lzss_bytes": len(lzss.compress(records)), "raw16_lzss_bytes": len(lzss.compress(raw16)),
         "raw_data_sha256": sha256(result.raw_data).hexdigest(),
         "copied_reference_sha256": dict(REFERENCE_SHA256)})
+    result.metadata.update(records_lzss_bytes=len(lzss.compress(records)), raw16_lzss_bytes=len(lzss.compress(raw16)))
     return result

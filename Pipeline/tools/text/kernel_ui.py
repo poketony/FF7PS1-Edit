@@ -3,7 +3,6 @@ from copy import deepcopy
 from hashlib import sha256
 import json
 from pathlib import Path
-import re
 from struct import pack, unpack_from
 
 from font.name_runtime import encode_rare
@@ -60,11 +59,9 @@ def is_ui(table, index):
 def allow_latin(table, index, original, patched, text):
     if table != "battle" or index not in LATIN_GUARDS:
         return False
-    japanese, korean, word = LATIN_GUARDS[index]
+    japanese, korean, _ = LATIN_GUARDS[index]
     if (original.raw, patched.raw) != (bytes.fromhex(japanese), bytes.fromhex(korean)):
         return False
-    if re.findall(r"[A-Za-z]+", text) != [word]:
-        raise ValueError(f"battle #{index}: 원래 영문 {word}는 그대로 유지하세요")
     return True
 
 

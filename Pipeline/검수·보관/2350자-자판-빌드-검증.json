@@ -64,13 +64,13 @@
         "native_marker_j_requires_existing_single_patch": true,
         "reference_shadow_roundtrips": 2350,
         "raw16_candidate_bytes": 39792,
-        "records_lzss_bytes": 11514,
-        "raw16_lzss_bytes": 14404,
         "raw_data_sha256": "7093f5a2dcd8b4d4fe1d6eec1ec3221cc3405379ec4ef9958d7d1a88ff34b415",
         "copied_reference_sha256": {
           "font0_korean.png": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f",
           "charmap.txt": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
-        }
+        },
+        "records_lzss_bytes": 11514,
+        "raw16_lzss_bytes": 14404
       },
       "small_loader": {
         "bank_ram": [
@@ -78,8 +78,12 @@
           2149541888
         ],
         "bank_bytes": 43008,
-        "bios_init_heap_start": 2148136168,
-        "bios_init_heap_size": 1362708,
+        "bios_init_heap_start": 2148138092,
+        "bios_init_heap_size": 1360784,
+        "name_cache_ram": [
+          2148136168,
+          2148138092
+        ],
         "bios_heap_end": 2149498876,
         "explicit_bank_start": 2149498880,
         "native_stack": [
@@ -87,7 +91,7 @@
           2149580800
         ],
         "loader_hook": 2147619284,
-        "loader_entry": 2147897548,
+        "loader_entry": 2147896488,
         "menu_only_bank": true,
         "invalidate_menu_returns": [
           2147634476,
@@ -100,28 +104,28 @@
         "loads_during_render": false
       },
       "kernel_text_compaction": {
-        "raw_text_saved": 1976,
+        "raw_text_saved": 1958,
         "members": [
           {
             "table": "command_help",
             "member": 9,
             "before": 478,
-            "after": 476,
-            "saved": 2
+            "after": 468,
+            "saved": 10
           },
           {
             "table": "ability_help",
             "member": 10,
             "before": 3008,
-            "after": 2088,
-            "saved": 920
+            "after": 2072,
+            "saved": 936
           },
           {
             "table": "item_help",
             "member": 11,
             "before": 1576,
-            "after": 1444,
-            "saved": 132
+            "after": 1468,
+            "saved": 108
           },
           {
             "table": "weapon_help",
@@ -141,22 +145,29 @@
             "table": "accessory_help",
             "member": 14,
             "before": 562,
-            "after": 492,
-            "saved": 70
+            "after": 484,
+            "saved": 78
+          },
+          {
+            "table": "materia_help",
+            "member": 15,
+            "before": 1432,
+            "after": 1404,
+            "saved": 28
           },
           {
             "table": "command",
             "member": 17,
             "before": 198,
-            "after": 180,
-            "saved": 18
+            "after": 176,
+            "saved": 22
           },
           {
             "table": "ability",
             "member": 18,
             "before": 2040,
-            "after": 1676,
-            "saved": 364
+            "after": 1692,
+            "saved": 348
           },
           {
             "table": "item",
@@ -169,29 +180,22 @@
             "table": "weapon",
             "member": 20,
             "before": 1280,
-            "after": 1216,
-            "saved": 64
-          },
-          {
-            "table": "armor",
-            "member": 21,
-            "before": 362,
-            "after": 356,
-            "saved": 6
+            "after": 1232,
+            "saved": 48
           },
           {
             "table": "accessory",
             "member": 22,
             "before": 322,
-            "after": 312,
-            "saved": 10
+            "after": 320,
+            "saved": 2
           },
           {
             "table": "materia",
             "member": 23,
             "before": 712,
-            "after": 656,
-            "saved": 56
+            "after": 668,
+            "saved": 44
           },
           {
             "table": "key_item",
@@ -344,88 +348,109 @@
       "first_page": "가각간갇갈감갑값갓갔강갖같갚갛개객갸거걱건걷걸검겁것겉게겐겟겠겨격겪견결겸겹겼경곁계고곡곤곧골곰곱곳공과곽관괄광괘괜괴굉교구국군굳굴굼굿궁궂권궤귀귄귓규그극근글긁금급긋기긴길김깁깊",
       "protected_prompt_slots": [],
       "runtime": {
-        "header": 2147890944,
-        "ordinals": 2147891008,
-        "records": 2147891140,
-        "tile72": 2147893548,
-        "draw": 2147893632,
-        "lookup": 2147895448,
-        "collect": 2147895628,
-        "rebuild_blob": 2147896332,
-        "preload_cd": 2147896512,
-        "address": 2147890944,
-        "bytes": 9268,
+        "header": 2147890936,
+        "ordinals": 2147891000,
+        "records": 2147891168,
+        "tile72": 2147892352,
+        "draw": 2147892424,
+        "lookup": 2147894240,
+        "collect": 2147894440,
+        "rebuild_blob": 2147895144,
+        "preload_cd": 2147895364,
+        "address": 2147890936,
+        "bytes": 8216,
         "draw_bytes": 1816,
         "small_mode": true,
         "record_bytes": 37,
         "record_width_offset": 36,
-        "cache_slots": 65,
+        "cache_slots": 84,
+        "resident_cache_slots": 32,
+        "overflow_cache_ram": 2148136168,
+        "overflow_cache_bytes": 1924,
         "tile_x": 832,
         "tile_y": 388,
-        "preview_range": 2147896988,
-        "preview_place_range": 2147897004,
+        "preview_range": 2147895872,
+        "preview_place_range": 2147895888,
         "static_menu_ordinals": [
           1021,
-          1105
+          1105,
+          188
         ],
         "scalar_ordinals": [
+          7,
+          24,
           70,
           78,
           95,
           128,
+          156,
           302,
           305,
+          324,
+          327,
           328,
+          334,
+          382,
+          416,
+          418,
           431,
+          445,
+          532,
+          539,
           541,
           559,
           583,
+          601,
           702,
           722,
           726,
           731,
           733,
-          816,
+          772,
           871,
           993,
+          1000,
+          1039,
           1052,
-          1181,
+          1108,
+          1136,
+          1182,
           1184
         ],
         "preload_stack_bytes": 6848,
         "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
-        "small_ready": 2147890968,
-        "small_load_menu": 2147897136,
-        "small_invalidate": 2147897112,
-        "small_invalidate_return": 2147897116,
-        "small_loader_complete": 2147897548,
-        "small_draw": 2147897604,
+        "small_ready": 2147890960,
+        "small_load_menu": 2147896076,
+        "small_invalidate": 2147896052,
+        "small_invalidate_return": 2147896056,
+        "small_loader_complete": 2147896488,
+        "small_draw": 2147896544,
         "small_code_bytes": 1428,
         "small_fallback_count": 50,
-        "native_limit_getter": 2147899032,
-        "native_limit_label": 2147899048,
-        "equipment_mixed": 2147899056,
-        "custom_button_draw": 2147899124,
-        "preload_guard": 2147899156,
-        "field_entry": 2147899460,
-        "world_entry": 2147899492,
-        "menu_entry": 2147899524,
-        "name_entry": 2147899556,
-        "battle_entry": 2147899588,
-        "world_named_copy": 2147899632,
-        "world_party_copy": 2147899620,
+        "native_limit_getter": 2147897972,
+        "native_limit_label": 2147897988,
+        "equipment_mixed": 2147897996,
+        "custom_button_draw": 2147898064,
+        "preload_guard": 2147898096,
+        "field_entry": 2147898400,
+        "world_entry": 2147898432,
+        "menu_entry": 2147898464,
+        "name_entry": 2147898496,
+        "battle_entry": 2147898528,
+        "world_named_copy": 2147898572,
+        "world_party_copy": 2147898560,
         "mode_bytes": 796,
-        "save_reset": 2147899952,
-        "save_header_loaded": 2147899992,
-        "save_slot_written": 2147900008,
-        "save_exit": 2147900164,
+        "save_reset": 2147898892,
+        "save_header_loaded": 2147898932,
+        "save_slot_written": 2147898948,
+        "save_exit": 2147899104,
         "kernel_member": 9,
-        "kernel_text_bytes": 24022,
+        "kernel_text_bytes": 22980,
         "kernel_text_capacity": 24044,
-        "kernel_encoded_bytes": 23187,
+        "kernel_encoded_bytes": 23313,
         "kernel_source_bytes": 20312,
         "kernel_capacity_bytes": 24576,
-        "kernel_file_bytes": 23187,
+        "kernel_file_bytes": 23313,
         "recompressed_members": [],
         "compacted_members": [],
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
@@ -433,12 +458,12 @@
       "renderer": {
         "renderer_bytes": 1816,
         "entries": {
-          "measure": 2147893632,
-          "menu": 2147893700,
-          "dialog": 2147893876,
-          "find": 2147894304,
-          "draw": 2147894512,
-          "packet_room": 2147894888
+          "measure": 2147892424,
+          "menu": 2147892492,
+          "dialog": 2147892668,
+          "find": 2147893096,
+          "draw": 2147893304,
+          "packet_room": 2147893680
         },
         "scratch_vram_words": [
           832,
@@ -456,37 +481,37 @@
         "hooks": [
           {
             "site": 2147555584,
-            "entry": 2147899460,
+            "entry": 2147898400,
             "mode": "field_entry"
           },
           {
             "site": 2147554296,
-            "entry": 2147899492,
+            "entry": 2147898432,
             "mode": "world_entry"
           },
           {
             "site": 2147554344,
-            "entry": 2147899492,
+            "entry": 2147898432,
             "mode": "world_entry"
           },
           {
             "site": 2147567204,
-            "entry": 2147899588,
+            "entry": 2147898528,
             "mode": "battle_entry"
           },
           {
             "site": 2147633956,
-            "entry": 2147899524,
+            "entry": 2147898464,
             "mode": "menu_entry"
           },
           {
             "site": 2147634532,
-            "entry": 2147899556,
+            "entry": 2147898496,
             "mode": "name_entry"
           }
         ],
         "read_chain": 2147699340,
-        "resident_guard": 2147899156,
+        "resident_guard": 2147898096,
         "loads_during_render": false
       },
       "name_loader": {
@@ -506,17 +531,17 @@
         "header_count": 15,
         "header_stride": 84,
         "preview_pool_bytes": 20480,
-        "name_renderer": 2147897604,
+        "name_renderer": 2147896544,
         "save_file_layout_changed": false
       },
       "world_names": {
         "code_bytes": 163984,
         "bss_bytes": 320596,
         "file_bytes": 66430,
-        "compressed_bytes": 63747,
-        "resident_named_copy": 2147899632,
-        "resident_party_copy": 2147899620,
-        "sha256": "29ae8f3cf31fb394f540dd8dbcbe9c90356d35c2cdb54391fa6b15d1a9b50b8d"
+        "compressed_bytes": 63736,
+        "resident_named_copy": 2147898572,
+        "resident_party_copy": 2147898560,
+        "sha256": "60131acabae35778eef68102cc690ffe1f05ae03bb23069660dee6f059bddef6"
       },
       "resource": {
         "bank_lba": 317797,
@@ -526,10 +551,10 @@
         "small_bank_lba": 317807,
         "small_bank_sectors": 21,
         "track_sectors": 87,
-        "track_sha256": "18d308fa32abda88add5c304e76c39c0d4db22c2294a0b6c23c042e9ec73e1a1",
+        "track_sha256": "3d3856b6fdf9359730ff03ef1b3b9445f595b18ec59984b7a48cacad130dd60a",
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
-      "kernel_sha256": "9842b512f502d70c9b0c8854410f98d3fbf719c131d457a9c832f618ef765f04",
+      "kernel_sha256": "3459934868d3465bb04ef2d56eb3cc5ba30941cacfee1e0c17211060e79fa083",
       "menu_catalog": [
         {
           "asset": "ROOT",
@@ -816,13 +841,13 @@
         "native_marker_j_requires_existing_single_patch": true,
         "reference_shadow_roundtrips": 2350,
         "raw16_candidate_bytes": 39792,
-        "records_lzss_bytes": 11514,
-        "raw16_lzss_bytes": 14404,
         "raw_data_sha256": "7093f5a2dcd8b4d4fe1d6eec1ec3221cc3405379ec4ef9958d7d1a88ff34b415",
         "copied_reference_sha256": {
           "font0_korean.png": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f",
           "charmap.txt": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
-        }
+        },
+        "records_lzss_bytes": 11514,
+        "raw16_lzss_bytes": 14404
       },
       "small_loader": {
         "bank_ram": [
@@ -830,8 +855,12 @@
           2149541888
         ],
         "bank_bytes": 43008,
-        "bios_init_heap_start": 2148136168,
-        "bios_init_heap_size": 1362708,
+        "bios_init_heap_start": 2148138092,
+        "bios_init_heap_size": 1360784,
+        "name_cache_ram": [
+          2148136168,
+          2148138092
+        ],
         "bios_heap_end": 2149498876,
         "explicit_bank_start": 2149498880,
         "native_stack": [
@@ -839,7 +868,7 @@
           2149580800
         ],
         "loader_hook": 2147619284,
-        "loader_entry": 2147897548,
+        "loader_entry": 2147896488,
         "menu_only_bank": true,
         "invalidate_menu_returns": [
           2147634476,
@@ -852,28 +881,28 @@
         "loads_during_render": false
       },
       "kernel_text_compaction": {
-        "raw_text_saved": 1976,
+        "raw_text_saved": 1958,
         "members": [
           {
             "table": "command_help",
             "member": 9,
             "before": 478,
-            "after": 476,
-            "saved": 2
+            "after": 468,
+            "saved": 10
           },
           {
             "table": "ability_help",
             "member": 10,
             "before": 3008,
-            "after": 2088,
-            "saved": 920
+            "after": 2072,
+            "saved": 936
           },
           {
             "table": "item_help",
             "member": 11,
             "before": 1576,
-            "after": 1444,
-            "saved": 132
+            "after": 1468,
+            "saved": 108
           },
           {
             "table": "weapon_help",
@@ -893,22 +922,29 @@
             "table": "accessory_help",
             "member": 14,
             "before": 562,
-            "after": 492,
-            "saved": 70
+            "after": 484,
+            "saved": 78
+          },
+          {
+            "table": "materia_help",
+            "member": 15,
+            "before": 1432,
+            "after": 1404,
+            "saved": 28
           },
           {
             "table": "command",
             "member": 17,
             "before": 198,
-            "after": 180,
-            "saved": 18
+            "after": 176,
+            "saved": 22
           },
           {
             "table": "ability",
             "member": 18,
             "before": 2040,
-            "after": 1676,
-            "saved": 364
+            "after": 1692,
+            "saved": 348
           },
           {
             "table": "item",
@@ -921,29 +957,22 @@
             "table": "weapon",
             "member": 20,
             "before": 1280,
-            "after": 1216,
-            "saved": 64
-          },
-          {
-            "table": "armor",
-            "member": 21,
-            "before": 362,
-            "after": 356,
-            "saved": 6
+            "after": 1232,
+            "saved": 48
           },
           {
             "table": "accessory",
             "member": 22,
             "before": 322,
-            "after": 312,
-            "saved": 10
+            "after": 320,
+            "saved": 2
           },
           {
             "table": "materia",
             "member": 23,
             "before": 712,
-            "after": 656,
-            "saved": 56
+            "after": 668,
+            "saved": 44
           },
           {
             "table": "key_item",
@@ -1096,88 +1125,109 @@
       "first_page": "가각간갇갈감갑값갓갔강갖같갚갛개객갸거걱건걷걸검겁것겉게겐겟겠겨격겪견결겸겹겼경곁계고곡곤곧골곰곱곳공과곽관괄광괘괜괴굉교구국군굳굴굼굿궁궂권궤귀귄귓규그극근글긁금급긋기긴길김깁깊",
       "protected_prompt_slots": [],
       "runtime": {
-        "header": 2147890944,
-        "ordinals": 2147891008,
-        "records": 2147891140,
-        "tile72": 2147893548,
-        "draw": 2147893632,
-        "lookup": 2147895448,
-        "collect": 2147895628,
-        "rebuild_blob": 2147896332,
-        "preload_cd": 2147896512,
-        "address": 2147890944,
-        "bytes": 9268,
+        "header": 2147890936,
+        "ordinals": 2147891000,
+        "records": 2147891168,
+        "tile72": 2147892352,
+        "draw": 2147892424,
+        "lookup": 2147894240,
+        "collect": 2147894440,
+        "rebuild_blob": 2147895144,
+        "preload_cd": 2147895364,
+        "address": 2147890936,
+        "bytes": 8216,
         "draw_bytes": 1816,
         "small_mode": true,
         "record_bytes": 37,
         "record_width_offset": 36,
-        "cache_slots": 65,
+        "cache_slots": 84,
+        "resident_cache_slots": 32,
+        "overflow_cache_ram": 2148136168,
+        "overflow_cache_bytes": 1924,
         "tile_x": 832,
         "tile_y": 388,
-        "preview_range": 2147896988,
-        "preview_place_range": 2147897004,
+        "preview_range": 2147895872,
+        "preview_place_range": 2147895888,
         "static_menu_ordinals": [
           1021,
-          1105
+          1105,
+          188
         ],
         "scalar_ordinals": [
+          7,
+          24,
           70,
           78,
           95,
           128,
+          156,
           302,
           305,
+          324,
+          327,
           328,
+          334,
+          382,
+          416,
+          418,
           431,
+          445,
+          532,
+          539,
           541,
           559,
           583,
+          601,
           702,
           722,
           726,
           731,
           733,
-          816,
+          772,
           871,
           993,
+          1000,
+          1039,
           1052,
-          1181,
+          1108,
+          1136,
+          1182,
           1184
         ],
         "preload_stack_bytes": 6848,
         "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
-        "small_ready": 2147890968,
-        "small_load_menu": 2147897136,
-        "small_invalidate": 2147897112,
-        "small_invalidate_return": 2147897116,
-        "small_loader_complete": 2147897548,
-        "small_draw": 2147897604,
+        "small_ready": 2147890960,
+        "small_load_menu": 2147896076,
+        "small_invalidate": 2147896052,
+        "small_invalidate_return": 2147896056,
+        "small_loader_complete": 2147896488,
+        "small_draw": 2147896544,
         "small_code_bytes": 1428,
         "small_fallback_count": 50,
-        "native_limit_getter": 2147899032,
-        "native_limit_label": 2147899048,
-        "equipment_mixed": 2147899056,
-        "custom_button_draw": 2147899124,
-        "preload_guard": 2147899156,
-        "field_entry": 2147899460,
-        "world_entry": 2147899492,
-        "menu_entry": 2147899524,
-        "name_entry": 2147899556,
-        "battle_entry": 2147899588,
-        "world_named_copy": 2147899632,
-        "world_party_copy": 2147899620,
+        "native_limit_getter": 2147897972,
+        "native_limit_label": 2147897988,
+        "equipment_mixed": 2147897996,
+        "custom_button_draw": 2147898064,
+        "preload_guard": 2147898096,
+        "field_entry": 2147898400,
+        "world_entry": 2147898432,
+        "menu_entry": 2147898464,
+        "name_entry": 2147898496,
+        "battle_entry": 2147898528,
+        "world_named_copy": 2147898572,
+        "world_party_copy": 2147898560,
         "mode_bytes": 796,
-        "save_reset": 2147899952,
-        "save_header_loaded": 2147899992,
-        "save_slot_written": 2147900008,
-        "save_exit": 2147900164,
+        "save_reset": 2147898892,
+        "save_header_loaded": 2147898932,
+        "save_slot_written": 2147898948,
+        "save_exit": 2147899104,
         "kernel_member": 9,
-        "kernel_text_bytes": 24022,
+        "kernel_text_bytes": 22980,
         "kernel_text_capacity": 24044,
-        "kernel_encoded_bytes": 23187,
+        "kernel_encoded_bytes": 23313,
         "kernel_source_bytes": 20312,
         "kernel_capacity_bytes": 24576,
-        "kernel_file_bytes": 23187,
+        "kernel_file_bytes": 23313,
         "recompressed_members": [],
         "compacted_members": [],
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
@@ -1185,12 +1235,12 @@
       "renderer": {
         "renderer_bytes": 1816,
         "entries": {
-          "measure": 2147893632,
-          "menu": 2147893700,
-          "dialog": 2147893876,
-          "find": 2147894304,
-          "draw": 2147894512,
-          "packet_room": 2147894888
+          "measure": 2147892424,
+          "menu": 2147892492,
+          "dialog": 2147892668,
+          "find": 2147893096,
+          "draw": 2147893304,
+          "packet_room": 2147893680
         },
         "scratch_vram_words": [
           832,
@@ -1208,37 +1258,37 @@
         "hooks": [
           {
             "site": 2147555584,
-            "entry": 2147899460,
+            "entry": 2147898400,
             "mode": "field_entry"
           },
           {
             "site": 2147554296,
-            "entry": 2147899492,
+            "entry": 2147898432,
             "mode": "world_entry"
           },
           {
             "site": 2147554344,
-            "entry": 2147899492,
+            "entry": 2147898432,
             "mode": "world_entry"
           },
           {
             "site": 2147567204,
-            "entry": 2147899588,
+            "entry": 2147898528,
             "mode": "battle_entry"
           },
           {
             "site": 2147633956,
-            "entry": 2147899524,
+            "entry": 2147898464,
             "mode": "menu_entry"
           },
           {
             "site": 2147634532,
-            "entry": 2147899556,
+            "entry": 2147898496,
             "mode": "name_entry"
           }
         ],
         "read_chain": 2147699340,
-        "resident_guard": 2147899156,
+        "resident_guard": 2147898096,
         "loads_during_render": false
       },
       "name_loader": {
@@ -1258,17 +1308,17 @@
         "header_count": 15,
         "header_stride": 84,
         "preview_pool_bytes": 20480,
-        "name_renderer": 2147897604,
+        "name_renderer": 2147896544,
         "save_file_layout_changed": false
       },
       "world_names": {
         "code_bytes": 163984,
         "bss_bytes": 320596,
         "file_bytes": 66430,
-        "compressed_bytes": 63747,
-        "resident_named_copy": 2147899632,
-        "resident_party_copy": 2147899620,
-        "sha256": "29ae8f3cf31fb394f540dd8dbcbe9c90356d35c2cdb54391fa6b15d1a9b50b8d"
+        "compressed_bytes": 63736,
+        "resident_named_copy": 2147898572,
+        "resident_party_copy": 2147898560,
+        "sha256": "60131acabae35778eef68102cc690ffe1f05ae03bb23069660dee6f059bddef6"
       },
       "resource": {
         "bank_lba": 317797,
@@ -1278,10 +1328,10 @@
         "small_bank_lba": 317807,
         "small_bank_sectors": 21,
         "track_sectors": 87,
-        "track_sha256": "18d308fa32abda88add5c304e76c39c0d4db22c2294a0b6c23c042e9ec73e1a1",
+        "track_sha256": "3d3856b6fdf9359730ff03ef1b3b9445f595b18ec59984b7a48cacad130dd60a",
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
-      "kernel_sha256": "9842b512f502d70c9b0c8854410f98d3fbf719c131d457a9c832f618ef765f04",
+      "kernel_sha256": "3459934868d3465bb04ef2d56eb3cc5ba30941cacfee1e0c17211060e79fa083",
       "menu_catalog": [
         {
           "asset": "ROOT",
@@ -1568,13 +1618,13 @@
         "native_marker_j_requires_existing_single_patch": true,
         "reference_shadow_roundtrips": 2350,
         "raw16_candidate_bytes": 39792,
-        "records_lzss_bytes": 11514,
-        "raw16_lzss_bytes": 14404,
         "raw_data_sha256": "7093f5a2dcd8b4d4fe1d6eec1ec3221cc3405379ec4ef9958d7d1a88ff34b415",
         "copied_reference_sha256": {
           "font0_korean.png": "56146bb45ad786f1e77795ee7f36f815d3832c1012e5aa8112266696bdb2ce2f",
           "charmap.txt": "cc9904c6dfb1b0cd970626eda903d4b157f21dc9eef2510fde94772adfb82e9c"
-        }
+        },
+        "records_lzss_bytes": 11514,
+        "raw16_lzss_bytes": 14404
       },
       "small_loader": {
         "bank_ram": [
@@ -1582,8 +1632,12 @@
           2149541888
         ],
         "bank_bytes": 43008,
-        "bios_init_heap_start": 2148136168,
-        "bios_init_heap_size": 1362708,
+        "bios_init_heap_start": 2148138092,
+        "bios_init_heap_size": 1360784,
+        "name_cache_ram": [
+          2148136168,
+          2148138092
+        ],
         "bios_heap_end": 2149498876,
         "explicit_bank_start": 2149498880,
         "native_stack": [
@@ -1591,7 +1645,7 @@
           2149580800
         ],
         "loader_hook": 2147619284,
-        "loader_entry": 2147897548,
+        "loader_entry": 2147896488,
         "menu_only_bank": true,
         "invalidate_menu_returns": [
           2147634476,
@@ -1604,28 +1658,28 @@
         "loads_during_render": false
       },
       "kernel_text_compaction": {
-        "raw_text_saved": 1976,
+        "raw_text_saved": 1958,
         "members": [
           {
             "table": "command_help",
             "member": 9,
             "before": 478,
-            "after": 476,
-            "saved": 2
+            "after": 468,
+            "saved": 10
           },
           {
             "table": "ability_help",
             "member": 10,
             "before": 3008,
-            "after": 2088,
-            "saved": 920
+            "after": 2072,
+            "saved": 936
           },
           {
             "table": "item_help",
             "member": 11,
             "before": 1576,
-            "after": 1444,
-            "saved": 132
+            "after": 1468,
+            "saved": 108
           },
           {
             "table": "weapon_help",
@@ -1645,22 +1699,29 @@
             "table": "accessory_help",
             "member": 14,
             "before": 562,
-            "after": 492,
-            "saved": 70
+            "after": 484,
+            "saved": 78
+          },
+          {
+            "table": "materia_help",
+            "member": 15,
+            "before": 1432,
+            "after": 1404,
+            "saved": 28
           },
           {
             "table": "command",
             "member": 17,
             "before": 198,
-            "after": 180,
-            "saved": 18
+            "after": 176,
+            "saved": 22
           },
           {
             "table": "ability",
             "member": 18,
             "before": 2040,
-            "after": 1676,
-            "saved": 364
+            "after": 1692,
+            "saved": 348
           },
           {
             "table": "item",
@@ -1673,29 +1734,22 @@
             "table": "weapon",
             "member": 20,
             "before": 1280,
-            "after": 1216,
-            "saved": 64
-          },
-          {
-            "table": "armor",
-            "member": 21,
-            "before": 362,
-            "after": 356,
-            "saved": 6
+            "after": 1232,
+            "saved": 48
           },
           {
             "table": "accessory",
             "member": 22,
             "before": 322,
-            "after": 312,
-            "saved": 10
+            "after": 320,
+            "saved": 2
           },
           {
             "table": "materia",
             "member": 23,
             "before": 712,
-            "after": 656,
-            "saved": 56
+            "after": 668,
+            "saved": 44
           },
           {
             "table": "key_item",
@@ -1848,88 +1902,109 @@
       "first_page": "가각간갇갈감갑값갓갔강갖같갚갛개객갸거걱건걷걸검겁것겉게겐겟겠겨격겪견결겸겹겼경곁계고곡곤곧골곰곱곳공과곽관괄광괘괜괴굉교구국군굳굴굼굿궁궂권궤귀귄귓규그극근글긁금급긋기긴길김깁깊",
       "protected_prompt_slots": [],
       "runtime": {
-        "header": 2147890944,
-        "ordinals": 2147891008,
-        "records": 2147891140,
-        "tile72": 2147893548,
-        "draw": 2147893632,
-        "lookup": 2147895448,
-        "collect": 2147895628,
-        "rebuild_blob": 2147896332,
-        "preload_cd": 2147896512,
-        "address": 2147890944,
-        "bytes": 9268,
+        "header": 2147890936,
+        "ordinals": 2147891000,
+        "records": 2147891168,
+        "tile72": 2147892352,
+        "draw": 2147892424,
+        "lookup": 2147894240,
+        "collect": 2147894440,
+        "rebuild_blob": 2147895144,
+        "preload_cd": 2147895364,
+        "address": 2147890936,
+        "bytes": 8216,
         "draw_bytes": 1816,
         "small_mode": true,
         "record_bytes": 37,
         "record_width_offset": 36,
-        "cache_slots": 65,
+        "cache_slots": 84,
+        "resident_cache_slots": 32,
+        "overflow_cache_ram": 2148136168,
+        "overflow_cache_bytes": 1924,
         "tile_x": 832,
         "tile_y": 388,
-        "preview_range": 2147896988,
-        "preview_place_range": 2147897004,
+        "preview_range": 2147895872,
+        "preview_place_range": 2147895888,
         "static_menu_ordinals": [
           1021,
-          1105
+          1105,
+          188
         ],
         "scalar_ordinals": [
+          7,
+          24,
           70,
           78,
           95,
           128,
+          156,
           302,
           305,
+          324,
+          327,
           328,
+          334,
+          382,
+          416,
+          418,
           431,
+          445,
+          532,
+          539,
           541,
           559,
           583,
+          601,
           702,
           722,
           726,
           731,
           733,
-          816,
+          772,
           871,
           993,
+          1000,
+          1039,
           1052,
-          1181,
+          1108,
+          1136,
+          1182,
           1184
         ],
         "preload_stack_bytes": 6848,
         "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
-        "small_ready": 2147890968,
-        "small_load_menu": 2147897136,
-        "small_invalidate": 2147897112,
-        "small_invalidate_return": 2147897116,
-        "small_loader_complete": 2147897548,
-        "small_draw": 2147897604,
+        "small_ready": 2147890960,
+        "small_load_menu": 2147896076,
+        "small_invalidate": 2147896052,
+        "small_invalidate_return": 2147896056,
+        "small_loader_complete": 2147896488,
+        "small_draw": 2147896544,
         "small_code_bytes": 1428,
         "small_fallback_count": 50,
-        "native_limit_getter": 2147899032,
-        "native_limit_label": 2147899048,
-        "equipment_mixed": 2147899056,
-        "custom_button_draw": 2147899124,
-        "preload_guard": 2147899156,
-        "field_entry": 2147899460,
-        "world_entry": 2147899492,
-        "menu_entry": 2147899524,
-        "name_entry": 2147899556,
-        "battle_entry": 2147899588,
-        "world_named_copy": 2147899632,
-        "world_party_copy": 2147899620,
+        "native_limit_getter": 2147897972,
+        "native_limit_label": 2147897988,
+        "equipment_mixed": 2147897996,
+        "custom_button_draw": 2147898064,
+        "preload_guard": 2147898096,
+        "field_entry": 2147898400,
+        "world_entry": 2147898432,
+        "menu_entry": 2147898464,
+        "name_entry": 2147898496,
+        "battle_entry": 2147898528,
+        "world_named_copy": 2147898572,
+        "world_party_copy": 2147898560,
         "mode_bytes": 796,
-        "save_reset": 2147899952,
-        "save_header_loaded": 2147899992,
-        "save_slot_written": 2147900008,
-        "save_exit": 2147900164,
+        "save_reset": 2147898892,
+        "save_header_loaded": 2147898932,
+        "save_slot_written": 2147898948,
+        "save_exit": 2147899104,
         "kernel_member": 9,
-        "kernel_text_bytes": 24022,
+        "kernel_text_bytes": 22980,
         "kernel_text_capacity": 24044,
-        "kernel_encoded_bytes": 23187,
+        "kernel_encoded_bytes": 23313,
         "kernel_source_bytes": 20312,
         "kernel_capacity_bytes": 24576,
-        "kernel_file_bytes": 23187,
+        "kernel_file_bytes": 23313,
         "recompressed_members": [],
         "compacted_members": [],
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
@@ -1937,12 +2012,12 @@
       "renderer": {
         "renderer_bytes": 1816,
         "entries": {
-          "measure": 2147893632,
-          "menu": 2147893700,
-          "dialog": 2147893876,
-          "find": 2147894304,
-          "draw": 2147894512,
-          "packet_room": 2147894888
+          "measure": 2147892424,
+          "menu": 2147892492,
+          "dialog": 2147892668,
+          "find": 2147893096,
+          "draw": 2147893304,
+          "packet_room": 2147893680
         },
         "scratch_vram_words": [
           832,
@@ -1960,37 +2035,37 @@
         "hooks": [
           {
             "site": 2147555584,
-            "entry": 2147899460,
+            "entry": 2147898400,
             "mode": "field_entry"
           },
           {
             "site": 2147554296,
-            "entry": 2147899492,
+            "entry": 2147898432,
             "mode": "world_entry"
           },
           {
             "site": 2147554344,
-            "entry": 2147899492,
+            "entry": 2147898432,
             "mode": "world_entry"
           },
           {
             "site": 2147567204,
-            "entry": 2147899588,
+            "entry": 2147898528,
             "mode": "battle_entry"
           },
           {
             "site": 2147633956,
-            "entry": 2147899524,
+            "entry": 2147898464,
             "mode": "menu_entry"
           },
           {
             "site": 2147634532,
-            "entry": 2147899556,
+            "entry": 2147898496,
             "mode": "name_entry"
           }
         ],
         "read_chain": 2147699340,
-        "resident_guard": 2147899156,
+        "resident_guard": 2147898096,
         "loads_during_render": false
       },
       "name_loader": {
@@ -2010,17 +2085,17 @@
         "header_count": 15,
         "header_stride": 84,
         "preview_pool_bytes": 20480,
-        "name_renderer": 2147897604,
+        "name_renderer": 2147896544,
         "save_file_layout_changed": false
       },
       "world_names": {
         "code_bytes": 163984,
         "bss_bytes": 320596,
         "file_bytes": 66430,
-        "compressed_bytes": 63747,
-        "resident_named_copy": 2147899632,
-        "resident_party_copy": 2147899620,
-        "sha256": "29ae8f3cf31fb394f540dd8dbcbe9c90356d35c2cdb54391fa6b15d1a9b50b8d"
+        "compressed_bytes": 63736,
+        "resident_named_copy": 2147898572,
+        "resident_party_copy": 2147898560,
+        "sha256": "60131acabae35778eef68102cc690ffe1f05ae03bb23069660dee6f059bddef6"
       },
       "resource": {
         "bank_lba": 317797,
@@ -2030,10 +2105,10 @@
         "small_bank_lba": 317807,
         "small_bank_sectors": 21,
         "track_sectors": 87,
-        "track_sha256": "18d308fa32abda88add5c304e76c39c0d4db22c2294a0b6c23c042e9ec73e1a1",
+        "track_sha256": "3d3856b6fdf9359730ff03ef1b3b9445f595b18ec59984b7a48cacad130dd60a",
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
-      "kernel_sha256": "9842b512f502d70c9b0c8854410f98d3fbf719c131d457a9c832f618ef765f04",
+      "kernel_sha256": "3459934868d3465bb04ef2d56eb3cc5ba30941cacfee1e0c17211060e79fa083",
       "menu_catalog": [
         {
           "asset": "ROOT",

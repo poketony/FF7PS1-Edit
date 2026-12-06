@@ -1,6 +1,5 @@
 """Approved command labels and byte-preserving native table conversion."""
 import gzip
-import re
 from hashlib import sha256
 from pathlib import Path
 from struct import pack_into, unpack_from
@@ -32,10 +31,11 @@ def _verify_sources(japanese, korean):
             raise ValueError("the original command pointer table differs")
 
 
-def command_texts(project):
+def command_texts(project, plans=None):
     """Return the same32 guarded labels on all discs; no review-document dependency."""
     path = Path(project) / "Pipeline/편집할 파일/INIT/KERNEL.BIN.json"
-    plans = kernel.load_manifest(path)
+    if plans is None:
+        plans = kernel.load_manifest(path)
     outputs = []
     for number in (1, 2, 3):
         japanese, korean = _source(project, number)
@@ -67,11 +67,6 @@ def command_current_encoding(japanese, korean, texts, codes):
             raise ValueError(f"command #{index}: preserve original empty command slots")
         if any(ord(character) < 32 or character in "{}" for character in text):
             raise ValueError("command labels contain literal visible characters only")
-        original = kernel.original_text(jp[index])
-        expected_latin = re.findall(r"[A-Za-z]+", original or "")
-        found = iter(re.findall(r"[A-Za-z]+", text))
-        if any(not any(word == expected for word in found) for expected in expected_latin):
-            raise ValueError(f"command #{index}: preserve original Latin text")
         try:
             raw = b"".join(codes[character] for character in text)
         except KeyError as error:

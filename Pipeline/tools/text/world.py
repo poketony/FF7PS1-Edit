@@ -187,10 +187,17 @@ def script_names(disc):
     return [name for name in disc.directory(*disc.root["WORLD"]) if name.endswith((".EV", ".TXZ"))]
 
 
+def script_payloads(disc):
+    return {name: disc.file("WORLD", name)[1] for name in script_names(disc)}
+
+
 def reviewed_scripts(disc):
+    return parse_scripts(script_payloads(disc))
+
+
+def parse_scripts(payloads):
     prepared = {}
-    for name in script_names(disc):
-        payload = disc.file("WORLD", name)[1]
+    for name, payload in payloads.items():
         raw, start, end = script_region(payload, name)
         calls = script_calls(raw, start, end)
         prepared[name] = (payload, raw, start, end, calls)
@@ -292,16 +299,32 @@ def resize_scripts(scripts, sizes):
     return resized
 
 
-def edit_assets(project, number, disc, font, plan, align_quotes=False):
+def edit_assets(project, number, disc, font, plan, align_quotes=False, *, cache=None):
     stock = disc.file(*ASSET)[1]
-    raw = module(stock)
-    old = strings(raw)
     window = disc.file("INIT", "WINDOW.BIN")[1]
     with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
         original = Disc(stream)
-        japanese = strings(module(original.file(*ASSET)[1]))
-        codes, _, widths = fonts(window, original.file("INIT", "WINDOW.BIN")[1], font)
-    scripts = reviewed_scripts(disc)
+        source = original.file(*ASSET)[1]
+        jp_window = original.file("INIT", "WINDOW.BIN")[1]
+    payloads = script_payloads(disc)
+
+    def edit():
+        return edit_world(number, stock, source, window, jp_window, payloads, font, plan, align_quotes)
+
+    if cache is None:
+        return edit()
+    from build.cache import key
+
+    content = key(stock, source, window, jp_window, payloads, font, plan, align_quotes)
+    return cache.reuse_in_run("WORLD", number, content, edit)
+
+
+def edit_world(number, stock, source, window, jp_window, payloads, font, plan, align_quotes):
+    raw = module(stock)
+    old = strings(raw)
+    japanese = strings(module(source))
+    codes, _, widths = fonts(window, jp_window, font)
+    scripts = parse_scripts(payloads)
     expected = [b"".join(value for value, _ in row) for row in old]
     sizes = {}
     for index, (jp_bytes, ko_bytes, value) in plan.items():
@@ -313,10 +336,6 @@ def edit_assets(project, number, disc, font, plan, align_quotes=False):
         if not review.JAPANESE.search(literal):
             if normalize("NFKC", review.CONTROL.sub("", value)) != normalize("NFKC", literal):
                 raise ValueError(f"{label}: non-Japanese text permits glyph restoration only")
-        source_words = review.LATIN.findall(normalize("NFKC", literal))
-        remaining = iter(review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", value))))
-        if any(not any(word == candidate for candidate in remaining) for word in source_words):
-            raise ValueError(f"{label}: preserve every original English fragment")
         uses = [call for *_, calls in scripts.values() for call in calls.get(index, ())]
         value = encode(value, source, codes, label, choice=any(op == CHOICE for _, op, _ in uses))
         expected[index] = value

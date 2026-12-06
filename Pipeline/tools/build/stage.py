@@ -5,7 +5,7 @@ from struct import unpack_from
 from common.disc import (
     RAW_SECTOR, Disc, checksummed_sector, image_path, open_base, ppf_records, write_image,
 )
-from build.cache import digest, file_keys, key, remember
+from build.cache import key, remember
 from common.paths import EDITED
 from opening import stage as opening
 from text import legacy
@@ -59,20 +59,23 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
     resized_dialogue = []
     resized_backgrounds = []
     seen = set()
+    directories = {None: disc.root}
+    for folder in {folder for folder, _, _ in graphics if folder is not None} | {"FIELD"}:
+        directories[folder] = disc.directory(*disc.root[folder])
     assets = [("FIELD", name, replacement) for name, replacement in fields.items()]
     assets.extend(graphics)
     for folder, name, replacement in assets:
         if (folder, name) in seen:
             raise ValueError(f"{folder}/{name}: multiple changes target the same asset")
         seen.add((folder, name))
-        lba, source = disc.file(folder, name)
-        if len(replacement) != len(source):
+        lba, source_size = directories[folder][name]
+        if len(replacement) != source_size:
             if folder == "FIELD" and name.endswith(".MIM"):
-                resized_backgrounds.append((lba, len(source), len(replacement)))
+                resized_backgrounds.append((lba, source_size, len(replacement)))
             elif folder != "FIELD" or not name.endswith(".DAT") or name not in fields:
                 raise ValueError(f"{folder}/{name}: the file allocation would change")
             else:
-                resized_dialogue.append((lba, len(source), len(replacement)))
+                resized_dialogue.append((lba, source_size, len(replacement)))
             resized_fields[name] = len(replacement)
         changes.append((lba, replacement))
     if resized_fields:
@@ -108,6 +111,51 @@ def field_plan_for_cache(path):
     return {number: dict(maps) for number, maps in load_manifest(path).items()}
 
 
+def field_plans(manifests, *, cache=None):
+    from text.workspace import metadata_path
+
+    result = {}
+    for manifest in manifests:
+        version = key(cache.files((manifest, metadata_path(manifest)))) if cache else None
+        plan = remember(cache, "FIELD 편집 읽기", manifest.name, version, field_plan_for_cache, manifest)
+        for number, fields in plan.items():
+            for name, rows in fields.items():
+                combined = result.setdefault(number, {}).setdefault(name, {})
+                if combined.keys() & rows.keys():
+                    raise ValueError(f"Disc {number} {name}: repeated edit across field manifests")
+                combined.update(rows)
+    return result
+
+
+def load_edits(path, loader, cache):
+    from text.workspace import metadata_path
+
+    def load():
+        # Persist the contents without the defaultdict factories used by the parsers.
+        return {group: dict(rows) if isinstance(rows, dict) else rows for group, rows in loader(path).items()}
+
+    version = key(cache.files((path, metadata_path(path)))) if cache else None
+    return remember(cache, "비필드 편집 읽기", path.name, version, load)
+
+
+def prepare_window(project, disc, number, reviewed, command, comma_path):
+    if not reviewed and not command:
+        return None
+    from font import dialogue, small_latin
+
+    window = disc.file("INIT", "WINDOW.BIN")[1]
+    if command:
+        from text import kernel
+
+        window = kernel.edit_command_font(disc)[2]
+    if reviewed:
+        comma = dialogue.read_comma(comma_path) if comma_path.is_file() else None
+        with image_path(project / "OriginalROM-JP", number).open("rb") as reference:
+            japanese = Disc(reference).file("INIT", "WINDOW.BIN")[1]
+        window = small_latin.restore_window(dialogue.edit_window(window, comma), japanese)
+    return "INIT", "WINDOW.BIN", window
+
+
 def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=False,
             field_edits=None, font_source=None, kernel_edits=None, default_names=False,
             scene_edits=None, world_edits=None, chocobo_edits=None, *, cache=None):
@@ -122,74 +170,67 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
     font = None
     if default_names or any(value is not None for value in (field_edits, kernel_edits, scene_edits, world_edits, chocobo_edits)):
         from font.psx_pages import dialogue_source, read_glyph_source
-        font = read_glyph_source(font_source or dialogue_source(project / "Pipeline"))
+        glyph_path = font_source or dialogue_source(project / "Pipeline")
+        glyph_sources = [glyph_path / name for name in ("glyphs.csv", "glyphs.2bpp", "widths.bin")]
+        font_version = key(cache.files(glyph_sources)) if cache else None
+        font = remember(cache, "공용 글꼴 입력", "대사", font_version, read_glyph_source, glyph_path)
     if default_names or field_edits is not None:
         from text import field_edits as field_text
     if reviewed_dialogue:
-        from font import dialogue, small_latin
+        from font import small_latin
         from text import line_layout, menu_ui
 
-        comma_path = project / "Pipeline" / EDITED / "INIT" / "WINDOW.BIN" / "쉼표.png"
-        comma = dialogue.read_comma(comma_path) if comma_path.is_file() else None
+    comma_path = project / "Pipeline" / EDITED / "INIT" / "WINDOW.BIN" / "쉼표.png"
 
     if field_edits is not None:
         manifests = (field_edits,) if isinstance(field_edits, Path) else field_edits
-        from text.workspace import metadata_path
-
-        for manifest in manifests:
-            metadata = metadata_path(manifest)
-            version = key(digest(manifest), digest(metadata) if metadata else None) if cache else None
-            field_plan = remember(cache, "FIELD 편집 읽기", manifest.name, version, field_plan_for_cache, manifest)
-            for number, fields in field_plan.items():
-                for name, rows in fields.items():
-                    combined = edits.setdefault(number, {}).setdefault(name, {})
-                    if combined.keys() & rows.keys():
-                        raise ValueError(f"Disc {number} {name}: repeated edit across field manifests")
-                    combined.update(rows)
+        edits = field_plans(manifests, cache=cache)
     if default_names or kernel_edits is not None or scene_edits is not None:
         from text import kernel
     if default_names:
         from text import default_names as names
     if kernel_edits is not None:
-        kernel_plan = kernel.load_manifest(kernel_edits)
+        kernel_plan = load_edits(kernel_edits, kernel.load_manifest, cache)
     if scene_edits is not None:
         from text import scene
-        scene_plan = scene.load_manifest(scene_edits)
+        scene_plan = load_edits(scene_edits, scene.load_manifest, cache)
     if world_edits is not None:
         from text import world
-        world_plan = world.load_manifest(world_edits)
+        world_plan = load_edits(world_edits, world.load_manifest, cache)
     if chocobo_edits is not None:
         from text import chocobo
-        chocobo_plan = chocobo.load_manifest(chocobo_edits)
+        chocobo_plan = load_edits(chocobo_edits, chocobo.load_manifest, cache)
 
     source = project / "OriginalROM"
     edited = project / "Pipeline" / EDITED
     if cache:
         sources = cache.sources
-        font_key = key(font)
-        names_key = file_keys((edited / "INIT/기본 이름.json",))
-        menu_key = file_keys([*(edited / "MENU").glob("*.json"), edited / "ROOT/SLPS.json"])
-        small_font_key = file_keys((edited / "INIT/WINDOW.BIN").rglob("*.png"))
-        graphics_keys = {path: file_keys([path, *path.parent.rglob("*.png")]) for path in graphics_edits or ()}
+        font_key = key(font_version, cache.tool("공용 글꼴 입력"))
+        book_key = cache.files((cache.codebook,))
+        names_key = cache.files((edited / "INIT/기본 이름.json",))
+        menu_key = cache.files([*(edited / "MENU").glob("*.json"), edited / "ROOT/SLPS.json"])
+        small_font_key = cache.files((*cache.font_inputs, *(edited / "INIT/WINDOW.BIN").rglob("*.png")))
+        graphics_keys = {path: cache.files([path, *path.parent.rglob("*.png")]) for path in graphics_edits or ()}
     prepared = PreparedDiscs()
     for number in (1, 2, 3):
         print(f"Disc {number}: rebuilding edits from the source ROM", flush=True)
         path = image_path(source, number)
-        with open_base(path, number) as stream:
+        with (cache.open_source(path, number) if cache else open_base(path, number)) as stream:
             disc = Disc(stream)
-            disc_key = key(sources[number - 1], sources[number + 2], font_key) if cache else None
+            source_key = cache.disc_version(number) if cache else None
+            disc_key = key(source_key, font_key) if cache else None
+            code_key = key(disc_key, book_key) if cache else None
             changes = []
             for manifest in graphics_edits or ():
                 version = key(sources, graphics_keys[manifest]) if cache else None
                 changes.extend(remember(cache, "그래픽", (number, str(manifest)), version,
                                         graphics.edits_for_disc, project, disc, number, manifest))
-            version = key(disc_key, opening_only, reviewed_dialogue) if cache else None
+            version = key(source_key, opening_only, reviewed_dialogue) if cache else None
             fields = remember(cache, "오프닝", number, version, prepared_dialogue,
                               project, number, disc, opening_only, reviewed_dialogue)
             if reviewed_dialogue:
-                version = key(disc_key, menu_key) if cache else None
-                menu_assets = remember(cache, "메뉴", number, version, menu_ui.edits_for_disc,
-                                       project, number, disc, font=font)
+                menu_assets = menu_ui.edits_for_disc(project, number, disc, font=font, cache=cache,
+                                                     version=disc_key)
                 for folder, name, data in menu_assets:
                     if folder is None:
                         data = small_latin.patch_menu_renderer(data)
@@ -200,30 +241,28 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                                         project, number, disc, font))
             scene_index = None
             if number in scene_plan:
-                version = key(disc_key, repr(scene_plan[number])) if cache else None
+                version = key(code_key, scene_plan[number]) if cache else None
                 battle_asset, scene_index = remember(cache, "SCENE", number, version, scene.edit_asset,
                                                      project, number, disc, font, scene_plan[number])
                 changes.append(battle_asset)
             if number in world_plan:
-                version = key(disc_key, repr(world_plan[number]), reviewed_dialogue) if cache else None
-                changes.extend(remember(cache, "WORLD", number, version, world.edit_assets,
-                                        project, number, disc, font, world_plan[number], align_quotes=reviewed_dialogue))
+                version = key(disc_key, world_plan[number], reviewed_dialogue) if cache else None
+                def edit_world():
+                    return world.edit_assets(project, number, disc, font, world_plan[number],
+                                             align_quotes=reviewed_dialogue, cache=cache)
+
+                changes.extend(remember(cache, "WORLD", number, version, edit_world))
             kernel_asset = None
-            window_asset = None
+            plan = kernel_plan.get(number, {})
             if number in kernel_plan or default_names or scene_index is not None:
-                plan = kernel_plan.get(number, {})
-                version = key(disc_key, repr(plan), default_names, names_key, scene_index) if cache else None
+                version = key(code_key, plan, default_names, names_key, scene_index) if cache else None
                 kernel_asset = remember(cache, "KERNEL", number, version, kernel.edit_asset,
                                         project, number, disc, font, plan, default_names, scene_index)
                 changes.append(kernel_asset)
-                if any("싸" in text for _, _, text in plan.get("command", {}).values()):
-                    window_asset = kernel.edit_command_font(disc)
-            if reviewed_dialogue:
-                window = window_asset[2] if window_asset is not None else disc.file("INIT", "WINDOW.BIN")[1]
-                with image_path(project / "OriginalROM-JP", number).open("rb") as reference:
-                    japanese_window = Disc(reference).file("INIT", "WINDOW.BIN")[1]
-                updated_window = dialogue.edit_window(window, comma)
-                window_asset = ("INIT", "WINDOW.BIN", small_latin.restore_window(updated_window, japanese_window))
+            command = any("싸" in text for _, _, text in plan.get("command", {}).values())
+            version = key(source_key, reviewed_dialogue, command, cache.files((comma_path,))) if cache else None
+            window_asset = remember(cache, "WINDOW", number, version, prepare_window,
+                                    project, disc, number, reviewed_dialogue, command, comma_path)
             if window_asset is not None:
                 changes.append(window_asset)
             if number in edits or default_names:
@@ -232,10 +271,10 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                                           display_window=window_asset[2] if window_asset is not None else None,
                                           align_quotes=reviewed_dialogue, cache=cache)
             if reviewed_dialogue:
-                line_layout.align_fields(disc, fields, font, cache=cache)
+                line_layout.align_fields(disc, fields, font, cache=cache, number=number)
             if chocobo_edits is not None:
                 kernel_data = kernel_asset[2] if kernel_asset else disc.file(*chocobo.KERNEL)[1]
-                version = key(disc_key, repr(chocobo_plan), kernel_data) if cache else None
+                version = key(disc_key, chocobo_plan, chocobo.prize_version(kernel_data)) if cache else None
                 changes.append(remember(cache, "초코보", number, version, chocobo.edit_asset,
                                         project, number, disc, font, chocobo_plan, kernel_data))
             name_records = b""
@@ -251,10 +290,12 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                                            ("BATTLE", "SCENE.BIN"), ("BATTLE", "BATTLE.X")})
                     runtime_input = [change for change in changes if change[:2] in runtime_assets]
                     other_assets = [change for change in changes if change[:2] not in runtime_assets]
-                    version = key(disc_key, menu_key, names_key, small_font_key, runtime_input)
+                    commands = {n: {"command": rows.get("command", {})} for n, rows in kernel_plan.items()}
+                    version = key(disc_key, menu_key, names_key, small_font_key, runtime_input, commands)
                     runtime_output, name_records, track, evidence = cache.remember(
                         "이름·메뉴 런타임", number, version, name_build.apply,
                         project, number, disc, font, runtime_input, font_source,
+                        cache=cache, command_plans=commands,
                     )
                     changes = runtime_output + other_assets
                 else:

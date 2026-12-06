@@ -10,8 +10,6 @@ from struct import pack, pack_into, unpack_from
 import re
 
 from text import kernel, review
-from text.ff7tools import ff7text
-from unicodedata import normalize
 
 TEXT, END, WINDOW = 0x10, 0x11, 0x12
 MAX_WIDTH = 352  # Menu is 384px wide: 16px border and an 8px margin on both sides.
@@ -117,10 +115,6 @@ def replace_extras(japanese, current, raw, entries, codes, widths):
             if bytes.fromhex(entry["japanese_hex"]) != arg:
                 raise ValueError(f"tutorial {block}/{index}: Japanese text changed")
             text = entry["text"]
-            source_words = review.LATIN.findall(normalize("NFKC", ff7text.decodeKernel(arg, japanese=True)))
-            remaining = iter(review.LATIN.findall(text))
-            if any(not any(word == candidate for candidate in remaining) for word in source_words):
-                raise ValueError(f"tutorial {block}/{index}: original English changed")
             chunks = split_text(text, widths)
             assert "".join(chunks) == text
             for chunk in chunks:

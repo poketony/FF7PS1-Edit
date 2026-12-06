@@ -554,14 +554,6 @@ def compile_view(asset, view=None):
         text = normalize("NFC", row["번역문"])
         if not text.strip() or any(ord(c) < 32 for c in text) or re.search(r"<[0-9A-Fa-f]{2,}>|[{}]", text):
             raise ValueError(f"{asset}: 제어 코드 없이 번역문만 입력하세요")
-        english = re.findall(r"[A-Za-z][A-Za-z0-9]*", canonical(japanese))
-        if japanese == "HPMPチェンジ" and text == "HP MP 체인지":
-            english = ["HP", "MP"]  # Explicitly approved spacing of the same two units.
-        words = iter(re.findall(r"[A-Za-z][A-Za-z0-9]*", text))
-        if any(not any(word == expected for word in words) for expected in english):
-            raise ValueError(f"{asset}: 원래 영문은 그대로 유지하세요")
-        if not re.search("[ぁ-ヶ一-龯]", japanese) and text != original["번역문"]:
-            raise ValueError(f"{asset}: 원래 영문·숫자 표기는 보호됩니다")
         result[japanese] = text
     return result
 
@@ -706,25 +698,30 @@ def encode(slot, text, codes, metric):
     return data, width
 
 
-def inspect_asset(asset, japanese, codes, metric, view=None):
-    values = compile_view(asset, view)
+def inspect_asset(asset, japanese, codes, metric, view=None, *, values=None):
+    values = compile_view(asset, view) if values is None else values
     result = []
     for slot in slots(asset):
-        block = japanese[slot.source_offset:slot.source_offset + slot.source_size]
-        if not block or 255 not in block or canonical(decodeKernel(block, japanese=True)) != canonical(slot.japanese):
-            raise ValueError(f"{asset}: the declared menu source is not Japanese text at {slot.source_offset:#x}")
-        data, width = encode(slot, values[slot.japanese], codes, metric)
+        data, width = inspect_slot(slot, japanese, codes, metric, values[slot.japanese])
         result.append((slot, data, width))
     return result
+
+
+def inspect_slot(slot, japanese, codes, metric, value):
+    block = japanese[slot.source_offset:slot.source_offset + slot.source_size]
+    if not block or 255 not in block or canonical(decodeKernel(block, japanese=True)) != canonical(slot.japanese):
+        raise ValueError(f"{slot.asset}: the declared menu source is not Japanese text at {slot.source_offset:#x}")
+    return encode(slot, value, codes, metric)
 
 
 def _call_offset(asset, address, raw):
     return address - unpack_from("<I", raw, 0x18)[0] + 0x800 if asset == "ROOT" else address
 
 
-def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_draw_address=None, extras_only=False, page_wrappers=None, current_small_draw=None, custom_button_draw_address=None):
+def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_draw_address=None, extras_only=False, page_wrappers=None, current_small_draw=None, custom_button_draw_address=None, *, values=None):
     """Return one composed asset; never write user files, PPFs or ROMs."""
-    entries = inspect_asset(asset, japanese, codes, metric, view)
+    values = compile_view(asset, view) if values is None else values
+    entries = inspect_asset(asset, japanese, codes, metric, values=values)
     if extras_only:
         owned = legacy_offsets(asset)
         entries = [row for row in entries if row[0].source_offset not in owned]

@@ -194,7 +194,7 @@ def patch_executable(executable, entries):
                             "menu_only_bank": True, "invalidate_menu_returns": [r[0] for r in MENU_RETURNS], "loads_during_render": False}
 
 
-def compact_kernel_text(data):
+def compact_kernel_members(chunks):
     """Compact complete text blocks, checking all expanded strings verbatim.
 
     Call before name_runtime.kernel_payload: member9 must contain text only.
@@ -203,13 +203,10 @@ def compact_kernel_text(data):
     blocks whose native getters expand them. Raw members are four-byte aligned.
     """
     from text import kernel
-    from font.field_runtime import pack_overlay
 
-    chunks = kernel.archive(data)
     if b"FF7N" in chunks[9].data:
         raise ValueError("compact KERNEL text before appending a resident name runtime")
     raw = [chunk.data for chunk in chunks]
-    encoded = [chunk.encoded for chunk in chunks]
     changes, skipped = [], []
     for name, (index, count) in kernel.TABLES.items():
         if index < 9:
@@ -244,11 +241,24 @@ def compact_kernel_text(data):
         after = kernel.strings(candidate, count, small)
         if [(r.raw, r.terminated) for r in after] != [(r.raw, r.terminated) for r in entries]:
             raise ValueError(f"{name}: compacted text/control bytes differ")
-        compressed = min(gzip.compress(candidate, compresslevel=9, mtime=0), pack_overlay(candidate), key=len)
-        encoded[index] = pack("<3H", len(compressed), len(candidate), chunks[index].kind) + compressed
         changes.append({"table": name, "member": index, "before": len(raw[index]),
                         "after": len(candidate), "saved": len(raw[index]) - len(candidate)})
         raw[index] = candidate
+    return raw, changes, skipped
+
+
+def compact_kernel_text(data):
+    from text import kernel
+    from font.field_runtime import pack_overlay
+
+    chunks = kernel.archive(data)
+    raw, changes, skipped = compact_kernel_members(chunks)
+    encoded = [chunk.encoded for chunk in chunks]
+    for row in changes:
+        index = row["member"]
+        candidate = raw[index]
+        compressed = min(gzip.compress(candidate, compresslevel=9, mtime=0), pack_overlay(candidate), key=len)
+        encoded[index] = pack("<3H", len(compressed), len(candidate), chunks[index].kind) + compressed
     output = b"".join(encoded)
     if len(output) > len(data):
         raise ValueError("compacted KERNEL needs more than its existing encoded allocation")

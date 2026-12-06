@@ -334,7 +334,7 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         for index in sorted(sizes.keys() - reported):
             needed_width, needed_height = sizes[index]
             if needed_width > limits[0] or needed_height > limits[1]:
-                print(f"{label} #{index}: 대사창에 {needed_width}×{needed_height}px 필요 "
+                print(f"경고 | {label} #{index}: 대사창에 {needed_width}×{needed_height}px 필요 "
                       f"(한도 {limits[0]}×{limits[1]}px). 기존 크기 설정을 유지합니다.", flush=True)
                 reported.add(index)
 

@@ -55,7 +55,7 @@ def racer_parts(index, name):
 
 def eligible_racer(source, current, reading):
     japanese, korean = render(source), render(current, reading)
-    return bool(review.JAPANESE.search(japanese) and not kernel.western(japanese)
+    return bool(review.JAPANESE.search(japanese)
                 and korean and "<" not in korean)
 
 
@@ -84,10 +84,22 @@ def load_manifest(path):
     return plan
 
 
+
+def prize_version(data):
+    members = kernel.archive(data)
+    tables = {table: kernel.strings(members[chunk].data, count)
+              for table, (chunk, count) in kernel.TABLES.items()
+              if any(prize_table == table for prize_table, _ in PRIZE_ITEMS)}
+    return tuple((tables[table][index].raw, tables[table][index].terminated)
+                 for table, index in PRIZE_ITEMS)
+
+
 def sync_prizes(raw, japanese, japanese_kernel, current_kernel):
+    sync_prize_members(raw, japanese, kernel.archive(japanese_kernel), kernel.archive(current_kernel))
+
+
+def sync_prize_members(raw, japanese, original_tables, current_tables):
     _, start, count, stride, _ = PRIZES
-    original_tables = kernel.archive(japanese_kernel)
-    current_tables = kernel.archive(current_kernel)
     catalog = {}
     for table in {table for table, _ in PRIZE_ITEMS}:
         chunk, table_size = kernel.TABLES[table]
@@ -102,7 +114,7 @@ def sync_prizes(raw, japanese, japanese_kernel, current_kernel):
         ja = render(stock)
         replacement = current[item]
         if (not originals[item].terminated or ja != kernel.original_text(originals[item])
-                or not review.JAPANESE.search(ja) or kernel.western(ja)):
+                or not review.JAPANESE.search(ja)):
             raise ValueError(f"chocobo prize {index}: Japanese prize and kernel item differ")
         if (not replacement.terminated or len(replacement.raw) >= stride
                 or not all(glyph for _, glyph in kernel.tokens(replacement.raw))):
@@ -123,7 +135,7 @@ def edit_racers(raw, japanese, codes, plan):
             continue
         jp_guard, ko_guard, edits = plan[index]
         ja = render(source)
-        if source != jp_guard or active != ko_guard or not review.JAPANESE.search(ja) or kernel.western(ja):
+        if source != jp_guard or active != ko_guard or not review.JAPANESE.search(ja):
             raise ValueError(f"racer {index}: source name differs or includes protected Latin text")
         fragments = []
         for part, value in zip(racer_parts(index, active), edits, strict=True):
@@ -144,7 +156,7 @@ def edit_special(raw, japanese, codes, change):
     _, at, _, _, size = SPECIAL
     jp, ko, text = change
     if (japanese[at:at + size] != jp or raw[at:at + size] != ko
-            or not review.JAPANESE.search(render(jp)) or kernel.western(render(jp))):
+            or not review.JAPANESE.search(render(jp))):
         raise ValueError("the original chocobo special name differs")
     try:
         value = b"".join(codes[character] for character in text)
@@ -155,7 +167,7 @@ def edit_special(raw, japanese, codes, change):
     raw[at:at + size] = (value + b"\xff").ljust(size, b"\0")
 
 
-def edit_asset(project, number, disc, font, plan, current_kernel):
+def prepare_overlay(project, number, disc, font, plan, kernel_members):
     stock = disc.file(*ASSET)[1]
     current = bytearray(overlay(stock))
     with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
@@ -164,11 +176,16 @@ def edit_asset(project, number, disc, font, plan, current_kernel):
         codes, _ = field_edits.native_codes(
             disc.file("INIT", "WINDOW.BIN")[1], jp.file("INIT", "WINDOW.BIN")[1], font,
         )
-        sync_prizes(current, japanese, jp.file(*KERNEL)[1], current_kernel)
+        sync_prize_members(current, japanese, kernel.archive(jp.file(*KERNEL)[1]), kernel_members)
     edit_racers(current, japanese, codes, plan)
     if "special_name" in plan:
         edit_special(current, japanese, codes, plan["special_name"])
 
+    return stock, current
+
+
+def edit_asset(project, number, disc, font, plan, current_kernel):
+    stock, current = prepare_overlay(project, number, disc, font, plan, kernel.archive(current_kernel))
     # A smaller DEFLATE block buffer fits the Japanese loader's fixed read length.
     compressor = compressobj(9, DEFLATED, 31, memLevel=6)
     packed = stock[:8] + compressor.compress(current) + compressor.flush()

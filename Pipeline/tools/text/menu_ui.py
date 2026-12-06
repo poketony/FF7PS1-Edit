@@ -6,7 +6,7 @@ from struct import pack_into
 from common.disc import Disc, image_path
 from common.paths import EDITED
 from font.psx_pages import dialogue_source, read_glyph_source
-from font.stage import NATIVE_BANKS, window_sections
+from font.stage import advances
 from text import field_edits, review
 from text.ff7tools.ff7text import decodeKernel
 
@@ -85,18 +85,6 @@ DRAW_CALLS = {
 EQUIPMENT_INDENTS = {"STATMENU.MNU": 0x09FC, "FORMMENU.MNU": 0x0648}
 
 
-def advances(window):
-    widths = window_sections(window)[-1]
-    result = {}
-    start = 0
-    for label, _, _, _, count in NATIVE_BANKS:
-        prefix = b"" if label == "base" else bytes.fromhex(label)
-        for index, value in enumerate(widths[start:start + count]):
-            result[prefix + bytes((index,))] = (value & 31) + (value >> 5)
-        start += count
-    return result
-
-
 def replace_labels(raw, reference, entries, codes, reading, metric, asset=None):
     changed = bytearray(raw)
     for label in entries:
@@ -149,7 +137,7 @@ def replace_item_tabs(raw, reference, entries, codes, metric):
     return bytes(changed)
 
 
-def label_entries(number, edited=None):
+def label_entries(number, edited=None, only=None):
     executable = f"SLPS_010.{56 + number}"
     original = {
         (None, executable): MAIN,
@@ -162,6 +150,8 @@ def label_entries(number, edited=None):
     edited = edited or Path(__file__).resolve().parents[2] / EDITED
     result = {}
     for (directory, asset), labels in original.items():
+        if only is not None and (directory, asset) != only:
+            continue
         source = edited / ("ROOT/SLPS.json" if directory is None else f"{directory}/{asset}.json")
         values = json.loads(source.read_text(encoding="utf-8-sig"))
         from text.menu_catalog import default_view
@@ -188,24 +178,39 @@ def prepare_small_labels(asset, raw):
     return bytes(changed)
 
 
-def edits_for_disc(project, number, stock, source=None, font=None):
+def edits_for_disc(project, number, stock, source=None, font=None, *, cache=None, version=None):
+    from build.cache import key, remember
+
     source = stock if source is None else source
-    window = stock.file("INIT", "WINDOW.BIN")[1]
     if font is None:
         font = read_glyph_source(dialogue_source(project / "Pipeline"))
+    edited = project / "Pipeline" / EDITED
+    targets = [(None, f"SLPS_010.{56 + number}")]
+    targets.extend(("MENU", f"{name}MENU.MNU") for name in ("SAVE", "ITEM", "EQIP", "STAT", "FORM"))
+    context = None
     with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
         reference = Disc(stream)
-        japanese = reference.file("INIT", "WINDOW.BIN")[1]
-        codes, reading = field_edits.native_codes(window, japanese, font)
-        metric = advances(window)
         assets = []
-        for (directory, asset), entries in label_entries(number, project / "Pipeline" / EDITED).items():
-            raw = source.file(directory, asset)[1]
-            jp_data = reference.file(directory, asset)[1]
-            updated = (replace_item_tabs(raw, jp_data, entries, codes, metric) if asset == "ITEMMENU.MNU"
-                       else replace_labels(raw, jp_data, entries, codes, reading, metric,
-                                           "ROOT" if directory is None else asset))
-            if asset in DRAW_CALLS:
-                updated = prepare_small_labels(asset, updated)
-            assets.append((directory, asset, updated))
+        for directory, asset in targets:
+            relative = "ROOT/SLPS.json" if directory is None else f"{directory}/{asset}.json"
+            stamp = key(version, cache.files((edited / relative,))) if cache else None
+
+            def edit():
+                nonlocal context
+                if context is None:
+                    window = stock.file("INIT", "WINDOW.BIN")[1]
+                    japanese = reference.file("INIT", "WINDOW.BIN")[1]
+                    context = (*field_edits.native_codes(window, japanese, font), advances(window))
+                codes, reading, metric = context
+                entries = label_entries(number, edited, (directory, asset))[directory, asset]
+                raw = source.file(directory, asset)[1]
+                jp_data = reference.file(directory, asset)[1]
+                updated = (replace_item_tabs(raw, jp_data, entries, codes, metric) if asset == "ITEMMENU.MNU"
+                           else replace_labels(raw, jp_data, entries, codes, reading, metric,
+                                               "ROOT" if directory is None else asset))
+                if asset in DRAW_CALLS:
+                    updated = prepare_small_labels(asset, updated)
+                return directory, asset, updated
+
+            assets.append(remember(cache, "메뉴", (number, asset), stamp, edit))
         return assets

@@ -2,7 +2,7 @@ from struct import error, pack, pack_into, unpack_from
 
 from common import lzss
 from common.disc import data_allocation
-from common.field import FieldCapacityError, pack_field
+from common.field import FieldCapacityError
 from font import field_runtime
 from text import review
 
@@ -90,6 +90,7 @@ def align_strings(layout, name, added=None, original=None):
         free[layout.end:] = bytes(len(free) - layout.end)
         # Relocated translations can leave original strings behind. Reclaim
         # only exact, now-unreferenced copies of the source disc's strings.
+        original = original() if callable(original) else original
         if original is not None and original.table == layout.table:
             for span in original.spans:
                 if (span is not None and start <= span.start <= span.stop < layout.end
@@ -126,22 +127,19 @@ def align_field(name, stored, stock, glyphs, edited):
         # The disc also labels non-field data and dummy files .DAT.
         return None
     added = field_runtime.read_field_glyphs(layout.raw, glyphs)
-    original = review.read_field(stock) if edited else layout
+    original = (lambda: review.read_field(stock)) if edited else None
     revised, corrections = align_strings(layout, name, added, original)
     if not corrections:
         return None
     length, = unpack_from("<I", stored)
     packed = lzss.patch_literals_and_references(stored[4:4 + length], revised)
     if packed is None:
-        try:
-            result = pack_field(stored, revised, name, capacity=len(stored))
-        except FieldCapacityError:
+        packed = lzss.compress(revised)
+        if len(packed) + 4 > len(stored):
             packed = lzss.compress_compact(revised)
-            result = pack("<I", len(packed)) + packed
-            if len(result) > data_allocation(len(stored)):
-                raise FieldCapacityError(f"{name}: aligned dialogue exceeds its CD sectors")
-    else:
-        result = (pack("<I", len(packed)) + packed).ljust(len(stored), b"\0")
+        if len(packed) + 4 > data_allocation(len(stored)):
+            raise FieldCapacityError(f"{name}: aligned dialogue exceeds its CD sectors")
+    result = (pack("<I", len(packed)) + packed).ljust(len(stored), b"\0")
     checked = review.read_field(result)
     if (checked.raw != revised or len(checked.raw) != len(layout.raw)
             or checked.references != layout.references):
@@ -149,18 +147,31 @@ def align_field(name, stored, stock, glyphs, edited):
     return result
 
 
-def align_fields(disc, fields, font=None, *, cache=None):
+def align_fields(disc, fields, font=None, *, cache=None, number=None):
     from build.cache import key, remember
 
-    glyphs = field_runtime.glyph_characters(font) if font else {}
-    font_key = key(font) if cache else None
+    glyphs = None
+    content_font = key(font) if cache else None
+    font_key = key(cache.disc_version(number), content_font) if cache else None
     for name, (lba, size) in disc.directory(*disc.root["FIELD"]).items():
         if not name.endswith(".DAT"):
             continue
-        edited = name in fields
-        stock = disc.read(lba, size)
-        stored = fields[name] if edited else stock
-        version = key(font_key, stored, stock, edited) if cache else None
-        result = remember(cache, "FIELD 문단 정렬", name, version, align_field, name, stored, stock, glyphs, edited)
+        stored = fields.get(name)
+        version = key(font_key, stored) if cache else None
+
+        def align():
+            nonlocal glyphs
+            if glyphs is None:
+                glyphs = field_runtime.glyph_characters(font) if font else {}
+            stock = disc.read(lba, size)
+            def apply():
+                return align_field(name, stock if stored is None else stored, stock, glyphs, stored is not None)
+
+            if cache is None:
+                return apply()
+            content = key(content_font, name, stock, stored)
+            return cache.reuse_in_run("FIELD 문단 정렬", (number, name), content, apply)
+
+        result = remember(cache, "FIELD 문단 정렬", (number, name), version, align)
         if result is not None:
             fields[name] = result

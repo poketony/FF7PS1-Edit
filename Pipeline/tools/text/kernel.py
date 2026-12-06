@@ -136,8 +136,11 @@ def tokens(data):
 
 
 def extended_ordinals(data):
+    return member_ordinals(archive(data))
+
+
+def member_ordinals(chunks):
     from font.name_runtime import decode_rare
-    chunks = archive(data)
     result = set()
     for _, (index, count) in TABLES.items():
         for entry in strings(chunks[index].data, count, index == TABLES["command"][0]):
@@ -334,7 +337,7 @@ def compact_strings(size, entries, changes, small=False, *, dictionary=True, gro
         if not grow_complete or incomplete:
             raise ValueError(f"the edited kernel text needs {len(result)} bytes in a {limit}-byte block")
         # The native loader derives RAM offsets from each member's uncompressed size.
-        # Complete help and battle text tables can grow within the checked allocations.
+        # Complete tables selected by the caller can grow within the checked allocations.
         size = (len(result) + 3) & ~3
     result = result.ljust(size, b"\xFF")
     if incomplete:
@@ -426,7 +429,7 @@ def load_rows(items):
     return plans
 
 
-def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=None):
+def prepare_members(project, number, disc, font, edits, defaults=False, scene_index=None):
     from text import kernel_ui
 
     stock = disc.file("INIT", "KERNEL.BIN")[1]
@@ -435,11 +438,10 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
         original = Disc(stream)
         reference = archive(original.file("INIT", "KERNEL.BIN")[1])
         japanese_window = original.file("INIT", "WINDOW.BIN")[1]
-        from text.legacy_codebook import large_reading, large_text_codes
+        from text.legacy_codebook import large_text_codes
 
         table_path = project / "Pipeline/원본자료/한글패치-인코딩/ff7K(PS).tbl"
         codes = large_text_codes(window, japanese_window, font, table_path, extended=True)
-    legacy_reading = None
     chunks = archive(stock)
     updated = {}
     if scene_index is not None:
@@ -460,6 +462,7 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
     for name, edits_for_table in edits.items():
         chunk, count = TABLES[name]
         small = name == "command"
+        help_table = name.endswith("_help")
         jp, ko = strings(reference[chunk].data, count, small), strings(chunks[chunk].data, count, small)
         if small:
             from text import command_ui
@@ -491,32 +494,8 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
             if state not in ("editable", "editable_empty", "editable_with_controls") and not styled_limit and not (state == "protected_latin" and
                     kernel_ui.allow_latin(name, index, jp[index], ko[index], value)):
                 raise ValueError(f"{label}: the original Latin text, control codes or empty entry are protected")
-            restore_period = False
-            if state in ("editable", "editable_empty", "editable_with_controls"):
-                language_pattern = review.LATIN
-                if name == "battle":
-                    language_pattern = re.compile(r"(?<![A-Za-z0-9])L[12]\+R[12]\+SELECT(?![A-Za-z0-9])|"
-                                                  + review.LATIN.pattern)
-                original_words = language_pattern.findall(normalize("NFKC", review.CONTROL.sub("", japanese)))
-                translated = normalize("NFKC", review.CONTROL.sub("", value))
-                position = 0
-                for word in original_words:
-                    match = re.search(rf"(?<![A-Za-z0-9]){re.escape(word)}(?![A-Za-z0-9])", translated[position:])
-                    if match is None:
-                        # Some original Korean descriptions already translate or omit an English fragment.
-                        # Allow their final period to be restored while keeping the entire old text byte-for-byte.
-                        if name.endswith("_help") and japanese.endswith("。") and value.endswith("."):
-                            if legacy_reading is None:
-                                legacy_reading = large_reading(window, japanese_window, font, table_path)
-                            restore_period = show(ko[index], legacy_reading) == value[:-1]
-                        if not restore_period:
-                            raise ValueError(f"{label}: preserve every original English fragment")
-                        break
-                    position += match.end()
             try:
-                if restore_period:
-                    encoded = ko[index].raw + glyphs["."]
-                elif kernel_ui.is_ui(name, index):
+                if kernel_ui.is_ui(name, index):
                     if original_text(jp[index]) != kernel_ui.ROWS[index][0]:
                         raise ValueError(f"{label}: the verified literal UI source differs")
                     if ui_context is None:
@@ -540,12 +519,16 @@ def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=N
             try:
                 # Name getters return a pointer to raw glyphs; only description
                 # and battle text getters expand newly written F9 references.
-                help_table = name.endswith("_help")
                 updated[chunk] = replacements(chunks[chunk].data, ko, changes, small,
                                               dictionary=help_table or name == "battle",
-                                              grow_complete=help_table or name == "battle")
+                                              grow_complete=help_table or name in ("battle", "summon"))
             except ValueError as exc:
                 raise ValueError(f"Disc {number} {name}: {exc}") from exc
+    return stock, chunks, updated
+
+
+def edit_asset(project, number, disc, font, edits, defaults=False, scene_index=None):
+    stock, chunks, updated = prepare_members(project, number, disc, font, edits, defaults, scene_index)
     return "INIT", "KERNEL.BIN", replace_archive(stock, chunks, updated) if updated else stock
 
 

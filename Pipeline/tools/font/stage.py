@@ -244,3 +244,15 @@ def generate(project, reference_font, output):
     evidence = {"font_sha256": sha256(reference_font.read_bytes()).hexdigest(), "strike_px": 12, "discs": matches}
     (output / "dialogue-font.json").write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report
+
+
+def advances(window):
+    widths = window_sections(window)[-1]
+    result = {}
+    start = 0
+    for label, _, _, _, count in NATIVE_BANKS:
+        prefix = b"" if label == "base" else bytes.fromhex(label)
+        for index, value in enumerate(widths[start:start + count]):
+            result[prefix + bytes((index,))] = (value & 31) + (value >> 5)
+        start += count
+    return result

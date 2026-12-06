@@ -24,7 +24,7 @@ RARE_COUNT = 1180
 SCALAR_SYMBOLS = ("~",)  # Append only; existing saved-name and symbol IDs stay fixed.
 GLYPH_COUNT = RARE_COUNT + len(RESTORED_SYMBOLS) + len(SCALAR_SYMBOLS)
 RARE_REPERTOIRE_SHA256 = "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
-CACHE_SLOTS = 80
+CACHE_SLOTS = 84
 CACHE_STRIDE = 37
 RESIDENT_CACHE_SLOTS = 32
 # The CRT reserves this prefix of its original heap before any allocation.
@@ -590,6 +590,18 @@ def runtime_metadata(base):
     return runtime_bytes(base, 0)[1]
 
 
+def plan_resident_kernel(members, bank_lba, stock_tile, draw_code, small, scalar_ordinals):
+    first = sum(map(len, members[9:KERNEL_MEMBER]))
+    prefix = members[KERNEL_MEMBER]
+    aligned = (len(prefix) + 3) & ~3
+    base = KERNEL_RAM + first + aligned
+    payload, metadata = runtime_bytes(base, bank_lba, stock_tile, draw_code, small=small, scalar_ordinals=scalar_ordinals)
+    usage = sum(map(len, members[9:])) + aligned - len(prefix) + len(payload)
+    if usage > KERNEL_CAPACITY:
+        raise ValueError(f"name runtime needs {usage} of {KERNEL_CAPACITY} resident KERNEL bytes")
+    return prefix.ljust(aligned, b"\0") + payload, metadata, usage
+
+
 def kernel_payload(data, charset, bank_lba, stock_tile=bytes(72), draw_code=b"", file_limit=None, small=None, scalar_ordinals=()):
     from font.field_runtime import pack_overlay
     from text import kernel
@@ -600,22 +612,15 @@ def kernel_payload(data, charset, bank_lba, stock_tile=bytes(72), draw_code=b"",
     chunks = kernel.archive(data)
     old = {name: [(e.raw, e.terminated) for e in kernel.strings(chunks[index].data, count, name == "command")]
            for name, (index, count) in kernel.TABLES.items()}
-    first = sum(len(chunk.data) for chunk in chunks[9:KERNEL_MEMBER])
-    prefix = chunks[KERNEL_MEMBER].data
-    aligned = (len(prefix) + 3) & ~3
-    base = KERNEL_RAM + first + aligned
-    payload, metadata = runtime_bytes(base, bank_lba, stock_tile, draw_code, small=small, scalar_ordinals=scalar_ordinals)
-    usage = sum(len(chunk.data) for chunk in chunks[9:]) + aligned - len(prefix) + len(payload)
-    if usage > KERNEL_CAPACITY:
-        raise ValueError(f"name runtime needs {usage} of {KERNEL_CAPACITY} resident KERNEL bytes")
+    raw = [chunk.data for chunk in chunks]
+    resident, metadata, usage = plan_resident_kernel(raw, bank_lba, stock_tile, draw_code, small, scalar_ordinals)
 
     def member(kind, raw):
         encoded = min(gzip.compress(raw, compresslevel=9, mtime=0), pack_overlay(raw), key=len)
         return pack("<3H", len(encoded), len(raw), kind) + encoded
 
     encoded = [chunk.encoded for chunk in chunks]
-    raw = [chunk.data for chunk in chunks]
-    raw[KERNEL_MEMBER] = prefix.ljust(aligned, b"\0") + payload
+    raw[KERNEL_MEMBER] = resident
     encoded[KERNEL_MEMBER] = member(chunks[KERNEL_MEMBER].kind, raw[KERNEL_MEMBER])
     recompressed, compacted = [], []
     if sum(map(len, encoded)) > capacity:

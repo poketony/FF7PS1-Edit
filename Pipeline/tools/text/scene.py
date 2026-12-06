@@ -155,11 +155,6 @@ def edit_scene(index, japanese, korean, edits, codes):
         state = verdict(first, second, kernel.original_text(first.display_entry()))
         if state not in ("editable", "editable_with_variables"):
             raise ValueError(f"{label}: cannot edit {state}")
-        source_words = review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", kernel.original_text(first.display_entry()))))
-        translated_words = review.LATIN.findall(normalize("NFKC", review.CONTROL.sub("", value)))
-        remaining = iter(translated_words)
-        if any(not any(word == candidate for candidate in remaining) for word in source_words):
-            raise ValueError(f"{label}: preserve every original English fragment")
         encoded = encode(value, stock, codes, label)
         if kind in NAMES:
             if kind == "enemy":
@@ -181,7 +176,7 @@ def edit_scene(index, japanese, korean, edits, codes):
     return bytes(result)
 
 
-def edit_asset(project, number, disc, font, edits):
+def prepare_scenes(project, number, disc, font, edits):
     stock = disc.file(*ASSET)[1]
     original = scene_data.archive(stock)
     chunks = kernel.archive(disc.file("INIT", "KERNEL.BIN")[1])
@@ -195,17 +190,27 @@ def edit_asset(project, number, disc, font, edits):
         codes = large_text_codes(disc.file("INIT", "WINDOW.BIN")[1],
                                  reference.file("INIT", "WINDOW.BIN")[1], font,
                                  project / "Pipeline/원본자료/한글패치-인코딩/ff7K(PS).tbl", extended=True)
-    changes = {index: edit_scene(index, japanese[index], original[2][index], plan, codes)
-               for index, plan in edits.items()}
+    changes = {}
+    for index, plan in edits.items():
+        changes[index] = edit_scene(index, japanese[index], original[2][index], plan, codes)
+    return stock, original, changes, old_table
+
+
+def edit_asset(project, number, disc, font, edits):
+    stock, original, changes, old_table = prepare_scenes(project, number, disc, font, edits)
     result, new_table = scene_data.rebuild(stock, original, changes)
     return (*ASSET, result), new_table if old_table != new_table else None
 
 
 def extended_ordinals(data):
     """Collect actual extended text glyphs, skipping native variables and colors."""
+    return scene_ordinals(scene_data.archive(data)[2])
+
+
+def scene_ordinals(chunks):
     from font.name_runtime import decode_rare
     result = set()
-    for chunk in scene_data.archive(data)[2]:
+    for chunk in chunks:
         for line in lines(chunk).values():
             at = 0
             while at < len(line.raw):

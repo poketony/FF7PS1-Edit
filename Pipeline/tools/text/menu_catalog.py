@@ -519,6 +519,7 @@ SMALL_HANGUL.update(dict(zip("정신공격명중률회피율", (0x98, 0xCF, 0xE8
 SMALL_HANGUL.update(dict(zip("레벨다음까지", (0xDC, 0xA4, 0x79, 0x92, 0x5D, 0x9B))))
 SMALL_HANGUL["길"] = 0x5C
 SMALL_HANGUL[" "] = 0x3F
+SMALL_HANGUL["・"] = SMALL_HANGUL["ㆍ"] = 0xCE
 
 
 def slots(asset):
@@ -565,6 +566,9 @@ def compile_view(asset, view=None):
     return result
 
 
+EXTENDED_MENU_GLYPHS = "튜험눕"
+
+
 def font_context(window, japanese_window, font, extra_codes=None):
     from string import ascii_uppercase
     from font.name_keyboard import LATIN_CODES, letter_glyph
@@ -586,8 +590,8 @@ def font_context(window, japanese_window, font, extra_codes=None):
     from font.rasterize import ks_hangul
     rare = {char: index for index, char in enumerate(char for char in ks_hangul() if char not in codes)}
     for character, code in (extra_codes or {}).items():
-        if character not in ("튜", "험") or decode_rare(code) != rare.get(character):
-            raise ValueError("only resident tutorial/experience UI glyphs may extend menu text")
+        if character not in EXTENDED_MENU_GLYPHS or decode_rare(code) != rare.get(character):
+            raise ValueError("unverified extended menu glyph or ordinal")
         index = font[0].index(character)
         codes[character] = code
         metric[code] = font[2][index]

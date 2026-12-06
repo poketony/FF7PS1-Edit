@@ -28,7 +28,7 @@ VERIFIED_EXTRA = {
 # Unicode/editor aliases are explicit: ^ is a blank editor placeholder; E6 is
 # the single native XIII ligature. FE42's supplied 怪 label has no Korean ink.
 SYMBOL_ALIASES = {
-    "3F": " ", "CE": "ㆍ", "D5": ":", "DF": "(", "FC05": ")",
+    "3F": " ", "CE": "・", "D5": ":", "DF": "(", "FC05": ")",
     "E4": " ", "E6": "XIII", "FDCA": "*", "FE42": "　",
 }
 
@@ -93,7 +93,7 @@ def large_text_codes(window, japanese_window, font, table_path=None, extended=Fa
         table_path = Path(__file__).resolve().parents[2] / "원본자료/한글패치-인코딩/ff7K(PS).tbl"
     codes, _ = field_edits.native_codes(window, japanese_window, font)
     for raw, text in large_reading(window, japanese_window, font, table_path).items():
-        if len(text) == 1 and ("가" <= text <= "힣" or text in "『』【】()ㆍ:*!?.,-"):
+        if len(text) == 1 and ("가" <= text <= "힣" or text in "『』【】()・:*!?.,-"):
             codes.setdefault(text, raw)
     from string import ascii_uppercase
     from font.name_keyboard import LATIN_CODES, letter_glyph

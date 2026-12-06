@@ -256,7 +256,7 @@ def build(project, stock_window, japanese_window, charset, current_window=None, 
                 origins[key] = "Japanese small"
     for label, slot in ((",", 0x3D), ("~", 0xD1)):
         glyphs[label], origins[label] = small_latin.tile(japanese, slot), "Japanese symbol"
-    for label, existing in (("ㆍ", "·"), ("　", " ")):
+    for label, existing in (("・", "·"), ("　", " ")):
         glyphs[label], fast[label], origins[label] = glyphs[existing], fast[existing], "native symbol alias"
     reference = _reference(project)
     for label, glyph in reference.items():
@@ -268,6 +268,7 @@ def build(project, stock_window, japanese_window, charset, current_window=None, 
         glyphs[symbol] = small_latin.tile(japanese, slot)
         origins[symbol] = "Japanese name symbol"
     for label, edited in (glyph_overrides or {}).items():
+        label = label.replace("ㆍ", "・")
         if label not in labels:
             raise ValueError(f"PNG glyph has no fixed native/name-v1 ID: {label!r}")
         edited = bytes(edited)
@@ -309,6 +310,7 @@ def build(project, stock_window, japanese_window, charset, current_window=None, 
             continue
         if labels[index] == char:
             label_ids[char] = index
+    label_ids["ㆍ"] = label_ids["・"]
     result = SmallResource(bytes(records), sidecar, bytes(raw16), labels, tuple(charset.rare), label_ids, {})
     for char in ks_hangul():
         result.glyph_index(charset.codes[char])

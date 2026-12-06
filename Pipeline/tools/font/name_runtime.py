@@ -24,8 +24,13 @@ RARE_COUNT = 1180
 SCALAR_SYMBOLS = ("~",)  # Append only; existing saved-name and symbol IDs stay fixed.
 GLYPH_COUNT = RARE_COUNT + len(RESTORED_SYMBOLS) + len(SCALAR_SYMBOLS)
 RARE_REPERTOIRE_SHA256 = "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
-CACHE_SLOTS = 65
+CACHE_SLOTS = 80
 CACHE_STRIDE = 37
+RESIDENT_CACHE_SLOTS = 32
+# The CRT reserves this prefix of its original heap before any allocation.
+# Keep it below 0x800A0000, where the low native overlays start.
+OVERFLOW_CACHE_RAM = 0x8009F4E8
+OVERFLOW_CACHE_BYTES = (CACHE_SLOTS - RESIDENT_CACHE_SLOTS) * CACHE_STRIDE
 KERNEL_RAM = 0x80063524
 KERNEL_CAPACITY = 0x5DEC
 KERNEL_MEMBER = 9
@@ -40,12 +45,12 @@ MENU_LOAD_LIMIT = 0x1C000
 HEADER_OFFSET = 0
 ORDINALS_OFFSET = 0x40
 RECORDS_OFFSET = (ORDINALS_OFFSET + CACHE_SLOTS * 2 + 3) & ~3
-TILE_OFFSET = (RECORDS_OFFSET + CACHE_SLOTS * CACHE_STRIDE + 3) & ~3
-DRAW_OFFSET = 0xA80
+TILE_OFFSET = (RECORDS_OFFSET + RESIDENT_CACHE_SLOTS * CACHE_STRIDE + 3) & ~3
+DRAW_OFFSET = TILE_OFFSET + 72
 DRAW_BYTES = 0x850
 CODE_OFFSET = 0x12D0
 TILE_X, TILE_Y = 832, 388
-STATIC_MENU_ORDINALS = (1021, 1105)  # 튜, 험; fixed by RARE_REPERTOIRE_SHA256.
+STATIC_MENU_ORDINALS = (1021, 1105, 188)  # 튜, 험, 눕; fixed by RARE_REPERTOIRE_SHA256.
 SAVE_HEADER_NAMES = 0x801E38D0
 SAVE_HEADER_COUNT = 15
 SAVE_HEADER_STRIDE = 0x54
@@ -236,6 +241,18 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
         for index, register in enumerate((*saved, ra)):
             p.imm(0x2B, register, sp, 16 + index * 4)
 
+    def cache_pointer(target, slot, stem):
+        p.shift(0, t0, slot, 5)
+        p.shift(0, t3, slot, 2)
+        p.reg(0x21, t0, t0, t3)
+        p.reg(0x21, t0, t0, slot)
+        p.constant(target, base + RECORDS_OFFSET)
+        p.imm(0x0B, t3, slot, RESIDENT_CACHE_SLOTS)
+        p.branch(t3, 0, stem + "_record_bank", equal=False)
+        p.constant(target, OVERFLOW_CACHE_RAM - RESIDENT_CACHE_SLOTS * CACHE_STRIDE)
+        p.label(stem + "_record_bank")
+        p.reg(0x21, target, target, t0)
+
     p.label("lookup")
     p.constant(t0, base)
     load(0x23, t1, t0, 4)
@@ -255,12 +272,7 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.imm(0x09, t2, t2, 1)
     p.branch(0, 0, "lookup_loop")
     p.label("lookup_hit")
-    p.shift(0, t0, t2, 5)
-    p.shift(0, t3, t2, 2)
-    p.reg(0x21, t0, t0, t3)
-    p.reg(0x21, t0, t0, t2)
-    p.constant(v0, base + RECORDS_OFFSET)
-    p.reg(0x21, v0, v0, t0)
+    cache_pointer(v0, t2, "lookup")
     load(0x24, v1, v0, 36)
     p.branch(v1, 0, "lookup_miss")
     p.imm(0x0B, t0, v1, 14)
@@ -272,8 +284,8 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.reg(0x08, 0, ra)
     p.reg(0x21, v1, 0)
 
-    # Normal modes cache 16 names and two fixed syllables. Save preview swaps
-    # to 15 leaders plus 15 bounded place names: at most 60+2 rare glyphs.
+    # Normal modes cache 16 names and the fixed menu syllables. Save preview swaps
+    # to 15 leaders plus 15 bounded place names, without the battle text range.
     p.label("collect")
     start(64, (*range(s0, s7 + 1), 30))
     p.constant(t0, base)
@@ -405,7 +417,7 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.call("collect")
     p.reg(0x21, s3, v0)
     p.constant(s1, base + ORDINALS_OFFSET)
-    p.constant(s2, base + RECORDS_OFFSET)
+    p.reg(0x21, s2, 0)
     p.label("blob_loop")
     p.branch(s3, 0, "blob_done")
     load(0x25, t0, s1, 0)
@@ -414,10 +426,10 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.reg(0x21, t0, t0, t1)
     p.reg(0x21, t0, t0, t2)
     p.reg(0x21, a0, s0, t0)
-    p.reg(0x21, a1, s2)
+    cache_pointer(a1, s2, "blob")
     p.call("copy_record")
     p.imm(0x09, s1, s1, 2)
-    p.imm(0x09, s2, s2, CACHE_STRIDE)
+    p.imm(0x09, s2, s2, 1)
     p.imm(0x09, s3, s3, -1)
     p.branch(0, 0, "blob_loop")
     p.label("blob_done")
@@ -435,7 +447,6 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.call("collect")
     p.reg(0x21, s2, v0)
     p.constant(s0, base + ORDINALS_OFFSET)
-    p.constant(s1, base + RECORDS_OFFSET)
     load(0x23, t0, s0, 4 - ORDINALS_OFFSET)
     p.branch(t0, 0, "cd_done", equal=False)
     p.reg(0x21, s3, 0)
@@ -468,10 +479,9 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.reg(0x21, t0, t0, t2)
     p.imm(0x09, a0, sp, output_at)
     p.reg(0x21, a0, a0, t0)
-    p.reg(0x21, a1, s1)
+    cache_pointer(a1, s3, "cd")
     p.call("copy_record")
     p.imm(0x09, s0, s0, 2)
-    p.imm(0x09, s1, s1, CACHE_STRIDE)
     p.imm(0x09, s3, s3, 1)
     p.branch(0, 0, "cd_loop")
     p.label("cd_done")
@@ -503,17 +513,19 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     if 41 + len(STATIC_MENU_ORDINALS) + len(scalar_ordinals) > CACHE_SLOTS:
         raise ValueError("scalar glyph preload exceeds the cache alongside saved names")
     scalar_data = b"".join(encode_rare(i) for i in scalar_ordinals)
+    static_name = b"".join(encode_rare(i) for i in STATIC_MENU_ORDINALS) + b"\xff"
+    static_name = static_name.ljust((len(static_name) + 3) & ~3, b"\0")
     static_at = base + len(p.words) * 4 + 8 * 16
     ranges = [(first, ((PARTY_NAME_BYTES if stride == 0x84 else NAME_BYTES) << 16) | count,
                stride, 0xFFFFFFFF) for first, count, stride in NAME_RANGES]
-    ranges += [(static_at + 8, (len(scalar_data) << 16) | 1, len(scalar_data), bool(scalar_data)),
-               (static_at, (6 << 16) | 1, 6, 1),
+    ranges += [(static_at + len(static_name), (len(scalar_data) << 16) | 1, len(scalar_data), bool(scalar_data)),
+               (static_at, (len(static_name) << 16) | 1, len(static_name), 1),
                (0, (PARTY_NAME_BYTES << 16) | SAVE_HEADER_COUNT, SAVE_HEADER_STRIDE, 0),
                (0, (32 << 16) | SAVE_HEADER_COUNT, SAVE_HEADER_STRIDE, 0), (0, 0, 0, 0)]
     p.data("name_ranges", b"".join(pack("<4I", *row) for row in ranges))
     p.labels["static_ranges"] = p.labels["name_ranges"] + 4 * 4
     p.labels["preview_range"] = p.labels["name_ranges"] + 5 * 4
-    p.data("static_menu_name", (b"".join(encode_rare(i) for i in STATIC_MENU_ORDINALS) + b"\xff").ljust(8, b"\0"))
+    p.data("static_menu_name", static_name)
     p.data("scalar_glyphs", scalar_data.ljust((len(scalar_data) + 3) & ~3, b"\0"))
     result = p.binary(base)
     metadata = {name: base + offset for name, offset in (
@@ -523,7 +535,9 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
                     ("lookup", "collect", "rebuild_blob", "preload_cd"))
     metadata.update({"address": base, "bytes": len(result), "draw_bytes": draw_bytes, "small_mode": small is not None,
                      "record_bytes": CACHE_STRIDE, "record_width_offset": 36,
-                     "cache_slots": CACHE_SLOTS, "tile_x": TILE_X, "tile_y": TILE_Y,
+                     "cache_slots": CACHE_SLOTS, "resident_cache_slots": RESIDENT_CACHE_SLOTS,
+                     "overflow_cache_ram": OVERFLOW_CACHE_RAM, "overflow_cache_bytes": OVERFLOW_CACHE_BYTES,
+                     "tile_x": TILE_X, "tile_y": TILE_Y,
                      "preview_range": base + p.labels["name_ranges"] * 4 + 5 * 16,
                      "preview_place_range": base + p.labels["name_ranges"] * 4 + 6 * 16,
                      "static_menu_ordinals": list(STATIC_MENU_ORDINALS), "scalar_ordinals": list(scalar_ordinals),

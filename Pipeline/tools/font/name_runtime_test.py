@@ -108,7 +108,7 @@ def verify(project, charset=None):
     assert not cd_calls
 
     install_names([name.encode_rare(2) * 2, b"\xfa\x10" + name.encode_rare(230), name.encode_rare(1179)])
-    assert run("rebuild_blob", blob)[0] == 5
+    assert run("rebuild_blob", blob)[0] == 3 + len(name.STATIC_MENU_ORDINALS)
     assert run("lookup", 1) == (0, 0)
     assert name.name_ordinals(b"\xfa\x10" + name.encode_rare(230)) == [230]
     # Check all 32 slots, including the two rare syllables in race temporary name.
@@ -157,11 +157,11 @@ def verify(project, charset=None):
 
     # Every parser update remains atomic even at a six-byte field boundary.
     install_names([b"1234\xf8\x10", b"\xff" + name.encode_rare(9), name.encode_rare(7) + b"\xff"])
-    assert run("collect")[0] == 3
+    assert run("collect")[0] == 1 + len(name.STATIC_MENU_ORDINALS)
     assert unpack_from("<H", bytes(cpu.mem_read(meta["ordinals"] - base, 2)))[0] == 7
     for raw in (b"\xf8\x10\xe7", b"\xf8\x0f\0", b"\xf8\x15\x1e"):
         install_names([raw])
-        assert run("collect")[0] == 2
+        assert run("collect")[0] == len(name.STATIC_MENU_ORDINALS)
     # A chosen name is expanded first, then scanned again by the original F9
     # decoder. Printable base231 suffixes must survive both native passes.
     battle_source, battle_output = 0x80084000, 0x80085000
@@ -188,7 +188,7 @@ def verify(project, charset=None):
     return {"battle_five_two_byte_glyphs": True,
             "extended_encoding_roundtrips": name.GLYPH_COUNT, "native_battle_roundtrips": battle_cases,
             "native_cache_records_checked": total,
-            "maximum_live_name_slots": len(wanted), "fixed_menu_glyphs": 2, "native_lzss_cd_reads": previous_reads,
+            "maximum_live_name_slots": len(wanted), "fixed_menu_glyphs": len(name.STATIC_MENU_ORDINALS), "native_lzss_cd_reads": previous_reads,
             "runtime_bytes": len(runtime), "renderer_reads_cd": False,
             "stack_and_abi_preserved": True, "bad_sector_keeps_cache_unready": True, "cache_reuse_unchanged_CD_reads": 0,
             "cache_refill_variants": refill_cases, "unready_and_error_recovery_refill": True,

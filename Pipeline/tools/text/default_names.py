@@ -59,7 +59,7 @@ def load(project):
 
 
 def official_name(text, codes):
-    if text == "레드 XIII":
+    if text in ("레드 XIII", "레드 ⑬"):
         # E6 is the game's existing condensed Latin XIII sprite, shown as ⑬ by FF7Tools.
         return b"".join(codes[char] for char in "레드 ") + b"\xE6"
     return b"".join(codes[char] for char in text)

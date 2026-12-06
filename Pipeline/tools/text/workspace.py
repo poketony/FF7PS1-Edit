@@ -135,7 +135,8 @@ def compile_view(view, metadata, label="text"):
             raise ValueError(f"{row_label}: 일본어 원문은 수정하지 마세요")
         translated = normalize("NFC", value["번역문"])
         seed = deepcopy(info["seed"])
-        if translated == info["baseline"]:
+        # The two editor spellings encode to the same native CE glyph.
+        if translated.replace("ㆍ", "・") == info["baseline"].replace("ㆍ", "・"):
             if info.get("emit", True):
                 result.append(seed)
             continue

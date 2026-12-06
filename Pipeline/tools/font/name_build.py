@@ -114,7 +114,7 @@ def apply(project, number, disc, font, changes, font_source=None):
         symbols = name_keyboard.source_coverage(original.file(*menu_key)[1], disc.file(*menu_key)[1],
                                                charset, latin_keys)
         codes, metric = menu_catalog.font_context(disc.file("INIT", "WINDOW.BIN")[1], reference, font,
-                                                  {char: charset.codes[char] for char in "튜험"})
+                                                  {char: charset.codes[char] for char in menu_catalog.EXTENDED_MENU_GLYPHS})
         from text.menu_ui import advances
         metric.update(advances(window))
         menu_report = []

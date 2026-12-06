@@ -153,7 +153,7 @@ def verify(project):
     # Cold or invalid preview pointers must leave unread header garbage alone.
     assert call(metadata["preload_cd"]) == 1
     assert not header_reads
-    assert unpack_from("<I", bytes(cpu.mem_read(metadata["header"] - base, 4)))[0] == 34
+    assert unpack_from("<I", bytes(cpu.mem_read(metadata["header"] - base, 4)))[0] == 32 + len(name.STATIC_MENU_ORDINALS)
     state["open_failure"] = True
     before = len(cd_reads)
     assert call(metadata["save_header_loaded"], 0) == 1
@@ -165,7 +165,7 @@ def verify(project):
         state["slot"] = slot
         initialized.add(slot)
         assert call(metadata["save_header_loaded"], slot) == 0
-        expected = 2 + 4 * (slot + 1)
+        expected = len(name.STATIC_MENU_ORDINALS) + 4 * (slot + 1)
         count = unpack_from("<I", bytes(cpu.mem_read(metadata["header"] - base, 4)))[0]
         assert count == expected, (slot, count, expected)
         assert unpack_from("<I", bytes(cpu.mem_read(metadata["preview_range"] + 12 - base, 4)))[0] == (1 << (slot + 1)) - 1
@@ -223,7 +223,7 @@ def verify(project):
     state["whole"] = bytes(whole)
     assert call(0x801D2030, 0) == 0
     assert bytes(cpu.mem_read(0x8009BD34 - base, 0x10F4)) == bytes(whole)
-    # Ordinary names request only the two intentional static menu syllables.
+    # Ordinary names request only the intentional static menu syllables.
     state.update({"whole": None, "plain": True})
     default_start = len(cd_reads)
     default_steps = []
@@ -234,9 +234,10 @@ def verify(project):
         assert call(metadata["save_header_loaded"], slot) == 0
         default_steps.append(len(cd_reads) - before)
     default_reads = len(cd_reads) - default_start
-    assert default_steps == [2] + [0] * 14
-    assert default_reads == 2
-    assert unpack_from("<I", bytes(cpu.mem_read(metadata["header"] - base, 4)))[0] == 2
+    fixed_sectors = len({i // name.GLYPHS_PER_SECTOR for i in name.STATIC_MENU_ORDINALS})
+    assert default_steps == [fixed_sectors] + [0] * 14
+    assert default_reads == fixed_sectors
+    assert unpack_from("<I", bytes(cpu.mem_read(metadata["header"] - base, 4)))[0] == len(name.STATIC_MENU_ORDINALS)
     # Run the complete native write and both reads with actual 10-byte names.
     # The mixed fixture puts an existing F8 glyph beyond the old 6-byte scan.
     savemap, card = 0x8009BD34, 0x801E6F9C
@@ -275,7 +276,7 @@ def verify(project):
             assert call(0x801D2030, port) == 0
             assert bytes(cpu.mem_read(savemap - base, 0x10F4)) == saved_payload
     return {"save_headers_loaded": 15, "native_long_name_card_roundtrips": 4,
-            "native_long_name_preview_and_equipment_preserved": True, "original_name_symbol_load_save_preview": len(symbols), "maximum_preview_glyphs_cached": 62,
+            "native_long_name_preview_and_equipment_preserved": True, "original_name_symbol_load_save_preview": len(symbols), "maximum_preview_glyphs_cached": 60 + len(name.STATIC_MENU_ORDINALS),
             "packed_record_stride": 37, "uninitialized_header_reads": 0,
             "failed_reads_do_not_register_or_preload": True,
             "native_header_and_full_SaveWork_load_preserve_bytes": True,

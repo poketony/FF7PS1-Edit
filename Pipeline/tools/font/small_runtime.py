@@ -15,6 +15,8 @@ BANK_BASE = 0x801EC000
 BANK_BYTES = 21 * 2048
 BANK_END = BANK_BASE + BANK_BYTES
 HEAP_RESERVE = 0x80062B84
+HEAP_START_SITE = 0x80011114
+HEAP_START_WORD = 0x2484F4E4
 OLD_RESERVE = 0x8000
 NEW_RESERVE = 0x14008  # CRT adds four to the base after calculating length; reserve an extra eight.
 CRT_START, CRT_END = 0x800110C0, 0x80011154
@@ -131,7 +133,8 @@ def runtime_code(address, ready_address, bank_lba):
 
 
 def patch_executable(executable, entries):
-    """Reserve 48KB below the unchanged stack and hook the verified MNU loader."""
+    """Reserve font storage outside the native heap and hook the verified MNU loader."""
+    from font.name_runtime import OVERFLOW_CACHE_BYTES, OVERFLOW_CACHE_RAM
     if not executable.startswith(b"PS-X EXE"):
         raise ValueError("small font loader requires the original PS-X executable")
     load, size = unpack_from("<II", executable, 0x18)
@@ -141,8 +144,22 @@ def patch_executable(executable, entries):
             raise ValueError("small font anchor is outside the loaded executable")
         return at
     result = bytearray(executable)
-    if sha256(result[offset(CRT_START):offset(CRT_END)]).hexdigest() != CRT_SHA256:
+    heap_start = (OVERFLOW_CACHE_RAM + OVERFLOW_CACHE_BYTES + 3) & ~3
+    if not 0x8009F4E8 < heap_start <= 0x800A0000:
+        raise ValueError("the cache reservation reaches native overlay RAM")
+    # The CRT adds four to this BSS-end pointer in InitHeap's delay slot.
+    original_heap_start = 0x800A0000 + (HEAP_START_WORD & 0xFFFF) - 0x10000 + 4
+    if OVERFLOW_CACHE_RAM != original_heap_start:
+        raise ValueError("the cache reservation must start at the original heap")
+    heap_start_word = (HEAP_START_WORD & 0xFFFF0000) | ((heap_start - 4) & 0xFFFF)
+    heap_start_at = offset(HEAP_START_SITE)
+    if unpack_from("<I", result, heap_start_at)[0] not in (HEAP_START_WORD, heap_start_word):
+        raise ValueError("native CRT heap start changed")
+    crt = bytearray(result[offset(CRT_START):offset(CRT_END)])
+    pack_into("<I", crt, HEAP_START_SITE - CRT_START, HEAP_START_WORD)
+    if sha256(crt).hexdigest() != CRT_SHA256:
         raise ValueError("native CRT heap/stack arithmetic changed")
+    pack_into("<I", result, heap_start_at, heap_start_word)
     if unpack_from("<I", result, offset(0x80011170))[0] != 0x200000:
         raise ValueError("native CRT stack-top table changed")
     heap_at = offset(HEAP_RESERVE)
@@ -169,7 +186,8 @@ def patch_executable(executable, entries):
             raise ValueError(f"native menu return at {address:#x} changed")
         result[at:at + 8] = replacement
     return bytes(result), {"bank_ram": [BANK_BASE, BANK_END], "bank_bytes": BANK_BYTES,
-                            "bios_init_heap_start": 0x8009F4E8, "bios_init_heap_size": 0x14CB14,
+                            "bios_init_heap_start": heap_start, "bios_init_heap_size": 0x801EBFFC - heap_start,
+                            "name_cache_ram": [OVERFLOW_CACHE_RAM, OVERFLOW_CACHE_RAM + OVERFLOW_CACHE_BYTES],
                             "bios_heap_end": 0x801EBFFC, "explicit_bank_start": BANK_BASE, "native_stack": [0x801F8000, 0x80200000],
                             "loader_hook": LOADER_CHAIN_CALL,
                             "loader_entry": entries["small_loader_complete"],

@@ -21,7 +21,7 @@ KOREAN_WINDOW_SHA256 = "4ba4c4bbbe5192cfeaea9fbf6beb9a81f7aba2056a0cc1bc8bb20617
 NATIVE_GLYPH_OVERRIDES = {
     " ": b"\xE4", ",": b"\x3D", ".": b"\x3E", "해": b"\x01", "헤": b"\x46", "핸": b"\xFC\x91",
 }
-SHARED_PUNCTUATION = {b"\xCE": "ㆍ"}
+SHARED_PUNCTUATION = {b"\xCE": "・"}
 
 
 INDIRECT_STATUS_MESSAGES = {("TIN_2.DAT", 2), ("TIN_3.DAT", 2),
@@ -80,6 +80,8 @@ def native_codes(window, japanese_window, font):
     codes = {}
     for raw, char in reading.items():
         codes.setdefault(char, raw)
+    if "・" in codes:
+        codes["ㆍ"] = codes["・"]  # Existing translations may use the old CE alias.
     if sha256(window).hexdigest() == KOREAN_WINDOW_SHA256:
         codes.update(NATIVE_GLYPH_OVERRIDES)
         reading.update({raw: char for char, raw in NATIVE_GLYPH_OVERRIDES.items()})

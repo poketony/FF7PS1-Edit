@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-06",
+  "language": "KR",
+  "source_files": [
+    {
+      "file": "pakchunk2-WindowsNoEditor.utoc",
+      "bytes": 53861,
+      "sha256": "2ca9e066cad9fa82b0c84d5e89b7ba6149559461d796fd365b7cf7344d61e113"
+    },
+    {
+      "file": "pakchunk2-WindowsNoEditor.ucas",
+      "bytes": 16457072,
+      "sha256": "759aa05757234ca34e61009d33a1bc80a46e3afb02bc641875e2de68f34f4a99"
+    }
+  ],
+  "assets": 139,
+  "nonempty_assets": 11,
+  "empty_assets": 128,
+  "entries": 55848,
+  "entries_with_ACTOR": 29284,
+  "entries_without_ACTOR": 26564,
+  "entries_with_nonempty_text": 49118,
+  "all_139_assets_parsed_to_exact_end": true,
+  "all_FStrings_strictly_decoded_and_reencoded": true,
+  "entry_ids_preserved": true,
+  "linebreaks_and_punctuation_preserved": true,
+  "baseline_csv_rows": 22322,
+  "baseline_comparison": {
+    "same_raw_KR": 14604,
+    "same_KR_after_display_linebreak_conversion_only": 7718
+  },
+  "baseline_comparison_note": "Only the KR linebreak display representation is converted for the separate comparison counter. Native extraction remains unchanged. This does not establish exact Japanese matches.",
+  "JP_status": "Completed; see extraction-summary-JP-KR.json and JP-KR-full.jsonl.",
+  "parser_note": "Raw IoStore assets use a two-byte unversioned property header; ff7r-text-tool v0.2.0 expects an FModel-converted header and failed on this raw representation. The native payload is read directly with exact serialized-size and string roundtrip checks.",
+  "source_files_unchanged_after_export": true,
+  "new_nonempty_KR_entries_beyond_baseline": 26804
+}

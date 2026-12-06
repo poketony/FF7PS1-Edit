@@ -236,8 +236,10 @@ def verify_arena(project):
     load, size = unpack_from("<II", exe, 0x18)
     cpu = Uc(UC_ARCH_MIPS, UC_MODE_MIPS32 | UC_MODE_LITTLE_ENDIAN)
     cpu.mem_map(0, 0x200000)
-    cpu.mem_write(load - base, exe[0x800:0x800 + size])
-    cpu.mem_write(runtime.HEAP_RESERVE - base, pack("<I", runtime.NEW_RESERVE))
+    from font import name_runtime
+    revised, reservation = runtime.patch_executable(exe, {"small_loader_complete": 0x80064000,
+                                                           "small_invalidate_return": 0x80064020})
+    cpu.mem_write(load - base, revised[0x800:0x800 + size])
     heap_args = []
     def heap(current, pc, size, user):
         if pc == 0x800427C8:
@@ -246,12 +248,18 @@ def verify_arena(project):
     hook = cpu.hook_add(UC_HOOK_CODE, heap)
     cpu.emu_start(runtime.CRT_START, runtime.CRT_END, count=1_000_000)
     cpu.hook_del(hook)
-    assert heap_args == [(0x8009F4E8, 0x14CB14)]
+    overflow_end = name_runtime.OVERFLOW_CACHE_RAM + name_runtime.OVERFLOW_CACHE_BYTES
+    assert heap_args == [(reservation["bios_init_heap_start"], reservation["bios_init_heap_size"])]
+    assert reservation["name_cache_ram"] == [0x8009F4E8, overflow_end]
+    assert overflow_end <= heap_args[0][0] < 0x800A0000
     heap_end = sum(heap_args[0])
     assert heap_end == 0x801EBFFC < runtime.BANK_BASE
     assert cpu.reg_read(r.UC_MIPS_REG_SP) == 0x80200000
     assert runtime.BANK_END == 0x801F6800 < 0x801F8000
 
+    overflow = name_runtime.OVERFLOW_CACHE_RAM
+    glyph_canary = b"\x79" * name_runtime.OVERFLOW_CACHE_BYTES
+    cpu.mem_write(overflow - base, glyph_canary)
     cpu.mem_write(0xA0000, world)
     cpu.mem_write(0xCC534, pack("<I", 0x801BD800))
     cpu.mem_write(0xD05A8, pack("<I", 0x801DE000))
@@ -273,6 +281,7 @@ def verify_arena(project):
             total += 1
             inside += int(runtime.BANK_BASE <= at and at + 8 <= runtime.BANK_END)
     assert inside == 1075 and total == 6656
+    assert bytes(cpu.mem_read(overflow - base, len(glyph_canary))) == glyph_canary
 
     # Native field StopFieldMapPreload discards both active and completed
     # preload registrations before every menu path (field_loop.c).
@@ -294,8 +303,9 @@ def verify_arena(project):
         assert bytes(cpu.mem_read(0x718C4, 2)) == b"\0\0"
         assert len(aborts) - previous == int(flag == 1)
     cpu.hook_del(hook)
-    return {"native_InitHeap_arguments": heap_args[0], "bios_heap_end": heap_end,
+    assert bytes(cpu.mem_read(overflow - base, len(glyph_canary))) == glyph_canary
+    return {"native_InitHeap_arguments": heap_args[0], "bios_heap_end": heap_end, "name_cache_ram": reservation["name_cache_ram"],
             "bank_ram": [runtime.BANK_BASE, runtime.BANK_END], "stack_bottom_gap": 0x801F8000 - runtime.BANK_END,
             "native_WORLD_reinitialized_GT3_headers": total, "headers_inside_new_bank": inside,
-            "native_FIELD_preload_invalidation_cases": 3,
+            "native_FIELD_preload_invalidation_cases": 3, "overflow_preserved_in_tested_field_world_paths": True,
             "lifetime": "menu only; public menu returns invalidate ready before the original mode resumes"}

@@ -1,0 +1,311 @@
+[
+  {
+    "name": "니블헤임 회상·고향집 문답",
+    "targets": [
+      "FIELD/NIV_CL.DAT.toml:018"
+    ],
+    "finding": "원작 행의 화자 표시는 질문하는 바레트지만 아래 선택지의 발화자는 답하는 클라우드다. 리버스의 같은 회상도 고향집 방문 설명을 주저하는 문답이다.",
+    "action": "두 선택지의 실제 일본어 문구 전체가 일치하므로 얘기하고 싶지 않아 / 나 원……을 반영. 바레트의 질문은 유지.",
+    "official_references": [
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_1800_0420_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "やれやれ……",
+        "kr_text": "나 원……",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 129,
+        "kr_entry_index": 129,
+        "jp_byte_start": 11891,
+        "kr_byte_start": 11845,
+        "in_previous_csv": false
+      },
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_1800_0430_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "話したくないんだ",
+        "kr_text": "얘기하고 싶지 않아",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 130,
+        "kr_entry_index": 130,
+        "jp_byte_start": 11946,
+        "kr_byte_start": 11898,
+        "in_previous_csv": false
+      },
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_1800_0500_00_cld",
+        "category": "대사",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": "<i>クラウド</i>",
+        "kr_actor": "<i>클라우드</i>",
+        "jp_text": "<i>話したくないんだ</i>",
+        "kr_text": "<i>얘기하고 싶지 않아</i>",
+        "jp_sub_entries": [
+          {
+            "id": "ACTOR",
+            "text": "<i>クラウド</i>"
+          }
+        ],
+        "kr_sub_entries": [
+          {
+            "id": "ACTOR",
+            "text": "<i>클라우드</i>"
+          }
+        ],
+        "jp_entry_index": 131,
+        "kr_entry_index": 131,
+        "jp_byte_start": 12005,
+        "kr_byte_start": 11961,
+        "in_previous_csv": true
+      }
+    ]
+  },
+  {
+    "name": "골드 소서 연극",
+    "targets": [
+      "FIELD/ASTAGE_B.DAT.toml:001-D1",
+      "FIELD/ASTAGE_B.DAT.toml:009-D1",
+      "FIELD/ASTAGE_B.DAT.toml:021-D1"
+    ],
+    "finding": "악룡왕 바르바도스라는 등장인물은 대응한다. 원작은 과장되게 늘이는 즉흥극이고 리버스의 배역·연출·세계 설명은 다시 구성되어 있다.",
+    "action": "기존 악룡왕 바르바도스 표기는 유지하고 직접 근거 보강. 원작 가르디아 왕국을 공식판 기계 도시로 고치지 않는다. 바레트의 배역 말투를 원작의 익명 배우에게 덧씌우지 않고 알프리~드 등 늘임도 보존.",
+    "official_references": [
+      {
+        "asset": "8400-GOLDE_TxtRes.uasset",
+        "id": "$C3230_MAIN_1720_1900_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "悪竜王ヴァルヴァドス",
+        "kr_text": "악룡왕 바르바도스",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 2613,
+        "kr_entry_index": 2613,
+        "jp_byte_start": 220572,
+        "kr_byte_start": 211754,
+        "in_previous_csv": false
+      },
+      {
+        "asset": "8400-GOLDE_TxtRes.uasset",
+        "id": "$C3230_MAIN_1720_2200_00_blt",
+        "category": "대사",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": "ヴァルヴァドス",
+        "kr_actor": "바르바도스",
+        "jp_text": "我こそは　機械都市ガルディアの支配者\r\n悪竜王ヴァルヴァドス",
+        "kr_text": "내가 바로 기계 도시 가르디아의 지배자\r\n악룡왕 바르바도스",
+        "jp_sub_entries": [
+          {
+            "id": "ACTOR",
+            "text": "ヴァルヴァドス"
+          }
+        ],
+        "kr_sub_entries": [
+          {
+            "id": "ACTOR",
+            "text": "바르바도스"
+          }
+        ],
+        "jp_entry_index": 2616,
+        "kr_entry_index": 2616,
+        "jp_byte_start": 220777,
+        "kr_byte_start": 211957,
+        "in_previous_csv": true
+      }
+    ]
+  },
+  {
+    "name": "인&양의 전투 상태 알림",
+    "targets": [
+      "BATTLE/SCENE.BIN.json:143-적대사-01-04-00"
+    ],
+    "finding": "같은 보스의 같은 양 머리가 기뻐하는 상태를 알린다. 원작 ヤンはよろこんでいる。에는 끝 마침표가 있고 공식판에는 없다.",
+    "action": "현재 양은 기뻐하고 있다.가 공식 어휘와 일치한다. 원작 마침표를 유지하고 일본어 전체 완전 일치라고 기록하지 않는다.",
+    "official_references": [
+      {
+        "asset": "Resident_TxtRes.uasset",
+        "id": "$bt_YingYang_ChangeYingHP",
+        "category": "전투 문구",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "ヤンはよろこんでいる",
+        "kr_text": "양은 기뻐하고 있다",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 8064,
+        "kr_entry_index": 8064,
+        "jp_byte_start": 704120,
+        "kr_byte_start": 718055,
+        "in_previous_csv": false
+      }
+    ]
+  },
+  {
+    "name": "디오의 변명 묵살과 리버스 질문 종료 선택지",
+    "targets": [
+      "FIELD/CLSIN2_3.DAT.toml:003-D1",
+      "FIELD/CLSIN2_3.DAT.toml:003-D2-3"
+    ],
+    "finding": "聞くことはない라는 글자는 같지만 원작은 디오가 일행의 말을 듣지 않겠다는 선언이고 공식 선택지는 플레이어가 더 물을 질문이 없다는 뜻이다.",
+    "action": "들을 건 없다를 유지. 물어볼 건 없다로 바꾸지 않는다.",
+    "official_references": [
+      {
+        "asset": "8300-CORLE_TxtRes.uasset",
+        "id": "$COSTT_NPC_10_0200_5810_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "聞くことはない",
+        "kr_text": "물어볼 건 없다",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 4061,
+        "kr_entry_index": 4061,
+        "jp_byte_start": 364319,
+        "kr_byte_start": 361445,
+        "in_previous_csv": false
+      }
+    ]
+  },
+  {
+    "name": "청의 인사와 니블헤임 마을 사람의 인사",
+    "targets": [
+      "FIELD/CHORACE2.DAT.toml:012-D1"
+    ],
+    "finding": "ごくろうさまです는 같지만 청의 정중하고 통제된 발화와 마을 사람의 일상 인사는 화자·상대·사건이 다르다.",
+    "action": "현재 수고하셨습니다 유지. 수고가 많네요를 자동 적용하지 않는다.",
+    "official_references": [
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$NIBLT_NPC_10_0100_7300_00_mfa",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "ごくろうさまです",
+        "kr_text": "수고가 많네요",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 3085,
+        "kr_entry_index": 3085,
+        "jp_byte_start": 274029,
+        "kr_byte_start": 268148,
+        "in_previous_csv": false
+      }
+    ]
+  },
+  {
+    "name": "니블헤임 회상의 피아노 문답",
+    "targets": [
+      "FIELD/NIV_TI2.DAT.toml:030"
+    ],
+    "finding": "티파의 질문과 회상 속 피아노라는 사건은 대응하지만 원작에는 私の와 弾いた라는 표현이 있고 공식판은 ピアノ　ひいたの？다. 원작의 세 답변도 공식판의 두 답변과 다르다.",
+    "action": "내 피아노를 쳤었어? 및 아니, 안 쳤어 / 신나게 쳤지 / 조금만을 유지. 질문의 소유 표현과 선택지의 장난기를 없애지 않는다.",
+    "official_references": [
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_2200_0110_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "ピアノ　ひいたの？",
+        "kr_text": "피아노, 쳤어?",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 184,
+        "kr_entry_index": 184,
+        "jp_byte_start": 16988,
+        "kr_byte_start": 16792,
+        "in_previous_csv": false
+      },
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_2200_0120_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "ひかなかった",
+        "kr_text": "아니",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 185,
+        "kr_entry_index": 185,
+        "jp_byte_start": 17049,
+        "kr_byte_start": 16851,
+        "in_previous_csv": false
+      },
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_2200_0140_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "ひいた",
+        "kr_text": "쳤어",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 186,
+        "kr_entry_index": 186,
+        "jp_byte_start": 17104,
+        "kr_byte_start": 16898,
+        "in_previous_csv": false
+      }
+    ]
+  },
+  {
+    "name": "꿀벌의 집의 클라우드",
+    "targets": [
+      "FIELD/ONNA_52.DAT.toml:044"
+    ],
+    "finding": "같은 클라우드의 話したくないんだ지만 니블헤임의 가족 회상과 꿀벌의 집은 상대·사건이 다르다. 원본 3개 디스크의 cloud 스크립트 MES 참조도 따로 확인했다.",
+    "action": "같은 장면의 공식 대사라고 확정하지 않고 현재 말하고 싶진 않아 유지. 캐릭터 공통 어휘의 참고와 직접 대응 판정을 분리.",
+    "official_references": [
+      {
+        "asset": "8700-NIBLE_TxtRes.uasset",
+        "id": "$C1910_MAIN_1800_0430_00_sys",
+        "category": "기타",
+        "jp_present": true,
+        "kr_present": true,
+        "jp_actor": null,
+        "kr_actor": null,
+        "jp_text": "話したくないんだ",
+        "kr_text": "얘기하고 싶지 않아",
+        "jp_sub_entries": [],
+        "kr_sub_entries": [],
+        "jp_entry_index": 130,
+        "kr_entry_index": 130,
+        "jp_byte_start": 11946,
+        "kr_byte_start": 11898,
+        "in_previous_csv": false
+      }
+    ]
+  }
+]

@@ -46,6 +46,7 @@ def main():
     commands.add_parser("opening", help="compare the original and patched opening bytecode")
     current = commands.add_parser("current", help="build the single playable revision from the edit tree")
     current.add_argument("--full", action="store_true", help="rebuild all assets from the original discs")
+    commands.add_parser("final-images", help="make three complete PS1 disc images from the published build")
     raw_asset = commands.add_parser("extract-original", help="extract an unmodified file at its disc path")
     raw_asset.add_argument("asset")
     raw_asset.add_argument("--disc", choices=(1, 2, 3), type=int, default=1)
@@ -147,6 +148,10 @@ def main():
             result = build(project, full=args.full)
             if result is not None:
                 print(result)
+        elif args.command == "final-images":
+            from build.final_images import export
+
+            print(export(project))
         elif args.command == "extract-original":
             from build.current import extract_original
 

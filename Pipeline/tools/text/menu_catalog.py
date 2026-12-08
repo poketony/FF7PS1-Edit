@@ -689,6 +689,12 @@ def encode(slot, text, codes, metric):
         if missing:
             raise ValueError(f"{slot.asset}: {slot.japanese}: 지원되지 않는 글자 {''.join(missing)}")
         text, _ = bonus_layout(slot, text, codes, metric)
+        if slot.asset == "SHOPMENU.MNU" and not small_output(slot) and "엇" in text:
+            from font.dialogue import SHOP_EOT_ALIAS, SHOP_EOT_SOURCE
+
+            if codes["엇"] != SHOP_EOT_SOURCE:
+                raise ValueError("the original shop glyph code for 엇 changed")
+            codes = codes | {"엇": SHOP_EOT_ALIAS}
         data = b"".join(codes[char] for char in text) + b"\xFF"
         width = len(text) * 8 if small_output(slot) else sum(metric[codes[char]] for char in text)
     unknown_layout = slot.source_offset in UNVERIFIED_LAYOUT.get(slot.asset, ())

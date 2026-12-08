@@ -20,6 +20,7 @@ class PreparedDiscs(dict):
         super().__init__()
         self.font_track = b""
         self.name_metadata = []
+        self.window_sizing = {}
 
 
 def dialogue_files(disc, number, opening_only, opening_override):
@@ -269,7 +270,8 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                 fields = field_text.apply(project, number, disc, fields, font, edits.get(number, {}),
                                           fix_names=default_names,
                                           display_window=window_asset[2] if window_asset is not None else None,
-                                          align_quotes=reviewed_dialogue, cache=cache)
+                                          align_quotes=reviewed_dialogue, cache=cache,
+                                          window_sizing=prepared.window_sizing)
             if reviewed_dialogue:
                 line_layout.align_fields(disc, fields, font, cache=cache, number=number)
             if chocobo_edits is not None:

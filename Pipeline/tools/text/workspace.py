@@ -14,6 +14,7 @@ from unicodedata import normalize
 
 COLUMNS = {"일본어", "번역문"}
 SHARED = "공유"
+WINDOW_SIZE = "창 크기"
 _FIELD_ID = re.compile(r"(?P<number>[0-9]{3})(?:-D[123](?:-[123])*)?")
 TAG = re.compile(r"(?<!\\)\{[^{}]*\}")
 UNMAPPED = re.compile(r"<[0-9A-F]{2,}>")
@@ -120,15 +121,24 @@ def compile_view(view, metadata, label="text"):
     for key, info in rows.items():
         value = view[key]
         row_label = f"{label} [{key}]"
-        if not isinstance(value, dict) or value.keys() != COLUMNS:
-            raise ValueError(f"{row_label}: 일본어와 번역문 두 항목만 사용하세요")
+        allowed = COLUMNS | {WINDOW_SIZE} if metadata["kind"] == "field" else COLUMNS
+        if not isinstance(value, dict) or not COLUMNS <= value.keys() <= allowed:
+            raise ValueError(f"{row_label}: 이 항목에서 지원하는 편집 값만 사용하세요")
         if value["일본어"] != info["japanese"] or not isinstance(value["번역문"], str):
             raise ValueError(f"{row_label}: 일본어 원문은 수정하지 마세요")
         translated = normalize("NFC", value["번역문"])
         seed = deepcopy(info["seed"])
+        size = value.get(WINDOW_SIZE)
+        if size is not None:
+            if ("string_id" not in seed or not isinstance(size, list) or len(size) != 2
+                    or any(type(n) is not int or not 0 < n <= limit for n, limit in zip(size, (304, 217)))):
+                raise ValueError(f"{row_label}: 창 크기는 [가로, 세로]를 304×217px 이내로 입력하세요")
+            seed["editor_window"] = size
         # The two editor spellings encode to the same native CE glyph.
         if translated.replace("ㆍ", "・") == info["baseline"].replace("ㆍ", "・"):
-            if info.get("emit", True):
+            if info.get("emit", True) or size is not None:
+                if not info.get("emit", True):
+                    seed["window_only"] = True
                 result.append(seed)
             continue
         if not info["editable"]:
@@ -177,11 +187,13 @@ def _expand_field_rows(rows, label):
         source = rows.get(target) if isinstance(target, str) else None
         own_id = _FIELD_ID.fullmatch(key)
         target_id = _FIELD_ID.fullmatch(target) if isinstance(target, str) else None
-        if (row.keys() != {SHARED} or own_id is None or target_id is None
+        if (not row.keys() <= {SHARED, WINDOW_SIZE} or own_id is None or target_id is None
                 or own_id["number"] != target_id["number"]
-                or not isinstance(source, dict) or source.keys() != COLUMNS):
+                or not isinstance(source, dict) or not COLUMNS <= source.keys() <= COLUMNS | {WINDOW_SIZE}):
             raise ValueError(f"{label} [{key}]: 같은 대사 번호의 일본어·번역문 본문을 직접 참조하세요")
-        result[key] = source.copy()
+        result[key] = {column: source[column] for column in ("일본어", "번역문")}
+        if WINDOW_SIZE in row:
+            result[key][WINDOW_SIZE] = row[WINDOW_SIZE]
     return result
 
 
@@ -228,6 +240,7 @@ def format_field_view(view):
         f'[{_toml_string(key)}]\n'
         f'"일본어" = {_toml_string(row["일본어"])}\n'
         f'"번역문" = {_toml_string(row["번역문"])}\n'
+        + (f'"창 크기" = {json.dumps(row[WINDOW_SIZE])}\n' if WINDOW_SIZE in row else "")
         for key, row in view.items()
     )
 
@@ -243,7 +256,7 @@ _FIELD_LINES = re.compile(r"""(?mx)
     | "(?:\\[^\r\n]|[^"\\\r\n])*"
     | '[^'\r\n]*'
   )
-| ^\ufeff?[ \t]*\#\ 창\ 자동\ 조정\ \|\ [^\r\n]*(?:\r?\n|$)
+| ^\ufeff?[ \t]*\#\ (?:창\ 자동\ 조정\ \|\ |창\ 크기\ (?:안내|자동\ 갱신)\ \|\ |"창\ 크기"\ =\ )[^\r\n]*(?:\r?\n|$)
 """)
 _FIELD_NOTE = "# 창 자동 조정 | "
 
@@ -284,12 +297,28 @@ def _replace_spans(text, edits):
 def render_window_notes(text, notes):
     headers, _, existing = _field_positions(text)
     newline = "\r\n" if "\r\n" in text else "\n"
-    edits = [(start, end, "") for start, end in existing]
+    edits = [(start, end, "") for start, end in existing if text.startswith(_FIELD_NOTE, start)]
     for key, note in notes.items():
         if key not in headers:
             raise ValueError(f"[{key}]: 창 주석을 붙일 TOML 제목을 찾지 못했습니다")
         at = headers[key]
         edits.append((at, at, _FIELD_NOTE + note + newline))
+    return _replace_spans(text, edits)
+
+
+def render_window_sizes(text, reports):
+    headers, _, existing = _field_positions(text)
+    newline = "\n" if "\r\n" not in text else "\r\n"
+    prefix = "# 창 크기 자동 갱신 | "
+    sample = '# "창 크기" = '
+    edits = [(start, end, "") for start, end in existing if text.startswith((prefix, "# 창 크기 안내 | ", sample), start)]
+    for key, (summary, geometry) in reports.items():
+        body = prefix + summary + newline
+        if geometry is not None:
+            body += sample + json.dumps(geometry) + "  # 직접 지정 · 빌드가 유지" + newline
+        end = text.find("\n", headers[key])
+        at = len(text) if end < 0 else end + 1
+        edits.append((at, at, (newline if end < 0 else "") + body))
     return _replace_spans(text, edits)
 
 
@@ -312,9 +341,10 @@ def write_view(path, value, *, window_notes=None):
         edits = []
         for key, row in previous.items():
             if SHARED in stored[key]:
-                if value[key] != value[stored[key][SHARED]]:
+                source, row = value[stored[key][SHARED]], value[key]
+                if any(row[column] != source[column] for column in COLUMNS):
                     start, stop = _field_assignment(text, columns, key, SHARED)
-                    body = format_field_view({key: value[key]}).split("\n", 1)[1].rstrip("\n")
+                    body = format_field_view({key: {column: row[column] for column in COLUMNS}}).split("\n", 1)[1].rstrip("\n")
                     edits.append((start, stop, body.replace("\n", newline)))
                 continue
             for column in ("일본어", "번역문"):

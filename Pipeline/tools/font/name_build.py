@@ -8,6 +8,7 @@ from build.cache import key as cache_key, remember
 from common.disc import DATA_SECTOR, RAW_SECTOR, Disc, image_path
 from build.relocate import kernel_records
 from font import name_keyboard, name_keyboard_ext, name_mode, name_render, name_runtime, name_save, world_names, small_latin, small_resource, small_runtime, small_png
+from font.dialogue import install_shop_eot
 from font.psx_pages import dialogue_source
 from text import default_names, field_edits, kernel, kernel_ui, menu_catalog, command_ui
 
@@ -84,7 +85,7 @@ def apply(project, number, disc, font, changes, font_source=None, *, cache=None,
         stock = disc.file(*window_key)[1]
         with image_path(project / "OriginalROM-JP", number).open("rb") as stream:
             reference = Disc(stream).file(*window_key)[1]
-        updated = small_png.apply_window(project, window)
+        updated = install_shop_eot(small_png.apply_window(project, window))
         native, _ = field_edits.native_codes(stock, reference, font)
         charset = name_runtime.build_charset(native, glyph_source, reference)
         small, resource = small_context(project, stock, reference, updated, font, charset, commands=commands)

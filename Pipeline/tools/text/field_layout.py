@@ -126,6 +126,7 @@ ROW_HEIGHT = 16
 BODY_MARGIN = 16
 # The Japanese renderer starts each row at x=8 and wraps past window width - 3.
 WRAP_MARGIN = 11
+REVIEW_MARGIN = 20  # 8px left inset and 12px breathing room on the right.
 FRAME_HEIGHT = 9
 STYLE_WIDTH_ONLY = "특수 표시·닫힘 설정이 있는 창은 가로만 조정"
 
@@ -135,7 +136,7 @@ def script_graph(layout):
     return event, script.buildCFG(event.scriptCode, event.scriptBaseAddress, event.scriptEntryAddresses)
 
 
-def window_usage(layout, *, include_choices=False):
+def window_usage(layout, *, include_choices=False, editable=None):
     """Return safe size groups and window notes by script-call offset."""
     calls = [(index, ref) for index, refs in layout.references.items() for ref in refs
              if ref["opcode"] in ("mes", "ask")]
@@ -154,6 +155,9 @@ def window_usage(layout, *, include_choices=False):
         return {}, {28 + int(ref["script_offset"], 16):
                     "선택지" if ref["opcode"] == "ask" and not include_choices
                     else "창 설정 확인 불가" for _, ref in calls}
+
+    if editable is not None:
+        editable.update(editable_windows(layout, definitions))
 
     # A custom mode can be inherited even when another script defines the size.
     numeric = {code[offset + 1] for offset in offsets if code[offset] == 0x36 and code[offset + 2]}
@@ -300,26 +304,54 @@ def width_only_group(layout, calls, notes):
     return any(layout.raw[at] == script.Op.ASK or notes.get(at) == STYLE_WIDTH_ONLY for at, _ in calls)
 
 
+def editable_windows(layout, definitions):
+    windows = {}
+    for index, refs in layout.references.items():
+        addresses = set()
+        for ref in refs:
+            if ref["opcode"] not in ("mes", "ask"):
+                break
+            at = 28 + int(ref["script_offset"], 16)
+            found, unknown = definitions[at]
+            if unknown or not found or any(geometry is None or ordinary_geometry(layout, address) is None
+                                           for address, geometry in found):
+                break
+            addresses.update(address for address, _ in found)
+        else:
+            if addresses:
+                windows[index] = sorted(addresses)
+    return windows
+
+
+def message_extent(layout, index, raw, advances, added, align_quotes):
+    tokens = (review.read_string(raw + b"\xff", 0, len(raw) + 1) if raw is not None else
+              layout.strings[index] if index < len(layout.strings) else None)
+    if tokens is None:
+        return None
+    quotes = align_quotes and all(ref["opcode"] == "mes" for ref in layout.references[index])
+    return encoded_extent(tokens, advances, added, quotes)
+
+
 def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, align_quotes=False,
-                    line_edits=(), edited=()):
+                    line_edits=(), edited=(), requested=None, sizing=None):
     result = {}
     locations = set()
     reported = set()
     dimensions = {}
     changed = texts.keys() | set(line_edits) | set(edited)
-    groups, notes = window_usage(layout, include_choices=True)
+    address_by_message = {} if requested or sizing is not None else None
+    groups, notes = window_usage(layout, include_choices=True, editable=address_by_message)
+
+    def measure(index):
+        if index not in dimensions:
+            dimensions[index] = message_extent(layout, index, texts.get(index), advances, added, align_quotes)
+        return dimensions[index]
+
     for address, calls in groups.items():
         if not any(index in changed for _, index in calls):
             continue
         width_only = width_only_group(layout, calls, notes)
-        for _, index in calls:
-            if index not in dimensions:
-                raw = texts.get(index)
-                tokens = (review.read_string(raw + b"\xff", 0, len(raw) + 1)
-                          if raw is not None else layout.strings[index])
-                quote_layout = align_quotes and all(ref["opcode"] == "mes" for ref in layout.references[index])
-                dimensions[index] = encoded_extent(tokens, advances, added, quote_layout)
-        if any(dimensions[index] is None for _, index in calls):
+        if any(measure(index) is None for _, index in calls):
             continue
         geometry = ordinary_geometry(layout, address)
         if geometry is None:
@@ -329,8 +361,8 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         width = manual.get(address + 6, geometry[0])
         height = manual.get(address + 8, geometry[1])
         limits = (width, height) if address in fixed else MAX_WINDOW
-        sizes = {index: (dimensions[index][0] - (BODY_MARGIN - WRAP_MARGIN) if width_only
-                         else dimensions[index][0], dimensions[index][1]) for _, index in calls}
+        margin = REVIEW_MARGIN - BODY_MARGIN if width_only else 0
+        sizes = {index: (dimensions[index][0] + margin, dimensions[index][1]) for _, index in calls}
         for index in sorted(sizes.keys() - reported):
             needed_width, needed_height = sizes[index]
             if needed_width > limits[0] or needed_height > limits[1]:
@@ -342,6 +374,9 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         if address in fixed:
             continue
         new_width = max(width, *(size[0] for size in sizes.values()))
+        # If review padding cannot fit, still prevent wrapping when the text fits the screen.
+        if width_only and MAX_WINDOW[0] < new_width <= MAX_WINDOW[0] + REVIEW_MARGIN - WRAP_MARGIN:
+            new_width = MAX_WINDOW[0]
         new_height = height if width_only else max(height, *(size[1] for size in sizes.values()))
         if new_width > MAX_WINDOW[0] or new_height > MAX_WINDOW[1]:
             continue
@@ -350,6 +385,42 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
             result[address + 6] = new_width
         if new_height > height:
             result[address + 8] = new_height
+
+    for index, wanted in (requested or {}).items():
+        addresses = address_by_message.get(index)
+        if not addresses:
+            raise ValueError(f"{label} #{index}: 직접 바꿀 수 있는 창 크기 설정을 찾지 못했습니다.")
+        needed = measure(index)
+        width = wanted[0]
+        if needed is not None:
+            padded = needed[0] + REVIEW_MARGIN - BODY_MARGIN
+            if padded <= MAX_WINDOW[0]:
+                width = max(width, padded)
+            else:
+                print(f"경고 | {label} #{index}: 오른쪽 여백까지 {padded}px 필요 (한도 304px).", flush=True)
+                if padded - REVIEW_MARGIN + WRAP_MARGIN <= MAX_WINDOW[0]:
+                    width = MAX_WINDOW[0]
+        for address in addresses:
+            for offset, value, original in zip((address + 6, address + 8), (width, wanted[1]),
+                                                ordinary_geometry(layout, address), strict=True):
+                result[offset] = max(value, result.get(offset, manual.get(offset, original)))
+
+    if sizing is not None:
+        ordinary = {at for address, calls in groups.items() if address not in fixed
+                    and not width_only_group(layout, calls, notes) for at, _ in calls}
+        for index, refs in layout.references.items():
+            calls = [28 + int(ref["script_offset"], 16) for ref in refs if ref["opcode"] in ("mes", "ask")]
+            if not calls or (all(at in ordinary for at in calls) and index not in (requested or {})):
+                continue
+            geometries = []
+            for address in address_by_message.get(index, ()):
+                width, height = ordinary_geometry(layout, address)
+                geometries.append((result.get(address + 6, manual.get(address + 6, width)),
+                                   result.get(address + 8, manual.get(address + 8, height))))
+            needed = measure(index)
+            if needed is not None:
+                needed = (needed[0] + REVIEW_MARGIN - BODY_MARGIN, needed[1])
+            sizing[index] = (tuple(sorted(set(geometries))), needed)
 
     for index in sorted(line_edits):
         refs = layout.references.get(index, ())

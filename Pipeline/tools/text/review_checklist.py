@@ -40,7 +40,7 @@ OTHER_INPUTS = (
     ("월드맵", "world_edits", "월드맵 · 지역명 · 이동 중 대사"),
     ("미니게임", "chocobo_edits", "초코보 경주 · 참가 이름"),
 )
-STATUS = {"todo": "☐ 미검수", "done": "☑ 완료", "changed": "☐ 재검수"}
+STATUS = {"todo": "☐ 미검수", "done": "☑ 완료"}
 
 
 class Entry(NamedTuple):
@@ -111,21 +111,18 @@ class ReviewState:
 
     def states(self, files):
         status = dict.fromkeys(files, "todo")
-        for key, digest in self.database.execute("SELECT path, digest FROM reviewed"):
-            if key in files:
-                status[key] = "done" if fingerprint(files[key]) == digest else "changed"
+        for (key,) in self.database.execute("SELECT path FROM reviewed"):
+            if key in status:
+                status[key] = "done"
         return status
 
     def toggle(self, key, path):
-        digest = fingerprint(path)
         with self.database:
-            removed = self.database.execute(
-                "DELETE FROM reviewed WHERE path = ? AND digest = ?", (key, digest)
-            )
+            removed = self.database.execute("DELETE FROM reviewed WHERE path = ?", (key,))
             if not removed.rowcount:
+                # Retain the existing database format and the snapshot from the day it was checked.
                 self.database.execute(
-                    "INSERT INTO reviewed VALUES (?, ?) "
-                    "ON CONFLICT(path) DO UPDATE SET digest = excluded.digest", (key, digest)
+                    "INSERT INTO reviewed (path, digest) VALUES (?, ?)", (key, fingerprint(path))
                 )
 
 
@@ -240,7 +237,7 @@ class Checklist:
         search = ttk.Entry(bar, width=30, textvariable=self.query)
         search.pack(side="left", padx=(8, 10))
         combo = ttk.Combobox(bar, textvariable=self.filter, state="readonly", width=11,
-                             values=("전체", "미검수", "완료", "재검수"))
+                             values=("전체", "미검수", "완료"))
         combo.pack(side="left")
         ttk.Button(bar, text="새로 고침", command=self.refresh).pack(side="right")
 
@@ -262,7 +259,6 @@ class Checklist:
             tree.tag_configure("section", background="#182b60", foreground="#dce8ff")
             tree.tag_configure("alternate", background="#132454")
             tree.tag_configure("done", foreground="#67ead9")
-            tree.tag_configure("changed", foreground="#ffcf87")
             scroll = ttk.Scrollbar(frame, orient="vertical", command=tree.yview)
             tree.configure(yscrollcommand=scroll.set)
             scroll.pack(side="right", fill="y")
@@ -291,12 +287,11 @@ class Checklist:
 
     def render(self):
         query = self.query.get().casefold().split()
-        state_filter = {"미검수": "todo", "완료": "done", "재검수": "changed"}.get(self.filter.get())
+        state_filter = {"미검수": "todo", "완료": "done"}.get(self.filter.get())
         done = sum(status == "done" for status in self.status.values())
-        changed = sum(status == "changed" for status in self.status.values())
         self.progress.set(done)
         self.summary.set(f"전체 진행률 {done / len(self.files):.1%}  ·  "
-                         f"{done} / {len(self.files)} 파일 완료  ·  재검수 {changed}")
+                         f"{done} / {len(self.files)} 파일 완료")
         for tab, tree in self.trees.items():
             previous = self.rows.get(tree, {})
             selection = tree.focus()

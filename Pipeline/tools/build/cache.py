@@ -36,13 +36,15 @@ WINDOW = CODE + ("font/dialogue.py", "font/small_latin.py", "text/command_font.p
 TOOL_FILES = {
     "공용 글꼴 입력": ("font/psx_pages.py", "font/rasterize.py"),
     "FIELD 편집 읽기": VIEW + CODE + ("build/stage.py", "text/field_edits.py", "text/tutorial.py"),
+    "필드 창 안내": ("build/current.py", "text/field_notes.py"),
+    "PPF 검증": DISC + ("build/current.py",),
     "비필드 편집 읽기": VIEW + ("build/stage.py", "text/scene.py", "text/kernel.py", "text/world.py", "text/chocobo.py"),
     "오프닝": DISC + FIELD_OPS + CODE + ("build/stage.py", "opening/stage.py", "text/approved.py", "text/legacy.py"),
     "FIELD 대사": DISC + CODE + FIELD_OPS + VIEW + (
         "text/field_edits.py", "text/field_layout.py", "text/line_layout.py", "text/tutorial.py"),
     "FIELD 문단 정렬": DISC + CODE + FIELD_OPS + ("text/line_layout.py",),
     "FIELD 로더": DISC + LZSS + ("font/field_runtime.py", "font/name_runtime.py", "font/psx_test.py",
-                           "font/cache_probe.py", "font/menu_test.py", "font/field_names.py"),
+                           "font/cache_probe.py", "font/menu_test.py", "font/field_names.py", "font/dialogue.py"),
     "FIELD 로더 길이": DISC + LZSS + ("font/field_runtime.py",),
     "배경 로더 길이": DISC + LZSS + ("graphics/field_background.py", "font/field_runtime.py"),
     "기본 이름": DISC + CODE + KERNEL_CODES + ("text/default_names.py",),

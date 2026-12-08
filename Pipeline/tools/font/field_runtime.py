@@ -268,6 +268,14 @@ def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
         if any(widths[FE_WIDTH_START + slot] != 12 for slot in SLOTS):
             raise ValueError("the native field glyph widths changed")
         tiles = read_tiles(window, SLOTS)
+        if fix_names:
+            from font.dialogue import SHOP_EOT_ALIAS, shop_eot_tile
+
+            # FIELD can still borrow this FE slot. Restore the installed shop
+            # glyph alongside the neighbouring FD data when the field returns.
+            slot = SHOP_EOT_ALIAS[1]
+            x, y, _ = tiles[slot]
+            tiles[slot] = x, y, shop_eot_tile(window_sections(window)[2])
         payload.extend(lifecycle(address, registry, tiles, variable_widths))
         pack_into("<I", raw, offset, jal(address))
     if fix_names:

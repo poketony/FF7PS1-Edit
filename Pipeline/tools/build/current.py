@@ -1,5 +1,6 @@
 import json
 import sqlite3
+from collections import defaultdict
 from os import replace
 from os.path import relpath
 from pathlib import Path
@@ -51,7 +52,31 @@ def replace_file(path, data):
             pending.unlink(missing_ok=True)
 
 
-def publish(prepared, output, *, before_commit=None):
+def verify_overlay(source, overlay, number, cache=None):
+    with source.open("rb") as stream:
+        disc = PatchedDisc(stream, overlay)
+        if cache is None:
+            for lba in disc.changes:
+                disc.sector(lba)
+        else:
+            # Each cached check covers these exact patch bytes on this exact source.
+            # PatchedDisc still verifies relocated sectors when it opens the disc.
+            groups = defaultdict(list)
+            for lba, changes in disc.changes.items():
+                if lba not in disc.converted:
+                    groups[lba // 64].append((lba, changes))
+
+            def verify_sectors(sectors):
+                for lba, _ in sectors:
+                    disc.sector(lba)
+
+            for group, sectors in groups.items():
+                stamp = key(cache.sources[number - 1], sectors)
+                cache.remember("PPF 검증", (number, group), stamp, verify_sectors, sectors)
+        stage.opening.verify_output(disc.file("FIELD", stage.opening.NAME)[1])
+
+
+def publish(prepared, output, *, before_commit=None, cache=None):
     files = {}
     playlist = []
     if getattr(prepared, "font_track", b""):
@@ -60,11 +85,7 @@ def publish(prepared, output, *, before_commit=None):
     for number, (source, records) in prepared.items():
         stem = f"{stage.STEM}-Disc{number}"
         overlay = stage.PPF_HEADER + records
-        with source.open("rb") as stream:
-            disc = PatchedDisc(stream, overlay)
-            for lba in disc.changes:
-                disc.sector(lba)
-            stage.opening.verify_output(disc.file("FIELD", stage.opening.NAME)[1])
+        verify_overlay(source, overlay, number, cache)
         cue = f'FILE "{relpath(source.resolve(), output.resolve())}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n'
         if getattr(prepared, "font_track", b""):
             from font.name_build import cue_tail
@@ -87,7 +108,7 @@ def publish(prepared, output, *, before_commit=None):
 
 
 
-def commit_release(prepared, output, files, *, before_commit=None):
+def commit_release(prepared, output, files, *, before_commit=None, populate=None):
     """Verify the staged files at the same directory depth, then install with rollback."""
     output.parent.mkdir(parents=True, exist_ok=True)
     staging = Path(mkdtemp(prefix=".ff7-publish-", dir=output.parent))
@@ -96,9 +117,12 @@ def commit_release(prepared, output, files, *, before_commit=None):
     retained = False
     had_output = output.exists()
     try:
-        for filename, data in files.items():
-            (staging / filename).write_bytes(data)
-        stage.verify(prepared, staging, ppf=True)
+        if populate is None:
+            for filename, data in files.items():
+                (staging / filename).write_bytes(data)
+            stage.verify(prepared, staging, ppf=True)
+        else:
+            populate(staging)  # Writes and verifies complete images before installation.
         if before_commit is not None:
             before_commit()
         output.mkdir(exist_ok=True)
@@ -109,7 +133,7 @@ def commit_release(prepared, output, files, *, before_commit=None):
                 target = output / filename
                 backup = backups / filename
                 had_target = target.exists()
-                if had_target and target.read_bytes() == files[filename]:
+                if had_target and populate is None and target.read_bytes() == files[filename]:
                     continue
                 replaced.append((target, backup, had_target))
                 if had_target:
@@ -211,14 +235,25 @@ def build(project, *, full=False):
                     raise ValueError("빌드 중 편집 파일이 바뀌었습니다. 저장을 마친 뒤 다시 빌드하세요.")
 
             with phase("실행판 검증과 교체"):
-                result = publish(prepared, output, before_commit=verify_current_inputs)
+                result = publish(prepared, output, before_commit=verify_current_inputs, cache=cache)
             from font.name_build import FONT_FILE
+            from text.field_notes import refresh_build_sizes
+
+            try:
+                updated = refresh_build_sizes(settings["field_edits"], getattr(prepared, "window_sizing", {}), cache)
+                if updated:
+                    print(f"대사창 크기 안내 갱신: {updated}개 파일")
+                    if cache.stable():
+                        stamp = inputs_snapshot(project, settings, cache)
+            except (OSError, ValueError) as error:
+                print(f"경고 | 실행판 교체 후 대사창 크기 안내를 갱신하지 못했습니다: {error}", flush=True)
 
             names = [FONT_FILE, result.name]
             names.extend(f"{stage.STEM}-Disc{number}.{extension}"
                          for number in prepared for extension in ("cue", "ppf"))
             try:
-                cache.published(stamp, output, names)
+                if cache.stable():
+                    cache.published(stamp, output, names)
             except (OSError, sqlite3.Error) as error:
                 print(f"경고 | 실행판 교체 완료 후 캐시 배포 기록을 저장하지 못했습니다: {error}", flush=True)
             for kind in sorted(cache.hits.keys() | cache.misses.keys()):

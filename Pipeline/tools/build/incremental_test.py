@@ -65,7 +65,7 @@ class Discs:
 
 
 class PatchedDiscs:
-    changes = ()
+    changes = {}
 
     def __init__(self, stream, overlay):
         if not overlay.startswith(stage.PPF_HEADER):
@@ -277,6 +277,7 @@ class TestBuild(TestCase):
                 st.enter_context(patch.object(module, name, side_effect=fn))
 
             substitute(name_build, "Disc", Discs)
+            substitute(name_build, "install_shop_eot", lambda window: window)
             substitute(name_build, "menu_views", lambda p, **kwargs: views)
             substitute(name_build, "small_context", counted("small resource", ({"bank_lba": 9}, shared)))
             substitute(name_build, "kernel_records", counted("relocated KERNEL", b"kernel sectors"))

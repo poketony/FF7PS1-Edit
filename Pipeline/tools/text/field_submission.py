@@ -472,7 +472,7 @@ def analyse_file(path, source_rows, old_md, previous, frozen, work, sources, sup
                         add_outcome(c["row"], "충돌", "한 TOML ID를 공유하는 디스크의 반영 결과가 서로 다름", **c["output"])
                 continue
             actual_compile(key, info, value, [item[4] for _, item in changes])
-            changed[key] = value
+            changed[key] = {**view.get(key, {}), **value}
             if key not in view:
                 metadata["rows"][key] = info
             for _, item in changes:

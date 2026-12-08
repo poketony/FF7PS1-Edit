@@ -171,6 +171,15 @@ def group_manifest(items):
         patched = bytes.fromhex(entry["patched_hex"])
         label = f"{name} #{number}"
         modes = {"replace", "replace_runs", "rewrite_runs"} & entry.keys()
+        editor_window = entry.get("editor_window")
+        if entry.get("window_only") and editor_window is not None:
+            for disc in discs:
+                windows = grouped[disc][name]
+                if number in windows:
+                    raise ValueError(f"Disc {disc} {name} #{number}: repeated field edit")
+                windows[number] = (japanese, patched, [], {}, None, None, None, False, None,
+                                   False, False, False, False, editor_window)
+            continue
         if not japanese or len(modes) != 1 or (not patched and "rewrite_runs" not in modes):
             raise ValueError(f"{label}: provide source bytes and choose one replacement format")
         japanese_layout = entry.get("japanese_layout", False)
@@ -283,7 +292,7 @@ def group_manifest(items):
                 scoped_window = {"windows": [row for row in sizes if disc in row.get("discs", discs)]}
             grouped[disc][name][number] = (
                 japanese, patched, substitutions, runs, scoped_window, rewrite, latin, japanese_layout, duplicate_of,
-                japanese_parentheses, allow_empty_runs, flexible_layout, line_reflow,
+                japanese_parentheses, allow_empty_runs, flexible_layout, line_reflow, editor_window,
             )
     if not grouped:
         raise ValueError("the field edit manifest has no completed replacements")
@@ -577,7 +586,7 @@ def glyph_inventory_view(name, source, source_refs, layout, edits):
 
 
 def add_field(number, name, jp, current, font, edits, natives=None, tutorials=None, *, advances=None,
-              align_quotes=False):
+              align_quotes=False, sizing=None):
     source, source_refs, source_error = review.field_data(jp)
     layout = review.read_field(current)
     target = layout.strings
@@ -589,8 +598,9 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
     window_edits = {}
     fixed_windows = set()
     line_edits = set()
-    for i, (japanese, patched, _, runs, window_width, rewrite, latin, japanese_layout, duplicate_of, parentheses,
-            empty_runs, flexible, line_reflow) in edits.items():
+    requests = {}
+    for i, (japanese, patched, substitutions, runs, window_width, rewrite, latin, japanese_layout, duplicate_of, parentheses,
+            empty_runs, flexible, line_reflow, editor_window) in edits.items():
         if line_reflow:
             line_edits.add(i)
         label = f"Disc {number} {name} #{i}"
@@ -605,6 +615,10 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
             or target[duplicate_of] != target[i] or source[duplicate_of] == source[i]
         ):
             raise ValueError(f"{label}: the patched duplicate must have a different Japanese original")
+        if editor_window is not None:
+            requests[i] = editor_window
+            if not (substitutions or runs or rewrite):
+                continue
         original = review.render(source[i])
         literal = normalize("NFKC", review.CONTROL.sub("", original or ""))
         if not review.JAPANESE.search(literal):
@@ -658,7 +672,7 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
 
     map_codes = map_name_codes(native, reading)
     requested = []
-    for i, (_, _, substitutions, runs, _, rewrite, _, _, _, _, _, flexible, line_reflow) in edits.items():
+    for i, (_, _, substitutions, runs, _, rewrite, _, _, _, _, _, flexible, line_reflow, _) in edits.items():
         available = map_codes if i in map_names else native
         requested.extend(new for _, new in substitutions)
         requested.extend(char for text in (rewrite if rewrite is not None else runs.values())
@@ -678,7 +692,7 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
     map_run_codes = codes | map_codes
     texts = {}
     for i, (_, _, substitutions, runs, _, rewrite, _, japanese_layout, duplicate_of, parentheses,
-            empty_runs, flexible, line_reflow) in edits.items():
+            empty_runs, flexible, line_reflow, _) in edits.items():
         label = f"Disc {number} {name} #{i}"
         selected_codes = map_run_codes if i in map_names else run_codes
         if rewrite is not None:
@@ -696,8 +710,8 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
             result = replace_glyphs(target[i], substitutions, codes, label, reading)
         if result != bytes(layout.raw[layout.spans[i]]):
             texts[i] = result
-    if line_edits and advances is None:
-        raise ValueError(f"Disc {number} {name}: editable line breaks require native FIELD metrics")
+    if (line_edits or requests) and advances is None:
+        raise ValueError(f"Disc {number} {name}: dialogue layout edits require native FIELD metrics")
     if advances is not None and edits:
         from text.field_layout import resize_ordinary
         font_widths = dict(zip(font[0], font[2], strict=True)) if codes and 13 in font[2] else {}
@@ -708,6 +722,7 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
         window_edits.update(resize_ordinary(
             layout, texts, advances | added_widths, added, window_edits, fixed_windows,
             f"Disc {number} {name}", align_quotes=align_quotes, line_edits=line_edits, edited=edits,
+            requested=requests, sizing=sizing,
         ))
     if not texts and not window_edits and not tutorial_edits:
         return current, None
@@ -747,7 +762,7 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
 
 
 def apply(project, number, disc, fields, font, edits, fix_names=False, *, display_window=None, align_quotes=False,
-          cache=None):
+          cache=None, window_sizing=None):
     from build.cache import key, remember
     from font.stage import advances, window_sections
 
@@ -801,15 +816,20 @@ def apply(project, number, disc, fields, font, edits, fix_names=False, *, displa
                                     widths[char] = (metric[index] & 31) + (metric[index] >> 5)
                                 extra_font = extra_codes, widths
                             tutorial_context = extra_edits, *extra_font
-                        return add_field(number, name, jp, base, dialogue_font, ordinary, natives,
-                                         tutorials=tutorial_context, advances=native_advances, align_quotes=align_quotes)
+                        sizes = {}
+                        result, trailer = add_field(number, name, jp, base, dialogue_font, ordinary, natives,
+                                                    tutorials=tutorial_context, advances=native_advances,
+                                                    align_quotes=align_quotes, sizing=sizes)
+                        return result, trailer, sizes
 
                     if cache is None:
                         return edit()
                     content = key(content_font, name, jp, stock, edits_for_map)
                     return cache.reuse_in_run("FIELD 대사", (number, name), content, edit)
 
-                fields[name], trailer = remember(cache, "FIELD 대사", (number, name), version, generate)
+                fields[name], trailer, sizes = remember(cache, "FIELD 대사", (number, name), version, generate)
+                if window_sizing is not None:
+                    window_sizing[number, name] = sizes
                 if trailer is not None or len(fields[name]) != stock_size:
                     maps[lba, stock_size] = trailer, len(fields[name])
     if maps or fix_names:

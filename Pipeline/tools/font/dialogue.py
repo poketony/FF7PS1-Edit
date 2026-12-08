@@ -1,9 +1,43 @@
+from hashlib import sha256
 from struct import unpack_from
 
 from PIL import Image
 
-from font.brackets import FD_WIDTH_START, native_base_texture, native_texture
+from font.brackets import FD_WIDTH_START, native_base_texture, native_texture, native_tile, native_tile_offsets
 from font.stage import replace_window_sections, window_sections
+
+
+# SHOP loads portraits over FD 81 at (841, 460). The FE D1 upper plane
+# at (892, 496) is outside the portraits. Other consumers keep FD 81.
+SHOP_EOT_SOURCE = b"\xFD\x81"
+SHOP_EOT_ALIAS = b"\xFE\xD1"
+SHOP_EOT_PIXELS = "bcc920f8bec87fe95425717783d32917ca78adfed5898c8d3a20d3a49555ee3b"
+
+
+def shop_eot_tile(texture):
+    glyph = native_tile(texture, SHOP_EOT_SOURCE[1])
+    if sha256(glyph).hexdigest() != SHOP_EOT_PIXELS:
+        raise ValueError("the stock 12px glyph for 엇 changed")
+    offsets = native_tile_offsets(texture, SHOP_EOT_ALIAS[1])
+    stock = bytes(texture[at] for at in offsets)
+    merged = bytes((value & 0x33) | (low << 2) | (high << 6)
+                   for value, low, high in zip(stock, glyph[::2], glyph[1::2], strict=True))
+    if any(value & 0xCC for value in stock) and stock != merged:
+        raise ValueError("the shop's spare 엇 tile is no longer available")
+    return merged
+
+
+def install_shop_eot(window):
+    sections = window_sections(window)
+    texture, metrics = sections[2], sections[-1]
+    if (metrics[FD_WIDTH_START + SHOP_EOT_SOURCE[1]]
+            != metrics[FD_WIDTH_START + 210 + SHOP_EOT_ALIAS[1]]
+            or metrics[FD_WIDTH_START + SHOP_EOT_SOURCE[1]] != 12):
+        raise ValueError("the original and spare 엇 tiles have different advances")
+    revised = bytearray(texture)
+    for at, value in zip(native_tile_offsets(texture, SHOP_EOT_ALIAS[1]), shop_eot_tile(texture), strict=True):
+        revised[at] = value
+    return replace_window_sections(window, {2: bytes(revised)}) if revised != texture else window
 
 
 def read_comma(path):

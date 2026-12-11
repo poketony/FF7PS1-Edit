@@ -108,154 +108,64 @@ def patch_literals_and_references(data, revised):
     return bytes(packed)
 
 
-# Dictionary for LZSS compression
-class Dictionary:
+def _match(padded, position):
+    """Longest match, breaking ties toward the most recent source position."""
+    end = min(MAX_REF_LEN, len(padded) - position)
+    if end < MIN_REF_LEN:
+        return 0, 0
 
-    # Initialize the dictionary.
-    def __init__(self):
+    # The prefix models the decompressor's zero-filled history. References may
+    # overlap their output, but may not begin at the current position or use
+    # the circular window's current slot (distance WSIZE).
+    start = max(0, position - WMASK)
+    at = padded.rfind(padded[position:position + end], start, position + end - 1)
+    if at >= 0:
+        return (at - 2 * MAX_REF_LEN) & WMASK, end
 
-        # For each reference length there is one dictionary mapping substrings
-        # to dictionary offsets.
-        self.d = [{} for i in range(0, MAX_REF_LEN + 1)]
-        self.ptr = 0
-
-        # For each reference length there is also a reverse dictionary
-        # mapping dictionary offsets to substrings. This makes removing
-        # dictionary entries more efficient.
-        self.r = [{} for i in range(0, MAX_REF_LEN + 1)]
-
-    # Add all initial substrings of a string to the dictionary.
-    def add(self, s):
-        s = bytes(s)
-
-        maxLength = MAX_REF_LEN
-        if maxLength > len(s):
-            maxLength = len(s)
-
-        offset = self.ptr
-
-        # Generate all substrings
-        for length in range(MIN_REF_LEN, maxLength + 1):
-            substr = s[:length]
-
-            # Remove obsolete mapping, if present
-            try:
-                prevOffset = self.d[length][substr]
-                del self.r[length][prevOffset]
-            except KeyError:
-                pass
-
-            try:
-                prevSubstr = self.r[length][offset]
-                del self.d[length][prevSubstr]
-            except KeyError:
-                pass
-
-            # Add new mapping
-            self.d[length][substr] = offset
-            self.r[length][offset] = substr
-
-        # Advance dictionary pointer
-        self.ptr = (self.ptr + 1) & WMASK
-
-    # Find any of the initial substrings of a string in the dictionary,
-    # looking for long matches first. Returns an (offset, length) tuple if
-    # found. Raises KeyError if not found.
-    def find(self, s):
-        s = bytes(s)
-
-        maxLength = MAX_REF_LEN
-        if maxLength > len(s):
-            maxLength = len(s)
-
-        for length in range(maxLength, MIN_REF_LEN - 1, -1):
-            substr = s[:length]
-
-            try:
-                offset = self.d[length][substr]
-                if offset != self.ptr:  # the FF7 LZSS decompressor can't handle this case
-                    return (offset, length)
-            except KeyError:
-                pass
-
-        raise KeyError
+    lower = MIN_REF_LEN
+    if lower == end:
+        return 0, 0
+    at = padded.rfind(padded[position:position + lower], start, position + lower - 1)
+    if at < 0:
+        return 0, 0
+    # If a prefix has no match, no longer prefix can have one either.
+    while lower + 1 < end:
+        length = (lower + end) // 2
+        trial = padded.rfind(padded[position:position + length], start, position + length - 1)
+        if trial < 0:
+            end = length
+        else:
+            lower, at = length, trial
+    return (at - 2 * MAX_REF_LEN) & WMASK, lower
 
 
-def start_dictionary(data):
-    dictionary = Dictionary()
-    dictionary.ptr = WSIZE - 2*MAX_REF_LEN
-    for i in range(MAX_REF_LEN):
-        dictionary.add(b'\0' * (MAX_REF_LEN - i) + data[:i])
-    return dictionary
-
-
-# Compress an 8-bit string to LZSS format.
 def compress(data):
-    dictionary = start_dictionary(data)
-
-    # Output data
+    """Compress using the FF7 greedy longest-match policy."""
+    padded = bytes(MAX_REF_LEN) + bytes(data)
     output = bytearray()
-
-    i = 0
-    dataSize = len(data)
-
-    while i < dataSize:
-
-        # Accumulated output chunk
-        accum = bytearray()
-
-        # Process 8 literals or references at a time
-        flags = 0
+    position = MAX_REF_LEN
+    while position < len(padded):
+        flag_index = len(output)
+        output.append(0)
         for bit in range(8):
-            if i >= dataSize:
+            if position == len(padded):
                 break
-
-            # Next substring in dictionary?
-            try:
-                substr = data[i:i + MAX_REF_LEN]
-                offset, length = dictionary.find(substr)
-
-                # Yes, append dictionary reference
-                accum.append(offset & 0xff)
-                accum.append(((offset >> 4) & 0xf0) | (length - MIN_REF_LEN))
-
-                # Update dictionary
-                for j in range(length):
-                    dictionary.add(data[i + j:i + j + MAX_REF_LEN])
-
-                i += length
-
-            except KeyError:
-
-                # Append literal value
-                v = data[i]
-                accum.append(v)
-
-                flags |= (1 << bit)
-
-                # Update dictionary
-                dictionary.add(data[i:i + MAX_REF_LEN])
-
-                i += 1
-
-        # Chunk complete, add to output
-        output.append(flags)
-        output.extend(accum)
-
+            offset, length = _match(padded, position)
+            if length:
+                output.append(offset & 0xff)
+                output.append(((offset >> 4) & 0xf0) | (length - MIN_REF_LEN))
+                position += length
+            else:
+                output[flag_index] |= 1 << bit
+                output.append(padded[position])
+                position += 1
     return output
 
 
 def compress_compact(data):
     """Choose the least expensive literal/reference path through the FF7 dictionary."""
-    dictionary = start_dictionary(data)
-    matches = []
-    for position in range(len(data)):
-        tail = data[position:position + MAX_REF_LEN]
-        try:
-            matches.append(dictionary.find(tail))
-        except KeyError:
-            matches.append((0, 0))
-        dictionary.add(tail)
+    padded = bytes(MAX_REF_LEN) + bytes(data)
+    matches = [_match(padded, position) for position in range(MAX_REF_LEN, len(padded))]
 
     # Starting a group of eight tokens costs an additional flags byte.
     costs = [[0] * (len(data) + 1) for _ in range(8)]
@@ -266,10 +176,15 @@ def compress_compact(data):
             following = costs[(bit + 1) % 8]
             size = 1 + following[position + 1]
             advance = 1
-            for length in range(MIN_REF_LEN, maximum + 1):
-                candidate = 2 + following[position + length]
+            if maximum >= MIN_REF_LEN:
+                # Scan the small cost range in C. Reversing selects the longest
+                # reference on a tie, just like the original <= loop.
+                references = following[position + maximum:position + MIN_REF_LEN - 1:-1]
+                best = min(references)
+                candidate = 2 + best
                 if candidate <= size:
-                    size, advance = candidate, length
+                    size = candidate
+                    advance = maximum - references.index(best)
             costs[bit][position] = size + (bit == 0)
             choices[bit][position] = advance
 

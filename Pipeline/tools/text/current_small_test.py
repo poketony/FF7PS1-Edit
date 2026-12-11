@@ -7,7 +7,6 @@ from struct import pack,unpack_from
 from common.disc import Disc,image_path
 from font.psx_pages import dialogue_source,read_glyph_source
 from text import menu_catalog as catalog,menu_ui,kernel,command_ui
-from text.kernel_ui import RARE_CODES
 
 
 def verify(project):
@@ -21,18 +20,27 @@ def verify(project):
     for number in (1,2,3):
         with image_path(project/'OriginalROM',number).open('rb') as ks,image_path(project/'OriginalROM-JP',number).open('rb') as js:
             ko,jp=Disc(ks),Disc(js)
-            codes,metric=catalog.font_context(ko.file('INIT','WINDOW.BIN')[1],jp.file('INIT','WINDOW.BIN')[1],font,RARE_CODES)
+            from font import name_runtime
+            from text.field_edits import native_codes
+            window,reference_window=ko.file('INIT','WINDOW.BIN')[1],jp.file('INIT','WINDOW.BIN')[1]
+            native,_=native_codes(window,reference_window,font)
+            charset=name_runtime.build_charset(native,dialogue_source(project/'Pipeline'),reference_window)
+            codes,metric=catalog.font_context(window,reference_window,font,
+                                             {c:charset.codes[c] for c in catalog.EXTENDED_MENU_GLYPHS})
             prepared={(folder,name):data for folder,name,data in menu_ui.edits_for_disc(project,number,ko,font=font)}
             for asset in dict.fromkeys(slot.asset for slot in catalog.SLOTS):
-                key=(None,f'SLPS_010.{56+number}') if asset=='ROOT' else ('MENU',asset)
+                key=catalog.asset_path(asset,number)
                 stock=ko.file(*key)[1]
-                raw=bytearray(prepared.get(key,stock))
+                raw=prepared.get(key,stock)
+                reference=jp.file(*key)[1]
+                if asset=='BATTLE.X':raw,reference,stock=(gzip.decompress(data[8:]) for data in (raw,reference,stock))
+                raw=bytearray(raw)
                 if asset=='NAMEMENU.MNU':
                     for at,text in ((0x8EAC,'이전'),(0x8EB4,'다음'),(0x8EBC,'영숫자')):
                         word=b''.join(codes[c] for c in text)+b'\xff';raw[at:at+8]=word.ljust(8,b'\0')
-                view_path=project/'Pipeline/편집할 파일'/('ROOT/SLPS.json' if asset=='ROOT' else f'MENU/{asset}.json')
+                view_path=project/'Pipeline/편집할 파일'/catalog.edit_path(asset)
                 view=catalog.default_view(asset);view.update(json.loads(view_path.read_text(encoding='utf-8-sig')))
-                result=catalog.apply_asset(asset,bytes(raw),jp.file(*key)[1],stock,codes,metric,view,
+                result=catalog.apply_asset(asset,bytes(raw),reference,stock,codes,metric,view,
                                             mixed_draw_address=mixed,current_small_draw=small,custom_button_draw_address=custom)
                 for address in catalog.CALLS.get(asset,()):
                     at=catalog._call_offset(asset,address,result)
@@ -47,6 +55,10 @@ def verify(project):
                              'SHOPMENU.MNU':(0x1DA0,0x1C4C,0x06CC),'EQIPMENU.MNU':(0x2100,)}
                 for address in large_calls.get(asset,()):
                     at=catalog._call_offset(asset,address,result);assert result[at:at+4]==stock[at:at+4]==pack('<I',0x0C009BBC)
+                if asset=='BATTLE.X':
+                    packed=ko.file(*key)[1];compressed=gzip.compress(result,compresslevel=9,mtime=0)
+                    assert len(compressed)<=len(packed)-8
+                    result=packed[:8]+compressed+bytes(len(packed)-8-len(compressed))
                 patched,detail=command_ui.patch_asset(asset,result,small,leaf)
                 for at in command_ui.MENU_DRAW_CALLS.get(asset,()):assert unpack_from('<I',patched,at)[0]==0x0C000000|(small>>2&0x3FFFFFF)
                 report['menus'].append({'disc':number,'asset':asset,'calls':len(catalog.CALLS.get(asset,()))})
@@ -81,7 +93,7 @@ def verify(project):
     for make,cases in ((catalog.mixed_draw_program,[(0x801D8574,small),(0x801D8584,0x80027300),(0x801D8614,small),
                                                    (0x801D8624,0x80027300),(0x801D61D4,small),(0x801D61E4,0x80027300),
                                                    (0x801D6274,small),(0x801D6284,0x80027300),(0x80063524,0x80027300)]),
-                       (catalog.custom_button_draw_program,[(0x801D1FD8,0x80027300),(0x801D1F30,small),(0x801D1F68,small)])):
+                       (catalog.custom_button_draw_program,[(0x801D1FD8,small),(0x801D1F30,small),(0x801D1F68,small)])):
         address=0x80071000;code=make(address,small)
         for pointer,target in cases:
             cpu=Uc(UC_ARCH_MIPS,UC_MODE_MIPS32|UC_MODE_LITTLE_ENDIAN);cpu.mem_map(0,0x200000);cpu.mem_write(address-0x80000000,code)

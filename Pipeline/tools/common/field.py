@@ -24,12 +24,12 @@ def field_text(data):
     return field, [slice(start + off, field.index(0xFF, start + off, end)) for off in offsets]
 
 
-def pack_field(data, field, name, capacity=None):
+def pack_field(data, field, name, capacity=None, *, allow_overflow=False):
     packed = lzss.compress(field)
     if capacity is not None and 4 + len(packed) > capacity:
         packed = lzss.compress_compact(field)
     encoded = pack("<I", len(packed)) + packed
-    if len(encoded) > (len(data) if capacity is None else capacity):
+    if not allow_overflow and len(encoded) > (len(data) if capacity is None else capacity):
         raise FieldCapacityError(f"{name}: data exceeds the original file allocation")
     return encoded.ljust(len(data), b"\0")
 

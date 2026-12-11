@@ -403,7 +403,9 @@ def audit(project):
             assets = {"ROOT": executables[1]}
             for slot in menu_catalog.SLOTS:
                 if slot.asset not in assets:
-                    assets[slot.asset] = ko.file("MENU", slot.asset)[1]
+                    assets[slot.asset] = ko.file(*menu_catalog.asset_path(slot.asset, number))[1]
+                    if slot.asset == "BATTLE.X":
+                        assets[slot.asset] = gzip.decompress(assets[slot.asset][8:])
             menu_unknown, slot_count = Counter(), Counter()
             for slot in menu_catalog.SLOTS:
                 data = assets[slot.asset][slot.source_offset:slot.source_offset + slot.source_size].split(b"\xFF", 1)[0]

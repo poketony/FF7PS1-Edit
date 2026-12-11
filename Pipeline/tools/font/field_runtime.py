@@ -6,7 +6,7 @@ from shutil import which
 from struct import pack, pack_into, unpack_from
 from subprocess import run
 
-from common.disc import data_allocation
+from common.disc import DATA_SECTOR, data_allocation, field_relocation_span
 from font import brackets
 from font.cache_probe import read_tiles
 from font.disc_bank import GLYPH_BYTES
@@ -223,17 +223,22 @@ def lifecycle(address, maps, tiles, variable_widths=False):
     return program.binary(address)
 
 
-def pack_overlay(raw):
+def pack_overlay(raw, *, capacity=None):
     programs = Path(os.environ.get("ProgramFiles", r"C:\Program Files"))
     seven_zip = which("7z") or str(programs / "7-Zip" / "7z.exe")
     if not Path(seven_zip).is_file():
         raise ValueError("7-Zip is required to pack the field overlay into its original allocation")
-    result = run([seven_zip, "a", "-tgzip", "-mx=9", "-si", "-so", "-bso0", "-bsp0", "-bse2", "ff7-field.gz"],
-                 input=raw, capture_output=True)
-    stream = result.stdout
-    if result.returncode or stream[:4] != b"\x1F\x8B\x08\x00":
-        raise ValueError("7-Zip could not build the field overlay gzip stream")
-    stream = stream[:4] + bytes(4) + stream[8:]
+    def compress(options):
+        result = run([seven_zip, "a", "-tgzip", "-mx=9", *options, "-si", "-so",
+                      "-bso0", "-bsp0", "-bse2", "ff7-field.gz"], input=raw, capture_output=True)
+        stream = result.stdout
+        if result.returncode or stream[:4] != b"\x1F\x8B\x08\x00":
+            raise ValueError("7-Zip could not build the field overlay gzip stream")
+        return stream[:4] + bytes(4) + stream[8:]
+
+    stream = compress(())
+    if capacity is not None and len(stream) > capacity:
+        stream = min(stream, compress(("-mfb=258", "-mpass=15")), key=len)
     if gzip.decompress(stream) != raw:
         raise ValueError("compressed field overlay failed verification")
     return stream
@@ -285,32 +290,41 @@ def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
             raise ValueError("the field font overlay overlaps the map data")
         raw.extend(bytes(bss))
         raw.extend(payload)
-    compressed = source[:8] + pack_overlay(raw)
+    compressed = source[:8] + pack_overlay(raw, capacity=len(source) - 8)
     if len(compressed) > len(source):
         raise ValueError("the field font overlay exceeds its original allocation")
     return compressed.ljust(len(source), b"\0")
 
 
-def update_dat_lengths(overlay, changes):
+def update_dat_lengths(overlay, changes, relocations=()):
     raw = bytearray(gzip.decompress(overlay[8:]))
     if len(raw) < FIELD_FILES + FIELD_COUNT * 24:
         raise ValueError("the field overlay has no complete DAT file table")
     changed = False
-    for lba, before, after in changes:
+    updates = [(lba, before, lba, after) for lba, before, after in changes]
+    updates.extend(relocations)
+    for lba, before, target, after in updates:
         entries = [FIELD_FILES + row * 24 for row in range(1, FIELD_COUNT)
                    if unpack_from("<I", raw, FIELD_FILES + row * 24)[0] == lba]
         if len(entries) != 1:
             raise ValueError(f"could not identify the DAT loader entry at LBA {lba}")
-        at = entries[0] + 4
-        previous = unpack_from("<I", raw, at)[0]
-        if not before <= previous <= after <= data_allocation(before):
-            raise ValueError(f"could not safely resize the DAT loader entry at LBA {lba}")
-        if previous != after:
-            pack_into("<I", raw, at, after)
+        at = entries[0]
+        previous = unpack_from("<I", raw, at + 4)[0]
+        if target == lba:
+            valid = before <= previous <= after <= data_allocation(before)
+        else:
+            # The text pass may already have updated this row within its original
+            # sectors before the alignment pass makes relocation necessary.
+            valid = (before <= previous <= data_allocation(before) < after
+                     and field_relocation_span(target, data_allocation(after) // DATA_SECTOR))
+        if not valid:
+            raise ValueError(f"could not safely update the DAT loader entry at LBA {lba}")
+        if (lba, previous) != (target, after):
+            pack_into("<II", raw, at, target, after)
             changed = True
     if not changed:
         return overlay
-    result = overlay[:8] + pack_overlay(raw)
+    result = overlay[:8] + pack_overlay(raw, capacity=len(overlay) - 8)
     if len(result) > len(overlay):
         raise ValueError("the updated field overlay exceeds its original allocation")
     return result.ljust(len(overlay), b"\0")

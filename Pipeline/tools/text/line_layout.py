@@ -16,6 +16,18 @@ HALF_SPACE = b"\xE4"
 FIXED_WIDTH = b"\xFE\xE9"
 
 
+def display_control(code):
+    """Field controls that draw visible text or an icon, rather than formatting it."""
+    return (len(code) == 1 and 0xEA <= code[0] <= 0xF9
+            or code in (b"\xfe\xde", b"\xfe\xdf", b"\xfe\xe1")
+            or code.startswith(b"\xfe\xe2") and code[4:6] != b"\0\0")
+
+
+def presentation_prefix(code):
+    """Color, effects and waits don't move the horizontal print position."""
+    return code[0] == 0xFE and len(code) >= 2 and 0xD2 <= code[1] <= 0xDD
+
+
 def continuation_spaces(tokens, add_missing=False, glyphs=None):
     """Yield positions of plain continuation lines inside a line-initial quote."""
     codes = [raw for raw, _ in tokens]
@@ -38,11 +50,23 @@ def continuation_spaces(tokens, add_missing=False, glyphs=None):
             start = index + 1
             if start >= len(tokens):
                 continue
-            indent = codes[start] == HALF_SPACE
-            body = start + indent
-            if not indent and not add_missing:
+            body = start
+            while body < len(codes) and presentation_prefix(codes[body]):
+                body += 1
+            prefixed = body != start
+            start = body
+            indent = body < len(codes) and codes[body] == HALF_SPACE
+            body += indent
+            if indent:
+                while body < len(codes) and presentation_prefix(codes[body]):
+                    body += 1
+            elif not add_missing or prefixed:
+                # An unindented formatted line can be a counter/status row.
+                # Only normalize its indentation when the source supplies it.
                 continue
-            if (body < len(tokens) and tokens[body][1]
+            # A name, number, string variable or button still begins visible text
+            # after the game expands it, even though its token is not a glyph.
+            if (body < len(tokens) and (tokens[body][1] or display_control(codes[body]))
                     and codes[body] not in (FULL_SPACE, HALF_SPACE, QUOTE, CLOSE, b"\xDF")):
                 yield start, indent
         elif char in closing:
@@ -52,20 +76,116 @@ def continuation_spaces(tokens, add_missing=False, glyphs=None):
         elif stack and char == stack[-1]:
             stack.pop()
             line_initial = False
-        elif printed or 0xEA <= code[0] <= 0xF9:
+        elif printed or display_control(code):
             line_initial = False
 
 
-def align_strings(layout, name, added=None, original=None):
+def choice_prompt_positions(layout, index, tokens, references, positions, advances, geometry, added):
+    """Return only in-bounds ASK prompt replacements, never selectable rows."""
+    from text.field_layout import encoded_extent
+    from text.ff7tools.field import Op
+
+    rows = set()
+    dimensions = []
+    for ref in references:
+        if ref["opcode"] not in ("ask", "mes"):
+            return {}
+        at = 28 + int(ref["script_offset"], 16)
+        if (size := geometry.get(at)) is None:
+            return {}
+        dimensions.append(size)
+        if ref["opcode"] == "ask":
+            if layout.raw[at] != Op.ASK or layout.raw[at + 3] != index:
+                return {}
+            first, last = layout.raw[at + 4:at + 6]
+            if first > last:
+                return {}
+            rows.update(range(first, last + 1))
+
+    # ASK indices are relative to the visible page. Protect the union of all
+    # referenced option rows on every page, even where the prompt paginates.
+    safe = {}
+    row = 0
+    for at, (code, _) in enumerate(tokens):
+        if code == PAGE:
+            row = 0
+        elif code == LINE:
+            row += 1
+        elif row not in rows and positions.get(at):
+            safe[at] = True
+    if not safe:
+        return {}
+    revised = [(FULL_SPACE, True) if at in safe else token for at, token in enumerate(tokens)]
+    # Local glyph slots can have per-map runtime advances. The global WINDOW
+    # table alone cannot prove those prompts fit, so leave them alone.
+    if added and any(raw in added for raw, _ in revised):
+        return {}
+    extent = encoded_extent(revised, advances, added, False)
+    return safe if extent is not None and all(extent[0] <= w and extent[1] <= h for w, h in dimensions) else {}
+
+
+def grow_for_alignment(layout, edits, advances, added, protected):
+    """Widen proven plain-MES windows only if the new indent would trigger wrap."""
+    from text.field_layout import BODY_MARGIN, MAX_WINDOW, WRAP_MARGIN, encoded_extent, ordinary_geometry, window_usage
+
+    if layout.warning:
+        return {}
+    increases = {}
+    slack = BODY_MARGIN - WRAP_MARGIN
+    for index, data in edits.items():
+        refs = layout.references[index]
+        if index in protected or any(r["opcode"] != "mes" for r in refs):
+            continue
+        prior = layout.strings[index]
+        tokens = review.read_string(data + b"\xFF", 0, len(data) + 1)
+        before = encoded_extent(prior, advances, added, False)
+        after = encoded_extent(tokens, advances, added, False)
+        if before is not None and after is not None and before[0] < after[0]:
+            increases[index] = (before[0] - slack, after[0] - slack)
+
+    if not increases:
+        return {}
+    sizes = {}
+    window_usage(layout, horizontal=sizes)
+    result = {}
+    for address, calls in sizes.items():
+        ids = {index for _, index in calls}
+        if ids & protected or not ids & increases.keys():
+            continue
+        if (geometry := ordinary_geometry(layout, address)) is None:
+            continue
+        width, _ = geometry
+        fitting = [after for idx in ids & increases.keys() for before, after in [increases[idx]]
+                   if before <= width < after <= MAX_WINDOW[0]]
+        if fitting:
+            result[address + 6] = max(fitting)
+    return result
+
+
+def align_strings(layout, name, added=None, original=None, *, advances=None, protected=()):
     revised = bytearray(layout.raw)
     edits = {}
     inserted = False
     corrections = 0
+    choice_geometry = None
     for index, (span, tokens) in enumerate(zip(layout.spans, layout.strings, strict=True)):
         refs = layout.references.get(index, ())
-        if not tokens or not refs or any(ref["opcode"] != "mes" for ref in refs):
+        if not tokens or not refs or any(ref["opcode"] not in ("mes", "ask") for ref in refs):
             continue
-        positions = dict(continuation_spaces(tokens, add_missing=True, glyphs=added))
+        ask = any(ref["opcode"] == "ask" for ref in refs)
+        if ask and (advances is None or layout.warning):
+            continue
+        positions = dict(continuation_spaces(tokens, add_missing=not ask, glyphs=added))
+        if ask and positions:
+            if choice_geometry is None:
+                from text.field_layout import ordinary_geometry, window_usage
+
+                groups, reasons = window_usage(layout, include_choices=True)
+                choice_geometry = {at: size for address, uses in groups.items()
+                                   if (size := ordinary_geometry(layout, address)) is not None
+                                   for at, _ in uses if at not in reasons}
+            positions = choice_prompt_positions(layout, index, tokens, refs, positions,
+                                                advances, choice_geometry, added)
         if not positions:
             continue
         replacement = bytearray()
@@ -115,10 +235,30 @@ def align_strings(layout, name, added=None, original=None):
                 pack_into("<H", revised, layout.table + 2 + index * 2, target - layout.table)
             revised[target:target + size] = replacement + b"\xFF"
             free[target:target + size] = bytes(size)
+    if advances is not None and edits:
+        for at, width in grow_for_alignment(layout, edits, advances, added, set(protected)).items():
+            pack_into("<H", revised, at, width)
     return revised, corrections
 
 
-def align_field(name, stored, stock, glyphs, edited):
+def map_advances(raw, added, advances):
+    """Apply the native bearings/advances uploaded by KFG3/KFG4 for this map."""
+    if advances is None or not added:
+        return advances
+    stride = 4 + field_runtime.GLYPH_BYTES
+    start = len(raw) - 8 - len(added) * stride
+    magic = raw[start:start + 4]
+    if magic not in (field_runtime.MAGIC, field_runtime.WIDTH_MAGIC):
+        raise ValueError("field glyph metrics are missing their validated trailer")
+    revised = dict(advances)
+    for at in range(start + 8, len(raw), stride):
+        code = bytes((0xFE, field_runtime.SLOTS[raw[at]]))
+        width = raw[at + 1] if magic == field_runtime.WIDTH_MAGIC else 12
+        revised[code] = (width & 31) + (width >> 5)
+    return revised
+
+
+def align_field(name, stored, stock, glyphs, edited, *, allow_relocation=False, advances=None, protected=()):
     try:
         layout = review.read_field(stored)
     except (ValueError, IndexError, error):
@@ -127,8 +267,9 @@ def align_field(name, stored, stock, glyphs, edited):
         # The disc also labels non-field data and dummy files .DAT.
         return None
     added = field_runtime.read_field_glyphs(layout.raw, glyphs)
+    advances = map_advances(layout.raw, added, advances)
     original = (lambda: review.read_field(stock)) if edited else None
-    revised, corrections = align_strings(layout, name, added, original)
+    revised, corrections = align_strings(layout, name, added, original, advances=advances, protected=protected)
     if not corrections:
         return None
     length, = unpack_from("<I", stored)
@@ -137,9 +278,10 @@ def align_field(name, stored, stock, glyphs, edited):
         packed = lzss.compress(revised)
         if len(packed) + 4 > len(stored):
             packed = lzss.compress_compact(revised)
-        if len(packed) + 4 > data_allocation(len(stored)):
-            raise FieldCapacityError(f"{name}: aligned dialogue exceeds its CD sectors")
     result = (pack("<I", len(packed)) + packed).ljust(len(stored), b"\0")
+    if (not allow_relocation and len(result) > data_allocation(len(stored))
+            and len(stored) <= data_allocation(len(stock))):
+        raise FieldCapacityError(f"{name}: aligned dialogue exceeds its CD sectors")
     checked = review.read_field(result)
     if (checked.raw != revised or len(checked.raw) != len(layout.raw)
             or checked.references != layout.references):
@@ -147,17 +289,24 @@ def align_field(name, stored, stock, glyphs, edited):
     return result
 
 
-def align_fields(disc, fields, font=None, *, cache=None, number=None):
+def align_fields(disc, fields, font=None, *, cache=None, number=None, display_window=None,
+                 field_plan=None):
     from build.cache import key, remember
+    from build.parallel import cpu_bound
+    from font.stage import advances as window_advances
 
     glyphs = None
-    content_font = key(font) if cache else None
+    advances = window_advances(display_window) if display_window is not None else None
+    content_font = key(font, advances) if cache else None
     font_key = key(cache.disc_version(number), content_font) if cache else None
     for name, (lba, size) in disc.directory(*disc.root["FIELD"]).items():
         if not name.endswith(".DAT"):
             continue
         stored = fields.get(name)
-        version = key(font_key, stored) if cache else None
+        rows = (field_plan or {}).get(name, {})
+        protected = tuple(sorted(index for index, edit in rows.items()
+                                 if isinstance(edit, (tuple, list)) and len(edit) >= 14 and (isinstance(edit[4], (list, tuple)) or edit[13] is not None)))
+        version = key(font_key, stored, protected) if cache else None
 
         def align():
             nonlocal glyphs
@@ -165,11 +314,15 @@ def align_fields(disc, fields, font=None, *, cache=None, number=None):
                 glyphs = field_runtime.glyph_characters(font) if font else {}
             stock = disc.read(lba, size)
             def apply():
-                return align_field(name, stock if stored is None else stored, stock, glyphs, stored is not None)
+                # The disc assembler relocates oversized FIELD DATs and updates
+                # the loader table; do not reject growth before that stage.
+                return cpu_bound(align_field, name, stock if stored is None else stored, stock,
+                                 glyphs, stored is not None, allow_relocation=True, advances=advances,
+                                 protected=protected)
 
             if cache is None:
                 return apply()
-            content = key(content_font, name, stock, stored)
+            content = key(content_font, name, stock, stored, protected)
             return cache.reuse_in_run("FIELD 문단 정렬", (number, name), content, apply)
 
         result = remember(cache, "FIELD 문단 정렬", (number, name), version, align)

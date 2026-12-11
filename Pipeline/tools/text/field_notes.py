@@ -29,13 +29,18 @@ def _disc_reasons(sources, number, name, manifest, directories):
 
     if layout.warning:
         return None
-    groups, exclusions = field_layout.window_usage(layout, include_choices=True)
+    horizontal = {}
+    groups, exclusions = field_layout.window_usage(layout, include_choices=True, horizontal=horizontal)
     fixed = {adjacent[0] for edit in manifest if number in edit["discs"] and "string_id" in edit and
              (edit.get("window_size") or edit.get("window_width"))
              for ref in layout.references.get(edit["string_id"], ())
              if (adjacent := review.adjacent_window(layout, ref)) is not None}
 
     reasons = defaultdict(set)
+    for address, uses in horizontal.items():
+        if address not in groups and field_layout.ordinary_geometry(layout, address) is not None:
+            for at, _ in uses:
+                exclusions[at] = "수동 고정 크기" if address in fixed else WIDTH_ONLY
     for address, uses in groups.items():
         reason = ""
         if address in fixed:
@@ -65,6 +70,8 @@ def _display(reasons):
 
 
 def window_notes(sources, name, metadata, view, *, directories=None):
+    if metadata.get("unreferenced"):
+        return {}
     manifest = workspace.compile_view(view, metadata, name)
     discs = {disc for row in metadata["rows"].values() if "string_id" in row["seed"] for disc in row["seed"]["discs"]}
     uses = {number: _disc_reasons(sources, number, name, manifest, directories) for number in sorted(discs)}

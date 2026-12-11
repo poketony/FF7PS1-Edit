@@ -14,6 +14,7 @@ if __package__ in (None, ""):
 
 from build import current
 from text import default_names, menu_catalog
+from text.workspace import UNUSED_FIELD
 
 
 CATALOG = Path(__file__).with_name("review_order.json")
@@ -58,7 +59,8 @@ class Group(NamedTuple):
 def review_items(project):
     edited = project / "Pipeline" / current.EDITED
     inputs = current.inputs(project)
-    fields = {path.stem: path.relative_to(edited).as_posix() for path in inputs["field_edits"]}
+    fields = {path.stem: path.relative_to(edited).as_posix() for path in inputs["field_edits"]
+              if path.name != UNUSED_FIELD}
     files = {key: edited / key for key in fields.values()}
     groups = []
     placed = set()
@@ -74,11 +76,18 @@ def review_items(project):
     if new_fields:
         groups.append(Group(TABS[2], "새 필드", "스토리 위치 미확인",
                             [Entry(fields[code], code) for code in new_fields]))
+    unused = edited / "FIELD" / UNUSED_FIELD
+    if unused.is_file():
+        key = unused.relative_to(edited).as_posix()
+        files[key] = unused
+        groups.append(Group(TABS[2], "미사용 대사", "이벤트에서 호출하지 않는 문자열",
+                            [Entry(key, "미사용 대사 · 원본 잔여·복사본")]))
 
     other = {"메뉴": [], "월드맵": [], "전투·아이템": [], "미니게임": []}
     for asset in dict.fromkeys(slot.asset for slot in menu_catalog.SLOTS):
-        key = "ROOT/SLPS.json" if asset == "ROOT" else f"MENU/{asset}.json"
-        other["메뉴"].append(Entry(key, MENU_LABELS.get(asset, asset)))
+        key = menu_catalog.edit_path(asset)
+        section = "전투·아이템" if asset == "BATTLE.X" else "메뉴"
+        other[section].append(Entry(key, "전투 화면 · 배틀 스퀘어" if asset == "BATTLE.X" else MENU_LABELS.get(asset, asset)))
     for section, input_name, label in OTHER_INPUTS:
         other[section].append(Entry(inputs[input_name].relative_to(edited).as_posix(), label))
     other["메뉴"].append(Entry(default_names.INPUT, "기본 캐릭터 이름"))

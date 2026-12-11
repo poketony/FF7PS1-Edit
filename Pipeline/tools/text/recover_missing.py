@@ -12,21 +12,35 @@ def scene_rows(jp, ko, reading):
     originals, patched = (scene_data.archive(disc.file(*scene.ASSET)[1])[2] for disc in (jp, ko))
     for index, (original, current) in enumerate(zip(originals, patched, strict=True)):
         first, second = map(scene.lines, (original, current))
-        if scene.developer_scene(first):
-            continue
+        developer = scene.developer_scene(first)
+        normalized = scene.corrected_message_script(index, current, first, second, first.keys() & second.keys())
+        if normalized is not current:
+            second = scene.lines(normalized)
         for key in sorted(first.keys() & second.keys()):
             a, b = first[key], second[key]
             japanese = kernel.original_text(a.display_entry())
             korean = kernel.show(b.display_entry(), reading)
             try:
-                state = scene.verdict(a, b, japanese)
+                state = scene.verdict(a, b, japanese, index, include_debug=True)
             except ValueError:
                 continue
-            if a.entity_id != 0xFFFF and scene.editable_text(state, korean):
+            debug = developer or state in ("editable_debug", "editable_debug_with_variables")
+            # Equal Japanese bytes still draw with Korean glyphs. Leave the
+            # editor blank when no translated text can be shown safely.
+            if debug and state in ("editable", "editable_debug") and (
+                a.raw == b.raw or not korean or scene.UNMAPPED.search(korean)
+            ):
+                korean = ""
+            if (scene.editable_text(state, korean)
+                    or debug and korean == "" and state in ("editable", "editable_debug")
+                    or scene.damaged_message_quote(index, a, b)):
                 kind, slot, actor, script = key
-                yield {"kind": kind, "scene": index, "slot": slot, "actor": actor, "script": script,
+                row = {"kind": kind, "scene": index, "slot": slot, "actor": actor, "script": script,
                        "japanese_hex": a.raw.hex(" ").upper(), "patched_hex": b.raw.hex(" ").upper(),
-                       "text": korean}
+                       "text": korean or ""}
+                if debug:
+                    row["debug"] = True
+                yield row
 
 
 def kernel_rows(jp, ko, reading):

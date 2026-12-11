@@ -136,7 +136,31 @@ def script_graph(layout):
     return event, script.buildCFG(event.scriptCode, event.scriptBaseAddress, event.scriptEntryAddresses)
 
 
-def window_usage(layout, *, include_choices=False, editable=None):
+def numeric_display_calls(graph, code, base):
+    """Follow locally set number/clock modes across branches of a script."""
+    modes = defaultdict(set)
+    pending = set(graph)
+    result = set()
+    while pending:
+        address = pending.pop()
+        enabled = modes[address].copy()
+        block = graph[address]
+        for offset in block.instructions:
+            opcode = code[offset]
+            if opcode == 0x36 and code[offset + 2]:
+                enabled.add(code[offset + 1])
+            elif opcode in (0x36, script.Op.WREST):
+                enabled.discard(code[offset + 1])
+            elif opcode == script.Op.MES and code[offset + 1] in enabled:
+                result.add(base + offset)
+        for successor in block.succ:
+            if successor in graph and not enabled <= modes[successor]:
+                modes[successor].update(enabled)
+                pending.add(successor)
+    return result
+
+
+def window_usage(layout, *, include_choices=False, editable=None, horizontal=None):
     """Return safe size groups and window notes by script-call offset."""
     calls = [(index, ref) for index, refs in layout.references.items() for ref in refs
              if ref["opcode"] in ("mes", "ask")]
@@ -149,7 +173,10 @@ def window_usage(layout, *, include_choices=False, editable=None):
         offsets = {offset for block in graph.values() for offset in block.instructions}
         observers = [{"script_offset": hex(base + offset - 28), "window": code[offset + 1],
                       "opcode": script.opcodes[code[offset]][0]}
-                     for offset in offsets if code[offset] in (0x51, 0x55)]  # WMOVE, WROW
+                     for offset in offsets if code[offset] in (0x51, 0x55)
+                     or horizontal is not None and (code[offset] == 0x37
+                         or code[offset] == 0x36 and code[offset + 2])]
+        # WMOVE/WROW and actual number/clock commands can consume a size.
         definitions = window_definitions(layout, guarded=True, graph_data=(event, graph), observers=observers)
     except (AssertionError, IndexError, KeyError, ValueError, error):
         return {}, {28 + int(ref["script_offset"], 16):
@@ -182,11 +209,24 @@ def window_usage(layout, *, include_choices=False, editable=None):
     blocked = defaultdict(set)
     users = defaultdict(list)
     reasons = {}
+    width_users = defaultdict(list)
+    width_blocked = set()
+    numeric_calls = (numeric_display_calls(graph, code, base)
+                     if horizontal is not None and numeric else set())
     for index, ref in calls + [(None, ref) for ref in observers]:
         at = 28 + int(ref["script_offset"], 16)
         windows, unknown = definitions[at]
         window = ref["window"]
         tokens = layout.strings[index] if index is not None and index < len(layout.strings) else None
+        if horizontal is not None and 0 <= window < 4:
+            reachable = [address for address, geometry in windows if geometry is not None]
+            unsafe = (ref["opcode"] != "mes" or at in numeric_calls or not tokens
+                      or (b"\xfe\xe0", False) in tokens)
+            if unsafe:
+                width_blocked.update(reachable)
+            else:
+                for address in reachable:
+                    width_users[address].append((at, index))
         shared_reason = None
         if ref["opcode"] == "ask" and not include_choices:
             reasons[at] = "선택지"
@@ -233,6 +273,9 @@ def window_usage(layout, *, include_choices=False, editable=None):
     for at in direct_numbers:
         if at in reasons and reasons[at] in ("창 설정 확인 불가", "기본 창 크기 사용"):
             reasons[at] = "숫자/시계 표시"
+    if horizontal is not None:
+        horizontal.update((address, uses) for address, uses in width_users.items()
+                          if address not in width_blocked)
     return groups, reasons
 
 
@@ -332,15 +375,31 @@ def message_extent(layout, index, raw, advances, added, align_quotes):
     return encoded_extent(tokens, advances, added, quotes)
 
 
+def _message_shape(tokens):
+    rows, controls = [1], [[]]
+    for raw, glyph in tokens:
+        if raw == b"\xe7":
+            rows[-1] += 1
+        elif raw == b"\xe8":
+            rows.append(1)
+            controls.append([])
+        elif not glyph:
+            controls[-1].append(raw)
+    return rows, controls
+
+
 def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, align_quotes=False,
                     line_edits=(), edited=(), requested=None, sizing=None):
     result = {}
     locations = set()
     reported = set()
     dimensions = {}
+    verified_reflow = set()
     changed = texts.keys() | set(line_edits) | set(edited)
     address_by_message = {} if requested or sizing is not None else None
-    groups, notes = window_usage(layout, include_choices=True, editable=address_by_message)
+    horizontal = {}
+    groups, notes = window_usage(layout, include_choices=True, editable=address_by_message,
+                                 horizontal=horizontal)
 
     def measure(index):
         if index not in dimensions:
@@ -365,10 +424,25 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         sizes = {index: (dimensions[index][0] + margin, dimensions[index][1]) for _, index in calls}
         for index in sorted(sizes.keys() - reported):
             needed_width, needed_height = sizes[index]
-            if needed_width > limits[0] or needed_height > limits[1]:
+            if (needed_width > limits[0] and (address not in horizontal or address in fixed)
+                    or needed_height > limits[1]):
                 print(f"경고 | {label} #{index}: 대사창에 {needed_width}×{needed_height}px 필요 "
                       f"(한도 {limits[0]}×{limits[1]}px). 기존 크기 설정을 유지합니다.", flush=True)
                 reported.add(index)
+
+        # Styled text windows may reflow if every consumer is a plain MES,
+        # and the edited text fits without altering the window or its controls.
+        if (width_only and address not in fixed
+                and all(layout.raw[at] == script.Op.MES for at, _ in calls)
+                and all(w <= width and h <= height for w, h in sizes.values())):
+            for at, index in calls:
+                if notes.get(at) != STYLE_WIDTH_ONLY or index not in line_edits or index not in texts:
+                    continue
+                raw = texts[index]
+                old_rows, old_controls = _message_shape(layout.strings[index])
+                new_rows, new_controls = _message_shape(review.read_string(raw + b"\xff", 0, len(raw) + 1))
+                if new_controls == old_controls and max(new_rows) <= max(old_rows):
+                    verified_reflow.add(at)
 
         # Legacy per-message overrides stay exact. Guarded batch dimensions are minimums.
         if address in fixed:
@@ -385,6 +459,28 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
             result[address + 6] = new_width
         if new_height > height:
             result[address + 8] = new_height
+
+    # A special mode elsewhere using the same slot does not make this literal
+    # size special. Only consumers that can reach this size can veto widening.
+    # Never use this more permissive pass to change height, position, or text.
+    for address, calls in horizontal.items():
+        if address in fixed or not any(index in changed for _, index in calls):
+            continue
+        geometry = ordinary_geometry(layout, address)
+        sizes = [measure(index) for _, index in calls]
+        if geometry is None or any(size is None for size in sizes):
+            continue
+        need = max(size[0] for size in sizes) + REVIEW_MARGIN - BODY_MARGIN
+        width = result.get(address + 6, manual.get(address + 6, geometry[0]))
+        new_width = min(MAX_WINDOW[0], need)
+        if new_width > width:
+            result[address + 6] = new_width
+        for _, index in calls:
+            # Report only hard overflow, not a reduced optional right margin.
+            if measure(index)[0] - BODY_MARGIN + WRAP_MARGIN > MAX_WINDOW[0] and index not in reported:
+                print(f"경고 | {label} #{index}: 대사창 가로 한도 {MAX_WINDOW[0]}px까지 넓혀도 "
+                      "한 줄에 들어가지 않습니다.", flush=True)
+                reported.add(index)
 
     for index, wanted in (requested or {}).items():
         addresses = address_by_message.get(index)
@@ -422,9 +518,10 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
                 needed = (needed[0] + REVIEW_MARGIN - BODY_MARGIN, needed[1])
             sizing[index] = (tuple(sorted(set(geometries))), needed)
 
+    allowed_reflow = locations | verified_reflow
     for index in sorted(line_edits):
         refs = layout.references.get(index, ())
-        if not refs or any(ref["opcode"] != "mes" or 28 + int(ref["script_offset"], 16) not in locations
+        if not refs or any(ref["opcode"] != "mes" or 28 + int(ref["script_offset"], 16) not in allowed_reflow
                            for ref in refs):
             raise ValueError(f"{label} #{index}: 일반 대사창으로 확인할 수 없어 기존 줄바꿈을 유지해야 합니다.")
     return result

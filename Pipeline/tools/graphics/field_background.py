@@ -372,7 +372,7 @@ def update_mim_lengths(overlay, changes):
         if len(entries) != 1 or not before < after <= data_allocation(before):
             raise ValueError(f"could not safely resize the MIM entry at LBA {lba}")
         pack_into("<I", raw, entries[0] + 4, after)
-    result = overlay[:8] + pack_overlay(raw)
+    result = overlay[:8] + pack_overlay(raw, capacity=len(overlay) - 8)
     if len(result) > len(overlay):
         raise ValueError("the updated field overlay exceeds its original allocation")
     return result.ljust(len(overlay), b"\0")

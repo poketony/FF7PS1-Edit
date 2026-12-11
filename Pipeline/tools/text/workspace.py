@@ -13,6 +13,7 @@ from tempfile import NamedTemporaryFile
 from unicodedata import normalize
 
 COLUMNS = {"일본어", "번역문"}
+UNUSED_FIELD = "미사용 대사.toml"
 SHARED = "공유"
 WINDOW_SIZE = "창 크기"
 _FIELD_ID = re.compile(r"(?P<number>[0-9]{3})(?:-D[123](?:-[123])*)?")
@@ -129,6 +130,8 @@ def compile_view(view, metadata, label="text"):
         translated = normalize("NFC", value["번역문"])
         seed = deepcopy(info["seed"])
         size = value.get(WINDOW_SIZE)
+        if seed.get("unreferenced") and size is not None:
+            raise ValueError(f"{row_label}: 미사용 대사에는 표시할 창이 없습니다")
         if size is not None:
             if ("string_id" not in seed or not isinstance(size, list) or len(size) != 2
                     or any(type(n) is not int or not 0 < n <= limit for n, limit in zip(size, (304, 217)))):
@@ -145,12 +148,28 @@ def compile_view(view, metadata, label="text"):
             raise ValueError(f"{row_label}: 원래 영문 또는 대응이 미확인인 문구는 보호됩니다")
         if metadata["kind"] == "field" and "tutorial_block" not in seed:
             try:
-                runs = _split_runs(translated, info["parts"], row_label, seed.get("flexible_layout", False))
+                try:
+                    runs = _split_runs(translated, info["parts"], row_label, seed.get("flexible_layout", False))
+                except ValueError:
+                    if seed.get("flexible_layout"):
+                        raise
+                    runs = _split_runs(translated, _line_parts(info["parts"]), row_label, line_reflow=True)
+                    seed["line_reflow"] = True
             except ValueError:
-                if seed.get("flexible_layout"):
+                original = info.get("source_layout")
+                if original is None:
                     raise
-                runs = _split_runs(translated, _line_parts(info["parts"]), row_label, line_reflow=True)
-                seed["line_reflow"] = True
+                # Keep reviewed legacy pages/colors valid; only an exact Japanese
+                # control skeleton may select the original template instead.
+                seed.pop("line_reflow", None)
+                seed["japanese_layout"] = True
+                if original.get("japanese_parentheses"):
+                    seed["japanese_parentheses"] = True
+                try:
+                    runs = _split_runs(translated, original["parts"], row_label)
+                except ValueError:
+                    runs = _split_runs(translated, _line_parts(original["parts"]), row_label, line_reflow=True)
+                    seed["line_reflow"] = True
             seed.pop("replace", None)
             seed.pop("replace_runs", None)
             seed["rewrite_runs"] = runs
@@ -502,11 +521,13 @@ def _field_info(seed, sources, emit=True):
         return _scalar_info(seed, "tutorial", sources)
     number, name, index = seed["discs"][0], seed["field"], seed["string_id"]
     original, base, current, reading, current_reading = sources.field(number, name)
-    if (review.join_bytes(original.strings[index]) != seed["japanese_hex"].upper()
+    source = field_edits.legacy_composite(number, name, index, original, base)
+    if source is None:
+        source = original.strings[index]
+    if (review.join_bytes(source) != seed["japanese_hex"].upper()
             or bytes(base.raw[base.spans[index]]) != bytes.fromhex(seed["patched_hex"])):
         raise ValueError(f"{name} #{index}: 기존 입력과 디스크의 원문 대응이 일치하지 않습니다")
-    source = original.strings[index]
-    target = [] if seed.get("duplicate_of") is not None else base.strings[index]
+    target = [] if seed.get("duplicate_of") is not None or seed.get("restore_call") else base.strings[index]
     template, spans, _ = field_edits.rewrite_template(
         source, target, reading, seed.get("japanese_layout", False), seed.get("japanese_parentheses", False),
         seed.get("allow_empty_runs", False), seed.get("flexible_layout", False))
@@ -521,8 +542,14 @@ def _field_info(seed, sources, emit=True):
         parts.extend((_visible(review.render(template[at:span.start], reading), aliases), None))
         at = span.stop
     parts.append(_visible(review.render(template[at:], reading), aliases))
-    translated = _visible(translated, aliases)
-    _split_runs(translated, parts, f"{name} #{index}", seed.get("flexible_layout", False))
+    translated = "" if seed.get("restore_call") else _visible(translated, aliases)
+    if not translated.strip() and (not target or all(glyph and raw in (b"\x3f", b"\xe4") for raw, glyph in target)):
+        # The Korean patch left these called messages blank. Their Japanese
+        # template becomes active only after the user supplies a translation.
+        seed = {**seed, "japanese_layout": True}
+        translated = ""
+    else:
+        _split_runs(translated, parts, f"{name} #{index}", seed.get("flexible_layout", False))
     literal = normalize("NFKC", review.CONTROL.sub("", japanese))
     return {"japanese": _visible(japanese, aliases), "baseline": translated, "seed": seed,
             "parts": parts, "latin": review.LATIN.findall(literal), "emit": emit,
@@ -643,7 +670,7 @@ def migrate(project):
 
 
 def add_field(project, name, sources=None):
-    from text import review
+    from text import field_edits, review
 
     if sources is None:
         with Sources(project) as context:
@@ -675,46 +702,52 @@ def add_field(project, name, sources=None):
         except (KeyError, ValueError, IndexError, StructError):
             skipped["field_unavailable"] += 1
             continue
-        if (original.warning or base.warning or current.warning
-                or len(original.strings) != len(base.strings)
-                or len(original.strings) != len(current.strings)):
+        if original.warning or base.warning or current.warning:
             skipped["field_correspondence_warning"] += 1
             continue
-        for index, (jp, ko) in enumerate(zip(original.strings, base.strings, strict=True)):
+        for index, jp in enumerate(original.strings):
             if (disc, index) in covered:
-                continue
-            if (disc, name, index) in sources.blocked:
-                skipped["recorded_correspondence_warning"] += 1
                 continue
             if index > 255:
                 skipped["unsupported_index"] += 1
                 continue
+            if index >= len(base.strings) or index >= len(current.strings):
+                skipped["unreadable"] += 1
+                continue
+            ko = base.strings[index]
             if jp is None or ko is None or current.strings[index] is None:
                 skipped["unreadable"] += 1
                 continue
             refs, uses = original.references.get(index, ()), base.references.get(index, ())
             active = current.references.get(index, ())
+            composite = field_edits.legacy_composite(disc, name, index, original, base)
+            if composite is not None:
+                jp, refs = composite, uses
             signatures = lambda entries: Counter((ref["opcode"], ref["window"]) for ref in entries)
+            restore_call = field_edits.missing_save_help(name, base, index) and not active
             text = review.render(jp)
             literal = normalize("NFKC", review.CONTROL.sub("", text or ""))
-            if (not refs or signatures(refs) != signatures(uses) or signatures(refs) != signatures(active)
+            if (not refs or (not restore_call and (signatures(refs) != signatures(uses) or signatures(refs) != signatures(active)))
                     or not review.JAPANESE.search(literal)):
                 skipped["unconfirmed_or_protected"] += 1
                 continue
             reference_maps = sources.reference_maps[disc, name]
             identity = reference_maps[0].get(index)
             if (not identity or any(not key[2] for key in identity)
-                    or any(mapping.get(index) != identity for mapping in reference_maps[1:])):
+                    or (not restore_call and any(mapping.get(index) != identity for mapping in reference_maps[1:]))
+                    ) and not (composite is not None and reference_maps[1].get(index)
+                               == reference_maps[2].get(index)):
                 skipped["different_actor_script_reference"] += 1
                 continue
             if UNMAPPED.search(review.render(current.strings[index], reading) or ""):
                 skipped["unmapped"] += 1
                 continue
-            if [raw for raw, glyph in jp if not glyph] != [raw for raw, glyph in ko if not glyph]:
-                skipped["different_controls"] += 1
-                continue
             seed = {"field": name, "string_id": index, "discs": [disc],
                     "japanese_hex": review.join_bytes(jp), "patched_hex": review.join_bytes(ko)}
+            if restore_call:
+                seed.update(restore_call=True, japanese_layout=True)
+            if composite is not None:
+                seed.update(legacy_composite=[133, 134], japanese_layout=True, flexible_layout=True)
             try:
                 info = _field_info(seed, sources, emit=False)
             except ValueError:

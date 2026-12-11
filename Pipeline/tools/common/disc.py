@@ -1,3 +1,4 @@
+from functools import cached_property
 from pathlib import Path
 from hashlib import file_digest
 from struct import pack, pack_into, unpack_from
@@ -28,6 +29,7 @@ def open_base(path, number):
     try:
         if file_digest(stream, "sha256").hexdigest() != DISCS[number]:
             raise ValueError(f"{path.name} is a different Korean base revision")
+        stream._verified_ff7_disc = number
     except BaseException:
         stream.close()
         raise
@@ -80,30 +82,55 @@ class Disc:
         lba, size = files[name]
         return lba, self.read(lba, size)
 
-    def resize_files(self, directory, lengths):
+    @cached_property
+    def relocation_layout(self):
+        source_number(self.stream)
+        volume = unpack_from("<I", self.read(16, DATA_SECTOR), 80)[0]
+        return volume, iso_extents(self)
+
+    def resize_files(self, directory, lengths, *, relocated=None):
+        relocated = relocated or {}
+        if lengths.keys() & relocated.keys() or relocated and directory != "FIELD":
+            raise ValueError(f"{directory}: conflicting ISO size and relocation changes")
+        spans = sorted((start, start + data_allocation(length) // DATA_SECTOR)
+                       for start, length in relocated.values())
+        if (any(not field_relocation_span(start, stop - start) for start, stop in spans)
+                or any(left[1] > right[0] for left, right in zip(spans, spans[1:]))):
+            raise ValueError("overlapping or out-of-range FIELD relocation")
+
         lba, size = self.root[directory]
         data = bytearray(self.read(lba, size))
         records = list(directory_records(data))
         extents = [(name, *unpack_from("<I4xI", record, 2)) for _, name, record in records]
+        pending = lengths.keys() | relocated.keys()
         seen = set()
         for offset, name, record in records:
-            if name not in lengths:
+            if name not in pending:
                 continue
             start, previous = unpack_from("<I4xI", record, 2)
-            length = lengths[name]
             if (name in seen or record[1] or record[25] & 0x82 or record[26] or record[27]
-                    or unpack_from(">I", record, 14)[0] != previous
-                    or not previous < length <= data_allocation(previous)):
-                raise ValueError(f"{directory}/{name}: not a single file growing within its current sectors")
-            old_end, new_end = start * DATA_SECTOR + previous, start * DATA_SECTOR + length
-            for other, sector, file_size in extents:
-                if other != name and sector * DATA_SECTOR < new_end and sector * DATA_SECTOR + file_size > old_end:
-                    raise ValueError(f"{directory}/{name}: extra bytes would overlap {other}")
-            # ISO 9660 stores data length in both byte orders.
+                    or unpack_from(">I", record, 6)[0] != start
+                    or unpack_from(">I", record, 14)[0] != previous):
+                raise ValueError(f"{directory}/{name}: invalid ISO file allocation")
+            if name in relocated:
+                target, length = relocated[name]
+                if not name.endswith(".DAT") or length <= data_allocation(previous):
+                    raise ValueError(f"{directory}/{name}: relocation requires an oversized DAT")
+                pack_into("<I", data, offset + 2, target)
+                pack_into(">I", data, offset + 6, target)
+            else:
+                length = lengths[name]
+                if not previous < length <= data_allocation(previous):
+                    raise ValueError(f"{directory}/{name}: not a single file growing within its current sectors")
+                old_end, new_end = start * DATA_SECTOR + previous, start * DATA_SECTOR + length
+                for other, sector, file_size in extents:
+                    if other != name and sector * DATA_SECTOR < new_end and sector * DATA_SECTOR + file_size > old_end:
+                        raise ValueError(f"{directory}/{name}: extra bytes would overlap {other}")
+            # ISO 9660 stores both the extent address and length in both byte orders.
             pack_into("<I", data, offset + 10, length)
             pack_into(">I", data, offset + 14, length)
             seen.add(name)
-        if seen != lengths.keys():
+        if seen != pending:
             raise ValueError(f"{directory}: missing directory records for resized files")
         return lba, data
 
@@ -172,10 +199,15 @@ class PatchedDisc(Disc):
             at += length
         converted = sorted(lba for lba, edits in self.changes.items() if any(at < 24 for at, _ in edits))
         if converted:
-            first, stop = converted[0], converted[-1] + 1
-            originals = relocation_sectors(Disc(stream), first, stop - first)
+            original = Disc(stream)
+            ranges = []
             for lba in converted:
-                revised = bytearray(originals[lba - first])
+                if not ranges or ranges[-1][0] + ranges[-1][1] != lba or lba == FIELD_RELOCATION_START:
+                    ranges.append([lba, 0])
+                ranges[-1][1] += 1
+            originals = relocation_sources(original, ranges)
+            for lba in converted:
+                revised = bytearray(originals[lba])
                 for offset, data in self.changes[lba]:
                     revised[offset:offset + len(data)] = data
                 expected = form1_sector(lba, revised[24:2072])
@@ -183,6 +215,40 @@ class PatchedDisc(Disc):
                     raise ValueError(f"invalid relocated Form 1 sector for LBA {lba}")
                 self.converted[lba] = bytes(revised)
         super().__init__(stream)
+        field_sectors = {lba for lba in self.converted if field_relocation_span(lba, 1)}
+        directory = self.root.get("FIELD")
+        directory_edited = False
+        if directory is not None:
+            start, size = directory
+            directory_edited = any(lba in self.changes for lba in range(start, start + data_allocation(size) // DATA_SECTOR))
+        if field_sectors or directory_edited:
+            self.verify_field_relocation(original if converted else Disc(stream), field_sectors)
+
+    def verify_field_relocation(self, original, converted):
+        if self.root.get("FIELD") != original.root.get("FIELD"):
+            raise ValueError("FIELD relocation changed the directory extent")
+        lba, size = original.root["FIELD"]
+        before = original.directory(lba, size)
+        after = self.directory(lba, size)
+        if before.keys() != after.keys():
+            raise ValueError("FIELD relocation changed the directory entries")
+        moved, resized, occupied = {}, {}, set()
+        for name, (target, length) in after.items():
+            start, previous = before[name]
+            if target != start:
+                count = data_allocation(length) // DATA_SECTOR
+                if not field_relocation_span(target, count):
+                    raise ValueError(f"{name}: invalid converted FIELD extent")
+                moved[name] = (target, length)
+                occupied.update(range(target, target + count))
+            elif length != previous:
+                resized[name] = length
+        if occupied != converted:
+            raise ValueError("converted FIELD sectors do not match relocated DAT extents")
+        _, expected = original.resize_files("FIELD", resized, relocated=moved)
+        if self.read(lba, size) != expected:
+            raise ValueError("FIELD relocation changed unrelated ISO metadata")
+
 
     def sector(self, lba):
         if lba in self.converted:
@@ -208,12 +274,21 @@ def form1_sector(lba, data):
     return checksummed_sector((header + data).ljust(RAW_SECTOR, b"\0"))
 
 
-# Only this audited gap may contain newly encoded Form 1 sectors.
+# Separate audited source pools. The FIELD pool begins beyond the KERNEL reservation.
 RELOCATION_START = 54300
 RELOCATION_SECTORS = 12
+FIELD_RELOCATION_START = 54312
+FIELD_RELOCATION_STOP = 54900
+
+
+def field_relocation_span(start, count):
+    return count > 0 and FIELD_RELOCATION_START <= start < start + count <= FIELD_RELOCATION_STOP
 
 
 def source_number(stream):
+    known = getattr(stream, "_verified_ff7_disc", None)
+    if known in DISCS:
+        return known
     position = stream.tell()
     try:
         stream.seek(0)
@@ -329,14 +404,18 @@ def iso_extents(disc):
     return extents
 
 
-def unoccupied_span(disc, start, count):
-    volume = unpack_from("<I", disc.read(16, DATA_SECTOR), 80)[0]
+def check_unoccupied(volume, extents, start, count):
     if start < 16 or count < 1 or start + count > volume:
         raise ValueError("invalid free ISO block range")
-    extents = iso_extents(disc)
     for first, stop, name in extents:
         if first < start + count and start < stop:
             raise ValueError(f"relocation overlaps occupied ISO extent: {name}")
+
+
+def unoccupied_span(disc, start, count):
+    volume = unpack_from("<I", disc.read(16, DATA_SECTOR), 80)[0]
+    extents = iso_extents(disc)
+    check_unoccupied(volume, extents, start, count)
     return extents
 
 
@@ -354,17 +433,32 @@ def empty_form2_sector(raw, lba):
     return raw
 
 
-def relocation_sectors(disc, start, count):
-    if (type(disc) is not Disc or count < 1 or count > RELOCATION_SECTORS
-            or start < RELOCATION_START or start + count > RELOCATION_START + RELOCATION_SECTORS):
-        raise ValueError("relocation is outside the audited source gap")
-    source_number(disc.stream)
-    unoccupied_span(disc, start, count)
-    result = []
-    for lba in range(start, start + count):
-        disc.stream.seek(lba * RAW_SECTOR)
-        result.append(empty_form2_sector(disc.stream.read(RAW_SECTOR), lba))
+def kernel_relocation_span(start, count):
+    return count > 0 and RELOCATION_START <= start < start + count <= RELOCATION_START + RELOCATION_SECTORS
+
+
+def relocation_sources(disc, ranges):
+    if type(disc) is not Disc:
+        raise ValueError("relocation requires the original disc")
+    ranges = sorted(ranges)
+    if (any(not (kernel_relocation_span(start, count) or field_relocation_span(start, count))
+            for start, count in ranges)
+            or any(start + count > following for (start, count), (following, _) in zip(ranges, ranges[1:]))):
+        raise ValueError("relocation is outside the audited source gaps or overlaps another range")
+    volume, extents = disc.relocation_layout
+    result = {}
+    for start, count in ranges:
+        check_unoccupied(volume, extents, start, count)
+        disc.stream.seek(start * RAW_SECTOR)
+        for lba in range(start, start + count):
+            result[lba] = empty_form2_sector(disc.stream.read(RAW_SECTOR), lba)
     return result
+
+
+def relocation_sectors(disc, start, count):
+    if not kernel_relocation_span(start, count):
+        raise ValueError("relocation is outside the audited KERNEL source gap")
+    return list(relocation_sources(disc, [(start, count)]).values())
 
 
 def ppf_records(disc, lba, payload):

@@ -1,6 +1,6 @@
 """Verified Japanese menu strings, Korean UI terms and guarded draw plans."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from hashlib import sha256
 import csv
 import json
@@ -15,6 +15,13 @@ from text.ff7tools.ff7text import decodeKernel
 
 SMALL_DRAW = 0x80027300
 LARGE_DRAW = 0x80026EF0
+
+COIN_CAPTION = "ぜになげご"
+COIN_PROMPT, COIN_UNIT, COIN_REMAINING, COIN_POOL_END = 0x538C0, 0x538D0, 0x538D4, 0x538DC
+COIN_CAPTION_CALL = 0x447E8
+
+FORM_START, FORM_START_TARGET, FORM_LIMIT = 0x1CFC, 0x1EB4, 0x1E96
+ARENA_PROMPT, ARENA_LUCKY, ARENA_RECOVERY, ARENA_END = 0x53A24, 0x53C0B, 0x53C1C, 0x53C2D
 
 # Reuse the existing 36-byte pool: sadness8, learned12, born16.
 # The two notice pointers move four bytes; the following pointer table stays put.
@@ -50,13 +57,9 @@ def mixed_draw_program(address, current_small_draw):
 
 
 def custom_button_draw_program(address, current_small_draw):
-    """The uncatalogued native PAUSE slot differs from recoded custom buttons."""
+    """Every custom-button label, including PAUSE, now has an editable row."""
     p = Program()
-    p.constant(2, 0x801D1FD8)
-    p.branch(6, 2, "native")
     p.emit(0x08000000 | (current_small_draw >> 2 & 0x03FFFFFF), 0)
-    p.label("native")
-    p.emit(0x08000000 | (SMALL_DRAW >> 2 & 0x03FFFFFF), 0)
     return p.binary(address)
 
 
@@ -461,6 +464,49 @@ SLOTS = tuple(_slot(row) for row in json.loads(r'''[
     {"asset": "CHNGMENU.MNU", "offset": 472, "size": 8, "jp": "こうじちゅう", "ko": "작업 중"}
 ]'''))
 
+EXTRA_TABLES = json.loads((Path(__file__).parent / "metadata/executable_tables.json").read_text(encoding="utf-8"))
+
+
+def _extra_slot(row):
+    slot = _slot(row)
+    pixels = slot.pixels
+    if row["asset"] == "ITEMMENU.MNU":
+        pixels = 288  # The Lv4 manual reply is a dialog, separate from the 56px tabs.
+    elif row["asset"] == "LIMTMENU.MNU" and row["offset"] == 0x21B0:
+        pixels = 288  # Full-width help at x24, not the 48px Set/Check tab.
+    elif row["asset"] == "EQIPMENU.MNU" and row["offset"] == 0x8384:
+        pixels = 288  # Sephiroth's refusal is a dialog, separate from attribute labels.
+    elif row["asset"] == "FORMMENU.MNU" and row["offset"] == 0x1E96:
+        pixels = 104
+        # The next, unused row starts with FF; share that terminator while
+        # retaining its empty-string value. The physical row itself is 15B.
+        slot = replace(slot, source_size=16, size=16)
+    if row["asset"] == "FORMMENU.MNU" and row["offset"] == FORM_START:
+        return replace(slot, offset=FORM_START_TARGET, size=30)
+    if row["asset"] == "BATTLE.X" and row["offset"] == ARENA_LUCKY:
+        slot = replace(slot, size=18)
+    elif row["asset"] == "BATTLE.X" and row["offset"] == ARENA_RECOVERY:
+        slot = replace(slot, offset=ARENA_RECOVERY + 1, size=16)
+    if row["asset"] == "BATTLE.X" and row["offset"] == COIN_REMAINING:
+        # Two extra bytes can come from padding after the preceding prompt.
+        return replace(slot, size=10, font="large", pixels=48)
+    return replace(slot, font="small" if row["native_small"] else "large", pixels=pixels)
+
+
+SLOTS += tuple(_extra_slot(row) for row in EXTRA_TABLES["extra_slots"])
+
+
+def asset_path(asset, number):
+    if asset == "ROOT":
+        return None, f"SLPS_010.{56 + number}"
+    return ("BATTLE" if asset == "BATTLE.X" else "MENU"), asset
+
+
+def edit_path(asset):
+    folder, name = asset_path(asset, 1)
+    return "ROOT/SLPS.json" if folder is None else f"{folder}/{name}.json"
+
+
 CALLS = {
     "ROOT": (0x80020AA0, 0x80020AD4, 0x80020F8C, 0x80020FC0,
              0x80024494, 0x8002481C, 0x80024834),
@@ -486,6 +532,8 @@ CALLS = {
 
 # Original closing SysMenuSetDrawMode for each group. 12px calls must restore
 # this page before earlier queued 8px labels, numbers, or gauges execute.
+CALLS["BATTLE.X"] = (0x42554, COIN_CAPTION_CALL, 0x46018)
+
 RESTORE_PAGES = {
     "ROOT": {0x3F: (0x8002481C, 0x80024834)},
     "STATMENU.MNU": {0x3F: CALLS["STATMENU.MNU"]},
@@ -558,7 +606,7 @@ def compile_view(asset, view=None):
     return result
 
 
-EXTENDED_MENU_GLYPHS = "튜험눕"
+EXTENDED_MENU_GLYPHS = "튜험눕알"
 
 
 def font_context(window, japanese_window, font, extra_codes=None):
@@ -587,6 +635,15 @@ def font_context(window, japanese_window, font, extra_codes=None):
         index = font[0].index(character)
         codes[character] = code
         metric[code] = font[2][index]
+    if sha256(window).hexdigest() == field_edits.KOREAN_WINDOW_SHA256:
+        # Add verified native readings after the saved-name ordinal check.
+        from text.legacy_codebook import VERIFIED_EXTRA
+
+        for encoded, character in VERIFIED_EXTRA.items():
+            codes.setdefault(character, bytes.fromhex(encoded))
+        codes.setdefault("함", b"\xe3")
+        codes.setdefault("-", b"\xd0")
+        codes.setdefault("~", b"\xd1")
     return codes, metric
 
 
@@ -629,6 +686,7 @@ CURRENT_SMALL_OUTPUT = {
     'FORMMENU.MNU': frozenset((0x1E69, 0x1E78, 0x1E87,)),
     'NAMEMENU.MNU': frozenset((0x8EAC, 0x8EB4, 0x8EBC, 0x8EC4, 0x8ECC, 0x8ED4, 0x8EDC,)),
     'SAVEMENU.MNU': frozenset((0x12FEC, 0x13690,)),
+    'BATTLE.X': frozenset((COIN_REMAINING,)),
 }
 
 # Copied/deferred captions have no verified screen rectangle; storage limits still apply.
@@ -637,6 +695,11 @@ UNVERIFIED_LAYOUT = {
     'SHOPMENU.MNU': frozenset((0x6034, 0x6044, 0x6054, 0x6094, 0x60A4, 0x60B4, 0x60C4, 0x6284,)),
     'EQIPMENU.MNU': frozenset((0x83F4, 0x8624,)),
 }
+
+
+for _row in EXTRA_TABLES["extra_slots"]:
+    if _row["original_small"] and not _row["native_small"]:
+        CURRENT_SMALL_OUTPUT[_row["asset"]] = CURRENT_SMALL_OUTPUT.get(_row["asset"], frozenset()) | {_row["offset"]}
 
 
 def small_output(slot):
@@ -677,10 +740,15 @@ def encode(slot, text, codes, metric):
     if slot.font == "small":
         text, _ = bonus_layout(slot, text, codes, metric)
         from font.small_latin import encode_latin
+        from font.small_font_codebook import small_reading
+
+        native = {value: raw[0] for raw, value in reversed(list(small_reading().items()))
+                  if len(raw) == 1 and len(value) == 1 and "가" <= value <= "힣"}
+        native.update(SMALL_HANGUL)
         result = bytearray()
         for char in text:
-            if char in SMALL_HANGUL:
-                result.append(SMALL_HANGUL[char])
+            if char in native:
+                result.append(native[char])
             else:
                 result.extend(encode_latin(char))
         data, width = bytes(result) + b"\xFF", len(text) * 8
@@ -724,6 +792,93 @@ def _call_offset(asset, address, raw):
     return address - unpack_from("<I", raw, 0x18)[0] + 0x800 if asset == "ROOT" else address
 
 
+def patch_coin_captions(raw, stock, changed, entries):
+    # Prompt, currency unit, and remaining currency are individual FF strings.
+    # Borrow only prompt padding; the next caption and the slot arrays keep their addresses.
+    prompt, unit, caption = (entries[at] for at in (COIN_PROMPT, COIN_UNIT, COIN_REMAINING))
+    extra = max(0, len(caption) - (COIN_POOL_END - COIN_REMAINING))
+    unit_at, caption_at = COIN_UNIT - extra, COIN_REMAINING - extra
+    prompt_capacity = unit_at - COIN_PROMPT
+    if len(prompt) > prompt_capacity:
+        raise ValueError(f"BATTLE.X: 돈 던지기 안내와 잔액 문구가 저장 공간을 초과합니다 "
+                         f"({len(prompt)}/{prompt_capacity} bytes for the prompt)")
+    start, end = COIN_PROMPT, COIN_POOL_END
+    original = bytes.fromhex("FB925A283D75FC0D3227AFFFFFFF0000FBBBFF006DBEFFFFFFFF0000")
+    pool = prompt.ljust(prompt_capacity, b"\0") + unit.ljust(caption_at - unit_at, b"\0")
+    pool += caption.ljust(end - caption_at, b"\0")
+    if stock[start:end] != original or raw[start:end] not in (original, pool):
+        raise ValueError("BATTLE.X: the original coin caption pool changed")
+    changed[start:end] = pool
+    for at, source, target in ((0x447CC, COIN_UNIT, unit_at),
+                               (COIN_CAPTION_CALL - 4, COIN_REMAINING, caption_at)):
+        old, new = (pack("<I", 0x24C60000 | (where & 0xFFFF)) for where in (source, target))
+        lui = pack("<I", 0x3C06800F)
+        if (stock[at - 4:at + 4] != lui + old or raw[at - 4:at] != lui
+                or raw[at:at + 4] not in (old, new)):
+            raise ValueError("BATTLE.X: the original coin caption pointer changed")
+        changed[at:at + 4] = new
+
+
+def patch_form_captions(raw, stock, changed, entries):
+    # form1 is indexed in 20-byte rows. Its START branch is the single
+    # s0+100 consumer at 12C4, not a direct 1CFC pointer. Reuse two unused
+    # form2 rows, without changing either live table's stride or font.
+    start, end = 0x1EA5, 0x1ED2
+    original = (b"\xFF" + bytes(14)) * 3
+    label = entries[FORM_START]
+    pool = original[:15] + label.ljust(end - FORM_START_TARGET, b"\0")
+    if stock[start:end] != original or raw[start:end] not in (original, pool):
+        raise ValueError("FORMMENU.MNU: the unused caption rows changed")
+    changed[start:end] = pool
+    before, after = 0x26060064, 0x26060000 | (FORM_START_TARGET - 0x1C98)
+    if (unpack_from("<I", stock, 0x12C4)[0] != before
+            or unpack_from("<I", raw, 0x12C4)[0] not in (before, after)
+            or stock[0x1230:0x1234] != pack("<I", 0x26101C98)
+            or stock[0x12C0:0x12C4] != pack("<I", 0x080744BA)):
+        raise ValueError("FORMMENU.MNU: the START caption consumer changed")
+    pack_into("<I", changed, 0x12C4, after)
+
+
+def patch_arena_captions(raw, stock, changed, entries):
+    # This fixed 16-byte arena1 record contains an obsolete AF FF after
+    # its first FF in the Korean patch. Confirm the complete source and
+    # direct draw consumer, rather than relax the generic padding guard.
+    source = next(row for row in EXTRA_TABLES["extra_slots"]
+                  if row["asset"] == "BATTLE.X" and row["offset"] == ARENA_PROMPT)
+    original = bytes.fromhex(source["padding_source_hex"])
+    prompt = entries[ARENA_PROMPT].ljust(16, b"\0")
+    consumer = pack("<10I", 0x3C06800F, 0x24C63A24, 0x3C028016, 0x90423A00, 0,
+                    0x24420001, 0x3C01800A, 0xA022C94C, 0x0C009BBC, 0x34070007)
+    if (len(original) != 16 or stock[ARENA_PROMPT:ARENA_PROMPT + 16] != original
+            or raw[ARENA_PROMPT:ARENA_PROMPT + 16] not in (original, prompt)
+            or stock[0x45F90:0x45FB8] != consumer or raw[0x45F90:0x45FB8] != consumer):
+        raise ValueError("BATTLE.X: the fixed arena prompt source/padding consumer changed")
+    changed[ARENA_PROMPT:ARENA_PROMPT + 16] = prompt
+    # Only the final two rows share their original 34 bytes as 18+16.
+    # All earlier 17-byte rows keep their addresses and index values.
+    original = bytes.fromhex("DDFA9BFC53AEE45FE4FC78FA4E07AEDEFF"
+                             "DDDAC3FCA6FB30DEFF0000000000000000")
+    pool = entries[ARENA_LUCKY].ljust(18, b"\0") + entries[ARENA_RECOVERY].ljust(16, b"\0")
+    if stock[ARENA_LUCKY:ARENA_END] != original or raw[ARENA_LUCKY:ARENA_END] not in (original, pool):
+        raise ValueError("BATTLE.X: the last two arena caption rows changed")
+    changed[ARENA_LUCKY:ARENA_END] = pool
+    before = pack("<10I", 0x3C01800F, 0x24215B77, 0x00230821, 0x80220000,
+                  0x30E70007, 0x00023100, 0x00C23021, 0x26020011, 0x0803992B, 0x00C23021)
+    # Fold the table's address addition into LB's displacement. Its load
+    # delay computes the base; move color masking into the unused draw
+    # delay slot. This makes room for index23's extra byte, with no cave.
+    after = pack("<10I", 0x3C01800F, 0x00230821, 0x80225B77, 0x26080012,
+                 0x00023100, 0x00C23021, 0x28420017, 0x00C23023, 0x0803992B, 0x00C83021)
+    if (stock[0x4644C:0x46474] != before or raw[0x4644C:0x46474] not in (before, after)
+            or unpack_from("<I", stock, 0x464AC)[0] != 0x0C009BBC
+            or unpack_from("<I", raw, 0x464AC)[0] != 0x0C009BBC
+            or unpack_from("<I", stock, 0x464B0)[0] != 0
+            or unpack_from("<I", raw, 0x464B0)[0] not in (0, 0x30E70007)):
+        raise ValueError("BATTLE.X: the arena caption index/draw instructions changed")
+    changed[0x4644C:0x46474] = after
+    pack_into("<I", changed, 0x464B0, 0x30E70007)
+
+
 def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_draw_address=None, extras_only=False, page_wrappers=None, current_small_draw=None, custom_button_draw_address=None, *, values=None):
     """Return one composed asset; never write user files, PPFs or ROMs."""
     values = compile_view(asset, view) if values is None else values
@@ -760,7 +915,21 @@ def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_dra
         if raw[0x3ED8:0x3EF0] not in (stock[0x3ED8:0x3EF0], tabs):
             raise ValueError("the existing item tabs changed outside their edit view")
         changed[0x3ED8:0x3EF0] = tabs
+    coin = (COIN_PROMPT, COIN_UNIT, COIN_REMAINING) if asset == "BATTLE.X" else ()
+    if coin:
+        patch_coin_captions(raw, stock, changed, {slot.source_offset: data for slot, data, _ in entries
+                                                 if slot.source_offset in coin})
+        patch_arena_captions(raw, stock, changed, {slot.source_offset: data for slot, data, _ in entries
+                                                  if slot.source_offset in (ARENA_PROMPT, ARENA_LUCKY, ARENA_RECOVERY)})
+    if asset == "FORMMENU.MNU":
+        patch_form_captions(raw, stock, changed, {slot.source_offset: data for slot, data, _ in entries
+                                                 if slot.source_offset == FORM_START})
     for slot, data, _ in entries:
+        if slot.source_offset in coin:
+            continue
+        if ((asset == "BATTLE.X" and slot.source_offset in (ARENA_PROMPT, ARENA_LUCKY, ARENA_RECOVERY))
+                or (asset == "FORMMENU.MNU" and slot.source_offset == FORM_START)):
+            continue
         if asset == "ROOT" and slot.source_offset in ROOT_NOTICE_LAYOUT:
             continue
         if data is None:
@@ -779,10 +948,13 @@ def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_dra
         at, size = slot.offset, slot.size
         original = stock[slot.source_offset:slot.source_offset + slot.source_size]
         old = raw[at:at + size]
-        if 255 not in old or not (old == original or old.startswith(data)):
+        repair = any(row["asset"] == asset and row["offset"] == slot.source_offset
+                     and row.get("missing_terminator") for row in EXTRA_TABLES["extra_slots"])
+        if (255 not in old and not repair) or not (old == original or old.startswith(data)):
             raise ValueError(f"{asset}: the current menu text differs from its source at {at:#x}")
-        used = max(old.index(255) + 1, len(data))
-        if any(value not in (0, 255) for value in old[old.index(255) + 1:used]):
+        terminator = old.index(255) + 1 if 255 in old else size
+        used = max(terminator, len(data))
+        if any(value not in (0, 255) for value in old[terminator:used]):
             raise ValueError(f"{asset}: the replacement would overwrite live data")
         changed[at:at + used] = data.ljust(used, b"\0")
     if asset == "NAMEMENU.MNU":

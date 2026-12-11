@@ -429,6 +429,28 @@ def load_rows(items):
     return plans
 
 
+# Battle #11 is a glyph table, not ordinary text. STATMENU indexes all 36
+# entries by byte offset (2 * slot); single-byte glyphs need a space filler.
+STATUS_GLYPH_INDEX = 11
+STATUS_GLYPH_SLOTS = 36
+
+
+def encode_status_glyphs(text, codes):
+    # The editable JSON traditionally includes ASCII spaces as visual padding.
+    labels = text.replace(" ", "")
+    if len(labels) != STATUS_GLYPH_SLOTS:
+        raise ValueError(f"battle #11: expected {STATUS_GLYPH_SLOTS} status/element glyphs, got {len(labels)}")
+    slots = []
+    for label in labels:
+        code = codes[label]
+        if len(code) == 1 and code[0] < 0xE7:
+            code += b"\xe4"
+        elif len(code) != 2 or code[0] not in (0xFA, 0xFB, 0xFC) or code[1] == 0xFF:
+            raise ValueError(f"battle #11: {label!r} has no native two-byte menu slot")
+        slots.append(code)
+    return b"".join(slots)
+
+
 def prepare_members(project, number, disc, font, edits, defaults=False, scene_index=None):
     from text import kernel_ui
 
@@ -495,7 +517,13 @@ def prepare_members(project, number, disc, font, edits, defaults=False, scene_in
                     kernel_ui.allow_latin(name, index, jp[index], ko[index], value)):
                 raise ValueError(f"{label}: the original Latin text, control codes or empty entry are protected")
             try:
-                if kernel_ui.is_ui(name, index):
+                if name == "battle" and index == STATUS_GLYPH_INDEX:
+                    slot_bytes = 2 * STATUS_GLYPH_SLOTS
+                    # The Korean source has unrelated trailing bytes after its slot table.
+                    if len(jp[index].raw) != slot_bytes or len(ko[index].raw) < slot_bytes:
+                        raise ValueError(f"{label}: the original status/element slot layout differs")
+                    encoded = encode_status_glyphs(value, glyphs)
+                elif kernel_ui.is_ui(name, index):
                     if original_text(jp[index]) != kernel_ui.ROWS[index][0]:
                         raise ValueError(f"{label}: the verified literal UI source differs")
                     if ui_context is None:

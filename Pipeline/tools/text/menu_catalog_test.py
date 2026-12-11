@@ -1,5 +1,7 @@
 """Static UI source/encoding/layout and mixed-renderer CPU checks only."""
 
+import gzip
+import json
 from copy import deepcopy
 from pathlib import Path
 from struct import pack, pack_into, unpack_from
@@ -14,11 +16,10 @@ def verify(project, views=None):
     font = read_glyph_source(dialogue_source(project / "Pipeline"))
     evidence = menu.verify_evidence(project)
     runtime = name_runtime.runtime_metadata(0x80063704)
-    draw_code, wrappers = name_render.build(runtime)
+    _, wrappers = name_render.build(runtime)
     mixed = wrappers["equipment_mixed"]
+    current_draw = {"current_small_draw": 0x80071000, "custom_button_draw_address": 0x80071100}
     reports = []
-    first_exe, first_window = None, None
-    first_assets, first_codes, first_metric = {}, None, None
     for number in (1, 2, 3):
         with image_path(project / "OriginalROM", number).open("rb") as ks, image_path(project / "OriginalROM-JP", number).open("rb") as js:
             stock, jp = Disc(ks), Disc(js)
@@ -26,13 +27,13 @@ def verify(project, views=None):
             from text.field_edits import native_codes
             native, _ = native_codes(window, japanese_window, font)
             charset = name_runtime.build_charset(native, dialogue_source(project / "Pipeline"), japanese_window)
-            codes, metric = menu.font_context(window, japanese_window, font, {c: charset.codes[c] for c in "튜험"})
+            codes, metric = menu.font_context(window, japanese_window, font, {c: charset.codes[c] for c in menu.EXTENDED_MENU_GLYPHS})
             changed_assets = 0
             for asset in sorted({s.asset for s in menu.SLOTS}):
-                path = (None, f"SLPS_010.{56 + number}") if asset == "ROOT" else ("MENU", asset)
+                path = menu.asset_path(asset, number)
                 raw, reference = stock.file(*path)[1], jp.file(*path)[1]
-                if asset == "ROOT" and number == 1:
-                    first_exe, first_window = raw, window
+                if asset == "BATTLE.X":
+                    raw, reference = (gzip.decompress(data[8:]) for data in (raw, reference))
                 current = bytearray(raw)
                 if asset == "NAMEMENU.MNU":
                     for at, label in zip((0x8EAC, 0x8EB4, 0x8EBC), ("이전", "다음", "영숫자"), strict=True):
@@ -44,12 +45,9 @@ def verify(project, views=None):
                 assert all(row.keys() == {"일본어", "번역문"} and row["일본어"] == jp_text
                            for jp_text, row in view.items())
                 assert menu.compile_view(asset, {k: row["번역문"] for k, row in view.items()}) == menu.compile_view(asset, view)
-                complete = menu.apply_asset(asset, current, reference, raw, codes, metric, view, mixed, page_wrappers=wrappers)
+                complete = menu.apply_asset(asset, current, reference, raw, codes, metric, view, mixed, page_wrappers=wrappers, **current_draw)
                 assert len(complete) == len(current)
-                if number == 1:
-                    first_assets[asset] = complete
-                    first_codes, first_metric = codes, metric
-                assert menu.apply_asset(asset, complete, reference, raw, codes, metric, view, mixed, page_wrappers=wrappers) == complete
+                assert menu.apply_asset(asset, complete, reference, raw, codes, metric, view, mixed, page_wrappers=wrappers, **current_draw) == complete
                 # Simulate menu_ui's already applied legacy rows, then add extras.
                 partial = bytearray(current)
                 owned = menu.legacy_offsets(asset)
@@ -60,7 +58,7 @@ def verify(project, views=None):
                     partial[0x3ED8:0x3EF0] = complete[0x3ED8:0x3EF0]
                     partial[0x14B0:0x14B4] = complete[0x14B0:0x14B4]
                 assert menu.apply_asset(asset, bytes(partial), reference, raw, codes, metric, view,
-                                        mixed, extras_only=True, page_wrappers=wrappers) == complete
+                                        mixed, extras_only=True, page_wrappers=wrappers, **current_draw) == complete
                 allowed = set()
                 for (bonus_asset, _), (at, old_x, new_x) in menu.BONUS_LAYOUTS.items():
                     if bonus_asset == asset:
@@ -77,9 +75,18 @@ def verify(project, views=None):
                 if asset == "ROOT":
                     at = menu._call_offset(asset, 0x800244B8, raw)
                     allowed.update(range(at, at + 4))
+                    allowed.update(range(menu.ROOT_NOTICE_START, menu.ROOT_NOTICE_END))
+                    for address, _, _ in menu.ROOT_NOTICE_POINTERS:
+                        at = menu._call_offset(asset, address, raw)
+                        allowed.update(range(at, at + 8))
                 if asset in ("STATMENU.MNU", "FORMMENU.MNU"):
                     at = 0x09FC if asset == "STATMENU.MNU" else 0x0648
                     allowed.update(range(at, at + 4))
+                if asset == "FORMMENU.MNU":
+                    allowed.update(range(0x12C4, 0x12C8))
+                if asset == "BATTLE.X":
+                    allowed.update(range(0x4644C, 0x46474))
+                    allowed.update(range(0x464B0, 0x464B4))
                 if asset == "ITEMMENU.MNU":
                     allowed.update(range(0x14B0, 0x14B4))
                 assert all(i in allowed for i, (a, b) in enumerate(zip(current, complete)) if a != b)
@@ -90,7 +97,7 @@ def verify(project, views=None):
                         if asset != "ROOT" and slot.japanese in ("ギル", "ギルUP"):
                             assert after == small_latin.encode_latin(slot.korean).replace(b"\x3F", b"")
                         else:
-                            assert before == after, (asset, slot.japanese, "small glyph order changed")
+                            assert after == menu.encode(slot, menu.compile_view(asset, view)[slot.japanese], codes, metric)[0].split(b"\xFF", 1)[0].replace(b"\x3F", b""), (asset, slot.japanese)
                     if slot.japanese in ("MAXHP   %UP", "MAXMP   %UP"):
                         assert complete[slot.offset:slot.offset + slot.size] == raw[slot.offset:slot.offset + slot.size]
                     if slot.font == "keep":
@@ -107,22 +114,19 @@ def verify(project, views=None):
                     raise AssertionError("edited Japanese source was accepted")
                 english = next((s for s in menu.slots(asset) if not __import__("re").search("[ぁ-ヶ一-龯]", s.japanese)), None)
                 if english:
-                    tampered = deepcopy(view)
-                    tampered[english.japanese]["번역문"] = "변경"
-                    try:
-                        menu.compile_view(asset, tampered)
-                    except ValueError:
-                        pass
-                    else:
-                        raise AssertionError("original English was accepted as translated Korean")
+                    # Public files expose Japanese keys only. Internal views
+                    # include protected English to reproduce the original data.
+                    public = project / "Pipeline/편집할 파일" / menu.edit_path(asset)
+                    assert english.japanese not in json.loads(public.read_bytes())
                 changed_assets += 1
             reports.append({"disc": number, "assets": changed_assets, "slots": len(menu.SLOTS)})
     assert {s.size for s in menu.slots("SAVEMENU.MNU") if s.offset in (0x1350C, 0x1352A)} == {30}
-    cpu_report = verify_mixed(first_exe, first_window)
-    from font.menu_page_test import verify as verify_pages
-    page_report = verify_pages(first_exe, first_window, first_assets)
-    return {"gpu_page_regressions": page_report, "bonus_layout": verify_bonuses(first_exe, first_window, first_assets, first_codes, first_metric),
-            "static_catalogue": reports, "official_reference_keys": len(evidence), "mixed_renderer": cpu_report,
+    # The former direct-12px shims below are no longer emitted. Current-codec
+    # native8 hooks, dispatch arguments and command getters have their CPU
+    # regression in current_small_test, including compressed BATTLE.X.
+    from text.current_small_test import verify as verify_current
+    cpu_report = verify_current(project)
+    return {"static_catalogue": reports, "official_reference_keys": len(evidence), "current_renderer": cpu_report,
             "legacy_32_plus_extras": "passed", "source_english_and_edit_views": "protected",
             "slot_bytes_pixels_and_line_spacing": "passed", "human_files_written": False,
             "roms_or_ppfs_written": False, "gameplay_tested": False}

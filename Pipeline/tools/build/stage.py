@@ -3,7 +3,7 @@ from pathlib import Path
 from struct import unpack_from
 
 from common.disc import (
-    RAW_SECTOR, Disc, checksummed_sector, image_path, open_base, ppf_records, write_image,
+    RAW_SECTOR, Disc, checksummed_sector, data_allocation, image_path, open_base, ppf_records, write_image,
 )
 from build.cache import key, remember
 from common.paths import EDITED
@@ -57,6 +57,7 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
     fields = dialogue_files(disc, number, opening_only, opening_override) if field_payloads is None else field_payloads
     changes = []
     resized_fields = {}
+    oversized_dialogue = []
     resized_dialogue = []
     resized_backgrounds = []
     seen = set()
@@ -75,22 +76,33 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
                 resized_backgrounds.append((lba, source_size, len(replacement)))
             elif folder != "FIELD" or not name.endswith(".DAT") or name not in fields:
                 raise ValueError(f"{folder}/{name}: the file allocation would change")
+            elif len(replacement) > data_allocation(source_size):
+                oversized_dialogue.append((name, replacement))
+                continue
             else:
                 resized_dialogue.append((lba, source_size, len(replacement)))
             resized_fields[name] = len(replacement)
         changes.append((lba, replacement))
-    if resized_fields:
-        changes.append(disc.resize_files("FIELD", resized_fields))
-    if resized_dialogue or resized_backgrounds:
+    moves, converted = {}, b""
+    if oversized_dialogue:
+        from build.relocate import field_records
+
+        oversized_dialogue.sort()
+        version = key(cache.sources[number - 1], oversized_dialogue) if cache else None
+        moves, converted = remember(cache, "FIELD 재배치", number, version, field_records, disc, oversized_dialogue)
+    if resized_fields or moves:
+        changes.append(disc.resize_files("FIELD", resized_fields, relocated=moves))
+    if resized_dialogue or resized_backgrounds or moves:
         from font.field_runtime import FIELD_OVERLAY, update_dat_lengths
         from graphics.field_background import update_mim_lengths
 
         address, stock = disc.file("FIELD", FIELD_OVERLAY)
         current = fields.get(FIELD_OVERLAY, stock)
-        if resized_dialogue:
-            version = key(current, resized_dialogue) if cache else None
+        if resized_dialogue or moves:
+            relocations = [(*directories["FIELD"][name], target, size) for name, (target, size) in moves.items()]
+            version = key(current, resized_dialogue, relocations) if cache else None
             current = remember(cache, "FIELD 로더 길이", number, version, update_dat_lengths,
-                               current, resized_dialogue)
+                               current, resized_dialogue, relocations)
         if resized_backgrounds:
             version = key(current, resized_backgrounds) if cache else None
             current = remember(cache, "배경 로더 길이", number, version, update_mim_lengths,
@@ -98,7 +110,7 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
         changes = [(lba, data) for lba, data in changes if lba != address]
         changes.append((address, current))
 
-    result = bytearray()
+    result = bytearray(converted)
     for lba, replacement in sorted(changes, key=lambda edit: edit[0]):
         version = key(cache.sources[number - 1], replacement) if cache else None
         result.extend(remember(cache, "PPF 섹터", (number, lba), version, ppf_records,
@@ -159,7 +171,7 @@ def prepare_window(project, disc, number, reviewed, command, comma_path):
 
 def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=False,
             field_edits=None, font_source=None, kernel_edits=None, default_names=False,
-            scene_edits=None, world_edits=None, chocobo_edits=None, *, cache=None):
+            scene_edits=None, world_edits=None, chocobo_edits=None, *, cache=None, jobs=1):
     if graphics_edits:
         from graphics import stage as graphics
         if isinstance(graphics_edits, Path):
@@ -209,11 +221,12 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
         font_key = key(font_version, cache.tool("공용 글꼴 입력"))
         book_key = cache.files((cache.codebook,))
         names_key = cache.files((edited / "INIT/기본 이름.json",))
-        menu_key = cache.files([*(edited / "MENU").glob("*.json"), edited / "ROOT/SLPS.json"])
+        menu_key = cache.files([*(edited / "MENU").glob("*.json"), edited / "ROOT/SLPS.json",
+                                edited / "BATTLE/BATTLE.X.json"])
         small_font_key = cache.files((*cache.font_inputs, *(edited / "INIT/WINDOW.BIN").rglob("*.png")))
         graphics_keys = {path: cache.files([path, *path.parent.rglob("*.png")]) for path in graphics_edits or ()}
-    prepared = PreparedDiscs()
-    for number in (1, 2, 3):
+    def build_disc(number):
+        prepared = PreparedDiscs()
         print(f"Disc {number}: rebuilding edits from the source ROM", flush=True)
         path = image_path(source, number)
         with (cache.open_source(path, number) if cache else open_base(path, number)) as stream:
@@ -273,7 +286,9 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                                           align_quotes=reviewed_dialogue, cache=cache,
                                           window_sizing=prepared.window_sizing)
             if reviewed_dialogue:
-                line_layout.align_fields(disc, fields, font, cache=cache, number=number)
+                line_layout.align_fields(disc, fields, font, cache=cache, number=number,
+                                         display_window=window_asset[2] if window_asset is not None else None,
+                                         field_plan=edits.get(number))
             if chocobo_edits is not None:
                 kernel_data = kernel_asset[2] if kernel_asset else disc.file(*chocobo.KERNEL)[1]
                 version = key(disc_key, chocobo_plan, chocobo.prize_version(kernel_data)) if cache else None
@@ -286,7 +301,9 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                 if cache:
                     from text.menu_catalog import SLOTS
 
-                    runtime_assets = {("MENU", slot.asset) for slot in SLOTS if slot.asset != "ROOT"}
+                    from text.menu_catalog import asset_path
+
+                    runtime_assets = {asset_path(slot.asset, number) for slot in SLOTS}
                     runtime_assets.update({(None, f"SLPS_010.{56 + number}"), ("INIT", "WINDOW.BIN"),
                                            ("INIT", "KERNEL.BIN"), ("WORLD", "WORLD.BIN"),
                                            ("BATTLE", "SCENE.BIN"), ("BATTLE", "BATTLE.X")})
@@ -304,13 +321,23 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                     changes, name_records, track, evidence = name_build.apply(
                         project, number, disc, font, changes, font_source,
                     )
-                if prepared.font_track and prepared.font_track != track:
-                    raise ValueError("the three name overlays disagree on the shared font track")
                 prepared.font_track = track
                 prepared.name_metadata.append(evidence)
             records = records_for_disc(disc, number, opening_only, changes, field_payloads=fields, cache=cache)
             records.extend(name_records)
             prepared[number] = (path, records)
+        return prepared
+
+    from build.parallel import run_discs
+
+    prepared = PreparedDiscs()
+    for part in run_discs(build_disc, jobs):
+        if prepared.font_track and prepared.font_track != part.font_track:
+            raise ValueError("the three name overlays disagree on the shared font track")
+        prepared.font_track = part.font_track
+        prepared.name_metadata.extend(part.name_metadata)
+        prepared.window_sizing.update(part.window_sizing)
+        prepared.update(part)
     return prepared
 
 

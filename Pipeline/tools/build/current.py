@@ -13,7 +13,7 @@ from common.disc import DATA_SECTOR, Disc, PatchedDisc, image_path
 from common.paths import EDITED
 from font.psx_pages import dialogue_source
 from graphics.workspace import changed_manifests
-from text.workspace import field_paths
+from text.workspace import UNUSED_FIELD, field_paths
 
 
 RELEASE = "빌드 결과"
@@ -23,6 +23,9 @@ def inputs(project):
     pipeline = project / "Pipeline"
     edited = pipeline / EDITED
     fields = field_paths(edited / "FIELD")
+    unused = edited / "FIELD" / UNUSED_FIELD
+    if unused.is_file():
+        fields.append(unused)
     if not fields:
         raise ValueError(f"missing field dialogue inputs in {edited / 'FIELD'}")
     graphics = sorted(edited.rglob("edits.json"))
@@ -53,7 +56,7 @@ def replace_file(path, data):
 
 
 def verify_overlay(source, overlay, number, cache=None):
-    with source.open("rb") as stream:
+    with (cache.open_source(source, number) if cache else source.open("rb")) as stream:
         disc = PatchedDisc(stream, overlay)
         if cache is None:
             for lba in disc.changes:
@@ -162,8 +165,8 @@ def commit_release(prepared, output, files, *, before_commit=None, populate=None
             staging.rmdir()
 
 
-def prepare(project, settings=None, *, cache=None):
-    prepared = stage.prepare(project, **(settings if settings is not None else inputs(project)), cache=cache)
+def prepare(project, settings=None, *, cache=None, jobs=1):
+    prepared = stage.prepare(project, **(settings if settings is not None else inputs(project)), cache=cache, jobs=jobs)
     pipeline = project / "Pipeline"
     movies = sorted((pipeline / EDITED / "MOVIE").rglob("movie.json"))
     for path in movies:
@@ -216,7 +219,7 @@ def movie_records(cache, path, source, records, manifest, sources, build, *args)
     return cache.remember("영상", str(path), version, build, *args)
 
 
-def build(project, *, full=False):
+def build(project, *, full=False, jobs=1):
     pipeline = project / "Pipeline"
     output = project / RELEASE
     with build_lock(pipeline / (NAME + ".lock")), build_log(pipeline, full) as log:
@@ -229,7 +232,9 @@ def build(project, *, full=False):
                 print("변경된 빌드 입력이 없습니다. 기존 실행판을 사용합니다.")
                 return output / f"{stage.STEM}.m3u"
             with phase("자산 생성과 디스크 조립"):
-                prepared = prepare(project, settings, cache=cache)
+                if jobs > 1:
+                    print(f"디스크 병렬 작업 | 최대 {jobs}장", flush=True)
+                prepared = prepare(project, settings, cache=cache, jobs=jobs)
             def verify_current_inputs():
                 if stamp != inputs_snapshot(project, inputs(project), cache) or not cache.stable():
                     raise ValueError("빌드 중 편집 파일이 바뀌었습니다. 저장을 마친 뒤 다시 빌드하세요.")

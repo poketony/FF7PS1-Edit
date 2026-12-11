@@ -18,6 +18,7 @@ from text.ff7tools import ff7text
 ASSET = ("BATTLE", "SCENE.BIN")
 NAMES = {"enemy": (0x298, 0xB8, 3), "ability": (0x880, 0x20, 32)}
 BANKS = {"formation_message": (0xC80, 0xE80, 4), "enemy_message": (0xE80, 0x1E80, 3)}
+EDITABLE = ("editable", "editable_with_variables", "editable_debug", "editable_debug_with_variables")
 
 
 def battle_codes(window, japanese_window, font):
@@ -61,31 +62,98 @@ def lines(data):
     return result
 
 
-def verdict(original, current, japanese):
+# The legacy in-place translation left text bytes after FF or padded through
+# the first opcode of the next instruction. Recheck both native scripts before
+# repairing the exact bytes, and only when a message in that script is edited.
+AI_MESSAGE_REPAIRS = {
+    91: ((1, 1), 0x1173, b'\xff', b'r',
+          "4ad9302c7be88ffa180a1292de8afe08cb1483fd7f07d2b8a2716bb5d746dc9a",
+          "9dca08e8c38b4159841d05d6938c0333df0bf8ef04317cce551f8f4410bcda70"),
+    221: ((0, 1), 0xed7, b'\xde', b'\xff',
+          "d31b47398c5f903ff705f8bfa900a2f2117af77f4f1c2a73fe7223834604dae8",
+          "542e1a04e37dc082c1a4d11da9bb783ea6c09231f57217b6f8c21a77dc322cd1"),
+    229: ((0, 1), 0x142a, b'\xff\xff', b'`\x00',
+          "58c881b1e453bfc898fcc3f4b44a376b68c597afa2178d5f918fe68325c329c9",
+          "08d3b7ff1895ebbed987c7b79d275c216c1cebaeb34c00aa165a8c9d3270a28c"),
+    230: ((0, 1), 0x1442, b'\xa4', b'\xff',
+          "0665402145036bb77ce18e3cb1d89c2cb743c1196f3663e34b3cdd9818ce3e45",
+          "5361ec57091400c965b9cd0752dc5bd61bdba14463634d5495db4ed9ece905e5"),
+    232: ((0, 1), 0x14bd, b'?', b'\xff',
+          "0e18901f57d3589cdba844de5e53ec7300accfd5f4f827671ab37afd6938a1fc",
+          "1fba7e1474e99ec4c372cc3ed2be63b0ec702c2a593eabcd79674dfeb5faa6aa"),
+    234: ((0, 1), 0x1435, b'\xff\xff', b'`\x00',
+          "a7f7971017ec1b0693a64279ebcc899bd40408f54192b84c64425007bcf7edbf",
+          "d0f35f4973aae62455362d0162cc09114468132c9309aab0697439e080bf7e61"),
+}
+
+
+def corrected_message_script(index, korean, jp, ko, keys):
+    repair = AI_MESSAGE_REPAIRS.get(index)
+    if repair is None:
+        return korean
+    entry, at, before, after, jp_sha, ko_sha = repair
+    touched = [key for key in keys if key[0] == "enemy_message" and key[2:] == entry]
+    if not touched:
+        return korean
+    key = touched[0]
+    if key not in jp or key not in ko:
+        raise ValueError(f"scene {index}: the legacy AI message slot differs")
+    first, second = jp[key].script, ko[key].script
+    scripts = (first, second)
+    if (first.entries != second.entries or
+            tuple(sha256(b"".join(s.body.values())).hexdigest() for s in scripts) != (jp_sha, ko_sha)
+            or korean[at:at + len(before)] != before):
+        raise ValueError(f"scene {index}: the legacy AI repair source differs")
+    result = korean[:at] + after + korean[at + len(before):]
+    checked = lines(result)
+    if (checked.keys() != ko.keys() or
+            any(line.raw != ko[key].raw for key, line in checked.items()) or
+            checked[key].script.signature(ignore_noops=True) != first.signature(ignore_noops=True)):
+        raise ValueError(f"scene {index}: the repaired AI instructions do not match the Japanese source")
+    return result
+
+
+def damaged_message_quote(index, original, stock):
+    # Battle AI has no KERNEL dictionary at this position. The first chocobo
+    # line has F9 in place of its closing quote, between the last glyph and FF.
+    return (index == 41 and original.script and stock.script
+            and original.script.entries == stock.script.entries == ((2, 2),)
+            and original.offset == stock.offset == 0x13C3
+            and original.raw == bytes.fromhex("60a25208dd4eaad14e4e4ede")
+            and stock.raw == bytes.fromhex("db9f67dd576ed1575757f9"))
+
+
+def verdict(original, current, japanese, index=None, *, include_debug=False):
     if original is None or current is None or original.entity_id != current.entity_id:
         return "different_slot"
+    if original.entity_id == 0xFFFF:
+        return "unallocated"
     if japanese is None:
         return "unreadable"
     if kernel.western(japanese) and not review.JAPANESE.search(review.CONTROL.sub("", japanese)):
         return "protected_latin"
     if not review.JAPANESE.search(review.CONTROL.sub("", japanese)):
         return "no_japanese_text"
-    if any(word in japanese for word in ("テスト", "おためし", "この字を見たらレポート")):
-        return "debug_text"
-    if original.script and (
+    debug = any(word in japanese for word in ("テスト", "おためし", "この字を見たらレポート"))
+    if bool(original.script) != bool(current.script) or (original.script and (
         original.script.entries != current.script.entries
         or original.script.signature(ignore_noops=True) != current.script.signature(ignore_noops=True)
-    ):
+    )):
         return "different_script"
     if not current.raw:
         return "control_or_empty"
     jp_controls = tuple(raw for raw, glyph in kernel.tokens(original.raw) if not glyph)
-    ko_controls = tuple(raw for raw, glyph in kernel.tokens(current.raw) if not glyph)
+    current_raw = current.raw[:-1] if damaged_message_quote(index, original, current) else current.raw
+    ko_controls = tuple(raw for raw, glyph in kernel.tokens(current_raw) if not glyph)
     if jp_controls or ko_controls:
-        if (original.script and jp_controls == ko_controls
-                and all(0xEA <= raw[0] <= 0xF0 and len(raw) == 3 for raw in ko_controls)):
-            return "editable_with_variables"
-        return "control_or_empty"
+        if (not original.script or jp_controls != ko_controls
+                or any(not 0xEA <= raw[0] <= 0xF0 or len(raw) != 3 for raw in ko_controls)):
+            return "control_or_empty"
+        if debug:
+            return "editable_debug_with_variables" if include_debug else "debug_text"
+        return "editable_with_variables"
+    if debug:
+        return "editable_debug" if include_debug else "debug_text"
     return "editable"
 
 
@@ -143,6 +211,9 @@ def load_manifest(path):
 
 def edit_scene(index, japanese, korean, edits, codes):
     jp, ko = map(lines, (japanese, korean))
+    normalized = corrected_message_script(index, korean, jp, ko, edits)
+    if normalized is not korean:
+        korean, ko = normalized, lines(normalized)
     result = bytearray(korean)
     messages = defaultdict(dict)
     expected = {}
@@ -152,10 +223,11 @@ def edit_scene(index, japanese, korean, edits, codes):
         first, second = jp.get(key), ko.get(key)
         if first is None or second is None or (first.raw, second.raw) != (original, stock):
             raise ValueError(f"{label}: the Japanese or Korean source differs")
-        state = verdict(first, second, kernel.original_text(first.display_entry()))
-        if state not in ("editable", "editable_with_variables"):
+        state = verdict(first, second, kernel.original_text(first.display_entry()), index, include_debug=True)
+        if state not in EDITABLE:
             raise ValueError(f"{label}: cannot edit {state}")
-        encoded = encode(value, stock, codes, label)
+        literal = stock[:-1] if damaged_message_quote(index, first, second) else stock
+        encoded = encode(value, literal, codes, label)
         if kind in NAMES:
             if kind == "enemy":
                 encoded += stock[len(stock.rstrip(b"\xE4")):]
@@ -176,6 +248,35 @@ def edit_scene(index, japanese, korean, edits, codes):
     return bytes(result)
 
 
+def pad_duplicate_enemy_names(index, data):
+    # The game appends the letter after the stored name. Reserve one native
+    # half-width space for enemies that can appear more than once in this scene.
+    duplicate_ids = set()
+    for formation in range(4):
+        start = 0x118 + formation * 0x60
+        counts = Counter(unpack_from("<H", data, start + slot * 0x10)[0] for slot in range(6))
+        duplicate_ids.update(enemy for enemy, count in counts.items() if enemy != 0xFFFF and count > 1)
+    if not duplicate_ids:
+        return data
+    result = bytearray(data)
+    start, stride, count = NAMES["enemy"]
+    for slot, enemy in enumerate(unpack_from(f"<{count}H", data)):
+        if enemy not in duplicate_ids:
+            continue
+        at = start + slot * stride
+        end = scene_data.text_end(data, at, at + 32)
+        if end == at:
+            continue
+        last, _ = tuple(kernel.tokens(data[at:end]))[-1]
+        padded = last in (b"\x3f", b"\xe4")
+        # Keep room for the game's suffix byte and terminator, even for future translations.
+        if end - at + (not padded) + 2 > 32:
+            raise ValueError(f"scene {index} enemy #{slot}: no room for the duplicate-name suffix")
+        if not padded:
+            result[end:end + 2] = b"\xe4\xff"
+    return bytes(result) if result != data else data
+
+
 def prepare_scenes(project, number, disc, font, edits):
     stock = disc.file(*ASSET)[1]
     original = scene_data.archive(stock)
@@ -193,6 +294,11 @@ def prepare_scenes(project, number, disc, font, edits):
     changes = {}
     for index, plan in edits.items():
         changes[index] = edit_scene(index, japanese[index], original[2][index], plan, codes)
+    for index, source in enumerate(original[2]):
+        current = changes.get(index, source)
+        padded = pad_duplicate_enemy_names(index, current)
+        if padded is not current:
+            changes[index] = padded
     return stock, original, changes, old_table
 
 
@@ -296,7 +402,7 @@ def developer_scene(entries):
 
 
 def editable_text(state, korean):
-    return bool(korean) and not UNMAPPED.search(korean) and state in ("editable", "editable_with_variables")
+    return bool(korean) and not UNMAPPED.search(korean) and state in EDITABLE
 
 
 def export(project, output, font, formations=(), revision=None):
@@ -361,7 +467,7 @@ def export(project, output, font, formations=(), revision=None):
                     if not original and not current:
                         continue
                     try:
-                        status = verdict(first, second, original)
+                        status = verdict(first, second, original, index, include_debug=True)
                     except ValueError:
                         status = "unreadable"
                     candidates = modern[kind, normalize("NFC", (original or "").strip())]
@@ -372,14 +478,15 @@ def export(project, output, font, formations=(), revision=None):
                            "patched_hex": second.raw.hex(" ").upper() if second else None,
                            "modern_candidates": [{**c, "native_glyphs_available": all(char in codes for char in c["korean"])}
                                                  for c in candidates]}
+                    if developer or status in ("editable_debug", "editable_debug_with_variables"):
+                        row["debug"] = True
                     if selected:
                         row["formations"] = sorted(appearances)
                     if key in referenced:
                         row["world_encounter_reference"] = True
                     stream.write(json.dumps(row, ensure_ascii=False) + "\n")
                     counts[kind, status] += 1
-                    if (revision is None and not developer and editable_text(status, current)
-                            and first.entity_id != 0xFFFF):
+                    if revision is None and editable_text(status, current):
                         draft.append({**row, "text": ""})
     summary = {
         "entries": sum(counts.values()), "draft_entries": len(draft),

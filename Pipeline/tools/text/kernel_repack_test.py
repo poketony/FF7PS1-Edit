@@ -47,6 +47,12 @@ def guards():
     assert len(expanded) > len(complete) and len(expanded) % 4 == 0
     assert [(e.raw, e.terminated) for e in kernel.strings(expanded, 2)] == [
         (b"Q" * 20, True), (b"B", True)]
+    # STATMENU reads each position as two bytes, even for one-byte glyphs.
+    status_codes = {"가": b"\x4c", "나": b"\xfa\x38"}
+    status_labels = "가나 " * 18
+    assert kernel.encode_status_glyphs(status_labels, status_codes) == b"\x4c\xe4\xfa\x38" * 18
+    rejects(lambda: kernel.encode_status_glyphs(status_labels + "가", status_codes))
+    rejects(lambda: kernel.encode_status_glyphs(status_labels, {**status_codes, "가": b"\xf9\x00"}))
     return {"unsafe_cases_rejected": 6, "shared_suffix_and_original_pointer_preserved": True,
             "no_op_unchanged": True, "complete_tables_still_supported": True,
             "complete_table_can_grow": True}

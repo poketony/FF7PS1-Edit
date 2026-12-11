@@ -75,19 +75,27 @@ def verify(project, prepared):
                                 at = attached[0] - 28
                                 event[at + 6:at + 10] = before[at + 6:at + 10]
                     if event != before:
-                        metric = widths | {code: extended[char] for code, char in added.items() if char in extended}
-                        for address, calls in field_layout.ordinary_windows(base, indices).items():
+                        metric = widths | {code: (extended[char] & 31) + (extended[char] >> 5)
+                                           for code, char in added.items() if char in extended}
+                        raw = {index: bytes(actual.raw[span]) for index, span in enumerate(actual.spans)
+                               if span is not None and index in base.references}
+                        # Use fully rendered text for measurements, while preserving the
+                        # exact set of input indices that triggered automatic sizing.
+                        expected = [
+                            field_layout.resize_ordinary(
+                                base, {index: data for index, data in raw.items() if index in indices},
+                                metric, added, {}, set(), f"Disc {number} {name}",
+                                align_quotes=align, edited=indices)
+                            for align in (False, True)
+                        ]
+                        for address in {offset for candidate in expected for offset in candidate}:
                             at = address - 28
-                            if event[at + 6:at + 10] == before[at + 6:at + 10]:
+                            if event[at:at + 2] == before[at:at + 2]:
                                 continue
-                            dimensions = [field_layout.encoded_extent(actual.strings[index], metric, {}, False)
-                                          for index in {index for _, index in calls}]
-                            assert all(size is not None for size in dimensions), (number, name, address)
-                            original_size = unpack_from("<2H", before, at + 6)
-                            expected = tuple(map(max, zip(original_size, *dimensions, strict=True)))
-                            assert all(n <= limit for n, limit in zip(expected, field_layout.MAX_WINDOW, strict=True))
-                            assert unpack_from("<2H", event, at + 6) == expected, (number, name, address, expected)
-                            event[at + 6:at + 10] = before[at + 6:at + 10]
+                            original = unpack_from("<H", before, at)[0]
+                            options = {candidate.get(address, original) for candidate in expected}
+                            assert unpack_from("<H", event, at)[0] in options, (number, name, address, options)
+                            event[at:at + 2] = before[at:at + 2]
                     # Extra-section pointers can move when the text pool grows.
                     extra_at = base.extras_at - 28
                     event[extra_at:extra_at + len(base.extras) * 4] = before[extra_at:extra_at + len(base.extras) * 4]

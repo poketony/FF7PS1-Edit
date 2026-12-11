@@ -53,7 +53,7 @@ class Discs:
     def read(self, lba, size):
         if 10 <= lba <= 11:
             TestBuild.counts["reference DAT read" if self.reference else "base DAT read"] += 1
-        return bytes(8)
+        return b"choice!!" if lba == 11 else bytes(8)
 
     def sector(self, lba):
         return b"sector"
@@ -134,6 +134,7 @@ class TestBuild(TestCase):
 
         stub(field_edits, "load_manifest", count("field parser", plans))
         stub(field_edits, "Disc", Discs)
+        stub(field_edits, "ask_text_ids", count("choice index", lambda data: (0,) if data == b"choice!!" else ()))
         stub(field_edits, "native_codes", count("native field codec", ({}, {})))
         stub(field_edits, "with_japanese_capitals", lambda font, ref: font)
         stub(field_runtime, "patch_overlay", count("field loader", bytes(8)))
@@ -232,6 +233,20 @@ class TestBuild(TestCase):
         self.assertEqual(self.c["legacy menu"], 18)
         self.assertEqual(self.c["original revision verification"], 0)
 
+    def test_choice_spacing_change_only_regenerates_edited_ask_maps(self):
+        self.build()
+        before = self.release()
+        self.assertEqual(self.c["choice index"], 2)
+        self.c.clear()
+        put(self.pipeline / "tools/text/choice_spacing.py", b"new spacing rule")
+        self.build()
+        self.assertEqual(self.c, {"encoded DAT": 1, "base DAT read": 1, "reference DAT read": 1,
+                                  "native field codec": 1})
+        log = self.log.read_text(encoding="utf-8")
+        self.assertIn("재사용 | FIELD 대사 (1, 'A.DAT')", log)
+        self.assertIn("생성 완료 | FIELD 대사 (2, 'B.DAT')", log)
+        self.assertEqual(self.release(), before)
+
     def test_field_keys_use_display_widths_not_pixels(self):
         self.build()
         comma = self.editor / "INIT/WINDOW.BIN/쉼표.png"
@@ -250,14 +265,15 @@ class TestBuild(TestCase):
     def test_unrelated_menu_reuses_compiled_shared_runtime(self):
         from font import name_keyboard, name_keyboard_ext, name_mode, name_render, name_runtime, name_save
         from font import small_png, small_resource, small_runtime, world_names
-        from text import command_ui, kernel_ui, menu_catalog
+        from text import battle_title, command_ui, kernel_ui, menu_catalog
 
         codes = {letter: letter.encode() for letter in "AB"}
         codes.update({letter: b"Z" for letter in menu_catalog.EXTENDED_MENU_GLYPHS})
         addresses = {name: 0x80012300 + i * 4 for i, name in enumerate((
             "world_named_copy", "world_party_copy", "equipment_mixed", "custom_button_draw",
             "small_draw", "native_limit_getter"))}
-        views = {"NAMEMENU.MNU": {"a": "A"}, "STATMENU.MNU": {"a": "A"}}
+        views = {"NAMEMENU.MNU": {"a": "A"}, "STATMENU.MNU": {"a": "A"},
+                 "BATTLE.X": menu_catalog.compile_view("BATTLE.X")}
         shared = SimpleNamespace(records=b"record", sidecar=b"", raw16=b"", labels=(),
                                  rare=(), label_ids={}, metadata={}, raw_data=b"small")
         font = (["A"], b"font", bytes([12]))
@@ -272,11 +288,19 @@ class TestBuild(TestCase):
         def fixed_binary(raw, *args, **kwargs):
             return raw, {}
 
+        class MenuDiscs(Discs):
+            def file(self, group, name):
+                lba, data = super().file(group, name)
+                if name == "BATTLE.X":
+                    data = (bytes(8) + gzip_compress(data, mtime=0)).ljust(64, b"\0")
+                return lba, data
+
         with ExitStack() as st:
             def substitute(module, name, fn):
                 st.enter_context(patch.object(module, name, side_effect=fn))
 
-            substitute(name_build, "Disc", Discs)
+            substitute(name_build, "Disc", MenuDiscs)
+            substitute(battle_title, "apply", lambda raw: raw)
             substitute(name_build, "install_shop_eot", lambda window: window)
             substitute(name_build, "menu_views", lambda p, **kwargs: views)
             substitute(name_build, "small_context", counted("small resource", ({"bank_lba": 9}, shared)))
@@ -315,14 +339,14 @@ class TestBuild(TestCase):
             substitute(menu_catalog, "compile_view", lambda asset, view: view)
             substitute(menu_catalog, "slots", lambda asset: ())
             substitute(menu_catalog, "apply_asset", counted("menu encoded", lambda asset, raw, *args, values, **kwargs:
-                       raw if asset == "NAMEMENU.MNU" else values["a"].encode()))
+                       raw if asset != "STATMENU.MNU" else values["a"].encode()))
 
             with next((self.project / "OriginalROM").glob("*Disc 1*")).open("rb") as stream:
-                disc = Discs(stream)
+                disc = MenuDiscs(stream)
                 with cache.BuildCache(self.project) as first:
                     build_name_assets(self.project, 1, disc, font, assets, cache=first, command_plans={})
                 self.assertEqual(self.c["KERNEL compression"], 1)
-                self.assertEqual(self.c["menu encoded"], 2)
+                self.assertEqual(self.c["menu encoded"], 3)
                 self.c.clear()
                 views["STATMENU.MNU"]["a"] = "B"
                 with cache.BuildCache(self.project) as second:

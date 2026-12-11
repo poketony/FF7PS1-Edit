@@ -1,9 +1,10 @@
-"""Relocate only an enlarged KERNEL into a verified, unused source-ROM gap."""
+"""Write oversized assets into separate audited source-ROM gaps."""
 from struct import pack, pack_into, unpack_from
 
 from common.disc import (
     DATA_SECTOR, RAW_SECTOR, RELOCATION_SECTORS, RELOCATION_START,
-    data_allocation, directory_records, form1_sector, ppf_records, relocation_sectors,
+    FIELD_RELOCATION_START, FIELD_RELOCATION_STOP, data_allocation, directory_records,
+    form1_sector, ppf_records, relocation_sectors, relocation_sources,
 )
 
 
@@ -39,15 +40,42 @@ def kernel_records(disc, payload):
     yamada = bytearray(source)
     pack_into("<II", yamada, 16, RELOCATION_START, len(payload))
 
+    records = converted_records(RELOCATION_START, payload, originals)
+    records.extend(ppf_records(disc, directory_lba, directory))
+    records.extend(ppf_records(disc, yamada_lba, yamada))
+    return records
+
+
+def converted_records(start, payload, originals):
     records = bytearray()
-    for i, original in enumerate(originals):
-        lba = RELOCATION_START + i
-        block = payload[i * DATA_SECTOR:(i + 1) * DATA_SECTOR].ljust(DATA_SECTOR, b"\0")
+    for index, original in enumerate(originals):
+        lba = start + index
+        block = payload[index * DATA_SECTOR:(index + 1) * DATA_SECTOR].ljust(DATA_SECTOR, b"\0")
         revised = form1_sector(lba, block)
         for offset in range(16, RAW_SECTOR, 255):
             after = revised[offset:offset + 255]
             if original[offset:offset + len(after)] != after:
                 records.extend(pack("<QB", lba * RAW_SECTOR + offset, len(after)) + after)
-    records.extend(ppf_records(disc, directory_lba, directory))
-    records.extend(ppf_records(disc, yamada_lba, yamada))
     return records
+
+
+def field_records(disc, fields):
+    directory = disc.directory(*disc.root["FIELD"])
+    cursor = FIELD_RELOCATION_START
+    moves = {}
+    for name, payload in fields:
+        length = len(payload)
+        if (name in moves or name not in directory or not name.endswith(".DAT")
+                or length <= data_allocation(directory[name][1])):
+            raise ValueError(f"{name}: relocation requires one oversized FIELD DAT")
+        moves[name] = cursor, length
+        cursor += data_allocation(length) // DATA_SECTOR
+        if cursor > FIELD_RELOCATION_STOP:
+            raise ValueError(f"{name}: oversized FIELD DATs exceed the 588-sector relocation pool")
+    originals = relocation_sources(disc, [(FIELD_RELOCATION_START, cursor - FIELD_RELOCATION_START)])
+    records = bytearray()
+    for name, payload in fields:
+        start, length = moves[name]
+        count = data_allocation(length) // DATA_SECTOR
+        records.extend(converted_records(start, payload, (originals[i] for i in range(start, start + count))))
+    return moves, records

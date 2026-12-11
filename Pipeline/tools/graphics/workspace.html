@@ -66,8 +66,11 @@ function show(item, button) {
   }
   for (const side of sides) {
     const variant = item.variants[side];
-    if (variant.message || variant.unloaded) {
-      detail.append(element('p', side + ' · ' + (variant.message || `원본 MIM에서 읽지 못하는 타일 ${variant.unloaded}개`)));
+    if (variant.message) {
+      detail.append(element('p', side + ' · ' + variant.message));
+    }
+    if (variant.unloaded) {
+      detail.append(element('p', `${side} · 원본 MIM에서 읽지 못하는 타일 ${variant.unloaded}개`));
     }
   }
   const names = new Set(sides.flatMap(side => item.variants[side].files));

@@ -208,6 +208,9 @@ def export_group(output, asset, discs, variants, existing, selected=None):
     if path.is_file():
         previous = json.loads(path.read_text(encoding="utf-8"))
         if all(info["files"] or info.get("format") in PLACEHOLDERS for info in previous["variants"].values()):
+            for info in previous["variants"].values():
+                if info.get("format") == "mim":
+                    info["message"] = backgrounds.EDIT_LAYER_NOTE
             if selected is not None:
                 for info in previous["variants"].values():
                     info["files"] = [name for name in info["files"] if name in selected]
@@ -237,6 +240,8 @@ def export_group(output, asset, discs, variants, existing, selected=None):
                 info.update(format=mode, files=list(values), unloaded=unloaded)
                 if mode == "vram":
                     info["message"] = "VRAM 참고 이미지. 게임의 색상 팔레트와 화면 배치는 별도 해석이 필요함"
+                elif mode == "mim":
+                    info["message"] = backgrounds.EDIT_LAYER_NOTE
                 elif mode == "mim-vram":
                     info["message"] = "배경의 화면 배치는 미해석. MIM에서 읽은 VRAM 이미지로 대조할 수 있음"
                 pictures[label] = values
@@ -361,8 +366,10 @@ def edit_asset(project, disc, number, manifest):
         if base["format"] == "mim":
             layers = []
             for path in pngs:
-                with Image.open(folder / BASE / path.name) as source_png:
+                source_path = folder / BASE / path.name
+                with Image.open(source_path) as source_png:
                     layers.append({"layer": path.stem, "png": path.relative_to(folder).as_posix(),
+                                   "source_png": source_path.relative_to(folder).as_posix(),
                                    "regions": [(0, 0, *source_png.size)]})
             replacement = backgrounds.edit_for_disc(project, disc, number, {
                 "asset": asset, "base_sha256": base["sha256"], "tilemap_sha256": base["tilemap_sha256"],

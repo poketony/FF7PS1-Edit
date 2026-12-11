@@ -209,7 +209,7 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     if TILE_OFFSET + 72 > DRAW_OFFSET:
         raise ValueError("name cache overwrites the resident renderer reservation")
     p = Program()
-    draw_bytes = 0x718 if small is not None else DRAW_BYTES
+    draw_bytes = 0x740 if small is not None else DRAW_BYTES
     if len(draw_code) > draw_bytes:
         raise ValueError("renderer exceeds the selected resident reservation")
     p.emit(*([0] * ((DRAW_OFFSET + draw_bytes) // 4)))
@@ -567,6 +567,11 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
         metadata["native_limit_getter"] = base + len(result)
         metadata["native_limit_label"] = base + len(result) + 16
         result += getter.binary(metadata["native_limit_getter"])
+        from text import battle_title
+
+        extension, entries = battle_title.runtime_code(base + len(result), large_entries)
+        result += extension
+        metadata.update(entries)
         from text.menu_catalog import mixed_draw_program, custom_button_draw_program
         for key, generator in (("equipment_mixed", mixed_draw_program),
                                ("custom_button_draw", custom_button_draw_program)):

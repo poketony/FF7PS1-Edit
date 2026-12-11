@@ -91,7 +91,7 @@
           2149580800
         ],
         "loader_hook": 2147619284,
-        "loader_entry": 2147896488,
+        "loader_entry": 2147896528,
         "menu_only_bank": true,
         "invalidate_menu_returns": [
           2147634476,
@@ -354,13 +354,13 @@
         "records": 2147891168,
         "tile72": 2147892352,
         "draw": 2147892424,
-        "lookup": 2147894240,
-        "collect": 2147894440,
-        "rebuild_blob": 2147895144,
-        "preload_cd": 2147895364,
+        "lookup": 2147894280,
+        "collect": 2147894480,
+        "rebuild_blob": 2147895184,
+        "preload_cd": 2147895404,
         "address": 2147890936,
-        "bytes": 8412,
-        "draw_bytes": 1816,
+        "bytes": 8728,
+        "draw_bytes": 1856,
         "small_mode": true,
         "record_bytes": 37,
         "record_width_offset": 36,
@@ -370,8 +370,8 @@
         "overflow_cache_bytes": 1924,
         "tile_x": 832,
         "tile_y": 388,
-        "preview_range": 2147895872,
-        "preview_place_range": 2147895888,
+        "preview_range": 2147895912,
+        "preview_place_range": 2147895928,
         "static_menu_ordinals": [
           1021,
           1105,
@@ -421,50 +421,52 @@
         "preload_stack_bytes": 6848,
         "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
         "small_ready": 2147890960,
-        "small_load_menu": 2147896076,
-        "small_invalidate": 2147896052,
-        "small_invalidate_return": 2147896056,
-        "small_loader_complete": 2147896488,
-        "small_draw": 2147896544,
+        "small_load_menu": 2147896116,
+        "small_invalidate": 2147896092,
+        "small_invalidate_return": 2147896096,
+        "small_loader_complete": 2147896528,
+        "small_draw": 2147896584,
         "small_code_bytes": 1648,
         "small_fallback_count": 84,
-        "native_limit_getter": 2147898192,
-        "native_limit_label": 2147898208,
-        "equipment_mixed": 2147898216,
-        "custom_button_draw": 2147898284,
-        "preload_guard": 2147898292,
-        "field_entry": 2147898596,
-        "world_entry": 2147898628,
-        "menu_entry": 2147898660,
-        "name_entry": 2147898692,
-        "battle_entry": 2147898724,
-        "world_named_copy": 2147898768,
-        "world_party_copy": 2147898756,
+        "native_limit_getter": 2147898232,
+        "native_limit_label": 2147898248,
+        "battle_title_measure": 2147898256,
+        "battle_title_draw": 2147898320,
+        "equipment_mixed": 2147898532,
+        "custom_button_draw": 2147898600,
+        "preload_guard": 2147898608,
+        "field_entry": 2147898912,
+        "world_entry": 2147898944,
+        "menu_entry": 2147898976,
+        "name_entry": 2147899008,
+        "battle_entry": 2147899040,
+        "world_named_copy": 2147899084,
+        "world_party_copy": 2147899072,
         "mode_bytes": 796,
-        "save_reset": 2147899088,
-        "save_header_loaded": 2147899128,
-        "save_slot_written": 2147899144,
-        "save_exit": 2147899300,
+        "save_reset": 2147899404,
+        "save_header_loaded": 2147899444,
+        "save_slot_written": 2147899460,
+        "save_exit": 2147899616,
         "kernel_member": 9,
-        "kernel_text_bytes": 23162,
+        "kernel_text_bytes": 23478,
         "kernel_text_capacity": 24044,
-        "kernel_encoded_bytes": 23417,
+        "kernel_encoded_bytes": 23583,
         "kernel_source_bytes": 20312,
         "kernel_capacity_bytes": 24576,
-        "kernel_file_bytes": 23417,
+        "kernel_file_bytes": 23583,
         "recompressed_members": [],
         "compacted_members": [],
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
       "renderer": {
-        "renderer_bytes": 1816,
+        "renderer_bytes": 1844,
         "entries": {
           "measure": 2147892424,
           "menu": 2147892492,
           "dialog": 2147892668,
           "find": 2147893096,
           "draw": 2147893304,
-          "packet_room": 2147893680
+          "packet_room": 2147893708
         },
         "scratch_vram_words": [
           832,
@@ -482,37 +484,37 @@
         "hooks": [
           {
             "site": 2147555584,
-            "entry": 2147898596,
+            "entry": 2147898912,
             "mode": "field_entry"
           },
           {
             "site": 2147554296,
-            "entry": 2147898628,
+            "entry": 2147898944,
             "mode": "world_entry"
           },
           {
             "site": 2147554344,
-            "entry": 2147898628,
+            "entry": 2147898944,
             "mode": "world_entry"
           },
           {
             "site": 2147567204,
-            "entry": 2147898724,
+            "entry": 2147899040,
             "mode": "battle_entry"
           },
           {
             "site": 2147633956,
-            "entry": 2147898660,
+            "entry": 2147898976,
             "mode": "menu_entry"
           },
           {
             "site": 2147634532,
-            "entry": 2147898692,
+            "entry": 2147899008,
             "mode": "name_entry"
           }
         ],
         "read_chain": 2147699340,
-        "resident_guard": 2147898292,
+        "resident_guard": 2147898608,
         "loads_during_render": false
       },
       "name_loader": {
@@ -532,7 +534,7 @@
         "header_count": 15,
         "header_stride": 84,
         "preview_pool_bytes": 20480,
-        "name_renderer": 2147896544,
+        "name_renderer": 2147896584,
         "save_file_layout_changed": false
       },
       "world_names": {
@@ -540,9 +542,9 @@
         "bss_bytes": 320596,
         "file_bytes": 66430,
         "compressed_bytes": 63736,
-        "resident_named_copy": 2147898768,
-        "resident_party_copy": 2147898756,
-        "sha256": "2763241f66d131c2e175045058ee7249f66d87aa560952738649d81b559a568e"
+        "resident_named_copy": 2147899084,
+        "resident_party_copy": 2147899072,
+        "sha256": "6292ed4a5ff6fb4e4679d08036efecd89490aa8cc657d47387f310713ec7d77e"
       },
       "resource": {
         "bank_lba": 317797,
@@ -552,10 +554,10 @@
         "small_bank_lba": 317807,
         "small_bank_sectors": 21,
         "track_sectors": 87,
-        "track_sha256": "dfc385c39754565c1b6cf191cc57bf4736a4f36d8db94c5dfe7c0b709563ae35",
+        "track_sha256": "1169dddc9dd0e7cc386c3e2c4a6053e626daf08ace77d6febcd06dc01edf20a1",
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
-      "kernel_sha256": "884360bae1ce1b2ce084fd9536e38a3bb7af816b1d67395b86f911aff1d2a5df",
+      "kernel_sha256": "e14bec0a7f71b8a39c44532e92d8dd94bba4c1f166aabff3cbaf985299044bee",
       "menu_catalog": [
         {
           "asset": "ROOT",
@@ -900,7 +902,7 @@
           2149580800
         ],
         "loader_hook": 2147619284,
-        "loader_entry": 2147896488,
+        "loader_entry": 2147896528,
         "menu_only_bank": true,
         "invalidate_menu_returns": [
           2147634476,
@@ -1163,13 +1165,13 @@
         "records": 2147891168,
         "tile72": 2147892352,
         "draw": 2147892424,
-        "lookup": 2147894240,
-        "collect": 2147894440,
-        "rebuild_blob": 2147895144,
-        "preload_cd": 2147895364,
+        "lookup": 2147894280,
+        "collect": 2147894480,
+        "rebuild_blob": 2147895184,
+        "preload_cd": 2147895404,
         "address": 2147890936,
-        "bytes": 8412,
-        "draw_bytes": 1816,
+        "bytes": 8728,
+        "draw_bytes": 1856,
         "small_mode": true,
         "record_bytes": 37,
         "record_width_offset": 36,
@@ -1179,8 +1181,8 @@
         "overflow_cache_bytes": 1924,
         "tile_x": 832,
         "tile_y": 388,
-        "preview_range": 2147895872,
-        "preview_place_range": 2147895888,
+        "preview_range": 2147895912,
+        "preview_place_range": 2147895928,
         "static_menu_ordinals": [
           1021,
           1105,
@@ -1230,50 +1232,52 @@
         "preload_stack_bytes": 6848,
         "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
         "small_ready": 2147890960,
-        "small_load_menu": 2147896076,
-        "small_invalidate": 2147896052,
-        "small_invalidate_return": 2147896056,
-        "small_loader_complete": 2147896488,
-        "small_draw": 2147896544,
+        "small_load_menu": 2147896116,
+        "small_invalidate": 2147896092,
+        "small_invalidate_return": 2147896096,
+        "small_loader_complete": 2147896528,
+        "small_draw": 2147896584,
         "small_code_bytes": 1648,
         "small_fallback_count": 84,
-        "native_limit_getter": 2147898192,
-        "native_limit_label": 2147898208,
-        "equipment_mixed": 2147898216,
-        "custom_button_draw": 2147898284,
-        "preload_guard": 2147898292,
-        "field_entry": 2147898596,
-        "world_entry": 2147898628,
-        "menu_entry": 2147898660,
-        "name_entry": 2147898692,
-        "battle_entry": 2147898724,
-        "world_named_copy": 2147898768,
-        "world_party_copy": 2147898756,
+        "native_limit_getter": 2147898232,
+        "native_limit_label": 2147898248,
+        "battle_title_measure": 2147898256,
+        "battle_title_draw": 2147898320,
+        "equipment_mixed": 2147898532,
+        "custom_button_draw": 2147898600,
+        "preload_guard": 2147898608,
+        "field_entry": 2147898912,
+        "world_entry": 2147898944,
+        "menu_entry": 2147898976,
+        "name_entry": 2147899008,
+        "battle_entry": 2147899040,
+        "world_named_copy": 2147899084,
+        "world_party_copy": 2147899072,
         "mode_bytes": 796,
-        "save_reset": 2147899088,
-        "save_header_loaded": 2147899128,
-        "save_slot_written": 2147899144,
-        "save_exit": 2147899300,
+        "save_reset": 2147899404,
+        "save_header_loaded": 2147899444,
+        "save_slot_written": 2147899460,
+        "save_exit": 2147899616,
         "kernel_member": 9,
-        "kernel_text_bytes": 23162,
+        "kernel_text_bytes": 23478,
         "kernel_text_capacity": 24044,
-        "kernel_encoded_bytes": 23417,
+        "kernel_encoded_bytes": 23583,
         "kernel_source_bytes": 20312,
         "kernel_capacity_bytes": 24576,
-        "kernel_file_bytes": 23417,
+        "kernel_file_bytes": 23583,
         "recompressed_members": [],
         "compacted_members": [],
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
       "renderer": {
-        "renderer_bytes": 1816,
+        "renderer_bytes": 1844,
         "entries": {
           "measure": 2147892424,
           "menu": 2147892492,
           "dialog": 2147892668,
           "find": 2147893096,
           "draw": 2147893304,
-          "packet_room": 2147893680
+          "packet_room": 2147893708
         },
         "scratch_vram_words": [
           832,
@@ -1291,37 +1295,37 @@
         "hooks": [
           {
             "site": 2147555584,
-            "entry": 2147898596,
+            "entry": 2147898912,
             "mode": "field_entry"
           },
           {
             "site": 2147554296,
-            "entry": 2147898628,
+            "entry": 2147898944,
             "mode": "world_entry"
           },
           {
             "site": 2147554344,
-            "entry": 2147898628,
+            "entry": 2147898944,
             "mode": "world_entry"
           },
           {
             "site": 2147567204,
-            "entry": 2147898724,
+            "entry": 2147899040,
             "mode": "battle_entry"
           },
           {
             "site": 2147633956,
-            "entry": 2147898660,
+            "entry": 2147898976,
             "mode": "menu_entry"
           },
           {
             "site": 2147634532,
-            "entry": 2147898692,
+            "entry": 2147899008,
             "mode": "name_entry"
           }
         ],
         "read_chain": 2147699340,
-        "resident_guard": 2147898292,
+        "resident_guard": 2147898608,
         "loads_during_render": false
       },
       "name_loader": {
@@ -1341,7 +1345,7 @@
         "header_count": 15,
         "header_stride": 84,
         "preview_pool_bytes": 20480,
-        "name_renderer": 2147896544,
+        "name_renderer": 2147896584,
         "save_file_layout_changed": false
       },
       "world_names": {
@@ -1349,9 +1353,9 @@
         "bss_bytes": 320596,
         "file_bytes": 66430,
         "compressed_bytes": 63736,
-        "resident_named_copy": 2147898768,
-        "resident_party_copy": 2147898756,
-        "sha256": "2763241f66d131c2e175045058ee7249f66d87aa560952738649d81b559a568e"
+        "resident_named_copy": 2147899084,
+        "resident_party_copy": 2147899072,
+        "sha256": "6292ed4a5ff6fb4e4679d08036efecd89490aa8cc657d47387f310713ec7d77e"
       },
       "resource": {
         "bank_lba": 317797,
@@ -1361,10 +1365,10 @@
         "small_bank_lba": 317807,
         "small_bank_sectors": 21,
         "track_sectors": 87,
-        "track_sha256": "dfc385c39754565c1b6cf191cc57bf4736a4f36d8db94c5dfe7c0b709563ae35",
+        "track_sha256": "1169dddc9dd0e7cc386c3e2c4a6053e626daf08ace77d6febcd06dc01edf20a1",
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
-      "kernel_sha256": "884360bae1ce1b2ce084fd9536e38a3bb7af816b1d67395b86f911aff1d2a5df",
+      "kernel_sha256": "e14bec0a7f71b8a39c44532e92d8dd94bba4c1f166aabff3cbaf985299044bee",
       "menu_catalog": [
         {
           "asset": "ROOT",
@@ -1709,7 +1713,7 @@
           2149580800
         ],
         "loader_hook": 2147619284,
-        "loader_entry": 2147896488,
+        "loader_entry": 2147896528,
         "menu_only_bank": true,
         "invalidate_menu_returns": [
           2147634476,
@@ -1972,13 +1976,13 @@
         "records": 2147891168,
         "tile72": 2147892352,
         "draw": 2147892424,
-        "lookup": 2147894240,
-        "collect": 2147894440,
-        "rebuild_blob": 2147895144,
-        "preload_cd": 2147895364,
+        "lookup": 2147894280,
+        "collect": 2147894480,
+        "rebuild_blob": 2147895184,
+        "preload_cd": 2147895404,
         "address": 2147890936,
-        "bytes": 8412,
-        "draw_bytes": 1816,
+        "bytes": 8728,
+        "draw_bytes": 1856,
         "small_mode": true,
         "record_bytes": 37,
         "record_width_offset": 36,
@@ -1988,8 +1992,8 @@
         "overflow_cache_bytes": 1924,
         "tile_x": 832,
         "tile_y": 388,
-        "preview_range": 2147895872,
-        "preview_place_range": 2147895888,
+        "preview_range": 2147895912,
+        "preview_place_range": 2147895928,
         "static_menu_ordinals": [
           1021,
           1105,
@@ -2039,50 +2043,52 @@
         "preload_stack_bytes": 6848,
         "tile_sha256": "d0140e8960dca24ae32476f150ae3d9296d0f284fee55fbb4b7e1e23c785534b",
         "small_ready": 2147890960,
-        "small_load_menu": 2147896076,
-        "small_invalidate": 2147896052,
-        "small_invalidate_return": 2147896056,
-        "small_loader_complete": 2147896488,
-        "small_draw": 2147896544,
+        "small_load_menu": 2147896116,
+        "small_invalidate": 2147896092,
+        "small_invalidate_return": 2147896096,
+        "small_loader_complete": 2147896528,
+        "small_draw": 2147896584,
         "small_code_bytes": 1648,
         "small_fallback_count": 84,
-        "native_limit_getter": 2147898192,
-        "native_limit_label": 2147898208,
-        "equipment_mixed": 2147898216,
-        "custom_button_draw": 2147898284,
-        "preload_guard": 2147898292,
-        "field_entry": 2147898596,
-        "world_entry": 2147898628,
-        "menu_entry": 2147898660,
-        "name_entry": 2147898692,
-        "battle_entry": 2147898724,
-        "world_named_copy": 2147898768,
-        "world_party_copy": 2147898756,
+        "native_limit_getter": 2147898232,
+        "native_limit_label": 2147898248,
+        "battle_title_measure": 2147898256,
+        "battle_title_draw": 2147898320,
+        "equipment_mixed": 2147898532,
+        "custom_button_draw": 2147898600,
+        "preload_guard": 2147898608,
+        "field_entry": 2147898912,
+        "world_entry": 2147898944,
+        "menu_entry": 2147898976,
+        "name_entry": 2147899008,
+        "battle_entry": 2147899040,
+        "world_named_copy": 2147899084,
+        "world_party_copy": 2147899072,
         "mode_bytes": 796,
-        "save_reset": 2147899088,
-        "save_header_loaded": 2147899128,
-        "save_slot_written": 2147899144,
-        "save_exit": 2147899300,
+        "save_reset": 2147899404,
+        "save_header_loaded": 2147899444,
+        "save_slot_written": 2147899460,
+        "save_exit": 2147899616,
         "kernel_member": 9,
-        "kernel_text_bytes": 23162,
+        "kernel_text_bytes": 23478,
         "kernel_text_capacity": 24044,
-        "kernel_encoded_bytes": 23417,
+        "kernel_encoded_bytes": 23583,
         "kernel_source_bytes": 20312,
         "kernel_capacity_bytes": 24576,
-        "kernel_file_bytes": 23417,
+        "kernel_file_bytes": 23583,
         "recompressed_members": [],
         "compacted_members": [],
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
       "renderer": {
-        "renderer_bytes": 1816,
+        "renderer_bytes": 1844,
         "entries": {
           "measure": 2147892424,
           "menu": 2147892492,
           "dialog": 2147892668,
           "find": 2147893096,
           "draw": 2147893304,
-          "packet_room": 2147893680
+          "packet_room": 2147893708
         },
         "scratch_vram_words": [
           832,
@@ -2100,37 +2106,37 @@
         "hooks": [
           {
             "site": 2147555584,
-            "entry": 2147898596,
+            "entry": 2147898912,
             "mode": "field_entry"
           },
           {
             "site": 2147554296,
-            "entry": 2147898628,
+            "entry": 2147898944,
             "mode": "world_entry"
           },
           {
             "site": 2147554344,
-            "entry": 2147898628,
+            "entry": 2147898944,
             "mode": "world_entry"
           },
           {
             "site": 2147567204,
-            "entry": 2147898724,
+            "entry": 2147899040,
             "mode": "battle_entry"
           },
           {
             "site": 2147633956,
-            "entry": 2147898660,
+            "entry": 2147898976,
             "mode": "menu_entry"
           },
           {
             "site": 2147634532,
-            "entry": 2147898692,
+            "entry": 2147899008,
             "mode": "name_entry"
           }
         ],
         "read_chain": 2147699340,
-        "resident_guard": 2147898292,
+        "resident_guard": 2147898608,
         "loads_during_render": false
       },
       "name_loader": {
@@ -2150,7 +2156,7 @@
         "header_count": 15,
         "header_stride": 84,
         "preview_pool_bytes": 20480,
-        "name_renderer": 2147896544,
+        "name_renderer": 2147896584,
         "save_file_layout_changed": false
       },
       "world_names": {
@@ -2158,9 +2164,9 @@
         "bss_bytes": 320596,
         "file_bytes": 66430,
         "compressed_bytes": 63736,
-        "resident_named_copy": 2147898768,
-        "resident_party_copy": 2147898756,
-        "sha256": "2763241f66d131c2e175045058ee7249f66d87aa560952738649d81b559a568e"
+        "resident_named_copy": 2147899084,
+        "resident_party_copy": 2147899072,
+        "sha256": "6292ed4a5ff6fb4e4679d08036efecd89490aa8cc657d47387f310713ec7d77e"
       },
       "resource": {
         "bank_lba": 317797,
@@ -2170,10 +2176,10 @@
         "small_bank_lba": 317807,
         "small_bank_sectors": 21,
         "track_sectors": 87,
-        "track_sha256": "dfc385c39754565c1b6cf191cc57bf4736a4f36d8db94c5dfe7c0b709563ae35",
+        "track_sha256": "1169dddc9dd0e7cc386c3e2c4a6053e626daf08ace77d6febcd06dc01edf20a1",
         "rare_repertoire_sha256": "6ee534d070d812670d6bd7a4b7f6145a01d7c3e39999ac0d8e4dc5461ba0ca8b"
       },
-      "kernel_sha256": "884360bae1ce1b2ce084fd9536e38a3bb7af816b1d67395b86f911aff1d2a5df",
+      "kernel_sha256": "e14bec0a7f71b8a39c44532e92d8dd94bba4c1f166aabff3cbaf985299044bee",
       "menu_catalog": [
         {
           "asset": "ROOT",

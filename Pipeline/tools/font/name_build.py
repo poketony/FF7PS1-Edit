@@ -248,7 +248,7 @@ def apply(project, number, disc, font, changes, font_source=None, *, cache=None,
     assets[battle_key], battle_commands = remember(
         cache, "전투 명령 출력", number, version, command_ui.patch_asset,
         "BATTLE.X", battle, runtime["small_draw"], runtime["native_limit_getter"])
-    assets[battle_key] = battle_title.apply(assets[battle_key])
+    assets[battle_key] = battle_title.apply(assets[battle_key], runtime)
     small_data = small_bank.raw_data
     track_version = cache_key(charset.records, menu, FONT_LBA, small_data) if cache else None
     resource, resource_report = remember(cache, "공유 글꼴 트랙", "Font BIN", track_version,

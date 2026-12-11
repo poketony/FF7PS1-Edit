@@ -18,6 +18,7 @@ from text.ff7tools.field import MapData, Section
 
 ASSET = re.compile(r"FIELD/[A-Z0-9_]+\.MIM")
 CLEAR = (0, 0, 0, 0)
+EDIT_LAYER_NOTE = "편집용 레이어 PNG입니다. 알파 128은 반투명 표시이며 PS1의 가산·감산 등 화면 합성은 재현하지 않습니다."
 
 
 class UnloadedTile(ValueError):
@@ -125,10 +126,10 @@ class Background:
         for _ in range(2):
             if end + 12 > len(raw):
                 break
-            length, x, _, width, height = unpack_from("<I4H", raw, end)
+            length, x, y, width, height = unpack_from("<I4H", raw, end)
             if not width or not height or length != 12 + width * height * 2 or end + length > len(raw):
                 raise ValueError("invalid MIM image block")
-            self.pages.append((end + 12, x // 64, width * 2, height))
+            self.pages.append((end + 12, x * 2, y, width * 2, height))
             end += length
         self.groups = defaultdict(list)
         self.unloaded_tiles = 0
@@ -146,26 +147,28 @@ class Background:
 
     def tile_storage(self, tile):
         depth = tile.depth
-        index = (tile.page >> 4) & 1
-        if depth == 3 or index >= len(self.pages) or (depth < 2 and tile.palette >= len(self.palettes)):
-            raise ValueError("tile has an invalid pixel format or missing MIM page")
-        start, first_page, pitch, height = self.pages[index]
-        left = ((tile.page & 15) - first_page) * 128
-        if depth == 0:
-            x0, x1 = tile.u // 2, (tile.u + tile.size - 1) // 2 + 1
-        else:
-            x0, x1 = tile.u * depth, (tile.u + tile.size) * depth
-        if tile.v >= height:
-            raise UnloadedTile("tile references VRAM outside the MIM block")
-        if left + x0 < 0 or left + x1 > pitch or tile.v + tile.size > height:
-            raise ValueError("tile only partially fits its MIM block")
-        return start + left, pitch
+        if depth == 3 or (depth < 2 and tile.palette >= len(self.palettes)):
+            raise ValueError("tile has an invalid pixel format or missing MIM palette")
+        page_x = (tile.page & 15) * 64 * 2  # GPU TPage X is in 16-bit words; offsets here are bytes.
+        y0 = ((tile.page >> 4) & 1) * 256 + tile.v
+        y1 = y0 + tile.size
+        bits = 4 << depth
+        x0 = page_x + tile.u * bits // 8
+        x1 = page_x + ((tile.u + tile.size) * bits + 7) // 8
+        # The second image is uploaded last; it owns overlapping pixels.
+        for start, block_x, block_y, pitch, height in reversed(self.pages):
+            right, bottom = block_x + pitch, block_y + height
+            if block_x <= x0 and x1 <= right and block_y <= y0 and y1 <= bottom:
+                return start + (y0 - block_y) * pitch + page_x - block_x, pitch
+            if x0 < right and block_x < x1 and y0 < bottom and block_y < y1:
+                raise ValueError("tile only partially fits its MIM block")
+        raise UnloadedTile("tile references VRAM outside the MIM blocks")
 
     def tile_pixels(self, tile):
         start, pitch = self.tile_storage(tile)
         depth = tile.depth
         for dy in range(tile.size):
-            row = start + (tile.v + dy) * pitch
+            row = start + dy * pitch
             for dx in range(tile.size):
                 u = tile.u + dx
                 if depth == 0:
@@ -188,6 +191,7 @@ class Background:
         return (raw[address] & mask) >> (4 if mask == 240 else 0)
 
     def render(self, group, raw, with_map=False):
+        """Render an editable texture layer; alpha 128 marks STP, not ABR compositing."""
         tiles = self.groups[group]
         left, top = min(t.x for t in tiles), min(t.y for t in tiles)
         right, bottom = max(t.x + t.size for t in tiles), max(t.y + t.size for t in tiles)
@@ -236,6 +240,14 @@ class Background:
                 raise ValueError("a background layer was entered twice")
             source, _, targets = self.render(group, self.raw, with_map=True)
             width, height = source.size
+            if "source_png" in item:
+                reference = (folder / item["source_png"]).resolve()
+                if not reference.is_relative_to(folder):
+                    raise ValueError("keep the reference PNG beside the manifest")
+                with Image.open(reference) as image:
+                    if (image.size != source.size
+                            or image.convert("RGBA").tobytes() != source.tobytes()):
+                        raise ValueError(f"{group}: 원본 레이어를 새 폴더에 다시 내보낸 뒤 편집을 적용하세요")
             regions = item["regions"]
             if not regions or any(not (0 <= x < x + w <= width and 0 <= y < y + h <= height)
                                   for x, y, w, h in regions):
@@ -317,7 +329,7 @@ def inspect(project, number, asset, output):
             (folder / "JP").mkdir()
             for group in jp_field.groups:
                 jp_field.render(group, jp_raw)[0].save(folder / "JP" / f"{group}.png")
-    report = {"layers": entries, "unloaded_tiles": field.unloaded_tiles}
+    report = {"layers": entries, "unloaded_tiles": field.unloaded_tiles, "note": EDIT_LAYER_NOTE}
     (folder / "layers.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     manifest["layers"] = []
     (folder / "edits.json").write_text(json.dumps([manifest], indent=2) + "\n", encoding="utf-8")

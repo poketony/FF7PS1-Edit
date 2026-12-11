@@ -300,7 +300,8 @@ def build(runtime):
     p.emit(0)
 
     # a0=x, a1=y, a2=CLUT row, a3=record; stack16=OT, stack20=semi flag.
-    # One packet uploads, draws, restores all 72 bytes and restores menu TPage.
+    # A battle caller may pass its reserved packet address in stack20 instead.
+    # One packet uploads, draws, restores all 72 bytes and restores the TPage.
     p.label("draw")
     frame = 56
     saved = (s0, s1, s2, s3, s4, ra)
@@ -310,12 +311,17 @@ def build(runtime):
     for target, source in ((s0, a0), (s1, a1), (s2, a2), (s3, a3)):
         p.reg(0x21, target, source)
     load(0x23, t3, sp, frame + 20)
+    if runtime["small_mode"]:
+        p.reg(0x2A, t0, t3, 0)
+        p.reg(0x21, s4, t3)
+        p.branch(t0, 0, "draw_reserved", equal=False)
     p.shift(2, a0, t3, 8)
     p.imm(9, a0, a0, PACKET_BYTES)
     p.reg(0x21, a1, 0)
     p.call("packet_room")
     p.branch(v0, 0, "draw_return")
     p.reg(0x21, s4, v0)
+    p.label("draw_reserved")
     p.address(t0, "packet")
     p.reg(0x21, t1, s4)
     p.imm(9, t2, 0, PACKET_BYTES // 4)
@@ -350,14 +356,19 @@ def build(runtime):
     p.imm(0x0D, t0, t0, (y % 256) << 8)
     p.imm(0x2B, t0, s4, 104)
     load(0x23, t0, sp, frame + 20)
+    if runtime["small_mode"]:
+        p.reg(0x2A, t3, t0, 0)
     p.imm(0x0C, t0, t0, 2)
     p.shift(0, t0, t0, 24)  # Semi-transparency belongs to the GP0 opcode byte.
     p.imm(0x0F, t1, 0, 0x6500)
     p.reg(0x25, t0, t0, t1)
     p.imm(0x2B, t0, s4, 96)
+    if runtime["small_mode"]:
+        p.branch(t3, 0, "draw_link", equal=False)
     p.constant(t0, POLY_PTR)
     p.imm(9, t1, s4, PACKET_BYTES)
     p.imm(0x2B, t1, t0, 0)
+    p.label("draw_link")
     load(0x23, a0, sp, frame + 16)
     p.reg(0x21, a1, s4)
     p.emit(jal(ADD_PRIM), 0)

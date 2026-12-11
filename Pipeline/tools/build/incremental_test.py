@@ -300,7 +300,7 @@ class TestBuild(TestCase):
                 st.enter_context(patch.object(module, name, side_effect=fn))
 
             substitute(name_build, "Disc", MenuDiscs)
-            substitute(battle_title, "apply", lambda raw: raw)
+            substitute(battle_title, "apply", lambda raw, _: raw)
             substitute(name_build, "install_shop_eot", lambda window: window)
             substitute(name_build, "menu_views", lambda p, **kwargs: views)
             substitute(name_build, "small_context", counted("small resource", ({"bank_lba": 9}, shared)))

@@ -23,6 +23,9 @@ FIELD_FILES = 0x30258
 FIELD_COUNT = 787
 MAP_HEADER_RAM = 0x80114FE4
 MAP_TEXTURE_RAM = 0x80128000
+MIM_UPLOAD_TAIL = 0x800A220C
+MIM_UPLOAD_SYNC = 0x800A22B4
+MIM_UPLOAD_SHA256 = "70590fdf6b3b6584d1e57a3995b8a715f28b390344801fc69a62aeae88652147"
 MAP_ID_RAM = 0x800996B0
 FIELD_LOOP_CALL = 0x800A1330
 FIELD_LOOP = 0x800A1668
@@ -244,6 +247,57 @@ def pack_overlay(raw, *, capacity=None):
     return stream
 
 
+def guard_mim_upload():
+    """Keep the optional texture block within the GPU's representable size."""
+    p = Program()
+    v0, v1, a0, a1, a2, a3, t0, t1, t2, t3 = range(2, 12)
+    at, sp = 1, 29
+
+    def read_dimensions(start):
+        p.imm(0x0F, t3, 0, 0x800D)
+        p.imm(0x25, v1, t3, start + 12)
+        p.imm(0x25, t0, t3, start + 14)
+
+    def upload(start):
+        p.imm(0x23, a0, t3, start)
+        p.imm(0x21, a3, t3, start + 8)
+        p.imm(0x21, v0, t3, start + 10)
+        p.imm(0x0D, a1, 0, 1)
+        p.reg(0x21, a2, 0)
+        p.imm(0x2B, v0, sp, 0x10)
+        p.imm(0x2B, v1, sp, 0x14)
+        p.emit(jal(0x800434F8))
+        p.imm(0x2B, t0, sp, 0x18)
+        p.imm(0x0F, at, 0, 0x800D)
+        p.imm(0x29, v0, at, start + 16)
+
+    read_dimensions(0x6F08)
+    upload(0x6F08)  # second block is the original mandatory texture
+    p.imm(0x23, v1, at, 0x6F3C)
+    p.emit(0)
+    p.branch(v1, 0, "sync")
+    p.emit(jal(DRAW_SYNC), 0x00002021)
+
+    read_dimensions(0x6F38)
+    # Width is stored doubled for native LoadTImage(mode=1). Reject zero,
+    # as the GPU interprets zero as full size, and values that would wrap.
+    # Combine width 1..2048 (doubled) and height 1..512 as an unsigned check.
+    p.imm(9, t1, v1, -1)
+    p.imm(9, t2, t0, -1)
+    p.shift(0, t2, t2, 2)
+    p.reg(0x25, t1, t1, t2)
+    p.imm(0x0B, t1, t1, 2048)
+    p.branch(t1, 0, "sync")
+    upload(0x6F38)
+
+    room = (MIM_UPLOAD_SYNC - MIM_UPLOAD_TAIL) // 4
+    if len(p.words) > room:
+        raise ValueError("MIM upload guard exceeds the original function range")
+    p.emit(*([0] * (room - len(p.words))))
+    p.label("sync")  # actual native DrawSync, including the no-third path
+    return p.binary(MIM_UPLOAD_TAIL)
+
+
 def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
     if sha256(source).hexdigest() != OVERLAY_SHA256:
         raise ValueError("the field overlay is not the verified Japanese International revision")
@@ -252,6 +306,11 @@ def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
     offset = FIELD_LOOP_CALL - OVERLAY_RAM
     if len(raw) != size or unpack_from("<II", raw, offset) != (jal(FIELD_LOOP), 0):
         raise ValueError("the field loop call changed")
+    start = MIM_UPLOAD_TAIL - OVERLAY_RAM
+    end = MIM_UPLOAD_SYNC - OVERLAY_RAM
+    if sha256(raw[start:end]).hexdigest() != MIM_UPLOAD_SHA256:
+        raise ValueError("the verified native MIM upload path changed")
+    raw[start:end] = guard_mim_upload()
     registry = {}
     for (lba, file_size), (trailer, revised_size) in maps.items():
         entry = pack("<II", lba, file_size)

@@ -1,5 +1,5 @@
 
-"""Make independent two-track BIN/CUE discs from the published PPF release."""
+"""Make independent single-track BIN/CUE discs from the published PPF release."""
 from hashlib import file_digest, sha256
 from pathlib import Path
 from shutil import disk_usage
@@ -11,22 +11,25 @@ from common.disc import DATA_SECTOR, RAW_SECTOR, Disc, PatchedDisc, form1_sector
 from font.name_build import FONT_FILE, FONT_LBA
 
 
-def cue_time(frames):
-    seconds, frames = divmod(frames, 75)
-    minutes, seconds = divmod(seconds, 60)
-    return f"{minutes:02}:{seconds:02}:{frames:02}"
+def merged_cue(filename):
+    return f'FILE "{filename}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n'
 
 
-def merged_cue(source, filename):
-    # Keep the virtual pregap from the working release. A single-file CUE needs
-    # an explicit zero pregap for Disc 1 to prevent an implicit 150-sector gap.
-    frames, remainder = divmod(source.stat().st_size, RAW_SECTOR)
-    if remainder or not 0 < frames <= FONT_LBA:
-        raise ValueError(f"{source.name}: 원본 섹터 개수와 글꼴 트랙 위치가 맞지 않습니다.")
-    return "\n".join([f'FILE "{filename}" BINARY', "  TRACK 01 MODE2/2352",
-                      "    INDEX 01 00:00:00", "  TRACK 02 MODE2/2352",
-                      f"    PREGAP {cue_time(FONT_LBA - frames)}",
-                      f"    INDEX 01 {cue_time(frames)}", ""])
+def padding(start):
+    # Mode 2 Form 1 excludes the MSF address from EDC and zeroes it for ECC.
+    # Only the three BCD address bytes differ between these blank sectors.
+    blank = form1_sector(0, bytes(DATA_SECTOR))
+    bcd = bytes((i // 10 << 4) | i % 10 for i in range(100))
+    block = bytearray()
+    for lba in range(start, FONT_LBA):
+        seconds, frame = divmod(lba + 150, 75)
+        minute, second = divmod(seconds, 60)
+        block.extend(blank[:12] + bytes((bcd[minute], bcd[second], bcd[frame])) + blank[15:])
+        if len(block) == 1024 * RAW_SECTOR:
+            yield bytes(block)
+            block.clear()
+    if block:
+        yield bytes(block)
 
 
 def verify_font_track(track):
@@ -52,6 +55,9 @@ def copy_span(source, write, remaining):
 def write_disc(source, overlay, track, target, number):
     digest = sha256()
     source_size = source.stat().st_size
+    frames, remainder = divmod(source_size, RAW_SECTOR)
+    if remainder or not 0 < frames <= FONT_LBA:
+        raise ValueError(f"{source.name}: 원본 섹터 수와 글꼴 위치가 맞지 않습니다.")
     with open_base(source, number) as stream, target.open("xb") as image:
         disc = PatchedDisc(stream, overlay)
 
@@ -59,16 +65,27 @@ def write_disc(source, overlay, track, target, number):
             image.write(data)
             digest.update(data)
 
+        if 0 in disc.changes:
+            raise ValueError("PPF가 시스템 영역의 첫 섹터를 변경합니다.")
         stream.seek(0)
+        if number == 1:
+            # The hash-verified Korean Disc 1 has a corrupt first sector.
+            # All three Japanese originals use this identical system sector.
+            write(form1_sector(0, (b"0" * 63 + b"\n") * 32))
+            stream.seek(RAW_SECTOR)
         for lba in sorted(disc.changes):
             copy_span(stream, write, lba * RAW_SECTOR - stream.tell())
             write(disc.sector(lba))
             # Relocated sectors can come from memory without advancing the input.
             stream.seek((lba + 1) * RAW_SECTOR)
         copy_span(stream, write, source_size - stream.tell())
+        for block in padding(frames):
+            write(block)
+        if image.tell() != FONT_LBA * RAW_SECTOR:
+            raise ValueError("공유 글꼴 시작 주소가 로더와 다릅니다.")
         write(track)
     with target.open("rb") as image:
-        if target.stat().st_size != source_size + len(track) or file_digest(image, "sha256").digest() != digest.digest():
+        if target.stat().st_size != FONT_LBA * RAW_SECTOR + len(track) or file_digest(image, "sha256").digest() != digest.digest():
             raise ValueError(f"{target.name}: 저장한 디스크 이미지가 합성 결과와 다릅니다.")
         stage.opening.verify_output(Disc(image).file("FIELD", stage.opening.NAME)[1])
 
@@ -95,13 +112,13 @@ def export(project):
         for number, (source, overlay) in enumerate(zip(sources, overlays, strict=True), 1):
             prepared[number] = source, overlay[len(stage.PPF_HEADER):]
         stage.verify(prepared, release, ppf=True)
-        needed = sum(source.stat().st_size + len(track) for source in sources)
+        needed = len(sources) * (FONT_LBA * RAW_SECTOR + len(track))
         if disk_usage(release).free < needed:
             raise ValueError(f"최종 디스크를 만들려면 {needed / 1_000_000_000:.2f}GB의 여유 공간이 필요합니다.")
 
         def populate(staging):
             for number, (source, overlay, image, cue) in enumerate(zip(sources, overlays, images, cues, strict=True), 1):
-                text = merged_cue(source, image)
+                text = merged_cue(image)
                 write_disc(source, overlay, track, staging / image, number)
                 (staging / cue).write_text(text, encoding="ascii", newline="\n")
                 print(f"Disc {number}: BIN/CUE 저장 및 이미지 검증 완료", flush=True)

@@ -133,7 +133,9 @@ class Background:
             end += length
         self.groups = defaultdict(list)
         self.unloaded_tiles = 0
-        for tile in sorted(tiles, key=lambda tile: (tile.layer, -tile.z)):
+        # addPrim prepends each sprite to its ordering-table depth bucket.
+        # Keep the depth order, but draw later records first within a bucket.
+        for tile in sorted(reversed(tuple(tiles)), key=lambda tile: (tile.layer, -tile.z)):
             group = f"layer-{tile.layer}-param-{tile.flags & 127:03d}-state-{tile.state:03d}"
             try:
                 self.tile_storage(tile)

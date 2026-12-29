@@ -1,6 +1,6 @@
 from struct import pack, pack_into
 
-from font.psx_test import Program
+from common.psx import LARGE_DRAW as DRAW_STRING, Program, jal, jump
 
 
 MENU_RAM = 0x801D0000
@@ -9,7 +9,6 @@ DELETE = 0x801D06F8
 CURSOR = 0x801D1034
 DRAW_NAME = 0x801D10A4
 AFTER_NAME = 0x801D10E8
-DRAW_STRING = 0x80026EF0
 
 
 def install_name_menu_rendering(raw):
@@ -54,12 +53,12 @@ def install_name_menu_rendering(raw):
     draw.constant(6, NAME_BUFFER)
     draw.imm(0x0D, 4, 0, 100)
     draw.imm(0x0D, 5, 0, 52)
-    draw.emit(0x0C000000 | ((DRAW_STRING >> 2) & 0x03FFFFFF))
+    draw.emit(jal(DRAW_STRING))
     draw.imm(0x0D, 7, 0, 7)
-    draw.emit(0x08000000 | ((AFTER_NAME >> 2) & 0x03FFFFFF), 0)
+    draw.emit(jump(AFTER_NAME), 0)
     delete_helper = DRAW_NAME + len(draw.words) * 4
     draw.reg(0x21, 15, 31)
-    draw.emit(0x0C000000 | ((scan_address >> 2) & 0x03FFFFFF), 0)
+    draw.emit(jal(scan_address), 0)
     draw.imm(0x0D, char, 0, 0xFF)
     draw.reg(0x21, current, cursor, 3)
     draw.imm(0x28, char, current, 0)
@@ -71,11 +70,11 @@ def install_name_menu_rendering(raw):
 
     data = bytearray(raw)
     at = DELETE - MENU_RAM
-    data[at:at + 8 + len(scan_code)] = pack("<II", 0x08000000 | ((delete_helper >> 2) & 0x03FFFFFF), 0) + scan_code
+    data[at:at + 8 + len(scan_code)] = pack("<II", jump(delete_helper), 0) + scan_code
     at = DRAW_NAME - MENU_RAM
     data[at:at + len(draw_code)] = draw_code
     # At the start of the underline loop, convert the byte cursor to a glyph cursor.
-    pack_into("<I", data, CURSOR - MENU_RAM, 0x0C000000 | ((scan_address >> 2) & 0x03FFFFFF))
+    pack_into("<I", data, CURSOR - MENU_RAM, jal(scan_address))
     pack_into("<III", data, 0x1044, 0x0040A021, 0x00009021, 0x02801021)
     pack_into("<I", data, 0x109C, 0x1440FFEB)  # Loop to the cached glyph cursor at 0x104C.
     return bytes(data)

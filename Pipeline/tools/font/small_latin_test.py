@@ -5,7 +5,7 @@ from pathlib import Path
 from struct import pack, unpack_from
 
 from common.disc import Disc, PatchedDisc, image_path
-from font import small_latin as font
+from font import name_runtime, small_latin as font
 from text.kernel import TABLES, archive, strings
 
 
@@ -85,13 +85,17 @@ def verify(project):
                     continue
                 data = disc.file("MENU", name)[1]
                 if name == "NAMEMENU.MNU":
-                    # Portrait pixels may contain F1 F1. The released menu's
-                    # seven sidebar labels now use the large renderer. Its
-                    # remaining small page indicator is in the Track2 extension.
-                    calls = [at for at in range(0, len(data) - 3, 4)
-                             if unpack_from("<I", data, at)[0] == 0x0C009CC0]
-                    assert calls == []
-                    assert unpack_from("<I", data, 0xFF0)[0] == 0x0C009BBC
+                    # Portrait pixels may contain F1 F1. The sidebar now uses
+                    # the resident 8px renderer shared with the item menu.
+                    call = unpack_from("<I", data, 0xFF0)[0]
+                    assert call >> 26 == 3
+                    assert call == unpack_from("<I", disc.file("MENU", "ITEMMENU.MNU")[1], 0x1398)[0]
+                    offset = (0x80000000 | (call & 0x03FFFFFF) << 2) - name_runtime.KERNEL_RAM
+                    code = commands[name_runtime.KERNEL_MEMBER].data
+                    assert 0 <= offset < len(code)
+                    assert unpack_from("<3I", code, offset) == (0x27BDFFC0, 0xAFB00010, 0xAFB10014)
+                    assert all(unpack_from("<I", data, at)[0] != 0x0C009CC0
+                               for at in range(0, len(data) - 3, 4))
                     assert font.J_ESCAPE not in data[0x8EAC:0x8ECC]
                 else:
                     assert font.J_ESCAPE not in data

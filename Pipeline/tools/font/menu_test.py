@@ -2,6 +2,7 @@ import json
 from hashlib import sha256
 from struct import pack, pack_into, unpack, unpack_from
 
+from common.psx import ADD_PRIM, POLY_PTR, Program, emit_merge_tile, jal
 from build import stage as build_stage
 from common.disc import (
     DATA_SECTOR, RAW_SECTOR, Disc, form1_sector, image_path, open_base, ppf_records, write_image,
@@ -11,7 +12,6 @@ from font.disc_bank import (
     GLYPH_BYTES, GLYPHS_PER_SECTOR, JP_LZS_ADDRESS, JP_LZS_BYTES, JP_LZS_SHA256, RECORD_BYTES, read_bank,
 )
 from font.psx_pages import read_glyph_source
-from font.psx_test import Program, emit_merge_tile
 
 
 # See ff7-decomp's LoadMenuOvl, title.c and SysMenuDraw8widthFont.
@@ -22,17 +22,11 @@ OVERLAY_LOAD_BYTES = 0x1C000
 OVERLAY_SHA256 = "fa27f13d7e30aa7a28a45d76d0cbc01233b0a29834c08ea498a9c6ff04734e11"
 HOOK_OFFSET = 0x444C
 DRAW_8PX = 0x80027300
-ADD_PRIM = 0x800465CC
-POLY_PTR = 0x80062DA4
 OT_GP_OFFSET = 0x2C0
 FIRST_X, Y = 16, 24
 CD_LOAD_FILE = 0x80033EB0
 CD_LOAD_BYTES = 0x84
 CD_LOAD_SHA256 = "6e25f4664e6ec08f5eaeb2fb40252a4ffd074c706589f4300ad9f17411d328d6"
-
-
-def jal(address):
-    return 0x0C000000 | ((address >> 2) & 0x03FFFFFF)
 
 
 def commands(tile, glyph_count):

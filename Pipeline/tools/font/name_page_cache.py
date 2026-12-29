@@ -1,9 +1,8 @@
 """Temporary native FE aliases for the name keyboard; restored before exit."""
 
+from common.psx import Program, emit_merge_tile, jal
 from font import name_keyboard_ext as layout
 from font.name_runtime import GLYPH_COUNT, PARTY_NAME_BYTES
-from font.menu_test import jal
-from font.psx_test import Program, emit_merge_tile
 
 
 CACHE_VALID = layout.STATE + 0x10

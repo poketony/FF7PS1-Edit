@@ -590,10 +590,10 @@ def name_candidates(references):
     return index
 
 
-def export(project, output, tables, font, references=review.REFERENCE):
+def export(project, output, tables, font, references=None):
     if output.exists():
         raise ValueError(f"choose a new output folder: {output}")
-    modern = name_candidates(references)
+    modern = name_candidates(references or project / review.REFERENCE)
     variants = {}
     for number in (1, 2, 3):
         path = image_path(project / "OriginalROM", number)

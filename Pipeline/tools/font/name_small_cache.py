@@ -1,8 +1,7 @@
 """Sixteen NAME-only 8px tiles; exact backup/restore, no disc access."""
 from struct import pack
 
-from font.psx_test import Program
-from font.menu_test import ADD_PRIM, POLY_PTR, jal
+from common.psx import ADD_PRIM, POLY_PTR, Program, jal
 
 ADDRESS = 0x801DDB40
 LIMIT = 0x801DE000

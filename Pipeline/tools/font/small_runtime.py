@@ -8,7 +8,7 @@ from hashlib import sha256
 import gzip
 from struct import pack, pack_into, unpack_from
 
-from font.psx_test import Program
+from common.psx import Program, jal, jump
 from font.small_resource import HEADER_WORDS
 
 BANK_BASE = 0x801EC000
@@ -36,10 +36,6 @@ MENU_RETURNS = ((0x80024D2C, 0x8FB00738, 0x27BD0750),
                 (0x80024E70, 0x8FBF0010, 0x27BD0018))
 
 
-def _jal(address):
-    return 0x0C000000 | (address >> 2 & 0x03FFFFFF)
-
-
 def runtime_code(address, ready_address, bank_lba):
     """Return resident code/entries; never read a disc from a draw/lookup path."""
     if (address & 3 or ready_address & 3 or bank_lba <= 0 or
@@ -55,7 +51,7 @@ def runtime_code(address, ready_address, bank_lba):
         p.emit(0)
 
     def call(target):
-        p.emit(_jal(target), 0)
+        p.emit(jal(target), 0)
 
     p.label("small_invalidate")
     p.reg(0x21, v0, 0)
@@ -166,8 +162,8 @@ def patch_executable(executable, entries):
     if unpack_from("<I", result, heap_at)[0] not in (OLD_RESERVE, NEW_RESERVE):
         raise ValueError("native CRT stack/heap reserve changed")
     call_at = offset(LOADER_CHAIN_CALL)
-    old = pack("<II", _jal(READ_CHAIN), 0)
-    new = pack("<II", _jal(entries["small_loader_complete"]), 0)
+    old = pack("<II", jal(READ_CHAIN), 0)
+    new = pack("<II", jal(entries["small_loader_complete"]), 0)
     if result[call_at:call_at + 8] not in (old, new):
         raise ValueError("native MNU loader ReadChain call changed")
     recovered = bytearray(result[offset(LOADER_START):offset(LOADER_END)])
@@ -180,7 +176,7 @@ def patch_executable(executable, entries):
     for address, restored, frame in MENU_RETURNS:
         at = offset(address)
         original = pack("<II", 0x03E00008, 0)
-        replacement = pack("<II", 0x08000000 | (entries["small_invalidate_return"] >> 2 & 0x03FFFFFF), 0)
+        replacement = pack("<II", jump(entries["small_invalidate_return"]), 0)
         if (result[at - 8:at] != pack("<II", restored, frame) or
                 result[at:at + 8] not in (original, replacement)):
             raise ValueError(f"native menu return at {address:#x} changed")
@@ -290,7 +286,7 @@ def patch_money_layout(executable):
         pack_into("<I", result, at, new)
     # Number count/formatter, original x positions, and original window bounds.
     anchors = ((0x8002449C, 0x2684000B), (0x800244AC, 0x3407000A),
-               (0x800244B0, _jal(0x80028DAC)), (0x800244B8, 0x26840005),
+               (0x800244B0, jal(0x80028DAC)), (0x800244B8, 0x26840005),
                (0x800244F8, 0x02802821), (0x800244FC, 0x340600A4),
                (0x80024500, 0x34070056), (0x80024504, 0x34020024))
     for address, expected in anchors:

@@ -11,10 +11,6 @@ from common.disc import DATA_SECTOR, RAW_SECTOR, Disc, PatchedDisc, form1_sector
 from font.name_build import FONT_FILE, FONT_LBA
 
 
-def merged_cue(filename):
-    return f'FILE "{filename}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n'
-
-
 def padding(start):
     # Mode 2 Form 1 excludes the MSF address from EDC and zeroes it for ECC.
     # Only the three BCD address bytes differ between these blank sectors.
@@ -118,7 +114,7 @@ def export(project):
 
         def populate(staging):
             for number, (source, overlay, image, cue) in enumerate(zip(sources, overlays, images, cues, strict=True), 1):
-                text = merged_cue(image)
+                text = stage.disc_cue(image)
                 write_disc(source, overlay, track, staging / image, number)
                 (staging / cue).write_text(text, encoding="ascii", newline="\n")
                 print(f"Disc {number}: BIN/CUE 저장 및 이미지 검증 완료", flush=True)

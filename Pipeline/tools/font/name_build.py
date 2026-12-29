@@ -152,7 +152,7 @@ def apply(project, number, disc, font, changes, font_source=None, *, cache=None,
         patched, table = name_mode.patch_name_table(patched, FONT_LBA, name_keyboard_ext.LOAD_SIZE)
         return patched, money, loader, mode, table
 
-    version = cache_key(executable, runtime) if cache else None
+    version = cache_key(executable, runtime, FONT_LBA, name_keyboard_ext.LOAD_SIZE) if cache else None
     patched, money_layout, small_loader_report, mode_report, table_report = remember(
         cache, "ROOT 이름 연결", number, version, install_executable)
     assets[executable_key] = patched

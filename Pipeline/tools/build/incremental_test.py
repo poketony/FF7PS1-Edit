@@ -126,7 +126,7 @@ class TestBuild(TestCase):
                                             ("INIT", "WINDOW.BIN", png.read_bytes() if png.is_file() else bytes(8))))
         stub(psx_pages, "read_glyph_source", count("font source parser", fake_font))
 
-        def plans(path):
+        def plans(path, *, windows=None):
             # B has an independent Disc 2 variant. A is only on Disc 1.
             number = 1 if path.name.startswith("A.") else 2
             asset = path.name.removesuffix(".toml")
@@ -179,6 +179,90 @@ class TestBuild(TestCase):
     def release(self):
         return {p.name: p.read_bytes() for p in self.output.iterdir() if p.is_file()}
 
+    def test_keyboard_helpers_invalidate_the_keyboard_and_parent_only(self):
+        def keys():
+            with cache.BuildCache(self.project) as store:
+                return {name: store.tool(name) for name in cache.TOOL_FILES}
+
+        before = keys()
+        for helper in ("name_page_cache.py", "name_small_cache.py"):
+            put(self.pipeline / "tools/font" / helper, b"updated")
+            after = keys()
+            self.assertEqual({name for name in before if before[name] != after[name]},
+                             {"이름 키보드", "이름·메뉴 런타임"})
+            before = after
+
+    def test_missing_field_is_not_silently_dropped(self):
+        put(self.pipeline / "tools/text/metadata/FIELD/MISSING.DAT.json", b"{}")
+        with self.assertRaisesRegex(ValueError, "MISSING.DAT"):
+            current.inputs(self.project)
+
+    def test_window_notes_keep_edits_saved_while_writing_the_temporary_file(self):
+        from text import field_notes, workspace
+
+        path = self.editor / "FIELD/A.DAT.toml"
+        put(path, '[001]\n"일본어" = "原"\n"번역문" = "이전"\n'.encode())
+        meta = workspace.metadata_path(path)
+        put(meta, b'{"rows":{"001":{"seed":{"string_id":1,"discs":[1]}}}}')
+        saved = path.read_bytes().replace("이전".encode(), "수정".encode())
+        temporary = workspace.NamedTemporaryFile
+
+        def concurrent_save(*args, **kwargs):
+            put(path, saved)
+            return temporary(*args, **kwargs)
+
+        sizes = {(1, path.stem): {1: (((100, 25),), (92, 25))}}
+        with cache.BuildCache(self.project) as store, patch.object(workspace, "NamedTemporaryFile", concurrent_save):
+            store.files([path, meta])
+            with self.assertRaisesRegex(ValueError, "편집 파일"):
+                field_notes.refresh_build_sizes({path: {"001": (1, [1], False)}}, sizes, store)
+            self.assertEqual(path.read_bytes(), saved)
+            self.assertFalse(store.stable())
+
+    def test_window_notes_reuse_compiled_coordinates(self):
+        from text import workspace, field_notes
+
+        path = self.editor / "FIELD/A.DAT.toml"
+        put(path, '[001]\n"일본어" = "原"\n"번역문" = "원고"\n"창 크기" = [120, 41]\n'.encode())
+        meta = workspace.metadata_path(path)
+        import json
+        row = {"japanese": "原", "baseline": "원고", "seed": {"discs": [1], "string_id": 1}}
+        put(meta, json.dumps({"version": 1, "kind": "field", "rows": {"001": row}}).encode())
+        with cache.BuildCache(self.project) as store:
+            store.files([path, meta])
+            windows = {path: {}}
+            workspace.read_manifest(path, windows=windows[path])
+            self.assertEqual(windows[path], {"001": (1, [1], True)})
+            sizes = {(1, path.stem): {1: (((120, 41),), (92, 25))}}
+            with patch.object(workspace, "parse_view", side_effect=AssertionError):
+                self.assertEqual(field_notes.refresh_build_sizes(windows, sizes, store), 1)
+            self.assertEqual(workspace.read_view(path)["001"]["창 크기"], [120, 41])
+            self.assertNotIn("직접 지정", path.read_text("utf8"))
+
+    def test_window_notes_follow_sizes_and_preserve_edits(self):
+        from text import field_notes, workspace
+
+        path = self.editor / "FIELD/A.DAT.toml"
+        put(path, '[001]\n"일본어" = "原"\n"번역문" = "내 원고"\n'.encode())
+        meta = workspace.metadata_path(path)
+        put(meta, b'{"rows":{"001":{"seed":{"string_id":1,"discs":[1]}}}}')
+        sizes = {(1, path.stem): {1: (((100, 25),), (92, 25))}}
+        with cache.BuildCache(self.project) as store:
+            store.files([path, meta])
+            def refresh():
+                return field_notes.refresh_build_sizes({path: {"001": (1, [1], False)}}, sizes, store)
+            self.assertEqual(refresh(), 1)
+            self.assertEqual(refresh(), 0)
+            with patch.object(workspace, "parse_view", side_effect=AssertionError):
+                self.assertEqual(refresh(), 0)
+            sizes[1, path.stem][1] = (((103, 25),), (96, 25))
+            self.assertEqual(refresh(), 1)
+            self.assertIn("103×25", path.read_text("utf8"))
+            self.assertEqual(workspace.read_view(path)["001"]["번역문"], "내 원고")
+            put(path, b"edited while building")
+            self.assertEqual(refresh(), 0)
+            self.assertEqual(path.read_bytes(), b"edited while building")
+
     def test_changed_assets_and_dependencies(self):
         # A legacy-format cache must be discarded even if it has an assets table.
         with closing(sqlite3.connect(self.pipeline / cache.NAME)) as conn, conn:
@@ -207,7 +291,8 @@ class TestBuild(TestCase):
             self.assertEqual(self.c[name], 0, name)
         log = self.log.read_text(encoding="utf-8")
         self.assertIn("FIELD/A.DAT.toml", log.replace("\\", "/"))
-        self.assertIn("재사용 | FIELD 대사 (2, 'B.DAT')", log)
+        self.assertIn("FIELD 대사: 새로 처리 1, 재사용 1", log)
+        self.assertNotIn("재사용 |", log)
         self.assertNotIn("전체 모드", log)
 
         self.c.clear()
@@ -243,7 +328,7 @@ class TestBuild(TestCase):
         self.assertEqual(self.c, {"encoded DAT": 1, "base DAT read": 1, "reference DAT read": 1,
                                   "native field codec": 1})
         log = self.log.read_text(encoding="utf-8")
-        self.assertIn("재사용 | FIELD 대사 (1, 'A.DAT')", log)
+        self.assertIn("FIELD 대사: 새로 처리 1, 재사용 1", log)
         self.assertIn("생성 완료 | FIELD 대사 (2, 'B.DAT')", log)
         self.assertEqual(self.release(), before)
 
@@ -355,7 +440,7 @@ class TestBuild(TestCase):
                 self.assertEqual(self.c, {"menu encoded": 1})
 
     def test_identical_fields_reuse_only_in_the_same_full_build(self):
-        def same_plan(path):
+        def same_plan(path, *, windows=None):
             if not path.name.startswith("A."):
                 return {}
             return {number: {"A.DAT": {0: b"same"}} for number in (1, 2, 3)}
@@ -418,7 +503,6 @@ class TestBuild(TestCase):
         original_align = build_align_field
         with ExitStack() as mocks:
             read = mocks.enter_context(patch.object(line_layout.review, "read_field", side_effect=(layout, checked)))
-            mocks.enter_context(patch.object(field_runtime, "read_field_glyphs", return_value={}))
             mocks.enter_context(patch.object(line_layout, "align_strings", return_value=(revised, 1)))
             mocks.enter_context(patch.object(lzss, "patch_literals_and_references", return_value=None))
             mocks.enter_context(patch.object(lzss, "compress", return_value=b"x" * 90))
@@ -445,7 +529,7 @@ class TestBuild(TestCase):
         self.build()
         self.assertEqual(self.c["scene"], 2)
         self.assertEqual(self.c["original revision verification"], 0)
-        self.assertIn("재사용 | SCENE 1", self.log.read_text(encoding="utf-8"))
+        self.assertIn("SCENE: 새로 처리 2, 재사용 1", self.log.read_text(encoding="utf-8"))
         self.assertNotEqual(self.release(), old)
 
     def test_staged_validation_and_replacement_rollback(self):

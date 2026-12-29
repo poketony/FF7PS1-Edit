@@ -6,8 +6,8 @@ from struct import pack, unpack_from
 
 from PIL import Image
 
+from common.psx import Program, SMALL_DRAW as SINGLE_END, SMALL_GLYPH as SINGLE_LETTER, jal
 from common.disc import Disc, PatchedDisc, image_path
-from font.psx_test import Program
 from font.stage import replace_window_sections, window_sections
 
 
@@ -18,8 +18,6 @@ ATLAS_SIZE = 128
 J_TILE = 0x2D
 J_ESCAPE = b"\xF1\xF1"
 J_SENTINEL = 0x1F1
-SINGLE_LETTER = 0x80027038
-SINGLE_END = 0x80027300
 STRING_DRAW = SINGLE_END
 STRING_END = 0x800273B4
 DISPATCH = 0x80027128
@@ -139,7 +137,7 @@ def string_program():
     code.imm(0x09, pointer, pointer, 1)
     code.reg(0x21, 4, x)
     code.reg(0x21, 5, y_color)
-    code.emit(0x0C000000 | (SINGLE_LETTER >> 2 & 0x03FFFFFF))
+    code.emit(jal(SINGLE_LETTER))
     code.shift(2, 7, y_color, 16)
     code.imm(0x09, count, count, 1)
     code.branch(0, 0, "next")

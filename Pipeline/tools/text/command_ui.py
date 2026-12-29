@@ -4,6 +4,7 @@ from hashlib import sha256
 from pathlib import Path
 from struct import pack_into, unpack_from
 
+from common.psx import SMALL_DRAW, jal
 from common.disc import Disc, image_path
 from text import kernel
 from font.small_font_codebook import decode_small
@@ -122,15 +123,15 @@ def patch_asset(asset, data, small_draw, native_limit_getter=None):
         at = LIMIT_GETTER_CALL - base
         if unpack_from("<II", raw, at - 8) != (0x34040005, 0x34050014) or unpack_from("<I", raw, at + 4)[0] != 0x34060008:
             raise ValueError("the special command20 getter arguments changed")
-        calls = [(at - base, 0x80027300, small_draw) for at in BATTLE_DRAW_CALLS]
+        calls = [(at - base, SMALL_DRAW, small_draw) for at in BATTLE_DRAW_CALLS]
         calls.append((LIMIT_GETTER_CALL - base, 0x80015224, native_limit_getter))
     else:
         raw, base = data, 0x801D0000
-        calls = [(at, 0x80027300, small_draw) for at in MENU_DRAW_CALLS[key]]
+        calls = [(at, SMALL_DRAW, small_draw) for at in MENU_DRAW_CALLS[key]]
     result = bytearray(raw)
     changed = []
     for at, original, target in calls:
-        old, new = (0x0C000000 | (address >> 2 & 0x03FFFFFF) for address in (original, target))
+        old, new = jal(original), jal(target)
         current = unpack_from("<I", result, at)[0]
         if current not in (old, new):
             raise ValueError(f"{key}: command consumer changed at {base + at:08X}")
@@ -149,7 +150,7 @@ def patch_asset(asset, data, small_draw, native_limit_getter=None):
     else:
         output = bytes(result)
     return output, {"asset": key, "changed_calls": changed,
-                    "current_small_command_calls": [base + at for at, old, _ in calls if old == 0x80027300],
+                    "current_small_command_calls": [base + at for at, old, _ in calls if old == SMALL_DRAW],
                     "special_native_limit_getter": LIMIT_GETTER_CALL if compressed else None,
                     "rainbow_loop_unchanged": compressed, "file_size_preserved": len(output) == len(data),
                     "original_large_command_consumers_preserved": True}

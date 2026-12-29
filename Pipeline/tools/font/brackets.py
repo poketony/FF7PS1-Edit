@@ -1,6 +1,6 @@
 from struct import unpack_from
 
-from font.stage import NATIVE_BANKS, native_fonts, replace_window_sections, window_sections
+from font.stage import NATIVE_BANKS, glyph_advance, native_fonts, replace_window_sections, window_sections
 
 
 CELL = 12
@@ -41,6 +41,11 @@ def align_opening(left, right, advance):
         if pixel:
             result[at + shift] = pixel
     return bytes(result)
+
+
+def packed_symbol(pixels, metric):
+    levels = shifted(bytes(value // 85 for value in pixels), metric >> 5)
+    return pack_tile(levels), glyph_advance(metric)
 
 
 def field_opening_tile(font):
@@ -138,7 +143,7 @@ def repair_font(font, japanese_window):
             metrics.append(0x46 if char == "「" else 8 if char == "『" else jp_widths[slot])
         tiles[0] = align_opening(tiles[0], tiles[1], (metrics[0] & 31) - (metrics[1] >> 5))
         for char, values, metric in zip(pair, tiles, metrics, strict=True):
-            restored[char] = shifted(values, metric >> 5), (metric & 31) + (metric >> 5)
+            restored[char] = shifted(values, metric >> 5), glyph_advance(metric)
 
     # The grayscale fallback lost most of 〉. Reflect the intact primary stroke,
     # then generate the shadow on the same lower/right side for both glyphs.

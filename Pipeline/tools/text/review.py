@@ -15,7 +15,7 @@ from font.stage import native_fonts
 from text.ff7tools import ff7text, field
 
 
-REFERENCE = Path(__file__).resolve().parents[2] / "원본자료" / "리메이크-리버스"
+REFERENCE = Path("codex-lab/원본자료/리메이크-리버스")
 CONTROL = re.compile(r"(?<!\\)\{[^{}]*\}")
 LATIN = re.compile(r"[A-Za-z]+(?:[ ._'/-]+[A-Za-z0-9]+)*")
 JAPANESE = re.compile(r"[\u3041-\u309f\u30a0-\u30ff\u3400-\u9fff]")
@@ -336,7 +336,7 @@ def review_lines(asset, discs, jp_file, ko_file, equal, modern, include_runs=Fal
         yield row
 
 
-def export(project, output, only, references=REFERENCE, for_build=False, revision=None):
+def export(project, output, only, references=None, for_build=False, revision=None):
     if output.exists():
         raise ValueError(f"choose a new output folder: {output}")
     if revision is not None and for_build:
@@ -355,6 +355,7 @@ def export(project, output, only, references=REFERENCE, for_build=False, revisio
         from build.stage import prepared_dialogue
         from text import review_page
 
+    references = references or project / REFERENCE
     modern = load_references(references)
     variants = {}
     disc_report = {}

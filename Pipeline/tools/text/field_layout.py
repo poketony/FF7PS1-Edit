@@ -1,81 +1,51 @@
 """Measure active editor text against native FIELD window definitions."""
-from collections import Counter, defaultdict
-import json
-import re
+from collections import defaultdict
 from struct import error, unpack_from
+from text import review
 from text.ff7tools import field as script
-from text import review, workspace
 
 
-def extent(text, info, widths):
-    raw = bytes.fromhex(info["seed"]["japanese_hex"])
-    tokens = review.read_string(raw + b"\xff", 0, len(raw) + 1)
-    source = review.render(tokens)
-    aliases = workspace._aliases(source, info["japanese"])
-    variables = {}
-    for token, glyph in tokens:
-        if glyph:
+def request_preserves_slot(event, graph, offset, slot):
+    """Trace past a request only when nested actors cannot resize this slot."""
+    code = event.scriptCode
+    # Follow actor entries, not caller fallthrough, for the initial request.
+    def target(at):
+        actor = code[at + 1]
+        if actor >= len(event.actorScripts):
+            return None
+        return event.actorScripts[actor][code[at + 2] & 31]
+
+    seen = set()
+    pending = [target(offset)]
+    while pending:
+        address = pending.pop()
+        if address in seen:
             continue
-        label = review.render([(token, False)])
-        label = aliases.get(label, label)
-        if len(token) == 1 and 0xEA <= token[0] <= 0xF4:
-            variables[label] = 78  # Preserve display of legacy six-cell names.
-        elif token.startswith(b"\xfe\xe2"):
-            variables[label] = int.from_bytes(token[4:6], "little") * 13
-        elif token in (b"\xfe\xde", b"\xfe\xe1"):
-            variables[label] = 45
-        elif token == b"\xfe\xdf":
-            variables[label] = 36
-    # Continuation indentation becomes a full 13px cell during line_layout.align_fields.
-    text = re.sub(r"(?m)^ ", "\u3000", text)
-    used = maximum = 0
-    rows = high = 1
-    fixed = False
-    unknown = []
-    text = text.replace("{NEW}\n", "{NEW}")
-    for part in re.split(r"((?<!\\)\{[^{}]*\}|\n)", text):
-        if part in ("\n", "{NEW}"):
-            maximum = max(maximum, used)
-            used = 0
-            rows = rows + 1 if part == "\n" else 1
-            high = max(high, rows)
-        elif part == "{FIXED}":
-            fixed = not fixed
-        elif part.startswith("{") and part.endswith("}"):
-            used += variables.get(part, 0)
-            if part.startswith(("{문자열", "{수치", "{STR", "{NUM", "{RNUM", "{HEX")) and part not in variables:
-                unknown.append(part)
-        else:
-            for char in part:
-                if char in "〇△☐✕":
-                    used += 16
-                elif char == "\u3000":
-                    used += 13
-                elif char in widths:
-                    used += 13 if fixed else widths[char]
-                else:
-                    unknown.append(char)
-    return max(maximum, used) + 16, high * 16 + 9, sorted(set(unknown))
+        if address not in graph:
+            return False
+        seen.add(address)
+        block = graph[address]
+        pending.extend(block.succ)
+        for at in block.instructions:
+            op = code[at]
+            if op in (1, 2, 3):
+                pending.append(target(at))
+            elif op in WINDOW_STATE_BARRIERS - {0x4A} or op in (7, 8, 9):
+                return False
+            elif op in (script.Op.WSIZE, script.Op.WSIZW, script.Op.WREST, 0x55) and code[at + 1] == slot:
+                return False
+    return True
 
 
-
-def window_definitions(layout, *, guarded=False, graph_data=None, observers=()):
-    """Find literal window sizes reaching each message, without guessing across script entries."""
+def window_definitions(layout, event, graph, observers=(), *, causes=None, audit=False):
+    """Trace sizes within each script. A request can change the window state."""
     refs = [ref for group in layout.references.values() for ref in group if ref["opcode"] in ("mes", "ask")]
     refs.extend(observers)
     result = {}
-    pending = []
-    for ref in refs:
-        at = 28 + int(ref["script_offset"], 16)
-        adjacent = review.adjacent_window(layout, ref)
-        if adjacent and not guarded:
-            result[at] = ([adjacent], False)
-        else:
-            pending.append((at, ref))
-    if not pending:
-        return result
-    event, graph = graph_data or script_graph(layout)
     code, base = event.scriptCode, event.scriptBaseAddress
+    # MENU2 (0x800CBE28) only toggles the menu button. Keep the stricter
+    # editing boundary when deciding whether an operand may be rewritten.
+    barriers = WINDOW_STATE_BARRIERS - {0x4A} if audit else WINDOW_STATE_BARRIERS
     predecessors = {address: set() for address in graph}
     owners = {}
     for address, block in graph.items():
@@ -83,7 +53,8 @@ def window_definitions(layout, *, guarded=False, graph_data=None, observers=()):
             owners[offset + base + 28] = address
         for successor in block.succ:
             predecessors.setdefault(successor, set()).add(address)
-    for message, ref in pending:
+    for ref in refs:
+        message = 28 + int(ref["script_offset"], 16)
         found, unknown, seen = {}, False, set()
         stack = [(owners[message], message - 28 - base)]
         while stack:
@@ -98,22 +69,32 @@ def window_definitions(layout, *, guarded=False, graph_data=None, observers=()):
                     continue
                 if code[offset] in (script.Op.WSIZE, script.Op.WSIZW, script.Op.WREST) and code[offset + 1] == ref["window"]:
                     if code[offset] == script.Op.WREST:
-                        if guarded:
-                            found[offset + base + 28] = None
-                        else:
-                            unknown = True
+                        # FieldWindowReset at 0x800CD448 supplies a size, not
+                        # editable WSIZE operands. Never write into WREST.
+                        slot = ref["window"]
+                        reset = (8, 8 if slot == 1 else 149, 304, 73)
+                        found[offset + base + 28] = reset if audit and 0 <= slot < 4 else None
+                        if causes is not None:
+                            causes[message].add("창 초기화 WREST")
                     else:
                         raw_at = offset + base + 28
                         found[raw_at] = unpack_from("<4h", layout.raw, raw_at + 2)
                     resolved = True
                     break
-                if guarded and code[offset] in WINDOW_STATE_BARRIERS:
+                if (code[offset] in (1, 2, 3)
+                        and request_preserves_slot(event, graph, offset, ref["window"])):
+                    continue
+                if code[offset] in barriers or (audit and code[offset] == 0x55 and code[offset + 1] == ref["window"]):
+                    if causes is not None:
+                        causes[message].add("다른 처리 호출 " + script.opcodes[code[offset]][0].upper())
                     unknown = True
                     resolved = True
                     break
             if not resolved:
                 if address in event.scriptEntryAddresses or not predecessors[address]:
                     unknown = True
+                    if causes is not None:
+                        causes[message].add("스크립트 진입 전 설정" if address in event.scriptEntryAddresses else "선행 경로 없음")
                 for previous in predecessors[address]:
                     stack.append((previous, len(code)))
         result[message] = (sorted(found.items()), unknown or not found)
@@ -151,8 +132,10 @@ def numeric_display_calls(graph, code, base):
                 enabled.add(code[offset + 1])
             elif opcode in (0x36, script.Op.WREST):
                 enabled.discard(code[offset + 1])
-            elif opcode == script.Op.MES and code[offset + 1] in enabled:
-                result.add(base + offset)
+            elif opcode in (script.Op.MES, script.Op.ASK):
+                slot = code[offset + (2 if opcode == script.Op.ASK else 1)]
+                if slot in enabled:
+                    result.add(base + offset)
         for successor in block.succ:
             if successor in graph and not enabled <= modes[successor]:
                 modes[successor].update(enabled)
@@ -160,7 +143,7 @@ def numeric_display_calls(graph, code, base):
     return result
 
 
-def window_usage(layout, *, include_choices=False, editable=None, horizontal=None):
+def window_usage(layout, *, include_choices=False, editable=None, horizontal=None, linked=None):
     """Return safe size groups and window notes by script-call offset."""
     calls = [(index, ref) for index, refs in layout.references.items() for ref in refs
              if ref["opcode"] in ("mes", "ask")]
@@ -177,7 +160,7 @@ def window_usage(layout, *, include_choices=False, editable=None, horizontal=Non
                      or horizontal is not None and (code[offset] == 0x37
                          or code[offset] == 0x36 and code[offset + 2])]
         # WMOVE/WROW and actual number/clock commands can consume a size.
-        definitions = window_definitions(layout, guarded=True, graph_data=(event, graph), observers=observers)
+        definitions = window_definitions(layout, event, graph, observers)
     except (AssertionError, IndexError, KeyError, ValueError, error):
         return {}, {28 + int(ref["script_offset"], 16):
                     "선택지" if ref["opcode"] == "ask" and not include_choices
@@ -211,6 +194,7 @@ def window_usage(layout, *, include_choices=False, editable=None, horizontal=Non
     reasons = {}
     width_users = defaultdict(list)
     width_blocked = set()
+    unsafe_calls = set()
     numeric_calls = (numeric_display_calls(graph, code, base)
                      if horizontal is not None and numeric else set())
     for index, ref in calls + [(None, ref) for ref in observers]:
@@ -220,9 +204,10 @@ def window_usage(layout, *, include_choices=False, editable=None, horizontal=Non
         tokens = layout.strings[index] if index is not None and index < len(layout.strings) else None
         if horizontal is not None and 0 <= window < 4:
             reachable = [address for address, geometry in windows if geometry is not None]
-            unsafe = (ref["opcode"] != "mes" or at in numeric_calls or not tokens
+            unsafe = (ref["opcode"] not in ("mes", "ask") or at in numeric_calls or not tokens
                       or (b"\xfe\xe0", False) in tokens)
             if unsafe:
+                unsafe_calls.add(at)
                 width_blocked.update(reachable)
             else:
                 for address in reachable:
@@ -274,6 +259,11 @@ def window_usage(layout, *, include_choices=False, editable=None, horizontal=Non
         if at in reasons and reasons[at] in ("창 설정 확인 불가", "기본 창 크기 사용"):
             reasons[at] = "숫자/시계 표시"
     if horizontal is not None:
+        for address, (consumers, _) in (linked or {}).items():
+            if any(at in unsafe_calls for at, _ in consumers):
+                width_blocked.add(address)
+            else:
+                width_users[address].extend(consumers)
         horizontal.update((address, uses) for address, uses in width_users.items()
                           if address not in width_blocked)
     return groups, reasons
@@ -287,9 +277,58 @@ def ordinary_windows(layout, changed):
     return {address: uses for address, uses in groups.items() if any(index in changed for _, index in uses)}
 
 
+# Cross-actor WSIZE consumers in the International scripts. Offsets are relative
+# to the event section, like script_offset. Store the links, never the translation
+# or its pixel width. Each tuple is slot, setters, (MES offset, text ID), allow height.
+INHERITED_WINDOWS = {
+    "MDS5_3.DAT": (
+        (0, (0x39A,), ((0x29B, 3),), False),
+        (0, (0x337,), ((0x2BA, 3),), False),
+    ),
+    "MDS5_4.DAT": ((0, (0x6A4,), ((0x6C9, 6),), True),),
+    "MDS5_DK.DAT": ((1, (0x32C,), ((0x355, 5), (0x41C, 3)), False),),
+    "UJUNON2.DAT": ((0, (0xB76,), ((0xD51, 29),), True),),
+    # Actor 4 positions four simultaneous windows using five animation poses.
+    "ONNA_52.DAT": (
+        (0, (0x74A, 0x75C, 0x76E, 0x780, 0x78C), ((0x6E6, 48), (0x70B, 49)), False),
+        (1, (0x7A0, 0x7B2, 0x7C4, 0x7D6, 0x7E2), ((0x6EF, 48), (0x714, 49)), False),
+        (2, (0x7F3, 0x805, 0x817, 0x829, 0x835), ((0x6F8, 48), (0x71D, 49)), False),
+        (3, (0x846, 0x858, 0x86A, 0x87C, 0x888), ((0x701, 48), (0x726, 49)), False),
+    ),
+    # At 0xC01 actor 6 script 5 completes before variable 5:3 becomes 2.
+    # Actor 11 script 5 then uses slot 2. Other branches use different setters.
+    "COLNE_6.DAT": ((2, (0x814,), ((0xE14, 26),), False),),
+    "ASTAGE_A.DAT": ((2, (0x6A7,), ((0x6EE, 9),), False),),
+    "CHRIN_2.DAT": ((1, (0xC2F,), ((0xC86, 16),), False),),
+    # The later sequence runs 11:13 -> 12:14 -> 13:12 after the choice.
+    "MDS7PB_2.DAT": (
+        (3, (0x1081,), ((0x10CA, 21),), False),
+        (3, (0xCF0,), ((0x1178, 30),), True),
+    ),
+}
+
+
+def inherited_windows(layout, name):
+    """Use only instruction boundaries and matching slot/message identities."""
+    links = INHERITED_WINDOWS.get(name)
+    if not links or layout.warning:
+        return
+    event, graph = script_graph(layout)
+    starts = {event.scriptBaseAddress + i for b in graph.values() for i in b.instructions}
+    for slot, setters, calls, grow_height in links:
+        if not all(off in starts and layout.raw[off + 28:off + 30] == bytes((script.Op.WSIZE, slot))
+                   for off in setters):
+            raise ValueError(f"{name}: 상속 대사창 설정 위치가 바뀌었습니다.")
+        for off, index in calls:
+            if off not in starts or layout.raw[off + 28:off + 31] != bytes((script.Op.MES, slot, index)):
+                raise ValueError(f"{name} #{index}: 상속 대사창 호출 위치가 바뀌었습니다.")
+        yield tuple(off + 28 for off in setters), [(off + 28, i) for off, i in calls], grow_height
+
+
 def ordinary_geometry(layout, address):
     x, y, width, height = unpack_from("<4h", layout.raw, address + 2)
-    if 0 <= x < 320 and 0 <= y < 240 and 0 < width <= MAX_WINDOW[0] and 0 < height <= MAX_WINDOW[1]:
+    # FieldDialogSetSize clamps negative x to 8 before its right-edge check.
+    if -width < x < 320 and 0 <= y < 240 and 0 < width <= 312 and 0 < height <= MAX_WINDOW[1]:
         return width, height
     return None
 
@@ -334,9 +373,14 @@ def encoded_extent(tokens, advances, added, align_quotes):
         elif raw.startswith(b"\xfe\xe2"):
             used += int.from_bytes(raw[4:6], "little") * cell
         elif raw in (b"\xfe\xde", b"\xfe\xe1"):
-            used += 11 * cell  # Signed 32-bit decimal, including the sign.
+            # u16 decimal, divisor 10000. The JP overlay's digit table at
+            # 0x800D63A8 uses 33..3C. RNUM may also emit padding.
+            widest_digit = max(advances.get(bytes([i]), cell) for i in range(0x33, 0x3D))
+            if raw == b"\xfe\xe1":
+                widest_digit = max(widest_digit, advances.get(b"\x00", cell))
+            used += 5 * (13 if fixed else widest_digit)
         elif raw == b"\xfe\xdf":
-            used += 8 * cell  # 32-bit hexadecimal.
+            used += 4 * cell  # u16, hexadecimal starts at 0x1000 (0x800CFEFC).
         elif not (raw.startswith(b"\xfe\xdd") or raw[0] == 0xFE and 0xD2 <= raw[1] <= 0xDC):
             return None
     return max(widest, used) + BODY_MARGIN, most_rows * ROW_HEIGHT + FRAME_HEIGHT
@@ -434,7 +478,7 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         # and the edited text fits without altering the window or its controls.
         if (width_only and address not in fixed
                 and all(layout.raw[at] == script.Op.MES for at, _ in calls)
-                and all(w <= width and h <= height for w, h in sizes.values())):
+                and all(dimensions[i][0] <= width and dimensions[i][1] <= height for i in sizes)):
             for at, index in calls:
                 if notes.get(at) != STYLE_WIDTH_ONLY or index not in line_edits or index not in texts:
                     continue
@@ -452,7 +496,7 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         if width_only and MAX_WINDOW[0] < new_width <= MAX_WINDOW[0] + REVIEW_MARGIN - WRAP_MARGIN:
             new_width = MAX_WINDOW[0]
         new_height = height if width_only else max(height, *(size[1] for size in sizes.values()))
-        if new_width > MAX_WINDOW[0] or new_height > MAX_WINDOW[1]:
+        if new_width > max(width, MAX_WINDOW[0]) or new_height > MAX_WINDOW[1]:
             continue
         # FieldDialogSetSize keeps x/y unless it must shift the window back inside the screen.
         if new_width > width:
@@ -477,7 +521,7 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
             result[address + 6] = new_width
         for _, index in calls:
             # Report only hard overflow, not a reduced optional right margin.
-            if measure(index)[0] - BODY_MARGIN + WRAP_MARGIN > MAX_WINDOW[0] and index not in reported:
+            if measure(index)[0] - BODY_MARGIN + WRAP_MARGIN > max(width, MAX_WINDOW[0]) and index not in reported:
                 print(f"경고 | {label} #{index}: 대사창 가로 한도 {MAX_WINDOW[0]}px까지 넓혀도 "
                       "한 줄에 들어가지 않습니다.", flush=True)
                 reported.add(index)
@@ -524,115 +568,4 @@ def resize_ordinary(layout, texts, advances, added, manual, fixed, label, *, ali
         if not refs or any(ref["opcode"] != "mes" or 28 + int(ref["script_offset"], 16) not in allowed_reflow
                            for ref in refs):
             raise ValueError(f"{label} #{index}: 일반 대사창으로 확인할 수 없어 기존 줄바꿈을 유지해야 합니다.")
-    return result
-
-
-def audit(project):
-    from text import field_edits, menu_ui
-
-    counts, issues = Counter(), []
-    with workspace.Sources(project) as sources:
-        for number in (1, 2, 3):
-            jp, ko, built, native, _, _, _ = sources.disc(number)
-            font = field_edits.with_japanese_capitals(sources.font, jp.file("INIT", "WINDOW.BIN")[1])
-            widths = dict(zip(font[0], font[2]))
-            advances = menu_ui.advances(built.file("INIT", "WINDOW.BIN")[1])
-            widths.update({char: advances[code] for char, code in native.items()})
-            for path in sorted((project / "Pipeline/tools/text/metadata/FIELD").glob("*.json")):
-                meta = json.loads(path.read_text(encoding="utf-8"))
-                public = workspace.field_path(project / "Pipeline/편집할 파일/FIELD", path.stem)
-                view = workspace.read_view(public)
-                active = [(key, row) for key, row in meta["rows"].items() if row.get("emit", True)
-                          and "string_id" in row["seed"] and number in row["seed"]["discs"]]
-                if not active:
-                    continue
-                name = path.name[:-5]
-                _, base, _, _, _ = sources.field(number, name)
-                definitions = window_definitions(base)
-                applied = {}
-                for _, row in active:
-                    seed = row["seed"]
-                    for item in seed.get("window_sizes", []):
-                        if number not in item.get("discs", seed["discs"]):
-                            continue
-                        previous = applied.get(item["offset"], [0, 0])
-                        applied[item["offset"]] = [max(a, b) for a, b in zip(previous, item["after"])]
-                for key, row in active:
-                    index = row["seed"]["string_id"]
-                    references = [ref for ref in base.references.get(index, ()) if ref["opcode"] in ("mes", "ask")]
-                    if not references:
-                        continue
-                    counts["physical_message_variants"] += 1
-                    w, h, unknown = extent(view[key]["번역문"], row, widths)
-                    for ref in references:
-                        at = 28 + int(ref["script_offset"], 16)
-                        windows, unresolved = definitions[at]
-                        if unresolved:
-                            counts["unresolved_window_calls"] += 1
-                            issues.append({"disc": number, "field": name, "key": key, "id": index,
-                                "needed": [w, h], "window": None, "call": at, "unknown": unknown,
-                                "choice": ref["opcode"] == "ask"})
-                        for address, window in windows:
-                            actual = applied.get(address, row["seed"].get("window_size", list(window[2:]) * 2)[2:])
-                            if w > actual[0] or h > actual[1] or unknown:
-                                counts["overflow_calls"] += 1
-                                issues.append({"disc": number, "field": name, "key": key, "id": index,
-                                    "needed": [w, h], "window": list(window), "window_opcode": address,
-                                    "window_id": ref["window"], "unknown": unknown,
-                                    "choice": ref["opcode"] == "ask"})
-            print(f"FIELD layout measured: disc {number}", flush=True)
-    return {"counts": dict(counts), "issues": issues}
-
-
-def wrap_text(text, info, widths):
-    """Keep all visible characters and stateful tags; wrap ordinary MES text only."""
-    def wrap_line(line):
-        if extent(line, info, widths)[0] <= 304:
-            return [line]
-        result = []
-        while line:
-            tokens = re.findall(r"(?<!\\)\{[^{}]*\}|.", line)
-            fit, space, depth, opening = 0, None, 0, None
-            for i, token in enumerate(tokens):
-                candidate = "".join(tokens[:i + 1])
-                if extent(candidate, info, widths)[0] > 304:
-                    break
-                fit = i + 1
-                if token == "【":
-                    depth += 1
-                    opening = i
-                elif token == "】":
-                    depth -= 1
-                    opening = None
-                elif token == " " and not depth:
-                    space = fit
-            if fit == len(tokens):
-                result.append(line.rstrip())
-                break
-            if not fit:
-                raise ValueError("a variable cannot fit in the native dialogue window")
-            stop = space if space is not None and "".join(tokens[:space]).strip() else fit
-            if depth and opening is not None and 1 < opening < stop:
-                stop = opening
-            first = "".join(tokens[:stop]).rstrip()
-            if not first:
-                raise ValueError("empty wrapped dialogue line")
-            result.append(first)
-            line = " " + "".join(tokens[stop:]).lstrip()
-        return result
-
-    pages = []
-    for page in text.replace("{NEW}\n", "{NEW}").split("{NEW}"):
-        lines = []
-        for line in page.split("\n"):
-            group = wrap_line(line)
-            if len(lines) + len(group) > 13:
-                pages.append("\n".join(lines))
-                lines = []
-            lines.extend(group)
-        pages.append("\n".join(lines))
-    result = "{NEW}\n".join(pages)
-    normalize_content = lambda value: re.sub(r"\s+", "", value.replace("{NEW}", ""))
-    if normalize_content(result) != normalize_content(text):
-        raise ValueError("wrapping changed visible dialogue content or stateful tags")
     return result

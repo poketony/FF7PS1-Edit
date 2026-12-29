@@ -114,22 +114,63 @@ def _preserved_latin(japanese, baseline):
     return preserved
 
 
+def _field_runs(text, parts, label, seed, flexible=False):
+    """Allow line reflow only after the exact control layout has failed."""
+    try:
+        return _split_runs(text, parts, label, flexible)
+    except ValueError:
+        if flexible:
+            raise
+        runs = _split_runs(text, _line_parts(parts), label, line_reflow=True)
+        seed["line_reflow"] = True
+        return runs
+
+
+def _compile_field(translated, info, seed, label):
+    try:
+        runs = _field_runs(translated, info["parts"], label, seed, seed.get("flexible_layout", False))
+    except ValueError:
+        original = info.get("source_layout")
+        if original is None:
+            raise
+        # Keep reviewed legacy pages/colors valid; only an exact Japanese
+        # control skeleton may select the original template instead.
+        seed.pop("line_reflow", None)
+        seed["japanese_layout"] = True
+        if original.get("japanese_parentheses"):
+            seed["japanese_parentheses"] = True
+        runs = _field_runs(translated, original["parts"], label, seed)
+    seed.pop("replace", None)
+    seed.pop("replace_runs", None)
+    seed["rewrite_runs"] = runs
+    if info["latin"]:
+        seed["preserve_latin"] = info["latin"]
+    else:
+        seed.pop("preserve_latin", None)
+
+
 def compile_view(view, metadata, label="text"):
     rows = metadata["rows"]
     if not isinstance(view, dict) or view.keys() != rows.keys():
         raise ValueError(f"{label}: 원문 ID를 추가·삭제·변경하지 마세요")
     result = []
+    allowed = COLUMNS | {WINDOW_SIZE} if metadata["kind"] == "field" else COLUMNS
     for key, info in rows.items():
         value = view[key]
         row_label = f"{label} [{key}]"
-        allowed = COLUMNS | {WINDOW_SIZE} if metadata["kind"] == "field" else COLUMNS
         if not isinstance(value, dict) or not COLUMNS <= value.keys() <= allowed:
             raise ValueError(f"{row_label}: 이 항목에서 지원하는 편집 값만 사용하세요")
         if value["일본어"] != info["japanese"] or not isinstance(value["번역문"], str):
             raise ValueError(f"{row_label}: 일본어 원문은 수정하지 마세요")
         translated = normalize("NFC", value["번역문"])
-        seed = deepcopy(info["seed"])
         size = value.get(WINDOW_SIZE)
+        # Both spellings use the native CE glyph. Skip unedited, inactive rows
+        # before copying the potentially large list of unused dialogue variants.
+        unchanged = translated.replace("ㆍ", "・") == info["baseline"].replace("ㆍ", "・")
+        emit = info.get("emit", True)
+        if unchanged and not emit and size is None:
+            continue
+        seed = deepcopy(info["seed"])
         if seed.get("unreferenced") and size is not None:
             raise ValueError(f"{row_label}: 미사용 대사에는 표시할 창이 없습니다")
         if size is not None:
@@ -137,46 +178,15 @@ def compile_view(view, metadata, label="text"):
                     or any(type(n) is not int or not 0 < n <= limit for n, limit in zip(size, (304, 217)))):
                 raise ValueError(f"{row_label}: 창 크기는 [가로, 세로]를 304×217px 이내로 입력하세요")
             seed["editor_window"] = size
-        # The two editor spellings encode to the same native CE glyph.
-        if translated.replace("ㆍ", "・") == info["baseline"].replace("ㆍ", "・"):
-            if info.get("emit", True) or size is not None:
-                if not info.get("emit", True):
-                    seed["window_only"] = True
-                result.append(seed)
+        if unchanged:
+            if not emit:
+                seed["window_only"] = True
+            result.append(seed)
             continue
         if not info["editable"]:
             raise ValueError(f"{row_label}: 원래 영문 또는 대응이 미확인인 문구는 보호됩니다")
         if metadata["kind"] == "field" and "tutorial_block" not in seed:
-            try:
-                try:
-                    runs = _split_runs(translated, info["parts"], row_label, seed.get("flexible_layout", False))
-                except ValueError:
-                    if seed.get("flexible_layout"):
-                        raise
-                    runs = _split_runs(translated, _line_parts(info["parts"]), row_label, line_reflow=True)
-                    seed["line_reflow"] = True
-            except ValueError:
-                original = info.get("source_layout")
-                if original is None:
-                    raise
-                # Keep reviewed legacy pages/colors valid; only an exact Japanese
-                # control skeleton may select the original template instead.
-                seed.pop("line_reflow", None)
-                seed["japanese_layout"] = True
-                if original.get("japanese_parentheses"):
-                    seed["japanese_parentheses"] = True
-                try:
-                    runs = _split_runs(translated, original["parts"], row_label)
-                except ValueError:
-                    runs = _split_runs(translated, _line_parts(original["parts"]), row_label, line_reflow=True)
-                    seed["line_reflow"] = True
-            seed.pop("replace", None)
-            seed.pop("replace_runs", None)
-            seed["rewrite_runs"] = runs
-            if info["latin"]:
-                seed["preserve_latin"] = info["latin"]
-            else:
-                seed.pop("preserve_latin", None)
+            _compile_field(translated, info, seed, row_label)
         elif metadata["kind"] == "chocobo" and seed.get("kind") != "special_name":
             if translated.count("｜") != 1:
                 raise ValueError(f"{row_label}: 앞뒤 이름을 조합하는 경계 ｜를 유지하세요")
@@ -230,7 +240,14 @@ def read_view(path):
     return parse_view(path, path.read_bytes())
 
 
-def read_manifest(path):
+def window_rows(view, metadata):
+    """Keep only the row coordinates needed after publication."""
+    return {key: (seed["string_id"], seed["discs"], WINDOW_SIZE in view[key])
+            for key, info in metadata["rows"].items()
+            if "string_id" in (seed := info["seed"]) and not seed.get("unreferenced")}
+
+
+def read_manifest(path, *, windows=None):
     path = Path(path)
     value = read_view(path)
     if isinstance(value, list):
@@ -241,7 +258,10 @@ def read_manifest(path):
     metadata = json.loads(meta.read_text(encoding="utf-8"))
     if metadata.get("version") != 1:
         raise ValueError(f"{path.name}: 지원하지 않는 편집 형식입니다")
-    return compile_view(value, metadata, path.name)
+    compiled = compile_view(value, metadata, path.name)
+    if windows is not None:
+        windows.update(window_rows(value, metadata))
+    return compiled
 
 
 def _toml_string(value):
@@ -289,7 +309,12 @@ def _field_positions(text):
         header, column, _ = match.groups()
         start = match.start() + (text[match.start()] == "\ufeff")
         if header is not None:
-            key = next(iter(tomllib.loads(f"[{header}]")))
+            if header[0] not in ("'", '"'):
+                key = header
+            elif "\\" not in header:
+                key = header[1:-1]
+            else:
+                key = next(iter(tomllib.loads(f"[{header}]")))
             headers[key] = start
         elif column is not None and key is not None:
             columns[key, column[1:-1]] = match.span("value")
@@ -384,16 +409,14 @@ def write_view(path, value, *, window_notes=None):
     if parse_view(path, updated) != value:
         raise ValueError(f"{path.name}: 저장 후 TOML 본문을 대조할 수 없습니다")
     if raw != updated:
-        if (path.read_bytes() if path.is_file() else None) != raw:
-            raise ValueError(f"{path.name}: 저장 중 바뀐 편집 파일을 보존합니다")
-        _write_text(path, text, newline="")
+        _write_text(path, text, newline="", expected=raw)
 
 
 def _write_json(path, value):
     _write_text(path, json.dumps(value, ensure_ascii=False, indent=2) + "\n")
 
 
-def _write_text(path, text, *, newline=None):
+def _write_text(path, text, *, newline=None, expected=...):
     path.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile("w", encoding="utf-8", newline=newline, dir=path.parent, prefix="." + path.name,
                             suffix=".tmp", delete=False) as stream:
@@ -401,6 +424,8 @@ def _write_text(path, text, *, newline=None):
         try:
             stream.write(text)
             stream.close()
+            if expected is not ... and (path.read_bytes() if path.is_file() else None) != expected:
+                raise ValueError(f"{path.name}: 저장 중 바뀐 편집 파일을 보존합니다")
             replace(pending, path)
         finally:
             stream.close()
@@ -433,17 +458,13 @@ def _reference_keys(layout):
     return dict(result)
 
 
-def _recorded_warnings(project):
-    report = project / "Pipeline" / "검수·보관" / "Text-Review" / "field-lines.jsonl"
-    blocked = set()
-    if report.is_file():
-        with report.open(encoding="utf-8-sig") as stream:
-            for line in stream:
-                row = json.loads(line)
-                if (row["status"] in {"verify_string_alignment", "verify_script", "undecoded"}
-                        or row.get("original_script_warning") or row.get("patched_script_warning")):
-                    blocked.update((disc, row["field"], row["string_id"]) for disc in row["discs"])
-    return blocked
+def pairing_warnings():
+    # Fixed exceptions for the supported JP/Korean discs, independent of review exports.
+    path = Path(__file__).with_name("metadata") / "field_pairing_warnings.json"
+    rows = json.loads(path.read_bytes())
+    if len(rows) != 85:
+        raise ValueError(f"{path.name}: 원본 대사 대응 예외 85건을 확인하세요")
+    return rows
 
 
 class Sources:
@@ -453,7 +474,8 @@ class Sources:
         self.discs = {}
         self.fields = {}
         self.reference_maps = {}
-        self.blocked = _recorded_warnings(project)
+        self.blocked = {(disc, row["field"], row["string_id"])
+                        for row in pairing_warnings() for disc in row["discs"]}
         from font.psx_pages import dialogue_source, read_glyph_source
         self.font = read_glyph_source(dialogue_source(project / "Pipeline"))
 
@@ -808,7 +830,7 @@ def all_fields(project):
               "added_rows": sum(row["added_rows"] for row in results),
               "added_disc_rows": sum(row["disc_rows"] for row in results),
               "skipped": dict(counts), "fields": results}
-    _write_json(project / "Pipeline" / "검수·보관" / "텍스트-편집-준비.json", report)
+    _write_json(project / "codex-lab/보고서/텍스트-편집-준비.json", report)
     return {key: value for key, value in report.items() if key != "fields"}
 
 
@@ -820,6 +842,7 @@ def main():
     selection.add_argument("--share-field-duplicates", action="store_true",
                            help="내용이 같은 디스크별 동일 대사 번호를 공통 본문으로 연결")
     selection.add_argument("--all-fields", action="store_true", help="디스크 전체의 안전한 미수정 대사를 준비합니다")
+    selection.add_argument("--audit-windows", action="store_true", help="발행된 세 디스크의 대사창을 검사합니다")
     selection.add_argument("--annotate-windows", action="store_true", help="FIELD TOML의 창 자동 조정 주석을 갱신합니다")
     selection.add_argument("--missing-text", action="store_true",
                            help="편집 목록에 빠진 커널·전투·월드맵·초코보 문구를 추가합니다")
@@ -835,6 +858,10 @@ def main():
             from text.field_shared import share_duplicates
 
             result = share_duplicates(args.project)
+        elif args.audit_windows:
+            from text.coverage import window_report
+
+            result = window_report(args.project)
         elif args.annotate_windows:
             from text.field_notes import annotate_fields
 

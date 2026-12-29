@@ -2,7 +2,7 @@
 
 from struct import pack, unpack_from
 
-from font.psx_test import Program
+from common.psx import Program, SMALL_DRAW, jal, jump
 
 
 SAVE_HEADER_NAMES = 0x801E38D0
@@ -18,14 +18,6 @@ SAVE_POOL_MIDDLE = SAVE_POOL_START + 0x5000
 SAVE_POOL_END = SAVE_POOL_MIDDLE + 0x5000
 
 
-def _jal(address):
-    return 0x0C000000 | (address >> 2 & 0x03FFFFFF)
-
-
-def _jump(address):
-    return 0x08000000 | (address >> 2 & 0x03FFFFFF)
-
-
 def runtime_code(runtime, address):
     p = Program()
     sp, ra = 29, 31
@@ -39,7 +31,7 @@ def runtime_code(runtime, address):
     # Displaced native GetSaveSlotMask prologue; all callers retain their ABI.
     p.imm(9, sp, sp, -0x58)
     p.imm(0x2B, 16, sp, 0x38)
-    p.emit(_jump(SAVE_MASK_ENTRY + 8), 0)
+    p.emit(jump(SAVE_MASK_ENTRY + 8), 0)
 
     p.label("save_header_loaded")
     p.constant(25, LOAD_HEADER)
@@ -70,9 +62,9 @@ def runtime_code(runtime, address):
     p.imm(9, t0, t0, 0x20)
     p.imm(0x2B, t0, t1, 16)
     p.label("save_idle")
-    p.emit(_jal(0x80034A8C), 0)
+    p.emit(jal(0x80034A8C), 0)
     p.branch(2, 0, "save_idle", equal=False)
-    p.emit(_jal(runtime["preload_cd"]), 0)
+    p.emit(jal(runtime["preload_cd"]), 0)
     p.reg(0x21, 2, 0)  # Keep native LoadSaveHeader's successful return value.
     p.label("save_done")
     p.imm(0x23, ra, sp, 20)
@@ -82,9 +74,9 @@ def runtime_code(runtime, address):
     p.label("save_exit")
     p.imm(9, sp, sp, -24)
     p.imm(0x2B, ra, sp, 20)
-    p.emit(_jal(CLEANUP), 0)
+    p.emit(jal(CLEANUP), 0)
     p.imm(0x2B, 2, sp, 16)
-    p.emit(_jal(runtime["preload_guard"]), 0)
+    p.emit(jal(runtime["preload_guard"]), 0)
     p.imm(0x23, 2, sp, 16)
     p.imm(0x23, ra, sp, 20)
     p.imm(9, sp, sp, 24)
@@ -100,11 +92,11 @@ def patch_menu(source, runtime):
     name_draw = runtime["small_draw"] if runtime.get("small_mode") else build(runtime)[1]["large_7f"]
     result = bytearray(source)
     changes = (
-        (SAVE_MASK_ENTRY, bytes.fromhex("a8ffbd273800b0af"), pack("<II", _jump(runtime["save_reset"]), 0)),
-        (LOAD_HEADER_CALL, pack("<II", _jal(LOAD_HEADER), 0), pack("<II", _jal(runtime["save_header_loaded"]), 0)),
-        (WRITE_SLOT_CALL, pack("<II", _jal(WRITE_SLOT), 0), pack("<II", _jal(runtime["save_slot_written"]), 0)),
-        (CLEANUP_CALL, pack("<II", _jal(CLEANUP), 0), pack("<II", _jal(runtime["save_exit"]), 0)),
-        (0x801D39F0, pack("<I", _jal(0x80027300)), pack("<I", _jal(name_draw))),
+        (SAVE_MASK_ENTRY, bytes.fromhex("a8ffbd273800b0af"), pack("<II", jump(runtime["save_reset"]), 0)),
+        (LOAD_HEADER_CALL, pack("<II", jal(LOAD_HEADER), 0), pack("<II", jal(runtime["save_header_loaded"]), 0)),
+        (WRITE_SLOT_CALL, pack("<II", jal(WRITE_SLOT), 0), pack("<II", jal(runtime["save_slot_written"]), 0)),
+        (CLEANUP_CALL, pack("<II", jal(CLEANUP), 0), pack("<II", jal(runtime["save_exit"]), 0)),
+        (0x801D39F0, pack("<I", jal(SMALL_DRAW)), pack("<I", jal(name_draw))),
         (0x801D39F8, pack("<I", 0x340400EC), pack("<I", 0x340400EC if runtime.get("small_mode") else 0x34040108)),
         (0x801D3A14, pack("<I", 0x34040106), pack("<I", 0x34040106 if runtime.get("small_mode") else 0x34040122)),
     )

@@ -3,7 +3,7 @@ import gzip
 from hashlib import sha256
 from struct import pack, unpack_from
 
-from font.psx_test import Program
+from common.psx import Program
 
 BASE = 0x800A0000
 SPANS = ((0x3C290, 0x3C320), (0x3C3C0, 0x3C620))

@@ -389,7 +389,7 @@ def verify(project):
     # existing seventh FF in the 12-byte field; battle expands and re-decodes it.
     symbol_ordinals = tuple(range(name_runtime.RARE_COUNT, name_runtime.GLYPH_COUNT))
     new.mem_write(metadata["header"] - BASE, pack("<I", len(symbol_ordinals)))
-    new.mem_write(metadata["ordinals"] - BASE, pack("<4H", *symbol_ordinals))
+    new.mem_write(metadata["ordinals"] - BASE, pack(f"<{len(symbol_ordinals)}H", *symbol_ordinals))
     new.mem_write(metadata["records"] - BASE, charset.records[name_runtime.RARE_COUNT * 37:])
     for ordinal in symbol_ordinals:
         key = name_runtime.encode_rare(ordinal) + b"\xff"

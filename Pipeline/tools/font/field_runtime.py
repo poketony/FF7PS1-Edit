@@ -6,14 +6,13 @@ from shutil import which
 from struct import pack, pack_into, unpack_from
 from subprocess import run
 
+from common.psx import Program, emit_merge_tile, jal
 from common.disc import DATA_SECTOR, data_allocation, field_relocation_span
 from font import brackets
 from font.cache_probe import read_tiles
 from font.disc_bank import GLYPH_BYTES
 from font.field_names import patch_name_copy
-from font.menu_test import jal
-from font.psx_test import Program, emit_merge_tile
-from font.stage import window_sections
+from font.stage import glyph_advance, window_sections
 
 
 FIELD_OVERLAY = "FIELD.BIN"
@@ -82,7 +81,7 @@ def glyph_characters(*fonts):
     return {key: next(iter(values)) for key, values in candidates.items() if len(values) == 1}
 
 
-def read_field_glyphs(raw, glyphs):
+def _field_records(raw):
     stride = 4 + GLYPH_BYTES
     for count in range(1, len(SLOTS) + 1):
         start = len(raw) - 8 - count * stride
@@ -98,9 +97,25 @@ def read_field_glyphs(raw, glyphs):
             code = bytes((0xFE, SLOTS[index]))
             if code in result:
                 raise ValueError("duplicate field glyph slot")
-            result[code] = glyphs.get((advance, bytes(raw[at + 4:at + stride])))
-        return result
-    return {}
+            result[code] = advance, bytes(raw[at + 4:at + stride])
+        return raw[start:start + 4], result
+    return None, {}
+
+
+def field_font(raw, glyphs, native):
+    """Read the map trailer once for both character lookup and text measurement."""
+    magic, records = _field_records(raw)
+    added = {code: glyphs.get(record) for code, record in records.items()}
+    if native is None or not records:
+        return added, native
+    widths = dict(native)
+    for code, (packed, _) in records.items():
+        widths[code] = glyph_advance(packed) if magic == WIDTH_MAGIC else 12
+    return added, widths
+
+
+def read_field_glyphs(raw, glyphs):
+    return field_font(raw, glyphs, None)[0]
 
 
 def width_address(program, register):
@@ -298,11 +313,10 @@ def guard_mim_upload():
     return p.binary(MIM_UPLOAD_TAIL)
 
 
-def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
+def _install_runtime(source, raw, maps, window, variable_widths, fix_names):
     if sha256(source).hexdigest() != OVERLAY_SHA256:
         raise ValueError("the field overlay is not the verified Japanese International revision")
     size, bss = unpack_from("<2I", source)
-    raw = bytearray(gzip.decompress(source[8:]))
     offset = FIELD_LOOP_CALL - OVERLAY_RAM
     if len(raw) != size or unpack_from("<II", raw, offset) != (jal(FIELD_LOOP), 0):
         raise ValueError("the field loop call changed")
@@ -349,17 +363,16 @@ def patch_overlay(source, maps, window, variable_widths=False, fix_names=False):
             raise ValueError("the field font overlay overlaps the map data")
         raw.extend(bytes(bss))
         raw.extend(payload)
-    compressed = source[:8] + pack_overlay(raw, capacity=len(source) - 8)
-    if len(compressed) > len(source):
-        raise ValueError("the field font overlay exceeds its original allocation")
-    return compressed.ljust(len(source), b"\0")
 
 
-def update_dat_lengths(overlay, changes, relocations=()):
-    raw = bytearray(gzip.decompress(overlay[8:]))
+def patch_overlay(source, maps=None, window=None, variable_widths=False, fix_names=False, *,
+                  changes=(), relocations=(), backgrounds=()):
+    raw = bytearray(gzip.decompress(source[8:]))
+    if maps is not None:
+        _install_runtime(source, raw, maps, window, variable_widths, fix_names)
     if len(raw) < FIELD_FILES + FIELD_COUNT * 24:
         raise ValueError("the field overlay has no complete DAT file table")
-    changed = False
+    changed = maps is not None
     updates = [(lba, before, lba, after) for lba, before, after in changes]
     updates.extend(relocations)
     for lba, before, target, after in updates:
@@ -381,9 +394,16 @@ def update_dat_lengths(overlay, changes, relocations=()):
         if (lba, previous) != (target, after):
             pack_into("<II", raw, at, target, after)
             changed = True
+    for lba, before, after in backgrounds:
+        offsets = (FIELD_FILES + row * 24 + 8 for row in range(1, FIELD_COUNT))
+        entries = [at for at in offsets if unpack_from("<2I", raw, at) == (lba, before)]
+        if len(entries) != 1 or not before < after <= data_allocation(before):
+            raise ValueError(f"could not safely resize the MIM entry at LBA {lba}")
+        pack_into("<I", raw, entries[0] + 4, after)
+        changed = True
     if not changed:
-        return overlay
-    result = overlay[:8] + pack_overlay(raw, capacity=len(overlay) - 8)
-    if len(result) > len(overlay):
+        return source
+    result = source[:8] + pack_overlay(raw, capacity=len(source) - 8)
+    if len(result) > len(source):
         raise ValueError("the updated field overlay exceeds its original allocation")
-    return result.ljust(len(overlay), b"\0")
+    return result.ljust(len(source), b"\0")

@@ -32,14 +32,15 @@ DISC = ("common/disc.py",)
 LZSS = ("common/lzss.py",)
 CODE = ("text/review.py", "text/legacy_codebook.py", "text/translation_tables.py", "text/ff7tools/ff7text.py",
         "font/psx_pages.py", "font/stage.py", "font/name_keyboard.py", "font/brackets.py",
-        "font/rasterize.py", "font/field_runtime.py", "font/disc_bank.py", "font/psx_test.py")
+        "font/rasterize.py", "font/field_runtime.py", "font/disc_bank.py", "common/psx.py")
 FIELD_OPS = LZSS + ("common/field.py", "text/ff7tools/field.py")
-KERNEL_CODES = ("font/name_runtime.py", "font/small_font_codebook.py", "text/kernel.py")
+KERNEL_TEXT = ("font/name_runtime.py", "font/small_font_codebook.py", "text/kernel.py")
+KERNEL_CODES = ("common/psx.py",) + KERNEL_TEXT
 WINDOW = CODE + ("font/dialogue.py", "font/small_latin.py", "text/command_font.py")
 TOOL_FILES = {
     "공용 글꼴 입력": ("font/psx_pages.py", "font/rasterize.py"),
     "FIELD 편집 읽기": VIEW + CODE + ("build/stage.py", "text/field_edits.py", "text/tutorial.py"),
-    "필드 창 안내": ("build/current.py", "text/field_notes.py"),
+    "필드 창 안내": VIEW + ("text/field_notes.py",),
     "PPF 검증": DISC + ("build/current.py",),
     "비필드 편집 읽기": VIEW + ("build/stage.py", "text/scene.py", "text/kernel.py", "text/world.py", "text/chocobo.py"),
     "오프닝": DISC + FIELD_OPS + CODE + ("build/stage.py", "opening/stage.py", "text/approved.py", "text/legacy.py"),
@@ -49,27 +50,21 @@ TOOL_FILES = {
     # spacing policy itself is a dependency only of affected dialogue rows.
     "FIELD 선택지 참조": DISC + CODE + FIELD_OPS + ("text/field_edits.py",),
     "FIELD 선택지 여백": ("text/choice_spacing.py",),
-    "FIELD 문단 정렬": DISC + CODE + FIELD_OPS + ("text/line_layout.py", "text/field_layout.py", "font/stage.py"),
-    "FIELD 로더": DISC + LZSS + ("font/field_runtime.py", "font/name_runtime.py", "font/psx_test.py",
-                           "font/cache_probe.py", "font/menu_test.py", "font/field_names.py", "font/dialogue.py"),
-    "FIELD 로더 길이": DISC + LZSS + ("font/field_runtime.py",),
-    "배경 로더 길이": DISC + LZSS + ("graphics/field_background.py", "font/field_runtime.py"),
-    "기본 이름": DISC + CODE + KERNEL_CODES + ("text/default_names.py",),
-    "SCENE": DISC + CODE + KERNEL_CODES + ("text/scene.py", "common/scene_data.py"),
-    "KERNEL": DISC + CODE + KERNEL_CODES + ("text/default_names.py", "text/kernel_ui.py", "text/command_ui.py",
+    "FIELD 문단 정렬": DISC + CODE + FIELD_OPS + ("text/line_layout.py", "text/field_layout.py"),
+    "FIELD 로더": DISC + LZSS + ("font/field_runtime.py", "font/name_runtime.py", "common/psx.py",
+                           "font/cache_probe.py", "font/field_names.py", "font/dialogue.py"),
+    "기본 이름": DISC + CODE + KERNEL_TEXT + ("text/default_names.py",),
+    "SCENE": DISC + CODE + KERNEL_TEXT + ("text/scene.py", "common/scene_data.py"),
+    "KERNEL": DISC + CODE + KERNEL_TEXT + ("text/default_names.py", "text/kernel_ui.py", "text/command_ui.py",
                                         "text/menu_catalog.py", "text/metadata/executable_tables.json", "text/menu_ui.py", "text/field_edits.py"),
     "WORLD": DISC + CODE + LZSS + ("text/world.py", "text/line_layout.py"),
-    "초코보": DISC + CODE + KERNEL_CODES + ("text/field_edits.py", "text/chocobo.py"),
-    "WINDOW": DISC + WINDOW + KERNEL_CODES + ("build/stage.py",),
+    "초코보": DISC + CODE + KERNEL_TEXT + ("text/field_edits.py", "text/chocobo.py"),
+    "WINDOW": DISC + WINDOW + KERNEL_TEXT + ("build/stage.py",),
     "메뉴": DISC + WINDOW + ("text/menu_ui.py", "text/menu_catalog.py", "text/metadata/executable_tables.json", "text/field_edits.py"),
-    "이름·메뉴 런타임": DISC + LZSS + WINDOW + KERNEL_CODES + ("text/battle_title.py",
-        "build/relocate.py", "font/name_build.py", "font/name_keyboard_ext.py",
-        "font/name_mode.py", "font/name_render.py", "font/name_save.py", "font/world_names.py",
-        "font/small_render.py", "font/small_resource.py", "font/small_runtime.py", "font/small_png.py",
-        "text/default_names.py", "text/kernel_ui.py", "text/command_ui.py", "text/menu_ui.py",
-        "text/menu_catalog.py", "text/metadata/executable_tables.json", "text/scene.py", "common/scene_data.py", "text/field_edits.py"),
+    # tool() includes every NAME_STAGES child key, including the shared font and loader.
+    "이름·메뉴 런타임": ("text/default_names.py",),
     "공용 전투 명령": DISC + VIEW + KERNEL_CODES + ("text/command_ui.py",),
-    "공유 글꼴 자원": DISC + WINDOW + LZSS + KERNEL_CODES + (
+    "공유 글꼴 자원": DISC + WINDOW + LZSS + KERNEL_TEXT + (
         "font/name_build.py", "font/small_resource.py", "font/small_png.py",
         "text/kernel_ui.py", "text/command_ui.py", "text/menu_catalog.py", "text/metadata/executable_tables.json", "text/field_edits.py"),
     "KERNEL 본문 정리": KERNEL_CODES + ("font/small_runtime.py",),
@@ -77,18 +72,19 @@ TOOL_FILES = {
     "KERNEL 사용 글리프": KERNEL_CODES,
     "KERNEL 런타임 주소": KERNEL_CODES + ("text/battle_title.py", "font/name_render.py", "font/name_mode.py", "font/name_save.py",
                                          "font/small_runtime.py", "font/small_render.py", "text/menu_catalog.py", "text/metadata/executable_tables.json",
-                                         "font/psx_test.py", "font/field_names.py"),
-    "KERNEL 상주 코드": KERNEL_CODES + LZSS + ("text/battle_title.py", "font/name_build.py", "font/name_runtime.py",
+                                         "font/field_names.py"),
+    "KERNEL 상주 코드": KERNEL_CODES + LZSS + ("text/battle_title.py", "font/name_build.py",
                                                "font/small_runtime.py", "font/field_runtime.py"),
-    "ROOT 렌더러": ("font/name_build.py", "font/name_render.py", "font/psx_test.py"),
+    "ROOT 렌더러": ("font/name_build.py", "font/name_render.py", "common/psx.py"),
     "ROOT 이름 연결": ("font/name_build.py", "font/name_mode.py", "font/small_runtime.py",
-                        "font/field_names.py", "font/psx_test.py"),
-    "저장 메뉴 이름": ("font/name_save.py", "font/psx_test.py"),
+                        "font/field_names.py", "common/psx.py"),
+    "저장 메뉴 이름": ("font/name_save.py", "common/psx.py"),
     "WORLD 이름 출력": ("font/world_names.py",),
-    "이름 키보드": ("font/name_keyboard_ext.py", "font/name_keyboard.py", "font/name_menu.py", "font/psx_test.py"),
-    "전투 명령 출력": ("text/command_ui.py",),
-    "메뉴 편집 읽기": ("font/name_build.py", "text/menu_catalog.py"),
-    "메뉴 최종": DISC + WINDOW + KERNEL_CODES + ("text/menu_catalog.py", "text/metadata/executable_tables.json", "text/menu_ui.py",
+    "이름 키보드": ("font/name_keyboard_ext.py", "font/name_keyboard.py", "font/name_menu.py", "common/psx.py",
+                   "font/name_page_cache.py", "font/name_small_cache.py", "font/name_render.py", "font/name_runtime.py"),
+    "전투 명령 출력": ("text/command_ui.py", "common/psx.py"),
+    "메뉴 편집 읽기": ("font/name_build.py", "text/menu_catalog.py", "common/psx.py"),
+    "메뉴 최종": DISC + WINDOW + KERNEL_TEXT + ("text/menu_catalog.py", "text/metadata/executable_tables.json", "text/menu_ui.py",
                                                  "text/kernel_ui.py", "text/command_ui.py", "font/name_build.py"),
     "공유 글꼴 트랙": DISC + LZSS + ("font/name_runtime.py", "font/disc_bank.py"),
     "KERNEL 재배치": DISC + ("build/relocate.py",),
@@ -97,7 +93,7 @@ TOOL_FILES = {
                             "graphics/honeybee.py", "graphics/field_background.py", "text/ff7tools/field.py"),
     "영상": DISC + ("build/current.py", "video/media.py", "video/stage.py"),
     "PPF 섹터": DISC,
-    "발행": DISC + ("build/current.py", "build/stage.py", "build/cache.py"),
+    "발행": DISC + ("common/paths.py", "build/current.py", "build/stage.py", "build/cache.py"),
 }
 
 
@@ -105,7 +101,7 @@ NAME_STAGES = ("공용 전투 명령", "공유 글꼴 자원", "KERNEL 본문 �
                "KERNEL 런타임 주소", "KERNEL 상주 코드", "WORLD 이름 출력", "메뉴 편집 읽기", "메뉴 최종",
                "공유 글꼴 트랙", "KERNEL 재배치", "ROOT 렌더러", "ROOT 이름 연결", "저장 메뉴 이름",
                "이름 키보드", "전투 명령 출력")
-SEVEN_ZIP_STAGES = {"FIELD 로더", "FIELD 로더 길이", "배경 로더 길이", "KERNEL 상주 코드"}
+SEVEN_ZIP_STAGES = {"FIELD 로더", "KERNEL 상주 코드"}
 
 
 def seven_zip_path():
@@ -369,7 +365,6 @@ class BuildCache:
                 pending = self.shared_results[stamp] = Future()
             else:
                 self.shared_hits[kind] += 1
-                self.write_log(f"재사용 | {kind} {item} | 이번 실행의 동일 입력")
         if not owner:
             return pending.result()
         try:
@@ -411,7 +406,6 @@ class BuildCache:
             else:
                 with self._lock:
                     self.hits[kind] += 1
-                self.write_log(f"재사용 | {kind} {item} | 입력·도구·의존 자산 동일 ({perf_counter() - started:.3f}초)")
                 return value
         else:
             reason = "전체 모드" if self.full else "처음 또는 누락" if row is None else "입력·도구·의존 자산 변경"

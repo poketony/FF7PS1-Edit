@@ -366,10 +366,7 @@ def verify_boundaries(reading):
 def audit(project):
     font = read_glyph_source(dialogue_source(project / "Pipeline"))
     table_dir = project / "Pipeline" / "원본자료" / "한글패치-인코딩"
-    archived = project / "Pipeline" / "검수·보관" / "Text-Review" / "field-lines.jsonl"
-    rows = [json.loads(line) for line in archived.read_text(encoding="utf-8-sig").splitlines()]
-    flagged = [row for row in rows if row["status"] in {"undecoded", "verify_string_alignment"}]
-    assert len(flagged) == 85
+    flagged = workspace.pairing_warnings()
     report = {"scope": "immutable original Korean/Japanese discs; read-only decoding, no pairing/translation/name-encoding writes",
               "discs": {}, "archived_flagged_records": len(flagged), "flagged": []}
     reading = None
@@ -431,7 +428,7 @@ def audit(project):
                 pair = [review.read_field(disc.file("FIELD", name)[1]) for disc in (jp, ko)]
                 report["flagged"].append(_pairing(row, *pair, reading))
             print(f"Disc {number}: {corpus['fields']} fields, unknown glyphs {corpus['unknown_glyph_tokens']}", file=sys.stderr, flush=True)
-    jp_table = translation_tables.read_table(table_dir / "ff7J.tbl")
+    jp_table = translation_tables.read_table(project / "codex-lab/원본자료/한글패치-인코딩/ff7J.tbl")
     differences = []
     for raw, text in jp_table.entries.items():
         try:

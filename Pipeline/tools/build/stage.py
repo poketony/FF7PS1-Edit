@@ -21,6 +21,7 @@ class PreparedDiscs(dict):
         self.font_track = b""
         self.name_metadata = []
         self.window_sizing = {}
+        self.window_rows = {}
 
 
 def dialogue_files(disc, number, opening_only, opening_override):
@@ -50,7 +51,7 @@ def prepared_dialogue(project, number, disc, opening_only, reviewed_dialogue):
     return dialogue_files(disc, number, opening_only, revised)
 
 
-def records_for_disc(disc, number, opening_only, graphics, opening_override=None, field_payloads=None, *, cache=None):
+def records_for_disc(disc, number, opening_only, graphics, opening_override=None, field_payloads=None, *, cache=None, loader=None):
     boot = disc.sector(16)
     if boot != checksummed_sector(boot):
         raise ValueError(f"Disc {number}: invalid source sector checksum")
@@ -92,21 +93,15 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
         moves, converted = remember(cache, "FIELD 재배치", number, version, field_records, disc, oversized_dialogue)
     if resized_fields or moves:
         changes.append(disc.resize_files("FIELD", resized_fields, relocated=moves))
-    if resized_dialogue or resized_backgrounds or moves:
-        from font.field_runtime import FIELD_OVERLAY, update_dat_lengths
-        from graphics.field_background import update_mim_lengths
+    if loader or resized_dialogue or resized_backgrounds or moves:
+        from font.field_runtime import FIELD_OVERLAY, patch_overlay
 
         address, stock = disc.file("FIELD", FIELD_OVERLAY)
         current = fields.get(FIELD_OVERLAY, stock)
-        if resized_dialogue or moves:
-            relocations = [(*directories["FIELD"][name], target, size) for name, (target, size) in moves.items()]
-            version = key(current, resized_dialogue, relocations) if cache else None
-            current = remember(cache, "FIELD 로더 길이", number, version, update_dat_lengths,
-                               current, resized_dialogue, relocations)
-        if resized_backgrounds:
-            version = key(current, resized_backgrounds) if cache else None
-            current = remember(cache, "배경 로더 길이", number, version, update_mim_lengths,
-                               current, resized_backgrounds)
+        relocations = [(*directories["FIELD"][name], target, size) for name, (target, size) in moves.items()]
+        options = dict(loader or {}, changes=resized_dialogue, relocations=relocations, backgrounds=resized_backgrounds)
+        version = key(current, options) if cache else None
+        current = remember(cache, "FIELD 로더", number, version, patch_overlay, current, **options)
         changes = [(lba, data) for lba, data in changes if lba != address]
         changes.append((address, current))
 
@@ -121,23 +116,28 @@ def records_for_disc(disc, number, opening_only, graphics, opening_override=None
 def field_plan_for_cache(path):
     from text.field_edits import load_manifest
 
-    return {number: dict(maps) for number, maps in load_manifest(path).items()}
+    windows = {}
+    plan = load_manifest(path, windows=windows)
+    return {number: dict(maps) for number, maps in plan.items()}, windows
 
 
 def field_plans(manifests, *, cache=None):
     from text.workspace import metadata_path
 
     result = {}
+    windows = {}
     for manifest in manifests:
         version = key(cache.files((manifest, metadata_path(manifest)))) if cache else None
-        plan = remember(cache, "FIELD 편집 읽기", manifest.name, version, field_plan_for_cache, manifest)
+        plan, rows = remember(cache, "FIELD 편집 읽기", manifest.name, version, field_plan_for_cache, manifest)
+        if rows and manifest.suffix == ".toml":
+            windows[manifest] = rows
         for number, fields in plan.items():
             for name, rows in fields.items():
                 combined = result.setdefault(number, {}).setdefault(name, {})
                 if combined.keys() & rows.keys():
                     raise ValueError(f"Disc {number} {name}: repeated edit across field manifests")
                 combined.update(rows)
-    return result
+    return result, windows
 
 
 def load_edits(path, loader, cache):
@@ -177,6 +177,7 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
         if isinstance(graphics_edits, Path):
             graphics_edits = (graphics_edits,)
     edits = {}
+    windows = {}
     kernel_plan = {}
     scene_plan = {}
     world_plan = {}
@@ -197,7 +198,7 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
 
     if field_edits is not None:
         manifests = (field_edits,) if isinstance(field_edits, Path) else field_edits
-        edits = field_plans(manifests, cache=cache)
+        edits, windows = field_plans(manifests, cache=cache)
     if default_names or kernel_edits is not None or scene_edits is not None:
         from text import kernel
     if default_names:
@@ -279,12 +280,13 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                                     project, disc, number, reviewed_dialogue, command, comma_path)
             if window_asset is not None:
                 changes.append(window_asset)
+            loader = None
             if number in edits or default_names:
-                fields = field_text.apply(project, number, disc, fields, font, edits.get(number, {}),
-                                          fix_names=default_names,
-                                          display_window=window_asset[2] if window_asset is not None else None,
-                                          align_quotes=reviewed_dialogue, cache=cache,
-                                          window_sizing=prepared.window_sizing)
+                loader = field_text.apply(
+                    project, number, disc, fields, font, edits.get(number, {}), fix_names=default_names,
+                    display_window=window_asset[2] if window_asset is not None else None,
+                    align_quotes=reviewed_dialogue, cache=cache, window_sizing=prepared.window_sizing,
+                )
             if reviewed_dialogue:
                 line_layout.align_fields(disc, fields, font, cache=cache, number=number,
                                          display_window=window_asset[2] if window_asset is not None else None,
@@ -299,9 +301,7 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                 from font import name_build
 
                 if cache:
-                    from text.menu_catalog import SLOTS
-
-                    from text.menu_catalog import asset_path
+                    from text.menu_catalog import SLOTS, asset_path
 
                     runtime_assets = {asset_path(slot.asset, number) for slot in SLOTS}
                     runtime_assets.update({(None, f"SLPS_010.{56 + number}"), ("INIT", "WINDOW.BIN"),
@@ -323,7 +323,7 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
                     )
                 prepared.font_track = track
                 prepared.name_metadata.append(evidence)
-            records = records_for_disc(disc, number, opening_only, changes, field_payloads=fields, cache=cache)
+            records = records_for_disc(disc, number, opening_only, changes, field_payloads=fields, cache=cache, loader=loader)
             records.extend(name_records)
             prepared[number] = (path, records)
         return prepared
@@ -331,6 +331,7 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
     from build.parallel import run_discs
 
     prepared = PreparedDiscs()
+    prepared.window_rows = windows
     for part in run_discs(build_disc, jobs):
         if prepared.font_track and prepared.font_track != part.font_track:
             raise ValueError("the three name overlays disagree on the shared font track")
@@ -339,6 +340,14 @@ def prepare(project, opening_only=False, graphics_edits=None, reviewed_dialogue=
         prepared.window_sizing.update(part.window_sizing)
         prepared.update(part)
     return prepared
+
+
+def disc_cue(binary, *, font_source=None):
+    cue = f'FILE "{binary}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n'
+    if font_source is not None:
+        from font.name_build import cue_tail
+        cue += cue_tail(font_source)
+    return cue
 
 
 def build(project, output, ppf=False, opening_only=False, graphics_edits=None, reviewed_dialogue=False,
@@ -361,10 +370,7 @@ def build(project, output, ppf=False, opening_only=False, graphics_edits=None, r
         else:
             binary = f"{stem}.bin"
             write_image(source, output / binary, records)
-        cue = f'FILE "{binary}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n'
-        if prepared.font_track:
-            from font.name_build import cue_tail
-            cue += cue_tail(source)
+        cue = disc_cue(binary, font_source=source if prepared.font_track else None)
         (output / f"{stem}.cue").write_text(cue, encoding="utf-8", newline="\n")
         playlist.append(f"{stem}.cue")
     verify(prepared, output, ppf, check_playlist=False)

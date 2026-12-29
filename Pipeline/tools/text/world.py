@@ -11,7 +11,7 @@ from zlib import decompressobj
 
 from common import lzss
 from common.disc import Disc, image_path, open_base
-from font.stage import native_fonts
+from font.stage import bank_advances, native_fonts
 from text import field_edits, kernel, review, scene
 
 
@@ -85,16 +85,8 @@ def fonts(window, jp_window, font):
             reading.setdefault(raw, review.render([(raw, True)]))
         except (ValueError, IndexError):
             continue
-    metrics, atlases = native_fonts(window)
-    widths = {}
-    base = 0
-    for name, count, _ in atlases:
-        prefix = b"" if name == "base" else bytes.fromhex(name)
-        for index in range(count):
-            value = metrics[base + index]
-            widths[prefix + bytes([index])] = (value & 31) + (value >> 5)
-        base += count
-    return codes, reading, widths
+    metrics, _ = native_fonts(window)
+    return codes, reading, bank_advances(metrics)
 
 
 def display(tokens, reading=None):

@@ -5,12 +5,12 @@ from dataclasses import dataclass
 from hashlib import sha256
 from struct import pack, unpack_from
 
+from common.psx import Program, jal
 from common import lzss
 from common.disc import DATA_SECTOR, RAW_SECTOR, form1_sector
 from font.disc_bank import GLYPHS_PER_SECTOR, JP_LZS_ADDRESS, RECORD_BYTES, decompress_sector
 from font.name_keyboard import RESTORED_SYMBOLS, letter_glyph
 from font.psx_pages import read_glyph_source
-from font.psx_test import Program
 from font.rasterize import ks_hangul
 from font.stage import native_fonts, window_sections
 
@@ -97,7 +97,11 @@ def name_ordinals(raw):
 
 
 def build_charset(codes, glyph_source, japanese_window):
-    characters, packed, widths = read_glyph_source(glyph_source)
+    return charset_from_font(codes, read_glyph_source(glyph_source), japanese_window)
+
+
+def charset_from_font(codes, font, japanese_window):
+    characters, packed, widths = font
     hangul = ks_hangul()
     native = {char: codes[char] for char in hangul if char in codes}
     rare = tuple(char for char in hangul if char not in native)
@@ -115,18 +119,15 @@ def build_charset(codes, glyph_source, japanese_window):
     merged.update((char, encode_rare(i)) for i, char in enumerate(rare))
     if len({merged[char] for char in hangul}) != 2350:
         raise ValueError("the Hangul name encoding contains a collision")
-    from font.brackets import shifted
+    from font.brackets import packed_symbol
 
     metrics, japanese_banks = native_fonts(japanese_window)
     for ordinal, (slot, symbol) in enumerate(RESTORED_SYMBOLS.items(), RARE_COUNT):
         pixels = letter_glyph(japanese_banks, bytes((slot,)))
         if not any(pixels):
             raise ValueError(f"original name symbol {symbol} has no large glyph pixels")
-        bearing = metrics[slot] >> 5
-        levels = shifted(bytes(value // 85 for value in pixels), bearing)
-        bitmap = bytes(sum(levels[at + shift] << (2 * shift) for shift in range(4))
-                       for at in range(0, len(levels), 4))
-        records += bitmap + bytes(((metrics[slot] & 31) + bearing,))
+        bitmap, advance = packed_symbol(pixels, metrics[slot])
+        records += bitmap + bytes((advance,))
         merged[symbol] = encode_rare(ordinal)
     for ordinal, symbol in enumerate(SCALAR_SYMBOLS, RARE_COUNT + len(RESTORED_SYMBOLS)):
         slot = lookup[symbol]
@@ -197,10 +198,6 @@ def scratch_tile(window):
     if len(tile) != 72:
         raise ValueError("the naming renderer scratch tile is incomplete")
     return tile
-
-
-def _jal(address):
-    return 0x0C000000 | (address >> 2 & 0x03FFFFFF)
 
 
 def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=None, scalar_ordinals=()):
@@ -463,14 +460,14 @@ def runtime_bytes(base, bank_lba, stock_tile=bytes(72), draw_code=b"", small=Non
     p.imm(0x09, a2, sp, input_at)
     p.reg(0x21, a3, 0)
     p.imm(0x2B, 0, sp, input_at)
-    p.emit(_jal(CD_LOAD_FILE), 0)
+    p.emit(jal(CD_LOAD_FILE), 0)
     load(0x23, t0, sp, input_at)
     p.imm(0x09, t0, t0, -1)
     p.imm(0x0B, t0, t0, DATA_SECTOR - 4)
     p.branch(t0, 0, "cd_failed")
     p.imm(0x09, a0, sp, input_at)
     p.imm(0x09, a1, sp, output_at)
-    p.emit(_jal(JP_LZS_ADDRESS), 0)
+    p.emit(jal(JP_LZS_ADDRESS), 0)
     p.label("sector_ready")
     p.imm(0x0C, t0, s6, GLYPHS_PER_SECTOR - 1)
     p.shift(0, t1, t0, 5)

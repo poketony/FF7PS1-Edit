@@ -500,7 +500,7 @@ def run(project, apply):
     project = project.resolve()
     public = project / "Pipeline/편집할 파일/FIELD"
     files = {path.stem: path for path in editor.field_paths(public) if path.suffix == ".toml"}
-    output = project / "번역 작업/outputs"
+    output = project / "codex-lab/번역 작업/outputs"
     archive = draft.snapshot_path(project, 173)
     md = [(path, path.read_bytes()) for path in numbered(output.glob("*.md"))]
     known = files.keys()
@@ -521,9 +521,9 @@ def run(project, apply):
         else:
             add_outcome(row, "범위 밖", row["kind"])
     previous = {(r["field"], r["string_id"], v["disc"]): v["value"]["번역문"]
-                for r in json.loads((project / "Pipeline/tools/text/metadata/translation_import_173.json").read_bytes())["fields"]
+                for r in json.loads((project / "codex-lab/번역 작업/반영 기록/translation_import_173.json").read_bytes())["fields"]
                 for v in r["variants"]}
-    work = evidence(project / "번역 작업/work")
+    work = evidence(project / "codex-lab/번역 작업/work")
     initial = snapshot_hashes(project, [*[p for p, _ in md], *files.values(), *[editor.metadata_path(p) for p in files.values()]])
     for path in files.values():
         field_edits.load_manifest(path)
@@ -577,7 +577,7 @@ def run(project, apply):
     if not apply:
         return report
 
-    archive_path = project / "Pipeline/검수·보관" / ROLLBACK
+    archive_path = project / "codex-lab/보고서" / ROLLBACK
     report_path = archive_path.with_name(REPORT)
     if archive_path.exists() or report_path.exists():
         raise ValueError("이전 필드 반영 보고서 또는 되돌리기 파일이 이미 있습니다")

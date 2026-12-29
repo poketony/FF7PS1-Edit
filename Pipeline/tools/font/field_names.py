@@ -1,8 +1,8 @@
 import gzip
 from struct import pack_into, unpack_from
 
+from common.psx import Program
 from font.name_runtime import GLYPH_COUNT
-from font.psx_test import Program
 
 
 NAMED_CHARACTER = 0x800CEA24

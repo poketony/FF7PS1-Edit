@@ -412,7 +412,7 @@ def export(project, output, font, formations=(), revision=None):
     if revision is not None:
         from build.stage import STEM
 
-    modern = references(project / "Pipeline" / "원본자료" / "리메이크-리버스")
+    modern = references(project / "codex-lab" / "원본자료" / "리메이크-리버스")
     selected = defaultdict(list)
     for formation in formations:
         selected[formation // 4].append(formation)

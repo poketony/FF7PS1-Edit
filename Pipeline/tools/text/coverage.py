@@ -1,10 +1,11 @@
 """On-demand source coverage audit. This is not part of a normal rebuild."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import gzip
 from hashlib import sha256
 import json
 from pathlib import Path
+from struct import error
 import sys
 from unicodedata import normalize
 
@@ -356,13 +357,203 @@ def audit(project, overlay=None):
     return result
 
 
+def slot_bounds(event, graph):
+    """Bound an inherited window without choosing a particular actor or branch."""
+    from struct import unpack_from
+    from text.field_layout import FRAME_HEIGHT, ROW_HEIGHT, script
+
+    sizes = defaultdict(lambda: {(304, 73)})
+    rows = defaultdict(set)
+    code = event.scriptCode
+    for block in graph.values():
+        for at in block.instructions:
+            if code[at] in (script.Op.WSIZE, script.Op.WSIZW):
+                sizes[code[at + 1]].add(unpack_from("<hh", code, at + 6))
+            elif code[at] == 0x55:
+                rows[code[at + 1]].add(code[at + 2] * ROW_HEIGHT + FRAME_HEIGHT)
+    return {slot: (min(w for w, _ in sizes[slot]),
+                   min({h for _, h in sizes[slot]} | rows[slot])) for slot in range(4)}
+
+
+def has_event_header(data):
+    from common import lzss
+
+    length = int.from_bytes(data[:4], "little")
+    if not 0 < length <= len(data) - 4:
+        return False
+    try:
+        return lzss.decompress(data[4:4 + length])[:4] == b"\x00\x50\x11\x80"
+    except (IndexError, ValueError, error):
+        return False
+
+
+def loader_records(disc):
+    from struct import iter_unpack
+    from font.field_runtime import FIELD_COUNT, FIELD_FILES
+
+    raw = gzip.decompress(disc.file("FIELD", "FIELD.BIN")[1][8:])
+    table = raw[FIELD_FILES:FIELD_FILES + FIELD_COUNT * 24]
+    return set(iter_unpack("<II16x", table))
+
+
+def original_scroll(original, layout, index, at, windows):
+    """Match the native one-page scrolling layout and the visible ASK cursor range."""
+    from text.field_layout import _message_shape, script, script_graph, window_definitions
+
+    if index >= len(original.strings) or not original.strings[index]:
+        return False
+    rows, _ = _message_shape(layout.strings[index])
+    if len(rows) != 1 or rows != _message_shape(original.strings[index])[0]:
+        return False
+    ask = layout.raw[at] == script.Op.ASK
+    length = 7 if ask else 3
+    if original.raw[at:at + length] != layout.raw[at:at + length]:
+        return False
+    source = window_definitions(original, *script_graph(original), audit=True).get(at)
+    if not source or source[0] != windows:
+        return False
+    for _, geometry in windows:
+        visible = (geometry[3] - 9) // 16
+        if visible < 1 or rows[0] <= visible:
+            return False
+        if ask:
+            first, last = layout.raw[at + 4:at + 6]
+            if not 0 <= first <= last < visible:
+                return False
+    return bool(windows)
+
+
+def audit_windows(project):
+    """Read every published MES/ASK, including rows absent from the edit plan."""
+    from build.stage import STEM
+    from build.current import RELEASE
+    from common.disc import PatchedDisc
+    from font.field_runtime import field_font
+    from font.stage import advances
+    from text.field_layout import BODY_MARGIN, WRAP_MARGIN, message_extent, script_graph, window_definitions
+
+    counts, issues = Counter(), []
+    for number in (1, 2, 3):
+        patch = project / RELEASE / f"{STEM}-Disc{number}.ppf"
+        with (image_path(project / "OriginalROM", number).open("rb") as stream,
+              image_path(project / "OriginalROM-JP", number).open("rb") as original):
+            disc = PatchedDisc(stream, patch.read_bytes())
+            sources = (Disc(original), Disc(stream), disc)
+            records = [(src, src.directory(*src.root["FIELD"]), loader_records(src)) for src in sources]
+            native = advances(disc.file("INIT", "WINDOW.BIN")[1])
+            files = disc.directory(*disc.root["FIELD"])
+            dummy = disc.read(*files["DUMMY.DAT"]) if "DUMMY.DAT" in files else None
+            for name, (lba, size) in files.items():
+                if not name.endswith(".DAT"):
+                    continue
+                counts["DAT"] += 1
+                data = disc.read(lba, size)
+                try:
+                    layout = None
+                    layout = review.read_field(field_edits.restore_split_messages(name, data))
+                    _, widths = field_font(layout.raw, {}, native)
+                except (ValueError, IndexError, error) as exc:
+                    if data == dummy:
+                        counts["DUMMY와 동일"] += 1
+                        continue
+                    if (size == 2048 and layout is None and not has_event_header(data)
+                            and all(directory.get(name) in table and src.read(*directory[name]) == data
+                                    for src, directory, table in records)):
+                        counts["원본 동일 비이벤트 단일 섹터"] += 1
+                        continue
+                    counts["DAT 판독 불가"] += 1
+                    issues.append([number, name, None, "DAT 판독 불가", str(exc)])
+                    continue
+                if not layout.warning and not any(ref["opcode"] in ("mes", "ask")
+                                                  for refs in layout.references.values() for ref in refs):
+                    counts["대사창 호출 없음"] += 1
+                    continue
+                original_layout = None
+                causes = defaultdict(set)
+                bounds = {}
+                try:
+                    event, graph = script_graph(layout)
+                    definitions = window_definitions(layout, event, graph, causes=causes, audit=True)
+                    if any(unknown for _, unknown in definitions.values()):
+                        bounds = slot_bounds(event, graph)
+                except (ValueError, KeyError, IndexError, error) as exc:
+                    counts["창 추적 실패 DAT"] += 1
+                    issues.append([number, name, None, "창 추적 실패 DAT", str(exc)])
+                    definitions = {}
+                if layout.warning:
+                    counts["부분 판독 DAT"] += 1
+                    issues.append([number, name, None, "부분 판독 DAT", layout.warning])
+                for index, refs in layout.references.items():
+                    calls = [ref for ref in refs if ref["opcode"] in ("mes", "ask")]
+                    if not calls:
+                        continue
+                    extent_px = message_extent(layout, index, None, widths, {}, False)
+                    # Published lines already contain indentation. Exclude optional review padding.
+                    needed = (extent_px[0] - BODY_MARGIN + WRAP_MARGIN, extent_px[1]) if extent_px else None
+                    for ref in calls:
+                        at = 28 + int(ref["script_offset"], 16)
+                        windows, unresolved = definitions.get(at, ([], True))
+                        sizes = [window[2:] for _, window in windows if window is not None]
+                        counts["호출"] += 1
+                        reasons = []
+                        if unresolved or not sizes or len(sizes) != len(windows):
+                            lower = bounds.get(ref["window"])
+                            if needed and lower and needed[0] <= lower[0] and needed[1] <= lower[1]:
+                                counts["상속 창 최소 크기 이내"] += 1
+                            else:
+                                reasons.append("창 확인 불가")
+                        if not needed:
+                            reasons.append("문구 측정 불가")
+                        elif any(needed[0] > w or needed[1] > h for w, h in sizes):
+                            scroll = False
+                            if len(sizes) == len(windows) and all(needed[0] <= w for w, _ in sizes):
+                                try:
+                                    if original_layout is None:
+                                        original_layout = review.read_field(sources[0].file("FIELD", name)[1])
+                                    scroll = original_scroll(original_layout, layout, index, at, windows)
+                                except (ValueError, KeyError, IndexError, error):
+                                    pass
+                            reasons.append("일판과 동일한 행 스크롤" if scroll else "범위 초과 후보")
+                        if reasons:
+                            counts.update(reasons)
+                            detail = ref["opcode"]
+                            if causes.get(at) or unresolved or len(sizes) != len(windows):
+                                why = ", ".join(sorted(causes[at])) or "경로 미확정"
+                                detail += f" (창 {ref['window']} · {why})"
+                            issues.append([number, name, index, " / ".join(reasons), detail, ref["script_offset"], needed, sizes])
+                        else:
+                            counts["크기 이내"] += 1
+    return dict(counts), issues
+
+
+def window_report(project):
+    import csv
+    from io import StringIO
+
+    counts, issues = audit_windows(project)
+    report = project / "codex-lab/보고서/발행본-대사창.tsv"
+    output = StringIO()
+    writer = csv.writer(output, delimiter="\t", lineterminator="\n")
+    writer.writerow(["디스크", "필드", "대사 번호", "판정", "호출 또는 사유", "호출 위치", "필요 크기", "창 크기 후보"])
+    grouped = defaultdict(list)
+    for disc, name, index, reason, detail, *dims in issues:
+        offset, need, sizes = dims or ("", None, [])
+        minimum = f"{need[0]}×{need[1]}" if need else ""
+        windows = ", ".join(f"{w}×{h}" for w, h in sizes)
+        grouped[name, index, reason, detail, offset, minimum, windows].append(str(disc))
+    for row, discs in sorted(grouped.items(), key=lambda pair: "초과" not in pair[0][2]):
+        writer.writerow(["·".join(discs), *row])
+    workspace._write_text(report, "\ufeff" + output.getvalue(), newline="")
+    return {**counts, "보고서": str(report)}
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--project", type=Path, default=Path(__file__).resolve().parents[3])
     cli.add_argument("--output", type=Path)
     args = cli.parse_args()
     result = audit(args.project)
-    output = args.output or args.project / "Pipeline/검수·보관/텍스트-범위-대조.json"
+    output = args.output or args.project / "codex-lab/보고서/텍스트-범위-대조.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"uncovered_count": result["uncovered_count"], "report": str(output),

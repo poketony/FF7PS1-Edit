@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from struct import pack, unpack_from
 
+from common.psx import LARGE_DRAW, SMALL_DRAW, jal
 from font.name_runtime import encode_rare
 
 
@@ -104,8 +105,8 @@ def patch_asset(asset, data):
         if result[:8] != b"PS-X EXE":
             raise ValueError("KERNEL UI requires the native PS-X executable")
         load = unpack_from("<I", result, 0x18)[0]
-    old = pack("<I", 0x0C000000 | ((0x80027300 >> 2) & 0x3FFFFFF))
-    new = pack("<I", 0x0C000000 | ((0x80026EF0 >> 2) & 0x3FFFFFF))
+    old = pack("<I", jal(SMALL_DRAW))
+    new = pack("<I", jal(LARGE_DRAW))
     changed = 0
     for address in addresses:
         at = address - load + 0x800 if key == "ROOT" else address

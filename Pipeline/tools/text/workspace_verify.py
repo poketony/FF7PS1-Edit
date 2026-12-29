@@ -57,8 +57,12 @@ def main():
      original=user['sample']['번역문']
      user['sample']['번역문']=original+'가'
      assert workspace.compile_view(user,mixed)[0]['text'].endswith('가')
-     user['sample']['번역문']=original.replace('HP','XX')
-     results['mixed_source_english_rejected']=rejected(lambda:workspace.compile_view(user,mixed))
+     user['sample']['번역문']=original.replace('HP','100HP 100MP')
+     assert '100HP 100MP' in workspace.compile_view(user,mixed)[0]['text']
+     results['mixed_hp_with_digits']=True
+     protected=deepcopy(mixed)
+     protected['rows']['sample']['editable']=False
+     results['protected_row_rejected']=rejected(lambda:workspace.compile_view(user,protected))
      patched=deepcopy(found);patched['text']+=' QUICK'
      inf=workspace._scalar_info(patched,'kernel',sources)
      m={'version':1,'kind':'kernel','rows':{'sample':inf}};v=workspace._view(m)
@@ -128,8 +132,11 @@ def main():
      rejected(lambda:workspace.compile_view(b,m,path.name))
     results['name_color_wait_tags_rejected']=True
     path,v,m=pair('FIELD/4SBWY_3.DAT.json');key=next(k for k,info in m['rows'].items() if info['seed']['string_id']==33)
-    b=deepcopy(v);b[key]['번역문']=b[key]['번역문'].replace('ID','XX')
-    results['field_english_rejected']=rejected(lambda:workspace.compile_view(b,m,path.name))
+    b=deepcopy(v);b[key]['번역문']+=' PART2'
+    edits=workspace.compile_view(b,m,path.name)
+    assert any(' PART2' in run for entry in edits for run in entry.get('rewrite_runs',()))
+    field_edits.group_manifest(edits)
+    results['field_alphanumeric_label']=True
     b=deepcopy(v);b[key]['일본어']+='x'
     results['japanese_source_rejected']=rejected(lambda:workspace.compile_view(b,m,path.name))
     b=deepcopy(v);b[key+'new']=b.pop(key)

@@ -1,4 +1,3 @@
-import gzip
 import json
 import re
 from bisect import bisect_right
@@ -6,7 +5,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 from hashlib import sha256
 from io import BytesIO
-from struct import error, pack, pack_into, unpack_from
+from struct import error, pack, unpack_from
 
 from PIL import Image
 
@@ -372,21 +371,3 @@ def edit_for_disc(project, disc, number, entry, folder):
     if read_mim(result) != edited:
         raise ValueError(f"{asset}: the edited MIM failed its LZSS round trip")
     return result
-
-
-def update_mim_lengths(overlay, changes):
-    from font.field_runtime import FIELD_COUNT, FIELD_FILES, pack_overlay
-
-    raw = bytearray(gzip.decompress(overlay[8:]))
-    if len(raw) < FIELD_FILES + FIELD_COUNT * 24:
-        raise ValueError("the field overlay has no complete MIM file table")
-    for lba, before, after in changes:
-        offsets = [FIELD_FILES + row * 24 + 8 for row in range(1, FIELD_COUNT)]
-        entries = [at for at in offsets if unpack_from("<2I", raw, at) == (lba, before)]
-        if len(entries) != 1 or not before < after <= data_allocation(before):
-            raise ValueError(f"could not safely resize the MIM entry at LBA {lba}")
-        pack_into("<I", raw, entries[0] + 4, after)
-    result = overlay[:8] + pack_overlay(raw, capacity=len(overlay) - 8)
-    if len(result) > len(overlay):
-        raise ValueError("the updated field overlay exceeds its original allocation")
-    return result.ljust(len(overlay), b"\0")

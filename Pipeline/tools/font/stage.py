@@ -246,13 +246,21 @@ def generate(project, reference_font, output):
     return report
 
 
+def glyph_advance(metric):
+    """12px glyphs store the left bearing in the high three bits."""
+    return (metric & 31) + (metric >> 5)
+
+
 def advances(window):
-    widths = window_sections(window)[-1]
+    return bank_advances(window_sections(window)[-1])
+
+
+def bank_advances(widths):
     result = {}
     start = 0
     for label, _, _, _, count in NATIVE_BANKS:
         prefix = b"" if label == "base" else bytes.fromhex(label)
         for index, value in enumerate(widths[start:start + count]):
-            result[prefix + bytes((index,))] = (value & 31) + (value >> 5)
+            result[prefix + bytes((index,))] = glyph_advance(value)
         start += count
     return result

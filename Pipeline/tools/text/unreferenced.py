@@ -14,6 +14,14 @@ from text import field_edits, review, workspace
 RELATIVE = Path("Pipeline/편집할 파일/FIELD") / workspace.UNUSED_FIELD
 
 
+def compact_copies(seed):
+    # Source guards are inherited from the seed unless this slot differs.
+    for copy in seed["copies"]:
+        for name in ("japanese_hex", "patched_hex"):
+            if copy.get(name) == seed[name]:
+                del copy[name]
+
+
 def source_rows(project):
     existing = set()
     for path in workspace.field_paths(project / "Pipeline/편집할 파일/FIELD"):
@@ -90,7 +98,7 @@ def prepare(project, output_project=None):
         first = copies[0]
         seed = {**first, "copies": copies, "unreferenced": True, "japanese_layout": True,
                 "flexible_layout": True, "rewrite_runs": []}
-        # Keep raw byte guards internal; public files have only the two text columns.
+        compact_copies(seed)
         rows[key] = {**info, "seed": seed, "editable": True, "emit": False}
         view[key] = {"일본어": info["japanese"], "번역문": info["baseline"]}
         locations = ", ".join(f'{c["field"]} #{c["string_id"]}' for c in copies[:3])

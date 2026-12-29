@@ -168,10 +168,15 @@ class EventSection:
                     codeOffset += instructionSize(self.scriptCode, codeOffset)
 
         # Also look for double-RET instructions in regular scripts and
-        # add pseudo entry points after them
+        # add pseudo entry points after them. Actors often share addresses.
+        # Entry points only accumulate, so a second scan cannot reach new code.
+        scanned = set()
         for i in range(numActors):
-            for j in range(1, 32):
-                codeOffset = self.actorScripts[i][j] - self.scriptBaseAddress
+            for address in self.actorScripts[i][1:32]:
+                if address in scanned:
+                    continue
+                scanned.add(address)
+                codeOffset = address - self.scriptBaseAddress
 
                 while codeOffset < (len(self.scriptCode) - 2):
                     if self.scriptCode[codeOffset] == Op.RET and self.scriptCode[codeOffset + 1] == Op.RET:

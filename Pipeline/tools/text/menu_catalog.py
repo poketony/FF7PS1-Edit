@@ -9,12 +9,10 @@ import re
 from struct import pack, pack_into, unpack_from
 from unicodedata import normalize
 
-from font.psx_test import Program
+from common.psx import LARGE_DRAW, Program, SMALL_DRAW, jal, jump
 from text.ff7tools.ff7text import decodeKernel
 
 
-SMALL_DRAW = 0x80027300
-LARGE_DRAW = 0x80026EF0
 
 COIN_CAPTION = "ぜになげご"
 COIN_PROMPT, COIN_UNIT, COIN_REMAINING, COIN_POOL_END = 0x538C0, 0x538D0, 0x538D4, 0x538DC
@@ -50,16 +48,16 @@ def mixed_draw_program(address, current_small_draw):
     p.label("effect")
     p.imm(0x0E, 3, 2, 0x10)  # GIL UP is already encoded for native8.
     p.branch(3, 0, "native")
-    p.emit(0x08000000 | (current_small_draw >> 2 & 0x03FFFFFF), 0)
+    p.emit(jump(current_small_draw), 0)
     p.label("native")
-    p.emit(0x08000000 | (SMALL_DRAW >> 2 & 0x03FFFFFF), 0)
+    p.emit(jump(SMALL_DRAW), 0)
     return p.binary(address)
 
 
 def custom_button_draw_program(address, current_small_draw):
     """Every custom-button label, including PAUSE, now has an editable row."""
     p = Program()
-    p.emit(0x08000000 | (current_small_draw >> 2 & 0x03FFFFFF), 0)
+    p.emit(jump(current_small_draw), 0)
     return p.binary(address)
 
 
@@ -972,19 +970,19 @@ def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_dra
             target = current_small_draw
         if not isinstance(target, int) or target & 3:
             raise ValueError("current small-font renderer/dispatch is not ready")
-        old, new = (0x0C000000 | (target >> 2 & 0x03FFFFFF) for target in (SMALL_DRAW, target))
+        old, new = jal(SMALL_DRAW), jal(target)
         if unpack_from("<I", stock, at)[0] != old:
             raise ValueError(f"{asset}: original call is not an 8px string draw at {at:#x}")
-        accepted = {old, new, 0x0C000000 | (LARGE_DRAW >> 2 & 0x03FFFFFF)}
+        accepted = {old, new, jal(LARGE_DRAW)}
         if page_wrappers is not None:
-            accepted.update(0x0C000000 | (value >> 2 & 0x03FFFFFF)
+            accepted.update(jal(value)
                             for key, value in page_wrappers.items() if key.startswith("large_"))
         if unpack_from("<I", raw, at)[0] not in accepted:
             raise ValueError(f"{asset}: unexpected menu draw call at {at:#x}")
         pack_into("<I", changed, at, new)
     for address in SMALL_CALLS.get(asset, ()):
         at = _call_offset(asset, address, raw)
-        if unpack_from("<I", raw, at)[0] != (0x0C000000 | (SMALL_DRAW >> 2 & 0x03FFFFFF)):
+        if unpack_from("<I", raw, at)[0] != jal(SMALL_DRAW):
             raise ValueError(f"{asset}: the preserved 8px label renderer changed")
     values = compile_view(asset, view)
     for slot, _, _ in entries:
@@ -1001,8 +999,8 @@ def apply_asset(asset, raw, japanese, stock, codes, metric, view=None, mixed_dra
         if mixed_draw_address is None:
             raise ValueError("the equipment effects need the resident mixed-font dispatch address")
         old = unpack_from("<I", raw, mixed_at)[0]
-        new = 0x0C000000 | (mixed_draw_address >> 2 & 0x03FFFFFF)
-        if old not in (0x0C000000 | (SMALL_DRAW >> 2 & 0x03FFFFFF), new):
+        new = jal(mixed_draw_address)
+        if old not in (jal(SMALL_DRAW), new):
             raise ValueError("the mixed equipment label/name call changed")
         pack_into("<I", changed, mixed_at, new)
     for at, word, spacing, height in LINE_ANCHORS.get(asset, ()):
@@ -1103,7 +1101,7 @@ EVIDENCE = (
 
 
 def verify_evidence(project):
-    path = Path(project) / "Pipeline" / "원본자료" / "리메이크-리버스" / "Remake.csv"
+    path = Path(project) / "codex-lab" / "원본자료" / "리메이크-리버스" / "Remake.csv"
     with path.open(encoding="utf-8-sig", newline="") as stream:
         rows = [(number, row) for number, row in enumerate(csv.DictReader(stream), 2)]
     result = {}

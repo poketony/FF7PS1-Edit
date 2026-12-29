@@ -3,14 +3,12 @@
 from hashlib import sha256
 from struct import pack, pack_into, unpack_from
 
+from common.psx import ADD_PRIM, LARGE_DRAW as DRAW_STRING, POLY_PTR, Program, SMALL_GLYPH, emit_merge_tile, jal, jump
 from font.name_runtime import GLYPH_COUNT
 
-from font.menu_test import ADD_PRIM, POLY_PTR, jal
-from font.psx_test import Program, emit_merge_tile
 
 
 MEASURE = 0x80026B1C
-DRAW_STRING = 0x80026EF0
 DIALOG = 0x8001D684
 BUFFER_START = 0x80077DC8
 BUFFER_MIDDLE = BUFFER_START + 12288
@@ -26,7 +24,7 @@ PACKET_BYTES = 204
 ANCHORS = (
     (0x800126FC, 0x80012714, "30d4103c683a364345ed7651fb51d6150628413e898e0a046c504d50682f0854"),
     (MEASURE, 0x80026C08, "2e04a7fae5f996daff0594f24e0e624b905598ab868c11b932ce0aa178850e48"),
-    (DRAW_STRING, 0x80027038, "a2d89d0befcf24237725393fc58717fbf9bdbd8e1c5bfab663e21831003ff2e3"),
+    (DRAW_STRING, SMALL_GLYPH, "a2d89d0befcf24237725393fc58717fbf9bdbd8e1c5bfab663e21831003ff2e3"),
     (DIALOG, 0x8001DDDC, "82641d6a749da60ba4e23aec62ef9aa2e8ab9f6c1f3125a2a67438f78505d53f"),
 )
 HOOKS = (
@@ -34,10 +32,6 @@ HOOKS = (
     (0x80026F28, bytes.fromhex("00000392ff000234"), "menu"),
     (0x8001D72C, bytes.fromhex("06ff63240500622c"), "dialog"),
 )
-
-
-def jump(address):
-    return 0x08000000 | (address >> 2 & 0x03FFFFFF)
 
 
 def page_wrapper_program(address, room_address):

@@ -320,7 +320,7 @@ def initialize(project):
     entries.sort(key=lambda row:row["file"])
     source_atlases=[]
     for folder,window in (("일판",japanese),("기존한글판",stock)):
-        relative=Path("Pipeline/원본자료")/folder/"공통/INIT/WINDOW.BIN/작은 글꼴.png"
+        relative=Path("codex-lab/원본자료")/folder/"공통/INIT/WINDOW.BIN/작은 글꼴.png"
         _write_source(project/relative,_atlas_png(window))
         source_atlases.append(str(relative))
     manifest={"version":1,"glyphs":entries,"original_atlases":source_atlases,

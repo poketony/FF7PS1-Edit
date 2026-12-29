@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 import json
 from struct import error
 
-from build.cache import identity
+from build.cache import identity, key
 from text import field_layout, review, workspace
 from text.field_edits import restore_split_messages
 
@@ -97,18 +97,15 @@ def window_notes(sources, name, metadata, view, *, directories=None):
     return notes
 
 
-def size_reports(view, metadata, name, sizing):
+def size_reports(rows, name, sizing):
     reports = {}
-    for key, row in metadata["rows"].items():
-        seed = row["seed"]
-        if "string_id" not in seed:
-            continue
-        sizes = [sizing.get((disc, name), {}).get(seed["string_id"]) for disc in seed["discs"]]
+    for key, (index, discs, manual) in rows.items():
+        sizes = [sizing.get((disc, name), {}).get(index) for disc in discs]
         if not any(size is not None for size in sizes):
             continue
         by_summary = defaultdict(list)
         presets = []
-        for disc, size in zip(seed["discs"], sizes, strict=True):
+        for disc, size in zip(discs, sizes, strict=True):
             geometry, needed = size or ((), None)
             current = ", ".join(f"{w}×{h}px" for w, h in geometry) or "크기를 직접 바꿀 수 있는 설정 없음"
             minimum = f" · 권장 {needed[0]}×{needed[1]}px" if needed is not None else ""
@@ -119,28 +116,40 @@ def size_reports(view, metadata, name, sizing):
         summary = " / ".join("디스크 " + "·".join(discs) + ": " + note
                              for note, discs in by_summary.items())
         preset = None
-        if len(presets) == len(sizes) and workspace.WINDOW_SIZE not in view[key]:
+        if len(presets) == len(sizes) and not manual:
             preset = tuple(map(max, zip(*presets, strict=True)))
         reports[key] = summary, preset
     return reports
 
 
-def refresh_build_sizes(paths, sizing, cache):
-    names = {name for _, name in sizing}
+def _changed_reports(path, rows, sizing):
+    reports = size_reports(rows, path.stem, sizing)
+    text = path.read_bytes().decode("utf-8")
+    # Cache only the computed notes. Never restore dialogue from a cache.
+    return reports if workspace.render_window_sizes(text, reports) != text else None
+
+
+def refresh_build_sizes(windows, sizing, cache):
+    by_name = defaultdict(dict)
+    for (disc, name), sizes in sizing.items():
+        by_name[name][disc, name] = sizes
     updated = 0
-    for path in paths:
-        if path.suffix != ".toml" or path.stem not in names:
+    for path, rows in windows.items():
+        if path.stem not in by_name:
             continue
-        expected = cache.seen_files.get(path)
-        if expected is None or identity(path) != expected:
+        meta = workspace.metadata_path(path)
+        expected = cache.seen_files.get(path), cache.seen_files.get(meta)
+        if (identity(path), identity(meta)) != expected:
+            continue
+        sizes = by_name[path.stem]
+        version = key(cache.files((path, meta)), sorted(sizes.items()))
+        reports = cache.remember("필드 창 안내", path.name, version, _changed_reports, path, rows, sizes)
+        if reports is None:
             continue
         raw = path.read_bytes()
-        view = workspace.parse_view(path, raw)
-        metadata = json.loads(workspace.metadata_path(path).read_bytes())
-        reports = size_reports(view, metadata, path.stem, sizing)
         new = workspace.render_window_sizes(raw.decode("utf-8"), reports)
-        if new.encode("utf-8") != raw and identity(path) == expected:
-            workspace._write_text(path, new, newline="")
+        if new.encode("utf-8") != raw and (identity(path), identity(meta)) == expected:
+            workspace._write_text(path, new, newline="", expected=raw)
             written = identity(path)
             if path.read_bytes() == new.encode("utf-8") and identity(path) == written:
                 cache.seen_files[path] = written
@@ -149,9 +158,8 @@ def refresh_build_sizes(paths, sizing, cache):
 
 
 def annotate_fields(project, names=None):
-    from font.field_runtime import read_field_glyphs
+    from font.field_runtime import field_font
     from font.stage import advances
-    from text.field_edits import with_japanese_capitals
 
     directory = project / "Pipeline/편집할 파일/FIELD"
     counts = Counter()
@@ -171,25 +179,21 @@ def annotate_fields(project, names=None):
             discs = {disc for key in notes for disc in metadata["rows"][key]["seed"]["discs"]
                      if "string_id" in metadata["rows"][key]["seed"]}
             for disc in sorted(discs):
-                jp, _, built, _, _, lookup, _ = sources.disc(disc)
+                _, _, built, _, _, lookup, _ = sources.disc(disc)
                 if disc not in fonts:
-                    chars, _, metrics = with_japanese_capitals(sources.font, jp.file("INIT", "WINDOW.BIN")[1])
-                    fonts[disc] = (advances(built.file("INIT", "WINDOW.BIN")[1]), dict(zip(chars, metrics, strict=True)))
-                native, font = fonts[disc]
+                    fonts[disc] = advances(built.file("INIT", "WINDOW.BIN")[1])
                 try:
                     layout = review.read_field(restore_split_messages(path.stem, field_data(built, path.stem, directories)))
                 except (KeyError, ValueError, IndexError, error):
                     continue
                 if layout.warning:
                     continue
-                glyphs = read_field_glyphs(layout.raw, lookup)
-                metrics = {code: (font[char] & 31) + (font[char] >> 5)
-                           for code, char in glyphs.items() if char in font}
+                glyphs, widths = field_font(layout.raw, lookup, fonts[disc])
                 sizes = {}
-                field_layout.resize_ordinary(layout, {}, native | metrics, glyphs, {}, set(), path.name,
+                field_layout.resize_ordinary(layout, {}, widths, glyphs, {}, set(), path.name,
                                              sizing=sizes)
                 sizing[disc, path.stem] = sizes
-            reports = size_reports(view, metadata, path.stem, sizing)
+            reports = size_reports(workspace.window_rows(view, metadata), path.stem, sizing)
             text = workspace.render_window_sizes(workspace.render_window_notes(raw.decode("utf-8"), notes), reports)
             annotated = workspace.parse_view(path, text.encode("utf-8"))
             if (view != annotated or workspace.compile_view(annotated, metadata, path.name) != workspace.read_manifest(path)
@@ -201,6 +205,6 @@ def annotate_fields(project, names=None):
                     print(f"{path.name}: 편집 중인 파일의 창 크기 안내 갱신을 건너뜁니다.", flush=True)
                     counts["skipped_files"] += 1
                     continue
-                workspace._write_text(path, text, newline="")
+                workspace._write_text(path, text, newline="", expected=raw)
                 counts["updated_files"] += 1
     return dict(counts)

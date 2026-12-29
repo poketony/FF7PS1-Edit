@@ -1,10 +1,10 @@
 """Native-code Hangul name keyboard and temporary cache for saved names."""
 from struct import pack, pack_into, unpack_from
 
-from font.name_keyboard import EXTRA_SYMBOL_ORDER, SPACE_CODE, TABLES, TRAIL_BYTES, jump, symbol_code
+from common.psx import Program, SMALL_DRAW, jump
+from font.name_keyboard import EXTRA_SYMBOL_ORDER, SPACE_CODE, TABLES, TRAIL_BYTES, symbol_code
 from font.name_runtime import MENU_KEYS_OFFSET, NAME_BYTES as CHOCOBO_NAME_BYTES, PARTY_NAME_BYTES
 from font.name_menu import MENU_RAM, NAME_BUFFER, DRAW_STRING
-from font.psx_test import Program
 
 LOAD_SIZE = 0x1C000
 UI = MENU_RAM + 0xC800
@@ -671,7 +671,7 @@ def indicator_program():
     p.imm(0x28, 10, 6, 5)
     p.imm(0x0D, 4, 0, 240)
     p.imm(0x0D, 5, 0, KEY_Y)
-    p.emit(jump(0x80027300, link=True))
+    p.emit(jump(SMALL_DRAW, link=True))
     p.imm(0x0D, 7, 0, 7)
     # The ordering table executes backwards: queue this mode after the small
     # indicator so it executes before it, independently of the large key grid.

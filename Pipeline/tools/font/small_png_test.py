@@ -244,7 +244,7 @@ def resource_override(project):
 
 def verify(project):
     project = Path(project)
-    guarded = (project / small_png.META, project / small_png.SHEET, project / "작은 글꼴 번역 검수.json")
+    guarded = (project / small_png.META, project / small_png.SHEET, project / "codex-lab/검수/작은 글꼴 번역 검수.json")
     before = {str(path): sha256(path.read_bytes()).hexdigest() for path in guarded}
     report = {"png_formats": png_formats(), "sheet_formats": sheet_formats(), "workspace": initial_workspace(project)}
     report["resource"], current_window = resource_override(project)

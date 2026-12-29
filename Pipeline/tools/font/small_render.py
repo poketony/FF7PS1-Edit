@@ -5,14 +5,12 @@ inside one GPU packet, which restores J before any subsequent primitive.
 """
 from struct import pack
 
+from common.psx import ADD_PRIM, POLY_PTR, Program, SMALL_GLYPH as SINGLE, jal
 from font.name_runtime import GLYPH_COUNT
-from font.psx_test import Program
-from font.menu_test import ADD_PRIM, POLY_PTR, jal
 
 BANK = 0x801EC000
 RECORDS = 32
 PACKET_BYTES = 112
-SINGLE = 0x80027038
 DEST = 1018 | (400 << 16)
 
 

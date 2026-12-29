@@ -49,14 +49,14 @@ def aliases(source, expected, target):
 
 
 def snapshot_path(project, last_batch):
-    return project / "Pipeline/검수·보관" / f"번역-선반영-{last_batch}-기준.zip"
+    return project / "codex-lab/보고서" / f"번역-선반영-{last_batch}-기준.zip"
 
 
 def freeze(project, last_batch):
     path = snapshot_path(project, last_batch)
     if path.exists():
         raise ValueError(f"existing translation snapshot is preserved: {path}")
-    files = [p for p in (project / "번역 작업/outputs").glob("*.md")
+    files = [p for p in (project / "codex-lab/번역 작업/outputs").glob("*.md")
              if int(p.name.split("-")[0]) <= last_batch]
     from text.workspace import field_paths
 
@@ -65,12 +65,13 @@ def freeze(project, last_batch):
                    "tools/text/metadata/FIELD", "tools/text/metadata/INIT",
                    "tools/text/metadata/BATTLE", "tools/text/metadata/WORLD"):
         files.extend((project / "Pipeline" / folder).glob("*.json"))
+    path.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(path, "x", compression=ZIP_DEFLATED) as archive:
         for file in sorted(files):
             before = file.read_bytes()
             if file.read_bytes() != before:
                 raise ValueError(f"input changed during snapshot: {file}")
-            archive.writestr(file.relative_to(project).as_posix(), before)
+            archive.writestr(file.relative_to(project).as_posix().removeprefix("codex-lab/"), before)
         release = {p.name: sha256(p.read_bytes()).hexdigest()
                    for p in (project / "빌드 결과").iterdir() if p.is_file()}
         archive.writestr("release-sha256.json", json.dumps(release, indent=2))
@@ -84,7 +85,7 @@ def documents(project, last_batch):
             names = sorted((n for n in archive.namelist() if n.startswith("번역 작업/outputs/")),
                            key=lambda n: int(Path(n).name.split("-")[0]))
             return [(Path(n), archive.read(n)) for n in names]
-    return [(p, p.read_bytes()) for p in sorted((project / "번역 작업/outputs").glob("*.md"),
+    return [(p, p.read_bytes()) for p in sorted((project / "codex-lab/번역 작업/outputs").glob("*.md"),
             key=lambda p: int(p.name.split("-")[0])) if int(p.name.split("-")[0]) <= last_batch]
 
 
@@ -188,7 +189,7 @@ def scan(project, last_batch):
             accepted[field, number] = row | {"field": field, "string_id": number,
                 "views": [{"key": key, "text": target, "discs": info["seed"]["discs"]}
                           for key, info, target in matched]}
-    coverage = json.loads((project / "번역 작업/work/whole-field-remaining-inventory-173.json").read_text(encoding="utf-8-sig"))
+    coverage = json.loads((project / "codex-lab/번역 작업/work/whole-field-remaining-inventory-173.json").read_text(encoding="utf-8-sig"))
     counts["field_unique_matched"] = len(accepted)
     counts["missing_metadata"] = len(missing)
     counts["japanese_mismatch"] = len(mismatch)
@@ -219,7 +220,7 @@ def prepare_fields(project, report):
         path = project / "Pipeline/tools/text/metadata/FIELD" / (name + ".json")
         metadata[name] = json.loads(path.read_text(encoding="utf-8-sig")) if path.exists() else {"version": 1, "kind": "field", "rows": {}}
     edits, held, counts = [], [], Counter()
-    review_data = json.loads((Path(__file__).parent / "metadata/translation_review_173.json").read_text(encoding="utf-8"))
+    review_data = json.loads((Path(__file__).resolve().parents[3] / "codex-lab/번역 작업/반영 기록/translation_review_173.json").read_text(encoding="utf-8"))
     with workspace.Sources(project) as sources:
         previous_name = None
         for (name, number), row in sorted(rows.items()):
@@ -344,7 +345,7 @@ def prepare_kernel_limits(project):
     from common.disc import Disc, image_path
     from font.psx_pages import dialogue_source, read_glyph_source
     font = read_glyph_source(dialogue_source(project / "Pipeline"))
-    review_data = json.loads((Path(__file__).parent / "metadata/translation_review_173.json").read_text(encoding="utf-8"))
+    review_data = json.loads((Path(__file__).resolve().parents[3] / "codex-lab/번역 작업/반영 기록/translation_review_173.json").read_text(encoding="utf-8"))
     records = None
     for number in (1, 2, 3):
         with image_path(project / "OriginalROM", number).open("rb") as ko_file, image_path(project / "OriginalROM-JP", number).open("rb") as jp_file:
@@ -571,8 +572,8 @@ def apply_prepared(project):
     """Publish verified editor rows, retaining untouched user input and source columns."""
     from copy import deepcopy
     from text import workspace
-    plan = json.loads((Path(__file__).parent / "metadata/translation_import_173.json").read_text(encoding="utf-8"))
-    scalar = json.loads((Path(__file__).parent / "metadata/translation_scalar_173.json").read_text(encoding="utf-8"))
+    plan = json.loads((Path(__file__).resolve().parents[3] / "codex-lab/번역 작업/반영 기록/translation_import_173.json").read_text(encoding="utf-8"))
+    scalar = json.loads((Path(__file__).resolve().parents[3] / "codex-lab/번역 작업/반영 기록/translation_scalar_173.json").read_text(encoding="utf-8"))
     project = project.resolve()
     updates, counts = {}, Counter()
     snapshot = snapshot_path(project, plan["through"])
@@ -739,7 +740,7 @@ def prepare_menu_names(project):
     from common.disc import Disc, image_path
     from font.psx_pages import dialogue_source, read_glyph_source
     lookup = defaultdict(dict)
-    with (project / "Pipeline/원본자료/리메이크-리버스/Remake.csv").open(encoding="utf-8-sig", newline="") as stream:
+    with (project / "codex-lab/원본자료/리메이크-리버스/Remake.csv").open(encoding="utf-8-sig", newline="") as stream:
         for row in csv.DictReader(stream):
             if row["id"].startswith(("$item_", "$Item_", "$M_", "$CF_Materia_")) and "<" not in row["kr_text"]:
                 jp = normalize("NFKC", row["jp_text"]).strip()
@@ -784,11 +785,11 @@ def main():
         print(freeze(args.project, args.through))
     report = scan(args.project, args.through)
     if args.prepare:
+        from text import workspace
+
         plan = prepare_fields(args.project, report)
-        out = args.project / "Pipeline/tools/text/metadata/translation_import_173.json"
-        out.write_text(json.dumps(plan,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         plan["kernel_limits"] = prepare_kernel_limits(args.project)
-        out.write_text(json.dumps(plan,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        workspace._write_json(args.project / "codex-lab/번역 작업/반영 기록/translation_import_173.json", plan)
         print(json.dumps(plan["counts"],ensure_ascii=False))
         print(dict(Counter(r["reason"] for r in plan["held"]).most_common(12)))
     print(json.dumps(report["counts"], ensure_ascii=False))

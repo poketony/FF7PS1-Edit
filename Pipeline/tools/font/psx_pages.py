@@ -19,7 +19,7 @@ BACKGROUND = 0x0C42
 
 def dialogue_source(pipeline):
     canonical = pipeline / EDITED / "INIT" / "WINDOW.BIN" / "글리프"
-    return canonical if canonical.is_dir() else pipeline / WORK / "Font-Dialogue"
+    return canonical if canonical.is_dir() else pipeline.parent / WORK / "Font-Dialogue"
 
 
 def read_glyph_source(font):

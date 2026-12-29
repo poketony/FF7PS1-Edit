@@ -1,8 +1,8 @@
 from string import ascii_uppercase, digits
 from struct import pack
 
+from common.psx import Program, jump
 from font.name_menu import DRAW_STRING, MENU_RAM
-from font.psx_test import Program
 from font.stage import native_fonts
 from text.ff7tools.ff7text import normalCharsJP
 
@@ -102,10 +102,6 @@ def pages(menu, codes, window, japanese_window):
     if len(latin) != 50:
         raise ValueError("the third keyboard page has an unexpected size")
     return tuple([codes[char] for char in letters[at:at + 90]] for at in (0, 90)) + (latin,)
-
-
-def jump(address, link=False):
-    return (0x0C000000 if link else 0x08000000) | ((address >> 2) & 0x03FFFFFF)
 
 
 def lookup_program():

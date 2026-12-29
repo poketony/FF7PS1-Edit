@@ -1,5 +1,4 @@
 """Open and track the text inputs used by the FF7 PS1 build."""
-import hashlib
 import json
 import os
 import sqlite3
@@ -12,7 +11,7 @@ from typing import NamedTuple
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from build import current
+from common.paths import EDITED, text_inputs
 from text import default_names, menu_catalog
 from text.workspace import UNUSED_FIELD
 
@@ -57,8 +56,8 @@ class Group(NamedTuple):
 
 
 def review_items(project):
-    edited = project / "Pipeline" / current.EDITED
-    inputs = current.inputs(project)
+    edited = project / "Pipeline" / EDITED
+    inputs = text_inputs(project)
     fields = {path.stem: path.relative_to(edited).as_posix() for path in inputs["field_edits"]
               if path.name != UNUSED_FIELD}
     files = {key: edited / key for key in fields.values()}
@@ -101,10 +100,6 @@ def review_items(project):
     return files, groups
 
 
-def fingerprint(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
 def state_file(project):
     return project / "Pipeline" / "검수·보관" / "텍스트-검수-진행.sqlite3"
 
@@ -125,14 +120,12 @@ class ReviewState:
                 status[key] = "done"
         return status
 
-    def toggle(self, key, path):
+    def toggle(self, key):
         with self.database:
             removed = self.database.execute("DELETE FROM reviewed WHERE path = ?", (key,))
             if not removed.rowcount:
-                # Retain the existing database format and the snapshot from the day it was checked.
-                self.database.execute(
-                    "INSERT INTO reviewed (path, digest) VALUES (?, ?)", (key, fingerprint(path))
-                )
+                # Older checklists have a NOT NULL digest column. Completion follows the path.
+                self.database.execute("INSERT INTO reviewed (path, digest) VALUES (?, '')", (key,))
 
 
 def open_input(path):
@@ -209,7 +202,8 @@ def menu_panel(parent, *, padding):
 
 
 class Checklist:
-    def __init__(self, window, files, groups, state, opener=open_input):
+    def __init__(self, window, files, groups, state, opener=open_input, *, project=None):
+        self.project = project or Path(__file__).resolve().parents[3]
         self.window, self.files, self.groups, self.state = window, files, groups, state
         self.opener = opener
         self.status = state.states(files)
@@ -234,9 +228,8 @@ class Checklist:
         border, top = menu_panel(canvas, padding=(13, 10))
         border.pack(fill="x", pady=(0, 9))
         ttk.Label(top, textvariable=self.summary, style="Summary.TLabel").pack(side="left")
-        ttk.Progressbar(top, variable=self.progress, maximum=len(files), length=190).pack(
-            side="right", padx=(12, 0)
-        )
+        self.bar = ttk.Progressbar(top, variable=self.progress, maximum=len(files), length=190)
+        self.bar.pack(side="right", padx=(12, 0))
 
         border, body = menu_panel(canvas, padding=9)
         border.pack(fill="both", expand=True)
@@ -248,7 +241,7 @@ class Checklist:
         combo = ttk.Combobox(bar, textvariable=self.filter, state="readonly", width=11,
                              values=("전체", "미검수", "완료"))
         combo.pack(side="left")
-        ttk.Button(bar, text="새로 고침", command=self.refresh).pack(side="right")
+        ttk.Button(bar, text="새로 고침", command=self.reload_files).pack(side="right")
 
         self.tabs = ttk.Notebook(body)
         self.tabs.pack(fill="both", expand=True)
@@ -348,6 +341,17 @@ class Checklist:
         if self.pending_refresh is None:
             self.pending_refresh = self.window.after_idle(self.refresh)
 
+    def reload_files(self):
+        try:
+            files, groups = review_items(self.project)
+            status = self.state.states(files)
+        except (OSError, ValueError, sqlite3.Error) as error:
+            self.show_error("검수 목록을 갱신하지 못했습니다", error)
+            return
+        self.files, self.groups, self.status = files, groups, status
+        self.bar.configure(maximum=len(files))
+        self.render()
+
     def refresh(self):
         self.pending_refresh = None
         try:
@@ -406,7 +410,7 @@ class Checklist:
 
     def toggle(self, key):
         try:
-            self.state.toggle(key, self.files[key])
+            self.state.toggle(key)
         except (OSError, sqlite3.Error) as error:
             self.show_error("체크 상태를 저장하지 못했습니다", error)
             return
@@ -429,7 +433,7 @@ def main():
         files, groups = review_items(project)
         state = ReviewState(state_file(project))
         try:
-            Checklist(window, files, groups, state)
+            Checklist(window, files, groups, state, project=project)
             window.mainloop()
         finally:
             state.database.close()

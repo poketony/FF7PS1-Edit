@@ -124,41 +124,40 @@ def choice_prompt_positions(layout, index, tokens, references, positions, advanc
     return safe if extent is not None and all(extent[0] <= w and extent[1] <= h for w, h in dimensions) else {}
 
 
-def grow_for_alignment(layout, edits, advances, added, protected):
-    """Widen proven plain-MES windows only if the new indent would trigger wrap."""
-    from text.field_layout import BODY_MARGIN, MAX_WINDOW, WRAP_MARGIN, encoded_extent, ordinary_geometry, window_usage
+def grow_for_alignment(layout, edits, advances, added, protected, name=None):
+    """Check final lines, including unchanged translations and ASK prompt rows."""
+    from text.field_layout import (BODY_MARGIN, MAX_WINDOW, WRAP_MARGIN, inherited_windows,
+                                   message_extent, ordinary_geometry, window_usage)
 
     if layout.warning:
         return {}
-    increases = {}
-    slack = BODY_MARGIN - WRAP_MARGIN
-    for index, data in edits.items():
-        refs = layout.references[index]
-        if index in protected or any(r["opcode"] != "mes" for r in refs):
-            continue
-        prior = layout.strings[index]
-        tokens = review.read_string(data + b"\xFF", 0, len(data) + 1)
-        before = encoded_extent(prior, advances, added, False)
-        after = encoded_extent(tokens, advances, added, False)
-        if before is not None and after is not None and before[0] < after[0]:
-            increases[index] = (before[0] - slack, after[0] - slack)
-
-    if not increases:
-        return {}
     sizes = {}
-    window_usage(layout, horizontal=sizes)
+    linked = {address: (consumers, grow_height)
+              for setters, consumers, grow_height in inherited_windows(layout, name)
+              for address in setters}
+    window_usage(layout, horizontal=sizes, linked=linked)
+    measured = {}
     result = {}
     for address, calls in sizes.items():
         ids = {index for _, index in calls}
-        if ids & protected or not ids & increases.keys():
+        if ids & protected:
             continue
-        if (geometry := ordinary_geometry(layout, address)) is None:
+        geometry = ordinary_geometry(layout, address)
+        if geometry is None:
             continue
-        width, _ = geometry
-        fitting = [after for idx in ids & increases.keys() for before, after in [increases[idx]]
-                   if before <= width < after <= MAX_WINDOW[0]]
-        if fitting:
-            result[address + 6] = max(fitting)
+        width, height = geometry
+        for index in ids - measured.keys():
+            measured[index] = message_extent(layout, index, edits.get(index), advances, added, False)
+        if any(measured[index] is None for index in ids):
+            continue
+        needed = max(measured[index][0] for index in ids) - BODY_MARGIN + WRAP_MARGIN
+        if width < needed <= MAX_WINDOW[0]:
+            margin = BODY_MARGIN - WRAP_MARGIN if address in linked else 0
+            result[address + 6] = min(MAX_WINDOW[0], needed + margin)
+        if address in linked and linked[address][1] and all(layout.raw[at] == 0x40 for at, _ in calls):
+            needed_height = max(measured[index][1] for index in ids)
+            if height < needed_height <= MAX_WINDOW[1]:
+                result[address + 8] = needed_height
     return result
 
 
@@ -235,27 +234,11 @@ def align_strings(layout, name, added=None, original=None, *, advances=None, pro
                 pack_into("<H", revised, layout.table + 2 + index * 2, target - layout.table)
             revised[target:target + size] = replacement + b"\xFF"
             free[target:target + size] = bytes(size)
-    if advances is not None and edits:
-        for at, width in grow_for_alignment(layout, edits, advances, added, set(protected)).items():
-            pack_into("<H", revised, at, width)
+    if advances is not None:
+        for at, value in grow_for_alignment(layout, edits, advances, added, set(protected), name).items():
+            pack_into("<H", revised, at, value)
+            corrections += 1
     return revised, corrections
-
-
-def map_advances(raw, added, advances):
-    """Apply the native bearings/advances uploaded by KFG3/KFG4 for this map."""
-    if advances is None or not added:
-        return advances
-    stride = 4 + field_runtime.GLYPH_BYTES
-    start = len(raw) - 8 - len(added) * stride
-    magic = raw[start:start + 4]
-    if magic not in (field_runtime.MAGIC, field_runtime.WIDTH_MAGIC):
-        raise ValueError("field glyph metrics are missing their validated trailer")
-    revised = dict(advances)
-    for at in range(start + 8, len(raw), stride):
-        code = bytes((0xFE, field_runtime.SLOTS[raw[at]]))
-        width = raw[at + 1] if magic == field_runtime.WIDTH_MAGIC else 12
-        revised[code] = (width & 31) + (width >> 5)
-    return revised
 
 
 def align_field(name, stored, stock, glyphs, edited, *, allow_relocation=False, advances=None, protected=()):
@@ -266,8 +249,7 @@ def align_field(name, stored, stock, glyphs, edited, *, allow_relocation=False, 
             raise
         # The disc also labels non-field data and dummy files .DAT.
         return None
-    added = field_runtime.read_field_glyphs(layout.raw, glyphs)
-    advances = map_advances(layout.raw, added, advances)
+    added, advances = field_runtime.field_font(layout.raw, glyphs, advances)
     original = (lambda: review.read_field(stock)) if edited else None
     revised, corrections = align_strings(layout, name, added, original, advances=advances, protected=protected)
     if not corrections:

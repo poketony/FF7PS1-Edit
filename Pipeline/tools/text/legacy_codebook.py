@@ -104,10 +104,8 @@ def large_text_codes(window, japanese_window, font, table_path=None, extended=Fa
     codes["・"] = b"\xce"
     if extended:
         from font import name_runtime
-        from font.psx_pages import dialogue_source
-        from pathlib import Path
         native, _ = field_edits.native_codes(window, japanese_window, font)
-        charset = name_runtime.build_charset(native, dialogue_source(Path(__file__).resolve().parents[2]), japanese_window)
+        charset = name_runtime.charset_from_font(native, font, japanese_window)
         for char, raw in charset.codes.items():
             codes.setdefault(char, raw)
     for letter, raw in zip(ascii_uppercase, LATIN_CODES, strict=True):

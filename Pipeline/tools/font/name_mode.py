@@ -2,8 +2,8 @@
 
 from struct import pack, pack_into, unpack_from
 
+from common.psx import Program, jal, jump
 from font.field_names import copy_program
-from font.psx_test import Program
 
 
 READ_CHAIN = 0x80034A8C
@@ -19,14 +19,6 @@ HOOKS = (
     (0x80024B24, 0x0C008D94, 0, "menu_entry"),
     (0x80024D64, 0x0C0744BB, 0x02002021, "name_entry"),
 )
-
-
-def _jal(address):
-    return 0x0C000000 | (address >> 2 & 0x03FFFFFF)
-
-
-def _jump(address):
-    return 0x08000000 | (address >> 2 & 0x03FFFFFF)
 
 
 def runtime_code(runtime, address):
@@ -48,9 +40,9 @@ def runtime_code(runtime, address):
     p.imm(0x2B, 0, t0, 16)
     p.imm(0x2B, 0, t0, 28)
     p.label("wait_idle")
-    p.emit(_jal(READ_CHAIN), 0)
+    p.emit(jal(READ_CHAIN), 0)
     p.branch(2, 0, "wait_idle", equal=False)
-    p.emit(_jal(runtime["preload_cd"]), 0)
+    p.emit(jal(runtime["preload_cd"]), 0)
     if "small_load_menu" in runtime:
         # Select from the saved return PC while all native caller arguments,
         # temporaries and HI/LO are still protected by this guard's frame.
@@ -59,10 +51,10 @@ def runtime_code(runtime, address):
         for label in ("menu_entry", "name_entry"):
             p.address(t0, label + "_after_preload")
             p.branch(9, t0, "small_menu")
-        p.emit(_jal(runtime["small_invalidate"]), 0)
+        p.emit(jal(runtime["small_invalidate"]), 0)
         p.branch(0, 0, "small_done")
         p.label("small_menu")
-        p.emit(_jal(runtime["small_load_menu"]), 0)
+        p.emit(jal(runtime["small_load_menu"]), 0)
         p.label("small_done")
     p.imm(0x23, t0, sp, 84)
     p.emit(0)
@@ -90,7 +82,7 @@ def runtime_code(runtime, address):
         if target is None:
             p.reg(8, 0, 16)  # Original battle overlay callback is held in s0.
         else:
-            p.emit(_jump(target))
+            p.emit(jump(target))
         p.emit(0)
     data = p.binary(address)
     entries = {key: address + p.labels[key] * 4 for key in ("preload_guard", *(label for label, _ in targets))}
@@ -109,7 +101,7 @@ def patch_executable(executable, runtime):
     for site, original, delay, label in HOOKS:
         at = 0x800 + site - load
         expected = pack("<II", original, delay)
-        replacement = pack("<II", _jal(runtime[label]), delay)
+        replacement = pack("<II", jal(runtime[label]), delay)
         if result[at:at + 8] == replacement:
             continue
         if result[at:at + 8] != expected:

@@ -9,7 +9,7 @@ from unicodedata import normalize
 
 ROOT = Path(__file__).resolve().parents[3]
 METADATA = Path(__file__).parent / "metadata" / "small_ui_review.json"
-OUTPUT = ROOT / "작은 글꼴 번역 검수.json"
+OUTPUT = ROOT / "codex-lab/검수/작은 글꼴 번역 검수.json"
 DEFERRED = "사용처 추가 확인 (이번 확정 대상에서 제외)"
 
 
@@ -253,6 +253,7 @@ def main():
     data, review, keys = prepare()
     if OUTPUT.exists():
         raise ValueError("기존 검수 파일을 덮어쓰지 않습니다: " + str(OUTPUT))
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"file": str(OUTPUT), "translation_rows": len(keys),
                       "current_game_inputs_written": False, "build_connected": False}, ensure_ascii=False))

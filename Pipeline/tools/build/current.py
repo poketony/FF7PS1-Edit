@@ -10,10 +10,9 @@ from build import stage
 from build.cache import BuildCache, NAME, build_lock, inputs_snapshot, key, movie_tool_key
 from build.log import build_log, phase
 from common.disc import DATA_SECTOR, Disc, PatchedDisc, image_path
-from common.paths import EDITED
+from common.paths import EDITED, text_inputs
 from font.psx_pages import dialogue_source
 from graphics.workspace import changed_manifests
-from text.workspace import UNUSED_FIELD, field_paths
 
 
 RELEASE = "빌드 결과"
@@ -22,22 +21,12 @@ RELEASE = "빌드 결과"
 def inputs(project):
     pipeline = project / "Pipeline"
     edited = pipeline / EDITED
-    fields = field_paths(edited / "FIELD")
-    unused = edited / "FIELD" / UNUSED_FIELD
-    if unused.is_file():
-        fields.append(unused)
-    if not fields:
-        raise ValueError(f"missing field dialogue inputs in {edited / 'FIELD'}")
     graphics = sorted(edited.rglob("edits.json"))
     graphics.extend(changed_manifests(edited))
     return {
         "reviewed_dialogue": True,
         "default_names": True,
-        "field_edits": fields,
-        "scene_edits": edited / "BATTLE" / "SCENE.BIN.json",
-        "world_edits": edited / "WORLD" / "WORLD.BIN.json",
-        "kernel_edits": edited / "INIT" / "KERNEL.BIN.json",
-        "chocobo_edits": edited / "MINI" / "CHOCOBO.BIN.json",
+        **text_inputs(project),
         "graphics_edits": graphics,
         "font_source": dialogue_source(pipeline),
     }
@@ -89,10 +78,8 @@ def publish(prepared, output, *, before_commit=None, cache=None):
         stem = f"{stage.STEM}-Disc{number}"
         overlay = stage.PPF_HEADER + records
         verify_overlay(source, overlay, number, cache)
-        cue = f'FILE "{relpath(source.resolve(), output.resolve())}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n'
-        if getattr(prepared, "font_track", b""):
-            from font.name_build import cue_tail
-            cue += cue_tail(source)
+        binary = relpath(source.resolve(), output.resolve())
+        cue = stage.disc_cue(binary, font_source=source if getattr(prepared, "font_track", b"") else None)
         files[f"{stem}.ppf"] = overlay
         files[f"{stem}.cue"] = cue.encode("utf-8")
         playlist.append(f"{stem}.cue")
@@ -101,8 +88,9 @@ def publish(prepared, output, *, before_commit=None, cache=None):
     commit_release(prepared, output, files, before_commit=before_commit)
     if getattr(prepared, "name_metadata", []):
         project = next(iter(prepared.values()))[0].parent.parent
-        report = project / "Pipeline" / "검수·보관" / "2350자-자판-빌드-검증.json"
+        report = project / "codex-lab/보고서/2350자-자판-빌드-검증.json"
         try:
+            report.parent.mkdir(parents=True, exist_ok=True)
             replace_file(report, (json.dumps({"published": True, "discs": prepared.name_metadata},
                                             ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
         except OSError as error:
@@ -245,12 +233,13 @@ def build(project, *, full=False, jobs=1):
             from text.field_notes import refresh_build_sizes
 
             try:
-                updated = refresh_build_sizes(settings["field_edits"], getattr(prepared, "window_sizing", {}), cache)
+                with phase("대사창 크기 안내"):
+                    updated = refresh_build_sizes(prepared.window_rows, prepared.window_sizing, cache)
                 if updated:
                     print(f"대사창 크기 안내 갱신: {updated}개 파일")
                     if cache.stable():
                         stamp = inputs_snapshot(project, settings, cache)
-            except (OSError, ValueError) as error:
+            except (OSError, ValueError, sqlite3.Error) as error:
                 print(f"경고 | 실행판 교체 후 대사창 크기 안내를 갱신하지 못했습니다: {error}", flush=True)
 
             names = [FONT_FILE, result.name]
@@ -285,7 +274,7 @@ def extract_original(project, number, name, japanese):
             _, contents = movie_data(disc, parts[-1])
         else:
             _, contents = disc.file(directory, parts[-1])
-    output = project / "Pipeline" / "원본자료" / ("일판" if japanese else "기존한글판") / f"Disc{number}" / (directory or "ROOT") / parts[-1]
+    output = project / "codex-lab" / "원본자료" / ("일판" if japanese else "기존한글판") / f"Disc{number}" / (directory or "ROOT") / parts[-1]
     if output.exists():
         if output.read_bytes() != contents:
             raise ValueError(f"existing source copy differs: {output}")

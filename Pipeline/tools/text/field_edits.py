@@ -12,7 +12,7 @@ from common.disc import Disc, data_allocation, image_path
 from common.field import FieldCapacityError, pack_field
 from font import field_runtime as runtime
 from font.rasterize import SYMBOLS
-from font.stage import dialogue_slots, native_fonts, packed_dialogue_repertoire, verified_dialogue_slots
+from font.stage import bank_advances, dialogue_slots, glyph_advance, native_fonts, packed_dialogue_repertoire, verified_dialogue_slots
 from text import review
 from text.choice_spacing import preserve_choice_indents
 from text.ff7tools.ff7text import normalCharsJP
@@ -198,7 +198,7 @@ def with_japanese_capitals(font, japanese_window):
         widths[index] = original_widths[original]
     # Story drafts also preserve these original Japanese punctuation glyphs.
     # Append only to the FIELD rendering view; the saved-name codebook stays fixed.
-    from font.brackets import shifted
+    from font.brackets import packed_symbol
     characters = list(characters)
     for character in "・ー．αβ⑬":
         if character in characters:
@@ -206,17 +206,15 @@ def with_japanese_capitals(font, japanese_window):
         slot = normalCharsJP.index(character)
         pixels = atlas.crop((slot % 21 * 12, slot // 21 * 12,
                              slot % 21 * 12 + 12, slot // 21 * 12 + 12)).tobytes()
-        bearing = original_widths[slot] >> 5
-        levels = shifted(bytes(value // 85 for value in pixels), bearing)
-        bitmaps.extend(sum(levels[at + shift] << (2 * shift) for shift in range(4))
-                       for at in range(0, len(levels), 4))
-        widths.append((original_widths[slot] & 31) + bearing)
+        bitmap, advance = packed_symbol(pixels, original_widths[slot])
+        bitmaps.extend(bitmap)
+        widths.append(advance)
         characters.append(character)
     return characters, bytes(bitmaps), bytes(widths)
 
 
-def load_manifest(path):
-    items = read_manifest(path)
+def load_manifest(path, *, windows=None):
+    items = read_manifest(path, windows=windows)
     if not items and isinstance(items, list):
         meta = metadata_path(path)
         if meta is None or not meta.is_file() or not isinstance(read_view(path), dict):
@@ -224,17 +222,11 @@ def load_manifest(path):
     return group_manifest(items)
 
 
-def group_manifest(items):
-    if not isinstance(items, list):
-        raise ValueError("the field edit manifest must contain a list of edits")
-    grouped = defaultdict(lambda: defaultdict(dict))
-    if not items:
-        return grouped
-    expanded = []
+def _source_entries(items):
     for entry in items:
         copies = entry.get("copies") if isinstance(entry, dict) else None
         if copies is None:
-            expanded.append(entry)
+            yield entry
             continue
         if not isinstance(copies, list) or not copies or not entry.get("unreferenced"):
             raise ValueError("unused dialogue copies require verified unreferenced source slots")
@@ -243,9 +235,16 @@ def group_manifest(items):
             if (not isinstance(copy, dict) or not {"field", "string_id", "discs"} <= copy.keys()
                     or not copy.keys() <= {"field", "string_id", "discs", "japanese_hex", "patched_hex"}):
                 raise ValueError("invalid unused dialogue copy")
-            expanded.append(base | copy)
-    items = expanded
-    for entry in items:
+            yield base | copy
+
+
+def group_manifest(items):
+    if not isinstance(items, list):
+        raise ValueError("the field edit manifest must contain a list of edits")
+    grouped = defaultdict(lambda: defaultdict(dict))
+    if not items:
+        return grouped
+    for entry in _source_entries(items):
         if not isinstance(entry, dict) or not isinstance(entry.get("field"), str):
             raise ValueError("each field edit must name a FIELD .DAT file")
         if "tutorial_block" in entry:
@@ -891,7 +890,7 @@ def add_field(number, name, jp, current, font, edits, natives=None, tutorials=No
         font_widths = dict(zip(font[0], font[2], strict=True)) if codes and 13 in font[2] else {}
         added = {code: char for char, code in codes.items()}
         # FIELD glyph records carry the packed native bearing and glyph advance.
-        added_widths = {code: (width & 31) + (width >> 5)
+        added_widths = {code: glyph_advance(width)
                         for code, char in added.items() if (width := font_widths.get(char)) is not None}
         window_edits.update(resize_ordinary(
             layout, texts, advances | added_widths, added, window_edits, fixed_windows,
@@ -1029,12 +1028,9 @@ def apply(project, number, disc, fields, font, edits, fix_names=False, *, displa
                                 from text.legacy_codebook import large_text_codes
 
                                 extra_codes = large_text_codes(window, japanese_window, font)
-                                metric = native_fonts(window)[0]
+                                native_widths = bank_advances(native_fonts(window)[0])
                                 widths = dict(zip(dialogue_font[0], dialogue_font[2]))
-                                bases = {0xFA: 231, 0xFB: 441, 0xFC: 672, 0xFD: 882, 0xFE: 1092}
-                                for char, code in extra_codes.items():
-                                    index = code[0] if len(code) == 1 else bases[code[0]] + code[1]
-                                    widths[char] = (metric[index] & 31) + (metric[index] >> 5)
+                                widths.update((char, native_widths[code]) for char, code in extra_codes.items())
                                 extra_font = extra_codes, widths
                             tutorial_context = extra_edits, *extra_font
                         return cpu_bound(encode_field_job, number, name, jp, current, dialogue_font,
@@ -1055,13 +1051,7 @@ def apply(project, number, disc, fields, font, edits, fix_names=False, *, displa
                     revised_size = stock_size
                 if trailer is not None or revised_size != stock_size:
                     maps[lba, stock_size] = trailer, revised_size
+    # The final DAT/MIM lengths and relocated addresses are known only at assembly.
     if maps or fix_names:
-        variable_widths = 13 in font[2]
-        version = key(cache.disc_version(number), maps, variable_widths, fix_names) if cache else None
-
-        def generate_overlay():
-            stock = disc.file("FIELD", runtime.FIELD_OVERLAY)[1]
-            return runtime.patch_overlay(stock, maps, window, variable_widths=variable_widths, fix_names=fix_names)
-
-        fields[runtime.FIELD_OVERLAY] = remember(cache, "FIELD 로더", number, version, generate_overlay)
-    return fields
+        return dict(maps=maps, window=window, variable_widths=13 in font[2], fix_names=fix_names)
+    return {}
